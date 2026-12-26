@@ -108,7 +108,7 @@ export default function PurpleSoulCollectivePage() {
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {LINEAGES.map((l) => (
-                  <span key={l} className="text-[10px] px-2 py-1 rounded-lg bg-[#C8A75E]/8 border border-[#C8A75E]/15 text-[#C8A75E]/60">{l}</span>
+                  <span key={l} className="text-[10px] px-2 py-1 rounded-[2px] bg-[#C8A75E]/8 border border-[#C8A75E]/15 text-[#C8A75E]/60">{l}</span>
                 ))}
               </div>
               <p className="text-sm text-[#C8A75E]/80 font-medium mt-4">

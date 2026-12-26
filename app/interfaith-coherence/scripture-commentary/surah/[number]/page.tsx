@@ -146,7 +146,7 @@ export default function SurahDetailPage() {
               </div>
               <div className="flex-1">
                 <div className="flex flex-wrap gap-2 mb-2">
-                  <span className={`text-[10px] px-2.5 py-1 rounded-full border capitalize font-medium ${
+                  <span className={`text-[10px] px-2.5 py-1 rounded-[2px] border capitalize font-medium ${
                     surah.revelation_type === 'meccan'
                       ? 'bg-sky-500/10 border-sky-500/25 text-sky-400'
                       : 'bg-emerald-500/10 border-emerald-500/25 text-emerald-400'
@@ -154,7 +154,7 @@ export default function SurahDetailPage() {
                     {surah.revelation_type}
                   </span>
                   {surah.has_interfaith_note && (
-                    <span className="text-[10px] px-2.5 py-1 rounded-full border bg-teal-500/10 border-teal-500/25 text-teal-400 font-medium">
+                    <span className="text-[10px] px-2.5 py-1 rounded-[2px] border bg-teal-500/10 border-teal-500/25 text-teal-400 font-medium">
                       Interfaith Resonance
                     </span>
                   )}

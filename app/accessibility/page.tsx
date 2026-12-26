@@ -95,7 +95,7 @@ export default function AccessibilityPage() {
               <div className="flex items-center gap-2 mb-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400" />
                 <span className="text-sm font-semibold text-[#F5F3EE]">{s.standard}</span>
-                <span className="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
+                <span className="text-[10px] px-2 py-0.5 rounded-[2px] bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
                   {s.level}
                 </span>
               </div>

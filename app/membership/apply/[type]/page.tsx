@@ -352,7 +352,7 @@ export function MembershipApplyPage() {
                         key={a}
                         type="button"
                         onClick={() => toggleArea(a)}
-                        className={`text-xs px-3 py-1.5 rounded-full border transition-all ${
+                        className={`text-xs px-3 py-1.5 rounded-[2px] border transition-all ${
                           selected
                             ? 'bg-[#1C1F4A] border-[#C8A75E] text-white'
                             : 'bg-[#121838] border-white/10 text-[#9CA3AF] hover:border-[#C8A75E]/50 hover:text-white'

@@ -56,9 +56,9 @@ export default function InsightInterviewDetailContent({ slug }: { slug: string }
 
         <div className="glass-panel rounded-2xl p-8 mb-6 border border-white/5">
           <div className="flex items-center gap-2 mb-5 flex-wrap">
-            <span className="text-[9px] px-2 py-0.5 rounded-full bg-[#C8A75E]/12 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">Insight Interview</span>
+            <span className="text-[9px] px-2 py-0.5 rounded-[2px] bg-[#C8A75E]/12 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">Insight Interview</span>
             {interview.featured && (
-              <span className="text-[9px] px-2 py-0.5 rounded-full border border-white/8 text-[#AAB0D6]/40 uppercase tracking-wider">Featured</span>
+              <span className="text-[9px] px-2 py-0.5 rounded-[2px] border border-white/8 text-[#AAB0D6]/40 uppercase tracking-wider">Featured</span>
             )}
           </div>
 
@@ -99,7 +99,7 @@ export default function InsightInterviewDetailContent({ slug }: { slug: string }
               <p className="text-[10px] tracking-[0.15em] text-[#AAB0D6]/30 uppercase mb-2">Themes</p>
               <div className="flex flex-wrap gap-2">
                 {interview.themes.map((theme: string, idx: number) => (
-                  <span key={idx} className="text-xs px-3 py-1.5 rounded-xl bg-white/3 border border-white/8 text-[#F5F3EE]/60">{theme}</span>
+                  <span key={idx} className="text-xs px-3 py-1.5 rounded-[2px] bg-white/3 border border-white/8 text-[#F5F3EE]/60">{theme}</span>
                 ))}
               </div>
             </div>

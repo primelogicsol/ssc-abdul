@@ -121,10 +121,19 @@ export default function RegionsPage() {
         subtitle="Foundational Studies"
         title="Civilizational Regions"
         description="The geographic spread of Sufi civilization — from the Arabian Peninsula across Persia, Central Asia, South Asia, Anatolia, and North Africa to Al-Andalus and the modern diaspora."
+        backgroundImage="/images/hero/ssc-regions-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-16 px-4 observatory-gradient">
         <div className="max-w-5xl mx-auto">
+          <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+            <Link href="/foundations" className="hover:text-[#AAB0D6] transition-colors">
+              Foundational Studies
+            </Link>
+            <ChevronRight className="h-3 w-3" />
+            <span className="text-[#AAB0D6]/80">Civilizational Regions</span>
+          </div>
 
           <ScrollReveal>
             <div className="mb-4 pb-4 border-b border-white/5">
@@ -175,7 +184,7 @@ export default function RegionsPage() {
                           <Link
                             key={child.id}
                             href={`/foundations/masters-of-the-path?region=${child.slug}`}
-                            className="inline-flex items-center gap-1 text-xs text-[#AAB0D6]/60 hover:text-[#C8A75E] transition-colors border border-white/8 hover:border-[#C8A75E]/30 rounded-full px-2.5 py-0.5"
+                            className="inline-flex items-center gap-1 text-xs text-[#AAB0D6]/60 hover:text-[#C8A75E] transition-colors border border-white/8 hover:border-[#C8A75E]/30 rounded-[2px] px-2.5 py-0.5"
                           >
                             <ChevronRight className="h-2.5 w-2.5 opacity-60" />
                             {child.name}

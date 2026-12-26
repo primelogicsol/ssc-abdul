@@ -257,7 +257,7 @@ export default function ProfilePage() {
                 <button
                   key={interest}
                   onClick={() => toggleInterest(interest)}
-                  className={`text-xs px-3 py-1.5 rounded-full border transition-all font-medium ${
+                  className={`text-xs px-3 py-1.5 rounded-[2px] border transition-all font-medium ${
                     selected
                       ? 'bg-[#1C1F4A] border-[#C8A75E] text-white'
                       : 'bg-[#121838] border-white/10 text-[#9CA3AF] hover:border-[#C8A75E]/50 hover:text-white'

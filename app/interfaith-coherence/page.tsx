@@ -22,6 +22,8 @@ export default function InterfaithCoherencePage() {
         subtitle="Civilizational Coherence"
         title="Interfaith Coherence"
         description="Structural continuity across revelatory traditions rooted in the Abrahamic lineage. When examined through the lens of classical Sufi metaphysics, apparent differences reveal layered continuity."
+        backgroundImage="/images/hero/ssc-interfaith-coherence-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <div className="max-w-5xl mx-auto px-6 py-24">
@@ -371,7 +373,7 @@ export default function InterfaithCoherencePage() {
                           <div className="flex items-center justify-between mb-2">
                             <div className="flex items-center gap-2">
                               <span className="text-xs font-bold text-[#C8A75E]/60">{s.number}</span>
-                              <span className={`text-[10px] px-1.5 py-0.5 rounded border capitalize ${
+                              <span className={`text-[10px] px-1.5 py-0.5 rounded-[2px] border capitalize ${
                                 s.type === 'meccan'
                                   ? 'bg-sky-500/10 border-sky-500/20 text-sky-400'
                                   : 'bg-emerald-500/10 border-emerald-500/20 text-emerald-400'

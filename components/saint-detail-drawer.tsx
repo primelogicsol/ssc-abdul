@@ -393,7 +393,7 @@ export function SaintDetailDrawer({ saint, open, onOpenChange }: SaintDetailDraw
                   <a
                     key={ref.href}
                     href={ref.href}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#C8A75E]/25 bg-[#C8A75E]/08 text-[#C8A75E] text-xs font-medium hover:bg-[#C8A75E]/15 hover:border-[#C8A75E]/50 transition-colors"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/25 bg-[#C8A75E]/08 text-[#C8A75E] text-xs font-medium hover:bg-[#C8A75E]/15 hover:border-[#C8A75E]/50 transition-colors"
                     onClick={(e) => e.stopPropagation()}
                   >
                     <Network className="h-3 w-3" />
@@ -403,7 +403,7 @@ export function SaintDetailDrawer({ saint, open, onOpenChange }: SaintDetailDraw
                 {saint.themes && saint.themes.length > 0 && saint.themes.slice(0, 2).map((theme) => (
                   <span
                     key={theme.id}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)] text-[#AAB0D6] text-xs"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[2px] border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)] text-[#AAB0D6] text-xs"
                   >
                     {theme.name}
                   </span>

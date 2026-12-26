@@ -90,7 +90,7 @@ function ResearchCard({
       className="group relative rounded-2xl border border-[#2A2F4F]/40 bg-gradient-to-br from-[#1a1b2e]/60 to-[#16213e]/60 p-7 hover:border-[#C8A75E]/25 transition-all duration-300 hover:shadow-[0_0_24px_0_rgba(200,167,94,0.05)] flex flex-col"
     >
       {tag && (
-        <span className="absolute top-5 right-5 text-[9px] uppercase tracking-widest text-[#C8A75E]/50 border border-[#C8A75E]/20 rounded-full px-2.5 py-1 font-medium">
+        <span className="absolute top-5 right-5 text-[9px] uppercase tracking-widest text-[#C8A75E]/50 border border-[#C8A75E]/20 rounded-[2px] px-2.5 py-1 font-medium">
           {tag}
         </span>
       )}
@@ -109,12 +109,14 @@ function ResearchCard({
 
 export default function ResearchPage() {
   return (
-    <div className="min-h-screen observatory-gradient pt-20">
+    <div className="min-h-screen observatory-gradient">
 
       <ObservatoryHero 
       subtitle='Academic Excellence'
       title='Research'
       description=' Advancing rigorous inquiry into consciousness, contemplative science, and civilizational knowledge systems through peer-reviewed scholarship, institutional projects, and interdisciplinary collaboration.'
+      backgroundImage='/images/hero/ssc-research-hero.jpg'
+      overlayOpacity={0.7}
       />
 
       <section className="px-4 py-12 border-b border-[#2A2F4F]/20">

@@ -199,7 +199,7 @@ export default function PortalContributionsPage() {
                       </div>
                     </div>
                     <div className="flex items-center gap-3">
-                      <span className={`text-[11px] px-2.5 py-1 rounded-full border ${statusCfg.bg} ${statusCfg.color} font-medium`}>{statusCfg.label}</span>
+                      <span className={`text-[11px] px-2.5 py-1 rounded-[2px] border ${statusCfg.bg} ${statusCfg.color} font-medium`}>{statusCfg.label}</span>
                       <span className="text-xs text-[#AAB0D6]/30 hidden sm:block">{new Date(sub.createdAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}</span>
                       {isExpanded ? <ChevronUp className="w-4 h-4 text-[#AAB0D6]/30" /> : <ChevronDown className="w-4 h-4 text-[#AAB0D6]/30" />}
                     </div>
@@ -248,7 +248,7 @@ export default function PortalContributionsPage() {
                             return (
                               <span
                                 key={stage.value}
-                                className={`text-[10px] px-2 py-0.5 rounded-full border transition-all ${
+                                className={`text-[10px] px-2 py-0.5 rounded-[2px] border transition-all ${
                                   isCurrent
                                     ? `${stage.bg} ${stage.color} font-medium`
                                     : isPast

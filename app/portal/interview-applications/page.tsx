@@ -34,7 +34,7 @@ function StatusBadge({ status }: { status: string }) {
   const cfg = STATUS_CONFIG[status] || STATUS_CONFIG.pending;
   const Icon = cfg.icon;
   return (
-    <span className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold ${cfg.color} ${cfg.bg} border border-current/20`}>
+    <span className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-[2px] text-xs font-semibold ${cfg.color} ${cfg.bg} border border-current/20`}>
       <Icon className="w-3 h-3" />
       {cfg.label}
     </span>
@@ -148,7 +148,7 @@ export default function InterviewApplicationsPage() {
                   {app.themes && app.themes.length > 0 && (
                     <div className="flex flex-wrap gap-2 mb-4">
                       {app.themes.map((theme, idx) => (
-                        <span key={idx} className="text-[10px] px-2 py-0.5 rounded-full bg-[#C8A75E]/8 border border-[#C8A75E]/15 text-[#C8A75E]">
+                        <span key={idx} className="text-[10px] px-2 py-0.5 rounded-[2px] bg-[#C8A75E]/8 border border-[#C8A75E]/15 text-[#C8A75E]">
                           {theme}
                         </span>
                       ))}

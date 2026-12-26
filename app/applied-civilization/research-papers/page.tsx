@@ -153,7 +153,7 @@ function PaperCard({ paper, color }: { paper: typeof RESEARCH_DOMAINS[0]['papers
         </div>
         <div className="flex flex-col items-end gap-2 flex-shrink-0">
           <span
-            className="text-[9px] px-2 py-0.5 rounded-full border uppercase tracking-wide font-bold"
+            className="text-[9px] px-2 py-0.5 rounded-[2px] border uppercase tracking-wide font-bold"
             style={{
               color: paper.status === 'In Development' ? '#8BB89A' : '#AAB0D6',
               borderColor: paper.status === 'In Development' ? '#8BB89A30' : 'rgba(170,176,214,0.2)',
@@ -175,7 +175,7 @@ function PaperCard({ paper, color }: { paper: typeof RESEARCH_DOMAINS[0]['papers
             {paper.themes.map((t) => (
               <span
                 key={t}
-                className="text-[10px] px-2.5 py-1 rounded-full border"
+                className="text-[10px] px-2.5 py-1 rounded-[2px] border"
                 style={{ color: `${color}CC`, borderColor: `${color}20`, backgroundColor: `${color}08` }}
               >
                 {t}
@@ -246,7 +246,7 @@ export default function ResearchPapersPage() {
 
         {/* Hero */}
         <div className="mb-14">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#C8A75E]/20 bg-[#C8A75E]/[0.06] mb-6">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/20 bg-[#C8A75E]/[0.06] mb-6">
             <Compass className="h-3.5 w-3.5 text-[#C8A75E]" />
             <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">Applied Civilization</span>
           </div>

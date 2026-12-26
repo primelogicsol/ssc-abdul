@@ -177,7 +177,7 @@ export default async function ContributePage() {
           <Card className="glass-panel border-[#C8A75E]/40 bg-[#C8A75E]/5">
             <CardHeader>
               <div className="flex items-center justify-between mb-4">
-                <div className="bg-[#C8A75E] text-[#0B0F2A] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
+                <div className="bg-[#C8A75E] text-[#0B0F2A] px-4 py-1.5 rounded-[2px] text-xs font-bold uppercase tracking-wider">
                   Featured Event
                 </div>
                 <div className="text-[#C8A75E] text-sm font-mono">{conference.startDate ? new Date(conference.startDate).getFullYear() : '2026'}</div>
@@ -231,7 +231,7 @@ export default async function ContributePage() {
         <div className="max-w-5xl mx-auto">
           <Card className="glass-panel border-white/10 bg-white/5">
             <CardHeader className="text-center py-8">
-              <div className="bg-[#C8A75E]/20 text-[#C8A75E] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider inline-block mx-auto mb-4">
+              <div className="bg-[#C8A75E]/20 text-[#C8A75E] px-4 py-1.5 rounded-[2px] text-xs font-bold uppercase tracking-wider inline-block mx-auto mb-4">
                 Upcoming Event
               </div>
               <CardTitle className="text-3xl text-[#F5F3EE] mb-3">

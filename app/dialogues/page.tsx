@@ -50,8 +50,14 @@ export default function DialoguesPage() {
           </p>
         </div>
       </div> */}
-      <ObservatoryHero subtitle='Sufi Science Center' title='Dialogues' description='Curated conversations exploring consciousness, transformation, and the integration
-            of wisdom traditions with contemporary understanding. Four formats. One inquiry.' />
+      <ObservatoryHero
+        subtitle='Sufi Science Center'
+        title='Dialogues'
+        description='Curated conversations exploring consciousness, transformation, and the integration
+            of wisdom traditions with contemporary understanding. Four formats. One inquiry.'
+        backgroundImage='/images/hero/ssc-dialogues-hero.jpg'
+        overlayOpacity={0.7}
+      />
 
       <section className="py-20 px-4">
         <div className="max-w-5xl mx-auto">

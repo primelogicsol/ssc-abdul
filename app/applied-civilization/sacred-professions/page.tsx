@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useMemo, useRef, useCallback } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import {
   ChevronRight, ArrowRight, Scale, Briefcase, BookOpen,
@@ -189,7 +190,7 @@ function MatrixRow({ group, allSelected, onSelect }: {
               </p>
               <div className="flex items-center justify-between gap-2">
                 <span
-                  className="text-[8px] px-1.5 py-0.5 rounded-md border uppercase tracking-wide font-bold"
+                  className="text-[8px] px-1.5 py-0.5 rounded-[2px] border uppercase tracking-wide font-bold"
                   style={{ color: POWER_TYPE_COLORS[p.powerType], borderColor: `${POWER_TYPE_COLORS[p.powerType]}25`, backgroundColor: `${POWER_TYPE_COLORS[p.powerType]}08` }}
                 >
                   {p.powerType}
@@ -291,24 +292,24 @@ export default function SacredProfessionsPage() {
   return (
     <div className="min-h-screen bg-[#0B0F2A]">
 
-      {/* Sticky Nav Bar */}
-      <div className="sticky top-0 z-30 border-b  border-white/8 bg-[#0B0F2A]/95 backdrop-blur-md">
-        <div className="max-w-7xl mx-auto px-4 my-4 sm:px-6 lg:px-8 h-12 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-2 text-xs text-[#AAB0D6]/40 flex-shrink-0">
-            <Link href="/applied-civilization" className="hover:text-[#AAB0D6] transition-colors">Applied Civilization</Link>
-            <ChevronRight className="h-3 w-3" />
-            <span className="text-[#AAB0D6]/70">Sacred Professions</span>
-          </div>
-
-          
+      {/* Hero */}
+      <section className="relative w-full min-h-[600px] overflow-hidden flex items-center py-20">
+        <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+          <Image
+            src="/images/hero/ssc-sacred-professions-hero.jpg"
+            alt=""
+            fill
+            priority
+            unoptimized
+            sizes="100vw"
+            className="object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-[#0B0F2A]/80 lg:bg-transparent lg:bg-[linear-gradient(90deg,rgba(11,15,42,0.84)_0%,rgba(11,15,42,0.75)_52%,rgba(11,15,42,0.62)_100%)]" />
+          <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-b from-transparent to-[#0B0F2A]" />
         </div>
-      </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-        {/* Hero */}
-        <section className="pt-14 my-32 pb-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md border border-[#C8A75E]/20 bg-[#C8A75E]/[0.06] mb-6">
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/20 bg-[#C8A75E]/[0.06] mb-6">
             <Compass className="h-3.5 w-3.5 text-[#C8A75E]" />
             <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">Applied Civilization</span>
           </div>
@@ -326,7 +327,7 @@ export default function SacredProfessionsPage() {
             </div>
 
             {/* Animated Stats */}
-            <div className="grid grid-cols-4 gap-6 flex-shrink-0 border border-white/6 rounded-2xl px-6 py-4 bg-white/[0.01]">
+            <div className="grid grid-cols-4 gap-6 flex-shrink-0 border border-white/6 rounded-2xl px-6 py-4 bg-[#0B0F2A]/45 backdrop-blur-sm">
               <AnimatedStat target={totalProfessions} label="Sacred Roles" />
               <AnimatedStat target={PROFESSION_GROUPS.length} label="Domains" />
               <AnimatedStat target={5} label="Layers" />
@@ -343,13 +344,21 @@ export default function SacredProfessionsPage() {
               { label: 'Operational Framework', color: '#8BB89A' },
               { label: 'Accountability Boundaries', color: '#9B8DC4' },
             ].map(tag => (
-              <span key={tag.label} className="px-3 py-1 rounded-md text-[9px] font-bold border uppercase tracking-wider"
+              <span key={tag.label} className="px-3 py-1 rounded-[2px] text-[9px] font-bold border uppercase tracking-wider"
                 style={{ color: tag.color, borderColor: `${tag.color}25`, backgroundColor: `${tag.color}06` }}>
                 {tag.label}
               </span>
             ))}
           </div>
-        </section>
+        </div>
+      </section>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+        <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+          <Link href="/applied-civilization" className="hover:text-[#AAB0D6] transition-colors">Applied Civilization</Link>
+          <ChevronRight className="h-3 w-3" />
+          <span className="text-[#AAB0D6]/80">Sacred Professions</span>
+        </div>
          <div className="flex items-center bg-transparent border border-white/8 rounded-xl my-6 p-2 max-w-max gap-0.5 sm:gap-1">
             {VIEW_MODES.map(vm => {
               const Icon = vm.icon;
@@ -654,7 +663,7 @@ function FilterRow<T extends string>({
             <button
               key={opt}
               onClick={() => onToggle(opt)}
-              className="px-2.5 py-1 rounded-full text-[10px] font-medium border transition-colors"
+              className="px-2.5 py-1 rounded-[2px] text-[10px] font-medium border transition-colors"
               style={{
                 borderColor: active ? `${color}40` : 'rgba(255,255,255,0.08)',
                 color: active ? color : 'rgba(170,176,214,0.5)',

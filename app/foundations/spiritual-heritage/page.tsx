@@ -56,7 +56,7 @@ function EntryCard({ entry }: { entry: SpiritualEntry }) {
           </div>
           <div className="flex flex-wrap items-center gap-3 mb-2">
             <span
-              className="inline-block px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-widest"
+              className="inline-block px-2 py-0.5 rounded-[2px] text-[10px] font-bold uppercase tracking-widest"
               style={{ color: orderColor, backgroundColor: `${orderColor}15`, border: `1px solid ${orderColor}25` }}
             >
               {entry.order}
@@ -64,7 +64,7 @@ function EntryCard({ entry }: { entry: SpiritualEntry }) {
             {entry.roles.map((role) => (
               <span
                 key={role}
-                className="inline-block px-2 py-0.5 rounded-full text-[10px] text-[#AAB0D6]/60 bg-[#AAB0D6]/8 border border-[#AAB0D6]/12"
+                className="inline-block px-2 py-0.5 rounded-[2px] text-[10px] text-[#AAB0D6]/60 bg-[#AAB0D6]/8 border border-[#AAB0D6]/12"
               >
                 {ROLE_LABELS[role]}
               </span>
@@ -202,14 +202,6 @@ export default function SpiritualHeritagePage() {
 
   return (
     <div className="min-h-screen bg-[#0B0F2A]">
-<div className="flex items-center gap-2 max-w-6xl px-6 sm:px-8 lg:px-12 mx-auto mt-6 text-xs text-[#AAB0D6]/50">
-          <Link href="/foundations" className="hover:text-[#AAB0D6] transition-colors">
-            Foundational Studies
-          </Link>
-          <ChevronRight className="h-3 w-3" />
-          <span className="text-[#AAB0D6]/80">Spiritual Heritage</span>
-        </div>
-
       <ObservatoryHero
       subtitle='Archive  Documented Figures'
       title='Spiritual Heritage'
@@ -218,15 +210,24 @@ export default function SpiritualHeritagePage() {
             This archive documents its principal transmitters — the shuyukh, scholars, poets, and reformers
             who shaped the methodological, doctrinal, and institutional forms of this discipline across fourteen centuries.
             Entries are organized chronologically with filters for order, region, and role.'
+      backgroundImage='/images/hero/ssc-spiritual-heritage-hero.jpg'
+      overlayOpacity={0.7}
       />
       <div className="max-w-6xl mx-auto px-6 py-16 sm:px-8 lg:px-12">
 
         {/* Breadcrumb */}
+        <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+          <Link href="/foundations" className="hover:text-[#AAB0D6] transition-colors">
+            Foundational Studies
+          </Link>
+          <ChevronRight className="h-3 w-3" />
+          <span className="text-[#AAB0D6]/80">Spiritual Heritage</span>
+        </div>
         
 
         {/* Hero */}
         {/* <div className="mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-6">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-6">
             <GitBranch className="h-3 w-3 text-[#C8A75E]" />
             <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">
               Archive — {totalEntries} Documented Figures
@@ -294,7 +295,7 @@ export default function SpiritualHeritagePage() {
                       <button
                         key={o}
                         onClick={() => setOrderFilter(orderFilter === o ? null : o)}
-                        className={`px-2.5 py-1 rounded-full text-xs border transition-colors ${
+                        className={`px-2.5 py-1 rounded-[2px] text-xs border transition-colors ${
                           orderFilter === o
                             ? ''
                             : 'border-white/10 text-[#AAB0D6]/60 hover:border-white/20 hover:text-[#AAB0D6]'
@@ -316,7 +317,7 @@ export default function SpiritualHeritagePage() {
                     <button
                       key={r}
                       onClick={() => setRegionFilter(regionFilter === r ? null : r)}
-                      className={`px-2.5 py-1 rounded-full text-xs border transition-colors ${
+                      className={`px-2.5 py-1 rounded-[2px] text-xs border transition-colors ${
                         regionFilter === r
                           ? 'bg-[#C8A75E]/15 border-[#C8A75E]/40 text-[#C8A75E]'
                           : 'border-white/10 text-[#AAB0D6]/60 hover:border-white/20 hover:text-[#AAB0D6]'
@@ -336,7 +337,7 @@ export default function SpiritualHeritagePage() {
                     <button
                       key={role}
                       onClick={() => setRoleFilter(roleFilter === role ? null : role)}
-                      className={`px-2.5 py-1 rounded-full text-xs border transition-colors ${
+                      className={`px-2.5 py-1 rounded-[2px] text-xs border transition-colors ${
                         roleFilter === role
                           ? 'bg-[#C8A75E]/15 border-[#C8A75E]/40 text-[#C8A75E]'
                           : 'border-white/10 text-[#AAB0D6]/60 hover:border-white/20 hover:text-[#AAB0D6]'

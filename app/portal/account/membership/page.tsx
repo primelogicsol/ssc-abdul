@@ -121,7 +121,7 @@ export default function MembershipPage() {
               </div>
               <p className="text-xs text-[#AAB0D6]/50 mt-1.5">Member since {joinDate}</p>
             </div>
-            <span className="text-[10px] px-2.5 py-1 rounded-full border font-medium uppercase tracking-wider"
+            <span className="text-[10px] px-2.5 py-1 rounded-[2px] border font-medium uppercase tracking-wider"
               style={{ color: accent, borderColor: `${accent}40`, background: `${accent}15` }}>
               {membership ? 'Active' : 'Default'}
             </span>

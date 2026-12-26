@@ -444,7 +444,7 @@ export default function DonatePage() {
                                   border: '1px solid rgba(200,167,94,0.3)',
                                   color: '#C8A75E',
                                   padding: '2px 7px',
-                                  borderRadius: '20px',
+                                  borderRadius: '2px',
                                   fontWeight: 700,
                                 }}
                               >

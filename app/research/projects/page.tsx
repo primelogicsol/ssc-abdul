@@ -160,7 +160,7 @@ export default function ResearchProjectsPage() {
                       </h3>
                     </div>
                     <span
-                      className={`flex items-center gap-1.5 text-[10px] px-2.5 py-1 rounded-full border font-medium uppercase tracking-wider flex-shrink-0 ${cfg.color}`}
+                      className={`flex items-center gap-1.5 text-[10px] px-2.5 py-1 rounded-[2px] border font-medium uppercase tracking-wider flex-shrink-0 ${cfg.color}`}
                     >
                       <Icon className="w-3 h-3" />
                       {project.status}

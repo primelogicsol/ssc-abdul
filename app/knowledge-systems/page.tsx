@@ -10,6 +10,8 @@ export default function KnowledgeSystemsPage() {
         subtitle="Intellectual Backbone"
         title="Knowledge Systems"
         description="Structured framework for understanding how knowledge is defined, transmitted, absorbed, and implemented within contemplative traditions and consciousness research."
+        backgroundImage="/images/hero/ssc-knowledge-systems-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-24 px-4">

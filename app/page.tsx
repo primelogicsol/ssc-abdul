@@ -24,6 +24,8 @@ export default function Home() {
         subtitle="Consciousness Research Institute"
         title="Sufi Science Center"
         description="A harmony of advanced scientific knowledge and Sufi inner peace. Explore the intersection of consciousness research, knowledge systems, and transformative inner development."
+        backgroundImage="/images/hero/ssc-homepage-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-24 px-4">

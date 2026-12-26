@@ -95,6 +95,8 @@ export default function FoundationsOverviewPage() {
         subtitle="Foundational Studies"
         title="Civilizational Archive"
         description="A structured digital archive of Sufi intellectual history — organized by master, lineage, region, era, and theme. Five entry points, one unified archive engine."
+        backgroundImage="/images/hero/ssc-foundations-hero.jpg"
+        overlayOpacity={0.72}
       />
 
       <section className="py-20 px-4 observatory-gradient">
@@ -191,7 +193,7 @@ export default function FoundationsOverviewPage() {
                     {['Mathematics', 'Medicine', 'Astronomy', 'Philosophy', 'Sociology'].map((f) => (
                       <span
                         key={f}
-                        className="px-2 py-0.5 rounded-full text-[10px] text-[#AAB0D6]/50 border border-white/8 bg-white/3"
+                        className="px-2 py-0.5 rounded-[2px] text-[10px] text-[#AAB0D6]/50 border border-white/8 bg-white/3"
                       >
                         {f}
                       </span>
@@ -221,7 +223,7 @@ export default function FoundationsOverviewPage() {
                     {['Qadiriyya', 'Naqshbandiyya', 'Chishtiyya', 'Mevleviyya', 'Shadhiliyya'].map((o) => (
                       <span
                         key={o}
-                        className="px-2 py-0.5 rounded-full text-[10px] text-[#AAB0D6]/50 border border-white/8 bg-white/3"
+                        className="px-2 py-0.5 rounded-[2px] text-[10px] text-[#AAB0D6]/50 border border-white/8 bg-white/3"
                       >
                         {o}
                       </span>

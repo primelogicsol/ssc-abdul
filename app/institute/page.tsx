@@ -20,6 +20,8 @@ export default function InstitutePage() {
         subtitle="Research Civilization Node"
         title="About the Institute"
         description="A bridge between scientific inquiry and Sufi inner transformation, positioning consciousness research within its civilizational context."
+        backgroundImage="/images/hero/ssc-institute-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-24 px-4 observatory-gradient">

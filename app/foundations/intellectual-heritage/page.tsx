@@ -41,7 +41,7 @@ function EntryCard({ entry }: { entry: IntellectualEntry }) {
               <span className="text-[11px] text-[#AAB0D6]/50 italic">({entry.knownAs})</span>
             )}
             <span
-              className="inline-block px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-widest"
+              className="inline-block px-2 py-0.5 rounded-[2px] text-[10px] font-bold uppercase tracking-widest"
               style={{ color: impactColor, backgroundColor: `${impactColor}15`, border: `1px solid ${impactColor}25` }}
             >
               {entry.impactLevel}
@@ -94,7 +94,7 @@ function EntryCard({ entry }: { entry: IntellectualEntry }) {
             {entry.field.map((f) => (
               <span
                 key={f}
-                className="px-2.5 py-1 rounded-full border border-[#AAB0D6]/15 bg-[#AAB0D6]/5 text-[11px] text-[#AAB0D6]/70"
+                className="px-2.5 py-1 rounded-[2px] border border-[#AAB0D6]/15 bg-[#AAB0D6]/5 text-[11px] text-[#AAB0D6]/70"
               >
                 {f}
               </span>
@@ -183,17 +183,6 @@ export default function IntellectualHeritagePage() {
 
   return (
     <div className="min-h-screen bg-[#0B0F2A]">
-      
-
-        {/* Breadcrumb */}
-        <div className="flex items-center gap-2 max-w-6xl px-6 sm:px-8 lg:px-12 mx-auto mt-6  text-xs text-[#AAB0D6]/50">
-          <Link href="/foundations" className="hover:text-[#AAB0D6] transition-colors">
-            Foundational Studies
-          </Link>
-          <ChevronRight className="h-3 w-3" />
-          <span className="text-[#AAB0D6]/80">Intellectual Heritage</span>
-        </div>
-
         {/* Hero */}
 
         <ObservatoryHero
@@ -203,11 +192,22 @@ export default function IntellectualHeritagePage() {
         description='A structured archive of thinkers, scientists, and scholars whose work shaped the intellectual
             foundations of Islamic civilization and contributed to global knowledge systems. Organized
             chronologically with cross-referential filters for region, field, and impact level.'
+        backgroundImage='/images/hero/ssc-intellectual-heritage-hero.jpg'
+        overlayOpacity={0.7}
         />
         <div className="max-w-6xl mx-auto px-6 py-16 sm:px-8 lg:px-12">
 
+        {/* Breadcrumb */}
+        <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+          <Link href="/foundations" className="hover:text-[#AAB0D6] transition-colors">
+            Foundational Studies
+          </Link>
+          <ChevronRight className="h-3 w-3" />
+          <span className="text-[#AAB0D6]/80">Intellectual Heritage</span>
+        </div>
+
         {/* <div className="mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-6">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-6">
             <BookOpen className="h-3 w-3 text-[#C8A75E]" />
             <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">
               Archive — {totalEntries} Documented Figures
@@ -272,7 +272,7 @@ export default function IntellectualHeritagePage() {
                     <button
                       key={r}
                       onClick={() => setRegionFilter(regionFilter === r ? null : r)}
-                      className={`px-2.5 py-1 rounded-full text-xs border transition-colors ${
+                      className={`px-2.5 py-1 rounded-[2px] text-xs border transition-colors ${
                         regionFilter === r
                           ? 'bg-[#C8A75E]/15 border-[#C8A75E]/40 text-[#C8A75E]'
                           : 'border-white/10 text-[#AAB0D6]/60 hover:border-white/20 hover:text-[#AAB0D6]'
@@ -292,7 +292,7 @@ export default function IntellectualHeritagePage() {
                     <button
                       key={f}
                       onClick={() => setFieldFilter(fieldFilter === f ? null : f)}
-                      className={`px-2.5 py-1 rounded-full text-xs border transition-colors ${
+                      className={`px-2.5 py-1 rounded-[2px] text-xs border transition-colors ${
                         fieldFilter === f
                           ? 'bg-[#C8A75E]/15 border-[#C8A75E]/40 text-[#C8A75E]'
                           : 'border-white/10 text-[#AAB0D6]/60 hover:border-white/20 hover:text-[#AAB0D6]'
@@ -312,7 +312,7 @@ export default function IntellectualHeritagePage() {
                     <button
                       key={level}
                       onClick={() => setImpactFilter(impactFilter === level ? null : level)}
-                      className={`px-2.5 py-1 rounded-full text-xs border transition-colors ${
+                      className={`px-2.5 py-1 rounded-[2px] text-xs border transition-colors ${
                         impactFilter === level
                           ? 'bg-[#C8A75E]/15 border-[#C8A75E]/40 text-[#C8A75E]'
                           : 'border-white/10 text-[#AAB0D6]/60 hover:border-white/20 hover:text-[#AAB0D6]'

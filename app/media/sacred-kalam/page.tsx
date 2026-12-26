@@ -174,7 +174,7 @@ export default function SacredKalamPage() {
             <div className="relative w-full my-14 max-w-4xl">
               <div className="absolute -inset-px rounded-2xl bg-gradient-to-br from-[#C8A75E]/10 via-transparent to-[#C8A75E]/5 pointer-events-none" />
               <div className="relative rounded-2xl overflow-hidden border border-[#C8A75E]/20 shadow-[0_0_40px_0_rgba(200,167,94,0.06)]">
-                <div className="absolute top-3 left-3 z-10 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#C8A75E]/15 border border-[#C8A75E]/25 backdrop-blur-sm">
+                <div className="absolute top-3 left-3 z-10 flex items-center gap-1.5 px-3 py-1.5 rounded-[2px] bg-[#C8A75E]/15 border border-[#C8A75E]/25 backdrop-blur-sm">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#C8A75E] inline-block" />
                   <span className="text-[10px] uppercase tracking-widest text-[#C8A75E] font-semibold leading-none">Premiere</span>
                   <span className="text-[10px] text-[#C8A75E]/60 leading-none ml-0.5">Launch Release</span>

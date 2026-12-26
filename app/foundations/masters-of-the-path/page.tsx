@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useMemo } from 'react';
+import Link from 'next/link';
 import { ObservatoryHero } from '@/components/observatory-hero';
 import { SaintCard } from '@/components/saint-card';
 import { SaintDetailDrawer } from '@/components/saint-detail-drawer';
@@ -9,7 +10,7 @@ import { SaintsTimeline } from '@/components/saints-timeline';
 import { SaintsAtlas } from '@/components/saints-atlas';
 import { ViewSwitcher } from '@/components/view-switcher';
 import { SaintWithRelations, Lineage, Saint } from '@/lib/database.types';
-import { Loader as Loader2, Users, Globe, Sparkles, Clock, Lightbulb } from 'lucide-react';
+import { Loader as Loader2, Users, Globe, Sparkles, Clock, Lightbulb, ChevronRight } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 
 interface Theme {
@@ -265,10 +266,19 @@ export default function MastersOfThePathPage({
         subtitle="Foundational Studies"
         title="Masters of the Path"
         description="The primary archive of Sufi masters — organized by lineage, region, era, and theme. Apply any filter combination to navigate the full civilizational record."
+        backgroundImage="/images/hero/ssc-masters-of-the-path-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-12 px-4 observatory-gradient">
         <div className="max-w-7xl mx-auto">
+          <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+            <Link href="/foundations" className="hover:text-[#AAB0D6] transition-colors">
+              Foundational Studies
+            </Link>
+            <ChevronRight className="h-3 w-3" />
+            <span className="text-[#AAB0D6]/80">Masters of the Path</span>
+          </div>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 mb-12">
             <Card className="p-5 glass-panel border-[rgba(255,255,255,0.08)]">
               <div className="flex items-center justify-between mb-2">

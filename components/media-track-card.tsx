@@ -60,12 +60,12 @@ export function MediaTrackCard({
           </div>
 
           <div className="absolute top-3 left-3">
-            <div className="bg-[#16a085] text-white px-3 py-1 rounded-lg text-sm font-medium">
+            <div className="bg-[#16a085] text-white px-3 py-1 rounded-[2px] text-sm font-medium">
               Play Now
             </div>
           </div>
 
-          <div className="absolute top-3 right-3 bg-black/70 text-white px-2 py-1 rounded text-sm flex items-center gap-1">
+          <div className="absolute top-3 right-3 bg-black/70 text-white px-2 py-1 rounded-[2px] text-sm flex items-center gap-1">
             <Clock className="w-3 h-3" />
             {duration}
           </div>

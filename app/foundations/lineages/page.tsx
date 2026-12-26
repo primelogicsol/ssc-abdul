@@ -71,10 +71,19 @@ export default function LineagesPage() {
         subtitle="Foundational Studies"
         title="Lineages & Orders"
         description="The formal transmission chains of Sufi civilization — from the earliest pre-institutional masters through the major classical orders and their regional sub-branches."
+        backgroundImage="/images/hero/ssc-lineages-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-16 px-4 observatory-gradient">
         <div className="max-w-5xl mx-auto">
+          <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+            <Link href="/foundations" className="hover:text-[#AAB0D6] transition-colors">
+              Foundational Studies
+            </Link>
+            <ChevronRight className="h-3 w-3" />
+            <span className="text-[#AAB0D6]/80">Lineages &amp; Orders</span>
+          </div>
 
           <ScrollReveal>
             <div className="mb-4 pb-4 border-b border-white/5">
@@ -122,7 +131,7 @@ export default function LineagesPage() {
                           <Link
                             key={branch.id}
                             href={`/foundations/masters-of-the-path?lineage=${branch.slug}`}
-                            className="inline-flex items-center gap-1.5 text-xs text-[#AAB0D6]/70 hover:text-[#C8A75E] transition-colors border border-white/10 hover:border-[#C8A75E]/30 rounded-full px-3 py-1"
+                            className="inline-flex items-center gap-1.5 text-xs text-[#AAB0D6]/70 hover:text-[#C8A75E] transition-colors border border-white/10 hover:border-[#C8A75E]/30 rounded-[2px] px-3 py-1"
                           >
                             <ChevronRight className="h-3 w-3 opacity-60" />
                             {branch.name}

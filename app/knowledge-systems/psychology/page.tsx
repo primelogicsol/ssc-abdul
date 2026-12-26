@@ -1,8 +1,9 @@
+import Link from 'next/link';
 import { ObservatoryHero } from '@/components/observatory-hero';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Badge } from '@/components/ui/badge';
-import { Brain, Heart, Sparkles, Eye, Layers, AlertCircle } from 'lucide-react';
+import { Brain, Heart, Sparkles, Eye, Layers, AlertCircle, ChevronRight } from 'lucide-react';
 
 export default function SufiPsychologyPage() {
   return (
@@ -11,10 +12,19 @@ export default function SufiPsychologyPage() {
         subtitle="Consciousness Research"
         title="Sufi Psychology"
         description="Structured models of consciousness, perception, and human development rooted in contemplative traditions and framed in comparative psychological language."
+        backgroundImage="/images/hero/ssc-psychology-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-24 px-4 bg-gradient-to-b from-transparent to-[#1C1F4A]/30">
         <div className="max-w-6xl mx-auto">
+          <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+            <Link href="/knowledge-systems" className="hover:text-[#AAB0D6] transition-colors">
+              Knowledge Systems
+            </Link>
+            <ChevronRight className="h-3 w-3" />
+            <span className="text-[#AAB0D6]/80">Sufi Psychology</span>
+          </div>
           <div className="mb-12">
             <p className="text-lg text-[#AAB0D6] leading-relaxed max-w-3xl mx-auto xl:text-center lg:text-center md:text-center sm:text-center">
               Sufi psychology offers a multi-layered model of human consciousness, integrating cognitive,

@@ -208,7 +208,7 @@ export default function SecurityPage() {
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-2">
                   <p className="text-xs font-semibold text-[#F5F3EE]">Current Browser Session</p>
-                  <span className="text-[9px] px-1.5 py-0.5 rounded-full bg-[#27AE60]/12 border border-[#27AE60]/20 text-[#27AE60] font-medium">Current</span>
+                  <span className="text-[9px] px-1.5 py-0.5 rounded-[2px] bg-[#27AE60]/12 border border-[#27AE60]/20 text-[#27AE60] font-medium">Current</span>
                 </div>
                 <p className="text-[10px] text-[#AAB0D6]/40 mt-0.5">
                   Session ID: <span className="font-mono">{session?.sessionToken?.slice(0, 12) || '—'}</span>

@@ -1,11 +1,13 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Image from 'next/image';
+import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { MapPin, Brain, Eye, CircleAlert as AlertCircle, CircleCheck as CheckCircle2, Compass } from 'lucide-react';
+import { MapPin, Brain, Eye, CircleAlert as AlertCircle, CircleCheck as CheckCircle2, Compass, ChevronRight } from 'lucide-react';
 
 interface StationPhase {
   id: string;
@@ -46,9 +48,23 @@ export default function StationsOfThePathPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-[#0B0F2A] via-[#1a1f3a] to-[#0B0F2A]">
-      <div className="max-w-6xl mx-auto my-28 px-6 py-20">
-        {/* Hero Section */}
-        <div className="xl:text-center  lg:text-center md:text-center sm:text-center mb-36">
+      {/* Hero Section */}
+      <section className="relative w-full h-[600px] overflow-hidden flex items-center justify-center px-6">
+        <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+          <Image
+            src="/images/hero/ssc-stations-hero.jpg"
+            alt=""
+            fill
+            priority
+            unoptimized
+            sizes="100vw"
+            className="object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-[#0B0F2A]" style={{ opacity: 0.7 }} />
+          <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-b from-transparent to-[#0B0F2A]" />
+        </div>
+
+        <div className="relative z-10 max-w-6xl mx-auto xl:text-center lg:text-center md:text-center sm:text-center">
           <div className="inline-flex items-center mb-6 space-x-2 ">
             <Compass className="w-8 h-8 text-[#C8A75E]" />
             <Badge variant="outline" className="text-[#C8A75E] border-[#C8A75E]/30">
@@ -64,6 +80,16 @@ export default function StationsOfThePathPage() {
           <p className="text-base text-[#AAB0D6]/80 max-w-2xl mx-auto mt-4">
             We do not teach mysticism. We map transformation.
           </p>
+        </div>
+      </section>
+
+      <div className="max-w-6xl mx-auto px-6 py-20">
+        <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+          <Link href="/knowledge-systems" className="hover:text-[#AAB0D6] transition-colors">
+            Knowledge Systems
+          </Link>
+          <ChevronRight className="h-3 w-3" />
+          <span className="text-[#AAB0D6]/80">Stations of the Path</span>
         </div>
 
         {/* Layer 1: Foundational Clarification */}

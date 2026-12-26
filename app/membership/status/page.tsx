@@ -139,7 +139,7 @@ function MembershipStatusForm() {
                         <p className="text-[10px] text-[#AAB0D6]/40 mt-0.5">{app.affiliation}</p>
                       </div>
                     </div>
-                    <span className={`flex items-center gap-1.5 text-[11px] px-2.5 py-1 rounded-full border font-medium ${meta.bg} ${meta.color}`}>
+                    <span className={`flex items-center gap-1.5 text-[11px] px-2.5 py-1 rounded-[2px] border font-medium ${meta.bg} ${meta.color}`}>
                       <StatusIcon className="w-3 h-3" />
                       {meta.label}
                     </span>
@@ -159,10 +159,10 @@ function MembershipStatusForm() {
                   {app.areas_of_study?.length > 0 && (
                     <div className="flex flex-wrap gap-1.5 mb-4">
                       {(app.areas_of_study as string[]).slice(0, 4).map((a) => (
-                        <span key={a} className="text-[10px] px-2 py-0.5 rounded-full bg-white/4 border border-white/8 text-[#AAB0D6]/50">{a}</span>
+                        <span key={a} className="text-[10px] px-2 py-0.5 rounded-[2px] bg-white/4 border border-white/8 text-[#AAB0D6]/50">{a}</span>
                       ))}
                       {app.areas_of_study.length > 4 && (
-                        <span className="text-[10px] px-2 py-0.5 rounded-full bg-white/4 border border-white/8 text-[#AAB0D6]/40">+{app.areas_of_study.length - 4} more</span>
+                        <span className="text-[10px] px-2 py-0.5 rounded-[2px] bg-white/4 border border-white/8 text-[#AAB0D6]/40">+{app.areas_of_study.length - 4} more</span>
                       )}
                     </div>
                   )}

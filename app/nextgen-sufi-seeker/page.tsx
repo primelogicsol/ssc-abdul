@@ -2,6 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { DISCIPLINE_CATEGORIES, getAllDisciplines } from '@/lib/nextgen-disciplines';
 import {
   ArrowRight, Search, ChevronRight, BookOpen, Users, Layers,
@@ -71,15 +72,23 @@ export default function NextGenSufiSeekerPage() {
     <div className="min-h-screen bg-[#0B0F2A]">
 
       <section className="relative pt-24 pb-20 px-4 overflow-hidden">
-        <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-0 left-1/4 w-[600px] h-[600px] rounded-full bg-[#C8A75E]/3 blur-3xl" />
-          <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] rounded-full bg-[#6B9BD1]/3 blur-3xl" />
-          <div className="absolute inset-0 bg-[repeating-linear-gradient(0deg,transparent,transparent_79px,rgba(255,255,255,0.015)_79px,rgba(255,255,255,0.015)_80px),repeating-linear-gradient(90deg,transparent,transparent_79px,rgba(255,255,255,0.015)_79px,rgba(255,255,255,0.015)_80px)]" />
+        <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <Image
+            src="/images/hero/ssc-nextgen-hero.jpg"
+            alt=""
+            fill
+            priority
+            unoptimized
+            sizes="100vw"
+            className="object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-[#0B0F2A]/75 lg:bg-transparent lg:bg-[linear-gradient(90deg,rgba(11,15,42,0.82)_0%,rgba(11,15,42,0.76)_46%,rgba(11,15,42,0.56)_100%)]" />
+          <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-b from-transparent to-[#0B0F2A]" />
         </div>
 
-        <div className="max-w-7xl mx-auto relative">
+        <div className="max-w-7xl mx-auto relative z-10">
           
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md border border-[#C8A75E]/20 bg-[#C8A75E]/[0.06] mb-6">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/20 bg-[#C8A75E]/[0.06] mb-6">
                       <Compass className="h-3.5 w-3.5 text-[#C8A75E]" />
                       <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">Sufi Science Center</span>
                     </div>
@@ -177,7 +186,7 @@ export default function NextGenSufiSeekerPage() {
               >
                 <div className="flex items-center gap-2 mb-2">
                   <span
-                    className="text-[10px] px-2.5 py-0.5 rounded-full font-semibold tracking-wider uppercase border"
+                    className="text-[10px] px-2.5 py-0.5 rounded-[2px] font-semibold tracking-wider uppercase border"
                     style={{ color: tier.accent, borderColor: `${tier.accent}40`, background: `${tier.accent}10` }}
                   >
                     {tier.role}

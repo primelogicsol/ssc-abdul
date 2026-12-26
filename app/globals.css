@@ -64,6 +64,12 @@
   }
 }
 
+@layer components {
+  .institutional-badge {
+    border-radius: 2px;
+  }
+}
+
 @layer utilities {
   .glass-panel {
     background: rgba(28, 31, 74, 0.4);

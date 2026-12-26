@@ -287,7 +287,7 @@ export default function WriteWazifaPage() {
                         </div>
                       </div>
                       <div className="flex items-center gap-2">
-                        <span className={`text-[10px] px-2 py-0.5 rounded-full border ${STATUS_COLORS[sub.status] || STATUS_COLORS.draft}`}>
+                        <span className={`text-[10px] px-2 py-0.5 rounded-[2px] border ${STATUS_COLORS[sub.status] || STATUS_COLORS.draft}`}>
                           {sub.status.replace('_', ' ')}
                         </span>
                         {isExpanded ? <ChevronUp className="w-4 h-4 text-[#AAB0D6]/30" /> : <ChevronDown className="w-4 h-4 text-[#AAB0D6]/30" />}
@@ -301,7 +301,7 @@ export default function WriteWazifaPage() {
                             <p className="text-[10px] text-[#AAB0D6]/30 uppercase mb-1">Components</p>
                             <div className="flex flex-wrap gap-1.5">
                               {sub.components.map((c: string, i: number) => (
-                                <span key={i} className="text-[10px] px-2 py-0.5 rounded-full bg-white/5 text-[#AAB0D6]/70">{c}</span>
+                                <span key={i} className="text-[10px] px-2 py-0.5 rounded-[2px] bg-white/5 text-[#AAB0D6]/70">{c}</span>
                               ))}
                             </div>
                           </div>
@@ -311,7 +311,7 @@ export default function WriteWazifaPage() {
                             <p className="text-[10px] text-[#AAB0D6]/30 uppercase mb-1">Ethical Foundations</p>
                             <div className="flex flex-wrap gap-1.5">
                               {sub.ethicalFoundations.map((e: string, i: number) => (
-                                <span key={i} className="text-[10px] px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-400/80">{e}</span>
+                                <span key={i} className="text-[10px] px-2 py-0.5 rounded-[2px] bg-amber-500/10 text-amber-400/80">{e}</span>
                               ))}
                             </div>
                           </div>
@@ -321,7 +321,7 @@ export default function WriteWazifaPage() {
                             <p className="text-[10px] text-[#AAB0D6]/30 uppercase mb-1">Outcomes</p>
                             <div className="flex flex-wrap gap-1.5">
                               {sub.outcomes.map((o: string, i: number) => (
-                                <span key={i} className="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400/80">{o}</span>
+                                <span key={i} className="text-[10px] px-2 py-0.5 rounded-[2px] bg-emerald-500/10 text-emerald-400/80">{o}</span>
                               ))}
                             </div>
                           </div>

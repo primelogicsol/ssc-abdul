@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { PROFESSION_CATEGORIES, getAllProfessions, ProfessionCard, ProfessionCategory } from '@/lib/professional-ethics';
 import {
@@ -120,7 +121,7 @@ function ProfessionCardComponent({ profession }: { profession: ProfessionCard })
                   <Link
                     key={domain.slug}
                     href={`/nextgen-sufi-seeker`}
-                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border border-[#C8A75E]/25 bg-[#C8A75E]/8 text-[#C8A75E] text-xs hover:bg-[#C8A75E]/15 hover:border-[#C8A75E]/50 transition-colors"
+                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[2px] border border-[#C8A75E]/25 bg-[#C8A75E]/8 text-[#C8A75E] text-xs hover:bg-[#C8A75E]/15 hover:border-[#C8A75E]/50 transition-colors"
                   >
                     {domain.label}
                     <ChevronRight className="h-3 w-3" />
@@ -182,20 +183,24 @@ export default function AppliedProfessionalEthicsPage() {
 
   return (
     <div className="min-h-screen bg-[#0B0F2A]">
-      <div className="max-w-7xl mx-auto px-6 py-16 sm:px-8 lg:px-12">
-
-        {/* Breadcrumb */}
-        <div className="flex items-center gap-2 mb-10 text-xs text-[#AAB0D6]/50">
-          <Link href="/nextgen-sufi-seeker" className="hover:text-[#AAB0D6] transition-colors">
-            NextGEN Sufi Seeker Platform
-          </Link>
-          <ChevronRight className="h-3 w-3" />
-          <span className="text-[#AAB0D6]/80">Applied Professional Ethics</span>
+      {/* Hero */}
+      <section className="relative w-full h-[600px] overflow-hidden flex items-center">
+        <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+          <Image
+            src="/images/hero/ssc-nextgen-professional-ethics-hero.jpg"
+            alt=""
+            fill
+            priority
+            unoptimized
+            sizes="100vw"
+            className="object-cover object-[22%_center] lg:object-center lg:origin-left lg:scale-[1.06]"
+          />
+          <div className="absolute inset-0 bg-[#0B0F2A]/80 lg:bg-transparent lg:bg-[linear-gradient(90deg,rgba(11,15,42,0.84)_0%,rgba(11,15,42,0.78)_56%,rgba(11,15,42,0.56)_100%)]" />
+          <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-b from-transparent to-[#0B0F2A]" />
         </div>
 
-        {/* Hero */}
-        <div className="my-32">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-6">
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-6 sm:px-8 lg:px-12">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-6">
             <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">
               Structural Framework
             </span>
@@ -212,6 +217,18 @@ export default function AppliedProfessionalEthicsPage() {
             systematic calibration mechanisms: inner-discipline frameworks that stabilise authority, restrain ego inflation,
             and anchor professional conduct in principled intention.
           </p>
+        </div>
+      </section>
+
+      <div className="max-w-7xl mx-auto px-6 py-16 sm:px-8 lg:px-12">
+
+        {/* Breadcrumb */}
+        <div className="flex items-center gap-2 mb-10 text-xs text-[#AAB0D6]/50">
+          <Link href="/nextgen-sufi-seeker" className="hover:text-[#AAB0D6] transition-colors">
+            NextGEN Sufi Seeker Platform
+          </Link>
+          <ChevronRight className="h-3 w-3" />
+          <span className="text-[#AAB0D6]/80">Applied Professional Ethics</span>
         </div>
 
         {/* Conceptual Framework */}

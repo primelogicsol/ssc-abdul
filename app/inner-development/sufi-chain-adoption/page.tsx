@@ -237,7 +237,7 @@ export default function SufiChainAdoptionPage() {
               <button
                 key={cat}
                 onClick={() => setFilter(cat)}
-                className={`px-4 py-2 rounded-full text-sm transition-all border ${
+                className={`px-4 py-2 rounded-[2px] text-sm transition-all border ${
                   filter === cat
                     ? 'bg-[#C8A75E] text-[#0B0F2A] border-[#C8A75E]'
                     : 'border-white/20 text-[#AAB0D6] hover:border-[#C8A75E]/50 hover:text-[#F5F3EE]'

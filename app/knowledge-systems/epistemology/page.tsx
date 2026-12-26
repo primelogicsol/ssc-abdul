@@ -1,7 +1,8 @@
+import Link from 'next/link';
 import { ObservatoryHero } from '@/components/observatory-hero';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Lightbulb, Eye, ShieldCheck, AlertCircle, Users, BookOpen, Target } from 'lucide-react';
+import { Lightbulb, Eye, ShieldCheck, AlertCircle, Users, BookOpen, Target, ChevronRight } from 'lucide-react';
 
 export default function EpistemologyPage() {
   return (
@@ -10,10 +11,19 @@ export default function EpistemologyPage() {
         subtitle="Verification Framework"
         title="Epistemology & Method"
         description="How knowledge is verified, validated, and distinguished from imagination. The institutional framework for evaluating spiritual claims and subjective experience."
+        backgroundImage="/images/hero/ssc-epistemology-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-24 px-4 bg-gradient-to-b from-transparent to-[#1C1F4A]/30">
         <div className="max-w-6xl mx-auto">
+          <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+            <Link href="/knowledge-systems" className="hover:text-[#AAB0D6] transition-colors">
+              Knowledge Systems
+            </Link>
+            <ChevronRight className="h-3 w-3" />
+            <span className="text-[#AAB0D6]/80">Epistemology &amp; Method</span>
+          </div>
           <div className="mb-12">
             <p className="text-lg text-[#AAB0D6] leading-relaxed max-w-3xl mx-auto xl:text-center lg:text-center md:text-center sm:text-center">
               Not all subjective experience constitutes knowledge. Not all inspiration is valid guidance.

@@ -69,7 +69,7 @@ export default function ResearchPapersPage() {
               <h2 className="text-2xl font-serif font-bold text-[#F5F3EE]">All Publications</h2>
               <p className="text-[#AAB0D6]/60 text-sm mt-1">{loading ? 'Loading...' : `${papers.length} papers`}</p>
             </div>
-            <div className="flex items-center gap-2 text-xs text-[#AAB0D6]/40 bg-white/5 px-3 py-1.5 rounded-lg border border-white/8">
+            <div className="flex items-center gap-2 text-xs text-[#AAB0D6]/40 bg-white/5 px-3 py-1.5 rounded-[2px] border border-white/8">
               <BookOpen className="w-3.5 h-3.5" />
               Sorted by recency
             </div>
@@ -99,7 +99,7 @@ export default function ResearchPapersPage() {
                         </h3>
                       </div>
                       <span
-                        className={`text-[10px] px-2.5 py-1 rounded-full border font-medium uppercase tracking-wider flex-shrink-0 ${STATUS_COLORS[paper.status] ?? ''}`}
+                        className={`text-[10px] px-2.5 py-1 rounded-[2px] border font-medium uppercase tracking-wider flex-shrink-0 ${STATUS_COLORS[paper.status] ?? ''}`}
                       >
                         {paper.status}
                       </span>
@@ -126,7 +126,7 @@ export default function ResearchPapersPage() {
                       {paper.themes.map((theme) => (
                         <span
                           key={theme}
-                          className="text-[10px] px-2 py-0.5 rounded-full bg-[#C8A75E]/8 border border-[#C8A75E]/15 text-[#C8A75E]/70"
+                          className="text-[10px] px-2 py-0.5 rounded-[2px] bg-[#C8A75E]/8 border border-[#C8A75E]/15 text-[#C8A75E]/70"
                         >
                           {theme}
                         </span>

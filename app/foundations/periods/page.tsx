@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { ObservatoryHero } from '@/components/observatory-hero';
 import { ScrollReveal } from '@/components/scroll-reveal';
-import { Loader as Loader2, Clock, ArrowRight } from 'lucide-react';
+import { Loader as Loader2, Clock, ArrowRight, ChevronRight } from 'lucide-react';
 
 interface HistoricalPeriod {
   id: string;
@@ -88,10 +88,19 @@ export default function PeriodsPage() {
         subtitle="Foundational Studies"
         title="Historical Periods"
         description="Seven eras spanning fourteen centuries of Sufi intellectual and institutional history — from the Prophetic transmission to the age of reform and modernity."
+        backgroundImage="/images/hero/ssc-historical-periods-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-16 px-4 observatory-gradient">
         <div className="max-w-5xl mx-auto">
+          <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+            <Link href="/foundations" className="hover:text-[#AAB0D6] transition-colors">
+              Foundational Studies
+            </Link>
+            <ChevronRight className="h-3 w-3" />
+            <span className="text-[#AAB0D6]/80">Historical Periods</span>
+          </div>
 
           <ScrollReveal>
             <div className="mb-4 pb-4 border-b border-white/5">
@@ -148,7 +157,7 @@ export default function PeriodsPage() {
                               {era.keywords.map((kw) => (
                                 <span
                                   key={kw}
-                                  className="text-xs text-[#AAB0D6]/60 border border-white/8 rounded-full px-2.5 py-0.5"
+                                  className="text-xs text-[#AAB0D6]/60 border border-white/8 rounded-[2px] px-2.5 py-0.5"
                                 >
                                   {kw}
                                 </span>

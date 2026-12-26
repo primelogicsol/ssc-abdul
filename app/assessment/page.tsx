@@ -15,6 +15,8 @@ export default function AssessmentPage() {
         subtitle="Personal Evaluation"
         title="Assessment"
         description="Calibrated developmental mapping tools integrating contemplative tradition with psychological insight."
+        backgroundImage="/images/hero/ssc-assessment-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-24 px-4">

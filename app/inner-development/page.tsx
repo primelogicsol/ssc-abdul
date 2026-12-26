@@ -113,6 +113,8 @@ export default function InnerDevelopmentPage() {
         subtitle="Transformative Practice"
         title="Inner Development"
         description="Structured pathways for personal transformation — integrating contemplative practice, developmental psychology, and sustained mentorship into a coherent applied framework."
+        backgroundImage="/images/hero/ssc-inner-development-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-20 px-4 observatory-gradient">

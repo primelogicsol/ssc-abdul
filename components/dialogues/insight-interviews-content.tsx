@@ -44,7 +44,7 @@ export default function InsightInterviewsContent() {
                   <div className="flex flex-col lg:flex-row items-start justify-between gap-6">
                     <div className="flex-1">
                       <div className="flex items-center gap-2 mb-3 flex-wrap">
-                        <span className="text-[9px] px-2 py-0.5 rounded-full bg-[#C8A75E]/12 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">Insight Interview</span>
+                        <span className="text-[9px] px-2 py-0.5 rounded-[2px] bg-[#C8A75E]/12 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">Insight Interview</span>
                       </div>
                       <h3 className="text-xl font-serif font-bold text-[#F5F3EE] mb-2 group-hover:text-[#C8A75E] transition-colors">
                         {interview.title}
@@ -69,7 +69,7 @@ export default function InsightInterviewsContent() {
                       {interview.themes && interview.themes.length > 0 && (
                         <div className="flex flex-wrap gap-1.5 mb-4">
                           {interview.themes.map((theme: string, i: number) => (
-                            <span key={i} className="text-[9px] px-2 py-0.5 rounded-full bg-white/3 border border-white/5 text-[#AAB0D6]/35">{theme}</span>
+                            <span key={i} className="text-[9px] px-2 py-0.5 rounded-[2px] bg-white/3 border border-white/5 text-[#AAB0D6]/35">{theme}</span>
                           ))}
                         </div>
                       )}

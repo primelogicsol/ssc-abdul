@@ -131,7 +131,7 @@ export default function PublicationsPage() {
                     </div>
                     <div className="flex-1">
                       <div className="flex items-center gap-2 mb-1">
-                        <span className="text-[10px] px-2 py-0.5 rounded-full bg-[#C8A75E]/8 border border-[#C8A75E]/15 text-[#C8A75E]/70">
+                        <span className="text-[10px] px-2 py-0.5 rounded-[2px] bg-[#C8A75E]/8 border border-[#C8A75E]/15 text-[#C8A75E]/70">
                           {book.type}
                         </span>
                         <span className="text-[10px] text-[#AAB0D6]/40">{book.year}</span>

@@ -137,10 +137,10 @@ export default function ResearchFundingPage() {
                       <p className="text-sm text-[#C8A75E]/70 mt-0.5">{grant.funder}</p>
                     </div>
                     <div className="flex items-center gap-2 flex-shrink-0">
-                      <span className="text-[10px] px-2 py-0.5 rounded-full bg-[#C8A75E]/8 border border-[#C8A75E]/15 text-[#C8A75E]/70">
+                      <span className="text-[10px] px-2 py-0.5 rounded-[2px] bg-[#C8A75E]/8 border border-[#C8A75E]/15 text-[#C8A75E]/70">
                         {grant.type}
                       </span>
-                      <span className="flex items-center gap-1 text-[10px] text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 rounded-full">
+                      <span className="flex items-center gap-1 text-[10px] text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 rounded-[2px]">
                         <CheckCircle2 className="w-3 h-3" />
                         Active
                       </span>

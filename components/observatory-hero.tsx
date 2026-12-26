@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import Image from 'next/image';
 
 interface ObservatoryHeroProps {
   title: string;
@@ -8,12 +9,25 @@ interface ObservatoryHeroProps {
   subtitle?: string;
   subDescription? : string;
   description?: string;
+  backgroundImage?: string;
+  backgroundAlt?: string;
+  overlayOpacity?: number;
 }
 
-export function ObservatoryHero({ title, title2, subtitle, description , subDescription}: ObservatoryHeroProps) {
+export function ObservatoryHero({
+  title,
+  title2,
+  subtitle,
+  description,
+  subDescription,
+  backgroundImage,
+  backgroundAlt = '',
+  overlayOpacity = 0.7,
+}: ObservatoryHeroProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
+    if (backgroundImage) return;
     const canvas = canvasRef.current;
     if (!canvas) return;
 
@@ -94,16 +108,37 @@ export function ObservatoryHero({ title, title2, subtitle, description , subDesc
       cancelAnimationFrame(animationId);
       window.removeEventListener('resize', handleResize);
     };
-  }, []);
+  }, [backgroundImage]);
 
   return (
     <section className="relative w-full h-[600px] overflow-hidden observatory-gradient">
-      <canvas
-        ref={canvasRef}
-        className="absolute inset-0 opacity-60"
-      />
+      {backgroundImage ? (
+        <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+          <Image
+            src={backgroundImage}
+            alt={backgroundAlt}
+            fill
+            priority
+            unoptimized
+            sizes="100vw"
+            className="object-cover object-center"
+          />
+          <div
+            className="absolute inset-0 bg-[#0B0F2A]"
+            style={{ opacity: overlayOpacity }}
+          />
+          <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-b from-transparent to-[#0B0F2A]" />
+        </div>
+      ) : (
+        <>
+          <canvas
+            ref={canvasRef}
+            className="absolute inset-0 opacity-60"
+          />
 
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#0B0F2A]/20 to-[#0B0F2A]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#0B0F2A]/20 to-[#0B0F2A]" />
+        </>
+      )}
 
       <div className="relative z-10 h-full  flex flex-col items-start xl:items-center lg:items-center sm:items-center justify-center px-6 md:text-center sm:text-center lg:text-center xl:text-center">
         {subtitle && (

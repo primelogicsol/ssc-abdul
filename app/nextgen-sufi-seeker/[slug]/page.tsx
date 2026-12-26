@@ -99,7 +99,7 @@ export default function DisciplinePage() {
           <div className="space-y-6">
             <div>
               <div className="flex items-center gap-2 mb-3">
-                <span className="text-[10px] tracking-[0.2em] text-[#C8A75E]/60 uppercase border border-[#C8A75E]/20 rounded-full px-3 py-0.5 bg-[#C8A75E]/5">
+                <span className="text-[10px] tracking-[0.2em] text-[#C8A75E]/60 uppercase border border-[#C8A75E]/20 rounded-[2px] px-3 py-0.5 bg-[#C8A75E]/5">
                   {discipline.category}
                 </span>
               </div>
@@ -239,7 +239,7 @@ export default function DisciplinePage() {
           <div className="flex flex-wrap gap-2">
             {DISCIPLINE_CATEGORIES.map((cat) => (
               <Link key={cat.slug} href={`/nextgen-sufi-seeker#disciplines`}>
-                <span className="text-[11px] px-3 py-1 rounded-full border border-white/5 text-[#AAB0D6]/40 hover:border-[#C8A75E]/20 hover:text-[#C8A75E] transition-colors cursor-pointer">
+                <span className="text-[11px] px-3 py-1 rounded-[2px] border border-white/5 text-[#AAB0D6]/40 hover:border-[#C8A75E]/20 hover:text-[#C8A75E] transition-colors cursor-pointer">
                   {cat.label}
                 </span>
               </Link>

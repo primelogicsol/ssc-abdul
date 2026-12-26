@@ -82,12 +82,12 @@ export default function HardInquiryContent() {
                     <div className="flex flex-col lg:flex-row items-start justify-between gap-6">
                       <div className="flex-1">
                         <div className="flex items-center gap-2 mb-3 flex-wrap">
-                          <span className="text-[9px] px-2 py-0.5 rounded-full bg-[#6B9BD1]/12 border border-[#6B9BD1]/20 text-[#6B9BD1] uppercase tracking-widest font-medium">Critical Inquiry</span>
+                          <span className="text-[9px] px-2 py-0.5 rounded-[2px] bg-[#6B9BD1]/12 border border-[#6B9BD1]/20 text-[#6B9BD1] uppercase tracking-widest font-medium">Critical Inquiry</span>
                           {session.featured && (
-                            <span className="text-[9px] px-2 py-0.5 rounded-full bg-[#C8A75E]/12 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">Featured</span>
+                            <span className="text-[9px] px-2 py-0.5 rounded-[2px] bg-[#C8A75E]/12 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">Featured</span>
                           )}
                           {session.transcript && (
-                            <span className="text-[9px] px-2 py-0.5 rounded-full border border-white/8 text-[#AAB0D6]/40 uppercase tracking-wider">Transcript Available</span>
+                            <span className="text-[9px] px-2 py-0.5 rounded-[2px] border border-white/8 text-[#AAB0D6]/40 uppercase tracking-wider">Transcript Available</span>
                           )}
                         </div>
                         <h3 className="text-xl font-serif font-bold text-[#F5F3EE] mb-2 group-hover:text-[#C8A75E] transition-colors">
@@ -102,7 +102,7 @@ export default function HardInquiryContent() {
                             <Users className="w-3.5 h-3.5 text-[#AAB0D6]/25 flex-shrink-0 mt-0.5" />
                             <div className="flex flex-wrap gap-1.5">
                               {session.participants.map((p: string, i: number) => (
-                                <span key={i} className="text-[10px] px-2 py-0.5 rounded-full bg-white/3 border border-white/5 text-[#AAB0D6]/50">{p}</span>
+                                <span key={i} className="text-[10px] px-2 py-0.5 rounded-[2px] bg-white/3 border border-white/5 text-[#AAB0D6]/50">{p}</span>
                               ))}
                             </div>
                           </div>

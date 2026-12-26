@@ -144,7 +144,7 @@ export default function ScriptureCommentaryPage() {
                 <button
                   key={type}
                   onClick={() => setRevelationType(type)}
-                  className={`px-4 py-1.5 rounded-full text-xs transition-all border capitalize ${
+                  className={`px-4 py-1.5 rounded-[2px] text-xs transition-all border capitalize ${
                     revelationType === type
                       ? 'bg-[#C8A75E] border-[#C8A75E] text-[#0B0F2A] font-semibold'
                       : 'border-white/15 text-[#AAB0D6] hover:border-[#C8A75E]/40 hover:text-[#F5F3EE]'
@@ -156,7 +156,7 @@ export default function ScriptureCommentaryPage() {
 
               <button
                 onClick={() => setInterfaithOnly(!interfaithOnly)}
-                className={`px-4 py-1.5 rounded-full text-xs transition-all border ${
+                className={`px-4 py-1.5 rounded-[2px] text-xs transition-all border ${
                   interfaithOnly
                     ? 'bg-teal-500/20 border-teal-500/50 text-teal-300'
                     : 'border-white/15 text-[#AAB0D6] hover:border-teal-500/30 hover:text-teal-300'
@@ -193,7 +193,7 @@ export default function ScriptureCommentaryPage() {
                   </div>
 
                   <div className="flex flex-wrap gap-1.5 mb-3">
-                    <span className={`text-[10px] px-2 py-0.5 rounded-full border capitalize ${
+                    <span className={`text-[10px] px-2 py-0.5 rounded-[2px] border capitalize ${
                       surah.revelation_type === 'meccan'
                         ? 'bg-sky-500/10 border-sky-500/25 text-sky-400'
                         : 'bg-emerald-500/10 border-emerald-500/25 text-emerald-400'
@@ -201,7 +201,7 @@ export default function ScriptureCommentaryPage() {
                       {surah.revelation_type}
                     </span>
                     {surah.has_interfaith_note && (
-                      <span className="text-[10px] px-2 py-0.5 rounded-full border bg-teal-500/10 border-teal-500/25 text-teal-400">
+                      <span className="text-[10px] px-2 py-0.5 rounded-[2px] border bg-teal-500/10 border-teal-500/25 text-teal-400">
                         Interfaith
                       </span>
                     )}

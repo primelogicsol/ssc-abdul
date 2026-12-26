@@ -192,7 +192,7 @@ export default function DonationsPage() {
                   </span>
                   <span className="col-span-2 text-xs text-[#AAB0D6]/50">{FREQ_LABELS[d.frequency] || d.frequency}</span>
                   <span className="col-span-2">
-                    <span className={`text-[10px] font-medium px-2 py-0.5 rounded-full border capitalize ${STATUS_STYLES[d.status] || STATUS_STYLES.pending}`}>
+                    <span className={`text-[10px] font-medium px-2 py-0.5 rounded-[2px] border capitalize ${STATUS_STYLES[d.status] || STATUS_STYLES.pending}`}>
                       {d.status === 'completed' || d.status === 'paid' ? 'Confirmed' : d.status}
                     </span>
                   </span>

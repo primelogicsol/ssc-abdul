@@ -772,7 +772,7 @@ function DomainCard({ domain }: { domain: Domain }) {
               {domain.subfields.map((sf) => (
                 <span
                   key={sf.name}
-                  className="px-2 py-0.5 rounded-full text-[10px] text-[#AAB0D6]/50 border border-white/8 bg-white/3"
+                  className="px-2 py-0.5 rounded-[2px] text-[10px] text-[#AAB0D6]/50 border border-white/8 bg-white/3"
                 >
                   {sf.name.split(' ')[0]} {sf.name.split(' ')[1] ?? ''}
                 </span>
@@ -813,10 +813,19 @@ export default function AdvancedSciencePage() {
         title="Advanced Science"
         title2='Dialogue with Sufi Thought'
         description="Exploring Ontological and Epistemological Boundaries Across the Sciences"
+        backgroundImage="/images/hero/ssc-advanced-science-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-20 px-4 observatory-gradient">
         <div className="max-w-5xl mx-auto">
+          <div className="flex items-center gap-2 mb-8 text-xs text-[#AAB0D6]/50">
+            <Link href="/knowledge-systems" className="hover:text-[#AAB0D6] transition-colors">
+              Knowledge Systems
+            </Link>
+            <ChevronRight className="h-3 w-3" />
+            <span className="text-[#AAB0D6]/80">Advanced Science</span>
+          </div>
 
           <ScrollReveal >
             <div className="mb-14  flex flex-col items-center gap-6">
@@ -840,7 +849,7 @@ export default function AdvancedSciencePage() {
                 ].map((item) => (
                   <span
                     key={item.label}
-                    className="px-3 py-1 rounded-full text-[10px] border"
+                    className="px-3 py-1 rounded-[2px] text-[10px] border"
                     style={{ color: item.color, borderColor: `${item.color}30`, backgroundColor: `${item.color}08` }}
                   >
                     {item.label}

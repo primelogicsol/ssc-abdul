@@ -1,8 +1,9 @@
+import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { BookOpen, Layers, Target, Network, Music, Brain, MessageSquare, Eye, Activity, Lightbulb } from 'lucide-react';
+import { BookOpen, Layers, Target, Network, Music, Brain, MessageSquare, Eye, Activity, Lightbulb, ChevronRight } from 'lucide-react';
 import { ObservatoryHero } from '@/components/observatory-hero';
 
 export default function SufiKnowledgeArchitecturePage() {
@@ -12,8 +13,17 @@ export default function SufiKnowledgeArchitecturePage() {
         subtitle="Epistemological Framework"
         title="Architecture of Knowledge"
         description="A Disciplined System of Inner Development Integrating Cognition, Affect Regulation, Ethical Refinement, and Contemplative Stabilization. Sufi knowledge is not informational accumulation. It is transformative integration."
+        backgroundImage="/images/hero/ssc-knowledge-architecture-hero.jpg"
+        overlayOpacity={0.7}
       />
       <div className="max-w-6xl mx-auto px-6 py-20">
+        <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+          <Link href="/knowledge-systems" className="hover:text-[#AAB0D6] transition-colors">
+            Knowledge Systems
+          </Link>
+          <ChevronRight className="h-3 w-3" />
+          <span className="text-[#AAB0D6]/80">Architecture of Knowledge</span>
+        </div>
 
         {/* Core Definition */}
         <Card className="mb-12 bg-gradient-to-br from-[#C8A75E]/10 to-[#0B0F2A]/60 border-[#C8A75E]/30 backdrop-blur-sm">

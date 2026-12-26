@@ -166,7 +166,7 @@ export function Navigation() {
 
       {/* Layer 2: Navigation Zone - Sticky */}
       <nav
-        className={`transition-all duration-300 ${
+        className={`relative z-50 transition-all duration-300 ${
           scrolled ? 'glass-panel shadow-lg' : 'bg-[#0B0F2A]/80 backdrop-blur-sm'
         } border-b border-white/5`}
       >
@@ -296,12 +296,21 @@ export function Navigation() {
             <Button
               variant="ghost"
               size="icon"
-              className="lg:hidden ml-auto text-[#F5F3EE]"
+              aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              className={`lg:hidden ml-auto -mr-6 transition-colors focus-visible:ring-2 focus-visible:ring-[#C8A75E] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B0F2A] ${
+                mobileMenuOpen
+                  ? 'bg-accent text-[#0B0F2A] hover:bg-accent hover:text-[#0B0F2A] focus-visible:bg-accent focus-visible:text-[#0B0F2A] active:bg-accent active:text-[#0B0F2A]'
+                  : 'text-[#F5F3EE] hover:bg-accent hover:text-[#0B0F2A] active:bg-accent active:text-[#0B0F2A]'
+              }`}
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-menu"
             >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6 -mr-16" />}
+              {mobileMenuOpen ? (
+                <X className="w-6 h-6 shrink-0 text-current stroke-current" />
+              ) : (
+                <Menu className="w-6 h-6 shrink-0 text-current stroke-current" />
+              )}
             </Button>
           </div>
         </div>

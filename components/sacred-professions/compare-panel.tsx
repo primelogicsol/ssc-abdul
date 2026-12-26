@@ -31,7 +31,7 @@ export function ComparePanel({ professions, groupColors, onRemove }: Props) {
         const colors: Record<string, string> = { State: '#7BAFD4', Economic: '#C8A75E', Cultural: '#D4A07B', Spiritual: '#9B8DC4', Technical: '#8BB89A', Institutional: '#B8A97A' };
         const c = colors[p.powerType] || '#AAB0D6';
         return (
-          <span className="text-[10px] font-bold px-2.5 py-1 rounded-full border uppercase tracking-wide" style={{ color: c, borderColor: `${c}30`, backgroundColor: `${c}08` }}>
+          <span className="text-[10px] font-bold px-2.5 py-1 rounded-[2px] border uppercase tracking-wide" style={{ color: c, borderColor: `${c}30`, backgroundColor: `${c}08` }}>
             {p.powerType}
           </span>
         );
@@ -40,7 +40,7 @@ export function ComparePanel({ professions, groupColors, onRemove }: Props) {
     {
       label: 'Risk Level',
       getValue: (p) => (
-        <span className="text-[10px] border border-white/10 px-2.5 py-1 rounded-full text-[#AAB0D6]/60 uppercase tracking-wide">
+        <span className="text-[10px] border border-white/10 px-2.5 py-1 rounded-[2px] text-[#AAB0D6]/60 uppercase tracking-wide">
           {p.riskLevel}
         </span>
       ),
@@ -54,7 +54,7 @@ export function ComparePanel({ professions, groupColors, onRemove }: Props) {
       getValue: (p) => (
         <div className="flex flex-wrap gap-1">
           {p.ethicalTensions.map(t => (
-            <span key={t} className="text-[9px] px-2 py-0.5 rounded border border-[#C8A75E]/15 text-[#C8A75E]/60 uppercase tracking-wide">
+            <span key={t} className="text-[9px] px-2 py-0.5 rounded-[2px] border border-[#C8A75E]/15 text-[#C8A75E]/60 uppercase tracking-wide">
               {t}
             </span>
           ))}

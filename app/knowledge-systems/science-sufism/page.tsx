@@ -385,16 +385,25 @@ export default function ScienceSufismPage() {
         subtitle="Knowledge Systems"
         title="Science & Sufism"
         description="An analytical dialogue between empirical science and inner experiential knowledge. Neither apologetics nor caricature — a serious examination of epistemological boundaries and convergences."
+        backgroundImage="/images/hero/ssc-science-sufism-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-20 px-4 observatory-gradient">
         <div className="max-w-5xl mx-auto space-y-20">
+          <div className="flex items-center gap-2 -mb-12 text-xs text-[#AAB0D6]/50">
+            <Link href="/knowledge-systems" className="hover:text-[#AAB0D6] transition-colors">
+              Knowledge Systems
+            </Link>
+            <ChevronRight className="h-3 w-3" />
+            <span className="text-[#AAB0D6]/80">Science &amp; Sufism</span>
+          </div>
 
           {/* Epistemological Comparison */}
           <ScrollReveal>
             <div>
               <div className="mb-8">
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-5">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-5">
                   <Compass className="h-3 w-3 text-[#C8A75E]" />
                   <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">Epistemological Analysis</span>
                 </div>
@@ -429,7 +438,7 @@ export default function ScienceSufismPage() {
           <ScrollReveal>
             <div>
               <div className="mb-8">
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-5">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-5">
                   <Layers className="h-3 w-3 text-[#C8A75E]" />
                   <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">Convergence Analysis</span>
                 </div>
@@ -452,7 +461,7 @@ export default function ScienceSufismPage() {
           <ScrollReveal>
             <div>
               <div className="mb-8">
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-5">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-5">
                   <BookOpen className="h-3 w-3 text-[#C8A75E]" />
                   <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">Historical Context</span>
                 </div>
@@ -481,7 +490,7 @@ export default function ScienceSufismPage() {
           <ScrollReveal>
             <div>
               <div className="mb-8">
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-5">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-5">
                   <FlaskConical className="h-3 w-3 text-[#C8A75E]" />
                   <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">Active Dialogue</span>
                 </div>
@@ -510,7 +519,7 @@ export default function ScienceSufismPage() {
           <ScrollReveal>
             <div>
               <div className="mb-8">
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-5">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/25 bg-[#C8A75E]/8 mb-5">
                   <Star className="h-3 w-3 text-[#C8A75E]" />
                   <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">Exploratory Domains</span>
                 </div>

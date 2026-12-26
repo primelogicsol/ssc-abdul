@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { ObservatoryHero } from '@/components/observatory-hero';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -77,16 +78,25 @@ export default function HeritagePage() {
   const activeRoute = TRANSMISSION_ROUTES.find(r => r.id === selectedRoute);
 
   return (
-    <div className="min-h-screen pt-20 bg-[#0B0F2A]">
+    <div className="min-h-screen bg-[#0B0F2A]">
       <ObservatoryHero
         subtitle="Origins & Continuity"
         title="Heritage & Intellectual"
         title2='Lineage'
         description="Tracing the civilizational roots and global transmission of Sufi knowledge traditions from Kashmir across Asia, the Middle East, and Africa."
+        backgroundImage="/images/hero/ssc-institute-heritage-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-16 px-4 observatory-gradient">
         <div className="max-w-7xl mx-auto space-y-16">
+          <div className="flex items-center gap-2 -mb-10 text-xs text-[#AAB0D6]/50">
+            <Link href="/institute" className="hover:text-[#AAB0D6] transition-colors">
+              Institute Overview
+            </Link>
+            <ChevronRight className="h-3 w-3" />
+            <span className="text-[#AAB0D6]/80">Heritage &amp; Intellectual Lineage</span>
+          </div>
 
           {/* Kashmir Origin Narrative */}
           <Card className="glass-panel border-[rgba(255,255,255,0.08)] overflow-hidden">

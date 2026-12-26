@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { ObservatoryHero } from '@/components/observatory-hero';
 import { Card } from '@/components/ui/card';
 import {
@@ -10,6 +11,7 @@ import {
   Compass,
   GitBranch,
   ArrowRight,
+  ChevronRight,
 } from 'lucide-react';
 
 const PILLARS = [
@@ -101,15 +103,24 @@ const INTEGRATION_LAYERS = [
 
 export default function FoundersFrameworkPage() {
   return (
-    <div className="min-h-screen pt-20 bg-[#0B0F2A]">
+    <div className="min-h-screen bg-[#0B0F2A]">
       <ObservatoryHero
         subtitle="Founder's Framework"
         title="The SSC Architecture"
         description="A structured model for harmonizing Faith and Science, Revelation and Reason, Character and Scholarship, designed by Dr. Fayaz Khan as the intellectual foundation of Sufi Science Center USA."
+        backgroundImage="/images/hero/ssc-founders-framework-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-20 px-4 observatory-gradient">
         <div className="max-w-5xl mx-auto space-y-20">
+          <div className="flex items-center gap-2 -mb-12 text-xs text-[#AAB0D6]/50">
+            <Link href="/institute" className="hover:text-[#AAB0D6] transition-colors">
+              Institute Overview
+            </Link>
+            <ChevronRight className="h-3 w-3" />
+            <span className="text-[#AAB0D6]/80">Founder&apos;s Framework</span>
+          </div>
 
           {/* Origin Statement */}
           <div>

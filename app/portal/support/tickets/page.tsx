@@ -151,7 +151,7 @@ export default function TicketsPage() {
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 mb-1.5 flex-wrap">
                       <span className="text-[10px] font-mono text-[#C8A75E]/50 tracking-wider">{ticket.ticketNumber}</span>
-                      <span className={`inline-flex items-center gap-1 text-[10px] font-medium px-2 py-0.5 rounded-full border ${cfg.bg} ${cfg.color}`}>
+                      <span className={`inline-flex items-center gap-1 text-[10px] font-medium px-2 py-0.5 rounded-[2px] border ${cfg.bg} ${cfg.color}`}>
                         <StatusIcon className="w-2.5 h-2.5" />
                         {cfg.label}
                       </span>

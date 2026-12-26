@@ -167,12 +167,12 @@ export default function AppliedPracticesPage() {
                         <div className="flex items-start justify-between gap-3 mb-2">
                           <div>
                             <div className="flex items-center gap-2 mb-1.5 flex-wrap">
-                              <span className="text-[9px] px-2 py-0.5 rounded-full bg-[#C8A75E]/10 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">{typeLabel}</span>
+                              <span className="text-[9px] px-2 py-0.5 rounded-[2px] bg-[#C8A75E]/10 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">{typeLabel}</span>
                               {practice.featured && (
-                                <span className="text-[9px] px-2 py-0.5 rounded-full bg-[#27AE60]/10 border border-[#27AE60]/20 text-[#27AE60] uppercase tracking-widest font-medium">Featured</span>
+                                <span className="text-[9px] px-2 py-0.5 rounded-[2px] bg-[#27AE60]/10 border border-[#27AE60]/20 text-[#27AE60] uppercase tracking-widest font-medium">Featured</span>
                               )}
                               {practice.difficulty_level && (
-                                <span className="text-[9px] px-2 py-0.5 rounded-full border border-white/8 text-[#AAB0D6]/40 uppercase tracking-wider">{practice.difficulty_level}</span>
+                                <span className="text-[9px] px-2 py-0.5 rounded-[2px] border border-white/8 text-[#AAB0D6]/40 uppercase tracking-wider">{practice.difficulty_level}</span>
                               )}
                             </div>
                             <h3 className="text-lg font-serif font-bold text-[#F5F3EE] mb-2">{practice.title}</h3>
@@ -206,7 +206,7 @@ export default function AppliedPracticesPage() {
                         {practice.tags && practice.tags.length > 0 && (
                           <div className="flex flex-wrap gap-1.5 mt-3">
                             {practice.tags.map((tag: string, i: number) => (
-                              <span key={i} className="text-[9px] px-2 py-0.5 rounded-full bg-white/3 border border-white/5 text-[#AAB0D6]/35">{tag}</span>
+                              <span key={i} className="text-[9px] px-2 py-0.5 rounded-[2px] bg-white/3 border border-white/5 text-[#AAB0D6]/35">{tag}</span>
                             ))}
                           </div>
                         )}
@@ -242,7 +242,7 @@ export default function AppliedPracticesPage() {
                           <p className="text-[10px] tracking-[0.18em] text-[#AAB0D6]/30 uppercase mb-3">Related Exemplars</p>
                           <div className="flex flex-wrap gap-2">
                             {practice.related_saints.map((saint: string, i: number) => (
-                              <span key={i} className="text-xs px-3 py-1.5 rounded-xl bg-white/3 border border-white/8 text-[#F5F3EE]/60">{saint}</span>
+                              <span key={i} className="text-xs px-3 py-1.5 rounded-[2px] bg-white/3 border border-white/8 text-[#F5F3EE]/60">{saint}</span>
                             ))}
                           </div>
                         </div>
@@ -253,7 +253,7 @@ export default function AppliedPracticesPage() {
                           <p className="text-[10px] tracking-[0.18em] text-[#AAB0D6]/30 uppercase mb-3">Themes</p>
                           <div className="flex flex-wrap gap-2">
                             {practice.themes.map((theme: string, i: number) => (
-                              <span key={i} className="text-xs px-3 py-1.5 rounded-xl bg-[#6B9BD1]/8 border border-[#6B9BD1]/15 text-[#6B9BD1]/70">{theme}</span>
+                              <span key={i} className="text-xs px-3 py-1.5 rounded-[2px] bg-[#6B9BD1]/8 border border-[#6B9BD1]/15 text-[#6B9BD1]/70">{theme}</span>
                             ))}
                           </div>
                         </div>

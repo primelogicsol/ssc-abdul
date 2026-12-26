@@ -118,7 +118,7 @@ export default function ConferenceWorkPage() {
                             </p>
                           </div>
                           <div className="flex items-center gap-2 flex-shrink-0">
-                            <span className={`text-[10px] px-2.5 py-1 rounded-full border font-medium uppercase tracking-wider ${
+                            <span className={`text-[10px] px-2.5 py-1 rounded-[2px] border font-medium uppercase tracking-wider ${
                               programTypeColors[item.programType] || 'bg-white/5 text-[#AAB0D6] border-white/10'
                             }`}>
                               {item.programType}

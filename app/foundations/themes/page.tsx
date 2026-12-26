@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { ObservatoryHero } from '@/components/observatory-hero';
 import { ScrollReveal } from '@/components/scroll-reveal';
-import { Loader as Loader2, Lightbulb, ArrowRight } from 'lucide-react';
+import { Loader as Loader2, Lightbulb, ArrowRight, ChevronRight } from 'lucide-react';
 
 interface ThemeEntry {
   id: string;
@@ -97,10 +97,19 @@ export default function ThemesPage() {
         subtitle="Foundational Studies"
         title="Core Themes"
         description="Thirty-one scholarly themes organized into six conceptual clusters — spanning metaphysics, inner psychology, devotional practice, transmission, theology, and civilizational impact."
+        backgroundImage="/images/hero/ssc-themes-hero.jpg"
+        overlayOpacity={0.7}
       />
 
       <section className="py-16 px-4 observatory-gradient">
         <div className="max-w-5xl mx-auto">
+          <div className="flex items-center gap-2 mb-6 text-xs text-[#AAB0D6]/50">
+            <Link href="/foundations" className="hover:text-[#AAB0D6] transition-colors">
+              Foundational Studies
+            </Link>
+            <ChevronRight className="h-3 w-3" />
+            <span className="text-[#AAB0D6]/80">Core Themes</span>
+          </div>
 
           <ScrollReveal>
             <div className="mb-4 pb-4 border-b border-white/5">

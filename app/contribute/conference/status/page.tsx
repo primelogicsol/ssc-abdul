@@ -45,7 +45,7 @@ function StatusBadge({ status }: { status: SubmissionStatus }) {
   const cfg = STATUS_CONFIG[status] || STATUS_CONFIG.submitted;
   const Icon = cfg.icon;
   return (
-    <span className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold ${cfg.color} ${cfg.bg} border border-current/20`}>
+    <span className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-[2px] text-xs font-semibold ${cfg.color} ${cfg.bg} border border-current/20`}>
       <Icon className="w-3 h-3" />
       {cfg.label}
     </span>

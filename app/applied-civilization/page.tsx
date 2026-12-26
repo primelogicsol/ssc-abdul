@@ -145,7 +145,7 @@ function ProfessionGroupCard({ group }: { group: typeof SACRED_PROFESSION_GROUPS
         {group.professions.map((p) => (
           <span
             key={p}
-            className="text-[11px] px-2.5 py-1 rounded-full border transition-colors duration-200"
+            className="text-[11px] px-2.5 py-1 rounded-[2px] border transition-colors duration-200"
             style={{
               borderColor: hovered ? `${group.color}30` : 'rgba(255,255,255,0.07)',
               color: hovered ? '#F5F3EE' : '#AAB0D6',
@@ -180,7 +180,7 @@ export default function AppliedCivilizationPage() {
             </span>
           </div>
 
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#C8A75E]/20 bg-[#C8A75E]/[0.06] mb-8">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/20 bg-[#C8A75E]/[0.06] mb-8">
             <Compass className="h-3.5 w-3.5 text-[#C8A75E]" />
             <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">Applied Civilization</span>
           </div>

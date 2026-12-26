@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import {
   ChevronDown, ChevronRight, ArrowRight, Scale, Compass,
@@ -222,18 +223,24 @@ function ModulePanel({ mod }: { mod: typeof FRAMEWORK_MODULES[0] }) {
 export default function ProfessionalEthicsPage() {
   return (
     <div className="min-h-screen bg-[#0B0F2A]">
-      <div className="max-w-7xl mx-auto px-5 py-16 sm:px-8 lg:px-12">
-
-        {/* Breadcrumb */}
-        <div className="flex items-center gap-2 mb-10 text-xs text-[#AAB0D6]/40">
-          <Link href="/applied-civilization" className="hover:text-[#AAB0D6] transition-colors">Applied Civilization</Link>
-          <ChevronRight className="h-3 w-3" />
-          <span className="text-[#AAB0D6]/70">Professional Ethics Framework</span>
+      {/* Hero */}
+      <section className="relative w-full h-[600px] overflow-hidden flex items-center">
+        <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+          <Image
+            src="/images/hero/ssc-professional-ethics-hero.jpg"
+            alt=""
+            fill
+            priority
+            unoptimized
+            sizes="100vw"
+            className="object-cover object-[25%_center] lg:object-center"
+          />
+          <div className="absolute inset-0 bg-[#0B0F2A]/80 lg:bg-transparent lg:bg-[linear-gradient(90deg,rgba(11,15,42,0.84)_0%,rgba(11,15,42,0.75)_52%,rgba(11,15,42,0.56)_100%)]" />
+          <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-b from-transparent to-[#0B0F2A]" />
         </div>
 
-        {/* Hero */}
-        <div className="my-32">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md border border-[#C8A75E]/20 bg-[#C8A75E]/[0.06] mb-6">
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 lg:px-12">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[2px] border border-[#C8A75E]/20 bg-[#C8A75E]/[0.06] mb-6">
             <Compass className="h-3.5 w-3.5 text-[#C8A75E]" />
             <span className="text-[10px] font-bold text-[#C8A75E] uppercase tracking-widest">Applied Civilization</span>
           </div>
@@ -250,6 +257,16 @@ export default function ProfessionalEthicsPage() {
             bear real authority over real human lives and require more than good intentions to exercise
             that authority responsibly.
           </p>
+        </div>
+      </section>
+
+      <div className="max-w-7xl mx-auto px-5 py-16 sm:px-8 lg:px-12">
+
+        {/* Breadcrumb */}
+        <div className="flex items-center gap-2 mb-10 text-xs text-[#AAB0D6]/40">
+          <Link href="/applied-civilization" className="hover:text-[#AAB0D6] transition-colors">Applied Civilization</Link>
+          <ChevronRight className="h-3 w-3" />
+          <span className="text-[#AAB0D6]/70">Professional Ethics Framework</span>
         </div>
 
         {/* Framework Modules */}

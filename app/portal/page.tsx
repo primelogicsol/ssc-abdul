@@ -303,7 +303,7 @@ export default function PortalPage() {
                     >
                       <div className="flex items-center justify-between mb-3">
                         <span
-                          className="text-[10px] px-2 py-0.5 rounded-full border tracking-wider uppercase font-medium"
+                          className="text-[10px] px-2 py-0.5 rounded-[2px] border tracking-wider uppercase font-medium"
                           style={{ color: rec.accent, borderColor: `${rec.accent}35`, background: `${rec.accent}12` }}
                         >
                           {rec.tag}

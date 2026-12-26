@@ -137,9 +137,9 @@ export default function DialogSeriesPage() {
                       <div className="flex items-start justify-between gap-4">
                         <div className="flex-1">
                           <div className="flex items-center gap-2 mb-3 flex-wrap">
-                            <span className="text-[9px] px-2 py-0.5 rounded-full bg-[#C8A75E]/12 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">Featured</span>
+                            <span className="text-[9px] px-2 py-0.5 rounded-[2px] bg-[#C8A75E]/12 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">Featured</span>
                             {series.difficulty_level && (
-                              <span className="text-[9px] px-2 py-0.5 rounded-full border border-white/10 text-[#AAB0D6]/50 uppercase tracking-wider">{series.difficulty_level}</span>
+                              <span className="text-[9px] px-2 py-0.5 rounded-[2px] border border-white/10 text-[#AAB0D6]/50 uppercase tracking-wider">{series.difficulty_level}</span>
                             )}
                           </div>
                           <h3 className="text-xl font-serif font-bold text-[#F5F3EE] mb-1 group-hover:text-[#C8A75E] transition-colors">
@@ -199,7 +199,7 @@ export default function DialogSeriesPage() {
                     <div className="group glass-panel rounded-2xl p-5 border border-white/5 hover:border-[#C8A75E]/20 transition-all h-full cursor-pointer flex flex-col">
                       <div className="flex items-start justify-between gap-2 mb-3">
                         {series.difficulty_level && (
-                          <span className="text-[9px] px-2 py-0.5 rounded-full border border-white/8 text-[#AAB0D6]/40 uppercase tracking-wider">{series.difficulty_level}</span>
+                          <span className="text-[9px] px-2 py-0.5 rounded-[2px] border border-white/8 text-[#AAB0D6]/40 uppercase tracking-wider">{series.difficulty_level}</span>
                         )}
                         <ArrowRight className="w-4 h-4 text-[#AAB0D6]/15 group-hover:text-[#C8A75E] group-hover:translate-x-0.5 transition-all ml-auto flex-shrink-0" />
                       </div>

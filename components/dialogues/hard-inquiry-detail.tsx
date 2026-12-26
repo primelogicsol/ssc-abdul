@@ -77,10 +77,10 @@ export default function HardInquiryTranscriptContent({ slug }: { slug: string })
 
         <div className="glass-panel rounded-2xl p-8 mb-6 border border-white/5">
           <div className="flex items-center gap-2 mb-5 flex-wrap">
-            <span className="text-[9px] px-2 py-0.5 rounded-full bg-[#6B9BD1]/12 border border-[#6B9BD1]/20 text-[#6B9BD1] uppercase tracking-widest font-medium">Critical Inquiry</span>
-            <span className="text-[9px] px-2 py-0.5 rounded-full bg-[#C8A75E]/12 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">Full Transcript</span>
+            <span className="text-[9px] px-2 py-0.5 rounded-[2px] bg-[#6B9BD1]/12 border border-[#6B9BD1]/20 text-[#6B9BD1] uppercase tracking-widest font-medium">Critical Inquiry</span>
+            <span className="text-[9px] px-2 py-0.5 rounded-[2px] bg-[#C8A75E]/12 border border-[#C8A75E]/20 text-[#C8A75E] uppercase tracking-widest font-medium">Full Transcript</span>
             {session.featured && (
-              <span className="text-[9px] px-2 py-0.5 rounded-full border border-white/8 text-[#AAB0D6]/40 uppercase tracking-wider">Featured</span>
+              <span className="text-[9px] px-2 py-0.5 rounded-[2px] border border-white/8 text-[#AAB0D6]/40 uppercase tracking-wider">Featured</span>
             )}
           </div>
 
@@ -110,7 +110,7 @@ export default function HardInquiryTranscriptContent({ slug }: { slug: string })
               </p>
               <div className="flex flex-wrap gap-2">
                 {session.participants.map((participant: string, idx: number) => (
-                  <span key={idx} className="text-xs px-3 py-1.5 rounded-xl bg-white/3 border border-white/8 text-[#F5F3EE]/70">{participant}</span>
+                  <span key={idx} className="text-xs px-3 py-1.5 rounded-[2px] bg-white/3 border border-white/8 text-[#F5F3EE]/70">{participant}</span>
                 ))}
               </div>
             </div>
