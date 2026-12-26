@@ -1,0 +1,326 @@
+[
+  {
+    "alternateNames": [
+      "Mir Sayyid Ismail Shami",
+      "Hazrat Sayyid Ismail Shami Qadiri"
+    ],
+    "archiveId": "SSC-MPA-0069",
+    "biography": "Sayyid Ismail Shami (d. c. 1590) was a Qadiri Sufi master who arrived in Kashmir around 1581 and conferred Qadiri khilafat upon Mir Nazuk Niyazi, establishing an enduring Kashmiri Qadiri silsila.",
+    "birthPlace": "Northern India (of Syrian Sayyid ancestry)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Northern India (exact tomb site unrecorded in Kashmiri chronicles)",
+    "chronologyNote": "Arrived in Kashmir c. 989 AH / 1581 CE during the reign of Yusuf Shah Chak; returned to Hindustan after initiating Mir Nazuk Niyazi and died c. 1590 CE.",
+    "civilizationalImpacts": [
+      "Established an enduring Qadiri initiatic network in Srinagar alongside Sayyid Ni'matullah's earlier circle.",
+      "Bridged Syrian-Indian Qadiri devotional lineages with indigenous Kashmiri contemplative circles."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1590,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Sharia-grounded Qadiri contemplative discipline",
+      "Sober remembrance of God (dhikr-i-jali and khafi)",
+      "Initiatic succession (khilafat) and suhbah",
+      "Detachment from courtly patronage (istighna)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Sayyid Ismail Shami permanently broadened the institutional base of the Qadiriyya in Kashmir. Whereas earlier sixteenth-century Qadiri activity under Sayyid Ni'matullah Shah had been curtailed by Chak-era sectarian tensions, Shami's deputization of a respected native Kashmiri successor, Mir Nazuk Niyazi, ensured continuous local leadership that flourished across Srinagar and southern Kashmir into the Mughal era.",
+      "contemporaryRelevance": "Studied by historians of South Asian Sufism as a pivotal figure in the late sixteenth-century pluralization of Kashmiri Sufi orders beyond the previously dominant Kubrawi, Suhrawardi, and Rishi traditions.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Mir Nazuk Niyazi",
+          "relationship": "Principal Kashmiri khalifa entrusted with local Qadiri transmission",
+          "slug": "mir-nazuk-niyazi"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later devotional summaries occasionally conflate his Syrian familial nisba (Shami) with direct migration from Damascus, whereas critical historiography led by A.Q. Rafiqi notes his arrival from Hindustan where his branch of the Qadiriyya was already active.",
+        "historicalEvidence": "Attested within decades of his lifetime in Baba Dawood Mishkati's Asrar al-Abrar (1653) and corroborated in Khwaja Muhammad Azam Dedamari's Waqiat-i-Kashmir (1747), which record his arrival during late Chak rule and his initiation of Mir Nazuk Niyazi.",
+        "philosophicalCommentary": "Represents the sober, juridically normative stream of sixteenth-century Qadiri Sufism that balanced vocal and silent dhikr with strict sunnah observance rather than speculative metaphysical polemics.",
+        "traditionalNarrative": "Kashmiri hagiographical memory venerates him as an itinerant Sayyid saint guided spiritually to enter the Valley solely to awaken and authorize Mir Nazuk Niyazi before returning to India."
+      },
+      "extendedBiography": "Sayyid Ismail Shami arrived in Kashmir around 989 AH (1581 CE) during the reign of Yusuf Shah Chak, representing the second major entry of the Qadiri order into the Valley after Sayyid Ni'matullah Shah Qadiri. Carrying a Syrian family nisba and trained in northern Indian Qadiri circles, he resided in Srinagar amid the political turbulence preceding Mughal annexation.\n\nAvoiding courtly patronage, Shami focused on contemplative discipline and initiating select seekers into Qadiri remembrance. Before returning to Hindustan, he bestowed full khilafat upon Mir Nazuk Niyazi, charging him with sustaining the order locally. As recorded by Mishkati and Dedamari, this transmission anchored a lasting Qadiri lineage in early modern Kashmir.",
+      "historicalControversies": "Operated quietly during the late Chak period when Sunni-Shi'i court factionalism made high-profile public preaching hazardous for visiting Sunni Sufi masters; his withdrawal back to northern India avoided the political friction that had earlier prompted Sayyid Ni'matullah Shah's departure.",
+      "majorTeachings": [
+        "Fidelity to prophetic sunnah and sacred law as the prerequisite for authentic mystical states.",
+        "Methodical practice of Qadiri dhikr under an authorized shaykh to purify the spiritual heart (qalb).",
+        "Aloofness from rulers and worldly stipends to safeguard spiritual independence."
+      ],
+      "manuscriptsTextualHeritage": "Sayyid Ismail Shami left no known independent authored treatises. Knowledge of his mission, spiritual pedagogy, and initiatic investiture is preserved through seventeenth- and eighteenth-century Persian tadhkira manuscripts of Kashmir, chiefly Baba Dawood Mishkati's Asrar al-Abrar, Khwaja Muhammad Azam Dedamari's Waqiat-i-Kashmir, and Pir Ghulam Hasan Khuihami's Asrar al-Akhyar (Tarikh-i-Hasan).",
+      "philosophicalContributions": [
+        "Articulated a non-sectarian, ethically centered Qadiri praxis suited to Kashmir's multi-order spiritual ecology.",
+        "Emphasized direct interpersonal transmission (suhbah) over scholastic commentary in anchoring a new regional silsila."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baba Dawood Mishkati, Asrar al-Abrar (completed 1063 AH / 1653 CE), Persian MS notices on Kashmiri Qadiri masters.",
+          "note": "Earliest major seventeenth-century Kashmiri hagiographical compendium recording Shami's transmission to Mir Nazuk Niyazi.",
+          "sourceType": "Persian Sufi Tadhkira Manuscript"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (Tarikh-i-Azami, 1160 AH / 1747 CE).",
+          "note": "Chronicles the arrival of Qadiri masters in late sixteenth-century Srinagar and the Niyazi succession.",
+          "sourceType": "Regional Historical & Biographical Chronicle"
+        },
+        {
+          "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan, vol. 3: Asrar al-Akhyar (late nineteenth-century Persian compilation).",
+          "note": "Synthesizes earlier Kashmiri khanaqah registers on the Shami-Niyazi Qadiri branch.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Aditya Prakashan / Bharatiya Kala Prakashan",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "G.M.D. Sufi",
+          "publication": "University of the Punjab",
+          "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+          "year": "1948"
+        }
+      ],
+      "spiritualPractices": [
+        "Regulated Qadiri litanies (awrad) combining audible and silent remembrance of the Divine Names.",
+        "Intensive master-disciple companionship (suhbah) culminating in formal investiture of khilafat."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Traditional Silsila",
+          "name": "Abd al-Qadir al-Jilani",
+          "relationship": "Eponymous founder of the Qadiri initiatic lineage transmitted via Syrian-Indian masters",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abd al-Qadir al-Jilani -> Syrian and northern Indian Qadiri transmitters -> Sayyid Ismail Shami -> Mir Nazuk Niyazi -> Niyazi Qadiri khanaqah of Srinagar.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Qadiriyya (Shami-Niyazi Kashmiri Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Hazrat Sayyid",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Introduced the second foundational stream of the Qadiriyya into late sixteenth-century Kashmir and authorized Mir Nazuk Niyazi.",
+        "isDisputed": false,
+        "role": "Regional Transmitter",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Sayyid Ismail Shami",
+    "originalScriptName": "سید اسماعیل شامی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan (Asrar al-Akhyar)"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Northern India",
+      "Srinagar"
+    ],
+    "shortSummary": "Sixteenth-century Qadiri master who established a foundational branch of the Qadiriyya order in late Chak-era Kashmir.",
+    "slug": "sayyid-ismail-shami-kashmiri",
+    "teachingCenters": [
+      "Srinagar"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "spiritual-authority-shaykhhood",
+      "contemplation-dhikr",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Introduced the second major stream of the Qadiri silsila into sixteenth-century Kashmir.",
+      "Conferred full Qadiri initiatic authority upon his Kashmiri deputy Mir Nazuk Niyazi."
+    ],
+    "transmissionRoleLabel": "Regional Qadiri Transmitter",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Hazrat Mir Nazuk Niyazi Qadiri",
+      "Mir Nazuk Qadiri Kashmiri"
+    ],
+    "archiveId": "SSC-MPA-0070",
+    "biography": "Mir Nazuk Niyazi (d. 1614) was a prominent Kashmiri Qadiri shaykh active in Srinagar and Qazigund who received khilafat from Sayyid Ismail Shami and consolidated the Qadiri order in early Mughal Kashmir.",
+    "birthPlace": "Kashmir Valley",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Srinagar, Kashmir (with associated shrine tradition in Qazigund)",
+    "chronologyNote": "Initiated in late sixteenth-century Srinagar by Sayyid Ismail Shami; died in 1023 AH / 1614 CE during the reign of Emperor Jahangir.",
+    "civilizationalImpacts": [
+      "Institutionalized the Shami-Niyazi Qadiri branch across Srinagar and southern Kashmir during Mughal rule.",
+      "Anchored sober Qadiri devotional practice within Kashmiri urban and rural khanaqah life."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1614,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Custodianship of the Kashmiri Qadiri silsila",
+      "Ethical self-effacement (niyaz) and humility",
+      "Integration of obligatory law and inner dhikr",
+      "Sustained spiritual retreat (khalwah) and vigils"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By rooting Sayyid Ismail Shami's Qadiri lineage in local Kashmiri soil, Mir Nazuk Niyazi transformed an itinerant initiation into a durable hereditary and spiritual institution. His centers of teaching in Srinagar and Qazigund linked urban artisans and scholars with rural travelers along the Pir Panjal route, paving the way for the broader expansion of Qadiri piety in seventeenth-century Mughal Kashmir.",
+      "contemporaryRelevance": "Recognized in Kashmiri historical scholarship as the decisive indigenous custodian who domesticated the second wave of Qadiri Sufism in the Valley during the Chak-Mughal transition.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Mir Yusuf Niyazi",
+          "relationship": "Eldest son and designated Qadiri successor (sajjada-nishin)",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Local oral traditions link his retreats and shrine memory both to central Srinagar (Khanyar) and to Qazigund in southern Kashmir, reflecting his dual geographic sphere of teaching along the southern Valley corridor.",
+        "historicalEvidence": "His death date (1023 AH / 1614 CE), initiatic bond with Sayyid Ismail Shami, and family succession are documented in Baba Dawood Mishkati's Asrar al-Abrar (1653) and Khwaja Muhammad Azam Dedamari's Waqiat-i-Kashmir (1747).",
+        "philosophicalCommentary": "Exemplified the classical Qadiri synthesis of outward juridical rectitude, ascetic simplicity, and inward heartfelt supplication symbolized by his cognomen 'Niyazi.'",
+        "traditionalNarrative": "Revered in Kashmiri hagiographies for miraculous discernment (firasat), nocturnal tearful devotions, and unfailing hospitality toward indigent seekers without accepting royal land grants."
+      },
+      "extendedBiography": "Mir Nazuk Niyazi flourished in Kashmir during the transition from Chak sovereignty to Mughal imperial rule, emerging as the principal local custodian of the Qadiri branch introduced by Sayyid Ismail Shami. Initiated in Srinagar during Shami's late sixteenth-century sojourn, Niyazi received his master's formal khilafat and adopted the devotional epithet 'Niyazi,' signifying humility before God.\n\nFollowing his teacher's departure from the Valley, Niyazi maintained spiritual centers in Srinagar and Qazigund in southern Kashmir. Praised in Baba Dawood Mishkati's Asrar al-Abrar and Khwaja Muhammad Azam Dedamari's Waqiat-i-Kashmir for his fidelity to prophetic sunnah, ascetic discipline, and sober Qadiri dhikr, he died in 1023 AH (1614 CE) and passed his sajjada to his son Mir Yusuf Niyazi.",
+      "historicalControversies": "Maintained strict political neutrality during the Mughal conquest of Kashmir (1586) and subsequent administrative reorganizations under Akbar and Jahangir, preserving his khanaqah's autonomy from imperial patronage politics.",
+      "majorTeachings": [
+        "Cultivation of utter poverty and supplicant humility (niyaz) before Divine Majesty.",
+        "Harmonization of obligatory ritual law (sharia) with continuous remembrance of the heart.",
+        "Moral service to disciples and wayfarers free from sectarian partisanship."
+      ],
+      "manuscriptsTextualHeritage": "Mir Nazuk Niyazi did not leave extant authored books; his biography, sayings, and silsila records were transmitted orally through the Niyazi Qadiri circle and codified in major Persian Kashmiri biographical manuscripts, notably Mishkati's Asrar al-Abrar (1653), Dedamari's Waqiat-i-Kashmir (1747), and Khuihami's Tarikh-i-Hasan.",
+      "philosophicalContributions": [
+        "Modelled an ethos of humble self-effacement (niyaz) that harmonized cosmopolitan Qadiri spirituality with Kashmiri ascetic sensibilities.",
+        "Consolidated stable khanaqah pedagogy bridging urban Srinagar and southern Kashmir's agrarian towns."
+      ],
+      "primarySources": [
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1160 AH / 1747 CE), biographical notice on Mir Nazuk Niyazi.",
+          "note": "Primary eighteenth-century historical notice detailing his Qadiri khilafat, centres of activity, and death in 1023 AH / 1614 CE.",
+          "sourceType": "Regional Historical & Biographical Chronicle"
+        },
+        {
+          "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1063 AH / 1653 CE).",
+          "note": "Near-contemporary seventeenth-century Kashmiri Sufi tadhkira recording his discipleship under Sayyid Ismail Shami.",
+          "sourceType": "Persian Sufi Tadhkira Manuscript"
+        },
+        {
+          "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan, vol. 3: Asrar al-Akhyar.",
+          "note": "Preserves local shrine and genealogical traditions of the Niyazi Qadiri family in Srinagar and Qazigund.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Aditya Prakashan / Bharatiya Kala Prakashan",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "G.M.D. Sufi",
+          "publication": "University of the Punjab",
+          "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+          "year": "1948"
+        }
+      ],
+      "spiritualPractices": [
+        "Periodic forty-day secluded retreats (chilla / khalwah) devoted to nocturnal vigils and fasting.",
+        "Congregational and silent Qadiri dhikr circles accompanied by ethical instruction (adab)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Sayyid Ismail Shami",
+          "relationship": "Initiating Qadiri shaykh who conferred full khilafat upon him in Srinagar",
+          "slug": "sayyid-ismail-shami-kashmiri"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abd al-Qadir al-Jilani -> Syrian-Indian Qadiri masters -> Sayyid Ismail Shami -> Mir Nazuk Niyazi -> Mir Yusuf Niyazi and Kashmiri Qadiri successors.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Qadiriyya (Niyazi Branch of Kashmir)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Hazrat Mir",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal Kashmiri khalifa of Sayyid Ismail Shami and institutionalizer of the Niyazi Qadiri line in Srinagar and Qazigund.",
+        "isDisputed": false,
+        "role": "Lineage Custodian",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Mir Nazuk Niyazi",
+    "originalScriptName": "میر نازک نیازی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan (Asrar al-Akhyar)"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar",
+      "Qazigund"
+    ],
+    "shortSummary": "Kashmiri Qadiri lineage custodian and disciple of Sayyid Ismail Shami who rooted Qadiri spiritual transmission in Srinagar.",
+    "slug": "mir-nazuk-niyazi",
+    "teachingCenters": [
+      "Srinagar",
+      "Qazigund"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "contemplation-dhikr",
+      "khalwah-spiritual-retreat",
+      "adab-spiritual-etiquette",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Received Qadiri khilafat in Srinagar directly from the visiting master Sayyid Ismail Shami.",
+      "Transmitted the Niyazi Qadiri lineage to family successors in early Mughal Kashmir."
+    ],
+    "transmissionRoleLabel": "Kashmiri Qadiri Lineage Custodian",
+    "verificationStatus": "verified"
+  }
+]

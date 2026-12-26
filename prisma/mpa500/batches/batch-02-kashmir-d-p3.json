@@ -1,0 +1,576 @@
+[
+  {
+    "alternateNames": [
+      "Muhammad Muhsin Fani",
+      "Shaykh Muhsin Fani Kashmiri",
+      "Mulla Muhsin Kashmiri"
+    ],
+    "archiveId": "SSC-MPA-0112",
+    "biography": "Mughal-era Kashmiri jurist, Persian poet, and disciple of Shaykh Muhibbullah Ilahabadi who taught Ibn Arabi's metaphysics and mentored Ghani Kashmiri in Srinagar.",
+    "birthPlace": "Srinagar, Kashmir",
+    "birthYear": 1615,
+    "birthYearApprox": true,
+    "burialLocation": "Srinagar, Kashmir",
+    "chronologyNote": "c. 1024–1081 AH / c. 1615–1671 CE",
+    "civilizationalImpacts": [
+      "Established a vibrant seminar of Akbari metaphysics and Sabk-i Hindi poetics in seventeenth-century Srinagar.",
+      "Bridged North Indian Chishti-Akbari philosophical circles with Kashmir's Persianate intellectual tradition."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1671,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Wahdat al-wujud (Akbari unity of being)",
+      "Epistemological harmony of intellect and unveiling",
+      "Poetic allegory of divine love (naz wa niyaz)",
+      "Universal theophany across created forms"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Persian Lyric Poetry (Diwan)",
+          "note": "Collection of philosophical ghazals and rubaiyat reflecting Sabk-i Hindi aesthetics and Akbari metaphysics.",
+          "originalTitle": "دیوان فانی",
+          "title": "Diwan-i Fani"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Mystical-Philosophical Mathnawi",
+          "note": "Composed c. 1657 on the model of Nizami's Makhzan al-Asrar, exploring cosmology, ethics, and contemplative gnosis.",
+          "originalTitle": "مصدر الآثار",
+          "title": "Masdar al-Athar"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Allegorical Mathnawi",
+          "note": "Persian verse narratives examining spiritual longing, divine beauty, and Kashmiri cultural topography.",
+          "originalTitle": "میخانہ و ناز و نیاز",
+          "title": "Maykhana and Naz wa Niyaz"
+        }
+      ],
+      "civilizationalInfluence": "Mulla Muhsin Fani served as a vital intellectual conduit linking the Akbari metaphysical school of Allahabad—led by Shaykh Muhibbullah Ilahabadi and patronized by Dara Shukoh—with the literary and scholarly elite of Mughal Kashmir. His open teaching circle in Srinagar shaped a generation of Kashmiri Persian poets, preeminently Mulla Muhammad Tahir Ghani Kashmiri, embedding Akbari ontology within the Indian style (Sabk-i Hindi) of Persian poetics.",
+      "contemporaryRelevance": "Fani's life and corpus illuminate cosmopolitan intellectual exchange across Mughal South Asia and Central Asia, while modern critical scholarship on his biography clarifies the historiographical distinction between his authentic Akbari poetry and the misattributed comparative-religion text Dabistan-i Madhahib.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Mulla Muhammad Tahir Ghani Kashmiri",
+          "relationship": "Principal literary and philosophical pupil in Srinagar",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Haji Muhammad Aslam Salim Kashmiri",
+          "relationship": "Poetic student in Fani's Srinagar literary circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Early Orientalists beginning with Sir William Jones attributed the comparative religious survey Dabistan-i Madhahib to Mulla Muhsin Fani based on a misreading of a poetic citation in its preface; modern Iranian and South Asian textual scholarship assigns the Dabistan instead to the Azari-Zoroastrian author Kaykhusraw Isfandiyar (Mobad Shah).",
+        "historicalEvidence": "Mughal literary tadhkiras including Sher Khan Lodi's Mirat al-Khayal (1690), Sarkhush's Kalimat al-Shuara, and Dedamari's Waqiat-i-Kashmir (1747) corroborate his service as sadr of Allahabad, his discipleship under Muhibbullah Ilahabadi, his dismissal after the Balkh campaign, and his death in Srinagar in 1081 AH / 1671 CE.",
+        "philosophicalCommentary": "Fani's mathnawis translate Shaykh Muhibbullah Ilahabadi's uncompromising interpretation of Ibn Arabi's Fusus al-Hikam into accessible Persian poetic allegories of divine self-disclosure (tajalli).",
+        "traditionalNarrative": "Kashmiri biographical memory portrays Fani as an independent-minded sage who abandoned courtly ambition after returning to Srinagar, welcoming jurists, ascetics, and poets alike to his garden salon without sectarian prejudice."
+      },
+      "extendedBiography": "Born in Srinagar around 1615, Mulla Muhsin Fani trained in Kashmir before serving as Mughal sadr of Allahabad under Shah Jahan. In Allahabad he became an intimate disciple of Shaykh Muhibbullah Ilahabadi, the preeminent Chishti-Sabiri exponent of Ibn Arabi's metaphysics, integrating Akbari ontology with Persian philosophical poetics.\n\nDismissed from judicial office after a panegyric of his was found in the library of the Uzbek ruler Nazr Muhammad Khan at Balkh, Fani retired to Srinagar on an imperial stipend. There he led an influential study circle in Akbari metaphysics and Sabk-i Hindi verse, mentoring Mulla Tahir Ghani Kashmiri and composing mathnawis such as Masdar al-Athar until his death in 1671.",
+      "historicalControversies": "During his lifetime, conservative ulama criticized Fani's outspoken advocacy of Muhibbullah Ilahabadi's doctrine of wahdat al-wujud and his unconventional personal comportment in Srinagar. Posthumously, his legacy became entangled in a major philological controversy over the authorship of Dabistan-i Madhahib, now resolved against his authorship by critical manuscript analysis.",
+      "majorTeachings": [
+        "All phenomenal multiplicity constitutes the continuous self-disclosure (tajalli) of the One Real (al-Haqq) across gradations of existence.",
+        "Discursive legal learning remains incomplete without experiential unveiling (kashf) cultivated under a realized metaphysical master.",
+        "Poetic metaphor serves as a disciplined vehicle for articulating ontological paradoxes that exceed literal theological prose."
+      ],
+      "manuscriptsTextualHeritage": "Manuscripts of Fani's Diwan and his four mathnawis (Masdar al-Athar, Naz wa Niyaz, Maykhana, and Haft Akhtar) survive in Srinagar, Rampur, Lahore, and Tehran collections; critical editions of his Masnawiyat-i Fani and Diwan were published in the twentieth century by Kashmiri and Iranian philologists.",
+      "philosophicalContributions": [
+        "Synthesized Shaykh Muhibbullah Ilahabadi's Chishti-Sabiri Akbari commentary tradition with seventeenth-century Kashmiri Persianate poetics.",
+        "Formulated poetic cosmologies in Masdar al-Athar examining the metaphysical correspondence between microcosmic heart and macrocosmic manifestation."
+      ],
+      "primarySources": [
+        {
+          "citation": "Sher Khan Lodi, Mirat al-Khayal (completed 1690–1691)",
+          "note": "Early Mughal literary tadhkira providing a near-contemporary account of Fani's career and study with Muhibbullah Ilahabadi.",
+          "sourceType": "Biographical Tadhkira"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)",
+          "note": "Records Fani's Srinagar teaching circle, disciples, and burial in Kashmir.",
+          "sourceType": "Regional Chronicle & Tadhkira"
+        },
+        {
+          "citation": "Mulla Muhsin Fani Kashmiri, Masnawiyat-i Fani (Srinagar / Tehran critical editions)",
+          "note": "Primary poetic corpus containing Masdar al-Athar, Maykhana, Naz wa Niyaz, and Haft Akhtar.",
+          "sourceType": "Authored Poetic Corpus"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. II",
+          "year": "1983"
+        },
+        {
+          "author": "G. M. D. Sufi",
+          "publication": "University of the Panjab",
+          "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+          "year": "1949"
+        },
+        {
+          "author": "Fath-Allah Mojtabai",
+          "publication": "Encyclopaedia Iranica",
+          "title": "Dabestan-e Mazaheb",
+          "year": "1993"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative meditation on divine unity (muraqaba-yi wahdat) informed by Chishti-Sabiri pedagogy.",
+        "Reflective composition and audition of philosophical Persian verse as an exercise in spiritual refinement."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Shaykh Muhibbullah Ilahabadi",
+          "relationship": "Initiating Chishti-Sabiri master and preceptor in Akbari metaphysics at Allahabad",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Mulla Yaqub Sarfi's Kashmiri scholarly successors",
+          "relationship": "Early scholastic and literary formation in Srinagar",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh Muhibbullah Ilahabadi -> Shaykh Abu Said Gangohi -> Chishti-Sabiri and Akbari metaphysical transmission -> Mulla Muhsin Fani Kashmiri -> Srinagar literary-philosophical circle",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishti-Sabiri / Akbariyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Mulla",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Transmitted Shaykh Muhibbullah Ilahabadi's school of Ibn Arabi's metaphysics to Srinagar.",
+        "isDisputed": false,
+        "role": "Akbari Commentator & Transmitter",
+        "slug": "akbariyya"
+      },
+      {
+        "affiliationNote": "Initiated disciple of the Chishti-Sabiri master Shaykh Muhibbullah Ilahabadi in Allahabad.",
+        "isDisputed": false,
+        "role": "Initiated Disciple",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Mulla Muhsin Fani Kashmiri",
+    "originalScriptName": "ملا محسن فانی کشمیری",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Mulla Muhsin Fani, Diwan-i Fani and Masnawiyat",
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)",
+      "Sher Khan Lodi, Mirat al-Khayal (1690)"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar",
+      "Allahabad",
+      "Balkh"
+    ],
+    "shortSummary": "Seventeenth-century Kashmiri poet-philosopher who transmitted Akbari metaphysics from Allahabad to Srinagar.",
+    "slug": "mulla-muhsin-fani-kashmiri",
+    "teachingCenters": [
+      "Srinagar"
+    ],
+    "themes": [
+      "unity-of-being",
+      "ontology-metaphysics",
+      "philosophy-mystical-thought",
+      "poetry-artistic-expression"
+    ],
+    "transmissionNotes": [
+      "Initiated into Chishti-Sabiri Akbari metaphysics by Shaykh Muhibbullah Ilahabadi.",
+      "Mentored Mulla Tahir Ghani Kashmiri and Zafar Khan Ahsan in Srinagar's literary circle."
+    ],
+    "transmissionRoleLabel": "Akbari Poet-Philosopher & Chishti-Sabiri Transmitter",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Muhammad Azam Didamari",
+      "Muwarrikh-i Azami",
+      "Khwaja Muhammad Azam Kashmiri"
+    ],
+    "archiveId": "SSC-MPA-0113",
+    "biography": "Srinagar-born Naqshbandi-Mujaddidi master and historiographer whose Persian chronicle Waqiat-i-Kashmir (1747) preserved comprehensive biographies of Kashmir's Sufi saints, Rishis, and scholars.",
+    "birthPlace": "Dedamar, Srinagar, Kashmir",
+    "birthYear": 1691,
+    "birthYearApprox": false,
+    "burialLocation": "Dedamar, Srinagar, Kashmir",
+    "chronologyNote": "1102–1179 AH / 1691–1765 CE",
+    "civilizationalImpacts": [
+      "Authored Waqiat-i-Kashmir (1747), integrating political chronology with a systematic Sufi tadhkira of Kashmir.",
+      "Consolidated Naqshbandi-Mujaddidi scholarly networks in Srinagar during late Mughal and early Afghan rule."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1765,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Naqshbandi-Mujaddidi adherence to sunna",
+      "Historiographical preservation of saintly memory",
+      "Silent remembrance (dhikr-i khafi) and sobriety",
+      "Integration of sharia scholarship and suluk"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Historical Chronicle & Sufi Tadhkira",
+          "note": "Completed in 1160 AH / 1747 CE (also titled Tarikh-i-Azami); pairs political reigns with verified notices of Kashmiri mystics, Rishis, and ulama.",
+          "originalTitle": "واقعات کشمیر (تاریخ اعظمی)",
+          "title": "Waqiat-i-Kashmir (Tarikh-i-Azami)"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Sufi Hagiography (Malfuzat/Manaqib)",
+          "note": "Spiritual biography and teachings of his Naqshbandi-Mujaddidi master Khwaja Muhammad Murad Tang.",
+          "originalTitle": "فیض مراد",
+          "title": "Fayd-i Murad"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Sufi Treatise",
+          "note": "Manual on Naqshbandi contemplative discipline and ethical purification, alongside his treatise Ashjar al-Khuld.",
+          "originalTitle": "تجربات الطالبین",
+          "title": "Tajribat al-Talibin"
+        }
+      ],
+      "civilizationalInfluence": "Dedamari reshaped Kashmiri historiography by elevating spiritual and intellectual biography to co-equal stature with dynastic politics. His Waqiat-i-Kashmir became the indispensable baseline archive for all subsequent Persian, Urdu, and modern academic histories of Sufism in Kashmir, preserving notices of scores of indigenous Rishi ascetics, Kubrawi masters, Suhrawardi scholars, and Uwaysi poets that would otherwise have been lost.",
+      "contemporaryRelevance": "Modern historians of South Asian Islam and Kashmir studies rely continuously on Waqiat-i-Kashmir for cross-checking earlier hagiographies such as Asrar al-Abrar and Noornama and for reconstructing eighteenth-century Srinagar's urban intellectual life.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Khwaja Muhammad Aslam Mun'ami",
+          "relationship": "Son, spiritual student, and continuation historian (author of Gawhar-i Alam)",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians such as Abdul Qaiyum Rafiqi and Chitralekha Zutshi note that while Dedamari exercises strong chronological care, his Naqshbandi-Mujaddidi commitment occasionally colors his framing of earlier syncretic or ecstatic Kashmiri ascetics in orthodox sharia-compliant terms.",
+        "historicalEvidence": "Autobiographical colophons in Waqiat-i-Kashmir (1160 AH / 1747 CE), his son Khwaja Muhammad Aslam's Gawhar-i Alam, and Pir Ghulam Hasan Khuihami's Tarikh-i-Hasan establish his exact birth, teachers, works, and death in 1179 AH / 1765 CE.",
+        "philosophicalCommentary": "Dedamari views sacred history itself as an ethical mirror in which the continuity of awliya and ulama sustains social coherence amid dynastic decline.",
+        "traditionalNarrative": "Kashmiri scholarly tradition honors him as Muwarrikh-i Azami (the Great Chronicler) and a saintly ascetic of Dedamar whose household harmonized Naqshbandi silent contemplation with meticulous archival learning."
+      },
+      "extendedBiography": "Born in 1691 in the Dedamar quarter of Srinagar, Khwaja Muhammad Azam studied jurisprudence, hadith, and Persian letters under Srinagar's leading scholars. He entered the spiritual tutelage of Khwaja Muhammad Murad Tang, a Kashmiri master of the Naqshbandi-Mujaddidi lineage from Sirhind, combining sober contemplative discipline with rigorous historical inquiry.\n\nIn 1747 he completed Waqiat-i-Kashmir (Tarikh-i-Azami), organizing Kashmir's history by pairing each dynastic era with biographical notices of contemporary Kubrawi, Suhrawardi, Rishi, Naqshbandi, and Uwaysi saints. Alongside hagiographical works such as Fayd-i Murad, his chronicle became an indispensable source for Kashmiri intellectual history prior to his death in 1765.",
+      "historicalControversies": "Living through the turbulent transition from late Mughal to Durrani Afghan administration in Kashmir, Dedamari navigated sectarian and political instability by maintaining scholarly neutrality in his political narrative while defending sober Naqshbandi adherence to Prophetic sunna against antinomian excesses.",
+      "majorTeachings": [
+        "Authentic mystical realization requires strict alignment between inward contemplative states and outward adherence to the Prophetic sunna.",
+        "Recording the verified lives of saints and scholars is a collective religious duty that transmits ethical exemplars across generations.",
+        "Silent remembrance of the heart (dhikr-i khafi) cultivates perpetual divine awareness amid ordinary civic and scholarly responsibilities."
+      ],
+      "manuscriptsTextualHeritage": "Numerous eighteenth- and nineteenth-century Persian manuscripts of Waqiat-i-Kashmir survive in the Oriental Research Library (Srinagar), British Library, Khuda Bakhsh Library, and Lahore; the Persian text was lithographed at Lahore in 1886 and translated into Urdu by Khwaja Hamid Yazdani and Shams-ud-Din Ahmad.",
+      "philosophicalContributions": [
+        "Developed a dual-register historiographical method synchronizing political chronology with regional sacred prosopography.",
+        "Articulated Naqshbandi-Mujaddidi spiritual psychology in eighteenth-century Kashmiri Persian prose manuals."
+      ],
+      "primarySources": [
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (completed 1160 AH / 1747 CE)",
+          "note": "Author's primary historical and biographical compendium dedicated to the Mughal era through 1747.",
+          "sourceType": "Authored Historical Chronicle & Tadhkira"
+        },
+        {
+          "citation": "Khwaja Muhammad Murad Tang, Tuhfat al-Fuqara",
+          "note": "Naqshbandi-Mujaddidi biographical work composed by Dedamari's spiritual master in Srinagar.",
+          "sourceType": "Sufi Tadhkira"
+        },
+        {
+          "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan (Vol. III: Asrar al-Akhyar)",
+          "note": "Nineteenth-century Kashmiri chronicle preserving biographical particulars of Dedamari's life, works, and burial in Srinagar.",
+          "sourceType": "Regional Chronicle & Tadhkira"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Chitralekha Zutshi",
+          "publication": "Oxford University Press",
+          "title": "Kashmir's Contested Pasts: Narratives, Sacred Geographies, and the Historical Imagination",
+          "year": "2014"
+        },
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Bharatiya Vidya Prakashan",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+          "year": "1994"
+        }
+      ],
+      "spiritualPractices": [
+        "Naqshbandi silent remembrance of the heart (dhikr-i khafi) and meditative vigilance (muraqaba).",
+        "Disciplined spiritual companionship (suhbah) and textual study of Prophetic hadith and saintly manaqib."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Khwaja Muhammad Murad Tang",
+          "relationship": "Initiating Naqshbandi-Mujaddidi shaykh in Srinagar (author of Tuhfat al-Fuqara)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Mulla Abd al-Nabi Kashmiri",
+          "relationship": "Teacher in Islamic jurisprudence, hadith, and rational sciences in Srinagar",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh Ahmad Sirhindi -> Khwaja Muhammad Masum Sirhindi -> Kashmiri Naqshbandi-Mujaddidi deputies -> Khwaja Muhammad Murad Tang -> Khwaja Muhammad Azam Dedamari",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Mujaddidiyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Khwaja",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Leading eighteenth-century Naqshbandi scholar-chronicler of Srinagar.",
+        "isDisputed": false,
+        "role": "Initiated Master & Chronicler",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Initiated via Khwaja Muhammad Murad Tang into the Sirhindi Mujaddidi branch in Kashmir.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "mujaddidiyya"
+      }
+    ],
+    "name": "Khwaja Muhammad Azam Dedamari",
+    "originalScriptName": "خواجہ محمد اعظم دیدہ مری",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)",
+      "Khwaja Muhammad Azam Dedamari, Fayd-i Murad",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar"
+    ],
+    "shortSummary": "Eighteenth-century Kashmiri Naqshbandi-Mujaddidi scholar and author of the foundational chronicle Waqiat-i-Kashmir.",
+    "slug": "khwaja-muhammad-azam-dedamari",
+    "teachingCenters": [
+      "Srinagar"
+    ],
+    "themes": [
+      "education-knowledge-preservation",
+      "silsila-lineage-transmission",
+      "contemplation-dhikr",
+      "jurisprudence-fiqh"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Naqshbandi-Mujaddidi path by Khwaja Muhammad Murad Tang in Srinagar.",
+      "Transmitted Naqshbandi scholarship and historical method to his son Khwaja Muhammad Aslam."
+    ],
+    "transmissionRoleLabel": "Naqshbandi-Mujaddidi Master & Sufi Historiographer",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sayyid Muhammad Amin Mantqi",
+      "Sayyid Amin Woysi",
+      "Sayyid Amin Owaisi Kashmiri"
+    ],
+    "archiveId": "SSC-MPA-0114",
+    "biography": "Srinagar-based Uwaysi contemplative and bilingual Persian-Kashmiri poet whose ecstatic vernacular verses articulated self-effacement and divine immanence outside formal tariqa structures.",
+    "birthPlace": "Srinagar, Kashmir",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Srinagar, Kashmir",
+    "chronologyNote": "d. 1096 AH / 1685 CE",
+    "civilizationalImpacts": [
+      "Bridged earlier Kashmiri vakh asceticism and classical Kashmiri Sufi lyric poetry in the seventeenth century.",
+      "Demonstrated the vitality of non-institutional Uwaysi contemplation alongside Srinagar's formal Sufi orders."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1685,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Uwaysi interior initiation without living pir",
+      "Immanent divine presence within the heart",
+      "Fana (annihilation of egoic selfhood)",
+      "Vernacular Kashmiri poetic gnosis (irfan)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Vernacular Kashmiri & Persian Mystical Verse",
+          "note": "Aphoristic Kashmiri mystical lyrics and Persian ghazals transmitted through Kashmiri Sufi song collections and literary anthologies.",
+          "originalTitle": "کلام اویسی (اشعار کشمیری و فارسی)",
+          "title": "Kalam-i Owaisi (Kashmiri and Persian Mystical Lyrics)"
+        }
+      ],
+      "civilizationalInfluence": "Sayyid Muhammad Amin Owaisi occupies a pivotal transitional station in Kashmiri literary civilization between the fourteenth- and fifteenth-century contemplative vakhs and shrukhs of Lal Ded and Shaykh Nur-ud-Din Wali and the eighteenth- and nineteenth-century efflorescence of Kashmiri Sufi lyric poetry (sufiana kalam and watsun). By articulating Islamic monistic gnosis in supple spoken Kashmiri, he expanded vernacular poetic vocabulary for interior spiritual psychology.",
+      "contemporaryRelevance": "Owaisi's surviving Kashmiri verses remain prized in regional literary histories and Sufi vocal assemblies as early specimens of classical Kashmiri mystical lyricism and non-sectarian inward contemplation.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Because Owaisi left no compiled autograph divan, nineteenth- and twentieth-century Kashmiri anthologists occasionally conflated certain oral vernacular quatrains between Owaisi and contemporary seventeenth-century mystics, requiring careful philological sifting.",
+        "historicalEvidence": "Khwaja Muhammad Azam Dedamari's Waqiat-i-Kashmir (1747), written within six decades of Owaisi's death, documents his Sayyid family background in Srinagar, his Uwaysi solitary discipline, his poetic gift, and his killing during civic disturbances in Srinagar in 1096 AH / 1685 CE, corroborated by Khuihami's Tarikh-i-Hasan.",
+        "philosophicalCommentary": "Owaisi's vernacular verses emphasize immediate self-knowledge (marifat al-nafs) and the dissolution of conceptual duality through inward love rather than scholastic disputation.",
+        "traditionalNarrative": "Kashmiri hagiographical memory venerates him as an absorbed Uwaysi martyr of divine love who received direct spiritual nurture from the Prophetic presence in seclusion without entering any worldly hospice hierarchy."
+      },
+      "extendedBiography": "Active in seventeenth-century Srinagar, Sayyid Muhammad Amin Owaisi belonged to a prominent Sayyid family yet renounced social rank for solitary contemplation. Eschewing formal initiation under a living institutional pir, he exemplified the Uwaysi path of inward spiritual guidance through prolonged seclusion and meditative absorption.\n\nOwaisi enriched Kashmiri mystical literature by composing vernacular Kashmiri lyrics alongside Persian verse, rendering unitative metaphysics into intimate local idioms of longing and self-effacement. As documented in Dedamari's Waqiat-i-Kashmir, he was killed during urban unrest in Srinagar in 1685, leaving an enduring legacy in Kashmir's Sufi poetic memory.",
+      "historicalControversies": "While his refusal to submit to an institutional living shaykh placed him outside conventional khanqah hierarchies, Kashmiri tadhkira writers such as Dedamari recognized the legitimacy of his Uwaysi state; his tragic death in 1685 stemmed from broader urban factional violence in Mughal Srinagar under Governor Ibrahim Khan rather than doctrinal prosecution.",
+      "majorTeachings": [
+        "True spiritual initiation may unfold directly within the purified heart through Uwaysi orientation toward the Prophetic spirit.",
+        "Annihilation of egoic pretension (fana) unveils the Beloved as intimately present within consciousness rather than spatially distant.",
+        "Mother-tongue poetic utterance carries authentic metaphysical gnosis directly to seekers beyond courtly Persianate circles."
+      ],
+      "manuscriptsTextualHeritage": "Owaisi's poetry circulated primarily through Kashmiri Sufi poetic bayaz notebooks, Persian tadhkira citations (notably Waqiat-i-Kashmir), and oral Kashmiri sufiana performance lineages before being gathered and analyzed in modern Kashmiri literary histories by Abdul Ahad Azad, Triloki Nath Raina, and Shafi Shauq.",
+      "philosophicalContributions": [
+        "Vernacularized Akbari and Uwaysi themes of inward theophany into seventeenth-century Kashmiri lyric prosody.",
+        "Demonstrated an experiential phenomenology of non-intermediated spiritual transmission within Mughal Kashmir."
+      ],
+      "primarySources": [
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)",
+          "note": "Earliest major Persian biographical notice recording Sayyid Muhammad Amin Owaisi's life, Uwaysi orientation, and death in 1096 AH / 1685 CE.",
+          "sourceType": "Regional Chronicle & Tadhkira"
+        },
+        {
+          "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan (Vol. III: Asrar al-Akhyar)",
+          "note": "Preserves biographical traditions on Owaisi's seclusion, poetry, and shrine in Srinagar.",
+          "sourceType": "Regional Hagiographical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Triloki Nath Raina",
+          "publication": "Sahitya Akademi",
+          "title": "A History of Kashmiri Literature",
+          "year": "2002"
+        },
+        {
+          "author": "Shafi Shauq",
+          "publication": "Ali Mohammad & Sons",
+          "title": "Kashmiri Literature: History and Criticism",
+          "year": "2016"
+        },
+        {
+          "author": "G. M. D. Sufi",
+          "publication": "University of the Panjab",
+          "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+          "year": "1949"
+        }
+      ],
+      "spiritualPractices": [
+        "Prolonged solitary retreat (khalwa) and silent inward orientation toward spiritual presence.",
+        "Composition and contemplative chanting of vernacular Kashmiri and Persian mystical lyrics."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Prophet Muhammad (via Uwaysi ruhani nisbat)",
+          "relationship": "Direct inward Uwaysi spiritual orientation without a living bodily pir, as recorded in Kashmiri tadhkiras",
+          "slug": "prophet-muhammad"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Inward Uwaysi spiritual transmission (ruhani tarbiyat) without living institutional intermediary -> Sayyid Muhammad Amin Owaisi -> Kashmiri vernacular Sufi poetic corpus",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Uwaysi Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Sayyid",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Exemplar of solitary Uwaysi contemplation in seventeenth-century Srinagar without formal bay'ah to a living pir.",
+        "isDisputed": false,
+        "role": "Uwaysi Contemplative Poet",
+        "slug": "uwaysi-tradition"
+      }
+    ],
+    "name": "Sayyid Muhammad Amin Owaisi",
+    "originalScriptName": "سید محمد امین اویسی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan (Asrar al-Akhyar)",
+      "Kashmiri vernacular Sufi verse anthologies (Kalam-i Owaisi)"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar"
+    ],
+    "shortSummary": "Seventeenth-century Kashmiri Uwaysi mystic and pioneering vernacular poet of interior gnosis in Srinagar.",
+    "slug": "sayyid-muhammad-amin-owaisi",
+    "teachingCenters": [
+      "Srinagar"
+    ],
+    "themes": [
+      "uwaysi-transmission",
+      "vernacular-mystical-literature",
+      "poetry-artistic-expression",
+      "fana-baqa",
+      "khalwah-spiritual-retreat"
+    ],
+    "transmissionNotes": [
+      "Exemplified non-institutional Uwaysi spiritual guidance through solitary meditation.",
+      "Preserved in Kashmiri oral Sufi lyric repertoire and Dedamari's Waqiat-i-Kashmir."
+    ],
+    "transmissionRoleLabel": "Uwaysi Contemplative & Bilingual Mystical Poet",
+    "verificationStatus": "verified"
+  }
+]
