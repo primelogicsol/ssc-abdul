@@ -13,6 +13,8 @@ interface RegionEntry {
   level: number;
   parent_region_id: string | null;
   display_order: number;
+  description?: string | null;
+  significance?: string | null;
 }
 
 const REGION_DETAILS: Record<string, { description: string; significance: string }> = {
@@ -147,7 +149,9 @@ export default function RegionsPage() {
 
           <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
             {rootRegions.map((region) => {
-              const detail = REGION_DETAILS[region.slug];
+              const fallback = REGION_DETAILS[region.slug];
+              const description = region.description || fallback?.description;
+              const significance = region.significance || fallback?.significance;
               const children = getSubRegions(region.id);
 
               return (
@@ -167,10 +171,14 @@ export default function RegionsPage() {
                           </h3>
                           <ArrowRight className="h-3.5 w-3.5 text-[#AAB0D6]/30 group-hover:text-[#C8A75E] group-hover:translate-x-1 transition-all flex-shrink-0" />
                         </div>
-                        {detail && (
+                        {(description || significance) && (
                           <>
-                            <p className="text-xs text-[#AAB0D6] leading-relaxed mb-1.5 line-clamp-2">{detail.description}</p>
-                            <p className="text-xs text-[#C8A75E]/70 italic leading-relaxed line-clamp-1">{detail.significance}</p>
+                            {description && (
+                              <p className="text-xs text-[#AAB0D6] leading-relaxed mb-1.5 line-clamp-2">{description}</p>
+                            )}
+                            {significance && (
+                              <p className="text-xs text-[#C8A75E]/70 italic leading-relaxed line-clamp-1">{significance}</p>
+                            )}
                           </>
                         )}
                       </div>

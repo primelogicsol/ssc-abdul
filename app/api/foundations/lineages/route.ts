@@ -1,7 +1,5 @@
 import { NextResponse } from 'next/server';
-import { PrismaClient } from '@prisma/client';
-
-const prisma = new PrismaClient();
+import { prisma } from '@/lib/prisma';
 
 export async function GET() {
   try {
@@ -14,12 +12,16 @@ export async function GET() {
         slug: true,
         level: true,
         description: true,
+        lineageType: true,
+        groupLabel: true,
+        founderName: true,
+        foundedPeriod: true,
+        originRegion: true,
         displayOrder: true,
         parentLineageId: true,
       },
     });
 
-    // Map Prisma camelCase fields to snake_case for frontend compatibility
     const mappedLineages = lineages.map((l) => ({
       id: l.id,
       name: l.name,
@@ -27,6 +29,11 @@ export async function GET() {
       level: l.level,
       parent_lineage_id: l.parentLineageId,
       description: l.description,
+      lineage_type: l.lineageType,
+      group_label: l.groupLabel,
+      founder_name: l.founderName,
+      founded_period: l.foundedPeriod,
+      origin_region: l.originRegion,
       display_order: l.displayOrder,
     }));
 

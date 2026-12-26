@@ -1,43 +1,93 @@
 import { NextResponse } from 'next/server';
-import { PrismaClient } from '@prisma/client';
-
-const prisma = new PrismaClient();
+import { prisma } from '@/lib/prisma';
 
 export async function GET() {
   try {
-    const saints = await prisma.saint.findMany({
-      where: { deletedAt: null },
-      orderBy: { name: 'asc' },
-      include: {
-        saintLineages: {
-          include: {
-            lineage: true,
+    const [saints, periods] = await Promise.all([
+      prisma.saint.findMany({
+        where: { deletedAt: null },
+        orderBy: { name: 'asc' },
+        include: {
+          saintLineages: {
+            include: {
+              lineage: true,
+            },
+          },
+          saintThemes: {
+            include: {
+              theme: true,
+            },
+          },
+          dossier: {
+            select: { id: true },
           },
         },
-        saintThemes: {
-          include: {
-            theme: true,
-          },
-        },
-      },
-    });
+      }),
+      prisma.historicalPeriod.findMany({
+        where: { deletedAt: null },
+        orderBy: { displayOrder: 'asc' },
+        select: { id: true, name: true, startYear: true, endYear: true },
+      }),
+    ]);
 
-    // Map Prisma camelCase fields to snake_case for frontend compatibility
+    const periodById = new Map(periods.map((p) => [p.id, p]));
+
+    const resolvePeriodName = (
+      historicalPeriodId: string | null,
+      birthYear: number | null,
+      deathYear: number | null
+    ): string | null => {
+      if (historicalPeriodId && periodById.has(historicalPeriodId)) {
+        return periodById.get(historicalPeriodId)!.name;
+      }
+      const refYear = birthYear ?? (deathYear ? deathYear - 45 : null);
+      if (refYear == null) return null;
+      const matched = periods.find(
+        (p) => refYear >= p.startYear && (p.endYear == null || refYear <= p.endYear)
+      );
+      return matched?.name ?? null;
+    };
+
     const mappedSaints = saints.map((s) => ({
       id: s.id,
+      archive_id: s.archiveId,
       name: s.name,
       slug: s.slug,
+      original_script_name: s.originalScriptName,
+      alternate_names: s.alternateNames,
+      honorific_title: s.honorificTitle,
+      historical_classification: s.historicalClassification,
+      transmission_role_label: s.transmissionRoleLabel,
       birth_year: s.birthYear,
       death_year: s.deathYear,
+      birth_year_approx: s.birthYearApprox,
+      death_year_approx: s.deathYearApprox,
+      chronology_note: s.chronologyNote,
       biography: s.biography,
       short_summary: s.shortSummary,
       region: s.region,
-      region_id: null,
+      region_id: s.regionId,
+      historical_period_id: s.historicalPeriodId,
+      birth_place: s.birthPlace,
+      residence_centers: s.residenceCenters,
+      teaching_centers: s.teachingCenters,
+      burial_location: s.burialLocation,
+      era: resolvePeriodName(s.historicalPeriodId, s.birthYear, s.deathYear),
       is_founder: s.isFounder,
+      doctrinal_concepts: s.doctrinalConcepts,
+      transmission_notes: s.transmissionNotes,
+      civilizational_impacts: s.civilizationalImpacts,
+      primary_sources_brief: s.primarySourcesBrief,
+      connected_modules: Array.isArray(s.connectedModules) ? s.connectedModules : [],
+      verification_status: s.verificationStatus,
+      has_dossier: Boolean(s.dossier?.id),
       lineages: s.saintLineages.map((sl) => ({
         id: sl.lineage.id,
         name: sl.lineage.name,
         slug: sl.lineage.slug,
+        role: sl.role,
+        affiliation_note: sl.affiliationNote,
+        is_disputed: sl.isDisputed,
       })),
       themes: s.saintThemes.map((st) => ({
         id: st.theme.id,

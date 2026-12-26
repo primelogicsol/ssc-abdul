@@ -20,13 +20,16 @@ interface SaintCardProps {
 }
 
 export function SaintCard({ saint, onClick, allRegions }: SaintCardProps) {
-  const lifespan = saint.birth_year && saint.death_year
-    ? `${saint.birth_year}–${saint.death_year} CE`
-    : saint.birth_year
-    ? `b. ${saint.birth_year} CE`
-    : saint.death_year
-    ? `d. ${saint.death_year} CE`
-    : 'Dates unknown';
+  const bPrefix = saint.birth_year_approx ? 'c. ' : '';
+  const dPrefix = saint.death_year_approx ? 'c. ' : '';
+  const lifespan =
+    saint.birth_year && saint.death_year
+      ? `${bPrefix}${saint.birth_year}–${dPrefix}${saint.death_year} CE`
+      : saint.birth_year
+      ? `b. ${bPrefix}${saint.birth_year} CE`
+      : saint.death_year
+      ? `d. ${dPrefix}${saint.death_year} CE`
+      : 'Dates unknown';
 
   const resolvedRegion = (() => {
     if (saint.region) return saint.region;
@@ -42,7 +45,7 @@ export function SaintCard({ saint, onClick, allRegions }: SaintCardProps) {
 
   return (
     <Card
-      className="group relative overflow-hidden glass-panel border-[rgba(255,255,255,0.08)] hover:border-[#C8A75E]/50 glow-gold hover:shadow-xl transition-all duration-300 cursor-pointer"
+      className="group relative h-full flex flex-col overflow-hidden glass-panel border-[rgba(255,255,255,0.08)] hover:border-[#C8A75E]/50 glow-gold hover:shadow-xl transition-all duration-300 cursor-pointer"
       onClick={onClick}
     >
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#C8A75E]/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
@@ -61,9 +64,9 @@ export function SaintCard({ saint, onClick, allRegions }: SaintCardProps) {
               </div>
             )}
             {resolvedRegion && (
-              <div className="flex items-center gap-1">
+              <div className="flex items-center gap-1 min-w-0">
                 <MapPin className="h-3 w-3 shrink-0" />
-                <span className="truncate max-w-[160px]">{resolvedRegion}</span>
+                <span className="truncate max-w-[14rem]">{resolvedRegion}</span>
               </div>
             )}
           </div>

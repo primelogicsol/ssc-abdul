@@ -442,26 +442,81 @@ model MediaTrack {
 }
 
 model Saint {
-  id            String         @id @default(uuid())
-  slug          String         @unique @default("")
-  name          String
-  birthYear     Int?           @map("birth_year")
-  deathYear     Int?           @map("death_year")
-  biography     String?
-  shortSummary  String?        @map("short_summary")
-  region        String?
-  isFounder     Boolean        @default(false) @map("is_founder")
-  deletedAt     DateTime?      @map("deleted_at")
-  createdAt     DateTime       @default(now()) @map("created_at")
-  updatedAt     DateTime       @updatedAt @map("updated_at")
-  saintLineages SaintLineage[]
-  saintThemes   SaintTheme[]
+  id                       String            @id @default(uuid())
+  archiveId                String?           @unique @map("archive_id")
+  slug                     String            @unique @default("")
+  name                     String
+  originalScriptName       String?           @map("original_script_name")
+  alternateNames           String[]          @default([]) @map("alternate_names")
+  honorificTitle           String?           @map("honorific_title")
+  historicalClassification String            @default("spiritual_master") @map("historical_classification")
+  transmissionRoleLabel    String?           @map("transmission_role_label")
+  birthYear                Int?              @map("birth_year")
+  deathYear                Int?              @map("death_year")
+  birthYearApprox          Boolean           @default(false) @map("birth_year_approx")
+  deathYearApprox          Boolean           @default(false) @map("death_year_approx")
+  chronologyNote           String?           @map("chronology_note")
+  biography                String?
+  shortSummary             String?           @map("short_summary")
+  region                   String?
+  regionId                 String?           @map("region_id")
+  historicalPeriodId       String?           @map("historical_period_id")
+  birthPlace               String?           @map("birth_place")
+  residenceCenters         String[]          @default([]) @map("residence_centers")
+  teachingCenters          String[]          @default([]) @map("teaching_centers")
+  burialLocation           String?           @map("burial_location")
+  isFounder                Boolean           @default(false) @map("is_founder")
+  doctrinalConcepts        String[]          @default([]) @map("doctrinal_concepts")
+  transmissionNotes        String[]          @default([]) @map("transmission_notes")
+  civilizationalImpacts    String[]          @default([]) @map("civilizational_impacts")
+  primarySourcesBrief      String[]          @default([]) @map("primary_sources_brief")
+  connectedModules         Json              @default("[]") @map("connected_modules")
+  verificationStatus       String            @default("verified") @map("verification_status")
+  deletedAt                DateTime?         @map("deleted_at")
+  createdAt                DateTime          @default(now()) @map("created_at")
+  updatedAt                DateTime          @updatedAt @map("updated_at")
+  regionRef                Region?           @relation("SaintPrimaryRegion", fields: [regionId], references: [id])
+  historicalPeriod         HistoricalPeriod? @relation("SaintHistoricalPeriod", fields: [historicalPeriodId], references: [id])
+  dossier                  SaintDossier?
+  saintLineages            SaintLineage[]
+  saintThemes              SaintTheme[]
 
   @@index([slug])
+  @@index([archiveId])
+  @@index([historicalClassification])
   @@index([birthYear])
   @@index([deathYear])
   @@index([region])
+  @@index([regionId])
+  @@index([historicalPeriodId])
   @@map("saints_cms")
+}
+
+model SaintDossier {
+  id                         String   @id @default(uuid())
+  saintId                    String   @unique @map("saint_id")
+  extendedBiography          String   @map("extended_biography")
+  spiritualTeachers          Json     @default("[]") @map("spiritual_teachers")
+  documentedDisciples        Json     @default("[]") @map("documented_disciples")
+  transmissionChains         Json     @default("[]") @map("transmission_chains")
+  majorTeachings             String[] @default([]) @map("major_teachings")
+  philosophicalContributions String[] @default([]) @map("philosophical_contributions")
+  spiritualPractices         String[] @default([]) @map("spiritual_practices")
+  authoredWorks              Json     @default("[]") @map("authored_works")
+  manuscriptsTextualHeritage String?  @map("manuscripts_textual_heritage")
+  civilizationalInfluence    String?  @map("civilizational_influence")
+  historicalControversies    String?  @map("historical_controversies")
+  contemporaryRelevance      String?  @map("contemporary_relevance")
+  primarySources             Json     @default("[]") @map("primary_sources")
+  secondarySources           Json     @default("[]") @map("secondary_sources")
+  evidenceBreakdown          Json     @default("{}") @map("evidence_breakdown")
+  verificationNotes          String?  @map("verification_notes")
+  createdAt                  DateTime @default(now()) @map("created_at")
+  updatedAt                  DateTime @updatedAt @map("updated_at")
+  saint                      Saint    @relation(fields: [saintId], references: [id], onDelete: Cascade)
+
+  @@index([saintId])
+  @@map("saint_dossiers")
 }
 
 model Dialogue {
@@ -676,6 +731,11 @@ model Lineage {
   slug            String         @unique
   name            String
   description     String?
+  lineageType     String         @default("tariqa") @map("lineage_type")
+  groupLabel      String?        @map("group_label")
+  founderName     String?        @map("founder_name")
+  foundedPeriod   String?        @map("founded_period")
+  originRegion    String?        @map("origin_region")
   parentLineageId String?        @map("parent_lineage_id")
   level           Int            @default(0)
   displayOrder    Int            @default(0) @map("display_order")
@@ -688,6 +748,7 @@ model Lineage {
 
   @@index([slug])
   @@index([parentLineageId])
+  @@index([lineageType])
   @@map("lineages")
 }
 
@@ -717,12 +778,16 @@ model Region {
   level          Int       @default(0)
   slug           String    @unique
   description    String?
+  significance   String?
+  groupLabel     String?   @map("group_label")
+  colorHex       String?   @map("color_hex")
   displayOrder   Int       @default(0) @map("display_order")
   deletedAt      DateTime? @map("deleted_at")
   createdAt      DateTime  @default(now()) @map("created_at")
   updatedAt      DateTime  @updatedAt @map("updated_at")
   parentRegion   Region?   @relation("RegionHierarchy", fields: [parentRegionId], references: [id])
   childRegions   Region[]  @relation("RegionHierarchy")
+  saints         Saint[]   @relation("SaintPrimaryRegion")
 
   @@index([parentRegionId])
   @@index([level])
@@ -744,6 +809,7 @@ model HistoricalPeriod {
   deletedAt            DateTime?  @map("deleted_at")
   createdAt            DateTime  @default(now()) @map("created_at")
   updatedAt            DateTime  @updatedAt @map("updated_at")
+  saints               Saint[]   @relation("SaintHistoricalPeriod")
 
   @@index([startYear, endYear])
   @@map("historical_periods")
@@ -791,13 +857,15 @@ model PaperTheme {
 }
 
 model SaintLineage {
-  id        String   @id @default(uuid())
-  saintId   String   @map("saint_id")
-  lineageId String   @map("lineage_id")
-  role      String?
-  createdAt DateTime @default(now()) @map("created_at")
-  lineage   Lineage  @relation(fields: [lineageId], references: [id])
-  saint     Saint    @relation(fields: [saintId], references: [id])
+  id              String   @id @default(uuid())
+  saintId         String   @map("saint_id")
+  lineageId       String   @map("lineage_id")
+  role            String?
+  affiliationNote String?  @map("affiliation_note")
+  isDisputed      Boolean  @default(false) @map("is_disputed")
+  createdAt       DateTime @default(now()) @map("created_at")
+  lineage         Lineage  @relation(fields: [lineageId], references: [id])
+  saint           Saint    @relation(fields: [saintId], references: [id])
 
   @@unique([saintId, lineageId])
   @@index([saintId])
