@@ -101,14 +101,6 @@ export default function RegionsPage() {
     fetchRegions();
   }, []);
 
-  if (loading) {
-    return (
-      <div className="min-h-screen flex items-center justify-center bg-[#0B0F2A]">
-        <Loader2 className="h-8 w-8 animate-spin text-[#C8A75E]" />
-      </div>
-    );
-  }
-
   const rootRegions = regions.filter((r) => r.level === 0);
   const subRegions = regions.filter((r) => r.level === 1);
 
@@ -134,6 +126,12 @@ export default function RegionsPage() {
             <ChevronRight className="h-3 w-3" />
             <span className="text-[#AAB0D6]/80">Civilizational Regions</span>
           </div>
+          {loading ? (
+            <div className="py-24 flex items-center justify-center">
+              <Loader2 className="h-8 w-8 animate-spin text-[#C8A75E]" />
+            </div>
+          ) : (
+            <>
 
           <ScrollReveal>
             <div className="mb-4 pb-4 border-b border-white/5">
@@ -198,6 +196,8 @@ export default function RegionsPage() {
             })}
           </div>
 
+            </>
+          )}
         </div>
       </section>
     </div>

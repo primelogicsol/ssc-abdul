@@ -12,7 +12,7 @@ export function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/foundations"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -20,7 +20,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/knowledge-systems"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -28,7 +28,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/inner-development"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -36,7 +36,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/research"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -44,7 +44,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/institute/founder"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -60,7 +60,7 @@ export function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/media/sufipulse"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -68,7 +68,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/media/sacred-kalam"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -76,7 +76,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/conference-work"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -89,7 +89,7 @@ export function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <Link
+                <Link prefetch={false}
                   href="#"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                   target="_blank"
@@ -107,7 +107,7 @@ export function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/dialogues"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -115,7 +115,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/assessment"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -123,7 +123,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/contribute"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -131,7 +131,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/institute/volunteer"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -139,7 +139,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/institute/collaborations"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -155,7 +155,7 @@ export function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/institute"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -163,7 +163,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/institute/affiliation"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -171,7 +171,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/institute/board"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -179,7 +179,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/institute/ethics"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -187,7 +187,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/support/impact"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -205,7 +205,7 @@ export function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/applied-civilization/sacred-professions"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -213,7 +213,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/applied-civilization/professional-ethics"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -221,7 +221,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/applied-civilization/institutional-governance"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -229,7 +229,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/applied-civilization/alignment-assessment"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -237,7 +237,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/applied-civilization/research-papers"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -252,7 +252,7 @@ export function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/support/membership"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -260,7 +260,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/support/donate"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -269,7 +269,7 @@ export function Footer() {
               </li>
               
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/nextgen-sufi-seeker"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -277,7 +277,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/questions-and-understanding"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -285,7 +285,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
+                <Link prefetch={false}
                   href="/contact"
                   className="text-[#AAB0D6] hover:text-[#C8A75E] transition-colors text-sm whitespace-nowrap"
                 >
@@ -334,31 +334,31 @@ Interfaith Peace Bridge USA</a>
 
         <div className="mt-8 pt-6 border-t border-white/5">
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-8">
-            <Link
+            <Link prefetch={false}
               href="/privacy"
               className="text-[#AAB0D6]/70 hover:text-[#C8A75E] transition-colors text-[13px]"
             >
               Privacy Policy
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/terms"
               className="text-[#AAB0D6]/70 hover:text-[#C8A75E] transition-colors text-[13px]"
             >
               Terms of Use
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/disclaimer"
               className="text-[#AAB0D6]/70 hover:text-[#C8A75E] transition-colors text-[13px]"
             >
               Disclaimer
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/accessibility"
               className="text-[#AAB0D6]/70 hover:text-[#C8A75E] transition-colors text-[13px]"
             >
               Accessibility
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/institute/ethics"
               className="text-[#AAB0D6]/70 hover:text-[#C8A75E] transition-colors text-[13px]"
             >
@@ -384,13 +384,13 @@ Interfaith Peace Bridge USA</a>
             Platform Version {packageJson.version} &middot; Build {process.env.NEXT_PUBLIC_GIT_HASH ?? 'dev'}
           </p>
           <div className="flex justify-center items-center gap-3 text-[11px] text-[#4B5563]">
-            <Link href="/security" className="hover:text-[#AAB0D6]/50 transition-colors">Security</Link>
+            <Link prefetch={false} href="/security" className="hover:text-[#AAB0D6]/50 transition-colors">Security</Link>
             <span className="opacity-40">&bull;</span>
-            <Link href="/security/ssl" className="hover:text-[#AAB0D6]/50 transition-colors">SSL Secured</Link>
+            <Link prefetch={false} href="/security/ssl" className="hover:text-[#AAB0D6]/50 transition-colors">SSL Secured</Link>
             <span className="opacity-40">&bull;</span>
-            <Link href="/security/encryption" className="hover:text-[#AAB0D6]/50 transition-colors">Data Encryption</Link>
+            <Link prefetch={false} href="/security/encryption" className="hover:text-[#AAB0D6]/50 transition-colors">Data Encryption</Link>
             <span className="opacity-40">&bull;</span>
-            <Link href="/security/authentication" className="hover:text-[#AAB0D6]/50 transition-colors">Secure Authentication</Link>
+            <Link prefetch={false} href="/security/authentication" className="hover:text-[#AAB0D6]/50 transition-colors">Secure Authentication</Link>
           </div>
         </div>
       </div>

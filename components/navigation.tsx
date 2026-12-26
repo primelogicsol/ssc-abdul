@@ -238,6 +238,7 @@ export function Navigation() {
                             <Link
                               key={sublink.href}
                               href={sublink.href}
+                              prefetch={false}
                               className="block px-4 py-2.5 text-sm text-[#AAB0D6] hover:text-[#F5F3EE] hover:bg-white/5 transition-colors"
                               {...(sublink.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                             >
@@ -352,6 +353,7 @@ export function Navigation() {
                       <div className="flex items-center">
                         <Link
                           href={link.href}
+                          prefetch={false}
                           className="flex-1 px-4 py-3 text-base text-[#AAB0D6] hover:text-[#F5F3EE] hover:bg-white/5 rounded transition-colors"
                           onClick={() => !hasSubmenu && setMobileMenuOpen(false)}
                           {...(link.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
@@ -375,6 +377,7 @@ export function Navigation() {
                             <Link
                               key={sublink.href}
                               href={sublink.href}
+                              prefetch={false}
                               className="block px-4 py-2 text-sm text-[#AAB0D6]/80 hover:text-[#F5F3EE] hover:bg-white/5 rounded transition-colors"
                               onClick={() => setMobileMenuOpen(false)}
                               {...(sublink.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}

@@ -252,14 +252,6 @@ export default function MastersOfThePathPage({
 
   const totalPages = Math.ceil(filteredSaints.length / limit);
 
-  if (loading) {
-    return (
-      <div className="min-h-screen flex items-center justify-center bg-[#0B0F2A]">
-        <Loader2 className="h-8 w-8 animate-spin text-[#C8A75E]" />
-      </div>
-    );
-  }
-
   return (
     <div className="min-h-screen bg-[#0B0F2A]">
       <ObservatoryHero
@@ -279,6 +271,12 @@ export default function MastersOfThePathPage({
             <ChevronRight className="h-3 w-3" />
             <span className="text-[#AAB0D6]/80">Masters of the Path</span>
           </div>
+          {loading ? (
+            <div className="py-24 flex items-center justify-center">
+              <Loader2 className="h-8 w-8 animate-spin text-[#C8A75E]" />
+            </div>
+          ) : (
+            <>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 mb-12">
             <Card className="p-5 glass-panel border-[rgba(255,255,255,0.08)]">
               <div className="flex items-center justify-between mb-2">
@@ -420,6 +418,8 @@ export default function MastersOfThePathPage({
                   allRegions={allRegions}
                 />
               )}
+            </>
+          )}
             </>
           )}
         </div>
