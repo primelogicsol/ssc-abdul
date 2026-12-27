@@ -1,0 +1,1222 @@
+[
+  {
+    "alternateNames": [
+      "Rabi'a al-Qaysiyya",
+      "Rabi'a al-Basriyya",
+      "Umm al-Khayr"
+    ],
+    "archiveId": "SSC-MPA-0007",
+    "biography": "Pioneering Basran woman mystic who reoriented early Islamic asceticism toward disinterested love of God (mahabba), decisively shaping classical Sufi devotional theology.",
+    "birthPlace": "Basra, Iraq",
+    "birthYear": 717,
+    "birthYearApprox": true,
+    "burialLocation": "Basra, Iraq (traditionally outside the city; later venerated sites disputed)",
+    "chronologyNote": "Born ca. 95–99 AH / 714–717 CE in Basra; died 185 AH / 801 CE according to standard Iraqi biographical notices.",
+    "civilizationalImpacts": [
+      "Shifted early Islamic piety from penitential asceticism toward love-centered mystical devotion.",
+      "Established an enduring paradigm of female spiritual authority in classical Sufi hagiography."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      }
+    ],
+    "deathYear": 801,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Mahabba (unconditional divine love)",
+      "Khulla (intimate divine friendship)",
+      "Zuhd (renunciation of worldly attachment)",
+      "Sincerity beyond fear of Hell or hope of Paradise"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Rabia's formulation of disinterested divine love permeated Arabic, Persian, Turkish, and Urdu devotional literature, influencing Abu Talib al-Makki's Qut al-Qulub, al-Ghazali's Ihya Ulum al-Din, and Farid al-Din Attar's Tadhkirat al-Awliya, while legitimizing women's contemplative leadership across Islamic societies.",
+      "contemporaryRelevance": "Modern historians and scholars of gender in Islam examine Rabia both as a foundational theologian of divine love and as a case study in distinguishing early Iraqi historical memory from later hagiographical amplification.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat",
+          "name": "Maryam al-Basriyya",
+          "relationship": "Companion, personal attendant, and transmitter of teachings on mahabba",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat",
+          "name": "Abda bint Abi Shawwal",
+          "relationship": "Devoted servant-disciple and eyewitness transmitter of her final years",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat",
+          "name": "Sufyan al-Thawri",
+          "relationship": "Hadith scholar who sought her spiritual counsel in Basran ascetic accounts",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholarship (Julian Baldick, Rkia Elaroui Cornell) shows that later anecdotes occasionally conflate Rabia al-Adawiyya of Basra with Rabia bint Ismail of Syria and omit her Qaysi tribal patronage context, while confirming a solid ninth-century historical core.",
+        "historicalEvidence": "Attested within decades of her death by the Basran polymath al-Jahiz (d. 869) in Kitab al-Bayan wa-l-Tabyin and shortly thereafter by Ibn Abi al-Dunya, al-Kalabadhi, Abu Talib al-Makki, and al-Sulami.",
+        "philosophicalCommentary": "Al-Ghazali analyzed her famous verses comparing selfish love (hubb al-hawa) and worthy love of Divine Essence (hubb al-ahl) as the pinnacle of creaturely devotion in the Ihya.",
+        "traditionalNarrative": "Later Persian hagiography, notably Attar's Tadhkirat al-Awliya, elaborates dramatic narratives of her childhood enslavement, miraculous lamp, airborne prayer mat, and dialogues with Hasan al-Basri."
+      },
+      "extendedBiography": "Born in Basra into a client or poor branch of the Qaysi clan of Banu Adi, Rabia al-Adawiyya emerged within the intense ascetic milieu of eighth-century Iraq. Early Arabic notices by al-Jahiz and al-Sulami portray her as a celibate woman renunciant revered by Basran scholars and ascetics for uncompromising moral candor, nocturnal vigils, and refusal of worldly patronage.\n\nRabia's decisive contribution lay in transforming the penitential, fear-driven asceticism (zuhd) of early Basra into a doctrine of pure, disinterested love (mahabba). Teaching that God must be worshiped for His essence alone rather than out of dread of punishment or desire for paradise, her aphorisms and verses became foundational reference points for classical Sufi theorists from Abu Talib al-Makki and al-Qushayri to Abu Hamid al-Ghazali.",
+      "historicalControversies": "Chronological overlap between Rabia (d. 801) and Hasan al-Basri (d. 728), ubiquitous in later hagiography, is widely regarded by critical historians as literary juxtaposition pairing Basra's iconic ascetic with its foremost mystic of love.",
+      "majorTeachings": [
+        "Worship of God motivated solely by love for His essence rather than fear of Hell or desire for Paradise.",
+        "True repentance (tawba) requires recognizing that even turning toward God is itself a prior gift of divine grace.",
+        "Complete detachment (zuhd) entails emptying the heart of preoccupation with created things to leave room only for the Beloved."
+      ],
+      "manuscriptsTextualHeritage": "Rabia left no authored treatise; her concise Arabic aphorisms, prayers, and short devotional poems survive through oral transmission compiled in ninth- to eleventh-century adab and Sufi tabaqat manuscripts, notably al-Sulami's Dhikr al-Niswa al-Mutaabbidat al-Sufiyyat and Ibn al-Jawzi's Sifat al-Safwa.",
+      "philosophicalContributions": [
+        "Elevated mahabba from an ethical attitude of obedience to an ontological orientation toward Divine Beauty and Essence.",
+        "Distinguished mercenary religiosity rooted in self-interest from pure theocentric intentionality (ikhlas)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu Abd al-Rahman al-Sulami, Dhikr al-Niswa al-Mutaabbidat al-Sufiyyat, ed. Mahmud Muhammad al-Tanahi (Cairo, 1993).",
+          "note": "Earliest extant dedicated Sufi biographical notice on female mystics documenting Rabia's Basran circle.",
+          "sourceType": "Biographical Tabaqat"
+        },
+        {
+          "citation": "Abu Uthman Amr ibn Bahr al-Jahiz, Kitab al-Bayan wa-l-Tabyin, ed. Abd al-Salam Muhammad Harun (Cairo, 1968).",
+          "note": "Ninth-century Basran attestation naming Rabia al-Qaysiyya among renowned pious ascetics.",
+          "sourceType": "Early Literary Testimony"
+        },
+        {
+          "citation": "Abu Talib al-Makki, Qut al-Qulub fi Muamalat al-Mahbub (Cairo, 1961).",
+          "note": "Preserves and analyzes Rabia's key poetic lines on the two loves.",
+          "sourceType": "Classical Sufi Treatise"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Rkia Elaroui Cornell",
+          "publication": "Oneworld Academic",
+          "title": "Rabi'a From Narrative to Myth: The Many Faces of Islam's Most Famous Woman Saint, Rabi'a al-'Adawiyya",
+          "year": "2019"
+        },
+        {
+          "author": "Margaret Smith",
+          "publication": "Cambridge University Press",
+          "title": "Rabi'a the Mystic and Her Fellow-Saints in Islam",
+          "year": "1928"
+        },
+        {
+          "author": "Ahmet T. Karamustafa",
+          "publication": "Edinburgh University Press",
+          "title": "Sufism: The Formative Period",
+          "year": "2007"
+        }
+      ],
+      "spiritualPractices": [
+        "Prolonged nocturnal vigil prayer (tahajjud) culminating in intimate colloquial supplication (munajat).",
+        "Strict voluntary poverty, celibacy, and continual Muhasaba (scrupulous self-examination of motive)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat",
+          "name": "Hayyuna al-Abida",
+          "relationship": "Elder Basran female ascetic mentor and nocturnal prayer companion",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Basran ascetic women's circle -> Rabia al-Adawiyya -> Maryam al-Basriyya and Abda bint Abi Shawwal -> early Iraqi Sufi compilers.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Formative Basran Ascetic-Mystical School"
+        }
+      ]
+    },
+    "historicalClassification": "woman_mystic_teacher",
+    "honorificTitle": "Taj al-Rijal / Shahidat al-Ishq al-Ilahi",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Pre-tariqa Basran mystic whose doctrine of divine love became foundational across later Sufi lineages.",
+        "isDisputed": false,
+        "role": "Foundational Early Mystic",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Rabia al-Adawiyya",
+    "originalScriptName": "رابعة العدوية القيسية",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Al-Sulami, Dhikr al-Niswa al-Mutaabbidat al-Sufiyyat",
+      "Al-Jahiz, Kitab al-Bayan wa-l-Tabyin (early notice)",
+      "Al-Qushayri, Al-Risala al-Qushayriyya"
+    ],
+    "regionSlug": "basra",
+    "residenceCenters": [
+      "Basra"
+    ],
+    "shortSummary": "Eighth-century Basran ascetic and mystic renowned for articulating unconditional divine love beyond fear or reward.",
+    "slug": "rabia-al-adawiyya",
+    "teachingCenters": [
+      "Basra"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "asceticism-renunciation",
+      "gender-spirituality",
+      "tazkiyah-purification"
+    ],
+    "transmissionNotes": [
+      "Sayings preserved orally through Basran disciples and early ascetic circles.",
+      "Recorded in classical Sufi tabaqat by al-Sulami, Abu Nuaym, and al-Qushayri."
+    ],
+    "transmissionRoleLabel": "Formative Exponent of Divine Love (Mahabba)",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Abu al-Qasim al-Junayd ibn Muhammad al-Khazzaz",
+      "Al-Qawariri",
+      "Sayyid al-Taifa"
+    ],
+    "archiveId": "SSC-MPA-0008",
+    "biography": "Central master of classical Baghdad Sufism whose epistles harmonized mystical annihilation (fana) and lucid sobriety (sahw) with Sunni legal and theological orthodoxy.",
+    "birthPlace": "Baghdad, Iraq",
+    "birthYear": 830,
+    "birthYearApprox": true,
+    "burialLocation": "Shuniziyya Cemetery, Baghdad, Iraq",
+    "chronologyNote": "Born ca. 215 AH / 830 CE in Baghdad to a family from Nihavand; died 298 AH / 910 CE in Baghdad.",
+    "civilizationalImpacts": [
+      "Provided the doctrinal synthesis reconciling interior mystical experience with Sunni jurisprudence.",
+      "Positioned Baghdad as the intellectual hub of ninth-century Sufi epistemology and spiritual ethics."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 910,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Sahw (spiritual sobriety after ecstasy)",
+      "Fana and baqa (annihilation and subsistence)",
+      "Mithaq (primordial covenant of souls)",
+      "Tawhid (experiential realization of divine unity)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic (preserved in Istanbul MS Sehit Ali Pasa 1374)",
+          "genre": "Mystical Epistles and Treatises",
+          "note": "Collection of letters to fellow mystics and short treatises on tawhid, fana, and divine covenant.",
+          "originalTitle": "رسائل الجنيد",
+          "title": "Rasail al-Junayd"
+        },
+        {
+          "attributionStatus": "Authentic (within Rasail corpus)",
+          "genre": "Doctrinal Tract",
+          "note": "Concise exposition on spiritual healing and detachment of the heart.",
+          "originalTitle": "دواء الأرواح",
+          "title": "Dawa al-Arwah"
+        }
+      ],
+      "civilizationalInfluence": "Recognized across Sunni Islam as Shaykh al-Taifa, Junayd defined the orthodox norm of classical Sufism expounded by al-Sarraj, al-Kalabadhi, al-Qushayri, and al-Ghazali, and occupies the central genealogical link in the silsilas of the Qadiriyya, Suhrawardiyya, Kubrawiyya, Shadhiliyya, and Chishtiyya.",
+      "contemporaryRelevance": "Junayd's integration of contemplative psychology, ethical accountability, and theological restraint remains fundamental to contemporary scholarship on classical Islamic spirituality and comparative mysticism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu Bakr al-Shibli",
+          "relationship": "Principal Baghdad disciple and ecstatic mystic mentored under Junayd's guidance",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu Muhammad al-Jurayri",
+          "relationship": "Senior disciple and direct successor as head of Junayd's Baghdad circle",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Jafar al-Khuldi",
+          "relationship": "Disciple and primary archival transmitter of Baghdad Sufi traditions",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the extent to which Junayd's esoteric prose reflected caution after the Ghulam Khalil inquisition (877 CE) in Baghdad versus an intrinsic epistemological conviction that ultimate tawhid eludes ordinary discursive language.",
+        "historicalEvidence": "Extensively documented through his surviving Arabic epistles (MS Sehit Ali Pasa 1374), tenth-century citations in al-Sarraj's Kitab al-Luma, and biographical annals of Abbasid Baghdad such as Tarikh Baghdad.",
+        "philosophicalCommentary": "Junayd's doctrine of the primordial covenant (Qur'an 7:172) postulates that human spiritual realization returns the mystic to the mode of pure divine lordship witnessed prior to temporal individuation.",
+        "traditionalNarrative": "Later Sufi orders universally revere Junayd as the 'Peacock of the Scholars' and indispensable axial pole uniting prophetic transmission through Ali ibn Abi Talib and Hasan al-Basri (or Maruf al-Karkhi) with institutional tariqas."
+      },
+      "extendedBiography": "Abu al-Qasim al-Junayd was born in Baghdad to a family of Nihavandi origin and studied jurisprudence under Abu Thawr before entering spiritual training with his maternal uncle Sari al-Saqati and al-Harith al-Muhasibi. Guiding a close circle of Baghdad mystics, he composed dense, allusive epistles (rasail) that articulated interior contemplation while safeguarding esoteric insights against literalist misinterpretation.\n\nJunayd formulated the classical paradigm of sober Sufism (sahw), teaching that ecstatic annihilation of selfhood (fana) must culminate in lucid subsistence in God (baqa) governed by prophetic law. Revered as Sayyid al-Taifa, he became the central genealogical node uniting early asceticism with nearly all later Sunni Sufi orders.",
+      "historicalControversies": "During the 877 CE prosecution of Baghdad mystics instigated by Ghulam Khalil, Junayd avoided arrest through his recognized credentials as a jurist under Abu Thawr; he also distanced himself from the public ecstatic disclosures of his former associate al-Hallaj.",
+      "majorTeachings": [
+        "Sufism remains strictly bound to the Qur'an and prophetic Sunna; whoever does not memorize scripture and follow law cannot be followed on the path.",
+        "True tawhid entails separating the Eternal from the temporally originated through progressive annihilation of ego-consciousness (fana).",
+        "Spiritual sobriety (sahw) and restored agency in God (baqa) stand higher than ecstatic intoxication (sukr) because they return the mystic to responsible service."
+      ],
+      "manuscriptsTextualHeritage": "Junayd's authentic Arabic writings survive primarily in the Istanbul manuscript Sehit Ali Pasa 1374 (copied 776 AH), critically edited and translated by Ali Hassan Abdel-Kader, supplemented by extensive quotations in al-Sarraj's Kitab al-Luma and Abu Nuaym's Hilyat al-Awliya.",
+      "philosophicalContributions": [
+        "Formulated the mithaq metaphysics of pre-eternal non-individuated witnessing of God prior to empirical selfhood.",
+        "Developed an intentionally allusive hermeneutic (ishara) for expressing non-dual experiential states within monotheistic theology."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ali Hassan Abdel-Kader (ed.), The Life, Personality and Writings of al-Junayd: A Study of a Third/Ninth Century Mystic with an Edition and Translation of His Writings (London: Luzac, 1962).",
+          "note": "Critical edition of the Rasail al-Junayd from MS Sehit Ali Pasa 1374.",
+          "sourceType": "Authored Epistles"
+        },
+        {
+          "citation": "Abu Nasr al-Sarraj al-Tusi, Kitab al-Luma fi al-Tasawwuf, ed. R. A. Nicholson (Leiden: Brill, 1914).",
+          "note": "Earliest comprehensive Sufi manual preserving Junayd's doctrinal definitions and debates.",
+          "sourceType": "Classical Sufi Compendium"
+        },
+        {
+          "citation": "Al-Khatib al-Baghdadi, Tarikh Baghdad (Beirut: Dar al-Gharb al-Islami, 2001).",
+          "note": "Historical prosopographical entry confirming Junayd's legal training under Abu Thawr and high repute among Baghdad ulama.",
+          "sourceType": "Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Ali Hassan Abdel-Kader",
+          "publication": "Luzac & Company (Gibb Memorial Series)",
+          "title": "The Life, Personality and Writings of al-Junayd",
+          "year": "1962"
+        },
+        {
+          "author": "Ahmet T. Karamustafa",
+          "publication": "Edinburgh University Press",
+          "title": "Sufism: The Formative Period",
+          "year": "2007"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "Brill",
+          "title": "Islamic Mysticism: A Short History",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Disciplined interior recollection (dhikr) combined with constant scrutiny of subtle egoic motives (muhasaba).",
+        "Private spiritual companionship (suhba) and discreet correspondence reserved for qualified seekers."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Sari al-Saqati",
+          "relationship": "Maternal uncle and primary initiating master in Baghdad Sufism",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Al-Harith al-Muhasibi",
+          "relationship": "Mentor in moral psychology, inward self-examination, and theological ethics",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu Thawr al-Kalbi",
+          "relationship": "Master in Sunni jurisprudence (fiqh) and hadith scholarship in Baghdad",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Maruf al-Karkhi -> Sari al-Saqati -> Junayd al-Baghdadi -> Abu Bakr al-Shibli and Jafar al-Khuldi -> classical Baghdad and global tariqa lineages.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Classical Baghdad School (Junaydi Trunk)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Sayyid al-Taifa / Tawus al-Ulama",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Head of the pre-tariqa Baghdad school of sober Sufism; pivotal ancestral link in nearly all later Sunni orders.",
+        "isDisputed": false,
+        "role": "Principal Classical Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Junayd al-Baghdadi",
+    "originalScriptName": "أبو القاسم الجنيد بن محمد البغدادي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Junayd al-Baghdadi, Rasail al-Junayd (Epistles)",
+      "Abu Nasr al-Sarraj, Kitab al-Luma fi al-Tasawwuf",
+      "Abu Talib al-Makki, Qut al-Qulub"
+    ],
+    "regionSlug": "baghdad-eiw",
+    "residenceCenters": [
+      "Baghdad"
+    ],
+    "shortSummary": "Preeminent master of the Baghdad school who formulated sober Sufism and systematized the doctrine of annihilation and subsistence.",
+    "slug": "junayd-al-baghdadi",
+    "teachingCenters": [
+      "Baghdad"
+    ],
+    "themes": [
+      "fana-baqa",
+      "tawhid-divine-unity",
+      "spiritual-psychology",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Trained by his maternal uncle Sari al-Saqati and moral psychologist al-Harith al-Muhasibi.",
+      "Recognized as Shaykh al-Taifa at the head of nearly all later Sunni Sufi silsilas."
+    ],
+    "transmissionRoleLabel": "Architect of Classical Sober Sufism (Sahw)",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Al-Husayn ibn Mansur al-Hallaj",
+      "Abu al-Mughith al-Hallaj"
+    ],
+    "archiveId": "SSC-MPA-0009",
+    "biography": "Persian-born Sufi preacher and martyr whose ecstatic utterance 'Ana al-Haqq' and public teaching of divine union polarized Abbasid Baghdad and inspired centuries of Islamic mystical poetry.",
+    "birthPlace": "Tur, near Bayda, Fars, Iran",
+    "birthYear": 858,
+    "birthYearApprox": false,
+    "burialLocation": "No surviving tomb (ashes scattered in the Tigris at Baghdad; symbolic cenotaph later erected in western Baghdad)",
+    "chronologyNote": "Born ca. 244 AH / 858 CE in Fars; executed in Baghdad on 24 Dhu al-Qada 309 AH / 26 March 922 CE.",
+    "civilizationalImpacts": [
+      "Became the archetypal martyr of divine love across Persian, Urdu, Turkish, and Arabic Sufi poetry.",
+      "Catalyzed enduring legal and theological debates over ecstatic utterances (shathiyyat) in Islam."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      }
+    ],
+    "deathYear": 922,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ana al-Haqq (theopathic witness to the Real)",
+      "Ayn al-jam (essential union in divine witness)",
+      "Ishq ilahi (transformative divine passion)",
+      "Isqat al-wasait (interiorization of ritual duty)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic (Arabic text and early Persian rendering by Ruzbihan Baqli)",
+          "genre": "Esoteric Mystical Prose",
+          "note": "Meditation on prophetic light, mystical geometry of tawhid, and the tragic monotheism of Iblis.",
+          "originalTitle": "كتاب الطواسين",
+          "title": "Kitab al-Tawasin"
+        },
+        {
+          "attributionStatus": "Authentic core compiled from early Sufi manuscripts",
+          "genre": "Mystical Poetry",
+          "note": "Short, intense Arabic lyrics on divine passion, annihilation, and martyrdom.",
+          "originalTitle": "ديوان الحلاج",
+          "title": "Diwan al-Hallaj"
+        }
+      ],
+      "civilizationalInfluence": "Though cautiously treated by early apologetic manualists, al-Hallaj was rehabilitated by mystics such as Ibn Khafif, Ruzbihan Baqli, Attar, Rumi, and South Asian poets from Sarmad to Muhammad Iqbal as the supreme witness to self-annihilating love.",
+      "contemporaryRelevance": "In modern Arabic literature, theater (Salah Abd al-Sabur), and comparative religious thought, al-Hallaj endures as an emblem of individual spiritual conscience confronting political authoritarianism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Abbas ibn Ata al-Adami",
+          "relationship": "Baghdad Sufi associate and steadfast defender killed during al-Hallaj's trial in 922 CE",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Shakir ibn Ahmad",
+          "relationship": "Close disciple executed previously during crackdown on Hallajian circles",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat",
+          "name": "Abu Abdallah ibn Khafif al-Shirazi",
+          "relationship": "Visited al-Hallaj in Baghdad prison and transmitted admiring eyewitness accounts to Fars",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Jurists such as Ibn Dawud al-Zahiri and later Ibn Taymiyya condemned al-Hallaj for alleged incarnationism (hulul) and undermining the physical Hajj, whereas Sufi commentators from Ruzbihan Baqli to Abd al-Qadir al-Jilani interpreted 'Ana al-Haqq' as God speaking through an annihilated servant rather than ego-deification.",
+        "historicalEvidence": "Exceptionally well documented for the tenth century through court chronicles (al-Tabari's continuator Arib ibn Sad, Miskawayh), Akhbar al-Hallaj, and surviving fragments in al-Sulami and al-Sarraj.",
+        "philosophicalCommentary": "In Kitab al-Tawasin, al-Hallaj explores the paradox between divine command (amr) and divine will (irada), framing spiritual realization as total consumption of creaturely attributes like a moth consumed in flame.",
+        "traditionalNarrative": "Persian and South Asian Sufi memory portrays al-Hallaj dancing in fetters to the gallows, executed not for heresy against God's law but for divulging the secret of the Beloved (ifsha al-sirr) before unready ears."
+      },
+      "extendedBiography": "Born in Fars around 858 CE, al-Husayn ibn Mansur al-Hallaj trained initially under Sahl al-Tustari before associating in Basra and Baghdad with Amr al-Makki and Junayd. Rejecting Baghdad's ethos of strict esoteric secrecy, he traveled across Khurasan, India, and the Hijaz, preaching direct experiential encounter with God to wide public audiences.\n\nHis mass following, provocative theology, and famed utterance 'Ana al-Haqq' ('I am the Real') drew him into Abbasid court rivalries and juristic accusations of incarnationism and ritual antinomianism. Executed in Baghdad in 922 CE after long imprisonment, al-Hallaj became an enduring symbol of self-effacing mystical love across Islamic literature.",
+      "historicalControversies": "Al-Hallaj's two trials under Abbasid Vizier Hamid ibn al-Abbas combined theological disputes over interiorizing the Mecca pilgrimage with political fears of Qarmatian subversion and court rivalries involving the Queen Mother Shaghab and chamberlain Nasr al-Qushuri.",
+      "majorTeachings": [
+        "When human egoity is utterly effaced in fana, only the Real (al-Haqq) bears true witness to His own unity upon the servant's tongue.",
+        "Ritual acts reach fulfillment only when grounded in complete inward sacrifice of selfhood before the Divine Presence.",
+        "Suffering and martyrdom accepted joyfully at the hands of the community constitute the ultimate verification of love for the Beloved."
+      ],
+      "manuscriptsTextualHeritage": "Fragments of al-Hallaj's prose, Quranic commentary (preserved in al-Sulami's Haqaiq al-Tafsir), poems, and eyewitness trial accounts (Akhbar al-Hallaj) survived through Shiraz and Khurasan lines—notably Ibn Khafif and Ruzbihan Baqli's Sharh-i Shathiyyat—and were reconstructed critically by Louis Massignon.",
+      "philosophicalContributions": [
+        "Pioneered the phenomenology of shath (theopathic ecstatic utterance) as a limit-case of mystical subjectivity.",
+        "Articulated dynamic divine love (ishq) as an essential attribute of the Godhead rather than a merely creaturely longing."
+      ],
+      "primarySources": [
+        {
+          "citation": "Louis Massignon (ed.), Kitab al-Tawasin par Abou al-Moghith al-Hosayn ibn Mansour al-Hallaj (Paris: Paul Geuthner, 1913).",
+          "note": "Critical Arabic text along with Ruzbihan Baqli's Persian preservation.",
+          "sourceType": "Authored Mystical Text"
+        },
+        {
+          "citation": "Louis Massignon and Paul Kraus (eds.), Akhbar al-Hallaj: Recueil d'oraisons et d'exhortations du martyr mystique de l'Islam (Paris: Larose, 1936).",
+          "note": "Early tenth-century biographical notices, sermons, and martyrdom reports.",
+          "sourceType": "Early Biographical Dossier"
+        },
+        {
+          "citation": "Ruzbihan Baqli Shirazi, Sharh-i Shathiyyat, ed. Henry Corbin (Tehran: Institut Franco-Iranien, 1966).",
+          "note": "Major twelfth-century Persian commentary defending and interpreting Hallajian ecstatic sayings.",
+          "sourceType": "Mystical Commentary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Louis Massignon (trans. Herbert Mason)",
+          "publication": "Princeton University Press",
+          "title": "The Passion of al-Hallaj: Mystic and Martyr of Islam (4 vols.)",
+          "year": "1982"
+        },
+        {
+          "author": "Carl W. Ernst",
+          "publication": "RoutledgeCurzon",
+          "title": "Words of Ecstasy in Sufism",
+          "year": "1985"
+        },
+        {
+          "author": "Ahmet T. Karamustafa",
+          "publication": "Edinburgh University Press",
+          "title": "Sufism: The Formative Period",
+          "year": "2007"
+        }
+      ],
+      "spiritualPractices": [
+        "Extreme asceticism, prolonged fasting, and standing vigils in Mecca and Baghdad courtyards.",
+        "Public preaching and poetic invocation aimed at awakening immediate repentance and longing for God among ordinary believers."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Sahl al-Tustari",
+          "relationship": "First spiritual master in Tustar during al-Hallaj's youth (ca. 874–876 CE)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Amr ibn Uthman al-Makki",
+          "relationship": "Initiating master in Basra who bestowed the Sufi cloak before their later rupture",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Junayd al-Baghdadi",
+          "relationship": "Senior Baghdad master consulted by al-Hallaj who counseled sobriety over ecstatic disclosure",
+          "slug": "junayd-al-baghdadi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sahl al-Tustari and Amr al-Makki -> Mansur al-Hallaj -> Ibn Khafif al-Shirazi -> Ruzbihan Baqli -> Persian shathiyyat commentary tradition.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Fars-Baghdad Ecstatic Mystical Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shahid al-Ishq / Sultan al-Ashiqin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Formative Baghdad mystic who operated independently of sober circle discipline after breaking with Amr al-Makki and Junayd.",
+        "isDisputed": false,
+        "role": "Ecstatic Master and Martyr",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Mansur al-Hallaj",
+    "originalScriptName": "أبو المغيث الحسين بن منصور الحلاج",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Mansur al-Hallaj, Kitab al-Tawasin",
+      "Diwan al-Hallaj (Collected Mystical Poems)",
+      "Akhbar al-Hallaj (Early Biographical Traditions)"
+    ],
+    "regionSlug": "baghdad-eiw",
+    "residenceCenters": [
+      "Tustar",
+      "Basra",
+      "Mecca",
+      "Baghdad"
+    ],
+    "shortSummary": "Controversial Abbasid-era mystic and martyr of Baghdad famed for ecstatic utterances on divine union and his execution in 922 CE.",
+    "slug": "mansur-al-hallaj",
+    "teachingCenters": [
+      "Baghdad",
+      "Ahvaz",
+      "Khurasan"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "fana-baqa",
+      "tawhid-divine-unity",
+      "poetry-artistic-expression"
+    ],
+    "transmissionNotes": [
+      "Trained under Sahl al-Tustari and Amr al-Makki before parting from Baghdad's sober masters.",
+      "Teachings preserved by loyal disciples including Ibn Ata al-Adami and Abu Abdallah ibn Khafif."
+    ],
+    "transmissionRoleLabel": "Exemplar of Ecstatic Witness (Shath) and Mystical Martyrdom",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Abu Muhammad Abd al-Qadir ibn Abi Salih al-Jili",
+      "Muhyi al-Din Abd al-Qadir al-Kilani",
+      "Al-Ghawth al-Azam"
+    ],
+    "archiveId": "SSC-MPA-0010",
+    "biography": "Baghdad-based Hanbali scholar and spiritual master who unified scriptural jurisprudence with ascetic heart-purification, inspiring the Qadiriyya, the widest-spread Sufi order in Islamic history.",
+    "birthPlace": "Naif, Gilan, Iran",
+    "birthYear": 1078,
+    "birthYearApprox": false,
+    "burialLocation": "Bab al-Azaj Shrine-Madrasa Complex, Baghdad, Iraq",
+    "chronologyNote": "Born 1 Ramadan 470 AH / March 1078 CE in Gilan; died 10 Rabi al-Akhir 561 AH / February 1166 CE in Baghdad.",
+    "civilizationalImpacts": [
+      "Established the foundational template for Sharia-grounded institutional Sufi orders (turuq).",
+      "Inspired the global Qadiriyya network spanning Iraq, South Asia, West Africa, and Southeast Asia."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1166,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Rida wa-taslim (radical contentment with decree)",
+      "Tazkiyat al-nafs within strict Sharia observance",
+      "Wilaya (spiritual guardianship and sainthood)",
+      "Fana an al-khalq (detachment from created reliance)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Legal, Theological, and Sufi Manual",
+          "note": "Comprehensive Hanbali compendium covering jurisprudence, creed, ethical conduct, and the Sufi path.",
+          "originalTitle": "الغنية لطالبي طريق الحق",
+          "title": "Al-Ghunya li-Talibi Tariq al-Haqq"
+        },
+        {
+          "attributionStatus": "Authentic (recorded by his son Isa)",
+          "genre": "Homiletic Spiritual Discourses",
+          "note": "Seventy-eight concise discourses on tribulation, surrender to providence, and annihilation of egoic will.",
+          "originalTitle": "فتوح الغيب",
+          "title": "Futuh al-Ghayb"
+        },
+        {
+          "attributionStatus": "Authentic (transcribed sermons from 545–546 AH)",
+          "genre": "Public Sermons",
+          "note": "Sixty-two dated Baghdad sermons addressing repentance, sincerity, and heart purification.",
+          "originalTitle": "الفتح الرباني والفيض الرحماني",
+          "title": "Al-Fath al-Rabbani wa-l-Fayd al-Rahmani"
+        }
+      ],
+      "civilizationalInfluence": "Venerated across the Sunni world as al-Ghawth al-Azam ('The Supreme Helper'), al-Jilani bridged Hanbali traditionalism and Sufism in Baghdad—earning high praise even from later Hanbali critics like Ibn Qudama and Ibn Taymiyya—while the Qadiriyya shaped Islamic social, educational, and reform movements from West Africa to Indonesia.",
+      "contemporaryRelevance": "Al-Jilani's synthesis of rigorous ethical law and interior detachment remains a cornerstone of traditional Sunni spirituality and contemporary Qadiri communal life worldwide.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abd al-Razzaq ibn Abd al-Qadir al-Jilani",
+          "relationship": "Son, hadith scholar, and key transmitter of the Qadiri khirqa in Baghdad",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abd al-Wahhab ibn Abd al-Qadir al-Jilani",
+          "relationship": "Son and successor as director of the Bab al-Azaj madrasa in Baghdad",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Muwaffaq al-Din ibn Qudama al-Maqdisi",
+          "relationship": "Celebrated Damascene Hanbali jurist who studied and received the Sufi khirqa from al-Jilani in 1166 CE",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Critical historians (Jacqueline Chabbi, Walther Braune) distinguish the historical twelfth-century Hanbali preacher-ascetic of Baghdad from the post-thirteenth-century hagiographical figure depicted in Bahjat al-Asrar as cosmic pole declaring 'My foot is upon the neck of every saint of God'; additionally, certain esoteric texts like Sirr al-Asrar are debated regarding late editorial accretion.",
+        "historicalEvidence": "Firmly anchored in dated sermon transcripts (545–546 AH), contemporary Baghdad chronicles (Ibn al-Jawzi, Sibt ibn al-Jawzi, Ibn Rajab's Dhayl Tabaqat al-Hanabila), and eyewitness testimony from Hanbali students such as Ibn Qudama.",
+        "philosophicalCommentary": "Rather than engaging speculative Neoplatonic ontology, al-Jilani articulated an experiential theology of divine decree (qadar) in which trials strip away hidden idolatry of secondary causes until the heart rests solely in the Creator.",
+        "traditionalNarrative": "Qadiri hagiography, codified in al-Shattanawfi's Bahjat al-Asrar, celebrates al-Jilani's dual Hasanid-Husaynid prophetic descent, decades of solitary desert wanderings in Iraq, and universal spiritual sovereignty (ghawthiyya) over the hierarchy of saints."
+      },
+      "extendedBiography": "Born in Gilan in 1078 CE, Abd al-Qadir al-Jilani moved to Baghdad in youth to master Hanbali jurisprudence and hadith while pursuing ascetic training under Hammad al-Dabbas and receiving the Sufi khirqa from Qadi Abu Said al-Mukharrimi. Directing al-Mukharrimi's madrasa at Bab al-Azaj, he became Baghdad's foremost preacher from 1127 CE onward, drawing scholars and laypeople alike.\n\nHis sermons and manuals fused Hanbali scriptural rigor with searching inward psychology, urging purification of egoic desire and total reliance on divine decree. After his death in 1166 CE, his sons and disciples organized his teaching and ribat network into the Qadiriyya, the most geographically widespread tariqa in Islamic history.",
+      "historicalControversies": "Fellow Baghdad Hanbali preacher Ibn al-Jawzi occasionally rivaled al-Jilani's immense popular following, while later scholars debated the authenticity of extravagant miracle narratives compiled more than a century after his death by al-Shattanawfi (d. 1314).",
+      "majorTeachings": [
+        "Unwavering adherence to the Qur'an and prophetic Sunna is the indispensable vessel for genuine mystical unveiling.",
+        "Spiritual maturity unfolds by relinquishing contestation with divine decree (qadar) until tribulation becomes intimacy with God.",
+        "Hidden polytheism (shirk khafi)—relying inwardly on wealth, rulers, or one's own piety rather than God alone—must be uprooted from the heart."
+      ],
+      "manuscriptsTextualHeritage": "Early manuscripts of Al-Ghunya, Futuh al-Ghayb, and dated stenographic transcripts of Al-Fath al-Rabbani and Jala al-Khatir are preserved in major collections in Damascus, Istanbul, Cairo, and Baghdad, demonstrating unbroken textual transmission from his sons Isa and Abd al-Razzaq.",
+      "philosophicalContributions": [
+        "Harmonized Hanbali traditionalist theology (athari creed) with classical Baghdadi Sufi psychology of fana of the ego-will.",
+        "Reframed spiritual sainthood (wilaya) around ethical transparency, charitable service, and steadfastness under divine testing."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abd al-Qadir al-Jilani, Al-Ghunya li-Talibi Tariq al-Haqq (Cairo: Mustafa al-Babi al-Halabi, 1956).",
+          "note": "Primary doctrinal and practical compendium authored for seekers on the path.",
+          "sourceType": "Authored Compendium"
+        },
+        {
+          "citation": "Abd al-Qadir al-Jilani, Futuh al-Ghayb (Damascus/Beirut critical printings).",
+          "note": "Collection of seventy-eight spiritual discourses transmitted via his son Isa.",
+          "sourceType": "Authored Discourses"
+        },
+        {
+          "citation": "Ibn Rajab al-Hanbali, Al-Dhayl ala Tabaqat al-Hanabila, ed. Abd al-Rahman al-Uthaymin (Riyadh, 2005).",
+          "note": "Authoritative Hanbali biographical account citing eyewitnesses like Ibn Qudama.",
+          "sourceType": "Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jacqueline Chabbi",
+          "publication": "Arabica (Brill), vol. 20, no. 1",
+          "title": "Abd al-Kadir al-Djilani, personnage historique: quelques éléments de biographie",
+          "year": "1973"
+        },
+        {
+          "author": "J. Spencer Trimingham",
+          "publication": "Oxford University Press",
+          "title": "The Sufi Orders in Islam",
+          "year": "1971"
+        },
+        {
+          "author": "Walther Braune",
+          "publication": "Walter de Gruyter (Studien zur Geschichte und Kultur des islamischen Orients)",
+          "title": "Die Futuh al-Gaib des Abd al-Qadir",
+          "year": "1933"
+        }
+      ],
+      "spiritualPractices": [
+        "Regular congregational preaching assemblies (majalis al-waz) aimed at collective repentance (tawba) and moral renewal.",
+        "Litanies (awrad), supererogatory fasting, nocturnal dhikr, and charitable feeding of the destitute at his Baghdad ribat."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu Said al-Mubarak al-Mukharrimi",
+          "relationship": "Hanbali qadi who bestowed the Sufi khirqa and bequeathed his Bab al-Azaj madrasa to al-Jilani",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Khayr Hammad al-Dabbas",
+          "relationship": "Illiterate Baghdad Sufi master who guided al-Jilani's early ascetic trials and inward purification",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Wafa Ali ibn Aqil",
+          "relationship": "Leading Hanbali jurist and theologian under whom al-Jilani studied law in Baghdad",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Junayd al-Baghdadi -> Abu Bakr al-Shibli -> Abd al-Wahid al-Tamimi -> Abu al-Hasan al-Hakkari -> Abu Said al-Mukharrimi -> Abd al-Qadir al-Jilani -> Qadiriyya order.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Qadiriyya Initiatic Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Muhyi al-Din / Al-Ghawth al-Azam / Sultan al-Awliya",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous founder whose Baghdad madrasa-ribat and family successors institutionalized the global Qadiriyya tariqa.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Abd al-Qadir al-Jilani",
+    "originalScriptName": "محيي الدين عبد القادر الجيلاني",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Abd al-Qadir al-Jilani, Al-Ghunya li-Talibi Tariq al-Haqq",
+      "Abd al-Qadir al-Jilani, Futuh al-Ghayb",
+      "Abd al-Qadir al-Jilani, Al-Fath al-Rabbani"
+    ],
+    "regionSlug": "baghdad-eiw",
+    "residenceCenters": [
+      "Gilan",
+      "Baghdad"
+    ],
+    "shortSummary": "Twelfth-century Hanbali jurist, preacher, and Sufi master of Baghdad revered as eponymous founder of the global Qadiriyya order.",
+    "slug": "abd-al-qadir-al-jilani",
+    "teachingCenters": [
+      "Baghdad"
+    ],
+    "themes": [
+      "institutional-orders",
+      "wilayah-sainthood",
+      "tazkiyah-purification",
+      "jurisprudence-fiqh"
+    ],
+    "transmissionNotes": [
+      "Received the Sufi khirqa from Hanbali qadi Abu Said al-Mubarak al-Mukharrimi in Baghdad.",
+      "Institutional Qadiri lineage expanded across the Islamic world through his sons and disciples."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Qadiriyya Order",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu al-Abbas Ahmad ibn Ali al-Rifai al-Kabir",
+      "Sultan al-Arifin",
+      "Abu al-Alamayn"
+    ],
+    "archiveId": "SSC-MPA-0011",
+    "biography": "Ascetic master of Umm Abida in southern Iraq whose ethos of radical humility, compassion for all creatures, and communal dhikr established the Rifaiyya as one of the earliest institutional Sufi orders.",
+    "birthPlace": "Hasan, al-Bataih (Wasit region), Iraq",
+    "birthYear": 1118,
+    "birthYearApprox": false,
+    "burialLocation": "Shrine of Ahmad al-Rifai, Umm Abida (al-Rifai District, Dhi Qar / Wasit border), Iraq",
+    "chronologyNote": "Born Muharram or Rajab 512 AH / 1118 CE in the Wasit marshlands; died 12 Jumada al-Ula 578 AH / 23 September 1182 CE at Umm Abida.",
+    "civilizationalImpacts": [
+      "Founded the Rifaiyya order, which spread rapidly across Iraq, Syria, Egypt, Anatolia, and the Balkans.",
+      "Pioneered compassionate service to lepers, outcasts, and wounded animals as core Sufi ethical praxis."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1182,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Inkisariyya (radical humility and brokenness)",
+      "Shafaqa ala al-khalq (mercy to all living beings)",
+      "Zuhd wa-faqr (voluntary poverty and effacement)",
+      "Ittiba al-Sunna (strict prophetic emulation)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic (transcribed Baghdad/Umm Abida discourses)",
+          "genre": "Homiletic Sufi Treatise",
+          "note": "Addresses delivered in 555 AH emphasizing humility, obedience to Sharia, and recognition of human poverty before God.",
+          "originalTitle": "البرهان المؤيد",
+          "title": "Al-Burhan al-Muayyad"
+        },
+        {
+          "attributionStatus": "Authentic (transmitted homilies on hadith and spiritual stations)",
+          "genre": "Mystical Hadith Discourses",
+          "note": "Forty spiritual sessions expounding inward sincerity, asceticism, and experiential states of the gnostics.",
+          "originalTitle": "حالة أهل الحقيقة مع الله",
+          "title": "Halat Ahl al-Haqiqa maa Allah"
+        }
+      ],
+      "civilizationalInfluence": "Before the Mamluk era, the Rifaiyya rivaled and often exceeded the Qadiriyya in institutional reach across Fertile Crescent towns and villages, profoundly influencing popular Sunni devotion, futuwwa guilds, and later Egyptian orders such as the Badawiyya and Dusuqiyya.",
+      "contemporaryRelevance": "Ahmad al-Rifai's practical ethic of tending stray and injured animals, serving social outcasts, and shunning spiritual elitism resonates strongly with contemporary Islamic ecological ethics and socially engaged spirituality.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Ali ibn Uthman ibn Sayyad al-Rifai",
+          "relationship": "Sister's son and immediate successor as shaykh of the central ribat at Umm Abida",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat",
+          "name": "Izz al-Din Ahmad al-Sayyad al-Rifai",
+          "relationship": "Grandson through his daughter who expanded Rifai networks in Syria, Egypt, and Hijaz",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat",
+          "name": "Abu al-Fath al-Wasiti",
+          "relationship": "Leading disciple dispatched to Alexandria who established the Rifaiyya foundation in Egypt",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians examine when miraculous ecstatic practices—such as walking on live coals, handling venomous snakes, and piercing the body during loud dhikr, described vividly by Ibn Battuta at Umm Abida in 1327—entered Rifai ritual: Mamluk critics attributed them to post-Mongol accommodation when impressing shamanistic Mongol rulers, whereas Rifai tradition traces charismatic immunity back to al-Rifai's spiritual baraka.",
+        "historicalEvidence": "Well documented in thirteenth-century Iraqi and Syrian biographical dictionaries, including Ibn Khallikan's Wafayat al-Ayan, al-Dhahabi's Siyar Alam al-Nubala, and Sibṭ ibn al-Jawzi's Mirat al-Zaman, alongside his transcribed Arabic homilies.",
+        "philosophicalCommentary": "Al-Rifai deliberately eschewed abstract philosophical ontology in favor of 'the shortest path': recognizing utter creaturely indigence (dhull wa-inkisar) as the gateway to immediate divine mercy.",
+        "traditionalNarrative": "Rifai hagiography (such as al-Wasiti's Tiryaq al-Muhibbin) venerates his Husaynid prophetic lineage and recounts his famous 1160 CE pilgrimage to Medina where the Prophet's noble hand allegedly extended from the tomb for al-Rifai to kiss before assembled pilgrims."
+      },
+      "extendedBiography": "Born in 1118 CE in the Batiha marshlands near Wasit in southern Iraq, Ahmad ibn Ali al-Rifai studied Shafi'i law under Ali al-Wasiti and received the Sufi khirqa from both al-Wasiti and his maternal uncle Mansur al-Bataihi. Succeeding his uncle at the hospice (ribat) of Umm Abida in 1145 CE, he guided a large community of rural and urban disciples.\n\nAl-Rifai emphasized radical humility, strict Sharia observance, avoidance of speculative metaphysics, and active service to the poor, lepers, and animals. While later Rifai branches became famed for dramatic ecstatic feats during dhikr, early sources portray al-Rifai as a sober, compassionate teacher whose Umm Abida center helped define institutional tariqa organization.",
+      "historicalControversies": "Fourteenth-century Hanbali polemicists, notably Ibn Taymiyya, praised al-Rifai's personal Sunni piety while sharply criticizing later Rifai dervishes (Ahmadiyya/Bataihiyya) for wonder-working displays with fire and serpents during sama gatherings.",
+      "majorTeachings": [
+        "The surest spiritual path lies in absolute humility (inkisar), seeing oneself beneath every fellow creature while holding rigorous fidelity to prophetic law.",
+        "Compassion toward marginalized humans—orphans, the blind, lepers—and gentle care for animals constitute direct service to the Creator.",
+        "Mystics must avoid pretentious ecstatic claims (shath) and speculative pretension, remaining anchored in humble servitude (ubudiyya)."
+      ],
+      "manuscriptsTextualHeritage": "Al-Rifai's oral discourses were recorded by disciples from Wasit and Baghdad, surviving in manuscripts of Al-Burhan al-Muayyad, Halat Ahl al-Haqiqa maa Allah, and Al-Majalis al-Ahmadiyya, supplemented by early Rifai tabaqat such as Taqi al-Din al-Wasiti's Tiryaq al-Muhibbin (completed ca. 1320).",
+      "philosophicalContributions": [
+        "Developed an ethics of radical kenotic humility (tariq al-inkisar) contrasting with elite metaphysical elitism.",
+        "Integrated ecological and animal-care compassion directly into institutional Sufi hospice training."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad ibn Ali al-Rifai, Al-Burhan al-Muayyad, ed. Abd al-Ghani Nikah-mi (Beirut, 1988).",
+          "note": "Collection of homilies delivered by al-Rifai in 555 AH outlining his spiritual method.",
+          "sourceType": "Authored Discourses"
+        },
+        {
+          "citation": "Ahmad ibn Ali al-Rifai, Halat Ahl al-Haqiqa maa Allah, ed. Ahmad Farid al-Mazidi (Beirut: Dar al-Kutub al-Ilmiyya, 2004).",
+          "note": "Forty sessions of hadith-based mystical instruction recorded by disciples.",
+          "sourceType": "Authored Discourses"
+        },
+        {
+          "citation": "Ibn Khallikan, Wafayat al-Ayan wa-Anba Abna al-Zaman, ed. Ihsan Abbas (Beirut: Dar Sadir, 1972).",
+          "note": "Early thirteenth-century historical biography confirming al-Rifai's life at Umm Abida and distinguishability from later dervish excesses.",
+          "sourceType": "Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "J. Spencer Trimingham",
+          "publication": "Oxford University Press",
+          "title": "The Sufi Orders in Islam",
+          "year": "1971"
+        },
+        {
+          "author": "C. E. Bosworth",
+          "publication": "Brill (Encyclopaedia of Islam, Second Edition, vol. 8)",
+          "title": "Rifa'iyya",
+          "year": "1995"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "Brill",
+          "title": "Islamic Mysticism: A Short History",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Vocal communal recollection (dhikr jahri) accompanied by collective penitential weeping and litanies (hizb/awrad).",
+        "Hands-on menial service (khidma) in the Umm Abida ribat, including gathering firewood for widows, washing lepers' garments, and nursing sick animals."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Mansur al-Bataihi al-Rabbani",
+          "relationship": "Maternal uncle who initiated al-Rifai and appointed him head of the Umm Abida ribats",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Fadl Ali al-Wasiti (Ibn al-Qari)",
+          "relationship": "Shafi'i jurist and Sufi master in Wasit who conferred the khirqa and title Abu al-Alamayn",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Junayd al-Baghdadi -> Abu Bakr al-Shibli -> Ali al-Qari al-Wasiti and Mansur al-Bataihi -> Ahmad al-Rifai -> Umm Abida successors -> global Rifaiyya branches.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Rifaiyya Initiatic Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Abu al-Alamayn / Shaykh al-Taraiq",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous founder whose central ribat complex at Umm Abida near Wasit gave rise to the widespread Rifaiyya tariqa.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "rifaiyya"
+      }
+    ],
+    "name": "Ahmad al-Rifai",
+    "originalScriptName": "أبو العباس أحمد بن علي الرفاعي الكبير",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Ahmad al-Rifai, Al-Burhan al-Muayyad",
+      "Ahmad al-Rifai, Halat Ahl al-Haqiqa maa Allah",
+      "Ibn Khallikan, Wafayat al-Ayan (biographical notice)"
+    ],
+    "regionSlug": "wasit-iraq",
+    "residenceCenters": [
+      "Wasit",
+      "Umm Abida"
+    ],
+    "shortSummary": "Twelfth-century Iraqi Shafi'i mystic of the Wasit marshlands and eponymous founder of the Rifaiyya Sufi order.",
+    "slug": "ahmad-al-rifai",
+    "teachingCenters": [
+      "Umm Abida",
+      "Wasit"
+    ],
+    "themes": [
+      "institutional-orders",
+      "asceticism-renunciation",
+      "adab-spiritual-etiquette",
+      "contemplation-dhikr"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Sufi khirqa by his maternal uncle Mansur al-Bataihi and Ali al-Wasiti.",
+      "Directed the great ribat of Umm Abida near Wasit, training thousands of rural and urban murids."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Rifaiyya Order",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu Hafs Umar al-Suhrawardi",
+      "Shihab al-Din Abu Hafs Umar ibn Muhammad al-Suhrawardi",
+      "Shaykh al-Shuyukh al-Suhrawardi"
+    ],
+    "archiveId": "SSC-MPA-0012",
+    "biography": "Abu Hafs Umar al-Suhrawardi—distinct from the Illuminationist philosopher Suhrawardi al-Maqtul—codified Sufi hospice ethics in Awarif al-Maarif and served Caliph al-Nasir as chief shaykh of Baghdad.",
+    "birthPlace": "Suhraward, Jibal (Zanjan Province), Iran",
+    "birthYear": 1145,
+    "birthYearApprox": false,
+    "burialLocation": "Wardiya Cemetery Shrine (Mausoleum of Umar al-Suhrawardi), Baghdad, Iraq",
+    "chronologyNote": "Born Rajab 539 AH / January 1145 CE in Suhraward; died 1 Muharram 632 AH / 26 September 1234 CE in Baghdad. Distinct from Yahya ibn Habash al-Suhrawardi al-Maqtul (1154–1191 CE).",
+    "civilizationalImpacts": [
+      "Authored Awarif al-Maarif, the standard textbook of Sufi communal ethics from Cairo to South Asia.",
+      "Integrated Sufi ribat networks and futuwwa chivalry orders into late Abbasid statecraft."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1234,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Adab al-ribat (communal hospice discipline)",
+      "Suhba (transformative master-disciple bond)",
+      "Nafs purification and tripartite soul theory",
+      "Futuwwa (spiritual chivalry in civic order)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Institutional Sufi Compendium",
+          "note": "Sixty-three-chapter foundational manual on ribat organization, spiritual retreats, sama, adab, and soul psychology.",
+          "originalTitle": "عوارف المعارف",
+          "title": "Awarif al-Maarif"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Theological Polemic against Peripatetic Philosophy",
+          "note": "Critique of Greek-inspired falsafa defending prophetic revelation and Sunni scriptural epistemology.",
+          "originalTitle": "رشف النصائح الإيمانية وكشف الفضائح اليونانية",
+          "title": "Rashf al-Nasaih al-Imaniyya wa-Kashf al-Fadaih al-Yunaniyya"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Persian Treatises on Chivalry",
+          "note": "Rules linking urban civic chivalry guilds (futuwwa/javanmardi) with Sufi initiatic discipline under Caliph al-Nasir.",
+          "originalTitle": "فتوت‌نامه سهروردی",
+          "title": "Kitab al-Futuwwa (Futuwwat-nama)"
+        }
+      ],
+      "civilizationalInfluence": "Awarif al-Maarif became the indispensable pedagogical manual not only for the Suhrawardiyya in Iraq, Persia, and Multan, but also for the early Chishtiyya in Delhi (taught by Farid al-Din Ganj-i Shakar and Nizam al-Din Awliya) and the Kubrawiyya and Shattariyya traditions, translated into Persian by Izz al-Din Mahmud Kashani as Misbah al-Hidaya.",
+      "contemporaryRelevance": "Suhrawardi's detailed manuals offer modern historians and practitioners the clearest primary blueprint of how medieval Sufi communities regulated daily ethics, psychological counseling, architecture, and civic responsibility.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Baha al-Din Zakariya al-Multani",
+          "relationship": "Principal khalifa invested in Baghdad who established the Suhrawardiyya order across Multan and South Asia",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Najib al-Din Ali ibn Buzghush al-Shirazi",
+          "relationship": "Senior Persian khalifa who disseminated Suhrawardi ribat culture in Shiraz",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Jalal al-Din Tabrizi",
+          "relationship": "Disciple associated with the eastward transmission of Suhrawardi teachings into North India and Bengal",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Popular literature frequently confuses Shihab al-Din Abu Hafs Umar al-Suhrawardi (1145–1234), the Baghdad Shafi'i jurist and opponent of Avicennian falsafa, with Shihab al-Din Yahya al-Suhrawardi al-Maqtul (1154–1191), the philosopher of Ishraq executed in Aleppo; historically their intellectual projects were sharply opposed.",
+        "historicalEvidence": "Exceptionally rich archival record including dated autograph and lifetime ijaza certificates, diplomatic annals of Caliph al-Nasir's missions to Ayyubid Damascus/Cairo and Rum Seljuk Konya, and his surviving Baghdad mausoleum.",
+        "philosophicalCommentary": "Suhrawardi constructed a precise spiritual anthropology distinguishing spirit (ruh), heart (qalb), and lower soul (nafs), arguing that prophetic revelation and contemplative purification attain certainties (iyan) inaccessible to syllogistic Peripatetic demonstration (burhan).",
+        "traditionalNarrative": "Sufi biographical tradition celebrates his encounters with major contemporaries—including ambassadorial visits to Sultan Ala al-Din Kayqubad I in Konya and courteous meetings with Ayyubid rulers—while portraying his Baghdad ribat al-Marzubaniyya as the model school of saints."
+      },
+      "extendedBiography": "Born in Suhraward in 1145 CE, Shihab al-Din Abu Hafs Umar al-Suhrawardi—distinct from his contemporary, the Illuminationist philosopher Yahya al-Suhrawardi al-Maqtul (d. 1191)—settled in Baghdad to study Shafi'i law and Sufism under his uncle Abu al-Najib al-Suhrawardi. Appointed chief shaykh by Abbasid Caliph al-Nasir, he directed major Baghdad ribats, served as a caliphal envoy, and reformed civic futuwwa associations along Sufi ethical lines.\n\nHis masterpiece Awarif al-Maarif codified institutional tariqa life, regulating master-disciple etiquette (adab), forty-day retreats (arbainiyya), communal residence, and spiritual psychology. Through khalifas like Baha al-Din Zakariya of Multan, the Suhrawardiyya became a major spiritual force across Iraq, Iran, and South Asia.",
+      "historicalControversies": "At one juncture Caliph al-Nasir temporarily stripped Suhrawardi of his Baghdad ribat appointments after reports of lavish diplomatic gifts accepted during an embassy to the Ayyubids, prompting Suhrawardi's public penitential distribution of all possessions before his restoration to favor.",
+      "majorTeachings": [
+        "Institutional hospice life (ribat) functions as a disciplined spiritual workshop governed by mutual service, adab, and obedience to a qualified shaykh.",
+        "The forty-day cellular retreat (khalwa/arbainiyya) requires strict dietary abstinence, continuous dhikr, and vigilant oversight by a master to purify the soul without delusion.",
+        "Direct contemplative witnessing (iyan) born of prophetic emulation supersedes speculative Greek philosophy (falsafa)."
+      ],
+      "manuscriptsTextualHeritage": "Numerous thirteenth-century manuscripts of Awarif al-Maarif—several bearing audition certificates (samaat) read directly before Abu Hafs Umar in Baghdad prior to 1234 CE—survive in Istanbul, Cairo, Berlin, and Patna, making it one of the best-attested texts of medieval Sufism.",
+      "philosophicalContributions": [
+        "Codified the institutional sociology and spatial-ritual regulation of the classical Sufi tariqa and ribat system.",
+        "Articulated a scripturally grounded epistemology contrasting mystical ocular certitude (iyan) against Peripatetic rationalist proof (burhan)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu Hafs Umar al-Suhrawardi, Awarif al-Maarif (Cairo: Maktabat al-Qahira / Beirut critical editions).",
+          "note": "Definitive sixty-three-chapter manual of institutional Sufism, ethics, and contemplative psychology.",
+          "sourceType": "Authored Manual"
+        },
+        {
+          "citation": "Abu Hafs Umar al-Suhrawardi, Rashf al-Nasaih al-Imaniyya wa-Kashf al-Fadaih al-Yunaniyya, ed. Aisha Yusuf al-Manai (Cairo, 1999).",
+          "note": "Polemical treatise critiquing Greek Peripatetic metaphysics from a Sunni Sufi perspective.",
+          "sourceType": "Authored Theological Treatise"
+        },
+        {
+          "citation": "Ibn al-Mustawfi al-Irbili, Tarikh Irbil, ed. Sami ibn al-Sayyid Khammas al-Saqqar (Baghdad, 1980).",
+          "note": "Contemporary thirteenth-century historical notice documenting Suhrawardi's diplomatic travels and scholarly standing.",
+          "sourceType": "Contemporary Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Erik S. Ohlander",
+          "publication": "Brill",
+          "title": "Sufism in an Age of Transition: Umar al-Suhrawardi and the Rise of the Islamic Mystical Brotherhoods",
+          "year": "2008"
+        },
+        {
+          "author": "Angelika Hartmann",
+          "publication": "Franz Steiner Verlag",
+          "title": "An-Nasir li-Din Allah (1180–1225): Politik, Religion, Kultur in der späten Abbasidenzeit",
+          "year": "1975"
+        },
+        {
+          "author": "Qamar-ul Huda",
+          "publication": "RoutledgeCurzon",
+          "title": "Striving for Divine Union: Spiritual Exercises for Suhrawardi Sufis",
+          "year": "2003"
+        }
+      ],
+      "spiritualPractices": [
+        "Structured forty-day cellular retreat (arbainiyya/chilla) with progressive fasting, silence, and continuous invocation of the formula La ilaha illa Allah.",
+        "Regulated communal ribat etiquette governing shared meals, travel, investiture of the patched cloak (khirqa), and conditional audition (sama)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Najib Abd al-Qahir al-Suhrawardi",
+          "relationship": "Paternal uncle, Shafi'i scholar, and primary initiating Sufi master in Baghdad",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat",
+          "name": "Abd al-Qadir al-Jilani",
+          "relationship": "Senior Baghdad master whom young Suhrawardi visited and credited with dissuading him from speculative kalam",
+          "slug": "abd-al-qadir-al-jilani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Junayd al-Baghdadi -> Mimshad al-Dinawari -> Ahmad al-Ghazali -> Abu al-Najib al-Suhrawardi -> Shihab al-Din Abu Hafs Umar al-Suhrawardi -> Baha al-Din Zakariya -> Suhrawardiyya order.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Suhrawardiyya Initiatic Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Shihab al-Din / Shaykh al-Shuyukh",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Consolidator and eponymous institutional founder of the Suhrawardiyya tariqa, building upon the school of his uncle Abu al-Najib al-Suhrawardi.",
+        "isDisputed": false,
+        "role": "Eponymous Institutional Founder",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "Shihab al-Din Suhrawardi",
+    "originalScriptName": "شهاب الدين أبو حفص عمر بن محمد السهروردي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Abu Hafs Umar al-Suhrawardi, Awarif al-Maarif",
+      "Abu Hafs Umar al-Suhrawardi, Rashf al-Nasaih al-Imaniyya",
+      "Abu Hafs Umar al-Suhrawardi, Idalat al-Iyan ala al-Burhan"
+    ],
+    "regionSlug": "baghdad-eiw",
+    "residenceCenters": [
+      "Suhraward",
+      "Baghdad"
+    ],
+    "shortSummary": "Baghdad Shafi'i scholar and author of Awarif al-Maarif who codified institutional ribat life and founded the Suhrawardiyya order.",
+    "slug": "shihab-al-din-suhrawardi",
+    "teachingCenters": [
+      "Baghdad"
+    ],
+    "themes": [
+      "institutional-orders",
+      "khanaqah-ribat-institutions",
+      "adab-spiritual-etiquette",
+      "khalwah-spiritual-retreat",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Trained and initiated in Baghdad by his paternal uncle Abu al-Najib al-Suhrawardi.",
+      "Authorized Baha al-Din Zakariya of Multan and major Persian disciples who globalized the order."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Suhrawardiyya Order & Codifier of Ribat Ethics",
+    "verificationStatus": "verified"
+  }
+]

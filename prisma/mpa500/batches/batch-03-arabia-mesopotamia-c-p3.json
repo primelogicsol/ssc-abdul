@@ -1,0 +1,400 @@
+[
+  {
+    "alternateNames": [
+      "Abu al-Hasan ʿAli ibn Maymun al-Idrisi al-Ghumari",
+      "ʿAli ibn Maymun al-Maghribi"
+    ],
+    "archiveId": "SSC-MPA-0171",
+    "biography": "Born in Ghomara near Fez, ʿAli ibn Maymun al-Fasi migrated east after Maliki legal service and Madyani-Shadhili initiation, reforming scholarly ethics across Bursa, Hama, Damascus, and Beirut.",
+    "birthPlace": "Ghomara region, near Fez, Morocco",
+    "birthYear": 1450,
+    "birthYearApprox": true,
+    "burialLocation": "Majdal Maʿush, Mount Lebanon",
+    "chronologyNote": "Born c. 854/1450 in northern Morocco; died 917/1511 in Majdal Maʿush near Beirut.",
+    "civilizationalImpacts": [
+      "Catalyzed an ethical and institutional revival of Shadhili Sufism across Greater Syria and western Anatolia.",
+      "Defended the legacy of Ibn ʿArabi in Damascus shortly before Ottoman imperial patronage rehabilitated his tomb."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1511,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Critique of venal religious scholarship",
+      "Integration of shariʿa and Sufi ethics",
+      "Defense of Ibn ʿArabi's orthodoxy",
+      "Sincerity and renunciation of stipendiary posts"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified",
+          "genre": "Ethical-Social Critique",
+          "note": "Polemical treatise critiquing corrupt jurists and ostentatious mendicants in late Mamluk Egypt and Syria.",
+          "originalTitle": "بيان غربة الإسلام بواسطة صنفي المتفقهة والمتفقرة",
+          "title": "Bayan Ghurbat al-Islam bi-Wasitat Sanfay al-Mutafaqqiha wa-l-Mutafaqqira"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Epistle on Juristic and Spiritual Ethics",
+          "note": "Reformist counsel addressed to jurists and Qur'an reciters regarding sincerity and abstention from illicit stipends.",
+          "originalTitle": "رسالة الإخوان من أهل الفقه وحملة القرآن",
+          "title": "Risalat al-Ikhwan min Ahl al-Fiqh wa-Hamalat al-Qurʾan"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Esoteric Grammatical Commentary",
+          "note": "Mystical interpretation of Ibn Ajurrum's Arabic grammar primer through the lens of spiritual tawhid.",
+          "originalTitle": "الرسالة الميمونية في توحيد الجرومية",
+          "title": "Al-Risala al-Maymuniyya fi Tawhid al-Jurumiyya"
+        }
+      ],
+      "civilizationalInfluence": "ʿAli ibn Maymun bridged Maghribi Madyani-Shadhili rigor and eastern Mediterranean scholarship on the eve of the Ottoman conquest of the Levant. His uncompromising critique of state-salaried scholars and antinomian dervishes reshaped urban Sufi circles in Hama, Damascus, Beirut, and Bursa, while his public defense of Ibn ʿArabi prepared the intellectual climate for early Ottoman patronage of Akbari metaphysics in Syria.",
+      "contemporaryRelevance": "Studied in modern scholarship as a key witness to late Mamluk institutional morale, trans-regional Maghribi-Levantine Sufi networks, and the ethical critique of professionalized religious scholarship.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Hagiographical biography and tabaqat consensus",
+          "name": "ʿAlwan al-Hamawi",
+          "relationship": "Principal Syrian khalifa, companion, and author of his authoritative manaqib biography",
+          "slug": "alwan-al-hamawi"
+        },
+        {
+          "evidenceType": "Biographical dictionaries and authored treatises",
+          "name": "Muhammad ibn ʿIraq al-Dimashqi",
+          "relationship": "Prominent Mamluk-born Syrian disciple and Shadhili master in Damascus, Beirut, and the Hijaz",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "His fierce denunciations of endowed madrasa stipends and contemporary Damascene jurists provoked sharp opposition from establishment ulama, dividing chroniclers over whether his polemics represented prophetic zeal or excessive severity.",
+        "historicalEvidence": "Extensively documented through his surviving autograph-tradition treatises, Najm al-Din al-Ghazzi's tenth-century Hijri biographical dictionary, Ibn Tulun's Damascene chronicles, and ʿAlwan al-Hamawi's contemporary biography composed shortly after his death in 917/1511.",
+        "philosophicalCommentary": "Demonstrates how sober Maghribi legal scrupulousness (waraʿ) functioned alongside fervent devotion to Ibn ʿArabi's metaphysical legacy without adopting speculative philosophical terminology.",
+        "traditionalNarrative": "Revered in Syrian and Lebanese Shadhili memory as an Idrisid sharif and uncompromising axial reformer whose sanctity transformed emirs, scholars, and commoners across Mount Lebanon and Bilad al-Sham."
+      },
+      "extendedBiography": "Born into a Sharifian family in northern Morocco and educated in Fez, ʿAli ibn Maymun al-Fasi served as a Maliki qadi and coastal defender before undergoing a spiritual conversion. Abandoning official office, he traveled to Tunisia and received Madyani-Shadhili initiation under Abu al-ʿAbbas Ahmad al-Tabbasi in Tawzar, adopting strict scrupulousness toward state stipends and worldly patronage.\n\nMigrating eastward in the late fifteenth century, he taught across Damascus, Hama, Beirut, and Ottoman Bursa before retiring to Majdal Maʿush in Mount Lebanon, where he died in 1511. His reformist treatises censured careerist jurists and ostentatious dervishes while defending Ibn ʿArabi, establishing a vigorous Syrian Shadhili circle led by his disciple ʿAlwan al-Hamawi.",
+      "historicalControversies": "Clashed repeatedly with late Mamluk jurists in Damascus and Cairo over the lawfulness of corrupted waqf stipends, ostentatious Sufi garments, and the theological status of Muhyi al-Din Ibn ʿArabi, whose neglected Damascene grave he publicly venerated against anti-Akbari polemicists.",
+      "majorTeachings": [
+        "True jurisprudence requires inward purification (tazkiya) and scrupulous avoidance of compromised state or waqf revenues.",
+        "Ostentatious Sufi markers—special robes, banners, and mendicant theatrics—betray the prophetic path of sincerity.",
+        "Veneration of Muhyi al-Din Ibn ʿArabi aligns fully with Sunni legal rectitude when read with spiritual insight."
+      ],
+      "manuscriptsTextualHeritage": "Multiple manuscripts of Bayan Ghurbat al-Islam, Risalat al-Ikhwan, and Al-Risala al-Maymuniyya survive in collections in Damascus, Cairo, Istanbul, Berlin, and Rabat, reflecting wide circulation across Ottoman Arab and Anatolian scholarly networks.",
+      "philosophicalContributions": [
+        "Articulated an esoteric hermeneutic of Arabic grammar in which syntactic governance mirrors divine unity and ego-effacement.",
+        "Harmonized Maliki-Shadhili ethical sobriety with apologetic defense of Akbari sainthood in late Mamluk Syria."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAli ibn Maymun al-Fasi, Bayan Ghurbat al-Islam bi-Wasitat Sanfay al-Mutafaqqiha wa-l-Mutafaqqira",
+          "note": "Autobiographical and social-critical treatise detailing his travels and reformist program in Egypt, Anatolia, and Syria.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "ʿAlwan al-Hamawi, Mujli al-Huzn ʿan al-Mahzun fi Manaqib al-Shaykh ʿAli ibn Maymun",
+          "note": "Eyewitness biography written by his foremost Syrian successor immediately following his death in 917/1511.",
+          "sourceType": "Contemporary Manaqib"
+        },
+        {
+          "citation": "Najm al-Din al-Ghazzi, Al-Kawakib al-Saʾira bi-Aʿyan al-Miʾa al-ʿAshira",
+          "note": "Standard biographical dictionary of tenth-century Hijri notables confirming his Syrian career and disciples.",
+          "sourceType": "Classical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Michael Winter",
+          "publication": "Israel Oriental Studies 7, pp. 281–308",
+          "title": "Sheikh ʿAli ibn Maymun and Syrian Sufism in the Sixteenth Century",
+          "year": "1977"
+        },
+        {
+          "author": "Éric Geoffroy",
+          "publication": "Institut français d'études arabes de Damas",
+          "title": "Le soufisme en Égypte et en Syrie sous les derniers Mamelouks et les premiers Ottomans",
+          "year": "1995"
+        },
+        {
+          "author": "Ignaz Goldziher",
+          "publication": "Zeitschrift der Deutschen Morgenländischen Gesellschaft 28, pp. 293–330",
+          "title": "ʿAli b. Maymun al-Maghribi und sein Sittenspiegel des östlichen Islam",
+          "year": "1874"
+        }
+      ],
+      "spiritualPractices": [
+        "Strict waraʿ (scrupulous abstention from state patronage, suspect endowments, and ceremonial privileges).",
+        "Sober congregational dhikr, Qur'anic recitation, and direct ethical counsel (nasiha) without distinctive Sufi dress."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical testimony and manaqib sources",
+          "name": "Abu al-ʿAbbas Ahmad al-Tabbasi",
+          "relationship": "Initiating Madyani-Shadhili master in Tawzar, Tunisia",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Transmitted the Maghribi Madyani-Shadhili way from Ahmad al-Tabbasi in Tunisia to ʿAlwan al-Hamawi and Muhammad ibn ʿIraq in Greater Syria.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Madyaniyya-Shadhiliyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Sayyid Abu al-Hasan",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Transmitted the Maghribi Madyani-Shadhili ethical tradition from Tunisia into Anatolia and Greater Syria.",
+        "isDisputed": false,
+        "role": "Principal Transmitter & Reformer",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "ʿAli ibn Maymun al-Fasi",
+    "originalScriptName": "علي بن ميمون الفاسي المغربي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Bayan Ghurbat al-Islam bi-Wasitat Sanfay al-Mutafaqqiha wa-l-Mutafaqqira",
+      "Risalat al-Ikhwan min Ahl al-Fiqh wa-Hamalat al-Qurʾan",
+      "ʿAlwan al-Hamawi, Mujli al-Huzn ʿan al-Mahzun fi Manaqib ʿAli ibn Maymun"
+    ],
+    "regionSlug": "damascus-jerusalem-aleppo",
+    "residenceCenters": [
+      "Fez",
+      "Tawzar",
+      "Damascus",
+      "Bursa",
+      "Hama",
+      "Beirut"
+    ],
+    "shortSummary": "Maghribi Shadhili reformer who revitalized ethical and juristic Sufism across late Mamluk Syria and early Ottoman Anatolia.",
+    "slug": "ali-ibn-maymun-al-fasi",
+    "teachingCenters": [
+      "Bursa",
+      "Hama",
+      "Damascus",
+      "Beirut"
+    ],
+    "themes": [
+      "reform-renewal",
+      "tazkiyah-purification",
+      "jurisprudence-fiqh",
+      "adab-spiritual-etiquette",
+      "social-reform-justice"
+    ],
+    "transmissionNotes": [
+      "Initiated in Tunisia by Abu al-ʿAbbas Ahmad al-Tabbasi into the Madyani-Shadhili path.",
+      "Transmitted Maghribi Shadhili discipline to ʿAlwan al-Hamawi and Syrian-Anatolian circles."
+    ],
+    "transmissionRoleLabel": "Maghribi-Syrian Shadhili Ethical Reformer",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "ʿAli ibn ʿAtiyya ibn Hasan al-Hiti al-Hamawi",
+      "Shaykh ʿAlwan al-Hamawi"
+    ],
+    "archiveId": "SSC-MPA-0172",
+    "biography": "A Shafiʿi jurist and chief Syrian disciple of ʿAli ibn Maymun al-Fasi, ʿAlwan al-Hamawi combined rigorous legal ethics, Akbari metaphysics, and Shadhili spiritual pedagogy in early Ottoman Hama.",
+    "birthPlace": "Hama, Syria",
+    "birthYear": 1468,
+    "birthYearApprox": true,
+    "burialLocation": "Hama, Syria",
+    "chronologyNote": "Born c. 873/1468 in Hama of family origins from Hit in Iraq; died Jumada al-Ula 936 / January 1530 in Hama.",
+    "civilizationalImpacts": [
+      "Shaped early Ottoman Syrian public morality through widely read treatises on social ethics and religious reform.",
+      "Consolidated the Madyani-Shadhili network in Hama as a bridge between Maghribi asceticism and Levantine learning."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1530,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ethical purification of religious scholars",
+      "Harmony of Shafiʿi jurisprudence and tasawuf",
+      "Apologetic defense of Ibn ʿArabi and Ibn al-Farid",
+      "Spiritual pedagogy of stations and states"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified",
+          "genre": "Hagiographical Biography",
+          "note": "Authoritative account of the life, travels, and teachings of his master ʿAli ibn Maymun al-Fasi.",
+          "originalTitle": "مجلي الحزن عن المحزون في مناقب الشيخ علي بن ميمون",
+          "title": "Mujli al-Huzn ʿan al-Mahzun fi Manaqib al-Shaykh ʿAli ibn Maymun"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Political-Ethical Counsel",
+          "note": "Mirror-for-princes and reformist treatise advising early Ottoman rulers and religious leaders on justice and administrative probity.",
+          "originalTitle": "النصائح المهمة للملوك والأئمة",
+          "title": "Al-Nasaih al-Muhimma li-l-Muluk wa-l-Aʾimma"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Theological-Mystical Commentary",
+          "note": "Widely circulated commentary on al-Shaybani's creed integrating Sunni theology with Sufi spiritual realization.",
+          "originalTitle": "بيان المعاني في شرح عقيدة الشيباني",
+          "title": "Bayan al-Maʿani fi Sharh ʿAqidat al-Shaybani"
+        }
+      ],
+      "civilizationalInfluence": "As the premier voice of Syrian Shadhili Sufism during the transition from Mamluk to Ottoman rule, ʿAlwan al-Hamawi translated his Maghribi master's fiery reformism into a durable institutional and literary synthesis. His Hama zawiya trained prominent Syrian ulama, while his ethical manuals and political counsel offered moral guidance to early Ottoman governors and urban communities across Bilad al-Sham.",
+      "contemporaryRelevance": "Provides historians of early modern Islam with crucial primary documentation on Mamluk-Ottoman administrative ethics, urban gender and social norms, and the mainstreaming of Shadhili-Akbari Sufism among Sunni jurists.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical tabaqat consensus",
+          "name": "Muhammad Abu al-Wafaʾ ibn ʿAlwan al-Hamawi",
+          "relationship": "Son, initiated khalifa, and successor at the Shadhili zawiya in Hama",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While admired across Syria for uniting fiqh and tasawwuf, his defense of devotional audition (samaʿ) within strict ethical bounds and his vindication of Ibn al-Farid and Ibn ʿArabi drew criticism from literalist anti-Sufi polemicists.",
+        "historicalEvidence": "Richly attested through more than thirty surviving authored works, dated manuscript colophons, Ottoman waqf and biographical records for his mosque-zawiya in Hama, and detailed entries in al-Ghazzi's Al-Kawakib al-Saʾira and Ibn al-Hanbali's Durr al-Habab.",
+        "philosophicalCommentary": "Exemplifies the sixteenth-century Levantine scholarly synthesis in which Ashʿari creed, Shafiʿi jurisprudence, Shadhili moral psychology, and Akbari-Faridi mystical poetics were integrated into a unified Sunni orthodoxy.",
+        "traditionalNarrative": "Remembered in Hama and Damascene pious memory as Shaykh ʿAlwan, the gentle yet uncompromising sage whose preaching reformed civic morals and whose mosque in Hama remained a center of devotion for centuries."
+      },
+      "extendedBiography": "ʿAli ibn ʿAtiyya, known as ʿAlwan al-Hamawi, was born in Hama around 1468 and trained in Shafiʿi law, hadith, and theology under Syrian scholars while receiving early Sufi instruction. When the Maghribi master ʿAli ibn Maymun al-Fasi visited Hama around 1499, ʿAlwan became his devoted disciple, biographer, and principal spiritual successor in Greater Syria.\n\nLeading his zawiya in Hama across the Mamluk-Ottoman transition until his death in 1530, ʿAlwan authored prolific treatises on spiritual psychology, public morality, advice to rulers, and defenses of Ibn al-Farid and Ibn ʿArabi. His synthesis of juristic rigor and Shadhili interiority shaped Syrian religious ethics for generations.",
+      "historicalControversies": "Navigated fierce debates in early sixteenth-century Syria over the orthodoxy of Ibn al-Farid's mystical poetry, the permissibility of regulated samaʿ, and fiscal abuses during the Mamluk-Ottoman transition, addressing Sultan Selim I's administration with candid moral counsel.",
+      "majorTeachings": [
+        "Outward adherence to Shafiʿi jurisprudence must be animated by vigilance over the subtle diseases of the ego (nafs).",
+        "Rulers and judges bear direct spiritual accountability before God for fiscal justice and the protection of subjects.",
+        "The ecstatic poetry of Ibn al-Farid and metaphysics of Ibn ʿArabi express authentic experiential tawhid when properly interpreted."
+      ],
+      "manuscriptsTextualHeritage": "A prolific corpus of over thirty treatises survives in manuscript libraries in Damascus (Zahiriyya/Asadiyya), Cairo, Istanbul, and Berlin; several works, including Al-Nasaih al-Muhimma, Mujli al-Huzn, and Bayan al-Maʿani, have appeared in modern critical editions.",
+      "philosophicalContributions": [
+        "Formulated a systematic apologetic hermeneutic reconciling Ibn al-Farid's Taiyya and Akbari ontology with Ashʿari theology.",
+        "Developed an applied Sufi social ethic addressing judicial integrity, waqf administration, and ruler-subject obligations."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAlwan al-Hamawi, Al-Nasaih al-Muhimma li-l-Muluk wa-l-Aʾimma",
+          "note": "Primary ethical-political treatise composed during the early Ottoman administration of Syria.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Najm al-Din al-Ghazzi, Al-Kawakib al-Saʾira bi-Aʿyan al-Miʾa al-ʿAshira",
+          "note": "Comprehensive sixteenth-century biographical entry cataloging his teachers, writings, and reputation in Hama.",
+          "sourceType": "Classical Tabaqat"
+        },
+        {
+          "citation": "Radi al-Din Ibn al-Hanbali, Durr al-Habab fi Tarikh Aʿyan Halab",
+          "note": "Northern Syrian contemporary biographical chronicle documenting his influence among Aleppine and Hamawi scholars.",
+          "sourceType": "Biographical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Michael Winter",
+          "publication": "Israel Oriental Studies 7, pp. 281–308",
+          "title": "Sheikh ʿAli ibn Maymun and Syrian Sufism in the Sixteenth Century",
+          "year": "1977"
+        },
+        {
+          "author": "Éric Geoffroy",
+          "publication": "Institut français d'études arabes de Damas",
+          "title": "Le soufisme en Égypte et en Syrie sous les derniers Mamelouks et les premiers Ottomans",
+          "year": "1995"
+        },
+        {
+          "author": "Carl Brockelmann",
+          "publication": "Brill, vol. II, pp. 333–334",
+          "title": "Geschichte der arabischen Litteratur",
+          "year": "1949"
+        }
+      ],
+      "spiritualPractices": [
+        "Methodical self-examination (muhasaba) of hidden egoic motives in scholarly teaching and worship.",
+        "Liturgical dhikr, ethical preaching (waʿz), and disciplined spiritual companionship (suhba) at his Hama zawiya."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Authored manaqib and classical tabaqat",
+          "name": "ʿAli ibn Maymun al-Fasi",
+          "relationship": "Primary initiating Shadhili master and spiritual mentor",
+          "slug": "ali-ibn-maymun-al-fasi"
+        },
+        {
+          "evidenceType": "Classical tabaqat (al-Ghazzi, Al-Kawakib al-Saʾira)",
+          "name": "Abu al-Fath Muhammad al-Mizzi",
+          "relationship": "Early Sufi guide in Syria prior to his attachment to ʿAli ibn Maymun",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Received the Madyani-Shadhili initiation from ʿAli ibn Maymun al-Fasi and transmitted it through his Hama zawiya to his son Muhammad Abu al-Wafaʾ and Syrian scholars.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Madyaniyya-Shadhiliyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Shaykh ʿAlwan",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Chief Syrian khalifa of ʿAli ibn Maymun al-Fasi who institutionalized the Madyani-Shadhili circle in Hama.",
+        "isDisputed": false,
+        "role": "Initiated Master & Syrian Khalifa",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "ʿAlwan al-Hamawi",
+    "originalScriptName": "علوان الحموي (علي بن عطية الهيتي الحموي)",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Mujli al-Huzn ʿan al-Mahzun fi Manaqib al-Shaykh ʿAli ibn Maymun",
+      "Al-Nasaih al-Muhimma li-l-Muluk wa-l-Aʾimma",
+      "Najm al-Din al-Ghazzi, Al-Kawakib al-Saʾira bi-Aʿyan al-Miʾa al-ʿAshira"
+    ],
+    "regionSlug": "damascus-jerusalem-aleppo",
+    "residenceCenters": [
+      "Hama"
+    ],
+    "shortSummary": "Prominent Syrian Shadhili master, jurist, and prolific ethical author in Hama during the Mamluk-Ottoman transition.",
+    "slug": "alwan-al-hamawi",
+    "teachingCenters": [
+      "Hama"
+    ],
+    "themes": [
+      "jurisprudence-fiqh",
+      "spiritual-psychology",
+      "tazkiyah-purification",
+      "reform-renewal",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Principal Syrian khalifa of ʿAli ibn Maymun al-Fasi, anchoring Shadhili transmission in Hama.",
+      "Trained generations of early Ottoman Syrian scholars in ethical Sufism and Akbari thought."
+    ],
+    "transmissionRoleLabel": "Syrian Shadhili Jurist-Master & Ethical Author",
+    "verificationStatus": "verified"
+  }
+]

@@ -19,7 +19,14 @@ interface SaintsTimelineProps {
 }
 
 export function SaintsTimeline({ saints, onSaintClick, eraBands = [], onEraClick }: SaintsTimelineProps) {
-  const saintsWithDates = saints.filter((s) => s.birth_year);
+  const saintsWithDates = saints
+    .filter((s) => s.birth_year != null || s.death_year != null)
+    .slice()
+    .sort(
+      (a, b) =>
+        (a.birth_year ?? (a.death_year! - 55)) -
+        (b.birth_year ?? (b.death_year! - 55))
+    );
 
   if (saintsWithDates.length === 0) {
     return (
@@ -31,9 +38,12 @@ export function SaintsTimeline({ saints, onSaintClick, eraBands = [], onEraClick
     );
   }
 
-  const minYear = Math.min(...saintsWithDates.map((s) => s.birth_year!));
-  const maxYear = Math.max(...saintsWithDates.map((s) => s.death_year || s.birth_year!));
-  const yearRange = maxYear - minYear;
+  const anchorBirth = (s: SaintWithRelations) => s.birth_year ?? (s.death_year! - 55);
+  const anchorDeath = (s: SaintWithRelations) => s.death_year ?? (s.birth_year! + 60);
+
+  const minYear = Math.min(...saintsWithDates.map(anchorBirth));
+  const maxYear = Math.max(...saintsWithDates.map(anchorDeath));
+  const yearRange = Math.max(maxYear - minYear, 50);
 
   const centuryMarkers = [];
   const startCentury = Math.floor(minYear / 100) * 100;
@@ -49,14 +59,18 @@ export function SaintsTimeline({ saints, onSaintClick, eraBands = [], onEraClick
   const densityBands = [];
   const bandWidth = 50;
   for (let year = startCentury; year <= endCentury; year += bandWidth) {
-    const saintsInBand = saintsWithDates.filter(
-      (s) => s.birth_year! >= year && s.birth_year! < year + bandWidth
-    ).length;
+    const saintsInBand = saintsWithDates.filter((s) => {
+      const y = anchorBirth(s);
+      return y >= year && y < year + bandWidth;
+    }).length;
     const position = ((year - minYear) / yearRange) * 100;
     const nextPosition = ((Math.min(year + bandWidth, maxYear) - minYear) / yearRange) * 100;
-    const opacity = Math.min(saintsInBand / 3, 1);
+    const opacity = Math.min(saintsInBand / 6, 1);
     densityBands.push({ position, width: nextPosition - position, opacity });
   }
+
+  const canvasMinWidth = Math.max(900, Math.min(saintsWithDates.length * 24, 4800));
+  const rowPositions = ['14%', '32%', '50%', '68%', '86%'];
 
   return (
     <Card className="p-8 glass-panel border-[rgba(255,255,255,0.08)]">
@@ -67,8 +81,11 @@ export function SaintsTimeline({ saints, onSaintClick, eraBands = [], onEraClick
         </p>
       </div>
 
-      <div className="relative h-96 overflow-x-auto">
-        <div className="absolute inset-0 min-w-[800px]">
+      <div className="relative h-96 2k:h-[28rem] overflow-x-auto uada-scroll-x pb-3">
+        <div
+          className="absolute inset-y-0 left-0 h-full"
+          style={{ minWidth: `${canvasMinWidth}px`, width: '100%' }}
+        >
           <div className="relative h-full">
             {eraBands.map((era) => {
               if (!era.start_year) return null;
@@ -124,22 +141,25 @@ export function SaintsTimeline({ saints, onSaintClick, eraBands = [], onEraClick
             ))}
 
             {saintsWithDates.map((saint, index) => {
-              const birthPosition = ((saint.birth_year! - minYear) / yearRange) * 100;
-              const deathPosition = saint.death_year
-                ? ((saint.death_year - minYear) / yearRange) * 100
-                : birthPosition + 2;
+              const birthPosition = ((anchorBirth(saint) - minYear) / yearRange) * 100;
+              const deathPosition = ((anchorDeath(saint) - minYear) / yearRange) * 100;
+              const topPosition = rowPositions[index % rowPositions.length];
 
-              const rowIndex = index % 3;
-              const topPosition = rowIndex === 0 ? '15%' : rowIndex === 1 ? '50%' : '85%';
+              const lifespanLabel =
+                saint.birth_year && saint.death_year
+                  ? `${saint.birth_year_approx ? 'c. ' : ''}${saint.birth_year}–${saint.death_year_approx ? 'c. ' : ''}${saint.death_year}`
+                  : saint.death_year
+                  ? `d. ${saint.death_year_approx ? 'c. ' : ''}${saint.death_year}`
+                  : `b. ${saint.birth_year_approx ? 'c. ' : ''}${saint.birth_year}`;
 
               return (
                 <div
                   key={saint.id}
-                  className="absolute"
+                  className="absolute hover:z-30"
                   style={{
-                    left: `${birthPosition}%`,
+                    left: `${Math.min(Math.max(birthPosition, 0), 96)}%`,
                     top: topPosition,
-                    width: `${Math.max(deathPosition - birthPosition, 2)}%`,
+                    width: `${Math.max(deathPosition - birthPosition, 1.5)}%`,
                   }}
                 >
                   <div
@@ -154,7 +174,7 @@ export function SaintsTimeline({ saints, onSaintClick, eraBands = [], onEraClick
                           {saint.name}
                         </div>
                         <div className="text-xs text-[#AAB0D6]">
-                          {saint.birth_year}–{saint.death_year || '?'}
+                          {lifespanLabel}
                         </div>
                         {saint.lineages && saint.lineages.length > 0 && (
                           <Badge

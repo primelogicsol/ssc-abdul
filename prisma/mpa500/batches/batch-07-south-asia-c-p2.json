@@ -1,0 +1,1218 @@
+[
+  {
+    "alternateNames": [
+      "Muhammad Ghawth Shattari",
+      "Abu al-Mu'ayyad Muhammad ibn Khatir al-Din Gwaliyari",
+      "Shaykh Muhammad Ghaus Gwaliori"
+    ],
+    "archiveId": "SSC-MPA-0334",
+    "biography": "Sixteenth-century Shattari master of Gwalior and Gujarat who systematized invocation of divine names in al-Jawahir al-Khams and translated the yogic Amrtakunda into Persian as Bahr al-Hayat.",
+    "birthPlace": "Gwalior, Hindustan",
+    "birthYear": 1500,
+    "birthYearApprox": true,
+    "burialLocation": "Tomb of Muhammad Ghawth, Gwalior, Madhya Pradesh, India",
+    "chronologyNote": "906–970 AH / c. 1500–1563 CE; spent over thirteen years in retreat in the Chunar hills and resided in Gujarat during Sher Shah Suri's reign before returning to Gwalior.",
+    "civilizationalImpacts": [
+      "Codified Shattari litanies and divine-name invocations in al-Jawahir al-Khams across South and Southeast Asia",
+      "Translated the yogic manual Bahr al-Hayat into Persian, bridging Nath yoga physiology and Sufi breath control",
+      "Established an enduring monumental khanqah and mausoleum complex in Gwalior patronized under early Mughal rule"
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1563,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Da'wat al-Asma' (invocation of Divine Names)",
+      "Shattari rapid spiritual ascent (shattar)",
+      "Yogic-Sufi subtle physiology correspondence",
+      "Cosmic hierarchy and visionary ascension"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Autograph / Authorial Revision (completed c. 1549)",
+          "genre": "Liturgical and Contemplative Manual",
+          "note": "Composed in Arabic and Persian; organized into five parts covering supererogatory worship, divine-name invocations, and Shattari esoteric discipline.",
+          "originalTitle": "الجواهر الخمس",
+          "title": "Al-Jawahir al-Khams"
+        },
+        {
+          "attributionStatus": "Verified Persian Translation-Adaptation",
+          "genre": "Comparative Contemplative Treatise",
+          "note": "Expanded Persian translation of the Arabic-Islamic yogic redaction Hawd Ma' al-Hayat (Amrtakunda), correlating yogic postures and chakras with Sufi dhikr.",
+          "originalTitle": "بحر الحیات",
+          "title": "Bahr al-Hayat"
+        },
+        {
+          "attributionStatus": "Verified Authored Treatise",
+          "genre": "Metaphysical Cosmology",
+          "note": "Persian treatise on divine manifestation, self-knowledge, and microcosmic correspondence.",
+          "originalTitle": "کلید مخازن",
+          "title": "Kalid-i Makhazin"
+        }
+      ],
+      "civilizationalInfluence": "Muhammad Ghawth transformed the Shattariyya from a regional lineage into an international liturgical tradition. Through al-Jawahir al-Khams, transmitted by Gujarati and Medinan successors such as Sibghat Allah Baruchi and Ahmad al-Qushashi, Shattari invocatory methods spread to the Hijaz, Ottoman lands, Aceh, and Java, while his Gwalior hospice shaped early Mughal engagements with Hindustani spirituality and music.",
+      "contemporaryRelevance": "His corpus remains central to academic research on Indo-Persian translation movements, early modern liturgical and letter sciences, and cross-cultural contemplative exchange between Islamic mysticism and South Asian yogic traditions.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Tabaqat and Silsila Consensus",
+          "name": "Shah Wajih al-Din ʿAlawi Gujarati",
+          "relationship": "Principal Gujarati Khalifa and Theological Defender",
+          "slug": "wajihuddin-alawi-gujarati"
+        },
+        {
+          "evidenceType": "Biographical Tabaqat Record",
+          "name": "Shaykh Lashkar Muhammad ʿArif",
+          "relationship": "Initiated Shattari Disciple",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "His alleged formal initiation of the court musician Miyan Tansen is prominent in popular tradition, though early Mughal court chronicles frame Tansen's tie primarily as reverential patronage and spiritual association.",
+        "historicalEvidence": "Well attested in contemporary and near-contemporary Mughal chronicles (Baburnama, Akbarnama, Muntakhab al-Tawarikh), Shattari tabaqat (Gulzar-i Abrar), and surviving dated manuscripts of al-Jawahir al-Khams and Bahr al-Hayat.",
+        "philosophicalCommentary": "His integration of astral correspondences, divine-name invocations (da'wat al-asma'), and breath control synthesizes Akbarian cosmology with practical Shattari spiritual psychology.",
+        "traditionalNarrative": "Shattari hagiography portrays his thirteen-year Chunar cave retreat as surviving on wild leaves and culminating in a waking spiritual ascension (mi'raj) modeled on Prophetic precedent."
+      },
+      "extendedBiography": "Born c. 1500, Muhammad Ghawth spent thirteen years in ascetic retreat in the Chunar hills under Shaykh Zuhur al-Din Hajji Hudur before leading the Shattari khanqah in Gwalior. Closely associated with Babur and Humayun, he relocated to Gujarat during Sher Shah Suri's rule; there his visionary Mi'raj-nama drew censure from jurists until Shah Wajih al-Din ʿAlawi defended its orthodoxy.\n\nReturning to Gwalior early in Akbar's reign, he consolidated Shattari networks across Hindustan until his death in 1563. His manual al-Jawahir al-Khams codified invocations of divine names and liturgical disciplines, while his Persian Bahr al-Hayat adapted yogic breath and posture practices into Sufi contemplative terminology.",
+      "historicalControversies": "In Gujarat, jurists led by Shaykh ʿAli Muttaqi initially condemned ecstatic passages in Muhammad Ghawth's Mi'raj-nama describing visionary converse near the Divine Throne; the dispute subsided after Shah Wajih al-Din ʿAlawi examined his doctrinal orthodoxy and attested that the visions conformed to established Sufi experiential hermeneutics. Later in Agra around 1558–1559, the Suhrawardi court scholar Shaykh Gada'i Kamboh received him coldly before Muhammad Ghawth retired permanently to Gwalior.",
+      "majorTeachings": [
+        "Methodical invocation of the Divine Names (da'wat al-asma') under strict ascetic purification and ethical preconditions",
+        "Rapid interior realization (tariq-i shattar) through active affirmative absorption rather than protracted passive negation alone",
+        "Integration of regulated breath (habs-i dam) and bodily posture as vehicles for polishing the contemplative heart"
+      ],
+      "manuscriptsTextualHeritage": "Arabic and Persian recensions of al-Jawahir al-Khams circulate widely in manuscripts across India, Istanbul, Cairo, and Leiden; illustrated copies of Bahr al-Hayat (including the Chester Beatty Library manuscript depicting twenty-two yogic asanas) provide crucial visual and philological evidence of Indo-Persian contemplative synthesis.",
+      "philosophicalContributions": [
+        "Systematized an ontological continuum linking divine attributes, celestial spheres, Arabic letter-science, and subtle human faculties",
+        "Articulated a comparative lexicon translating Sanskrit Nath yogic concepts (chakras, pranayama, mudras) into Perso-Arabic Sufi metaphysics"
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad Ghawth Gwaliyari, al-Jawahir al-Khams (Arabic recension ed. Ahmad ibn al-ʿAbbas, Cairo, 1973; multiple Persian MSS)",
+          "note": "Primary liturgical compendium completed in Gujarat in 956/1549.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Muhammad Ghawthi Shattari Mandawi, Gulzar-i Abrar (comp. 1613)",
+          "note": "Principal Shattari biographical dictionary documenting his life, retreats, and disciples.",
+          "sourceType": "Sufi Biographical Tabaqat"
+        },
+        {
+          "citation": "ʿAbd al-Qadir Bada'uni, Muntakhab al-Tawarikh, vol. 3",
+          "note": "Sixteenth-century Mughal historical account recording his career in Gwalior, Gujarat, and Agra.",
+          "sourceType": "Contemporary Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Carl W. Ernst",
+          "publication": "Refractions of Islam in India: Situating Sufism and Yoga (Sage / Yoda Press)",
+          "title": "Sufism and Yoga according to Muhammad Ghawth",
+          "year": "2016"
+        },
+        {
+          "author": "Scott Kugle",
+          "publication": "Oxford University Press",
+          "title": "Sufis and Saints' Bodies: Mysticism, Corporeality, and Sacred Power in Islam",
+          "year": "2007"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. II",
+          "year": "1983"
+        }
+      ],
+      "spiritualPractices": [
+        "Protracted solitary cave retreats (chilla and riyada) paired with strict vegetarian fasting during invocatory cycles",
+        "Rhythmic breath retention (pas-i anfas / habs-i dam) synchronized with silent and vocal visualizations of Divine Names"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Tabaqat and Autograph Silsila",
+          "name": "Shaykh Zuhur al-Din Hajji Hudur (Hamid Husayn)",
+          "relationship": "Primary Initiating Shattari Shaykh",
+          "slug": null
+        },
+        {
+          "evidenceType": "Familial and Tabaqat Attestation",
+          "name": "Shaykh Phul (Abu al-Fath Sarmast)",
+          "relationship": "Elder Brother and Senior Shattari Colleague",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shah ʿAbd Allah Shattar -> Shaykh Qadan Shattari -> Shaykh Zuhur al-Din Hajji Hudur -> Shaykh Muhammad Ghawth Gwaliyari -> Shah Wajih al-Din ʿAlawi Gujarati -> Shaykh Sibghat Allah Baruchi -> Ahmad al-Qushashi",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Shattariyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Ghawth al-ʿAlam",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Foremost sixteenth-century codifier of the Indian Shattariyya whose Gujarat and Hijaz branches globalized the order.",
+        "isDisputed": false,
+        "role": "Principal Systematizer & Master",
+        "slug": "shattariyya"
+      }
+    ],
+    "name": "Shaykh Muhammad Ghawth Gwaliyari",
+    "originalScriptName": "شیخ محمد غوث گوالیاری",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Al-Jawahir al-Khams (compendium of Shattari litanies)",
+      "Bahr al-Hayat (Persian adaptation of Amrtakunda)",
+      "Kalid-i Makhazin (Persian metaphysical treatise)",
+      "Gulzar-i Abrar by Muhammad Ghawthi Mandawi"
+    ],
+    "regionSlug": "gujarat-malwa",
+    "residenceCenters": [
+      "Gwalior",
+      "Chunar",
+      "Ahmedabad",
+      "Bharuch"
+    ],
+    "shortSummary": "Foremost Indian Shattari master, translator of Bahr al-Hayat, and author of the ritual manual al-Jawahir al-Khams.",
+    "slug": "muhammad-ghawth-gwaliyari",
+    "teachingCenters": [
+      "Gwalior",
+      "Ahmedabad"
+    ],
+    "themes": [
+      "divine-names-attributes",
+      "contemplation-dhikr",
+      "khalwah-spiritual-retreat",
+      "cosmology",
+      "spiritual-psychology"
+    ],
+    "transmissionNotes": [
+      "Trained thirteen years in Chunar under Shaykh Zuhur al-Din Hajji Hudur in Shattari dhikr.",
+      "Authorized Shah Wajih al-Din ʿAlawi, propelling Shattari transmission to Mecca and Medina."
+    ],
+    "transmissionRoleLabel": "Chief Indian Shattari Systematizer",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "ʿAli al-Muttaqi al-Burhanpuri",
+      "Shaykh ʿAli Muttaqi Hindi",
+      "ʿAla' al-Din ʿAli ibn Husam al-Din al-Jaunpuri al-Madani"
+    ],
+    "archiveId": "SSC-MPA-0335",
+    "biography": "Born in Burhanpur to a Jaunpur family and later resident in Mecca, ʿAli al-Muttaqi united Chishti, Qadiri, and Shadhili spirituality with rigorous hadith scholarship in Kanz al-ʿUmmal.",
+    "birthPlace": "Burhanpur, Khandesh (family from Jaunpur)",
+    "birthYear": 1480,
+    "birthYearApprox": false,
+    "burialLocation": "Jannat al-Muʿalla Cemetery, Mecca, Hijaz",
+    "chronologyNote": "885–975 AH / 1480–1567 CE; active in Burhanpur, Multan, and Gujarat before settling permanently in Mecca around 1535.",
+    "civilizationalImpacts": [
+      "Compiled Kanz al-ʿUmmal, organizing over forty-six thousand Prophetic traditions by juristic chapters",
+      "Forged an enduring Indo-Haramayn scholarly bridge linking Gujarat and Deccan Sufis with Meccan hadith circles",
+      "Synthesized Chishti asceticism with Shadhili and Qadiri ethical pedagogy across nearly one hundred treatises"
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1567,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Topical systematization of Prophetic Sunna",
+      "Shari'a-bound sobriety in Sufi ethics",
+      "Muhasaba (scrupulous ethical self-reckoning)",
+      "Confluence of Chishti, Qadiri, and Shadhili adab"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Authored Compilation",
+          "genre": "Hadith Encyclopedia",
+          "note": "Monumental topical rearrangement of Jalal al-Din al-Suyuti's Jamʿ al-Jawamiʿ and al-Jamiʿ al-Saghir according to chapters of Islamic jurisprudence.",
+          "originalTitle": "كنز العمال في سنن الأقوال والأفعال",
+          "title": "Kanz al-ʿUmmal fi Sunan al-Aqwal wa-al-Afʿal"
+        },
+        {
+          "attributionStatus": "Verified Authored Treatise",
+          "genre": "Sufi Ethical Manual",
+          "note": "Arabic manual on spiritual conduct, repentance, and purification derived from Ahmad Zarruq and classical Shadhili sources.",
+          "originalTitle": "هداية ربي عند فقد المربي",
+          "title": "Hidayat Rabbi ʿinda Faqd al-Murabbi"
+        },
+        {
+          "attributionStatus": "Verified Authored Treatise",
+          "genre": "Eschatology and Hadith Synthesis",
+          "note": "Critical compilation of Prophetic traditions concerning the signs of the Mahdi, composed partly in response to Mahdawi movements in India.",
+          "originalTitle": "البرهان في علامات مهدي آخر الزمان",
+          "title": "Al-Burhan fi ʿAlamat Mahdi Akhir al-Zaman"
+        }
+      ],
+      "civilizationalInfluence": "ʿAli al-Muttaqi anchored a reformist Indo-Meccan school of hadith-centered Sufism that directly shaped ʿAbd al-Haqq Muhaddith Dihlawi through al-Muttaqi's successor ʿAbd al-Wahhab Muttaqi. His Kanz al-ʿUmmal remains one of the most widely consulted reference works in Sunni hadith scholarship from Cairo and Damascus to South Asia.",
+      "contemporaryRelevance": "Studied extensively by historians of early modern Islam for illustrating transregional Indian Ocean networks connecting Gujarat and the Deccan to Mecca long before eighteenth-century revivalist movements.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical Tabaqat Consensus",
+          "name": "Shaykh ʿAbd al-Wahhab Muttaqi al-Hindi",
+          "relationship": "Chief Khalifa in Mecca and Teacher of ʿAbd al-Haqq Dihlawi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Tabaqat Attestation",
+          "name": "Shaykh Muhammad Tahir Patani",
+          "relationship": "Gujarati Hadith Student and Scholarly Colleague",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Early scrutiny of Muhammad Ghawth Gwaliyari and polemics regarding Sayyid Muhammad Jaunpuri's Mahdawi followers reflect al-Muttaqi's insistence on testing visionary claims against hadith criteria, though he later tempered his assessment of Jaunpuri's personal piety while rejecting Mahdist claims.",
+        "historicalEvidence": "Extensively documented by his grand-disciple ʿAbd al-Haqq Muhaddith Dihlawi in Akhbar al-Akhyar and Zad al-Muttaqin, as well as Arabic Haramayn biographical dictionaries including al-Nur al-Safir by al-ʿAydarus.",
+        "philosophicalCommentary": "Al-Muttaqi prioritized ethical praxis (akhlaq), scrupulous poverty (faqr), and book-based guidance when a perfected living master was unavailable, elevating structured textual spiritual pedagogy.",
+        "traditionalNarrative": "Biographical accounts emphasize his extreme self-reliance in Mecca—copying manuscripts, sewing his own garments, preparing ink for students, and refusing royal stipends from Gujarati and Ottoman patrons when conditions compromised independence."
+      },
+      "extendedBiography": "Born in Burhanpur in 1480 to a Jaunpur family, ʿAli al-Muttaqi left early courtly service for Chishti discipline under Shaykh ʿAbd al-Hakim Chishti and contemplative training in Multan with Shaykh Husam al-Din Muttaqi. After residing in Gujarat, political upheaval prompted his permanent migration to Mecca around 1535.\n\nIn Mecca he studied hadith with Ibn Hajar al-Haytami and received Qadiri and Shadhili transmissions from Abu al-Hasan al-Bakri, anchoring an Indo-Haramayn reformist circle until his death in 1567. His topical reorganization of al-Suyuti's hadith collections, Kanz al-ʿUmmal, became an indispensable Sunni reference alongside his Sufi ethical manuals.",
+      "historicalControversies": "Al-Muttaqi engaged in two major sixteenth-century doctrinal debates: first, challenging the Mahdawi movement of Gujarat and Khandesh by compiling hadith criteria in al-Burhan to refute claims that Sayyid Muhammad Jaunpuri was the promised Mahdi; second, issuing an initial cautionary critique in Gujarat against the ecstatic ascension claims of Muhammad Ghawth Gwaliyari before Wajih al-Din ʿAlawi mediated the controversy.",
+      "majorTeachings": [
+        "Strict subordination of mystical states and visionary unveilings to verified Prophetic Sunna and juristic norms",
+        "Legitimacy of structured textual guidance (kutub al-qawm) and ethical self-accounting when an accomplished living shaykh is absent",
+        "Cultivation of voluntary poverty, manual self-sufficiency, and service to students of sacred knowledge"
+      ],
+      "manuscriptsTextualHeritage": "Over ninety Arabic and Persian works are attributed to al-Muttaqi, many preserved in autograph or Meccan student copies across collections in Medina, Cairo, Rampur, and Hyderabad; Kanz al-ʿUmmal was first printed by Da'irat al-Maʿarif al-ʿUthmaniyya in Hyderabad (1894–1897) and subsequently in Aleppo and Beirut.",
+      "philosophicalContributions": [
+        "Restructured alphabetical hadith corpora into a juristic-ethical taxonomy accessible to jurists and Sufis alike",
+        "Formulated a theory of textual spiritual mentorship derived from Ahmad Zarruq and Shadhili aphoristic pedagogy"
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Haqq Muhaddith Dihlawi, Zad al-Muttaqin fi Suluk Tariq al-Yaqin",
+          "note": "Dedicated Persian biographical monograph on ʿAli al-Muttaqi and his successor ʿAbd al-Wahhab Muttaqi.",
+          "sourceType": "Primary Biographical Monograph"
+        },
+        {
+          "citation": "ʿAbd al-Haqq Muhaddith Dihlawi, Akhbar al-Akhyar fi Asrar al-Abrar",
+          "note": "Authoritative sixteenth-century Indo-Persian Sufi tabaqat entry.",
+          "sourceType": "Sufi Biographical Tabaqat"
+        },
+        {
+          "citation": "ʿAbd al-Qadir al-ʿAydarus, al-Nur al-Safir ʿan Akhbar al-Qarn al-ʿAshir",
+          "note": "Arabic chronicle of tenth-century AH Hijazi and Indian Ocean scholars documenting his Meccan career.",
+          "sourceType": "Arabic Biographical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Scott Kugle",
+          "publication": "Journal of the Economic and Social History of the Orient / South Asian Islam Studies",
+          "title": "ʿAli Muttaqi and the Reform of Sufism in Sixteenth-Century Gujarat and Mecca",
+          "year": "2008"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "Muslim Revivalist Movements in Northern India in the Sixteenth and Seventeenth Centuries",
+          "year": "1965"
+        },
+        {
+          "author": "S. Ghazanfar & C. Brockelmann",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "al-Muttaḳī al-Hindī",
+          "year": "1993"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily litanies combining Chishti breath recollection with Shadhili hizb invocations and hadith recitation",
+        "Manual labor in manuscript copying and ink-making practiced as ego-effacing khidma (service) to seekers"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Tabaqat Record (Akhbar al-Akhyar)",
+          "name": "Shaykh ʿAbd al-Hakim Chishti (son of Shah Bajan)",
+          "relationship": "Initial Chishti Initiating Shaykh in Burhanpur",
+          "slug": null
+        },
+        {
+          "evidenceType": "Tabaqat Record (Zad al-Muttaqin)",
+          "name": "Shaykh Husam al-Din Muttaqi",
+          "relationship": "Contemplative Mentor in Multan",
+          "slug": null
+        },
+        {
+          "evidenceType": "Haramayn Ijaza Record",
+          "name": "Shaykh Abu al-Hasan al-Bakri al-Siddiqi",
+          "relationship": "Meccan Transmitter of Qadiri and Shadhili Lineages",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shah Bajan Chishti -> Shaykh ʿAbd al-Hakim Chishti -> ʿAli al-Muttaqi al-Hindi -> ʿAbd al-Wahhab Muttaqi -> ʿAbd al-Haqq Muhaddith Dihlawi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya / Qadiriyya-Shadhiliyya Synthesis"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Shaykh al-Haramayn wa-Muhaddith al-Hind",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated in Burhanpur through the lineage of Shah Bajan Chishti.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Received Shadhili-Zarruqi transmission in Mecca via Abu al-Hasan al-Bakri and promoted Ahmad Zarruq's works.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Transmitted Qadiri initiation in Mecca to Indian scholars including ʿAbd al-Wahhab Muttaqi.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "ʿAli ibn Husam al-Din al-Muttaqi al-Hindi",
+    "originalScriptName": "علي بن حسام الدين المتقي الهندي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Kanz al-ʿUmmal fi Sunan al-Aqwal wa-al-Afʿal",
+      "Al-Burhan fi ʿAlamat Mahdi Akhir al-Zaman",
+      "Zad al-Muttaqin by ʿAbd al-Haqq Muhaddith Dihlawi"
+    ],
+    "regionSlug": "gujarat-malwa",
+    "residenceCenters": [
+      "Burhanpur",
+      "Multan",
+      "Ahmedabad",
+      "Mecca"
+    ],
+    "shortSummary": "Indo-Meccan hadith scholar and Chishti-Shadhili-Qadiri master who compiled the monumental encyclopedia Kanz al-Ummal.",
+    "slug": "ali-muttaqi-al-hindi",
+    "teachingCenters": [
+      "Ahmedabad",
+      "Mecca"
+    ],
+    "themes": [
+      "hadith-prophetic-piety",
+      "adab-spiritual-etiquette",
+      "asceticism-renunciation",
+      "reform-renewal",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Trained in Burhanpur and Multan before receiving Qadiri-Shadhili ijazas in Mecca.",
+      "Mentored ʿAbd al-Wahhab Muttaqi, shaping ʿAbd al-Haqq Dihlawi's hadith-Sufi synthesis."
+    ],
+    "transmissionRoleLabel": "Indo-Haramayn Hadith & Sufi Master",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Hazrat Shaykh Salim Chishti",
+      "Shaykh Salim ibn Baha' al-Din Sikriwal",
+      "Shaykh al-Islam Salim Chishti"
+    ],
+    "archiveId": "SSC-MPA-0336",
+    "biography": "Sixteenth-century Chishti ascetic of Delhi and Sikri who spent over two decades travelling in the Haramayn and Middle East before founding the khanqah honored by Emperor Akbar at Fatehpur Sikri.",
+    "birthPlace": "Delhi, Hindustan",
+    "birthYear": 1478,
+    "birthYearApprox": true,
+    "burialLocation": "Dargah of Shaykh Salim Chishti, Jamiʿ Masjid Courtyard, Fatehpur Sikri, Uttar Pradesh, India",
+    "chronologyNote": "884–979 AH / c. 1478–1572 CE; travelled across the Arab and Persian worlds between c. 1525 and 1564, settling permanently on the Sikri ridge until his death in Ramadan 979 / February 1572.",
+    "civilizationalImpacts": [
+      "Inspired the foundation of Akbar's imperial capital Fatehpur Sikri around his hilltop Chishti hospice",
+      "Linked Mughal dynastic legitimacy and royal succession symbolically to the Chishti spiritual lineage",
+      "Left one of South Asia's preeminent white-marble shrine complexes within the Fatehpur Sikri Jamiʿ Masjid"
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1572,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Chishti riyada (austere bodily discipline)",
+      "Extended chilla and solitary cave retreats",
+      "Repeated Hajj and Haramayn sojourn (mujawara)",
+      "Hospitable khanqah service (langar and futuh)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Salim Chishti's spiritual prestige decisively cemented the alliance between Emperor Akbar and the Chishti order. The birth of Prince Salim (later Emperor Jahangir) inside the shaykh's Sikri precincts led to the construction of Fatehpur Sikri (1571–1585) and the induction of Salim Chishti's descendants—the Shaykhzadas of Sikri, including Islam Khan Chishti—into high Mughal nobility and provincial governance.",
+      "contemporaryRelevance": "His dargah inside the UNESCO World Heritage complex of Fatehpur Sikri remains an active trans-confessional pilgrimage site and a focal case study in the architectural and political history of Mughal sacred kingship.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Tabaqat and Epigraphic Record",
+          "name": "Shaykh Kamal Chishti",
+          "relationship": "Nephew and Spiritual Attendant at Sikri",
+          "slug": null
+        },
+        {
+          "evidenceType": "Tabaqat Record (Akhbar al-Akhyar / Tuzuk-i Jahangiri)",
+          "name": "Shaykh Husayn Nagawri (Sikri Circle)",
+          "relationship": "Senior Khanqah Associate and Custodian",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "During his travels in India, contemporaries occasionally debated whether his cordial contacts with scholars around Bayana implied sympathy for Mahdawi circles, though orthodox tabaqat and Bada'uni affirm his strict adherence to Sunni Chishti norms.",
+        "historicalEvidence": "Copiously documented in first-hand Mughal chronicles—including Bada'uni's Muntakhab al-Tawarikh (Bada'uni personally visited him), Abu al-Fadl's Akbarnama, and Jahangir's Tuzuk-i Jahangiri—alongside ʿAbd al-Haqq Dihlawi's Akhbar al-Akhyar and dated epigraphy on his Sikri mausoleum.",
+        "philosophicalCommentary": "Rather than speculative metaphysical writing, Salim Chishti exemplified embodied Chishti praxis: cold-water ablutions in winter, nocturnal vigils, perpetual fasting, and cosmopolitan familiarity with Arab and Persian mashayikh.",
+        "traditionalNarrative": "Devotional memory highlights his prediction to Akbar that three royal sons would be born under his spiritual intercession, and recounts that infant Prince Salim received his name directly from the shaykh."
+      },
+      "extendedBiography": "Born in Delhi around 1478 into a family descending from Farid al-Din Ganj-i Shakar, Salim Chishti undertook two prolonged journeys across Arabia, Syria, Iraq, and Persia, performing repeated pilgrimages in Mecca. Returning permanently to Hindustan around 1564, he founded an austere khanqah atop the rocky ridge at Sikri near Agra, noted for rigorous fasting and secluded retreats.\n\nEmperor Akbar visited Sikri seeking prayers for an heir; after Prince Salim (later Jahangir) was born in 1569, Akbar named the child for the shaykh and built Fatehpur Sikri around his hospice. Following Salim Chishti's death in 1572, his dargah endured as a premier site of Chishti devotion and Mughal imperial patronage.",
+      "historicalControversies": "While Chishti masters of the early Delhi Sultanate strictly shunned royal courts, Salim Chishti's acceptance of Akbar's frequent visits and monumental building activity around his ridge hospice marked a major shift in Chishti relations with imperial power, eventually transforming several of his grandsons and descendants into high-ranking Mughal mansabdars rather than mendicant ascetics.",
+      "majorTeachings": [
+        "Uncompromising bodily austerity, perpetual fasting, and winter nocturnal vigils as foundations of heart-purification",
+        "Cosmopolitan spiritual fellowship uniting Indian Chishti discipline with the devotional rhythms of Mecca and Medina",
+        "Open hospitality to destitute seekers and royal petitioners alike within the khanqah courtyard"
+      ],
+      "manuscriptsTextualHeritage": "Shaykh Salim Chishti authored no surviving written treatises; his teachings, daily litanies, and biographical notices were transmitted orally through his Sikri khanqah circle and recorded in sixteenth- and early seventeenth-century Persian works including Akhbar al-Akhyar, Muntakhab al-Tawarikh, Akbarnama, and Tuzuk-i Jahangiri.",
+      "philosophicalContributions": [
+        "Embodied a practical synthesis of classical Faridiyya-Nizamiyya Chishti asceticism with Haramayn pilgrimage piety",
+        "Redefined the spatial and symbolic interface between the Sufi khanqah and early modern Mughal imperial urbanism"
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu al-Fadl ʿAllami, Akbarnama, vol. 2",
+          "note": "Official Mughal chronicle detailing Akbar's visits to Sikri, the birth of Prince Salim, and the shaykh's death.",
+          "sourceType": "Contemporary Imperial Chronicle"
+        },
+        {
+          "citation": "ʿAbd al-Qadir Bada'uni, Muntakhab al-Tawarikh, vol. 3",
+          "note": "Eyewitness biographical notice describing Salim Chishti's travels, austerity, and Sikri khanqah.",
+          "sourceType": "Contemporary Chronicle"
+        },
+        {
+          "citation": "ʿAbd al-Haqq Muhaddith Dihlawi, Akhbar al-Akhyar fi Asrar al-Abrar",
+          "note": "Sixteenth-century Sufi tabaqat notice confirming his Faridiyya ancestry and ascetic practices.",
+          "sourceType": "Sufi Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Saiyid Athar Abbas Rizvi & Vincent J. Adams Flynn",
+          "publication": "Taraporevala",
+          "title": "Fathpur-Sikri",
+          "year": "1975"
+        },
+        {
+          "author": "Carl W. Ernst & Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "Muzaffar Alam",
+          "publication": "Modern Asian Studies",
+          "title": "The Mughals, the Sufi Shaikhs and the Formation of the Akbari Dispensation",
+          "year": "2009"
+        }
+      ],
+      "spiritualPractices": [
+        "Repeated forty-day secluded retreats (chilla) in the narrow stone cell preserved beside the original Sikri mosque",
+        "Twice-nightly full ritual baths in cold water paired with continuous recitation of the Qur'an and Chishti awrad"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Tabaqat Record (Akhbar al-Akhyar)",
+          "name": "Khwaja Ibrahim Chishti (lineage of Khwaja Fudayl)",
+          "relationship": "Initiating Chishti Master",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Farid al-Din Ganj-i Shakar -> Badr al-Din Sulayman -> Chishti familial and initiatic transmitters -> Khwaja Ibrahim -> Shaykh Salim Chishti",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Chishtiyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shaykh al-Hind / Qutb-i Sikri",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Genealogical descendant of Baba Farid al-Din Ganj-i Shakar and initiated master of the Chishti order.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Shaykh Salim Chishti",
+    "originalScriptName": "شیخ سلیم چشتی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Akhbar al-Akhyar by ʿAbd al-Haqq Muhaddith Dihlawi",
+      "Muntakhab al-Tawarikh by ʿAbd al-Qadir Bada'uni",
+      "Akbarnama by Abu al-Fadl ʿAllami",
+      "Tuzuk-i Jahangiri by Emperor Jahangir"
+    ],
+    "regionSlug": "north-india",
+    "residenceCenters": [
+      "Delhi",
+      "Mecca",
+      "Fatehpur Sikri"
+    ],
+    "shortSummary": "Austere Chishti ascetic and descendant of Baba Farid whose Sikri ridge hermitage inspired Akbar's capital Fatehpur Sikri.",
+    "slug": "salim-chishti",
+    "teachingCenters": [
+      "Fatehpur Sikri"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "khalwah-spiritual-retreat",
+      "khanaqah-ribat-institutions",
+      "political-mysticism",
+      "wilayah-sainthood"
+    ],
+    "transmissionNotes": [
+      "Descended genealogically from Baba Farid and trained in classical Chishti riyada.",
+      "Travelled extensively in the Haramayn and Levant before founding the Sikri khanqah."
+    ],
+    "transmissionRoleLabel": "Chishti Ascetic & Patron Saint of Sikri",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shaykh Wajih al-Din Ahmad Gujarati",
+      "Haqqani Shah Wajih al-Din ʿAlawi",
+      "ʿAllama Wajih al-Din Ahmadabadi"
+    ],
+    "archiveId": "SSC-MPA-0337",
+    "biography": "Born in Champaner and active for six decades in Ahmedabad, Shah Wajih al-Din ʿAlawi authored prolific glosses on law and theology while serving as senior Gujarati khalifa of Muhammad Ghawth.",
+    "birthPlace": "Champaner, Gujarat Sultanate",
+    "birthYear": 1504,
+    "birthYearApprox": false,
+    "burialLocation": "Dargah of Shah Wajih al-Din ʿAlawi, Khanpur, Ahmedabad, Gujarat, India",
+    "chronologyNote": "910–998 AH / 1504–1589 CE; founded his Ahmedabad madrasa around 934/1528 and taught continuously for over sixty years.",
+    "civilizationalImpacts": [
+      "Directed Ahmedabad's premier madrasa-khanqah for sixty years, educating scholars from across India",
+      "Harmonized Shattari contemplative liturgy and Akbarian metaphysics with Hanafi legal orthodoxy",
+      "Trained Sibghat Allah Baruchi, through whom Shattari teachings passed to Medina and Southeast Asia"
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1589,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Harmony of Hanafi fiqh and Shattari dhikr",
+      "Akbarian wahdat al-wujud within Sunni kalam",
+      "Madrasa-khanqah institutional integration",
+      "Hermeneutic defense of ecstatic Sufi speech"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Authored Metaphysical Treatise",
+          "genre": "Sufi Metaphysics",
+          "note": "Concise Arabic treatise expounding Ibn ʿArabi's ontology of divine unity and manifestation for madrasa-trained scholars.",
+          "originalTitle": "الحقيقة المحمدية",
+          "title": "Al-Haqiqa al-Muhammadiyya"
+        },
+        {
+          "attributionStatus": "Verified Authored Commentary / Gloss",
+          "genre": "Qur'anic Exegesis Gloss",
+          "note": "Widely studied super-commentary on al-Baydawi's Anwar al-Tanzil standard in Indo-Islamic madrasa curricula.",
+          "originalTitle": "حاشية على تفسير البيضاوي",
+          "title": "Hashiya ʿala Tafsir al-Baydawi"
+        },
+        {
+          "attributionStatus": "Verified Authored Commentary / Gloss",
+          "genre": "Hanafi Jurisprudence & Theology Glosses",
+          "note": "Authoritative marginalia on Sharh al-Wiqaya, al-Hidaya, and Taftazani's Sharh al-ʿAqa'id.",
+          "originalTitle": "حاشية على شرح الوقاية وشرح العقائد",
+          "title": "Hawashi ʿala Sharh al-Wiqaya wa-Sharh al-ʿAqa'id"
+        }
+      ],
+      "civilizationalInfluence": "Shah Wajih al-Din gave the Shattariyya unimpeachable scholarly legitimacy when its ecstatic and yogic dimensions faced juristic suspicion. His Ahmedabad institution served as a major intellectual hub of sixteenth-century Gujarat, and his disciple Sibghat Allah Baruchi carried both his Shattari silsila and his treatise al-Haqiqa al-Muhammadiyya to Medina, directly influencing Ahmad al-Qushashi, Ibrahim al-Kurani, and Malay-Indonesian scholars such as ʿAbd al-Ra'uf al-Singkili.",
+      "contemporaryRelevance": "Recognized in modern scholarship on Indo-Arabic intellectual history as a prime exemplar of the early modern synthesis between rational sciences (maʿqulat), Hanafi jurisprudence, and Akbarian-Shattari mysticism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Tabaqat and Haramayn Ijaza Consensus",
+          "name": "Shaykh Sibghat Allah ibn Ruh Allah Baruchi",
+          "relationship": "Chief Shattari Khalifa Who Transmitted the Order to Medina",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Tabaqat Record",
+          "name": "Shaykh ʿAbd Allah Wajihi",
+          "relationship": "Familial and Khanqah Successor in Ahmedabad",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later Qadiri and Shattari notices occasionally emphasize different phases of his early Qadiri affiliation versus his mature Shattari allegiance, though contemporary chroniclers agree that Muhammad Ghawth Gwaliyari remained his decisive spiritual master.",
+        "historicalEvidence": "Thoroughly attested in contemporary sixteenth- and early seventeenth-century works: Ghawthi Mandawi's Gulzar-i Abrar, al-ʿAydarus's al-Nur al-Safir, Dihlawi's Akhbar al-Akhyar, Bada'uni's Muntakhab al-Tawarikh, and scores of extant Arabic and Persian manuscript glosses.",
+        "philosophicalCommentary": "His al-Haqiqa al-Muhammadiyya demonstrates how sixteenth-century Indian theologians articulated wahdat al-wujud in precise scholastic Arabic compatible with Maturidi-Ashʿari kalam categories.",
+        "traditionalNarrative": "Biographical accounts relate that when asked by Gujarat's leading jurists to sign a fatwa condemning Muhammad Ghawth, Wajih al-Din visited Ghawth in person, recognized his spiritual realization, tore up the draft condemnation, and became his disciple despite already being Gujarat's foremost scholar."
+      },
+      "extendedBiography": "Born in Champaner in 1504 into a Gujarati ʿAlawi family, Wajih al-Din studied rational and religious sciences under Mulla ʿImad al-Din Tarimi before opening his renowned Ahmedabad madrasa around 1528. For six decades he taught students from across India while composing dozens of authoritative glosses on Hanafi law, theology, exegesis, and logic.\n\nAlongside early Qadiri links, he embraced Shattari discipline during Muhammad Ghawth Gwaliyari's stay in Gujarat, defending Ghawth before local jurists and receiving his senior khilafa. Until his death in 1589, he harmonized Akbarian metaphysics and Shattari dhikr with Sunni legal scholarship, training successors including Sibghat Allah Baruchi.",
+      "historicalControversies": "His public defense of Muhammad Ghawth's Miʿraj-nama against Shaykh ʿAli Muttaqi and Gujarati qadis startled conservative ulama who viewed Shattari visionary literature as reckless; Wajih al-Din argued that ecstatic utterances must be interpreted charitably within the semantic conventions of realized Sufis rather than literalist legal prosecution.",
+      "majorTeachings": [
+        "Indispensability of uniting outer mastery of jurisprudence and theology (ʿilm-i zahir) with experiential heart-invocation (ʿilm-i batin)",
+        "Ontological primacy of the Muhammadan Reality (al-Haqiqa al-Muhammadiyya) as the first entification of Divine Knowledge",
+        "Principled hermeneutic charity when evaluating visionary disclosures of shariʿa-observant contemplatives"
+      ],
+      "manuscriptsTextualHeritage": "Dozens of his Arabic hawashi (glosses) on tafsir, fiqh, usul, kalam, and logic survive in Indian, Turkish, and Arab manuscript libraries; al-Haqiqa al-Muhammadiyya circulated in Medina with a commentary by his disciple Sibghat Allah Baruchi and later informed Hijazi-Southeast Asian Akbarian curricula.",
+      "philosophicalContributions": [
+        "Reconciled post-classical Timurid-Shirazi rational logic and theology (maʿqulat) with Shattari and Akbarian ontology",
+        "Provided the scholastic Arabic vehicle through which Indian Shattari metaphysics entered seventeenth-century Haramayn discourse"
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad Ghawthi Shattari Mandawi, Gulzar-i Abrar (comp. 1613)",
+          "note": "Detailed Shattari biographical account of Wajih al-Din's allegiance to Muhammad Ghawth and teaching circle.",
+          "sourceType": "Sufi Biographical Tabaqat"
+        },
+        {
+          "citation": "ʿAbd al-Qadir al-ʿAydarus, al-Nur al-Safir ʿan Akhbar al-Qarn al-ʿAshir",
+          "note": "Contemporary Ahmedabad-born Arabic chronicler's firsthand tribute to Wajih al-Din's erudition and sanctity.",
+          "sourceType": "Arabic Biographical Chronicle"
+        },
+        {
+          "citation": "ʿAbd al-Haqq Muhaddith Dihlawi, Akhbar al-Akhyar fi Asrar al-Abrar",
+          "note": "Sixteenth-century Persian tabaqat notice documenting his scholarly prestige and Shattari affiliation.",
+          "sourceType": "Sufi Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Scott Kugle",
+          "publication": "Comparative Studies of South Asia, Africa and the Middle East",
+          "title": "Heaven's Witness: The Uses and Abuses of Muhammad Ghawth's Mystical Ascension",
+          "year": "2003"
+        },
+        {
+          "author": "Azyumardi Azra",
+          "publication": "ASAA / Allen & Unwin",
+          "title": "The Origins of Islamic Reformism in Southeast Asia",
+          "year": "2004"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. II",
+          "year": "1983"
+        }
+      ],
+      "spiritualPractices": [
+        "Combined daily madrasa instruction with nocturnal Shattari dhikr-i jahr, breath visualization, and secluded meditation",
+        "Lifelong voluntary austerity inside his Ahmedabad household, distributing royal gifts immediately to students and the poor"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Tabaqat and Silsila Consensus",
+          "name": "Shaykh Muhammad Ghawth Gwaliyari",
+          "relationship": "Primary Initiating Shattari Master",
+          "slug": "muhammad-ghawth-gwaliyari"
+        },
+        {
+          "evidenceType": "Academic and Biographical Record",
+          "name": "Mulla ʿImad al-Din Mahmud Tarimi",
+          "relationship": "Principal Teacher of Rational and Transmitted Sciences",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh Muhammad Ghawth Gwaliyari -> Shah Wajih al-Din ʿAlawi Gujarati -> Shaykh Sibghat Allah Baruchi -> Shaykh Ahmad al-Qushashi -> Ibrahim al-Kurani & ʿAbd al-Ra'uf al-Singkili",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shattariyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Haqqani / Ustad al-ʿUlama'",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Chief Gujarati khalifa of Muhammad Ghawth Gwaliyari and pivotal link to the Hijaz Shattariyya.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "shattariyya"
+      },
+      {
+        "affiliationNote": "Held early familial and regional Qadiri authorizations alongside his primary Shattari mastership.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Shah Wajih al-Din ʿAlawi Gujarati",
+    "originalScriptName": "شاہ وجیہ الدین علوی گجراتی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Al-Haqiqa al-Muhammadiyya (Arabic Akbarian treatise)",
+      "Hashiya ʿala Tafsir al-Baydawi and Hanafi fiqh glosses",
+      "Al-Nur al-Safir by ʿAbd al-Qadir al-ʿAydarus",
+      "Gulzar-i Abrar by Muhammad Ghawthi Mandawi"
+    ],
+    "regionSlug": "gujarat-malwa",
+    "residenceCenters": [
+      "Champaner",
+      "Ahmedabad"
+    ],
+    "shortSummary": "Renowned Gujarati jurist, commentator, and Shattari master who harmonized madrasa scholarship with contemplative discipline.",
+    "slug": "wajihuddin-alawi-gujarati",
+    "teachingCenters": [
+      "Ahmedabad"
+    ],
+    "themes": [
+      "jurisprudence-fiqh",
+      "theology-kalam",
+      "unity-of-being",
+      "education-knowledge-preservation",
+      "contemplation-dhikr"
+    ],
+    "transmissionNotes": [
+      "Defended Muhammad Ghawth in Ahmedabad and received senior Shattari khilafa.",
+      "Initiated Sibghat Allah Baruchi, launching Shattari transmission in Mecca and Medina."
+    ],
+    "transmissionRoleLabel": "Scholar-Master of the Gujarati Shattariyya",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Madho Lal Hussain",
+      "Shaykh Husayn Lahori",
+      "Faqir Shah Hussain"
+    ],
+    "archiveId": "SSC-MPA-0338",
+    "biography": "Sixteenth-century Lahori Qadiri and Malamati mystic known as Madho Lal Hussain, whose vernacular Punjabi kafis turned domestic spinning-wheel imagery into lyrics of longing and humility.",
+    "birthPlace": "Lahore, Punjab",
+    "birthYear": 1538,
+    "birthYearApprox": false,
+    "burialLocation": "Shrine of Madho Lal Hussain, Baghbanpura, Lahore, Punjab, Pakistan",
+    "chronologyNote": "945–1008 AH / 1538–1599 CE; active throughout his life in Mughal Lahore during Emperor Akbar's reign.",
+    "civilizationalImpacts": [
+      "Pioneered the classical Punjabi kafi lyric sung in Hindustani ragas as a vehicle of Sufi contemplation",
+      "Established the spinning-wheel (charkha) and bridal home-going metaphors central to Punjabi literature",
+      "Inspired Lahore's centuries-old spring festival Mela Chiraghan at his Baghbanpura shrine complex"
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1599,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Malamati self-blame and anti-hypocrisy",
+      "Charkha (spinning-wheel) allegory of the soul",
+      "Fana' in divine love (ishq) and bridal longing",
+      "Radical human transience (dunya as mere play)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Orally Transmitted Poetic Corpus Compiled in Manuscript Anthologies",
+          "genre": "Vernacular Mystical Poetry (Punjabi Kafi)",
+          "note": "Corpus of roughly 160 short refrain-based Punjabi lyrics organized by musical raga and transmitted through qawwal and shrine performance traditions before modern critical editions.",
+          "originalTitle": "کافیاں شاہ حسین",
+          "title": "Kafiyan Shah Hussain"
+        }
+      ],
+      "civilizationalInfluence": "Shah Hussain stands alongside Baba Farid as a foundational architect of Punjabi Sufi literature, directly influencing Sultan Bahu and Bulleh Shah. By adopting the female voice (virahini) at the household spinning-wheel preparing her trousseau of righteous deeds before departing to the Divine Groom's house, he democratized Qadiri-Akbarian themes of self-naughting and moral accountability across artisanal and agrarian Punjab.",
+      "contemporaryRelevance": "His kafis remain vital to South Asian classical, folk, and Sufi vocal repertoire, while his Malamati critique of religious ostentation and his composite memorialization with Madho Lal continue to inform literary and cultural scholarship on Mughal Lahore.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Hagiographical, Shrine Epigraphic, and Tabaqat Consensus",
+          "name": "Madho Lal (Shaykh Madho)",
+          "relationship": "Beloved Companion, Disciple, and First Sajjada-Nashin buried beside him",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars debate the balance between literal antinomian practice and deliberate Malamati pedagogical theater in accounts of his wine-cup symbolism and street dancing, noting that his Punjabi kafis consistently demand fierce interior ethical vigilance and labor before death.",
+        "historicalEvidence": "Attested in seventeenth-century Mughal and Lahore sources—including Dara Shikoh's Hasanat al-ʿArifin, the Persian poetic biography Haqiqat al-Fuqara' by Shaykh Mahmud ibn Muhammad Pir (comp. 1661–1662), and Mufti Ghulam Sarwar Lahori's Khazinat al-Asfiya'—alongside the continuous shrine archive at Baghbanpura.",
+        "philosophicalCommentary": "His Malamati aesthetic functioned as an ethical critique of clerical pride under imperial patronage, contrasting outward pietistic display with total existential poverty (faqr) before God.",
+        "traditionalNarrative": "Hagiography recounts that after decades of severe fasting and nightly Qur'anic recitation standing in the Ravi river, hearing his tafsir teacher explain Qur'an 6:32 ('The life of this world is naught but play and diversion') caused him to burst into ecstatic laughter, shave his facial hair, don red clothes, and dance through Lahore's streets."
+      },
+      "extendedBiography": "Born in Lahore in 1538 to a weaver family, Shah Hussain mastered traditional learning and practiced strict Qadiri asceticism for years under Shaykh Bahlul Daryai. Around age thirty-six, meditation on Qur'an 6:32 triggered a Malamati turn toward public self-effacement: wearing red garments, dancing in the bazaars, and rejecting clerical status.\n\nHis devoted companionship with the Brahmin youth Madho Lal yielded the composite name Madho Lal Hussain, honored after his death in 1599 at Lahore's Baghbanpura shrine and annual Mela Chiraghan. Set to musical ragas, his Punjabi kafis established spinning-wheel (charkha) and bridal metaphors for moral vigilance, mortality, and divine love.",
+      "historicalControversies": "Shah Hussain's public Malamati demeanor—wearing crimson robes, dancing with musicians in marketplaces, shunning courtly grandees, and maintaining open companionship with the Hindu youth Madho (who subsequently embraced Islam according to Persian hagiographies and served as shrine custodian)—provoked disapproval from conventional jurists in Lahore, though Mughal observers including Dara Shikoh revered his spiritual candor.",
+      "majorTeachings": [
+        "Deliberate courting of public blame (malamat) to shatter spiritual vanity, clerical hypocrisy, and desire for social esteem",
+        "Unceasing interior labor—symbolized by spinning fine yarn on the body's spinning-wheel—before death overtakes the seeker",
+        "Experiential realization of divine love (ishq) in which lover and beloved merge beyond social caste and worldly rank"
+      ],
+      "manuscriptsTextualHeritage": "Shah Hussain did not compile a written diwan in his lifetime; his Punjabi kafis circulated orally with raga headings among Lahori singers and dervishes, entering eighteenth- and nineteenth-century Gurmukhi and Perso-Arabic manuscript anthologies before Mohan Singh Diwana and Muhammad Asif Khan established critical editions, complemented by Persian sayings preserved in Haqiqat al-Fuqara' and Hasanat al-ʿArifin.",
+      "philosophicalContributions": [
+        "Translated Malamati psychology of ego-annihilation into vernacular domestic metaphors accessible to non-elite artisans and women",
+        "Integrated Hindustani musical raga aesthetics directly into Punjabi mystical poetics as an affective epistemology of longing"
+      ],
+      "primarySources": [
+        {
+          "citation": "Shaykh Mahmud ibn Muhammad Pir, Haqiqat al-Fuqara' (comp. 1072/1661–62)",
+          "note": "Earliest dedicated Persian versified biography of Shah Hussain and Madho Lal composed in seventeenth-century Lahore.",
+          "sourceType": "Primary Hagiographical Monograph"
+        },
+        {
+          "citation": "Prince Dara Shikoh, Hasanat al-ʿArifin (comp. 1654)",
+          "note": "Records ecstatic sayings (shathiyat) and biographical recollections of Shah Hussain in Lahore.",
+          "sourceType": "Primary Sufi Anthology"
+        },
+        {
+          "citation": "Kafiyan Shah Hussain (critical Punjabi editions ed. Mohan Singh Diwana / Muhammad Asif Khan)",
+          "note": "Collected corpus of Punjabi kafis transmitted with classical musical raga designations.",
+          "sourceType": "Vernacular Poetic Corpus"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "University of North Carolina Press",
+          "title": "Mystical Dimensions of Islam",
+          "year": "1975"
+        },
+        {
+          "author": "Christopher Shackle",
+          "publication": "Journal of Punjab Studies / SOAS",
+          "title": "Punjabi Sufi Poetry from Farid to Farid",
+          "year": "2012"
+        },
+        {
+          "author": "Lajwanti Rama Krishna",
+          "publication": "Oxford University Press",
+          "title": "Panjabi Sufi Poets A.D. 1460–1900",
+          "year": "1938"
+        }
+      ],
+      "spiritualPractices": [
+        "Ecstatic musical audition (samaʿ) and devotional dance integrated with vernacular kafi performance in Lahore's public spaces",
+        "Malamati concealment of inner vigilance behind outward nonconformity after decades of nocturnal river-vigils and Qur'anic recitation"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Tabaqat and Hagiographical Consensus",
+          "name": "Shaykh Bahlul Daryai Qadiri (of Chiniot)",
+          "relationship": "Initiating Qadiri Spiritual Master",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Notice (Haqiqat al-Fuqara')",
+          "name": "Shaykh Saʿd Allah Lahori",
+          "relationship": "Teacher of Qur'anic Exegesis in Lahore",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh Hayat al-Mir / Qadiri Punjab Masters -> Shaykh Bahlul Daryai -> Shah Hussain Lahori -> Madho Lal (Baghbanpura Shrine Custodian)",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Qadiriyya / Malamatiyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Sultan al-Malama / Madho Lal Hussain",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Formally initiated into the Qadiriyya under Shaykh Bahlul Daryai of Chiniot.",
+        "isDisputed": false,
+        "role": "Initiated Mystic & Poet",
+        "slug": "qadiriyya"
+      },
+      {
+        "affiliationNote": "Adopted public Malamati self-blame and anti-clerical nonconformity in Mughal Lahore from c. 1574 onward.",
+        "isDisputed": false,
+        "role": "Exemplar of Malamati Praxis",
+        "slug": "malamatiyya"
+      }
+    ],
+    "name": "Shah Hussain (Madho Lal Hussain)",
+    "originalScriptName": "شاہ حسین (مادھو لال حسین)",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Kafiyan Shah Hussain (vernacular Punjabi kafi corpus)",
+      "Haqiqat al-Fuqara' by Shaykh Mahmud ibn Muhammad Pir",
+      "Hasanat al-ʿArifin by Prince Dara Shikoh"
+    ],
+    "regionSlug": "lahore",
+    "residenceCenters": [
+      "Lahore"
+    ],
+    "shortSummary": "Qadiri-trained Malamati poet of Lahore who pioneered the Punjabi kafi using spinning-wheel symbolism for soul purification.",
+    "slug": "shah-hussain-lahori",
+    "teachingCenters": [
+      "Lahore"
+    ],
+    "themes": [
+      "vernacular-mystical-literature",
+      "poetry-artistic-expression",
+      "malamati-self-effacement",
+      "divine-love-devotion",
+      "sama-sacred-music"
+    ],
+    "transmissionNotes": [
+      "Initiated into Qadiri discipline by Shaykh Bahlul Daryai before adopting Malamati ways.",
+      "Memorialized alongside disciple Madho Lal at Lahore's Baghbanpura shrine archive."
+    ],
+    "transmissionRoleLabel": "Pioneer of the Punjabi Sufi Kafi",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Khwaja Baqi Billah Berang",
+      "Radi al-Din Muhammad Baqi ibn ʿAbd al-Salam Kabuli",
+      "Khwaja-yi Baqi Billah Dihlawi"
+    ],
+    "archiveId": "SSC-MPA-0339",
+    "biography": "Born in Kabul and initiated near Samarkand by Khwaja Muhammad Amkanagi, Khwaja Baqi Billah founded the Firuzabad khanqah in Delhi in 1599 and trained Shaykh Ahmad Sirhindi before dying at thirty-nine.",
+    "birthPlace": "Kabul (Mughal Realm)",
+    "birthYear": 1564,
+    "birthYearApprox": true,
+    "burialLocation": "Dargah of Khwaja Baqi Billah, Qadam Sharif / Nabi Karim, Delhi, India",
+    "chronologyNote": "971–1012 AH / c. 1564–1603 CE; arrived in Delhi in 1599 and led the Firuzabad Naqshbandi hospice for roughly four years until his death in Jumada II 1012 / November 1603.",
+    "civilizationalImpacts": [
+      "Implanted the Central Asian Ahrari Naqshbandi lineage permanently in Mughal Hindustan from Delhi in 1599",
+      "Trained Shaykh Ahmad Sirhindi, laying the institutional foundation for the global Mujaddidi branch",
+      "Bridged Akbarian ontology and sober Naqshbandi praxis across his letters, discourses, and Delhi circle"
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1603,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Silent heart recollection (dhikr-i khafi)",
+      "Nisbat-i Naqshbandiyya (interior spiritual affinity)",
+      "Tawajjuh (focused heart-to-heart transmission)",
+      "Sober Sunna adherence with Akbarian metaphysics"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Authored Epistolary Corpus",
+          "genre": "Spiritual Letters (Maktubat)",
+          "note": "Persian letters addressed to disciples including Ahmad Sirhindi, Taj al-Din Sambhali, and Mughal notables on Naqshbandi contemplation and metaphysics.",
+          "originalTitle": "مکتوبات خواجہ باقی باللہ",
+          "title": "Maktubat-i Khwaja Baqi Billah"
+        },
+        {
+          "attributionStatus": "Verified Recorded Discourses & Authored Poetry",
+          "genre": "Malfuzat and Mystical Quatrains",
+          "note": "Recorded table-talks, short treatises (including Risala-yi Baqiyya), and Persian rubaʿiyat written under the pen-name Berang, edited in Kulliyat-i Baqi Billah.",
+          "originalTitle": "کلیات باقی باللہ (ملفوظات و رباعیات)",
+          "title": "Kulliyat-i Baqi Billah (Malfuzat wa Rubaʿiyat)"
+        }
+      ],
+      "civilizationalInfluence": "Although his Delhi ministry lasted scarcely four years, Khwaja Baqi Billah decisively redirected the religious history of South Asia and the wider Islamic world. By winning the allegiance of Mughal grandees (such as Shaykh Farid Bukhari), hadith scholars (ʿAbd al-Haqq Muhaddith Dihlawi), and above all Shaykh Ahmad Sirhindi, he transformed the Naqshbandiyya from an occasional Timurid courtly affiliation into an autonomous, dynamic Indian order whose Mujaddidi offshoot later spread across Central Asia, the Ottoman Empire, and the Middle East.",
+      "contemporaryRelevance": "Studied by historians of Naqshbandi Sufism for the subtle doctrinal transition between his own sympathetic reading of Ibn ʿArabi's wahdat al-wujud and his chief disciple Ahmad Sirhindi's subsequent formulation of wahdat al-shuhud.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Epistolary and Tabaqat Consensus",
+          "name": "Shaykh Ahmad Sirhindi (Mujaddid-i Alf-i Thani)",
+          "relationship": "Foremost Khalifa and Founder of the Mujaddidi Branch",
+          "slug": null
+        },
+        {
+          "evidenceType": "Tabaqat and Epistolary Record",
+          "name": "Shaykh ʿAbd al-Haqq Muhaddith Dihlawi",
+          "relationship": "Senior Delhi Scholar Initiated into the Naqshbandiyya late in Baqi Billah's life",
+          "slug": null
+        },
+        {
+          "evidenceType": "Tabaqat Consensus (Zubdat al-Maqamat)",
+          "name": "Khwaja Husam al-Din Ahmad & Shaykh Taj al-Din Sambhali",
+          "relationship": "Senior Delhi Khalifas (Taj al-Din later propagated the order in the Hijaz)",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later Mujaddidi and Wujudi sub-branches of his Delhi circle (notably those around Husam al-Din Ahmad and Baqi Billah's sons Khwaja Kalan and Khwaja Khurd versus Ahmad Sirhindi) debated the extent to which Baqi Billah endorsed Sirhindi's critique of wahdat al-wujud.",
+        "historicalEvidence": "Richly documented through Baqi Billah's own extant Persian letters and discourses (Kulliyat-i Baqi Billah), Ahmad Sirhindi's early letters to him in Maktubat-i Imam-i Rabbani (vol. 1), and two near-contemporary hagiographies: Hashim Kishmi's Zubdat al-Maqamat (1627) and Badr al-Din Sirhindi's Hadarat al-Quds.",
+        "philosophicalCommentary": "Baqi Billah maintained classical Khwajagani-Ahrari fidelity to Ibn ʿArabi's metaphysics interpreted in strict conformity with Sunni theology and shariʿa, while encouraging rapid experiential progression through silent presence (hudur) and interior affinity (nisbat).",
+        "traditionalNarrative": "Naqshbandi sources relate that Khwaja Muhammad Amkanagi perceived in vision that Hindustan awaited a spiritual pole and overruled objections from senior Transoxianan disciples to dispatch the young Baqi Billah to India, where Ahmad Sirhindi attained culmination under his gaze within months."
+      },
+      "extendedBiography": "Born in Kabul around 1564 to the scholar Qadi ʿAbd al-Salam, Khwaja Muhammad Baqi Billah studied religious sciences before travelling across Central Asia and Kashmir in pursuit of spiritual realization. Near Samarkand he received senior authorization from the Ahrari master Khwaja Muhammad Amkanagi, who directed him to establish the Naqshbandi path in Hindustan.\n\nSettling at Firuzabad in Delhi in 1599 after passing through Lahore, he exerted transformative influence during just four years before his death in 1603. Through silent dhikr, focused tawajjuh, and personal humility, he attracted scholars and nobles alike—most decisively Shaykh Ahmad Sirhindi, alongside ʿAbd al-Haqq Muhaddith Dihlawi and Khwaja Husam al-Din Ahmad.",
+      "historicalControversies": "Following Baqi Billah's untimely death in 1603, gentle but significant internal divergences emerged inside the Delhi Naqshbandi lodge: Shaykh Taj al-Din Sambhali and later Baqi Billah's younger son Khwaja Khurd favored a strongly Akbarian wujudi orientation, whereas Ahmad Sirhindi asserted supremacy in guiding Baqi Billah's family and articulated a corrective phenomenology of wahdat al-shuhud.",
+      "majorTeachings": [
+        "Primacy of the eleven Khwajagani contemplative principles, especially awareness in breathing (hush dar dam) and solitude within society (khalwat dar anjuman)",
+        "Direct interior transmission of spiritual affinity (nisbat) through the master's concentrated heart-attention (tawajjuh)",
+        "Unwavering observance of the Prophetic Sunna and self-effacing humility (assuming fellow seekers' spiritual burdens on oneself)"
+      ],
+      "manuscriptsTextualHeritage": "His letters, recorded discourses, and Persian mystical verse survive in seventeenth-century Mughal manuscripts and were critically published in Lahore by Abu al-Hasan Zayd Faruqi and Burhan Ahmad Faruqi as Kulliyat-i Baqi Billah (1967).",
+      "philosophicalContributions": [
+        "Mediated the Timurid Transoxianan synthesis of Jami's Akbarian metaphysics and Ahrari social-ethical engagement into Mughal Delhi",
+        "Established the experiential pedagogy of rapid heart-initiation ('including the end in the beginning') that became a hallmark of Indian Naqshbandi theory"
+      ],
+      "primarySources": [
+        {
+          "citation": "Khwaja Muhammad Baqi Billah, Kulliyat-i Baqi Billah (ed. Abu al-Hasan Zayd Faruqi & Burhan Ahmad Faruqi, Lahore, 1967)",
+          "note": "Collected Persian letters, malfuzat, treatises, and quatrains of Khwaja Baqi Billah.",
+          "sourceType": "Authored Primary Corpus"
+        },
+        {
+          "citation": "Khwaja Muhammad Hashim Kishmi, Zubdat al-Maqamat (comp. 1037/1627)",
+          "note": "Earliest major Naqshbandi biographical source devoted to Khwaja Baqi Billah and Ahmad Sirhindi.",
+          "sourceType": "Sufi Biographical Tabaqat"
+        },
+        {
+          "citation": "Shaykh Ahmad Sirhindi, Maktubat-i Imam-i Rabbani, Daftar I (Letters 1–20)",
+          "note": "Firsthand letters written by Ahmad Sirhindi to Khwaja Baqi Billah reporting his contemplative states.",
+          "sourceType": "Contemporary Epistolary Source"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Yohanan Friedmann",
+          "publication": "McGill-Queen's University Press",
+          "title": "Shaykh Ahmad Sirhindi: An Outline of His Thought and a Study of His Image in the Eyes of Posterity",
+          "year": "1971"
+        },
+        {
+          "author": "Arthur F. Buehler",
+          "publication": "Curzon / University of South Carolina Press",
+          "title": "Sufi Heirs of the Prophet: The Indian Naqshbandiyya and the Rise of the Mediating Sufi Shaykh",
+          "year": "1998"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. II",
+          "year": "1983"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent recollection of the heart (dhikr-i khafi) and negation-affirmation (nafy wa ithbat) practiced without vocalized audition",
+        "Concentrated spiritual projection (tawajjuh) and meditative vigilance (muraqaba) cultivated within the Firuzabad hospice"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autograph Letters and Tabaqat Consensus",
+          "name": "Khwaja Muhammad Amkanagi (of Amkana near Samarkand)",
+          "relationship": "Primary Initiating Ahrari-Naqshbandi Master",
+          "slug": null
+        },
+        {
+          "evidenceType": "Tabaqat Record (Zubdat al-Maqamat)",
+          "name": "Mawlana Sadiq Halwa'i",
+          "relationship": "Early Teacher of Religious Sciences in Kabul and Transoxiana",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Khwaja ʿUbayd Allah Ahrar -> Mawlana Muhammad Qadi -> Khwaja Darwish Muhammad -> Khwaja Muhammad Amkanagi -> Khwaja Muhammad Baqi Billah -> Shaykh Ahmad Sirhindi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Mu'ayyid al-Millat wa-al-Din / Qutb al-Aqtab",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal transmitter who transplanted the Transoxianan Ahrari Naqshbandiyya to Delhi in 1599.",
+        "isDisputed": false,
+        "role": "Principal Transmitter to India",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Khwaja Muhammad Baqi Billah",
+    "originalScriptName": "خواجہ محمد باقی باللہ",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Kulliyat-i Baqi Billah (Maktubat, Malfuzat, and Rubaʿiyat)",
+      "Zubdat al-Maqamat by Khwaja Muhammad Hashim Kishmi",
+      "Maktubat-i Imam-i Rabbani by Shaykh Ahmad Sirhindi"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Kabul",
+      "Samarkand",
+      "Lahore",
+      "Delhi"
+    ],
+    "shortSummary": "Kabul-born Naqshbandi master who implanted the Central Asian order in Delhi in 1599 and mentored Shaykh Ahmad Sirhindi.",
+    "slug": "khwaja-baqi-billah",
+    "teachingCenters": [
+      "Delhi"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "contemplation-dhikr",
+      "muraqabah-meditative-vigilance",
+      "suhbah-spiritual-companionship",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Authorized in Mavara'annahr by Khwaja Muhammad Amkanagi to establish the order in India.",
+      "Trained Ahmad Sirhindi, ʿAbd al-Haqq Dihlawi, and Husam al-Din Ahmad in four years in Delhi."
+    ],
+    "transmissionRoleLabel": "Founder of the Indian Naqshbandi Line",
+    "verificationStatus": "verified"
+  }
+]

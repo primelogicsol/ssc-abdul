@@ -1,0 +1,514 @@
+[
+  {
+    "alternateNames": [
+      "Baba Qutb-ud-Din Reshi",
+      "Qutb al-Din Rishi Charari"
+    ],
+    "archiveId": "SSC-MPA-0083",
+    "biography": "Baba Qutbuddin Rishi was an early Kashmiri Rishi master who preserved the ascetic Rule and oral counsel of Shaykh Nooruddin Noorani at Charar-e-Sharif during the mid-fifteenth century.",
+    "birthPlace": "Central Kashmir (Sultanate of Kashmir)",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Charar-e-Sharif, Budgam District, Jammu and Kashmir",
+    "chronologyNote": "Birth date unrecorded in Persian tazkiras; active in mid-15th-century Charar-e-Sharif with death placed ca. 1475 CE (ca. 880 AH).",
+    "civilizationalImpacts": [
+      "Stabilized Charar-e-Sharif as the institutional hearth of the indigenous Kashmiri Rishi movement.",
+      "Preserved ascetic hospitality and vernacular ethical instruction for rural Kashmiri communities."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1475,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Zuhd and strict Rishi world-renunciation",
+      "Nafs-purification through frugal subsistence",
+      "Ahimsa-inflected compassion toward creatures",
+      "Custodianship of vernacular shrukh counsel"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By maintaining continuous contemplative discipline and open hospitality at Charar-e-Sharif after the passing of the founding generation, Baba Qutbuddin Rishi helped transform Shaykh Nooruddin's resting place into the central spiritual sanctuary of rural Kashmiri Islam and an enduring anchor of regional vernacular ethics.",
+      "contemporaryRelevance": "His custodianship models decentralized spiritual stewardship, ecological restraint, and non-sectarian moral service rooted in local cultural memory.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Charar-e-Sharif Rishi Custodians",
+          "relationship": "Subsequent ascetic keepers trained within the Charar-e-Sharif sanctuary circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Chronological notices in late tazkiras occasionally conflate minor regional Rishis named Qutbuddin, requiring careful geographic differentiation of the Charar-e-Sharif custodian from later Qadiri or Suhrawardi namesakes.",
+        "historicalEvidence": "Attested in seventeenth- to nineteenth-century Kashmiri Persian tazkiras—including Noornama, Asrar al-Abrar, and Tarikh-i-Hasan—as an early post-Nooruddin Rishi ascetic and shrine custodian at Charar-e-Sharif.",
+        "philosophicalCommentary": "Embodies the institutionalization of indigenous Rishi asceticism, translating personal world-renunciation into communal ethical guardianship without state endowment.",
+        "traditionalNarrative": "Revered in local Charar-e-Sharif memory for extreme dietary austerity, night vigils beside the tomb of Nund Rishi, and compassionate feeding of destitute wayfarers."
+      },
+      "extendedBiography": "Baba Qutbuddin Rishi flourished in fifteenth-century Kashmir during the consolidation of the indigenous Rishi order after Shaykh Nooruddin Noorani (d. 1438). Attested in Persian Rishi tazkiras as an early custodian at Charar-e-Sharif, he upheld the austere Rule of Nund Rishi and his senior khalifas through radical frugality, vegetarian abstinence, and unceasing dhikr.\n\nRemaining aloof from Sultanate courtly patronage, Qutbuddin anchored the Charar-e-Sharif sanctuary as a permanent center of contemplative retreat and rural moral counsel. By preserving vernacular shrukh teachings and modeling non-injury and selfless service, he bridged the founding Rishi generation and later fifteenth-century custodians in central Kashmir.",
+      "historicalControversies": "Later Suhrawardi and Kubrawi chroniclers debated the juridical orthodoxy of extreme Rishi celibacy and vegetarianism, yet consistently praised early Charar custodians like Qutbuddin for sincere piety, moral rectitude, and distance from worldly ambition.",
+      "majorTeachings": [
+        "True fidelity to the spiritual master consists in embodying frugal humility and unceasing remembrance rather than claiming institutional privilege.",
+        "Disciplining the lower self (nafs) requires strict restraint of appetite, avoidance of harm to sentient creatures, and withdrawal from status competition.",
+        "Sanctuary custodianship entails selfless hospitality and moral encouragement for ordinary cultivators and artisans."
+      ],
+      "manuscriptsTextualHeritage": "Baba Qutbuddin Rishi left no authored treatises; his spiritual counsel and biographical memory survived through oral Kashmiri shrukh recitation circles at Charar-e-Sharif and were subsequently recorded in Persian hagiographical compendia including Baba Naseeb-ud-Din Ghazi's Noornama and Baba Dawood Mishkati's Asrar al-Abrar.",
+      "philosophicalContributions": [
+        "Demonstrated how vernacular ethical contemplation could sustain social cohesion in agrarian Kashmir outside formal madrasa scholasticism.",
+        "Articulated ascetic non-harm and ecological restraint as practical expressions of Islamic tawhid and servantship."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baba Naseeb-ud-Din Ghazi, Noornama (Rishinama), MS Research and Publication Department, Srinagar",
+          "note": "Early seventeenth-century Persian hagiography documenting Nund Rishi and the succession of Rishi elders at Charar-e-Sharif and regional shrines.",
+          "sourceType": "Persian Hagiographical Manuscript"
+        },
+        {
+          "citation": "Baba Dawood Mishkati, Asrar al-Abrar (comp. 1653 CE / 1063 AH)",
+          "note": "Critical seventeenth-century biographical compendium on the Rishi order and its regional custodians.",
+          "sourceType": "Tabaqat / Tazkira"
+        },
+        {
+          "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan, vol. 3: Asrar al-Akhyar (Srinagar)",
+          "note": "Nineteenth-century synthesis preserving shrine records and death chronologies of Kashmir's Rishi saints.",
+          "sourceType": "Regional Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Aditya Prakashan, New Delhi",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar, New Delhi",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+          "year": "1994"
+        }
+      ],
+      "spiritualPractices": [
+        "Prolonged silent and vocal dhikr paired with nocturnal vigil inside the Charar-e-Sharif retreat precinct.",
+        "Strict vegetarian austerity, reliance on simple wild or locally grown greens, and manual service to pilgrims."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Shaykh Nooruddin Noorani (Nund Rishi)",
+          "relationship": "Founding Rishi pole whose contemplative Rule and sanctuary Qutbuddin directly served",
+          "slug": "shaykh-nooruddin-noorani"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Baba Bamuddin Rishi",
+          "relationship": "Senior first-generation Rishi khalifa guiding early post-Nooruddin initiates",
+          "slug": "baba-bamuddin-rishi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh Nooruddin Noorani -> Senior First-Generation Rishi Khalifas -> Baba Qutbuddin Rishi (Charar-e-Sharif Custodian)",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Rishi Order (Kashmiriyya)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Custodian of the Charar Sanctuary",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Early fifteenth-century Rishi lineage custodian preserving Shaykh Nooruddin's ascetic Rule at Charar-e-Sharif.",
+        "isDisputed": false,
+        "role": "Lineage Custodian",
+        "slug": "rishi-order-kashmiriyya"
+      }
+    ],
+    "name": "Baba Qutbuddin Rishi",
+    "originalScriptName": "بابا قطب الدین ریشی",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Baba Naseeb-ud-Din Ghazi, Noornama (Rishinama)",
+      "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan (Asrar al-Akhyar)"
+    ],
+    "regionSlug": "charar-e-sharif",
+    "residenceCenters": [
+      "Charar-e-Sharif"
+    ],
+    "shortSummary": "Fifteenth-century Kashmiri Rishi ascetic and early lineage custodian of Shaykh Nooruddin's sanctuary at Charar-e-Sharif.",
+    "slug": "baba-qutbuddin-rishi",
+    "teachingCenters": [
+      "Charar-e-Sharif"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "tazkiyah-purification",
+      "contemplation-dhikr",
+      "silsila-lineage-transmission",
+      "ecological-ethical-stewardship"
+    ],
+    "transmissionNotes": [
+      "Maintained the early Rishi contemplative succession centered at Charar-e-Sharif.",
+      "Linked Shaykh Nooruddin's first disciples to late fifteenth-century Rishi circles."
+    ],
+    "transmissionRoleLabel": "Early Rishi Sanctuary Custodian",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Baba Shukur-ud-Din Rishi",
+      "Shaykh Shukr al-Din Wali Watlabi",
+      "Baba Shukurdin"
+    ],
+    "archiveId": "SSC-MPA-0084",
+    "biography": "Baba Shukuruddin Wali was a prominent disciple in Shaykh Nooruddin Noorani's Rishi circle who settled on Watlab hill near Sopore, radiating ascetic piety across northern Kashmir until ca. 1465.",
+    "birthPlace": "Kashmir Valley (traditionally linked to Srinagar / northern Kashmir)",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Shukurdin Hill, Watlab (overlooking Wular Lake), Sopore-Bandipora Road, Jammu and Kashmir",
+    "chronologyNote": "Birth year undocumented; flourished under Sultan Zain-ul-Abidin's reign and died ca. 1465 CE (ca. 870 AH) at Watlab.",
+    "civilizationalImpacts": [
+      "Anchored the Rishi contemplative presence across the Wular Lake basin and Sopore-Bandipora frontier.",
+      "Integrated Islamic devotional remembrance with indigenous Kashmiri mountain-retreat asceticism."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1465,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Solitary mountain khalwah and vigil",
+      "Ascetic fasting and wild-herb subsistence",
+      "Ecological reverence and non-harm of life",
+      "Service to agrarian and fishing communities"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Baba Shukuruddin Wali's hilltop sanctuary above Wular Lake became the preeminent spiritual landmark of northwestern Kashmir, drawing fisherfolk, boatmen, and cultivators into an accessible vernacular Islamic ethos grounded in ascetic integrity and shared reverence across communities.",
+      "contemporaryRelevance": "His life atop the Wular watershed continues to inspire regional ecological awareness, simplicity of livelihood, and inclusive pilgrimage ethics in northern Kashmir.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Baba Payamuddin Rishi",
+          "relationship": "Former royal courtier trained in humility and manual service at Watlab before founding the Tangmarg sanctuary",
+          "slug": "baba-payamuddin-rishi"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Some tazkira recensions describe his direct initiation by Shaykh Nooruddin Noorani while others note intermediate training under Baba Zainuddin Wali at Aishmuqam; historians regard both as complementary stages within the cohesive early Rishi network.",
+        "historicalEvidence": "Extensively documented in Noornama, Asrar al-Abrar, and Waqiat-i-Kashmir as a leading fifteenth-century Rishi deputy assigned to Watlab overlooking Wular Lake, and attested as the preceptor of Baba Payamuddin Rishi.",
+        "philosophicalCommentary": "Illustrates the spatial diffusion of the Rishi movement, positioning elevated natural prominences overlooking major waterways as sacred centers of moral orientation.",
+        "traditionalNarrative": "Popular oral tradition credits his prayers at Watlab hill with calming sudden tempests across Wular Lake for endangered boatmen and recounts Baba Payamuddin hauling water vessels from the lake shore to his hilltop cell."
+      },
+      "extendedBiography": "Baba Shukuruddin Wali ranks among the foremost first-generation exemplars of the Kashmiri Rishi tradition following Shaykh Nooruddin Noorani and his chief khalifas Baba Bamuddin, Zainuddin, and Latifuddin. Directed to the northern reaches of the valley, he established his meditation retreat atop the promontory of Watlab overlooking Wular Lake near Sopore, where he practiced prolonged seclusion, vegetarian austerity, and nocturnal dhikr.\n\nIn the hagiographical records of Baba Naseeb-ud-Din Ghazi and Baba Dawood Mishkati, Shukuruddin exemplifies the Rishi synthesis of Islamic monotheism and local ecological ethic. He mentored aspirants such as the former courtier Baba Payamuddin through arduous manual service, embedding Rishi piety among the fishing and agrarian communities of northwestern Kashmir.",
+      "historicalControversies": "While reformist ulama periodically questioned solitary cave and hilltop retreats (uzlat) detached from urban congregational life, classical Kashmiri chroniclers defended Shukuruddin Wali's retreat as a disciplined school of moral purification that Islamized rural northern Kashmir peacefully.",
+      "majorTeachings": [
+        "Seclusion upon high places serves not for spiritual pride, but to subdue sensual craving and keep constant watch over the heart.",
+        "Authentic initiation demands stripping away social rank through humble physical service to fellow creatures.",
+        "Frugal nourishment without bloodshed aligns human livelihood with gratitude (shukr) toward the Creator."
+      ],
+      "manuscriptsTextualHeritage": "Baba Shukuruddin left no written compositions; his pedagogical maxims and ascetic rule were transmitted orally through his disciples—most notably Baba Payamuddin Rishi—and codified in seventeenth- and eighteenth-century Persian tazkiras including Noornama, Asrar al-Abrar, and Waqiat-i-Kashmir.",
+      "philosophicalContributions": [
+        "Translated the station of gratitude (shukr) and radical contentment (qana'ah) into an embodied Kashmiri ascetic discipline accessible to non-literate laborers.",
+        "Modeled an environmental spirituality that sanctified forests, ridges, and lakes as theaters of divine contemplation rather than mere economic resources."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baba Naseeb-ud-Din Ghazi, Noornama (Rishinama)",
+          "note": "Contains foundational narratives on Shukuruddin's placement at Watlab and his testing of Baba Payamuddin.",
+          "sourceType": "Persian Hagiographical Manuscript"
+        },
+        {
+          "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1653 CE)",
+          "note": "Records his spiritual genealogy in the Rishi order and ascetic regimen overlooking Wular Lake.",
+          "sourceType": "Tabaqat / Tazkira"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747 CE / 1160 AH)",
+          "note": "Eighteenth-century biographical and historical chronicle confirming his status among major fifteenth-century saints.",
+          "sourceType": "Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Aditya Prakashan, New Delhi",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar, New Delhi",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+          "year": "1994"
+        },
+        {
+          "author": "G.M.D. Sufi",
+          "publication": "University of the Punjab, Lahore",
+          "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+          "year": "1949"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended hilltop khalwah (seclusion) and meditative vigilance (muraqabah) in a cave-cell above Wular Lake.",
+        "Rigorous dietary abstinence restricted to wild forest herbs (upalhak) alongside training disciples via water-carrying service."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Shaykh Nooruddin Noorani (Nund Rishi)",
+          "relationship": "Founding master of the Kashmiri Rishi order who directed his mission toward northern Kashmir",
+          "slug": "shaykh-nooruddin-noorani"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Baba Zainuddin Wali",
+          "relationship": "Senior Rishi khalifa associated in tazkira accounts with his ascetic formation",
+          "slug": "baba-zainuddin-wali"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh Nooruddin Noorani -> Baba Zainuddin Wali / Direct Investiture -> Baba Shukuruddin Wali -> Baba Payamuddin Rishi",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Rishi Order (Kashmiriyya)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Sentinel of Wular (Wali-yi Watlab)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Senior fifteenth-century Rishi master of northern Kashmir centered at Watlab overlooking Wular Lake.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "rishi-order-kashmiriyya"
+      }
+    ],
+    "name": "Baba Shukuruddin Wali",
+    "originalScriptName": "بابا شکر الدین ولی",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Baba Naseeb-ud-Din Ghazi, Noornama (Rishinama)",
+      "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)"
+    ],
+    "regionSlug": "sopore-baramulla",
+    "residenceCenters": [
+      "Watlab (Sopore-Wular Basin)"
+    ],
+    "shortSummary": "Senior fifteenth-century Kashmiri Rishi saint who established the contemplative sanctuary atop Watlab hill overlooking Wular Lake.",
+    "slug": "baba-shukuruddin-wali",
+    "teachingCenters": [
+      "Watlab (Sopore)"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "khalwah-spiritual-retreat",
+      "muraqabah-meditative-vigilance",
+      "tazkiyah-purification",
+      "ecological-ethical-stewardship"
+    ],
+    "transmissionNotes": [
+      "Commissioned within Shaykh Nooruddin's inner circle to guide northern Kashmir at Watlab.",
+      "Trained Baba Payamuddin Rishi during his formative years of ascetic probation."
+    ],
+    "transmissionRoleLabel": "Senior Rishi Master of Northern Kashmir",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Baba Payam-ud-Din Reshi",
+      "Baba Reshi of Tangmarg",
+      "Malik Payam"
+    ],
+    "archiveId": "SSC-MPA-0085",
+    "biography": "Originally a noble in Sultan Zain-ul-Abidin's court, Baba Payamuddin renounced aristocratic privilege to join the Rishi order, founding a major contemplative center at Reshwari near Tangmarg.",
+    "birthPlace": "Kashmir Valley (noble household serving the Shah Mir Sultanate)",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Ramboh / Reshwari (Baba Reshi Shrine), near Tangmarg and Gulmarg, Baramulla District, Jammu and Kashmir",
+    "chronologyNote": "Served at the court of Sultan Zain-ul-Abidin (r. 1420–1470) before his renunciation; died ca. 1484 CE (ca. 889 AH) at Reshwari near Tangmarg.",
+    "civilizationalImpacts": [
+      "Founded the Baba Reshi shrine near Tangmarg, an enduring shared pilgrimage center across Kashmir.",
+      "Demonstrated the moral prestige of Rishi world-renunciation among Kashmir's Sultanate aristocracy."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1484,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Renunciation of courtly rank and wealth",
+      "Humility cultivated through manual labor",
+      "Forest khalwah and meditative vigilance",
+      "Universal charity across confessional lines"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Baba Payamuddin's conversion from royal courtier to forest ascetic elevated the moral standing of the indigenous Rishi order across every stratum of fifteenth-century Kashmiri society, while his shrine at Baba Reshi near Tangmarg evolved into one of the valley's most architecturally celebrated and intercommunally revered sanctuaries.",
+      "contemporaryRelevance": "His trajectory from political privilege to voluntary simplicity and public service continues to resonate in Kashmir as an archetype of ethical accountability and shared sacred space.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Baba Shakur Rishi and Reshwari Khalifas",
+          "relationship": "Resident Rishi disciples who maintained the Reshwari langar and forest khalwah near Tangmarg",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Popular narratives occasionally link his initial awakening directly to Shaykh Nooruddin Noorani (d. 1438), whereas chronological analysis by A.Q. Rafiqi and M. Ishaq Khan confirms his formal novitiate took place primarily under Baba Shukuruddin Wali at Watlab during Zain-ul-Abidin's middle or later reign.",
+        "historicalEvidence": "Firmly attested across Noornama, Asrar al-Abrar, Waqiat-i-Kashmir, and Tarikh-i-Hasan as a nobleman (Malik Payam) under Sultan Zain-ul-Abidin who renounced court office, trained under Baba Shukuruddin at Watlab, and died ca. 1484 at Reshwari near Tangmarg.",
+        "philosophicalCommentary": "Exemplifies the classic Sufi archetype of royal renunciation (comparable to Ibrahim ibn Adham) adapted to the ecological and social ethos of Kashmiri Rishism.",
+        "traditionalNarrative": "Hagiographies relate that Malik Payam experienced spiritual awakening while observing ants tirelessly storing grain for winter, prompting him to reflect on his own unpreparedness for the hereafter and divest all aristocratic possessions."
+      },
+      "extendedBiography": "Baba Payamuddin Rishi, known prior to his renunciation as Malik Payam, served as an influential nobleman at the court of Sultan Zain-ul-Abidin (r. 1420–1470). According to classical Kashmiri tazkiras, an acute awakening to mortal impermanence prompted him to distribute his wealth, abandon royal office, and seek initiation under Baba Shukuruddin Wali at Watlab, where he hauled water up the steep ridge to break aristocratic pride.\n\nAfter completing his novitiate, Payamuddin withdrew to the dense cedar forests of Reshwari near Tangmarg on the slopes leading to Gulmarg. Living on wild forest produce and dedicating himself to silent dhikr and service to travelers, he gathered a circle of Rishi disciples before his death around 1484, leaving behind one of western Kashmir's primary spiritual sanctuaries.",
+      "historicalControversies": "His abrupt departure from Sultan Zain-ul-Abidin's administration initially drew royal attempts to persuade him back to public governance, highlighting the recurring tension in Sultanate Kashmir between courtly statecraft and radical Rishi world-renunciation.",
+      "majorTeachings": [
+        "Worldly authority is fleeting; true provision lies in preparing the spiritual heart before death overtakes human ambition.",
+        "Aristocratic ego (kibr) can only be dismantled through sustained manual service and submission to an accomplished spiritual guide.",
+        "The forest hermitage must remain open as a refuge of warmth, nourishment, and solace for travelers of every background."
+      ],
+      "manuscriptsTextualHeritage": "Leaving no authored books, Baba Payamuddin transmitted his teachings through lived pedagogy and oral Rishi counsel at Reshwari; his conversion account and spiritual lineage are preserved in major Persian tazkiras including Noornama, Asrar al-Abrar, Waqiat-i-Kashmir, and Tarikh-i-Hasan.",
+      "philosophicalContributions": [
+        "Bridged elite Sultanate culture and vernacular agrarian spirituality by validating indigenous Kashmiri Rishism over imported courtly prestige.",
+        "Reframed ascetic withdrawal not as misanthropic flight, but as transformative ego-dissolution culminating in universal hospitality."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baba Naseeb-ud-Din Ghazi, Noornama (Rishinama)",
+          "note": "Provides the earliest detailed Persian hagiographical account of Malik Payam's renunciation and service under Baba Shukuruddin.",
+          "sourceType": "Persian Hagiographical Manuscript"
+        },
+        {
+          "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1653 CE)",
+          "note": "Documents his novitiate at Watlab and subsequent establishment of the Tangmarg-Reshwari retreat.",
+          "sourceType": "Tabaqat / Tazkira"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747 CE)",
+          "note": "Corroborates his court background under Sultan Zain-ul-Abidin and ca. 1484 death chronology.",
+          "sourceType": "Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Aditya Prakashan, New Delhi",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar, New Delhi",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+          "year": "1994"
+        },
+        {
+          "author": "Chitralekha Zutshi",
+          "publication": "Permanent Black / Oxford University Press",
+          "title": "Kashmir's Contested Pasts: Narratives, Sacred Geographies, and the Historical Imagination",
+          "year": "2014"
+        }
+      ],
+      "spiritualPractices": [
+        "Multi-year probationary khidmah hauling water from Wular Lake up Watlab hill to eradicate courtly pride.",
+        "Forest khalwah, strict vegetarian subsistence, and maintaining an open sanctuary hearth in the Pir Panjal foothills."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Baba Shukuruddin Wali",
+          "relationship": "Initiating Rishi master who directed his ascetic probation at Watlab",
+          "slug": "baba-shukuruddin-wali"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh Nooruddin Noorani -> Baba Shukuruddin Wali (Watlab) -> Baba Payamuddin Rishi (Reshwari / Tangmarg)",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Rishi Order (Kashmiriyya)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Baba Reshi of Tangmarg",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated disciple of Baba Shukuruddin Wali who established the western Rishi center at Reshwari near Tangmarg/Gulmarg.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "rishi-order-kashmiriyya"
+      }
+    ],
+    "name": "Baba Payamuddin Rishi",
+    "originalScriptName": "بابا پیام الدین ریشی",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Baba Naseeb-ud-Din Ghazi, Noornama (Rishinama)",
+      "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan (Asrar al-Akhyar)"
+    ],
+    "regionSlug": "sopore-baramulla",
+    "residenceCenters": [
+      "Srinagar (Shah Mir Court)",
+      "Watlab",
+      "Reshwari (Tangmarg-Gulmarg)"
+    ],
+    "shortSummary": "Fifteenth-century Kashmiri courtier turned Rishi master who established the celebrated forest sanctuary at Tangmarg near Gulmarg.",
+    "slug": "baba-payamuddin-rishi",
+    "teachingCenters": [
+      "Reshwari (Tangmarg-Gulmarg)"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "nafs-selfhood",
+      "khalwah-spiritual-retreat",
+      "suhbah-spiritual-companionship",
+      "ecological-ethical-stewardship"
+    ],
+    "transmissionNotes": [
+      "Underwent ascetic training under Baba Shukuruddin Wali at Watlab before moving to Tangmarg.",
+      "Transmitted Rishi discipline to forested western Pir Panjal foothills around Gulmarg."
+    ],
+    "transmissionRoleLabel": "Rishi Master of the Pir Panjal Foothills",
+    "verificationStatus": "verified"
+  }
+]

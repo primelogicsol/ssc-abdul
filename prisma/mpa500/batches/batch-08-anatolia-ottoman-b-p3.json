@@ -1,0 +1,635 @@
+[
+  {
+    "alternateNames": [
+      "Abdullah b. Seyyid Mehmed",
+      "Sarı Abdullah",
+      "Abdullah Bosnevî-yi Bayrâmî"
+    ],
+    "archiveId": "SSC-MPA-0393",
+    "biography": "Sarı Abdullah Efendi (1584–1660) was a prominent Ottoman statesman and Bayrami-Melami scholar in Istanbul who synthesized Akbari metaphysics with Rumi's Masnavi in monumental Turkish prose.",
+    "birthPlace": "Istanbul, Ottoman Empire",
+    "birthYear": 1584,
+    "birthYearApprox": false,
+    "burialLocation": "Topkapı-Maltepe Cemetery, Istanbul, Turkey",
+    "chronologyNote": "992–1071 AH / 1584–1660 CE; served twice as Ottoman Reisülküttab (1627–1628 and 1655).",
+    "civilizationalImpacts": [
+      "Authored Cevâhir-i Bevâhir-i Mesnevî, a landmark Ottoman Turkish Akbari commentary on Rumi's Masnavi.",
+      "Preserved vital historical biographies of the clandestine Bayrami-Melami masters in Semerâtü'l-Fuâd.",
+      "Bridged Ottoman chancery bureaucracy with esoteric Melami and Mevlevi intellectual networks in Istanbul."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1660,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Akbari exegesis of Rumi's Masnavi",
+      "Bayrami-Melami concealment of spiritual rank",
+      "Origin and return (mabda' wa-ma'ad)",
+      "Ethical counsel for righteous governance"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph and Multiple Extant Manuscripts",
+          "genre": "Mystical Poetic Commentary",
+          "note": "Five-volume Ottoman Turkish commentary on Book I of Rumi's Masnavi interpreted through Akbari ontology.",
+          "originalTitle": "جواهر بواهر مثنوی",
+          "title": "Cevâhir-i Bevâhir-i Mesnevî"
+        },
+        {
+          "attributionStatus": "Authenticated Classical Print and Manuscript",
+          "genre": "Cosmology and Sufi Hagiography",
+          "note": "Treatise on metaphysical origin and return containing primary biographies of Bayrami-Melami masters.",
+          "originalTitle": "ثمرات الفؤاد في المبدأ والمعاد",
+          "title": "Semerâtü'l-Fuâd fi'l-Mebde ve'l-Meâd"
+        },
+        {
+          "attributionStatus": "Authenticated Manuscript",
+          "genre": "Mirror for Princes / Ethical Counsel",
+          "note": "Treatise on Islamic political ethics and administrative justice written for Ottoman statesmen.",
+          "originalTitle": "نصيحة الملوك ترغيبا لحسن السلوك",
+          "title": "Nasîhatü'l-Mülûk Terğîben li-Hüsni's-Sülûk"
+        }
+      ],
+      "civilizationalInfluence": "Sarı Abdullah Efendi anchored the high Ottoman synthesis of Akbari metaphysics, Mevlevi poetic hermeneutics, and Bayrami-Melami inwardness within Istanbul's bureaucratic elite, ensuring the survival of Melami historical memory and shaping later Masnavi commentators across Ottoman lands.",
+      "contemporaryRelevance": "His integration of conscientious public administration with non-ostentatious contemplative discipline offers an enduring historical model for civic ethics, while his literary synthesis illuminates how Rumi and Ibn 'Arabi were read together in early modern Ottoman scholarship.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical and Literary Attestation",
+          "name": "La'lîzâde Abdülbâki Efendi (indirect lineage transmitter)",
+          "relationship": "Later Bayrami-Melami chronicler building directly upon Sarı Abdullah's biographical transmission",
+          "slug": null
+        },
+        {
+          "evidenceType": "Chancery and Mevlevi Circle Attestation",
+          "name": "Neşâtî Ahmed Dede (literary interlocutor)",
+          "relationship": "Contemporary Mevlevi poet and Masnavi scholar in shared seventeenth-century Ottoman circles",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate whether Sarı Abdullah held formal qutbiyya leadership within the clandestine Bayrami-Melami hierarchy or functioned primarily as an initiated intellectual defender and chronicler under İdris-i Muhtefî and Hacı Kabâyî.",
+        "historicalEvidence": "Ottoman chancery registers confirm his service on eastern military campaigns under Halil Pasha and his two tenures as Reisülküttab, alongside dated manuscripts of Cevâhir-i Bevâhir-i Mesnevî and Semerâtü'l-Fuâd in Istanbul libraries.",
+        "philosophicalCommentary": "His commentary systematically maps Rumi's narrative couplets onto Ibn 'Arabi's doctrine of the Five Divine Presences (al-hadarat al-ilahiyya al-khams) and Sadr al-Din Qunawi's metaphysics of divine self-disclosure.",
+        "traditionalNarrative": "Melami and Mevlevi biographical compendia portray him as a hidden saint within the imperial Porte who protected Sufi orders against puritanical Kadızadeli hostility while concealing his own spiritual station beneath bureaucratic attire."
+      },
+      "extendedBiography": "Born in Istanbul to a North African sharif family and mentored in the household of Halil Pasha, Sarı Abdullah Efendi (1584–1660) rose through the Ottoman imperial chancery to serve twice as Reisülküttab. Alongside his state service, he entered the clandestine Bayrami-Melami circle of İdris-i Muhtefî and maintained close ties with Aziz Mahmud Hüdayi and Istanbul's Mevlevi lodges.\n\nHis writings bridged Ottoman bureaucracy and Akbari metaphysics. In his five-volume Cevâhir-i Bevâhir-i Mesnevî, he interpreted Book I of Rumi's Masnavi through the ontology of Ibn 'Arabi and Sadr al-Din Qunawi, while his Semerâtü'l-Fuâd preserved the foundational biographical record of the Bayrami-Melami lineage amid seventeenth-century Kadızadeli controversies.",
+      "historicalControversies": "Operating during intense seventeenth-century Kadızadeli polemics and state executions of suspected Melami leaders—such as İsmail Ma'şûkî in the preceding century and Hamza Bâlî's followers—Sarı Abdullah navigated delicate boundaries by framing Melami spirituality in orthodox Sunni and Akbari scholarly idioms acceptable to the Ottoman court.",
+      "majorTeachings": [
+        "Inward realization of divine unity requires concealing spiritual attainment behind ordinary professional service rather than outward dervish insignia.",
+        "Rumi's Masnavi encodes in poetic parable the same metaphysical truths articulated theoretically by Ibn 'Arabi and Qunawi.",
+        "Just governance depends on the ruler's and bureaucrat's purification of the lower soul and adherence to prophetic equity."
+      ],
+      "manuscriptsTextualHeritage": "Numerous seventeenth- and eighteenth-century manuscripts of Cevâhir-i Bevâhir-i Mesnevî and Semerâtü'l-Fuâd survive in the Süleymaniye Library and Topkapı Palace collections, and both works were subsequently printed in nineteenth-century Ottoman Istanbul editions (1870–1871).",
+      "philosophicalContributions": [
+        "Constructed an encyclopedic Ottoman Turkish synthesis reading Rumi's poetic symbolism through Akbari ontology of the Divine Names and Presences.",
+        "Articulated a cyclical cosmology of origin and spiritual return (mabda' wa-ma'ad) tailored to Ottoman bureaucratic and scholarly readerships."
+      ],
+      "primarySources": [
+        {
+          "citation": "Sarı Abdullah Efendi, Cevâhir-i Bevâhir-i Mesnevî, 5 vols. (Istanbul: Matbaa-i Âmire, 1287–1288/1870–1871).",
+          "note": "Monumental Akbari commentary on Book I of Rumi's Masnavi.",
+          "sourceType": "Authored Commentary"
+        },
+        {
+          "citation": "Sarı Abdullah Efendi, Semerâtü'l-Fuâd fi'l-Mebde ve'l-Meâd (Istanbul: Matbaa-i Âmire, 1288/1871).",
+          "note": "Primary cosmological treatise and biographical source on Bayrami-Melami masters.",
+          "sourceType": "Authored Treatise and Tabaqat"
+        },
+        {
+          "citation": "Osmânzâde Hüseyin Vassâf, Sefîne-i Evliyâ, ed. Mehmet Akkuş and Ali Yılmaz (Istanbul: Kitabevi, 2006).",
+          "note": "Late Ottoman Sufi biographical compendium documenting his Bayrami-Melami and Mevlevi affiliations.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdülbâki Gölpınarlı",
+          "publication": "Istanbul: Devlet Matbaası",
+          "title": "Melâmîlik ve Melâmîler",
+          "year": "1931"
+        },
+        {
+          "author": "Nihat Azamat",
+          "publication": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi, vol. 36",
+          "title": "Sarı Abdullah Efendi",
+          "year": "2009"
+        },
+        {
+          "author": "Victoria Rowe Holbrook",
+          "publication": "The Heritage of Sufism, vol. 2, ed. Leonard Lewisohn (Oxford: Oneworld)",
+          "title": "Diverse Tastes in the Spiritual Life: Textual Play in the Diffusion of Rumi's Order",
+          "year": "1999"
+        }
+      ],
+      "spiritualPractices": [
+        "Bayrami-Melami suhbah (intimate spiritual conversation) and silent heart-vigilance without distinctive Sufi vestments.",
+        "Contemplative recitation and philological-metaphysical meditation upon the couplets of Rumi's Masnavi."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Attestation in Semerâtü'l-Fuâd",
+          "name": "İdris-i Muhtefî",
+          "relationship": "Principal Bayrami-Melami initiating master (qutb) in Istanbul",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical and Autobiographical Attestation",
+          "name": "Aziz Mahmud Hüdayi",
+          "relationship": "Revered Celveti master whose spiritual counsel and assemblies he frequented in Üsküdar",
+          "slug": "aziz-mahmud-hudayi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hacı Bayram-ı Velî → Ömer Dede Sikkînî → Bünyâmin-i Ayâşî → Pîr Ali Aksarâyî → İsmail Ma'şûkî → Ahmed Sârbân → Hüsâmeddin Ankaravî → İdris-i Muhtefî → Sarı Abdullah Efendi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Bayrami-Melami Lineage"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Reîsü'l-Küttâb ve Şârih-i Mesnevî",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated into the Melami branch of the Bayramiyya by İdris-i Muhtefî in Istanbul.",
+        "isDisputed": false,
+        "role": "Initiated Master and Chronicler",
+        "slug": "bayramiyya"
+      },
+      {
+        "affiliationNote": "Major intellectual exponent and historiographer of Ottoman Bayrami-Melami spirituality.",
+        "isDisputed": false,
+        "role": "Principal Chronicler and Thinker",
+        "slug": "malamatiyya"
+      },
+      {
+        "affiliationNote": "Renowned Ottoman commentator on Rumi's Masnavi closely linked to Istanbul Mevlevi lodges.",
+        "isDisputed": false,
+        "role": "Masnavi Commentator and Associate",
+        "slug": "mevleviyya"
+      }
+    ],
+    "name": "Sarı Abdullah Efendi",
+    "originalScriptName": "صاری عبد الله افندی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Cevâhir-i Bevâhir-i Mesnevî (Sarı Abdullah Efendi)",
+      "Semerâtü'l-Fuâd fi'l-Mebde ve'l-Meâd (Sarı Abdullah)",
+      "Sefîne-i Evliyâ (Hüseyin Vassâf)"
+    ],
+    "regionSlug": "istanbul",
+    "residenceCenters": [
+      "Istanbul"
+    ],
+    "shortSummary": "Ottoman Reisülküttab, Bayrami-Melami thinker, and author of an Akbari Turkish commentary on Rumi's Masnavi.",
+    "slug": "sari-abdullah-efendi",
+    "teachingCenters": [
+      "Istanbul"
+    ],
+    "themes": [
+      "unity-of-being",
+      "malamati-self-effacement",
+      "poetry-artistic-expression",
+      "political-mysticism",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Bayrami-Melami lineage in Istanbul by Qutb İdris-i Muhtefî (d. 1615).",
+      "Integrated Akbari ontology with Mevlevi literary culture among Ottoman chancery elites."
+    ],
+    "transmissionRoleLabel": "Bayrami-Melami Scholar & Masnavi Commentator",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "İsmail Hakkı b. Mustafa el-Bursevî",
+      "İsmâîl Hakkî Celvetî",
+      "Şeyh İsmail Hakkı"
+    ],
+    "archiveId": "SSC-MPA-0394",
+    "biography": "İsmail Hakkı Bursevî (1653–1725) was a leading Ottoman Celveti shaykh, Akbari metaphysician, and poet whose ten-volume Arabic exegesis Ruh al-Bayan synthesized Sufi hermeneutics with classical tafsir.",
+    "birthPlace": "Aydos (Aytos, Ottoman Rumelia / modern Bulgaria)",
+    "birthYear": 1653,
+    "birthYearApprox": false,
+    "burialLocation": "İsmail Hakkı Bursevî Tekke (Tuzpazarı), Bursa, Turkey",
+    "chronologyNote": "1063–1137 AH / 1653–1725 CE; preached Ruh al-Bayan in Bursa between 1685 and 1705.",
+    "civilizationalImpacts": [
+      "Authored Ruh al-Bayan, one of the most widely read Arabic Sufi Quran commentaries across the Islamic world.",
+      "Produced over a hundred Arabic and Ottoman Turkish works spanning Akbari metaphysics, poetry, and hadith.",
+      "Institutionalized the Hakkıyye-Celveti tradition and endowed his personal manuscript library in Bursa."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1725,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ishari and Akbari Quranic hermeneutics",
+      "Celvet (divine manifestation in society)",
+      "Unity of Being (wahdat al-wujud)",
+      "Muhammadan Reality and Perfect Human"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph Manuscript and Print Editions",
+          "genre": "Esoteric and Exoteric Quran Commentary",
+          "note": "Monumental ten-volume Arabic tafsir integrating philology, Akbari metaphysics, and Persian Sufi verse.",
+          "originalTitle": "روح البيان في تفسير القرآن",
+          "title": "Rûhu'l-Beyân fî Tefsîri'l-Kur'ân"
+        },
+        {
+          "attributionStatus": "Autograph Manuscript",
+          "genre": "Metaphysical and Mystical Compendium",
+          "note": "Late-life Turkish synthesis of Akbari ontology, spiritual psychology, and autobiographical reflections.",
+          "originalTitle": "كتاب النتيجة",
+          "title": "Kitâbü'n-Netîce"
+        },
+        {
+          "attributionStatus": "Autograph Manuscript",
+          "genre": "Sufi Lineage Biography",
+          "note": "Arabic biographical history of the Celveti masters, especially his teacher Osman Fazlı Atpazarî.",
+          "originalTitle": "تمام الفيض في باب الرجال",
+          "title": "Tamâmü'l-Feyz fî Bâbi'r-Ricâl"
+        }
+      ],
+      "civilizationalInfluence": "Through the transregional circulation of Rûhu'l-Beyân from Cairo and Istanbul to South and Southeast Asia, Bursevî became one of the foremost conduits of Akbari Quranic hermeneutics and Persianate homiletic poetry in modern Sunni Islam.",
+      "contemporaryRelevance": "His multilayered method of reading scripture—harmonizing grammatical rigor, juridical norms, ethical self-scrutiny, and contemplative symbolism—remains vital to contemporary studies in Quranic hermeneutics and Ottoman intellectual history.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autograph Works and Tekke Waqf Records",
+          "name": "Hikmetî Mehmed Efendi",
+          "relationship": "Senior Celveti disciple and successor at the Bursa Hakkıyye lodge",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical and Manuscript Attestation",
+          "name": "Şeyh Bahâeddin Efendi (Bursa Celveti successor)",
+          "relationship": "Immediate khalifa entrusted with his Bursa tekke leadership",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern critical scholarship notes that Rûhu'l-Beyân incorporates unattributed passages from Najm al-Din Razi's Bahr al-Haqa'iq alongside Bursevî's original Akbari expositions, reflecting premodern homiletic compilation conventions rather than modern authorship norms.",
+        "historicalEvidence": "Unusually rich autograph manuscripts preserved through Bursevî's own Bursa waqf endowment record exact dates of composition, travel itineraries to Skopje, Damascus, Cyprus, and Üsküdar, and correspondence with Ottoman officials.",
+        "philosophicalCommentary": "Bursevî translated high Akbari metaphysics of wahdat al-wujud and the Perfect Human into accessible homiletic Arabic and Turkish, balancing esoteric gnosis with strict observance of Hanafi Sharia norms.",
+        "traditionalNarrative": "Celveti hagiography venerates him as an inspired saint who received direct spiritual confirmations beside Ibn 'Arabi's tomb in Damascus and composed Rûhu'l-Beyân extemporaneously from the pulpit of Bursa's Ulu Cami and Kayhan Mosque."
+      },
+      "extendedBiography": "Born in Aydos in Ottoman Rumelia, İsmail Hakkı Bursevî (1653–1725) trained in Istanbul under Celveti master Osman Fazlı Atpazarî, who appointed him khalifa in Skopje and Bursa. Following sojourns in Damascus near the shrine of Ibn 'Arabi and in Üsküdar, he consolidated the Hakkıyye branch of the Celvetiyya from his lodge in Bursa, where he taught until his death.\n\nAuthor of over one hundred works in Arabic and Ottoman Turkish, Bursevî achieved lasting fame through Rûhu'l-Beyân, a ten-volume Arabic Quran commentary developed over twenty-three years of public preaching in Bursa. Integrating classical tafsir, Akbari ontology, and Persian mystical poetry, his corpus deeply shaped late Ottoman and transregional Sufi scriptural culture.",
+      "historicalControversies": "During his early tenure in Skopje, local notables and rival jurists contested his outspoken critiques of moral laxity; later, his candid defense of Ibn 'Arabi and criticism of state policies toward his exiled master Osman Fazlı Atpazarî required careful navigation of Ottoman clerical politics.",
+      "majorTeachings": [
+        "Every Quranic verse unites outward legal-linguistic meaning (zahir) with inward contemplative allusion (ishara) accessible to purified hearts.",
+        "True celvet signifies returning from solitary retreat (halvet) into society clothed in divine attributes to guide seekers within everyday life.",
+        "Realization of the Unity of Being requires disciplined adherence to prophetic Sharia and refinement of moral character."
+      ],
+      "manuscriptsTextualHeritage": "Before his death in 1725, Bursevî endowed dozens of his own autograph manuscripts to his Bursa dergah; these autographs survive today in the Bursa İnebey Manuscript Library alongside global lithograph and print editions of Rûhu'l-Beyân published in Bulaq and Istanbul.",
+      "philosophicalContributions": [
+        "Developed a comprehensive homiletic synthesis uniting classical Sunni tafsir (Baydawi, Abu'l-Su'ud) with Kubrawi and Akbari esoteric exegesis.",
+        "Formulated the mature doctrinal articulation of celvet as the dynamic complement to khalwat within Akbari metaphysics of manifestation."
+      ],
+      "primarySources": [
+        {
+          "citation": "İsmail Hakkı Bursevî, Rûhu'l-Beyân fî Tefsîri'l-Kur'ân, 10 vols. (Istanbul: Matbaa-i Osmâniyye, 1330–1347/1911–1928).",
+          "note": "Monumental ten-volume Arabic Quran commentary incorporating Sufi hermeneutics.",
+          "sourceType": "Authored Quran Commentary"
+        },
+        {
+          "citation": "İsmail Hakkı Bursevî, Tamâmü'l-Feyz fî Bâbi'r-Ricâl, ed. Ramazan Muslu and Ali Namlı (Istanbul: Türkiye Yazma Eserler Kurumu Başkanlığı, 2020).",
+          "note": "Critical edition from autograph manuscript chronicling the Celveti lineage and Osman Fazlı Atpazarî.",
+          "sourceType": "Authored Lineage History"
+        },
+        {
+          "citation": "Mehmed Şemseddin Ulusoy, Yâdigâr-ı Şemsî: Bursa Dergâhları, ed. Mustafa Kara and Kadir Atlansoy (Bursa: Uludağ Yayınları, 1997).",
+          "note": "Primary chronicle of Bursa Sufi lodges and the Hakkıyye-Celveti tekke.",
+          "sourceType": "Regional Tabaqat Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Ali Namlı",
+          "publication": "Istanbul: İnsan Yayınları",
+          "title": "İsmail Hakkı Bursevî: Hayatı, Eserleri ve Tarikat Anlayışı",
+          "year": "2001"
+        },
+        {
+          "author": "Mehmet Ali Aynî",
+          "publication": "Paris: Librairie Orientaliste Paul Geuthner",
+          "title": "İsmail Hakkı: Philosophe mystique, 1653–1725",
+          "year": "1933"
+        },
+        {
+          "author": "Mustafa Kara",
+          "publication": "Bursa: Uludağ Yayınları",
+          "title": "Bursa'da Tarikatlar ve Tekkeler",
+          "year": "1990"
+        }
+      ],
+      "spiritualPractices": [
+        "Structured forty-day spiritual retreats (erba'in) balanced by active public preaching and communal instruction (celvet).",
+        "Vocal dhikr of the Divine Names, liturgical recitation of Celveti evrad, and composition of devotional Turkish ilahi hymns."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autograph Works (Tamâmü'l-Feyz and Silsile-i Celvetiyye)",
+          "name": "Osman Fazlı Atpazarî",
+          "relationship": "Principal Celveti initiating master and metaphysical mentor in Edirne and Istanbul",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical Attestation",
+          "name": "Abdülbâki Efendi (Aydos Celveti khalifa)",
+          "relationship": "Early childhood teacher and local representative of Osman Fazlı Atpazarî in Aydos",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "İbrahim Zâhid-i Gîlânî → Somuncu Baba → Hacı Bayram-ı Velî → Akbıyık Sultan → Üftâde Mehmed Muhyiddin → Aziz Mahmud Hüdayi → Zâkirzâde Abdullah Bîçâre → Osman Fazlı Atpazarî → İsmail Hakkı Bursevî",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Celvetiyya (Hakkıyye Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Şeyh-i Celvetî ve Müfessir-i Rûhu'l-Beyân",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated by Osman Fazlı Atpazarî and founder of the Hakkıyye sub-branch of the Celvetiyya in Bursa.",
+        "isDisputed": false,
+        "role": "Principal Master and Sub-Branch Founder",
+        "slug": "celvetiyya"
+      },
+      {
+        "affiliationNote": "Prolific Ottoman expositor and scriptural popularizer of Ibn 'Arabi's metaphysics.",
+        "isDisputed": false,
+        "role": "Major Ottoman Metaphysician and Commentator",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "İsmail Hakkı Bursevî",
+    "originalScriptName": "اسماعيل حقی بورسوی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Rûhu'l-Beyân fî Tefsîri'l-Kur'ân (İsmail Hakkı Bursevî)",
+      "Kitâbü'n-Netîce (İsmail Hakkı Bursevî)",
+      "Tamâmü'l-Feyz fî Bâbi'r-Ricâl (İsmail Hakkı Bursevî)"
+    ],
+    "regionSlug": "bursa",
+    "residenceCenters": [
+      "Aydos",
+      "Istanbul",
+      "Skopje",
+      "Damascus",
+      "Bursa"
+    ],
+    "shortSummary": "Prolific Ottoman Celveti master in Bursa and author of the ten-volume esoteric Quran commentary Ruh al-Bayan.",
+    "slug": "ismail-hakki-bursevi",
+    "teachingCenters": [
+      "Bursa",
+      "Istanbul",
+      "Skopje",
+      "Damascus"
+    ],
+    "themes": [
+      "quranic-esoteric-exegesis",
+      "unity-of-being",
+      "al-insan-al-kamil",
+      "poetry-artistic-expression",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Trained and appointed khalifa in Istanbul by Celveti master Osman Fazlı Atpazarî (d. 1691).",
+      "Established the Hakkıyye branch of the Celvetiyya centered at his Bursa lodge."
+    ],
+    "transmissionRoleLabel": "Celveti Master & Author of Ruh al-Bayan",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mehmed Nûreddin Cerrâhî",
+      "Nûreddin el-Cerrâhî el-İstanbulî",
+      "Pîr Nûreddin Cerrâhî"
+    ],
+    "archiveId": "SSC-MPA-0395",
+    "biography": "Pir Nûreddin el-Cerrâhî (1678–1721) was an Istanbul-born Ottoman scholar who renounced a judicial post to train under Alâeddin Köstendilî and founded the Halveti-Jerrahi order in Karagümrük in 1704.",
+    "birthPlace": "Cerrahpaşa, Istanbul, Ottoman Empire",
+    "birthYear": 1678,
+    "birthYearApprox": false,
+    "burialLocation": "Nûreddin Cerrâhî Âsitânesi, Karagümrük, Istanbul, Turkey",
+    "chronologyNote": "1089–1133 AH / 1678–1721 CE; inaugurated the Karagümrük Jerrahi dergah in 1115/1703–1704.",
+    "civilizationalImpacts": [
+      "Established the Karagümrük Jerrahi lodge as a major center of Ottoman sacred music, dhikr, and charity.",
+      "Systematized the liturgical evrad, circular devran dhikr, and seven-name suluk of the Jerrahiyya branch.",
+      "Initiated a living Istanbul lineage that later expanded across the Balkans, Western Europe, and the Americas."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1721,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Seven stages of the soul (atwar-i sab'a)",
+      "Khalwati purification through divine names",
+      "Devran-i sharif (communal circular dhikr)",
+      "Adab and service in dervish companionship"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated Manuscript Tradition",
+          "genre": "Sufi Pedagogical Manual",
+          "note": "Ottoman Turkish guide to dervish etiquette, spiritual stations, and the seven degrees of the soul.",
+          "originalTitle": "مرشد درويشان",
+          "title": "Mürşid-i Dervişân"
+        },
+        {
+          "attributionStatus": "Authenticated Liturgical Transmission",
+          "genre": "Liturgical Prayer Manual (Wird)",
+          "note": "Daily and weekly Arabic litany recited across Halveti-Jerrahi lodges since the early eighteenth century.",
+          "originalTitle": "اوراد كبير جراحی",
+          "title": "Evrâd-ı Kebîr-i Cerrâhî"
+        }
+      ],
+      "civilizationalInfluence": "By uniting refined Ottoman madrasa learning, egalitarian urban hospitality, and vibrant musical liturgy at his Karagümrük asitane, Nûreddin el-Cerrâhî created one of Istanbul's most resilient Khalwati orders, which survived into the modern era and established international branches.",
+      "contemporaryRelevance": "The Karagümrük center founded by Nûreddin el-Cerrâhî remains a vital custodian of classical Ottoman tekke music, communal devran liturgy, and charitable soup-kitchen service, linking historic Khalwati psychology with contemporary global seekers.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Tekke Registers and Hagiographical Consensus",
+          "name": "Süleyman Veliyyüddin Efendi",
+          "relationship": "First postnişin (successor) at the Karagümrük central dergah",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical and Archival Attestation",
+          "name": "Sertarikzâde Mehmed Emin Efendi",
+          "relationship": "Influential early khalifa, scholar, and third postnişin who expanded the Jerrahi network",
+          "slug": null
+        },
+        {
+          "evidenceType": "Authored Menâkıbname Attestation",
+          "name": "Yahya Moralı Efendi",
+          "relationship": "Direct disciple, Peloponnese transmitter, and author of the primary hagiography of Pir Nûreddin",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While later devotional accounts attribute imperial patronage of the Karagümrük lodge entirely to Sultan Ahmed III's visionary dream at its 1704 opening, archival waqf records demonstrate gradual endowment expansion supported by court officials and senior disciples over subsequent decades.",
+        "historicalEvidence": "Ottoman judicial appointment records, tekke endowment deeds in Karagümrük, tomb inscriptions dated 1133/1721, and manuscripts of Mürşid-i Dervişân and Yahya Moralı's contemporary Menâkıbname securely document his biography and institutional foundation.",
+        "philosophicalCommentary": "His pedagogy adapted classical Khalwati seven-tier spiritual psychology (atwar-i sab'a) into a structured communal discipline emphasizing fraternal service, humility, and audible remembrance over prolonged solitary seclusion.",
+        "traditionalNarrative": "Jerrahi hagiography recounts that storm winds providentially halted his ship to Cairo in 1697, leading him to Alâeddin Köstendilî's Üsküdar lodge, where a single spiritual gaze prompted him to burn his judicial patent and embrace dervish poverty."
+      },
+      "extendedBiography": "Born near Cerrahpaşa in Istanbul to a sharif family, Mehmed Nûreddin el-Cerrâhî (1678–1721) completed Ottoman madrasa training and was appointed qadi in Egypt at age nineteen. Delayed by storm winds in 1697, he visited the Üsküdar lodge of Ramazani-Khalwati master Alâeddin Köstendilî, resigned his judicial post, and completed seven years of rigorous Khalwati discipline.\n\nInvested with khilafa in 1703–1704, he opened his central dergah in Istanbul's Karagümrük district, founding the Cerrâhiyye (Jerrahi) branch of the Khalwatiyya. Through his manual Mürşid-i Dervişân, liturgical Evrâd-ı Kebîr, and cultivation of communal devran dhikr and Ottoman sacred music, he established an enduring urban Sufi institution carried forward by Sertarikzâde Mehmed Emin and Yahya Moralı.",
+      "historicalControversies": "Like other Ramazani-Khalwati branches practicing audible circular dhikr (devran) accompanied by rhythmic choral hymns (ilahi), the early Jerrahi community occasionally faced puritanical critiques of vocal movement in worship, which Nûreddin el-Cerrâhî and his jurist-disciples answered through Hanafi legal proofs and strict decorum.",
+      "majorTeachings": [
+        "Progress along the path unfolds through transforming the seven ascending levels of the self (nafs) via specific Divine Names under a living guide.",
+        "True renunciation lies in relinquishing worldly status and egoic ambition in favor of humble service to fellow human beings.",
+        "Communal dhikr, liturgical harmony, and strict spiritual courtesy (adab) bind dervishes into a single heart focused on divine unity."
+      ],
+      "manuscriptsTextualHeritage": "Manuscript copies of Mürşid-i Dervişân, his devotional Turkish ilahis (penned under the pen name Nûreddin), the Evrâd-ı Kebîr, and Yahya Moralı's Menâkıb-ı Hazret-i Pîr Nûreddin Cerrâhî are preserved in the Süleymaniye Library, Millet Library, and the Karagümrük lodge archive.",
+      "philosophicalContributions": [
+        "Refined the Ramazani-Khalwati synthesis of the seven psycho-spiritual stations (atwar-i sab'a) into a clear vernacular pedagogy for urban practitioners.",
+        "Harmonized Hanafi juristic sobriety with participatory liturgical aesthetics in eighteenth-century Ottoman Istanbul."
+      ],
+      "primarySources": [
+        {
+          "citation": "Nûreddin el-Cerrâhî, Mürşid-i Dervişân, Süleymaniye Library / Millet Library Ali Emîrî Şer'iyye MSS.",
+          "note": "Primary pedagogical treatise by Pir Nûreddin on dervish adab and the seven stages of the soul.",
+          "sourceType": "Authored Manuscript Treatise"
+        },
+        {
+          "citation": "Şeyh Yahya Moralı, Menâkıb-ı Hazret-i Pîr Nûreddin Cerrâhî, Millet Library Ali Emîrî Şer'iyye MS.",
+          "note": "Earliest first-generation biographical chronicle written by his initiated khalifa.",
+          "sourceType": "Contemporary Hagiography"
+        },
+        {
+          "citation": "Osmânzâde Hüseyin Vassâf, Sefîne-i Evliyâ, ed. Mehmet Akkuş and Ali Yılmaz, vol. 5 (Istanbul: Kitabevi, 2006).",
+          "note": "Detailed prosopographical account of Nûreddin el-Cerrâhî and the Karagümrük postnişins.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Frederick de Jong",
+          "publication": "Encyclopaedia of Islam, Second Edition, vol. 4 (Leiden: Brill)",
+          "title": "Khalwatiyya",
+          "year": "1978"
+        },
+        {
+          "author": "Mehmet Cemâl Öztürk",
+          "publication": "Istanbul: Gelenek Yayıncılık",
+          "title": "Cerrâhîlik: Hz. Pîr Nûreddin Cerrâhî ve Cerrâhî Tarîkatı",
+          "year": "2004"
+        },
+        {
+          "author": "Nihat Azamat",
+          "publication": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi, vol. 33",
+          "title": "Nûreddin Cerrâhî",
+          "year": "2007"
+        }
+      ],
+      "spiritualPractices": [
+        "Progression through the seven Divine Names (asma-yi sab'a) paired with dream interpretation by the guiding shaykh.",
+        "Communal circular remembrance (devran-ı şerîf), daily recitation of Evrâd-ı Kebîr, and choral performance of Ottoman Turkish ilahis."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Hagiographical and Archival Consensus",
+          "name": "Alâeddin Köstendilî (Ali Alâeddin Efendi)",
+          "relationship": "Initiating Ramazani-Khalwati (Cihangiri) master in Üsküdar who conferred khilafa upon him in 1703–1704",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ömer el-Halvetî → Yahyâ-yı Şirvânî → Cemâleddin el-Aksarâyî → Sünbül Sinân → Merkez Muslihuddin → Yâkub-ı Germiyânî → Ramazâneddin Mahfî → Hasan Burhâneddin Cihângîrî → Alâeddin Köstendilî → Pîr Nûreddin el-Cerrâhî",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Halvetiyye-Ramazâniyye-Cerrâhiyye"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Pîr-i Tarîkat-ı Aliyye-i Cerrâhiyye",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Trained and authorized within the Ramazaniyye-Cihangiriyye branch of the Khalwatiyya in Üsküdar.",
+        "isDisputed": false,
+        "role": "Initiated Master and Branch Founder",
+        "slug": "khalwatiyya"
+      },
+      {
+        "affiliationNote": "Eponymous founder (Pir) of the Halveti-Jerrahi order established in Karagümrük, Istanbul, in 1704.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "jarrahiyya"
+      }
+    ],
+    "name": "Pir Nûreddin el-Cerrâhî",
+    "originalScriptName": "پير نور الدين الجراحی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Mürşid-i Dervişân (Nûreddin el-Cerrâhî)",
+      "Menâkıb-ı Hazret-i Pîr Nûreddin Cerrâhî (Yahya Moralı)",
+      "Sefîne-i Evliyâ (Hüseyin Vassâf)"
+    ],
+    "regionSlug": "istanbul",
+    "residenceCenters": [
+      "Istanbul"
+    ],
+    "shortSummary": "Ottoman jurist and Ramazani-Khalwati master who founded the Halveti-Jerrahi Sufi order in Istanbul in 1704.",
+    "slug": "nureddin-cerrahi",
+    "teachingCenters": [
+      "Istanbul"
+    ],
+    "themes": [
+      "institutional-orders",
+      "nafs-selfhood",
+      "contemplation-dhikr",
+      "sama-sacred-music",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Initiated and invested as khalifa in Üsküdar by Ramazani-Khalwati master Alâeddin Köstendilî.",
+      "Founded the central Halveti-Jerrahi asitane in Karagümrük, Istanbul, in 1704."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Halveti-Jerrahi Order",
+    "verificationStatus": "verified"
+  }
+]

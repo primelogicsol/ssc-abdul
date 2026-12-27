@@ -1,7 +1,5 @@
 import { NextResponse } from 'next/server';
-import { PrismaClient } from '@prisma/client';
-
-const prisma = new PrismaClient();
+import { prisma } from '@/lib/prisma';
 
 export async function GET() {
   try {
@@ -16,10 +14,12 @@ export async function GET() {
         displayOrder: true,
         parentRegionId: true,
         description: true,
+        significance: true,
+        groupLabel: true,
+        colorHex: true,
       },
     });
 
-    // Map Prisma camelCase fields to snake_case for frontend compatibility
     const mappedRegions = regions.map((r) => ({
       id: r.id,
       name: r.name,
@@ -28,6 +28,9 @@ export async function GET() {
       parent_region_id: r.parentRegionId,
       display_order: r.displayOrder,
       description: r.description,
+      significance: r.significance,
+      group_label: r.groupLabel,
+      color_hex: r.colorHex,
     }));
 
     return NextResponse.json({ regions: mappedRegions });

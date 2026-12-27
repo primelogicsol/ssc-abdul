@@ -1,0 +1,1214 @@
+[
+  {
+    "alternateNames": [
+      "Raden Mas Syahid",
+      "Lokajaya",
+      "Syekh Malaya"
+    ],
+    "archiveId": "SSC-MPA-0467",
+    "biography": "Raden Mas Said, revered as Sunan Kalijaga, was a Javanese Wali Songo master centered in Demak who transmitted Sufi contemplative ethics through indigenous poetic and performance forms.",
+    "birthPlace": "Tuban, East Java",
+    "birthYear": 1450,
+    "birthYearApprox": true,
+    "burialLocation": "Kadilangu, Demak, Central Java",
+    "chronologyNote": "Chronology derives from Javanese babad chronicles (traditionally ca. 1450–1513 CE, with some traditions extending later into the sixteenth century).",
+    "civilizationalImpacts": [
+      "Integrated Islamic mystical ethics into Javanese tembang macapat verse, wayang, and court aesthetics.",
+      "Helped consolidate Islamic spiritual and institutional legitimacy within the Demak Sultanate of Java.",
+      "Established Kadilangu in Demak as one of Java's enduring centers of Sufi pilgrimage and memory."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1513,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Inward Remembrance through Aesthetic Pedagogy",
+      "Purification of the Lower Self (Tazkiyat al-Nafs)",
+      "Harmony of Sharia Observance and Inner Reality"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Traditionally Attributed",
+          "genre": "Didactic Javanese Mystical Poetry (Suluk / Kidung)",
+          "note": "Attributed to Sunan Kalijaga in later Central Javanese court manuscript traditions rather than contemporary sixteenth-century autographs.",
+          "originalTitle": "Kidung Rumeksa ing Wengi",
+          "title": "Kidung Rumeksa ing Wengi (Song Guarding in the Night)"
+        },
+        {
+          "attributionStatus": "Traditionally Attributed",
+          "genre": "Didactic Vernacular Lyric",
+          "note": "Popular Javanese allegorical song encoding the five pillars of Islam and vigilant self-purification.",
+          "originalTitle": "Lir-Ilir",
+          "title": "Tembang Lir-Ilir"
+        }
+      ],
+      "civilizationalInfluence": "Sunan Kalijaga became the archetypal exemplar of cultural vernacularization in Javanese Islam, demonstrating how indigenous performing arts, architectural symbolism, and poetic meters could serve as vehicles for Islamic ethical and contemplative education across Central Java.",
+      "contemporaryRelevance": "In contemporary Indonesia, Sunan Kalijaga is widely invoked in discussions of culturally rooted Islam (Islam Nusantara), aesthetic pedagogy, and social harmony between local heritage and normative piety.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Javanese Chronicle & Hagiographical Tradition",
+          "name": "Sunan Muria (Raden Umar Said)",
+          "relationship": "Son and spiritual successor in the Wali Songo tradition",
+          "slug": null
+        },
+        {
+          "evidenceType": "Javanese Chronicle Tradition",
+          "name": "Ki Ageng Pandan Arang (Sunan Bayat)",
+          "relationship": "Disciple guided toward ascetic renunciation and teaching in Tembayat",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later nineteenth-century kejawen and court texts sometimes recast Sunan Kalijaga as an antinomian syncretist, whereas earlier Demak mosque narratives portray him as upholding sharia alongside inward gnosis.",
+        "historicalEvidence": "Early coastal mosque architecture at Demak, local tomb foundations at Kadilangu, and sixteenth- to seventeenth-century Javanese historical memory confirm his central role in Demak's Islamization, though no contemporary autograph writings survive.",
+        "philosophicalCommentary": "His pedagogical method reflects a Sufi hermeneutic in which sensory forms (rupa) serve as allusive mirrors (ibarat) directing the seeker toward divine unity.",
+        "traditionalNarrative": "Javanese babad narratives recount his transformation from the rebellious youth Lokajaya into a saintly ascetic after prolonged meditative vigil by a riverbank under Sunan Bonang's guidance."
+      },
+      "extendedBiography": "Raden Mas Said, widely known as Sunan Kalijaga, stands among the most influential of the nine saints (Wali Songo) associated with the sixteenth-century Sultanate of Demak on Java's northern coast. According to Javanese chronicles such as the Babad Tanah Jawi, he descended from Tuban nobility and underwent spiritual formation under Sunan Bonang before guiding Demak's religious transformation.\n\nRather than rejecting pre-existing Javanese aesthetics, Sunan Kalijaga adapted tembang macapat verse, shadow puppetry (wayang), and gamelan music as pedagogical vehicles for Islamic ethics and contemplative remembrance. His shrine at Kadilangu near Demak remains a major pilgrimage center in Indonesian Islam.",
+      "historicalControversies": "Modern historians and Islamic reformists have debated the historical boundaries between Sunan Kalijaga's sixteenth-century Sufi pedagogy and later Mataram-era court literature that projected heterodox pantheistic doctrines onto his persona.",
+      "majorTeachings": [
+        "Spiritual transformation requires taming egoic passions prior to claiming esoteric gnosis.",
+        "Vernacular poetry and symbolic drama can awaken ethical mindfulness and remembrance of God.",
+        "Outward fidelity to the five pillars of Islam anchors authentic inward realization."
+      ],
+      "manuscriptsTextualHeritage": "No sixteenth-century autograph manuscripts by Sunan Kalijaga survive; suluk poems and kidung verses attributed to him are preserved in eighteenth- and nineteenth-century Javanese manuscripts in Surakarta, Yogyakarta, and Leiden University Library.",
+      "philosophicalContributions": [
+        "Articulated an aesthetic epistemology translating Sufi concepts of selfhood and divine remembrance into Javanese symbolic vocabulary.",
+        "Modeled cultural accommodation without severing contemplative spirituality from communal Islamic ritual life."
+      ],
+      "primarySources": [
+        {
+          "citation": "Babad Tanah Jawi (Central Javanese court chronicle corpus preserving Wali Songo narratives)",
+          "note": "Primary vernacular narrative source for his lineage, discipleship under Sunan Bonang, and service in Demak.",
+          "sourceType": "Vernacular Chronicle / Hagiography"
+        },
+        {
+          "citation": "Serat Lokajaya (Javanese poetic hagiography manuscripts, Leiden & Surakarta collections)",
+          "note": "Details his repentance and spiritual apprenticeship under Sunan Bonang.",
+          "sourceType": "Hagiographical Manuscript"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "M.C. Ricklefs",
+          "publication": "Stanford University Press",
+          "title": "Mystic Synthesis in Java: A History of Islamization from the Fourteenth to the Early Nineteenth Centuries",
+          "year": "2006"
+        },
+        {
+          "author": "Mark R. Woodward",
+          "publication": "Yale University Press",
+          "title": "Islam in Java: Normative Piety and Mysticism in the Sultanate of Yogyakarta",
+          "year": "1989"
+        },
+        {
+          "author": "D.A. Rinkes",
+          "publication": "Tijdschrift voor Indische Taal-, Land- en Volkenkunde",
+          "title": "De Heiligen van Java IV: Ki Pandan Arang te Tembajat",
+          "year": "1911"
+        }
+      ],
+      "spiritualPractices": [
+        "Solitary meditative vigil (khalwah/uzlah) oriented toward ego-effacement and heart vigilance.",
+        "Didactic communal recitation of vernacular spiritual lyrics encoding dhikr and ethical counsel."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Javanese Chronicle & Hagiographical Consensus",
+          "name": "Makhdum Ibrahim (Sunan Bonang)",
+          "relationship": "Primary spiritual master who initiated him into contemplative discipline",
+          "slug": "sunan-bonang"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sunan Ampel -> Sunan Bonang -> Sunan Kalijaga -> Sunan Bayat (Ki Ageng Pandan Arang)",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Javanese Wali Songo Initiatic & Pedagogical Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Sunan Kalijaga",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Retrospectively linked to Shattari circles in later seventeenth- and eighteenth-century Javanese silsila and suluk manuscripts, prior to the formal spread of the Shattariyya in Java.",
+        "isDisputed": true,
+        "role": "Retrospective Attribution",
+        "slug": "shattariyya"
+      }
+    ],
+    "name": "Raden Mas Said (Sunan Kalijaga)",
+    "originalScriptName": "رادين ماس سعيد (سونن كاليجاگا)",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Babad Tanah Jawi (Javanese chronicle accounts of the Wali Songo)",
+      "Serat Lokajaya (Javanese hagiographical manuscript tradition)",
+      "Kidung Rumeksa ing Wengi (traditionally attributed Javanese verse)"
+    ],
+    "regionSlug": "java-malay-archipelago",
+    "residenceCenters": [
+      "Tuban",
+      "Cirebon",
+      "Demak",
+      "Kadilangu"
+    ],
+    "shortSummary": "Revered Wali Songo master who conveyed Sufi contemplative ethics across Java through indigenous poetic and cultural idioms.",
+    "slug": "sunan-kalijaga",
+    "teachingCenters": [
+      "Demak",
+      "Kadilangu"
+    ],
+    "themes": [
+      "vernacular-mystical-literature",
+      "poetry-artistic-expression",
+      "tazkiyah-purification",
+      "spiritual-transformation"
+    ],
+    "transmissionNotes": [
+      "Initiated into Sufi discipline by Sunan Bonang within the Demak Wali Songo network.",
+      "Later Javanese manuscripts retrospectively connect his teachings to Shattari-style suluk."
+    ],
+    "transmissionRoleLabel": "Wali Songo Master of Vernacular Sufi Pedagogy",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Maulana Makdum Ibrahim",
+      "Raden Maulana Makdum Ibrahim"
+    ],
+    "archiveId": "SSC-MPA-0468",
+    "biography": "Makhdum Ibrahim, revered as Sunan Bonang, taught in Ampel and Tuban as a leading Wali Songo master associated with early Javanese suluk treatises advancing Ghazalian Sufi ethics.",
+    "birthPlace": "Surabaya (Ampel Denta), East Java",
+    "birthYear": 1465,
+    "birthYearApprox": true,
+    "burialLocation": "Tuban, East Java",
+    "chronologyNote": "Dates (ca. 1465–1525 CE) are approximate reconstructions from East Javanese chronicles and sixteenth-century coastal manuscript evidence.",
+    "civilizationalImpacts": [
+      "Anchored early Javanese Sufi instruction in Ghazalian Sunni orthodoxy and sharia-compliant ethics.",
+      "Pioneered the Javanese suluk genre bridging Arabic Sufi terminology and Old/Middle Javanese prose.",
+      "Cultivated Tuban as an influential coastal center of Islamic learning and Wali Songo transmission."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1525,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Ghazalian Synthesis of Sharia and Sufism",
+      "Critique of Antinomian Pantheism",
+      "Ethical Purification and Vigilant Dhikr",
+      "Orthodox Tawhid and Divine Transcendence"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Disputed / Circle Attribution",
+          "genre": "Javanese Sufi Prose Treatise",
+          "note": "Edited by B.J.O. Schrieke (Het Boek van Bonang, 1916) and re-identified by G.W.J. Drewes (1969) as The Admonitions of Seh Bari, reflecting sixteenth-century teachings closely linked to Sunan Bonang's East Javanese circle.",
+          "originalTitle": "Primbon / Pitutur Seh Bari",
+          "title": "Sixteenth-Century Javanese Sufi Admonitions (formerly termed Het Boek van Bonang)"
+        },
+        {
+          "attributionStatus": "Traditionally Attributed",
+          "genre": "Javanese Mystical Poetry (Suluk)",
+          "note": "Preserved in later Central Javanese suluk compilations such as Suluk Wujil, presenting Sunan Bonang instructing his disciple Wujil.",
+          "originalTitle": "Suluk Wujil",
+          "title": "Suluk Wujil (Didactic Dialogues of Sunan Bonang)"
+        }
+      ],
+      "civilizationalInfluence": "Sunan Bonang played a decisive role in shaping an orthodox, Ghazalian trajectory within early Javanese Sufism, demonstrating that vernacular Javanese literature could articulate rigorous Arabic theological distinctions between Creator and creature during the formative Demak era.",
+      "contemporaryRelevance": "His legacy informs modern historical scholarship on early Indonesian Islam, refuting assumptions that early Javanese Sufism lacked textual engagement with classical Arabic Sunni theology and al-Ghazali's corpus.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Javanese Chronicle & Suluk Tradition",
+          "name": "Raden Mas Said (Sunan Kalijaga)",
+          "relationship": "Principal spiritual disciple in the Wali Songo tradition",
+          "slug": "sunan-kalijaga"
+        },
+        {
+          "evidenceType": "Javanese Suluk Textual Tradition",
+          "name": "Wujil",
+          "relationship": "Interlocutor and disciple instructed in Suluk Wujil",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Early Orientalist scholarship (Schrieke 1916) attributed Leiden MS Or. 1928 directly to Sunan Bonang, whereas Drewes (1969) demonstrated it records the admonitions of Seh Bari while reflecting the exact sixteenth-century East Javanese Ghazalian milieu associated with Bonang.",
+        "historicalEvidence": "Sixteenth-century Javanese palm-leaf and paper manuscripts (notably Leiden Cod. Or. 1928), early Portuguese references to Tuban's Islamic elite, and his historic tomb complex in Tuban attest to a learned Sunni-Sufi milieu on Java's north coast.",
+        "philosophicalCommentary": "The treatises linked to his circle rigorously distinguish divine essence from contingent existence, opposing extreme monistic claims that collapse human moral accountability.",
+        "traditionalNarrative": "Javanese chronicles portray him as the learned son of Sunan Ampel who studied alongside Raden Paku (Sunan Giri), composed meditative melodies, and guided Demak's mosque construction."
+      },
+      "extendedBiography": "Makhdum Ibrahim, titled Sunan Bonang, was the son of Sunan Ampel (Raden Rahmat) and a central scholar-mystic among the Wali Songo of fifteenth- and sixteenth-century East Java. Active in Ampel Denta and later Tuban, a vital port of the Java Sea, he trained key disciples including Sunan Kalijaga while anchoring Demak's emerging religious institutions in Sunni jurisprudence and Sufi discipline.\n\nSixteenth-century Javanese manuscripts edited by G.W.J. Drewes as The Admonitions of Seh Bari preserve teachings linked to Sunan Bonang's circle that draw on al-Ghazali's Ihya Ulum al-Din to refute antinomian pantheism. Later Javanese poetic tradition also credits him with didactic suluk compositions integrating dhikr and sharia observance.",
+      "historicalControversies": "Textual traditions record sharp doctrinal polemics between Sunan Bonang's orthodox Sunni-Sufi circle and teachers accused of heterodox self-deification (typified in Javanese hagiography by the trials of Syekh Siti Jenar).",
+      "majorTeachings": [
+        "Authentic gnosis (marifa) never abrogates obligatory ritual worship or sharia ethics.",
+        "Al-Ghazali's ethical psychology provides the safeguard against deluded pantheistic claims.",
+        "True remembrance of God transforms moral character through humility and awe."
+      ],
+      "manuscriptsTextualHeritage": "Leiden University Library MS Cod. Or. 1928, brought to Europe at the end of the sixteenth century, constitutes one of the oldest surviving Javanese Islamic manuscripts and preserves the doctrinal world of East Javanese coastal teachers centered around Tuban and Ampel.",
+      "philosophicalContributions": [
+        "Translated classical Arabic Ashari-Ghazalian ontology and Sufi ethics into early Modern Javanese scholarly prose.",
+        "Formulated an early Nusantara critique of heterodox monism prior to the seventeenth-century Acehnese Wujudi debates."
+      ],
+      "primarySources": [
+        {
+          "citation": "Leiden University Library MS Cod. Or. 1928 (edited by G.W.J. Drewes, The Admonitions of Seh Bari, 1969)",
+          "note": "Sixteenth-century East Javanese Sufi manuscript reflecting the Ghazalian doctrinal milieu of Tuban/Ampel.",
+          "sourceType": "Early Javanese Sufi Manuscript"
+        },
+        {
+          "citation": "Suluk Wujil (edited by Poerbatjaraka, Tijdschrift voor Indische Taal-, Land- en Volkenkunde, 1938)",
+          "note": "Classical Javanese mystical poem depicting Sunan Bonang's spiritual instruction.",
+          "sourceType": "Vernacular Mystical Poem"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "G.W.J. Drewes",
+          "publication": "Martinus Nijhoff (KITLV)",
+          "title": "The Admonitions of Seh Bari: A 16th Century Javanese Muslim Text Attributed to the Saint of Bonang",
+          "year": "1969"
+        },
+        {
+          "author": "B.J.O. Schrieke",
+          "publication": "P. Den Boer (Utrecht)",
+          "title": "Het Boek van Bonang",
+          "year": "1916"
+        },
+        {
+          "author": "M.C. Ricklefs",
+          "publication": "Stanford University Press",
+          "title": "Mystic Synthesis in Java: A History of Islamization from the Fourteenth to the Early Nineteenth Centuries",
+          "year": "2006"
+        }
+      ],
+      "spiritualPractices": [
+        "Disciplined remembrance (dhikr) strictly coordinated with the five daily canonical prayers.",
+        "Ethical self-examination modeled on al-Ghazali's Ihya Ulum al-Din."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Javanese Chronicle & Genealogical Consensus",
+          "name": "Raden Rahmat (Sunan Ampel)",
+          "relationship": "Father and principal teacher in Surabaya (Ampel Denta)",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sunan Ampel (Raden Rahmat) -> Sunan Bonang (Makhdum Ibrahim) -> Sunan Kalijaga",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "East Javanese Wali Songo Scholarly-Mystical Lineage"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Sunan Bonang",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Transmitted pre-institutional Ghazalian Sunni Sufism within the coastal Javanese Wali Songo network without formal single-order exclusivity.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Makhdum Ibrahim (Sunan Bonang)",
+    "originalScriptName": "مخدوم إبراهيم (سونن بونڠ)",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Leiden MS Cod. Or. 1928 (Admonitions of Seh Bari / Bonang circle)",
+      "Suluk Wujil (Javanese mystical poem featuring Sunan Bonang)",
+      "Babad Tanah Jawi (Wali Songo biographical accounts)"
+    ],
+    "regionSlug": "java-malay-archipelago",
+    "residenceCenters": [
+      "Ampel Denta (Surabaya)",
+      "Tuban",
+      "Demak"
+    ],
+    "shortSummary": "East Javanese Wali Songo scholar-mystic of Tuban associated with early Javanese suluk literature and Ghazalian spiritual ethics.",
+    "slug": "sunan-bonang",
+    "teachingCenters": [
+      "Tuban",
+      "Demak"
+    ],
+    "themes": [
+      "tazkiyah-purification",
+      "jurisprudence-fiqh",
+      "vernacular-mystical-literature",
+      "tawhid-divine-unity"
+    ],
+    "transmissionNotes": [
+      "Trained under his father Sunan Ampel and taught coastal Javanese disciples in Tuban.",
+      "Associated with the earliest surviving sixteenth-century Javanese Ghazalian Sufi prose."
+    ],
+    "transmissionRoleLabel": "Wali Songo Exponent of Ghazalian Sufi Ethics",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Hamzah al-Fansuri",
+      "Syekh Hamzah Fansuri"
+    ],
+    "archiveId": "SSC-MPA-0469",
+    "biography": "Shaykh Hamzah Fansuri of Barus and Aceh was a Qadiri initiate who pioneered classical Malay Sufi syair poetry and authored foundational prose treatises articulating Akbari Wujudi metaphysics.",
+    "birthPlace": "Barus (Fansur) or Shahr-i Naw (Ayutthaya) — debated in scholarship",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Barus (Sumatra) or Mecca (al-Maʿla) — debated in epigraphic scholarship",
+    "chronologyNote": "Traditionally dated to d. ca. 1590 CE; a Meccan tombstone reading published by Claude Guillot and Ludvik Kalus (2000) proposes a death date of 933 AH / 1527 CE, which remains debated among Malay philologists.",
+    "civilizationalImpacts": [
+      "Created the classical Malay syair poetic form as a medium for high Sufi metaphysics and lyricism.",
+      "Established Malay as a trans-regional philosophical language across the Indo-Malay archipelago.",
+      "Introduced systematic Akbari wahdat al-wujud metaphysics and Persian Sufi poetics into Sumatra."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1590,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Unity of Being (Wahdat al-Wujud)",
+      "Five Grades of Divine Determination (Taʿayyun)",
+      "Gnosis of Self and Lord (Maʿrifat Allah)",
+      "Annihilation in the Boundless Ocean (Fanaʾ)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Malay Sufi Prose Treatise",
+          "note": "His earliest systematic Malay prose exposition of the stages of sharia, tariqa, haqiqa, and marifa.",
+          "originalTitle": "شراب العاشقين",
+          "title": "Sharab al-ʿAshiqin (The Drink of Lovers)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Malay Metaphysical Commentary & Verse",
+          "note": "Self-commentary on fifteen metaphysical quatrains detailing divine attributes and Akbari ontology.",
+          "originalTitle": "أسرار العارفين في بيان علم السلوك والتوحيد",
+          "title": "Asrar al-ʿArifin (The Secrets of the Gnostics)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Malay Esoteric Treatise",
+          "note": "Concise treatise expounding the hadith 'Whoever knows himself knows his Lord' through Wujudi symbolism.",
+          "originalTitle": "المنتهي",
+          "title": "Al-Muntahi (The Adept)"
+        }
+      ],
+      "civilizationalInfluence": "Hamzah Fansuri stands at the fountainhead of classical Malay literature and Indonesian-Malay Islamic philosophy, forging an enduring technical lexicon in Malay for Arabic and Persian mystical ontology and inspiring centuries of Southeast Asian Sufi poetry.",
+      "contemporaryRelevance": "Celebrated across Indonesia and Malaysia as a foundational literary genius and mystical thinker whose works illuminate Sumatra's cosmopolitan links with Arabia, Persia, and Siam.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Textual & Doctrinal Continuity in Aceh",
+          "name": "Shams al-Din al-Sumatrani",
+          "relationship": "Intellectual successor and commentator within the Acehnese Wujudi tradition (direct discipleship debated if early death date holds)",
+          "slug": "shamsuddin-al-sumatrani"
+        },
+        {
+          "evidenceType": "Sumatran Manuscript Tradition",
+          "name": "Hasan Fansuri",
+          "relationship": "Associate and copyist/disciple referenced in Acehnese Sufi poetry",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars remain divided over Guillot and Kalus's 1527 CE Meccan tombstone hypothesis versus Syed Muhammad Naquib al-Attas and Vladimir Braginsky's placement of his career in late sixteenth-century Aceh.",
+        "historicalEvidence": "Authenticated Malay manuscripts of his three prose treatises and roughly thirty-two syair poems survive in Leiden and Jakarta despite the seventeenth-century book burnings ordered by Nur al-Din al-Raniri.",
+        "philosophicalCommentary": "Contrary to al-Raniri's accusation of pantheistic heresy, al-Attas demonstrated that Hamzah upheld divine transcendence (tanzih) alongside immanent manifestation (tashbih) in fidelity to Ibn Arabi and Abd al-Karim al-Jili.",
+        "traditionalNarrative": "Sumatran memory venerates him as a saintly traveler of Barus and Aceh who attained illumination during journeys to Mecca, Baghdad, and Shahr-i Naw (Ayutthaya)."
+      },
+      "extendedBiography": "Shaykh Hamzah Fansuri, associated with Barus (Fansur) on Sumatra's northwest coast and the Sultanate of Aceh, is the earliest major figure of classical Malay Sufi literature. Recent epigraphic study suggests a possible death date of 1527 CE, whereas traditional scholarship dated him to ca. 1590 CE; his verses recount travels to Mecca, Baghdad, and Ayutthaya, where he entered the Qadiriyya.\n\nInventing the Malay quatrain genre known as syair, Hamzah expressed Ibn Arabi's ontology of wahdat al-wujud through maritime and erotic imagery drawn from Persian poets such as Iraqi and Jami. His three surviving prose treatises—Sharab al-Ashiqin, Asrar al-Arifin, and al-Muntahi—established Malay as a sophisticated vehicle for Islamic metaphysics.",
+      "historicalControversies": "Between 1637 and 1644 in Aceh, Shaykh al-Islam Nur al-Din al-Raniri denounced Hamzah Fansuri's Wujudi writings as heretical monism (zandaqa) and had copies burned in front of the Baiturrahman mosque, sparking Southeast Asia's most famous theological controversy.",
+      "majorTeachings": [
+        "God is the sole True Being, compared to a boundless ocean whose waves are phenomenal determinations.",
+        "Sharia, tariqa, haqiqa, and marifa form an indivisible unity rather than rival paths.",
+        "Self-knowledge reveals man's ontological poverty and dependence upon the Divine Essence."
+      ],
+      "manuscriptsTextualHeritage": "Crucial Jawi Malay manuscripts of his prose and syair survive in Leiden University Library (notably Cod. Or. 2016 and Cod. Or. 7291) and Jakarta, edited critically by J. Doorenbos (1933), Syed Muhammad Naquib al-Attas (1970), and G.W.J. Drewes with L.F. Brakel (1986).",
+      "philosophicalContributions": [
+        "Adapted the Akbari-Jilian hierarchy of five divine determinations (taʿayyun) into lucid philosophical Malay.",
+        "Synthesized Arabic metaphysical terminology, Persian mystical metaphor, and indigenous Malay maritime poetics."
+      ],
+      "primarySources": [
+        {
+          "citation": "Hamzah Fansuri, Sharab al-ʿAshiqin, Asrar al-ʿArifin, and al-Muntahi (ed. S.M.N. al-Attas, The Mysticism of Hamzah Fansuri, 1970)",
+          "note": "Critical edition and English translation of his complete surviving Malay prose corpus.",
+          "sourceType": "Authored Mystical Treatises"
+        },
+        {
+          "citation": "The Poems of Hamzah Fansuri (ed. G.W.J. Drewes and L.F. Brakel, KITLV, 1986)",
+          "note": "Critical edition and translation of his authenticated Malay syair poems.",
+          "sourceType": "Authored Mystical Poetry"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Syed Muhammad Naquib al-Attas",
+          "publication": "University of Malaya Press",
+          "title": "The Mysticism of Hamzah Fansuri",
+          "year": "1970"
+        },
+        {
+          "author": "G.W.J. Drewes and L.F. Brakel",
+          "publication": "Foris Publications (KITLV)",
+          "title": "The Poems of Hamzah Fansuri",
+          "year": "1986"
+        },
+        {
+          "author": "Vladimir Braginsky",
+          "publication": "Archipel",
+          "title": "Towards the Biography of Hamzah Fansuri: When Did Hamzah Live? Data from His Poems and Early European Accounts",
+          "year": "1999"
+        }
+      ],
+      "spiritualPractices": [
+        "Qadiri contemplative remembrance (dhikr) aimed at stripping away egoic attachments (tajrid).",
+        "Ascetic detachment (faqr) harmonized with strict observance of Prophetic sunna without monastic celibacy."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Reference in His Syair",
+          "name": "Shaykh ʿAbd al-Qadir (Qadiri master in Baghdad / Ayutthaya network)",
+          "relationship": "Conferred Qadiri initiation (khilafa/bayʿa) referenced in Hamzah's autobiographical verses",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Qadiri masters of Baghdad & Indian Ocean networks -> Hamzah Fansuri",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya in Sumatra & Maritime Southeast Asia"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Shaykh",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Explicitly declares his Qadiri initiation and allegiance to Shaykh ʿAbd al-Qadir al-Jilani in his Malay syair verses.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      },
+      {
+        "affiliationNote": "Principal Malay exponent of the metaphysical school of Ibn ʿArabi, Fakhr al-Din ʿIraqi, and ʿAbd al-Karim al-Jili.",
+        "isDisputed": false,
+        "role": "Doctrinal Exponent",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Shaykh Hamzah Fansuri",
+    "originalScriptName": "شيخ حمزة فنصوري",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Sharab al-ʿAshiqin (Malay Sufi prose treatise on the mystical path)",
+      "Asrar al-ʿArifin (metaphysical commentary on Wujudi quatrains)",
+      "Al-Muntahi (treatise on self-knowledge and divine unity)",
+      "Syair-Syair Hamzah Fansuri (corpus of Malay mystical quatrains)"
+    ],
+    "regionSlug": "aceh-sumatra",
+    "residenceCenters": [
+      "Barus (Fansur)",
+      "Shahr-i Naw (Ayutthaya)",
+      "Aceh"
+    ],
+    "shortSummary": "Pioneering Sumatran Qadiri mystic and poet who founded classical Malay Sufi syair verse and Wujudi metaphysical prose.",
+    "slug": "hamzah-fansuri",
+    "teachingCenters": [
+      "Barus (Fansur)",
+      "Aceh"
+    ],
+    "themes": [
+      "unity-of-being",
+      "poetry-artistic-expression",
+      "vernacular-mystical-literature",
+      "marifah-gnosis",
+      "fana-baqa"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Qadiriyya during his travels across Baghdad, Arabia, and Ayutthaya.",
+      "Transmitted Akbari-Jilian wahdat al-wujud metaphysics into classical Malay literature."
+    ],
+    "transmissionRoleLabel": "Founder of Classical Malay Sufi Poetry & Wujudi Prose",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Shams al-Din ibn ʿAbd Allah al-Sumatrani",
+      "Syamsuddin Pasai",
+      "Shams al-Din of Pasai"
+    ],
+    "archiveId": "SSC-MPA-0470",
+    "biography": "Shams al-Din al-Sumatrani of Pasai served as chief religious advisor at the court of Sultan Iskandar Muda in Aceh and systematized the Akbari doctrine of Seven Grades of Being across Nusantara.",
+    "birthPlace": "Samudera-Pasai, North Sumatra",
+    "birthYear": 1575,
+    "birthYearApprox": true,
+    "burialLocation": "Kampung Kedah, Banda Aceh, Sumatra",
+    "chronologyNote": "Death date is firmly attested in the Acehnese chronicle Bustan al-Salatin as 12 Rajab 1039 AH (24 February 1630 CE).",
+    "civilizationalImpacts": [
+      "Systematized the Seven Grades of Being (Martabat Tujuh) across Sumatran and Javanese Sufism.",
+      "Guided imperial religious protocol and royal Sufi initiation at the court of Sultan Iskandar Muda.",
+      "Bridged Arabic philosophical Sufism from Gujarat and Arabia with vernacular Malay catechisms."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1630,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Seven Grades of Being (Martabat Tujuh)",
+      "Unity of Being (Wahdat al-Wujud)",
+      "The Perfect Human (al-Insan al-Kamil)",
+      "Esoteric Recollection of the Shahada"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Malay Theological & Mystical Catechism",
+          "note": "Composed in Malay (1601 CE) to instruct believers lacking Arabic in Sunni creed and graded Sufi ontology.",
+          "originalTitle": "مرآة المؤمنين",
+          "title": "Mirʾat al-Muʾminin (The Mirror of the Faithful)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Arabic Metaphysical Treatise",
+          "note": "Systematic Arabic exposition of the Seven Grades of Being and contemplative dhikr dedicated to Sultan Iskandar Muda.",
+          "originalTitle": "جوهر الحقائق",
+          "title": "Jawhar al-Haqaʾiq (The Essence of Realities)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Arabic Commentary on Sufi Poetry",
+          "note": "Commentary explaining the Wujudi metaphysics of verses by Hamzah Fansuri.",
+          "originalTitle": "شرح رباعي حمزة فنصوري",
+          "title": "Sharh Rubaʿi Hamzah Fansuri"
+        }
+      ],
+      "civilizationalInfluence": "By adapting al-Burhanpuri's seven-level emanationist schema into Malay and Arabic treatises at the Acehnese court, Shams al-Din forged the Martabat Tujuh framework that became the dominant cosmological vocabulary of Southeast Asian Sufism from Aceh to Cirebon, Banten, and Mataram.",
+      "contemporaryRelevance": "Studied globally as a pivotal intellectual architect of seventeenth-century Acehnese cosmopolitanism and Indian Ocean Arabic-Malay philosophical exchange.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Court Chronicle & European Travelogue Attestation",
+          "name": "Sultan Iskandar Muda of Aceh",
+          "relationship": "Royal patron and Sufi initiate guided by Shams al-Din at the Acehnese court",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While Nur al-Din al-Raniri accused Shams al-Din of erasing the boundary between God and creation, surviving Arabic treatises such as Jawhar al-Haqaʾiq show careful technical distinctions between unmanifest divine absoluteness (Ahadiyya) and contingent loci of manifestation.",
+        "historicalEvidence": "Independently corroborated by Acehnese court records (Bustan al-Salatin), European diplomatic accounts (including Sir James Lancaster in 1602 and Frederick de Houtman), and surviving Arabic and Malay manuscripts.",
+        "philosophicalCommentary": "His replacement of Hamzah Fansuri's fivefold scheme with al-Burhanpuri's sevenfold scheme (Ahadiyya, Wahda, Wahidiyya, Alam al-Arwah, Alam al-Mithal, Alam al-Ajsam, Insan Kamil) provided an enduring ontological map for Nusantara mystics.",
+        "traditionalNarrative": "Acehnese tradition remembers him as a learned ascetic-statesman of Pasai who wielded unmatched spiritual authority in Banda Aceh until his death during Aceh's naval campaign against Portuguese Melaka."
+      },
+      "extendedBiography": "Shams al-Din ibn Abd Allah al-Sumatrani, hailing from Pasai, rose to prominence as Shaykh al-Islam and chief spiritual counselor at the Acehnese court of Sultan Iskandar Muda until his death in 1630. Fluent in Arabic and Malay, he presided over Aceh's royal religious ceremonial and diplomatic encounters while initiating the ruler and court elite into Sufi contemplative practice.\n\nBuilding upon Muhammad ibn Fadl Allah al-Burhanpuri's al-Tuhfa al-Mursala ila Ruh al-Nabi, Shams al-Din systematized the doctrine of the Seven Grades of Being (Martabat Tujuh) in works such as Mirat al-Muminin and Jawhar al-Haqaiq. Although Nur al-Din al-Raniri later attacked his Wujudi school, the Martabat Tujuh framework endured across Sumatra and Java.",
+      "historicalControversies": "Seven years after Shams al-Din's death, Nur al-Din al-Raniri condemned his followers at the Acehnese court as heretical Wujudiyya, triggering royal executions of recalcitrant adherents and the burning of several of Shams al-Din's works.",
+      "majorTeachings": [
+        "Divine manifestation unfolds through seven ontological grades culminating in the Perfect Human (al-Insan al-Kamil).",
+        "Ordinary believers must master sound Sunni creed before entering esoteric contemplative realization.",
+        "Breath-coordinated dhikr of la ilaha illa Allah leads the seeker back up the grades of manifestation to divine unity."
+      ],
+      "manuscriptsTextualHeritage": "Because of seventeenth-century suppressions in Aceh, his corpus survives only partially in Leiden (e.g., Cod. Or. 1332, Cod. Or. 1953) and Jakarta manuscripts, studied and edited by C.A.O. van Nieuwenhuijze (1945) and A.H. Johns.",
+      "philosophicalContributions": [
+        "Naturalized al-Burhanpuri's Gujarati Shattari-Akbari seven-grade ontology within both Malay catechism and Arabic court metaphysics.",
+        "Harmonized Ashʿari creedal pedagogy for beginners with advanced Akbari ontology for initiated adepts."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shams al-Din al-Sumatrani, Jawhar al-Haqaʾiq and Mirʾat al-Muʾminin (ed. C.A.O. van Nieuwenhuijze, Samsu'l-Din van Pasai, 1945)",
+          "note": "Edited Arabic and Malay texts establishing his metaphysical and contemplative system.",
+          "sourceType": "Authored Metaphysical Treatises"
+        },
+        {
+          "citation": "Nur al-Din al-Raniri, Bustan al-Salatin, Book II, Chapter 13 (obituary notice for 1039 AH / 1630 CE)",
+          "note": "Records Shams al-Din's death date, scholarly stature, and royal standing in Aceh despite al-Raniri's doctrinal opposition.",
+          "sourceType": "Contemporary Acehnese Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "C.A.O. van Nieuwenhuijze",
+          "publication": "E.J. Brill",
+          "title": "Samsu'l-Din van Pasai: Bijdrage tot de Kennis der Sumatraansche Mystiek",
+          "year": "1945"
+        },
+        {
+          "author": "Azyumardi Azra",
+          "publication": "University of Hawaii Press",
+          "title": "The Origins of Islamic Reformism in Southeast Asia: Networks of Malay-Indonesian and Middle Eastern ʿUlamaʾ in the Seventeenth and Eighteenth Centuries",
+          "year": "2004"
+        },
+        {
+          "author": "Peter Riddell",
+          "publication": "Curzon Press",
+          "title": "Islam and the Malay-Indonesian World: Transmission and Responses",
+          "year": "2001"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent and vocal dhikr synchronized with breath retention and heart concentration.",
+        "Contemplative meditation (muraqaba) upon the inward reality of the seven ontological grades."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Textual & Doctrinal Transmission",
+          "name": "Shaykh Hamzah Fansuri",
+          "relationship": "Predecessor in Acehnese Wujudi thought whose quatrains Shams al-Din explicated in commentary",
+          "slug": "hamzah-fansuri"
+        },
+        {
+          "evidenceType": "Textual Reception via Indian Ocean Shattari Networks",
+          "name": "Muhammad ibn Fadl Allah al-Burhanpuri",
+          "relationship": "Gujarati Shattari author of al-Tuhfa al-Mursala (1590), whose seven-grade doctrine shaped Shams al-Din's system",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Wajih al-Din al-ʿAlawi al-Gujarati -> Muhammad ibn Fadl Allah al-Burhanpuri -> Indian Ocean Shattari transmission -> Shams al-Din al-Sumatrani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shattari-Akbari Doctrinal & Contemplative Transmission in Aceh"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Shaykh al-Islam",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Adopted and transmitted the Shattari-linked Martabat Tujuh contemplative and ontological method of Muhammad ibn Fadl Allah al-Burhanpuri in Aceh.",
+        "isDisputed": false,
+        "role": "Doctrinal Systematizer",
+        "slug": "shattariyya"
+      },
+      {
+        "affiliationNote": "Leading Arabic and Malay commentator on Ibn ʿArabi's ontology of wahdat al-wujud at the Acehnese court.",
+        "isDisputed": false,
+        "role": "Principal Commentator",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Shams al-Din al-Sumatrani (Pasai)",
+    "originalScriptName": "شمس الدين السومطراني",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Mirʾat al-Muʾminin (1601 Malay treatise on creed and metaphysics)",
+      "Jawhar al-Haqaʾiq (Arabic treatise on the Seven Grades of Being)",
+      "Sharh Rubaʿi Hamzah Fansuri (commentary on Hamzah's Wujudi quatrains)",
+      "Nur al-Daqaʾiq (esoteric treatise on gnosis and contemplative dhikr)"
+    ],
+    "regionSlug": "aceh-sumatra",
+    "residenceCenters": [
+      "Pasai",
+      "Banda Aceh"
+    ],
+    "shortSummary": "Acehnese Shaykh al-Islam and Shattari-Akbari metaphysician who systematized the Seven Grades of Being in Malay and Arabic.",
+    "slug": "shamsuddin-al-sumatrani",
+    "teachingCenters": [
+      "Banda Aceh"
+    ],
+    "themes": [
+      "unity-of-being",
+      "ontology-metaphysics",
+      "al-insan-al-kamil",
+      "political-mysticism",
+      "contemplation-dhikr"
+    ],
+    "transmissionNotes": [
+      "Adapted al-Burhanpuri's Gujarati Shattari treatise al-Tuhfa al-Mursala for the Acehnese court.",
+      "Commented directly on Hamzah Fansuri's Malay Wujudi quatrains while serving Sultan Iskandar Muda."
+    ],
+    "transmissionRoleLabel": "Shaykh al-Islam of Aceh & Systematizer of Martabat Tujuh",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Nur al-Din Muhammad ibn ʿAli ibn Hasanji al-Hamid al-Raniri",
+      "Syeikh Nuruddin ar-Raniri"
+    ],
+    "archiveId": "SSC-MPA-0471",
+    "biography": "Nur al-Din Muhammad al-Raniri, born in Rander, Gujarat, served as Shaykh al-Islam of Aceh (1637–1644), authoring foundational Malay works in fiqh, history, and sharia-oriented Sufi theology.",
+    "birthPlace": "Rander, Gujarat, India",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Rander, Gujarat, India",
+    "chronologyNote": "Arrived in Aceh in 1637 CE under Sultan Iskandar Thani, returned to Rander in 1644 CE, and died there on 22 Dhu al-Hijja 1068 AH (21 September 1658 CE).",
+    "civilizationalImpacts": [
+      "Authored al-Sirat al-Mustaqim, the earliest surviving Malay manual of Shafiʿi ritual jurisprudence.",
+      "Composed Bustan al-Salatin, the grandest universal history and mirror-for-princes in classical Malay.",
+      "Reoriented Acehnese Sufism toward strict Ashʿari creedal orthodoxy and sharia accountability."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      }
+    ],
+    "deathYear": 1658,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Orthodox Distinction of Creator and Creation",
+      "Polemic against Heterodox Wujudiyya",
+      "Alignment of Sufism with Shafiʿi Fiqh and Kalam",
+      "The World as Contingent Shadow of Divine Power"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Encyclopedic Malay Universal History & Mirror for Princes",
+          "note": "Commissioned by Sultan Iskandar Thani in 1638; comprises seven books covering creation, prophetic history, Islamic dynasties, Aceh, and ethics.",
+          "originalTitle": "بستان السلاطين في ذكر الأولين والآخرين",
+          "title": "Bustan al-Salatin (The Garden of Kings)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Malay Shafiʿi Jurisprudence Manual",
+          "note": "Begun in 1634 and completed in 1644; remained a standard Shafiʿi fiqh textbook across the Malay archipelago for centuries.",
+          "originalTitle": "الصراط المستقيم",
+          "title": "Al-Sirat al-Mustaqim (The Straight Path)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Theological & Anti-Wujudi Polemical Treatise",
+          "note": "Refutes what al-Raniri classified as the deviant Wujudiyya of Hamzah Fansuri and Shams al-Din while defending orthodox Sufi metaphysics.",
+          "originalTitle": "حجة الصديق لدفع الزنديق",
+          "title": "Hujjat al-Siddiq li-Dafʿ al-Zindiq (Proof of the Truthful to Refute the Heretic)"
+        }
+      ],
+      "civilizationalInfluence": "Al-Raniri bound Gujarat, Hadramawt, and Aceh into an integrated scholarly sphere, supplying the Malay-speaking world with its first comprehensive Shafiʿi legal manual and universal historical encyclopedia while catalyzing neo-Sufi theological reform across Southeast Asia.",
+      "contemporaryRelevance": "Central to historical studies of Indian Ocean Hadrami-Gujarati networks, Islamic legal literacy in Malay, and debates over takfir and doctrinal pluralism in Southeast Asian Islam.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Literary Attestation in Kedah/Aceh",
+          "name": "Sultan Iskandar Thani of Aceh",
+          "relationship": "Royal patron and student in Aceh (r. 1636–1641)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Textual Transmission in Malay Fiqh Tradition",
+          "name": "Shaykh Muhammad Arshad al-Banjari (later commentator)",
+          "relationship": "Eighteenth-century Kalimantan scholar who composed Sabil al-Muhtadin as an expanded companion to al-Raniri's Sirat al-Mustaqim",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars debate whether al-Raniri adhered to Ahmad Sirhindi's wahdat al-shuhud or rather upheld a moderate Akbari/Aydarusi interpretation that distinguished true muwahhidun Sufis from popular monistic distortion (mulhid Wujudiyya).",
+        "historicalEvidence": "Over twenty-nine authored works in Malay and Arabic, Dutch East India Company (VOC) archival dispatches from Aceh, and Hadrami biographical dictionaries (such as al-Muhibbi's Khulasat al-Athar) thoroughly document his life and career.",
+        "philosophicalCommentary": "In Hujjat al-Siddiq and Tibyan fi Maʿrifat al-Adyan, al-Raniri argues that existence belongs truly to God while contingent beings possess only metaphorical, created existence—opposing claims of substantive identity between God and the cosmos.",
+        "traditionalNarrative": "Remembered in Malay madrasa heritage primarily as the revered jurist of Sirat al-Mustaqim and court chronicler of Aceh, even after his fierce inquisitorial campaign triggered local backlash under Sultana Safiyyat al-Din."
+      },
+      "extendedBiography": "Born in Rander, Gujarat, into a Hadrami-linked scholarly family, Nur al-Din Muhammad ibn Ali al-Raniri trained in India and the Haramayn and received Rifai, Aydarusi, and Qadiri initiations. Arriving in Aceh in 1637 under Sultan Iskandar Thani, he served as Shaykh al-Islam until court opposition prompted his return to Gujarat in 1644, where he died in 1658.\n\nAl-Raniri launched a fierce polemic against the Wujudi followers of Hamzah Fansuri and Shams al-Din al-Sumatrani, ordering their heterodox-deemed books burned while defending orthodox ontological distinction between Creator and creation. His Malay corpus, notably al-Sirat al-Mustaqim and the encyclopedic Bustan al-Salatin, permanently shaped Southeast Asian Islamic scholarship.",
+      "historicalControversies": "His execution of unrepentant Wujudi scholars and burning of Hamzah Fansuri's and Shams al-Din's books polarized Aceh; in 1643–1644, the Minangkabau scholar Sayf al-Rijal defeated al-Raniri in public debate under Sultana Safiyyat al-Din, forcing al-Raniri's departure from Aceh.",
+      "majorTeachings": [
+        "True Sufis affirm ontological distinction between the Eternal Creator and contingent creation.",
+        "Mastery of Shafiʿi ritual law and Ashʿari creed is the indispensable foundation of the spiritual path.",
+        "Unqualified identification of the world's essence with God constitutes heretical monism rather than authentic tawhid."
+      ],
+      "manuscriptsTextualHeritage": "Dozens of Jawi and Arabic manuscripts of al-Raniri's twenty-nine known works survive in Banda Aceh, Kuala Lumpur, Jakarta, London, and Leiden; Sirat al-Mustaqim was later printed repeatedly in Mecca, Cairo, and Singapore on the margins of Sabil al-Muhtadin.",
+      "philosophicalContributions": [
+        "Introduced systematic comparative doxography (Tibyan fi Maʿrifat al-Adyan) and scholastic Ashʿari kalam polemics into classical Malay prose.",
+        "Distinguished orthodox Sufi unity of witnessing/moderate wahdat al-wujud from pantheistic immanentism."
+      ],
+      "primarySources": [
+        {
+          "citation": "Nur al-Din al-Raniri, Hujjat al-Siddiq li-Dafʿ al-Zindiq (ed. S.M.N. al-Attas, Raniri and the Wujudiyyah of 17th Century Acheh, 1966)",
+          "note": "Core primary text of his philosophical critique against Acehnese Wujudi doctrines.",
+          "sourceType": "Authored Theological Treatise"
+        },
+        {
+          "citation": "Nur al-Din al-Raniri, Bustan al-Salatin (various partial critical editions, incl. T. Iskandar 1966 & Jelani Harun)",
+          "note": "Monumental seven-book Malay historical and ethical encyclopedia written in Aceh.",
+          "sourceType": "Authored Historical Encyclopedia"
+        },
+        {
+          "citation": "Muhammad Amin al-Muhibbi, Khulasat al-Athar fi Aʿyan al-Qarn al-Hadi ʿAshar",
+          "note": "Seventeenth-century Arabic biographical dictionary recording his Aydarusi masters and death in 1068 AH.",
+          "sourceType": "Arabic Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Syed Muhammad Naquib al-Attas",
+          "publication": "MBRAS (Monographs of the Malaysian Branch of the Royal Asiatic Society)",
+          "title": "Raniri and the Wujudiyyah of 17th Century Acheh",
+          "year": "1966"
+        },
+        {
+          "author": "Azyumardi Azra",
+          "publication": "University of Hawaii Press",
+          "title": "The Origins of Islamic Reformism in Southeast Asia: Networks of Malay-Indonesian and Middle Eastern ʿUlamaʾ in the Seventeenth and Eighteenth Centuries",
+          "year": "2004"
+        },
+        {
+          "author": "Takeshi Ito",
+          "publication": "Bijdragen tot de Taal-, Land- en Volkenkunde",
+          "title": "Why Did Nuruddin ar-Raniri Leave Aceh in 1054 A.H.?",
+          "year": "1978"
+        }
+      ],
+      "spiritualPractices": [
+        "Rifaʿi and Aydarusi litanies (awrad and ratib) strictly bounded by Shafiʿi legal prescriptions.",
+        "Ethical self-accounting (muhasaba) grounded in canonical ritual purity and prayer."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Explicitly Named in al-Raniri's Own Ijaza & Silsila Accounts",
+          "name": "Abu Hafs ʿUmar ibn ʿAbd Allah Ba Shayban al-Tarimi al-Hadrami",
+          "relationship": "Initiating master in Gujarat into the Rifaʿiyya, Aydarusiyya (Ba ʿAlawiyya), and Qadiriyya",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Familial Attestation",
+          "name": "Shaykh Muhammad Jaylani ibn Hasanji al-Hamid al-Raniri",
+          "relationship": "Paternal uncle who preceded him as teacher of fiqh and kalam in Aceh in the 1580s",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh ʿAbd Allah al-ʿAydarus -> Muhammad ibn ʿAbd Allah al-ʿAydarus (Surat) -> ʿUmar Ba Shayban -> Nur al-Din al-Raniri",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Aydarusiyya (Ba ʿAlawiyya) & Rifaʿiyya-Qadiriyya Indian Ocean Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Shaykh al-Islam",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated into the Rifaʿiyya by Sayyid ʿUmar Ba Shayban in India and introduced its silsila into the Malay archipelago.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "rifaiyya"
+      },
+      {
+        "affiliationNote": "Initiated into the Aydarusiyya branch of the Hadrami Ba ʿAlawiyya through Gujarat's Aydarusi scholarly network.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "ba-alawiyya"
+      },
+      {
+        "affiliationNote": "Held concurrent Qadiri affiliation through his Gujarati-Hadrami teachers.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Nur al-Din Muhammad al-Raniri",
+    "originalScriptName": "نور الدين محمد الرانيري",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Bustan al-Salatin (seven-book Malay universal history and ethics)",
+      "Al-Sirat al-Mustaqim (foundational Malay manual of Shafiʿi fiqh)",
+      "Hujjat al-Siddiq li-Dafʿ al-Zindiq (anti-Wujudi theological polemic)",
+      "Tibyan fi Maʿrifat al-Adyan (comparative Malay heresiography)"
+    ],
+    "regionSlug": "aceh-sumatra",
+    "residenceCenters": [
+      "Rander (Gujarat)",
+      "Mecca & Medina",
+      "Banda Aceh",
+      "Pahang (intellectual ties)"
+    ],
+    "shortSummary": "Gujarati-born Aydarusi-Rifai scholar in Aceh who authored Bustan al-Salatin and polemicized against heterodox Wujudi mysticism.",
+    "slug": "nuruddin-al-raniri",
+    "teachingCenters": [
+      "Banda Aceh",
+      "Rander (Gujarat)"
+    ],
+    "themes": [
+      "jurisprudence-fiqh",
+      "theology-kalam",
+      "wahdat-al-shuhud",
+      "reform-renewal",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Rifaʿiyya, Aydarusiyya (Ba ʿAlawiyya), and Qadiriyya by ʿUmar Ba Shayban in India.",
+      "Introduced the Rifaʿiyya silsila and Shafiʿi-Ashʿari Malay legal textbooks into Aceh."
+    ],
+    "transmissionRoleLabel": "Shaykh al-Islam of Aceh & Aydarusi-Rifaʿi Reformist Jurist",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "ʿAbd al-Raʾuf ibn ʿAli al-Jawi al-Fansuri al-Singkili",
+      "Teungku Syiah Kuala",
+      "Amin al-Din ʿAbd al-Raʾuf"
+    ],
+    "archiveId": "SSC-MPA-0472",
+    "biography": "ʿAbd al-Raʾuf al-Singkili studied nineteen years in Arabia under Ahmad al-Qushashi and Ibrahim al-Kurani before returning to Aceh in 1661 to propagate the Shattariyya and balanced Sufi reform.",
+    "birthPlace": "Singkil, West Sumatra (Aceh Sultanate)",
+    "birthYear": 1615,
+    "birthYearApprox": true,
+    "burialLocation": "Kuala Aceh (Syiah Kuala), Banda Aceh, Sumatra",
+    "chronologyNote": "Studied in Arabia ca. 1642–1661 CE; served as Qadi Malik al-ʿAdil of Aceh under four consecutive sultanas until his death in 1693 CE.",
+    "civilizationalImpacts": [
+      "Authored Tarjuman al-Mustafid, the first complete Quranic tafsir in the Malay language.",
+      "Propagated the Shattariyya order across Sumatra and Java through an enduring network of khalifas.",
+      "Pacified Aceh's Wujudi crisis through a balanced Medinan synthesis of sharia and Akbari ontology."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1693,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Reconciliation of Sharia and Akbari Metaphysics",
+      "Restraint from Takfir (Anti-Excommunication Ethics)",
+      "Shattari Method of Vocal and Silent Dhikr",
+      "Cosmos as Exterior Shadow of Divine Attributes"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Complete Malay Quranic Exegesis (Tafsir)",
+          "note": "Primarily rendered from Tafsir al-Jalalayn with supplementary material from al-Baydawi and al-Khazin; remained the standard Malay tafsir for nearly three centuries.",
+          "originalTitle": "ترجمان المستفيد",
+          "title": "Tarjuman al-Mustafid (The Interpreter of What Is Beneficial)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Malay Sufi Manual & Autobiographical Silsila",
+          "note": "Explicates Shattari dhikr methodology, ethical discipline, and his nineteen-year Arabian scholarly itinerary ending with his Medinan ijaza.",
+          "originalTitle": "عمدة المحتاجين إلى سلوك مسلك المفردين",
+          "title": "ʿUmdat al-Muhtajin ila Suluk Maslak al-Mufridin"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Malay Metaphysical & Ethical Treatise",
+          "note": "Addresses the relationship between outward created forms (aʿyan kharijiyya) and divine reality while warning against hasty accusations of unbelief (takfir).",
+          "originalTitle": "دقائق الحروف",
+          "title": "Daqaʾiq al-Huruf (The Subtleties of the Letters)"
+        }
+      ],
+      "civilizationalInfluence": "Honored in Aceh as Teungku Syiah Kuala ('the Shaykh of the Estuary'), ʿAbd al-Raʾuf institutionalized the Shattariyya across West Sumatra and West/Central Java and established a peaceful, scholarly paradigm of Southeast Asian neo-Sufism rooted in Quranic exegesis, hadith, and Shafiʿi law.",
+      "contemporaryRelevance": "Aceh's premier public university (Universitas Syiah Kuala) bears his name, and his anti-takfir hermeneutic remains a touchstone for temperate theological scholarship across the Malay-Indonesian world.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Shattari Silsila & West Sumatran Historical Consensus",
+          "name": "Shaykh Burhan al-Din Ulakan",
+          "relationship": "Principal khalifa who established the Shattariyya in Minangkabau (West Sumatra)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Javanese Shattari Silsila Manuscripts",
+          "name": "Shaykh ʿAbd al-Muhyi of Pamijahan",
+          "relationship": "Principal Javanese khalifa who spread the Shattariyya across West and Central Java",
+          "slug": null
+        },
+        {
+          "evidenceType": "Textual Attribution in Tarjuman al-Mustafid Manuscripts",
+          "name": "Baba Dawud ibn Ismaʿil al-Jawi al-Rumi",
+          "relationship": "Close Acehnese disciple who supplemented Tarjuman al-Mustafid with narrative additions from al-Khazin",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Earlier colonial scholars such as Snouck Hurgronje viewed ʿAbd al-Raʾuf primarily as an unoriginal popularizer, whereas modern studies by Anthony Johns, Peter Riddell, and Oman Fathurahman highlight his subtle pedagogical mastery in adapting Ibrahim al-Kurani's complex metaphysics for Malay audiences.",
+        "historicalEvidence": "Unusually rich first-person documentation survives in the colophon of ʿUmdat al-Muhtajin, naming nineteen Arabian teachers and twenty-seven scholars he met across Doha, Zabid, Bayt al-Faqih, Mecca, and Medina, corroborated by Ibrahim al-Kurani's Ithaf al-Dhaki (written in response to Jawi questions).",
+        "philosophicalCommentary": "Following Ibrahim al-Kurani, he affirmed wahdat al-wujud properly understood: phenomenal beings are distinct from the Divine Essence yet have no independent existence apart from God's self-manifesting attributes.",
+        "traditionalNarrative": "Revered throughout Aceh as the patron saint of Banda Aceh's coast whose proverb 'Adat bak Po Teumeureuhom, hukom bak Syiah Kuala' enshrined harmony between royal custom and Islamic law."
+      },
+      "extendedBiography": "Born near Singkil on Sumatra's west coast around 1615, ʿAbd al-Raʾuf ibn Ali al-Fansuri al-Singkili departed for Arabia around 1642, spending nineteen years studying hadith, jurisprudence, and Sufism in Yemen, Mecca, and Medina. Under the Medinan masters Ahmad al-Qushashi and Ibrahim al-Kurani, he received khilafa in the Shattariyya and Qadiriyya, absorbing a nuanced neo-Sufi synthesis of sharia fidelity and Akbari metaphysics.\n\nReturning to Aceh in 1661 under Sultana Safiyyat al-Din, he defused the bitter Wujudi controversy by affirming divine transcendence alongside graded manifestation without excommunicating prior Muslims. He authored Tarjuman al-Mustafid, the earliest complete Malay Quranic commentary, and trained disciples who spread the Shattariyya across Sumatra and Java.",
+      "historicalControversies": "Upon returning to an Acehnese court bruised by al-Raniri's anti-Wujudi purges and also debating female royal rule, ʿAbd al-Raʾuf steered a deliberate middle course: serving four consecutive Acehnese queens as chief qadi and quoting the hadith warning that an unjust charge of kufr rebounds upon the accuser.",
+      "majorTeachings": [
+        "Ontological unity must be understood as creation's utter dependence upon God rather than substantial identity with the Divine Essence.",
+        "Scholars must refrain from pronouncing takfir against fellow Muslims over ambiguous metaphysical expressions.",
+        "Steadfast dhikr, Prophetic hadith study, and Shafiʿi legal observance constitute the royal road to experiential gnosis."
+      ],
+      "manuscriptsTextualHeritage": "More than twenty Malay and Arabic works in tafsir, fiqh (Mirʾat al-Tullab), hadith, and Sufism survive in abundant manuscripts across Aceh, West Sumatra, Java, Leiden, and Jakarta; Tarjuman al-Mustafid was printed in Istanbul (1884), Cairo, and Mecca and circulated across Southeast Asia and South Africa.",
+      "philosophicalContributions": [
+        "Mediated Ibrahim al-Kurani's seventeenth-century Medinan synthesis of Ashʿari theology and Ibn ʿArabi's ontology into Malay intellectual culture.",
+        "Established an ethical hermeneutic of charitable interpretation that resolved Aceh's seventeenth-century Wujudi schism."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Raʾuf al-Singkili, ʿUmdat al-Muhtajin ila Suluk Maslak al-Mufridin (Leiden & Jakarta Malay MSS)",
+          "note": "Primary source for his Shattari method and detailed autobiographical account of his nineteen years in Arabia.",
+          "sourceType": "Authored Sufi Manual & Autobiography"
+        },
+        {
+          "citation": "ʿAbd al-Raʾuf al-Singkili, Daqaʾiq al-Huruf (ed. A.H. Johns, Journal of the Royal Asiatic Society, 1955)",
+          "note": "Exposition of Ibn ʿArabi's metaphysics and warning against takfir.",
+          "sourceType": "Authored Metaphysical Treatise"
+        },
+        {
+          "citation": "Ibrahim al-Kurani, Ithaf al-Dhaki bi-Sharh al-Tuhfa al-Mursala ila Ruh al-Nabi",
+          "note": "Composed in Medina in response to questions from Jawi students led by ʿAbd al-Raʾuf regarding al-Burhanpuri's Tuhfa.",
+          "sourceType": "Contemporary Medinan Primary Source"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Azyumardi Azra",
+          "publication": "University of Hawaii Press",
+          "title": "The Origins of Islamic Reformism in Southeast Asia: Networks of Malay-Indonesian and Middle Eastern ʿUlamaʾ in the Seventeenth and Eighteenth Centuries",
+          "year": "2004"
+        },
+        {
+          "author": "Peter Riddell",
+          "publication": "Australian National University / MBRAS",
+          "title": "Transferring a Tradition: ʿAbd al-Raʾuf al-Singkili's Rendering into Malay of the Jalalayn Commentary",
+          "year": "1990"
+        },
+        {
+          "author": "A.H. Johns",
+          "publication": "Journal of the Royal Asiatic Society",
+          "title": "Dakā'ik al-Hurūf by ʿAbd al-Ra'ūf of Singkel",
+          "year": "1955"
+        }
+      ],
+      "spiritualPractices": [
+        "Shattari vocal dhikr (dhikr jahri) of negation and affirmation performed with prescribed head and heart movements.",
+        "Periodic solitary retreat (khalwa) coupled with constant inward remembrance (dhikr khafi) and sunna observance."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Colophon & Signed Medinan Ijaza",
+          "name": "Ahmad al-Qushashi",
+          "relationship": "Primary spiritual master in Medina who granted him khilafa in the Shattariyya and Qadiriyya before dying in 1661",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical Colophon & Textual Correspondence",
+          "name": "Ibrahim al-Kurani",
+          "relationship": "Medinan mentor in Akbari metaphysics, hadith, and kalam after al-Qushashi's death",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sibghat Allah al-Barwaji -> Ahmad al-Shinnawi -> Ahmad al-Qushashi (Medina) -> ʿAbd al-Raʾuf al-Singkili -> Burhan al-Din Ulakan & ʿAbd al-Muhyi Pamijahan",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Medinan-Nusantara Shattariyya Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Teungku Syiah Kuala",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Authorized khalifa of Ahmad al-Qushashi in Medina; primary historical propagator of the institutionalized Shattariyya across Sumatra and Java.",
+        "isDisputed": false,
+        "role": "Principal Regional Propagator",
+        "slug": "shattariyya"
+      },
+      {
+        "affiliationNote": "Received concurrent Qadiri ijaza from Ahmad al-Qushashi in Medina as recorded in ʿUmdat al-Muhtajin.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "ʿAbd al-Raʾuf al-Singkili",
+    "originalScriptName": "عبد الرؤوف السنكيلي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Tarjuman al-Mustafid (first complete Malay Quranic commentary)",
+      "ʿUmdat al-Muhtajin (Shattari manual and Arabian scholarly itinerary)",
+      "Mirʾat al-Tullab (comprehensive Malay manual of Shafiʿi muʿamalat fiqh)",
+      "Daqaʾiq al-Huruf (metaphysical treatise reconciling sharia and Wujudiyya)"
+    ],
+    "regionSlug": "aceh-sumatra",
+    "residenceCenters": [
+      "Singkil",
+      "Zabid & Bayt al-Faqih (Yemen)",
+      "Mecca & Medina",
+      "Banda Aceh"
+    ],
+    "shortSummary": "Sumatran Shattari reformer trained in Medina who reconciled sharia and Akbari metaphysics and authored Tarjuman al-Mustafid.",
+    "slug": "abd-al-rauf-al-singkili",
+    "teachingCenters": [
+      "Banda Aceh"
+    ],
+    "themes": [
+      "reform-renewal",
+      "quranic-esoteric-exegesis",
+      "silsila-lineage-transmission",
+      "contemplation-dhikr",
+      "jurisprudence-fiqh"
+    ],
+    "transmissionNotes": [
+      "Received Shattari and Qadiri khilafa in Medina from Ahmad al-Qushashi and studied under al-Kurani.",
+      "Transmitted the Shattariyya to West Sumatra (Burhan al-Din) and Java (ʿAbd al-Muhyi Pamijahan)."
+    ],
+    "transmissionRoleLabel": "Chief Qadi of Aceh & Principal Archipelago Transmitter of the Shattariyya",
+    "verificationStatus": "verified"
+  }
+]

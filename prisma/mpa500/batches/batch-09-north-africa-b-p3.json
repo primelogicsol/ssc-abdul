@@ -1,0 +1,436 @@
+[
+  {
+    "alternateNames": [
+      "Muhammad ibn Ahmad al-Hashimi",
+      "Abu al-Hasan Muhammad al-Hashimi al-Tilimsani",
+      "al-Shaykh Muhammad al-Hashimi"
+    ],
+    "archiveId": "SSC-MPA-0440",
+    "biography": "Born near Tlemcen, Muhammad al-Hashimi migrated to Damascus in 1911 and received authorization from Ahmad al-Alawi, revitalizing Shadhili-Darqawi contemplative discipline and Ash'ari theology in Syria.",
+    "birthPlace": "Sebdou (near Tlemcen, Algeria)",
+    "birthYear": 1881,
+    "birthYearApprox": false,
+    "burialLocation": "Dahdah Cemetery, Damascus, Syria",
+    "chronologyNote": "1298–1381 AH / 1881–1961 CE",
+    "civilizationalImpacts": [
+      "Established the foremost twentieth-century Shadhili-Darqawi spiritual and scholarly network in Damascus.",
+      "Integrated classical Ash'ari creed instruction with contemplative dhikr gatherings in urban mosques."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1961,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Harmony of Ash'ari kalam and experiential gnosis",
+      "Mudhakara and contemplative invocation of the Name",
+      "Khalwa and invocation of the Supreme Name (Allah)",
+      "Shari'a-rooted spiritual realization (tahqiq)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Theological & Doctrinal Commentary",
+          "note": "Exposition of Sunni Ash'ari creed paired with foundational Sufi ethics.",
+          "originalTitle": "مفتاح الجنة في شرح عقيدة أهل السنة",
+          "title": "Miftah al-Janna fi Sharh Aqidat Ahl al-Sunna"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Epistolary Spiritual Counsel",
+          "note": "Responses resolving theological and contemplative questions posed by disciples.",
+          "originalTitle": "الحل السديد لما استشكله المريد",
+          "title": "Al-Hall al-Sadid lima Astashkalahu al-Murid"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Didactic Verse & Commentary",
+          "note": "Concise versified treatise and commentary on creed and spiritual wayfaring.",
+          "originalTitle": "سبيل السعادة",
+          "title": "Sabil al-Sa'ada"
+        }
+      ],
+      "civilizationalInfluence": "By transplanting the Algerian Buzidi-Alawi branch of the Shadhiliyya-Darqawiyya into the scholarly milieu of Damascus, al-Hashimi reshaped twentieth-century Levantine Sufism. His synthesis of rigorous Ash'ari kalam, jurisprudence, and structured meditative retreat attracted prominent Damascene ulama, merchants, and vocalists, establishing resilient teaching lineages that endured throughout Syria and spread internationally.",
+      "contemporaryRelevance": "Al-Hashimi's pedagogical model—uniting formal Sunni theological literacy with experiential remembrance of God—continues to shape contemporary Shadhili-Darqawi communities across the Levant, Europe, and North America through the lineages of Abd al-Rahman al-Shaghouri, Muhammad Sa'id al-Burhani, and Abd al-Qadir Isa.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical & Documentary Consensus",
+          "name": "Abd al-Qadir Isa al-Halabi",
+          "relationship": "Authorized successor in Aleppo and author of Haqa'iq an al-Tasawwuf",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Documentary Consensus",
+          "name": "Muhammad Sa'id al-Burhani",
+          "relationship": "Senior Damascene scholar and authorized successor in the Shadhili path",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Documentary Consensus",
+          "name": "Abd al-Rahman al-Shaghouri",
+          "relationship": "Authorized master and munshid who continued the Damascus Shadhili circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Following his passing in 1961, disciples in Damascus and Aleppo held differing views regarding whether spiritual succession was concentrated in a single principal khalifa or distributed among several independently authorized teachers.",
+        "historicalEvidence": "Well-documented through twentieth-century Syrian biographical dictionaries, published ijaza certificates, printed theological treatises, and eyewitness accounts from his Damascus teaching circles between 1911 and 1961.",
+        "philosophicalCommentary": "His writings deliberately frame experiential gnosis (ma'rifa) of divine unity within the conceptual boundaries of classical Ash'ari theology so as to guard initiates against antinomianism.",
+        "traditionalNarrative": "Shadhili hagiographies emphasize his humility in deferring leadership until Ahmad al-Alawi personally confirmed his spiritual authorization in Damascus, marking the union of Maghribi method and Mashriqi scholarship."
+      },
+      "extendedBiography": "Born in Sebdou near Tlemcen, Muhammad ibn Ahmad al-Hashimi studied Maliki jurisprudence, Ash'ari theology, and Shadhili spirituality under Muhammad ibn Yallis, a disciple of Muhammad al-Buzidi. Fleeing French colonial restrictions in 1911, he migrated with Ibn Yallis to Damascus and earned scholarly licenses from leading Syrian authorities including Badr al-Din al-Hasani.\n\nAfter Ibn Yallis died in 1927, Ahmad al-Alawi of Mostaganem formally appointed al-Hashimi as his representative in the Levant. Teaching across Damascus mosques, al-Hashimi united Ash'ari doctrinal precision with Shadhili-Darqawi invocation and retreat, training prominent successors such as Abd al-Qadir Isa, Muhammad Sa'id al-Burhani, and Abd al-Rahman al-Shaghouri before his death in 1961.",
+      "historicalControversies": "Operating in mid-twentieth-century Damascus amid rising Salafi polemics against Sufi orders, al-Hashimi defended spiritual initiation, communal dhikr, and saintly intercession by grounding every practice strictly in Ash'ari creed and legal scholarship, while avoiding political partisanship.",
+      "majorTeachings": [
+        "Inseparability of outward adherence to the Shari'a and inward realization of Haqiqa.",
+        "Necessity of sound Ash'ari creedal grounding prior to intensive contemplative retreat.",
+        "Methodical remembrance of the Supreme Name (Allah) under an authorized spiritual guide."
+      ],
+      "manuscriptsTextualHeritage": "Al-Hashimi's doctrinal treatises and epistles were printed in Damascus during his lifetime and re-edited by his Syrian disciples, alongside preserved ijaza documents and oral recordings of his circle's liturgical qasidas.",
+      "philosophicalContributions": [
+        "Articulated experiential annihilation (fana') in harmony with Ash'ari distinctions between eternal divine attributes and contingent creation.",
+        "Systematized Maghribi Darqawi-Alawi mudhakara (contemplative discourse) for an urban Levantine scholarly audience."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad al-Hashimi al-Tilimsani, Miftah al-Janna fi Sharh Aqidat Ahl al-Sunna (Damascus, 1960).",
+          "note": "Authoritative statement of his theological and ethical pedagogy.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Abd al-Qadir Isa, Haqa'iq an al-Tasawwuf (Aleppo/Damascus, 1961).",
+          "note": "Includes direct biographical documentation of al-Hashimi's life, teachers, and method.",
+          "sourceType": "Contemporary Biographical Account"
+        },
+        {
+          "citation": "Muhammad Muti' al-Hafiz and Nizar Abaza, Tarikh Ulama Dimashq fi al-Qarn al-Rabi' Ashar al-Hijri (Damascus: Dar al-Fikr, 1986).",
+          "note": "Standard prosopographical record of twentieth-century Damascene scholars.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Thomas Pierret",
+          "publication": "Cambridge University Press",
+          "title": "Religion and State in Syria: The Sunni Ulama from Coup to Revolution",
+          "year": "2013"
+        },
+        {
+          "author": "Itzchak Weismann",
+          "publication": "History of Religions 43, no. 4",
+          "title": "Sufi Brotherhoods in Syria and Israel: A Contemporary Overview",
+          "year": "2004"
+        },
+        {
+          "author": "Martin Lings",
+          "publication": "George Allen & Unwin",
+          "title": "A Sufi Saint of the Twentieth Century: Shaikh Ahmad al-'Alawi",
+          "year": "1971"
+        }
+      ],
+      "spiritualPractices": [
+        "Secluded spiritual retreat (khalwa) centered on silent and vocal invocation of the Supreme Name.",
+        "Communal liturgy (hadra), recitation of the Shadhili-Darqawi wird, and doctrinal mudhakara sessions."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Muhammad ibn Yallis al-Tilimsani",
+          "relationship": "Primary early teacher in Tlemcen and Damascus in Shadhili-Buzidi suluk",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Ahmad ibn Mustafa al-Alawi",
+          "relationship": "Authorizing Shadhili-Darqawi-Alawi master who appointed him muqaddam in Damascus",
+          "slug": "ahmad-al-alawi"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Badr al-Din al-Hasani",
+          "relationship": "Damascene hadith master who granted him scholarly ijaza in exoteric sciences",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad al-Alawi -> Muhammad al-Buzidi -> Muhammad Qaddur al-Wakili -> Muhammad al-Arabi al-Darqawi (transmitted to Muhammad al-Hashimi in Damascus).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-Darqawiyya-Alawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Shaykh al-Murshidin bi-l-Sham",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal twentieth-century custodian of the Shadhili path in Damascus.",
+        "isDisputed": false,
+        "role": "Lineage Custodian",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Trained in the Maghribi Darqawi method via Muhammad ibn Yallis and Ahmad al-Alawi.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "darqawiyya"
+      },
+      {
+        "affiliationNote": "Authorized representative (muqaddam) of Shaykh Ahmad al-Alawi for the Levant.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "alawiyya-darqawiyya"
+      }
+    ],
+    "name": "Shaykh Muhammad al-Hashimi al-Tilimsani",
+    "originalScriptName": "الشيخ محمد الهاشمي التلمساني",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Miftah al-Janna fi Sharh Aqidat Ahl al-Sunna",
+      "Al-Hall al-Sadid lima Astashkalahu al-Murid",
+      "Abd al-Qadir Isa, Haqa'iq an al-Tasawwuf"
+    ],
+    "regionSlug": "algeria",
+    "residenceCenters": [
+      "Tlemcen",
+      "Damascus"
+    ],
+    "shortSummary": "Algerian Shadhili-Darqawi master who established the principal twentieth-century Alawi-Shadhili teaching circle in Damascus.",
+    "slug": "muhammad-al-hashimi-al-tilimsani",
+    "teachingCenters": [
+      "Damascus"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "theology-kalam",
+      "khalwah-spiritual-retreat",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Initiated by Muhammad ibn Yallis and authorized in Damascus by Ahmad al-Alawi.",
+      "Transmitted the Shadhili-Darqawi-Alawi lineage across Syria and the Levant."
+    ],
+    "transmissionRoleLabel": "Levantine Transmitter of the Shadhili-Darqawi-Alawi Lineage",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Salih ibn Muhammad ibn Salih al-Ja'fari",
+      "Imam al-Azhar Salih al-Ja'fari",
+      "Shaykh Salih al-Ja'fari al-Husayni"
+    ],
+    "archiveId": "SSC-MPA-0441",
+    "biography": "Born in Dongola and trained at Al-Azhar, Salih al-Ja'fari served as a renowned Azhari preacher and Idrisi master in Cairo, editing Ahmad ibn Idris's works and founding a vibrant teaching circle.",
+    "birthPlace": "Dongola, Northern Sudan",
+    "birthYear": 1910,
+    "birthYearApprox": false,
+    "burialLocation": "Shaykh Salih al-Ja'fari Mosque, al-Darrasa, Cairo, Egypt",
+    "chronologyNote": "1328–1399 AH / 1910–1979 CE",
+    "civilizationalImpacts": [
+      "Revived public Sufi pedagogy and prophetic devotional assemblies within Al-Azhar Mosque in Cairo.",
+      "Preserved and printed the manuscript corpus of Ahmad ibn Idris for modern scholarly and Sufi readers."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1979,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tariqa Muhammadiyya and prophetic attachment",
+      "Synthesis of Azhari hadith learning and Sufism",
+      "Liturgical recitation of Idrisi ahzab and salawat",
+      "Defense of Sunni intercession (tawassul) and piety"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Hagiography & Textual Study",
+          "note": "Biographical and doctrinal study of Ahmad ibn Idris based on rare family and Sudanese manuscripts.",
+          "originalTitle": "المنتقى النفيس بمناقب قطب دائرة التقديس سيدنا أحمد بن إدريس",
+          "title": "Al-Muntaqa al-Nafis bi-Manaqib Ahmad ibn Idris"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Hadith, Homiletic & Exegetical Discourses",
+          "note": "Multi-volume compilation of his weekly Friday lessons delivered at Al-Azhar Mosque.",
+          "originalTitle": "الفوائد الجعفرية",
+          "title": "Al-Fawa'id al-Ja'fariyya"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Devotional & Mystical Poetry",
+          "note": "Twelve-volume collection of prophetic praise poems (mada'ih nabawiyya) and spiritual instruction.",
+          "originalTitle": "ديوان الجعفري",
+          "title": "Diwan al-Ja'fari"
+        }
+      ],
+      "civilizationalInfluence": "Operating from the heart of Al-Azhar Mosque during the mid-twentieth century, Salih al-Ja'fari bridged Sudanese Idrisi spirituality and Egyptian Azhari scholarship. His printing initiatives rescued primary texts of Ahmad ibn Idris from manuscript obscurity, while his weekly lessons cultivated a transnational circle of Egyptian, Sudanese, West African, and Southeast Asian students studying in Cairo.",
+      "contemporaryRelevance": "Al-Ja'fari's editions remain foundational primary sources for modern academic scholarship on Ahmad ibn Idris and nineteenth-century reformist Sufism, while the Ja'fariyya Ahmadiyya Muhammadiyya order centered in Cairo's Darrasa quarter sustains active educational and liturgical institutions in Egypt, Sudan, and Malaysia.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical & Documentary Consensus",
+          "name": "Abd al-Ghani Salih al-Ja'fari",
+          "relationship": "Son and institutional successor heading the Ja'fariyya Ahmadiyya order in Cairo",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Documentary Consensus",
+          "name": "Ahmad Taha al-Rayyan",
+          "relationship": "Senior Azhari Maliki jurist who attended and transmitted his Azhar study circles",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Academic historians note that while Ahmad ibn Idris critiqued rigid madhhab partisanship, al-Ja'fari harmonized Ibn Idris's heritage with mainstream Azhari Maliki and Ash'ari traditionalism to defend him against both Salafi critics and anti-madhhab readings.",
+        "historicalEvidence": "Extensively documented through Al-Azhar institutional records, audio recordings of his Friday lessons, Cairo print editions issued between the 1950s and 1970s, and academic fieldwork in Cairo and northern Sudan.",
+        "philosophicalCommentary": "His teaching frames the Tariqa Muhammadiyya not as a bypass of classical legal scholarship, but as deepened interior alignment with the Prophet through hadith study and continuous salawat.",
+        "traditionalNarrative": "Ja'fari devotional accounts emphasize dreams and spiritual unveilings at Al-Azhar linking his pedagogical mission directly to the Prophet Muhammad and Ahmad ibn Idris."
+      },
+      "extendedBiography": "Born in Dongola in northern Sudan, Salih ibn Muhammad al-Ja'fari moved to Cairo around 1930 to study at Al-Azhar under senior scholars including Yusuf al-Dijwi and Muhammad Habibullah al-Shinqiti. After earning his doctorate, he served for decades as a celebrated teacher and preacher at Al-Azhar Mosque, drawing wide audiences to his weekly hadith and devotional lessons.\n\nRooted in the Idrisiyya heritage of northern Sudan and authorized by descendants of Ahmad ibn Idris, al-Ja'fari critically edited and printed Ibn Idris's litanies, letters, and biography in Cairo. Uniting Azhari traditionalism with prolific prophetic poetry and salawat, his circle grew into the Ja'fariyya Ahmadiyya branch centered at his Darrasa mosque, where he was buried in 1979.",
+      "historicalControversies": "Al-Ja'fari engaged in sustained scholarly debates in Cairo against Wahhabi and modernist critics of saintly intercession (tawassul), shrine visitation, and prophetic mawlid celebrations, publishing scriptural and hadith-based defenses while simultaneously defending Ahmad ibn Idris's Sunni orthodoxy within Al-Azhar.",
+      "majorTeachings": [
+        "Centrality of constant blessings upon the Prophet (salawat) as the transformative engine of spiritual purification.",
+        "Integration of verified hadith scholarship, Sunni jurisprudence, and regular Sufi liturgical devotion.",
+        "Veneration of the Prophetic household (Ahl al-Bayt) and pious saints within strict Sunni creedal norms."
+      ],
+      "manuscriptsTextualHeritage": "Al-Ja'fari collected Idrisi manuscripts preserved in Dongola, Upper Egypt, and Yemen, publishing landmark Cairo editions of Ahmad ibn Idris's al-Ahzab, Risalat al-Qawa'id, and Kunuz al-Jawahir al-Nuraniyya alongside his own twelve-volume Diwan and Azhar lecture series.",
+      "philosophicalContributions": [
+        "Reconciled the nineteenth-century Tariqa Muhammadiyya of Ahmad ibn Idris with twentieth-century Azhari legal and theological traditionalism.",
+        "Developed an accessible homiletic pedagogy uniting hadith commentary with poetic contemplative devotion."
+      ],
+      "primarySources": [
+        {
+          "citation": "Salih al-Ja'fari, Al-Muntaqa al-Nafis bi-Manaqib Qutb Da'irat al-Taqdis Sayyidina Ahmad ibn Idris (Cairo, 1960).",
+          "note": "Primary biographical compilation and edition of Idrisi documents.",
+          "sourceType": "Authored Hagiography & Textual Edition"
+        },
+        {
+          "citation": "Salih al-Ja'fari, Al-Fawa'id al-Ja'fariyya fi Sharh al-Ahadith al-Nabawiyya (Cairo: Dar Jawami' al-Kalim).",
+          "note": "Collected Friday discourses delivered at Al-Azhar Mosque.",
+          "sourceType": "Authored Sermon & Hadith Collection"
+        },
+        {
+          "citation": "Ahmad ibn Idris, Al-Ahzab, ed. Salih al-Ja'fari (Cairo).",
+          "note": "Standard Cairo liturgical edition of the core Idrisi prayers.",
+          "sourceType": "Critical Liturgical Edition"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "R. S. O'Fahey",
+          "publication": "Hurst & Company / Northwestern University Press",
+          "title": "Enigmatic Saint: Ahmad Ibn Idris and the Idrisi Tradition",
+          "year": "1990"
+        },
+        {
+          "author": "Valerie J. Hoffman",
+          "publication": "University of South Carolina Press",
+          "title": "Sufism, Mystics, and Saints in Modern Egypt",
+          "year": "1995"
+        },
+        {
+          "author": "Bernd Radtke, John O'Kane, Knut S. Vikør, and R. S. O'Fahey",
+          "publication": "Brill",
+          "title": "The Exoteric Ahmad Ibn Idris: A Sufi's Critique of the Madhahib and the Wahhabis",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Collective weekly recitation of the Idrisi ahzab (especially al-Salat al-'Azimiyya and al-Istighfar al-Kabir).",
+        "Public Friday teaching circles (al-Durus al-Ja'fariyya) pairing hadith exegesis with chanted prophetic mada'ih."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Muhammad al-Sharif ibn Abd al-Mut'al ibn Ahmad ibn Idris",
+          "relationship": "Grandson of Ahmad ibn Idris in Dongola who confirmed his Idrisi spiritual transmission",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Yusuf al-Dijwi",
+          "relationship": "Senior Azhari scholar who taught him theology, jurisprudence, and Sunni spiritual ethics in Cairo",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Muhammad Habibullah al-Shinqiti",
+          "relationship": "Azhari hadith master under whom he studied the canonical Prophetic traditions",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad ibn Idris -> Abd al-Mut'al ibn Ahmad ibn Idris -> Muhammad al-Sharif ibn Abd al-Mut'al (and Dongolawi Idrisi elders) -> Salih al-Ja'fari.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Idrisiyya (Ja'fariyya Ahmadiyya Muhammadiyya)"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Imam al-Azhar wa-Shaykh al-Tariqa al-Ja'fariyya",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Custodian and Cairo editor of Ahmad ibn Idris's heritage; eponym of the Ja'fariyya Ahmadiyya branch.",
+        "isDisputed": false,
+        "role": "Principal Transmitter & Branch Founder",
+        "slug": "idrisiyya"
+      }
+    ],
+    "name": "Shaykh Salih al-Jaʿfari",
+    "originalScriptName": "الشيخ صالح الجعفري",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Al-Muntaqa al-Nafis bi-Manaqib Ahmad ibn Idris",
+      "Al-Fawa'id al-Ja'fariyya (Azhar Mosque Lessons)",
+      "Diwan al-Ja'fari (Prophetic Devotional Poetry)"
+    ],
+    "regionSlug": "cairo",
+    "residenceCenters": [
+      "Dongola",
+      "Cairo"
+    ],
+    "shortSummary": "Sudanese-born Azhari hadith scholar and Idrisi spiritual master who revived and edited Ahmad ibn Idris's heritage in Cairo.",
+    "slug": "salih-al-jafari",
+    "teachingCenters": [
+      "Cairo (Al-Azhar Mosque)"
+    ],
+    "themes": [
+      "hadith-prophetic-piety",
+      "education-knowledge-preservation",
+      "contemplation-dhikr",
+      "poetry-artistic-expression"
+    ],
+    "transmissionNotes": [
+      "Transmitted the Idrisi spiritual heritage from Dongola to Al-Azhar Mosque in Cairo.",
+      "Edited and published the litanies, epistles, and hagiography of Ahmad ibn Idris."
+    ],
+    "transmissionRoleLabel": "Azhari Hadith Master & Reviver of the Idrisi Textual Heritage",
+    "verificationStatus": "verified"
+  }
+]

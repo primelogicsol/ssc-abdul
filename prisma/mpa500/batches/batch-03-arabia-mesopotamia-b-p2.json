@@ -1,0 +1,1157 @@
+[
+  {
+    "alternateNames": [
+      "Ahmad ibn Muhammad al-Nuri",
+      "Ibn al-Baghawi",
+      "Amir al-Qulub"
+    ],
+    "archiveId": "SSC-MPA-0150",
+    "biography": "Abu al-Husayn Ahmad ibn Muhammad al-Nuri (c. 840–907) was a central master of the Baghdad Sufi circle renowned for his theology of ardent divine love (ishq), altruistic ethics, and spiritual psychology.",
+    "birthPlace": "Baghdad, Abbasid Caliphate",
+    "birthYear": 840,
+    "birthYearApprox": true,
+    "burialLocation": "Shuniziyya Cemetery, Baghdad, Iraq",
+    "chronologyNote": "c. 226–295 AH / c. 840–907 CE",
+    "civilizationalImpacts": [
+      "Established the earliest surviving concentric model of the heart (sadr, qalb, fu'ad, lubb) in Islamic mysticism.",
+      "Defended Sufi brotherhood during the 877–878 Ghulam Khalil trial, shaping classical ethics of chivalry (futuwwa)."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      }
+    ],
+    "deathYear": 907,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Maqamat al-Qulub (fourfold topology of the heart)",
+      "Ishq (passionate divine love and mutual yearning)",
+      "Ithar (radical altruistic preference of brethren)",
+      "Mushahada (direct contemplative witnessing of God)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Spiritual Psychology Treatise",
+          "note": "Preserved in multiple manuscripts and edited by Paul Nwyia (1968); outlines four concentric chambers of the heart.",
+          "originalTitle": "مقامات القلوب",
+          "title": "Maqamat al-Qulub (Stations of the Hearts)"
+        }
+      ],
+      "civilizationalInfluence": "Al-Nuri's concentric topology of the heart (breast, heart, inner heart, and innermost kernel) laid the structural foundation for later Sufi psychological manuals by al-Hakim al-Tirmidhi, al-Ghazali, and Ruzbihan Baqli. His bold use of ishq (passionate love) to describe the reciprocal bond between humanity and God opened the conceptual pathway for Persian and Arabic love mysticism, while his self-sacrificial defense of his companions during the Ghulam Khalil inquisition became an enduring archetype of Sufi ethical solidarity (ithar).",
+      "contemporaryRelevance": "Modern scholarship on Islamic psychology, contemplative phenomenology, and virtue ethics studies Maqamat al-Qulub as an early, richly symbolic map of interior consciousness and altruistic moral agency.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu Bakr al-Shibli",
+          "relationship": "Junior Baghdad companion and transmitter of ecstatic sayings",
+          "slug": "abu-bakr-al-shibli"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu Saʿid ibn al-Aʿrabi",
+          "relationship": "Baghdad student and transmitter of early Iraqi Sufi reports",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Medieval jurists and sober Sufis debated al-Nuri's provocative assertion that he was a passionate lover (ʿashiq) of God, which he qualified by explaining that human love arises only through God's prior unveiling without implying corporeal union.",
+        "historicalEvidence": "Al-Nuri's historical career in Baghdad and Raqqa, his trial under the Abbasid caliph al-Muʿtamid during Ghulam Khalil's 877–878 persecution, and his authorship of Maqamat al-Qulub are solidly attested across tenth- and eleventh-century sources and surviving manuscripts.",
+        "philosophicalCommentary": "Paul Nwyia and Annemarie Schimmel analyzed al-Nuri's architectural and garden metaphors of the heart as a decisive shift from early ascetic moralism toward symbolic phenomenology of mystical experience.",
+        "traditionalNarrative": "Hagiographical accounts attribute his epithet 'al-Nuri' to miraculous light radiating from his night vigils or his penetrating discernment into inner thoughts, and recount his death after walking barefoot into freshly cut reed beds while entranced by mystical verse."
+      },
+      "extendedBiography": "Born in Baghdad to a family of Khurasani origin, Ahmad ibn Muhammad al-Nuri studied under Sari al-Saqati and Muhammad al-Qassab alongside his peer Abu al-Qasim al-Junayd. During the 877–878 trial instigated by Ghulam Khalil, al-Nuri famously offered his own life before the Abbasid court to save his fellow mystics, securing their acquittal through his integrity and legal eloquence.\n\nContrasting with Junayd's cautious sobriety, al-Nuri articulated an ecstatic mysticism of passionate love (ishq) and contemplative witnessing. After years of ascetic retreat in Raqqa, he returned to Baghdad and composed Maqamat al-Qulub (Stations of the Hearts), a foundational fourfold topology of the heart that shaped classical Sufi psychology.",
+      "historicalControversies": "In 877–878 CE, the Hanbali-leaning popular preacher Ghulam Khalil denounced al-Nuri and fellow Baghdad Sufis for heresy (zandaqa) due to their use of passionate love terminology (ishq) and audition sessions (samaʿ). Brought before the chief qadi Ismaʿil ibn Ishaq, al-Nuri disarmed the accusation through orthodox theological precision and altruistic readiness for martyrdom, though he maintained critical tension with Junayd over public versus guarded spiritual expression.",
+      "majorTeachings": [
+        "Sufism is neither formalistic ritual nor discursive science, but noble character traits (akhlaq) modeled on divine attributes and selfless preference of others (ithar).",
+        "The human heart comprises four concentric chambers—sadr (Islam), qalb (faith), fu'ad (gnosis), and lubb (pure tawhid)—irrigated by divine grace.",
+        "Passionate love (ishq) signifies tearing away the veils of selfhood in ardent longing for contemplative witnessing of the Real."
+      ],
+      "manuscriptsTextualHeritage": "Al-Nuri's treatise Risalat Maqamat al-Qulub survives in Istanbul manuscripts (notably Şehid Ali Paşa and Laleli collections) and was critically edited by Paul Nwyia in Mélanges de l'Université Saint-Joseph (1968). Numerous poetic verses and aphorisms attributed to him are preserved in al-Sarraj's Kitab al-Lumaʿ, al-Kalabadhi's Taʿarruf, and al-Sulami's Tabaqat al-Sufiyya.",
+      "philosophicalContributions": [
+        "Formulated a four-tiered subtle anatomy of interiority linking epistemological faculties directly to Qur'anic terminology of the heart.",
+        "Defended affective, ecstatic cognition and poetic audition (samaʿ) as authentic modes of experiential knowledge alongside sober theological reflection."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu al-Husayn al-Nuri, Textes mystiques inédits d'Abu-l-Hasan al-Nuri (Maqamat al-Qulub), ed. Paul Nwyia, Mélanges de l'Université Saint-Joseph 44 (1968): 117–154.",
+          "note": "Critical Arabic edition of al-Nuri's surviving psychological treatise.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Abu Nasr al-Sarraj al-Tusi, Kitab al-Lumaʿ fi al-Tasawwuf, ed. R. A. Nicholson (Leiden: Brill, 1914).",
+          "note": "Primary tenth-century record of al-Nuri's ecstatic sayings, trial, and death.",
+          "sourceType": "Classical Sufi Manual"
+        },
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyya, ed. Johannes Pedersen (Leiden: Brill, 1960).",
+          "note": "Foundational biographical entry preserving al-Nuri's Iraqi transmission lines.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Paul Nwyia",
+          "publication": "Dar el-Machreq",
+          "title": "Exégèse coranique et langage mystique: Nouvel essai sur le lexique technique des mystiques musulmans",
+          "year": "1970"
+        },
+        {
+          "author": "Ahmet T. Karamustafa",
+          "publication": "Edinburgh University Press",
+          "title": "Sufism: The Formative Period",
+          "year": "2007"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "al-Nuri, Abu 'l-Husayn",
+          "year": "1995"
+        }
+      ],
+      "spiritualPractices": [
+        "Audition of spiritual poetry (samaʿ) leading to ecstatic rapture (wajd) and self-forgetfulness.",
+        "Altruistic service and voluntary poverty prioritizing companions' welfare over personal comfort (ithar)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Sari al-Saqati",
+          "relationship": "Primary Baghdad Sufi master and spiritual mentor",
+          "slug": "sari-al-saqati"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Muhammad ibn ʿAli al-Qassab",
+          "relationship": "Baghdad ascetic teacher",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Ahmad ibn Abi al-Hawari",
+          "relationship": "Syrian ascetic transmitter whom al-Nuri met",
+          "slug": "ahmad-ibn-abi-al-hawari"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Maʿruf al-Karkhi → Sari al-Saqati → Abu al-Husayn al-Nuri → Baghdad circle transmitters (al-Shibli, Ibn al-Aʿrabi)",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Formative Baghdad Sufi Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Amir al-Qulub (Prince of Hearts)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "First-generation pillar of the classical Baghdad Sufi circle alongside Abu al-Qasim al-Junayd.",
+        "isDisputed": false,
+        "role": "Principal Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu al-Husayn al-Nuri",
+    "originalScriptName": "أبو الحسين النوري",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Maqamat al-Qulub (Stations of the Hearts, authored treatise)",
+      "Abu Nasr al-Sarraj, Kitab al-Lumaʿ fi al-Tasawwuf",
+      "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyya"
+    ],
+    "regionSlug": "baghdad-eiw",
+    "residenceCenters": [
+      "Baghdad",
+      "Raqqa"
+    ],
+    "shortSummary": "Celebrated Baghdad mystic, ecstatic companion of Junayd, and author of the foundational psychological treatise Maqamat al-Qulub.",
+    "slug": "abu-al-husayn-al-nuri",
+    "teachingCenters": [
+      "Baghdad",
+      "Raqqa"
+    ],
+    "themes": [
+      "qalb-spiritual-heart",
+      "divine-love-devotion",
+      "spiritual-psychology",
+      "sama-sacred-music",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Initiated in Baghdad by Sari al-Saqati alongside his lifelong peer Abu al-Qasim al-Junayd.",
+      "Sayings and psychology transmitted via al-Sarraj, al-Kalabadhi, and al-Sulami."
+    ],
+    "transmissionRoleLabel": "Baghdad Ecstatic Master & Theorist of the Heart",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu ʿAbd Allah ʿAmr ibn ʿUthman al-Makki",
+      "Amr ibn Uthman al-Makki"
+    ],
+    "archiveId": "SSC-MPA-0151",
+    "biography": "ʿAmr ibn ʿUthman al-Makki (d. c. 909) was a prominent jurist, hadith scholar, and Sufi theorist associated with Mecca and Baghdad who systematized early doctrines of divine love and primordial election.",
+    "birthPlace": "Mecca, Hijaz (or Baghdad)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Baghdad, Iraq",
+    "chronologyNote": "d. c. 291 or 297 AH / c. 904–910 CE",
+    "civilizationalImpacts": [
+      "Authored one of the earliest systematic Arabic prose treatises on mystical love and pre-eternal election.",
+      "Bridged Hijazi hadith scholarship and Baghdad Sufi psychology across Mecca, Iraq, and western Persia."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 909,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Pre-eternal covenant and cosmology of divine love",
+      "Layered awakening of qalb, ruh, and sirr to God",
+      "Uns (intimate familiarity and awe before the Real)",
+      "Esoteric discipline and concealment of inner states"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Attested (Preserved in Fragments)",
+          "genre": "Mystical Theology Treatise",
+          "note": "Extensive citations preserved in Ruzbihan Baqli's Sharh-i Shathiyyat, al-Sarraj's Kitab al-Lumaʿ, and al-Daylami's ʿAtf al-Alif.",
+          "originalTitle": "كتاب المحبة",
+          "title": "Kitab al-Mahabba (The Book of Divine Love)"
+        }
+      ],
+      "civilizationalInfluence": "Al-Makki's Kitab al-Mahabba provided classical Sufism with an elaborate cosmological account of how God created the hearts, spirits, and inmost consciousnesses (asrar) in successive stages of light and pre-eternal love before the Day of the Covenant (alastu). His synthesis of traditionalist theology with mystical psychology influenced Abu Nasr al-Sarraj, Abu al-Hasan al-Daylami, and Ruzbihan Baqli, while his dispute with his former pupil al-Hallaj helped define the ethical boundaries of esoteric discretion in Sunni Sufism.",
+      "contemporaryRelevance": "Historians of early Islamic thought examine al-Makki's surviving fragments to reconstruct pre-Hallajian theories of divine love, subtle anthropology, and the interplay between Hijazi traditionalism and Iraqi mysticism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Husayn ibn Mansur al-Hallaj",
+          "relationship": "Early student for eighteen months in Baghdad/Basra prior to their doctrinal estrangement",
+          "slug": "mansur-al-hallaj"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu Saʿid ibn al-Aʿrabi",
+          "relationship": "Meccan companion and major transmitter of Hijazi-Baghdad Sufism",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "ʿAli ibn Sahl al-Isfahani",
+          "relationship": "Associate during al-Makki's teaching sojourn in Isfahan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Biographers record conflicting death dates (291, 296, or 297 AH) and debate the precise theological reasons for his opposition to al-Hallaj—whether due to al-Hallaj's marriage into Abu Yaʿqub al-Aqtaʿ's circle or his public disclosure of mystical secrets.",
+        "historicalEvidence": "His companionship with al-Kharraz and al-Junayd, judicial appointment in Jeddah, travels to Isfahan, and authorship of prose treatises on Sufi doctrine are well documented by al-Sarraj, al-Sulami, Abu Nuʿaym, and al-Khatib al-Baghdadi.",
+        "philosophicalCommentary": "Louis Massignon, Carl Ernst, and Richard Gramlich reconstructed al-Makki's cosmology of love from al-Daylami and Baqli, demonstrating its sophisticated hierarchy of subtle faculties (qulub, arwah, asrar).",
+        "traditionalNarrative": "Later hagiographies portray al-Makki's rebuke of the young al-Hallaj—reportedly cursing him when he claimed he could compose words matching the Qur'an or divulged guarded writings—as a prophetic foreshadowing of al-Hallaj's eventual execution."
+      },
+      "extendedBiography": "Trained in the Hijaz and Iraq under Abu Saʿid al-Kharraz and Abu al-Qasim al-Junayd, ʿAmr ibn ʿUthman al-Makki bridged traditionalist Islamic scholarship and classical Baghdad Sufism. Serving briefly as chief judge in Jeddah and teaching in Mecca, Isfahan, and Baghdad, he also briefly instructed the young Husayn ibn Mansur al-Hallaj before breaking with him over questions of esoteric disclosure and spiritual discipline.\n\nAl-Makki was among the prolific prose writers of formative Sufism, most notably composing Kitab al-Mahabba (The Book of Love), preserved in substantial fragments by Abu Nasr al-Sarraj and Ruzbihan Baqli. In it, he formulated a sophisticated cosmology of pre-eternal love, tracing how the soul layers of heart, spirit, and secret consciousness progressively awaken to divine intimacy.",
+      "historicalControversies": "Al-Makki faced opposition from rigid literalists in Mecca and Isfahan over his esoteric treatises, while within Sufi ranks he broke sharply with his pupil al-Hallaj, writing cautionary letters warning masters in Khuzistan against al-Hallaj's indiscreet claims. Conversely, strict ascetics criticized his willingness to accept an official appointment as qadi of Jeddah, though his defenders emphasized his incorruptible adherence to the shariʿa.",
+      "majorTeachings": [
+        "God created hearts, spirits, and inmost secrets in distinct pre-eternal epochs of light, testing each rank with progressive unveilings of divine love prior to earthly embodiment.",
+        "True spiritual intimacy (uns) must remain inseparable from reverential awe (hayba) and strict observance of the outward Law.",
+        "Mystical states and subtle sciences (ʿulum al-batin) require disciplined discretion and must only be disclosed to qualified initiates."
+      ],
+      "manuscriptsTextualHeritage": "Although al-Makki's treatises no longer survive as independent codices, extensive verbatim quotations from his Kitab al-Mahabba are preserved in Abu al-Hasan al-Daylami's tenth-century Kitab ʿAtf al-Alif al-Maʾluf ʿala al-Lam al-Maʿtuf, Abu Nasr al-Sarraj's Kitab al-Lumaʿ, and Ruzbihan Baqli's Persian Sharh-i Shathiyyat.",
+      "philosophicalContributions": [
+        "Articulated an early emanationist-like hierarchy of subtle consciousness (qalb, ruh, sirr) tied to the Qur'anic primordial covenant (Q 7:172).",
+        "Synthesized traditionalist Sunni theology of divine attributes with an experiential epistemology of love and spiritual patience."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu al-Hasan ʿAli ibn Muhammad al-Daylami, Kitab ʿAtf al-Alif al-Maʾluf ʿala al-Lam al-Maʿtuf, ed. J.-C. Vadet (Cairo: IFAO, 1962).",
+          "note": "Preserves long verbatim extracts from al-Makki's Kitab al-Mahabba.",
+          "sourceType": "Classical Philosophical-Sufi Anthology"
+        },
+        {
+          "citation": "Abu Nasr al-Sarraj al-Tusi, Kitab al-Lumaʿ fi al-Tasawwuf, ed. R. A. Nicholson (Leiden: Brill, 1914).",
+          "note": "Cites al-Makki's definitions of stations, ecstasy, and theological ethics.",
+          "sourceType": "Classical Sufi Manual"
+        },
+        {
+          "citation": "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ wa-Tabaqat al-Asfiyaʾ, 10 vols. (Cairo, 1932–1938), vol. 10.",
+          "note": "Biographical and hadith transmission record for al-Makki.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Louis Massignon",
+          "publication": "Princeton University Press (trans. Herbert Mason)",
+          "title": "The Passion of al-Hallaj: Mystic and Martyr of Islam",
+          "year": "1982"
+        },
+        {
+          "author": "Ahmet T. Karamustafa",
+          "publication": "Edinburgh University Press",
+          "title": "Sufism: The Formative Period",
+          "year": "2007"
+        },
+        {
+          "author": "B. Radtke",
+          "publication": "Encyclopaedia of Islam, THREE (Brill)",
+          "title": "ʿAmr b. ʿUthman al-Makki",
+          "year": "2009"
+        }
+      ],
+      "spiritualPractices": [
+        "Sanctuary residence (mujawara) and devotional vigil at the Kaʿba in Mecca.",
+        "Disciplined self-examination (muhasaba) and guarded silence regarding higher mystical stations."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Qasim al-Junayd",
+          "relationship": "Principal Baghdad Sufi master and doctrinal mentor",
+          "slug": "junayd-al-baghdadi"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu Saʿid al-Kharraz",
+          "relationship": "Early teacher in mystical psychology and annihilation (fanaʾ)",
+          "slug": "abu-said-al-kharraz"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sari al-Saqati → Abu al-Qasim al-Junayd & Abu Saʿid al-Kharraz → ʿAmr ibn ʿUthman al-Makki → Abu Saʿid ibn al-Aʿrabi",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Baghdad–Mecca Formative Sufi Network"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Shaykh al-Haram wa-ʿAlim al-Mahabba",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Major scholar-mystic linking Junayd's Baghdad circle with the Meccan Haramayn tradition.",
+        "isDisputed": false,
+        "role": "Early Theorist & Transmitter",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "ʿAmr ibn ʿUthman al-Makki",
+    "originalScriptName": "عمرو بن عثمان المكي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Kitab al-Mahabba (preserved in Baqli and al-Sarraj)",
+      "Abu Nasr al-Sarraj, Kitab al-Lumaʿ fi al-Tasawwuf",
+      "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ"
+    ],
+    "regionSlug": "hijaz",
+    "residenceCenters": [
+      "Mecca",
+      "Jeddah",
+      "Baghdad",
+      "Isfahan"
+    ],
+    "shortSummary": "Early Sufi scholar and disciple of Junayd who authored pioneering treatises on divine love, spiritual intimacy, and mystical ethics.",
+    "slug": "amr-ibn-uthman-al-makki",
+    "teachingCenters": [
+      "Mecca",
+      "Baghdad",
+      "Isfahan"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "sirr-inmost-consciousness",
+      "qalb-spiritual-heart",
+      "hadith-prophetic-piety",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Disciple of al-Junayd and al-Kharraz; taught in Mecca, Baghdad, and Isfahan.",
+      "Fragments of his Kitab al-Mahabba preserved by al-Sarraj and Ruzbihan Baqli."
+    ],
+    "transmissionRoleLabel": "Sufi Theologian & Author on Divine Love",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu Muhammad Ruwaym ibn Ahmad ibn Yazid al-Baghdadi",
+      "Abu al-Hasan Ruwaym"
+    ],
+    "archiveId": "SSC-MPA-0152",
+    "biography": "Abu Muhammad Ruwaym ibn Ahmad (d. 915) was an influential first-generation master of the Baghdad Sufi circle, combining distinction in Zahiri jurisprudence and Qur'anic sciences with radical inner poverty.",
+    "birthPlace": "Baghdad, Abbasid Caliphate",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Baghdad, Iraq",
+    "chronologyNote": "d. 303 AH / 915 CE",
+    "civilizationalImpacts": [
+      "Demonstrated the compatibility of strict scriptural jurisprudence and judicial office with advanced Sufism.",
+      "Shaped southern Persian mysticism through his direct initiation and training of Ibn Khafif of Shiraz."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 915,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tawhid as effacement of human traits in eternity",
+      "Tawakkul grounded in trust in the divine promise",
+      "Inward detachment amidst worldly legal service",
+      "Futuwwa as excusing brethren without self-regard"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Attested (Lost)",
+          "genre": "Qur'anic Sciences / Legal-Mystical Critique",
+          "note": "Attested by Ibn al-Nadim and classical biographers (including Ghalat al-Wajidin on errors of ecstatics), though surviving only in tabaqat citations.",
+          "originalTitle": "غلط الواجدين",
+          "title": "Ghalat al-Wajidin (The Errors of the Ecstatics)"
+        }
+      ],
+      "civilizationalInfluence": "Ruwaym exemplified the learned jurist-mystic within formative Baghdad Sufism, demonstrating that mastery of Qur'anic readings (qiraʾat) and Zahiri law harmonized with profound experiential tawhid. Through his prized disciple Abu ʿAbd Allah ibn Khafif, Ruwaym's balanced ethos of legal rigor, anti-ostentatious sincerity, and radical inner poverty became foundational to the Sufi institutional culture of Shiraz and Fars.",
+      "contemporaryRelevance": "Scholars of Islamic law and mysticism study Ruwaym's career to challenge modern binaries separating literalist Zahiri jurisprudence from contemplative Sufism, highlighting his critique of performative asceticism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu ʿAbd Allah ibn Khafif al-Shirazi",
+          "relationship": "Principal disciple who carried Ruwaym's teachings to Shiraz",
+          "slug": "ibn-khafif-al-shirazi"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Jaʿfar al-Khuldi",
+          "relationship": "Baghdad disciple and major historiographical transmitter",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu al-Hasan ʿAli ibn Bundar al-Sayrafi",
+          "relationship": "Nishapuri student who transmitted Ruwaym's sayings to Khurasan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later Sufi compilers debated whether Ruwaym's acceptance of deputy judicial office under the chief qadi Ismaʿil ibn Ishaq compromised his earlier asceticism or deliberately veiled his high spiritual station beneath ordinary civic duty.",
+        "historicalEvidence": "Ruwaym's training in Zahiri fiqh under Dawud ibn ʿAli al-Isfahani, his expertise in Qur'anic recitation under Idris ibn ʿAbd al-Karim al-Haddad, his survival of the 877–878 Ghulam Khalil trial, and his death in Baghdad in 303/915 are firmly attested in Tarikh Baghdad and Tabaqat al-Sufiyya.",
+        "philosophicalCommentary": "Richard Gramlich and Ahmet Karamustafa highlight Ruwaym's aphorisms on tawhid and futuwwa as foundational statements of Junaydian sobriety infused with Malamati-like suspicion of pious pretension.",
+        "traditionalNarrative": "Classical anecdotes relate that al-Junayd praised Ruwaym by remarking, 'We were busy wearing out ourselves in asceticism while Ruwaym was busy while appearing at ease,' honoring his hidden detachment amid public life."
+      },
+      "extendedBiography": "A native of Baghdad and close associate of Abu al-Qasim al-Junayd, Abu Muhammad Ruwaym ibn Ahmad mastered Qur'anic recitation and studied jurisprudence directly under Dawud ibn ʿAli al-Isfahani, founder of the Zahiri legal school. Surviving the 877–878 Ghulam Khalil inquisition alongside Junayd and Nuri, he later accepted judicial deputyship in Baghdad without abandoning his commitment to inward non-attachment.\n\nIn Sufi doctrinal history, Ruwaym formulated classic definitions of tawhid as the effacement of human vestiges before divine eternity, and of tawakkul (trust in God) grounded in divine promise rather than ascetic ostentation. Through disciples such as Ibn Khafif of Shiraz and Jaʿfar al-Khuldi, his synthesis of scriptural fidelity and self-critical sincerity spread into Fars and Khurasan.",
+      "historicalControversies": "After surviving the Ghulam Khalil trial of 877–878, Ruwaym later accepted an administrative-judicial deputyship under the Abbasid chief qadi Ismaʿil ibn Ishaq and lived comfortably. Some strict renunciants, including his friend ʿAbd Allah ibn Khubayq's circle and initially Ibn Khafif, questioned his worldly attire, prompting classical masters like Junayd and Ibn ʿAtaʾ to defend Ruwaym's inward detachment as superior to ostentatious poverty.",
+      "majorTeachings": [
+        "Tawhid is the effacement of human traces (mahw athar al-bashariyya) and the isolation of Divinity in pre-eternal majesty.",
+        "True trust in God (tawakkul) relies on God's pre-eternal care and promise rather than displaying outward destitution or refusing lawful means.",
+        "Spiritual chivalry (futuwwa) requires excusing one's companions for every fault without ever demanding that they excuse oneself."
+      ],
+      "manuscriptsTextualHeritage": "No independent manuscripts of Ruwaym's writings survive, though bibliographers attribute to him a critique of false ecstatic claims (Ghalat al-Wajidin). His doctrinal definitions, exegetical remarks, and poetry were extensively recorded by Jaʿfar al-Khuldi and preserved in al-Sarraj's Kitab al-Lumaʿ, al-Sulami's Tabaqat al-Sufiyya and Haqaʾiq al-Tafsir, and al-Qushayri's Risala.",
+      "philosophicalContributions": [
+        "Defined mystical monotheism (tawhid) in apophatic terms of erasing contingent human agency before unconditioned divine reality.",
+        "Developed a subtle critique of spiritual narcissism in asceticism and ecstatic states, warning against attachment to pious reputation."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyya, ed. Johannes Pedersen (Leiden: Brill, 1960), 170–175.",
+          "note": "Core biographical entry and collection of Ruwaym's doctrinal sayings.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Abu Nasr al-Sarraj al-Tusi, Kitab al-Lumaʿ fi al-Tasawwuf, ed. R. A. Nicholson (Leiden: Brill, 1914).",
+          "note": "Preserves Ruwaym's definitions of tawhid, tawakkul, and critique of errant ecstatics.",
+          "sourceType": "Classical Sufi Manual"
+        },
+        {
+          "citation": "Abu Bakr Ahmad ibn ʿAli al-Khatib al-Baghdadi, Tarikh Baghdad, ed. Bashshar ʿAwwad Maʿruf (Beirut: Dar al-Gharb al-Islami, 2001).",
+          "note": "Documents Ruwaym's training in Qur'anic sciences, hadith, and Zahiri law.",
+          "sourceType": "Historical Chronicle & Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Richard Gramlich",
+          "publication": "Franz Steiner Verlag",
+          "title": "Alte Vorbilder des Sufitums, Zweiter Teil: Scheiche des Iraq und Persiens",
+          "year": "1996"
+        },
+        {
+          "author": "Ahmet T. Karamustafa",
+          "publication": "Edinburgh University Press",
+          "title": "Sufism: The Formative Period",
+          "year": "2007"
+        },
+        {
+          "author": "Florian Sobieroj",
+          "publication": "Gibb Memorial Trust",
+          "title": "Ibn Khafif aš-Širazi und seine Schrift zur Novizenerziehung (Kitab al-Iqtisad)",
+          "year": "1998"
+        }
+      ],
+      "spiritualPractices": [
+        "Concealment of inner poverty and spiritual rank behind ordinary civic and scholarly livelihood.",
+        "Contemplative Qur'anic recitation grounded in formal mastery of canonical qiraʾat."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Qasim al-Junayd",
+          "relationship": "Senior Baghdad Sufi companion and spiritual mentor",
+          "slug": "junayd-al-baghdadi"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Dawud ibn ʿAli al-Isfahani",
+          "relationship": "Teacher in Zahiri jurisprudence in Baghdad",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Hamdis al-Qattan",
+          "relationship": "Early Baghdad Sufi mentor",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sari al-Saqati → Abu al-Qasim al-Junayd → Ruwaym ibn Ahmad → Ibn Khafif al-Shirazi & Jaʿfar al-Khuldi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Baghdad–Shiraz Formative Sufi Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Faqih al-Taʾifa wa-Qudwat al-ʿArifin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Leading jurist-mystic of the first-generation classical Baghdad Sufi school.",
+        "isDisputed": false,
+        "role": "Principal Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Ruwaym ibn Ahmad",
+    "originalScriptName": "رويم بن أحمد البغدادي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyya",
+      "Abu Nasr al-Sarraj, Kitab al-Lumaʿ fi al-Tasawwuf",
+      "Abu Bakr al-Khatib al-Baghdadi, Tarikh Baghdad"
+    ],
+    "regionSlug": "baghdad-eiw",
+    "residenceCenters": [
+      "Baghdad"
+    ],
+    "shortSummary": "Prominent Baghdad Sufi master and Zahiri jurist celebrated for uniting legal scholarship with inner detachment and trust in God.",
+    "slug": "ruwaym-ibn-ahmad",
+    "teachingCenters": [
+      "Baghdad"
+    ],
+    "themes": [
+      "tawhid-divine-unity",
+      "jurisprudence-fiqh",
+      "asceticism-renunciation",
+      "adab-spiritual-etiquette",
+      "malamati-self-effacement"
+    ],
+    "transmissionNotes": [
+      "Principal Baghdad master alongside al-Junayd and Zahiri jurist under Dawud al-Isfahani.",
+      "Transmitted Baghdad teachings to Shiraz and Khurasan through Ibn Khafif and al-Khuldi."
+    ],
+    "transmissionRoleLabel": "Zahiri Jurist & Baghdad Sufi Master",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu Bakr Dulaf ibn Jahdar al-Shibli",
+      "Jaʿfar ibn Yunus al-Shibli"
+    ],
+    "archiveId": "SSC-MPA-0153",
+    "biography": "Abu Bakr Dulaf ibn Jahdar al-Shibli (861–946) was a leading master of the Baghdad Sufi tradition, famed for renouncing Abbasid court office to follow Junayd and articulate tawhid through paradoxical verse.",
+    "birthPlace": "Baghdad or Samarra, Abbasid Caliphate",
+    "birthYear": 861,
+    "birthYearApprox": false,
+    "burialLocation": "Khayzuran Cemetery, Baghdad, Iraq",
+    "chronologyNote": "247–334 AH / 861–946 CE",
+    "civilizationalImpacts": [
+      "Canonized the poetic and paradoxical idiom of classical Sufism across Arabic and Persian mystical literature.",
+      "Served as a pivotal link in major Sufi silsilas connecting Junayd's Baghdad school to Khurasan and global orders."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 946,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Radical tawhid beyond dualistic self-reference",
+      "Isharat (paradoxical allusions to ineffable states)",
+      "Wajd and sukr (ecstatic rapture and intoxication)",
+      "Total effacement of ego-attachment in divine jealousy"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Al-Shibli became one of the most frequently quoted figures in the entire Sufi canon, bridging the sober doctrinal synthesis of al-Junayd and the ecstatic intensity of al-Hallaj. His symbolic acts, luminous Arabic verses, and elliptical allusions (isharat) deeply shaped the classical manuals of al-Sarraj, al-Qushayri, and Hujwiri as well as the Persian poetry of Sanai, ʿAttar, and Rumi, while his initiatic line starting from Junayd appears in the foundational silsilas of numerous major Sufi orders.",
+      "contemporaryRelevance": "Literary historians, philosophers of religion, and scholars of Islamic psychiatry and mysticism study al-Shibli's maristan (hospital) discourses to explore sacred madness ('wise fools'), apophatic paradox, and the poetics of divine unity.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Qasim al-Nasrabadhi",
+          "relationship": "Principal Khurasani disciple and transmitter of Shibli's teachings to Nishapur",
+          "slug": "abu-al-qasim-al-nasrabadhi"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu Nasr al-Sarraj al-Tusi",
+          "relationship": "Transmitter and compiler of Shibli's sayings in Kitab al-Lumaʿ",
+          "slug": "abu-nasr-al-sarraj"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu al-Hasan al-Husri",
+          "relationship": "Baghdad successor who continued Shibli's radical teaching on tawhid",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the extent to which al-Shibli's eccentric behavior and hospital confinements after 922 represented involuntary ecstatic overwhelm (ghalaba) versus a deliberate strategy of holy folly protecting him from the political fate of al-Hallaj.",
+        "historicalEvidence": "His Transoxanian aristocratic family background from Usrushana, his service as Abbasid chamberlain and governor of Damavand, his conversion and discipleship under Khayr al-Nassaj and al-Junayd, his mastery of Maliki fiqh and hadith, and his death in Baghdad in Dhu al-Hijja 334 / July 946 are copiously documented by contemporary witnesses in Tarikh Baghdad and Kitab al-Lumaʿ.",
+        "philosophicalCommentary": "Kenneth Avery, Florian Sobieroj, and Carl Ernst analyze al-Shibli's paradoxical utterances (shathiyyat) and symbolic gestures not as irrationality, but as rigorous performative critiques of ego-centered religiosity in the face of absolute divine unity.",
+        "traditionalNarrative": "Hagiographies recount his public penance in Damavand asking pardon from every inhabitant, Junayd instructing him to beg in Baghdad's markets for a year to crush his aristocratic pride, and his sorrowful remark beneath al-Hallaj's gibbet that both drank from one cup, though Hallaj divulged the secret while Shibli's perceived madness saved him."
+      },
+      "extendedBiography": "Born into a high-ranking Transoxanian family at the Abbasid court, Dulaf ibn Jahdar al-Shibli served as governor of Damavand before undergoing a decisive conversion at an assembly of Khayr al-Nassaj. Directed to Abu al-Qasim al-Junayd, he endured rigorous spiritual discipline alongside Maliki legal study, emerging as the preeminent master of tenth-century Baghdad Sufism.\n\nAfter the 922 execution of his peer al-Hallaj, al-Shibli adopted ecstatic, paradoxical comportment that periodically resulted in confinement in Baghdad's hospital, where scholars visited to record his allusions (isharat) and poetry. Though he left no written works, his sayings preserved by al-Sarraj and al-Nasrabadhi decisively shaped classical Sufi metaphysics and poetics.",
+      "historicalControversies": "During the 922 trial and execution of al-Hallaj, al-Shibli publicly distanced himself from al-Hallaj's open disclosure of divine secrets while privately mourning their shared mystical intoxication. His provocative public acts—such as burning costly aromatics or garments to strip away subtle attachments and uttering bold theopathic paradoxes—drew scrutiny from literalist theologians, yet his recognized mastery of Maliki law (memorizing Malik's Muwattaʾ) and intermittent classification as ecstatically overwhelmed insulated him from prosecution.",
+      "majorTeachings": [
+        "True Sufism is burning lightning and total effacement of every attachment between the servant and the Real, leaving neither trace of self nor consciousness of renunciation.",
+        "Whoever answers questions concerning tawhid through discursive expressions merely describes his own limited state, for genuine unity annihilates dualistic speech.",
+        "Divine jealousy (ghayra) tolerates no rival object of reliance—neither worldly status, ascetic pride, nor desire for created paradise—within the mystic's heart."
+      ],
+      "manuscriptsTextualHeritage": "Al-Shibli authored no written treatises, explicitly favoring living oral utterance over textual fixation. Hundreds of his Arabic aphorisms, exegetical allusions, and classical love poems used in mystical audition were recorded directly from his circle by Abu al-Qasim al-Nasrabadhi, Ibn Khafif, Jaʿfar al-Khuldi, and Abu Bakr al-Razi, forming core chapters of al-Sarraj's Kitab al-Lumaʿ, al-Sulami's Tabaqat al-Sufiyya, and al-Qushayri's Risala, alongside a later compiled Diwan.",
+      "philosophicalContributions": [
+        "Perfected the method of mystical allusion (ishara) to express non-dual awareness of divine unity where propositional theology reaches contradiction.",
+        "Transformed secular courtly Arabic ghazal imagery into a sophisticated symbolic vocabulary for annihilation (fanaʾ) and divine longing."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu Nasr al-Sarraj al-Tusi, Kitab al-Lumaʿ fi al-Tasawwuf, ed. R. A. Nicholson (Leiden: Brill, 1914).",
+          "note": "Contains extensive first-hand transmissions of al-Shibli's aphorisms, verses, and ecstatic states.",
+          "sourceType": "Classical Sufi Manual"
+        },
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyya, ed. Johannes Pedersen (Leiden: Brill, 1960), 337–348.",
+          "note": "Authoritative Nishapuri biographical entry compiled via al-Nasrabadhi.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Abu Bakr Ahmad ibn ʿAli al-Khatib al-Baghdadi, Tarikh Baghdad, ed. Bashshar ʿAwwad Maʿruf (Beirut: Dar al-Gharb al-Islami, 2001), vol. 16.",
+          "note": "Detailed historical record of Shibli's courtly lineage, legal learning, hospital visits, and death.",
+          "sourceType": "Historical Chronicle & Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Kenneth Avery",
+          "publication": "Routledge",
+          "title": "Shibli: His Life and Thought in the Sufi Tradition",
+          "year": "2014"
+        },
+        {
+          "author": "Florian Sobieroj",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "al-Shibli, Abu Bakr Dulaf b. Djahdar",
+          "year": "1997"
+        },
+        {
+          "author": "Richard Gramlich",
+          "publication": "Franz Steiner Verlag",
+          "title": "Alte Vorbilder des Sufitums, Erster Teil: Scheiche des Westens",
+          "year": "1995"
+        }
+      ],
+      "spiritualPractices": [
+        "Extreme vigils and austere mortification of the lower self (mujahada) to break aristocratic egoism.",
+        "Poetic recitation and contemplative audition (samaʿ) culminating in ecstatic stillness and rapture (wajd)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Qasim al-Junayd",
+          "relationship": "Primary Sufi master and spiritual director in Baghdad",
+          "slug": "junayd-al-baghdadi"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Khayr al-Nassaj",
+          "relationship": "Baghdad ascetic master whose assembly catalyzed Shibli's conversion",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sari al-Saqati → Abu al-Qasim al-Junayd → Abu Bakr al-Shibli → Abu al-Qasim al-Nasrabadhi → Abu ʿAbd al-Rahman al-Sulami",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Baghdad–Khurasan Classical Sufi Lineage"
+        },
+        {
+          "chainSummary": "Abu al-Qasim al-Junayd → Abu Bakr al-Shibli → ʿAbd al-Wahid al-Tamimi → later Qadiri and institutional tariqa silsilas",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Classical Iraqi Tariqa Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Taj al-ʿArifin (Crown of the Gnostics)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Preeminent tenth-century Baghdad master and key bridge from Junayd to later institutional silsilas.",
+        "isDisputed": false,
+        "role": "Principal Master & Transmitter",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu Bakr al-Shibli",
+    "originalScriptName": "أبو بكر الشبلي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Abu Nasr al-Sarraj, Kitab al-Lumaʿ fi al-Tasawwuf",
+      "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyya",
+      "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ"
+    ],
+    "regionSlug": "baghdad-eiw",
+    "residenceCenters": [
+      "Samarra",
+      "Damavand",
+      "Baghdad"
+    ],
+    "shortSummary": "Renowned Baghdad Sufi master and former Abbasid official whose ecstatic aphorisms and paradoxes defined classical Iraqi mysticism.",
+    "slug": "abu-bakr-al-shibli",
+    "teachingCenters": [
+      "Baghdad"
+    ],
+    "themes": [
+      "tawhid-divine-unity",
+      "fana-baqa",
+      "poetry-artistic-expression",
+      "divine-love-devotion",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Trained directly under Abu al-Qasim al-Junayd and Khayr al-Nassaj in Baghdad.",
+      "Oral aphorisms and verses transmitted to Khurasan by al-Sarraj and al-Nasrabadhi."
+    ],
+    "transmissionRoleLabel": "Baghdad Ecstatic Master & Poetic Transmitter",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu ʿAbd Allah Muhammad ibn ʿAbd al-Jabbar ibn al-Hasan al-Niffari",
+      "al-Niffari"
+    ],
+    "archiveId": "SSC-MPA-0154",
+    "biography": "Muhammad ibn ʿAbd al-Jabbar al-Niffari (d. c. 965) was a solitary Iraqi mystic active in Iraq and Egypt whose visionary dialogues in Kitab al-Mawaqif explored the limits of language and gnosis in waqfa.",
+    "birthPlace": "Niffar (Nippur), Iraq",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Egypt (exact site unrecorded)",
+    "chronologyNote": "d. c. 354 AH / c. 965 CE (or c. 366 AH / 976–977 CE)",
+    "civilizationalImpacts": [
+      "Pioneered an unprecedented apophatic Arabic prose style investigating the epistemological limits of mysticism.",
+      "Deeply influenced thirteenth-century Andalusi and Maghribi metaphysics, notably Ibn ʿArabi and al-Tilimsani."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 965,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Waqfa (contemplative standing before the Real)",
+      "Apophatic critique of language, letter, and veil",
+      "Transcendence of discursive gnosis in divine presence",
+      "Direct divine address (mukhataba) in inner stillness"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Visionary Metaphysical Prose",
+          "note": "Comprises seventy-seven contemplative 'stayings' (mawaqif) compiled from loose leaves by his son or grandson; edited by A. J. Arberry (1935).",
+          "originalTitle": "كتاب المواقف",
+          "title": "Kitab al-Mawaqif (The Book of Spiritual Stayings)"
+        },
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Visionary Metaphysical Prose",
+          "note": "Fifty-six intimate divine addresses beginning 'O servant!' exploring radical non-attachment and divine presence; edited by A. J. Arberry (1935).",
+          "originalTitle": "كتاب المخاطبات",
+          "title": "Kitab al-Mukhatabat (The Book of Spiritual Addresses)"
+        }
+      ],
+      "civilizationalInfluence": "Though completely absent from tenth- and eleventh-century Sufi tabaqat manuals due to his solitary life outside institutional circles, al-Niffari's writings gained extraordinary stature in thirteenth-century Cairo, Damascus, and Andalusi-Maghribi Sufism. Ibn ʿArabi praised the Mawaqif in al-Futuhat al-Makkiyya and adopted his doctrine of the barzakh and standing (mawqif), ʿAfif al-Din al-Tilimsani composed a monumental philosophical commentary on it, and modern Arab poets (such as Adonis) hailed al-Niffari as a pioneer of Arabic modernist prose poem aesthetics.",
+      "contemporaryRelevance": "Contemporary philosophers of language, comparative mystics, and scholars of Arabic poetics study al-Niffari's famous dictum—'The wider the vision, the narrower the expression' (kullama ittasaʿat al-ruʾya daqat al-ʿibara)—as a landmark of apophatic epistemology.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate whether al-Niffari deliberately shunned contemporary Iraqi Sufi networks out of doctrinal critique of institutionalized stations (maqamat), as well as whether his death occurred in 354/965 (per Hajji Khalifa) or 366/976–977 (per al-Tilimsani's manuscript colophons).",
+        "historicalEvidence": "An early manuscript preface to Kitab al-Mawaqif states that al-Niffari wandered privately through towns in Iraq and Egypt without seeking renown, writing fragments on scraps of paper that his son (or daughter's son) collected and ordered after his death in an Egyptian village.",
+        "philosophicalCommentary": "A. J. Arberry, Paul Nwyia, and Michael Sells analyzed al-Niffari's syntax of paradox and dialogical theophany, demonstrating how waqfa subverts reified religious concepts ('letter' or harf) to prevent idolizing even mystical gnosis.",
+        "traditionalNarrative": "Later Akbarian and Shadhili readers revered al-Niffari as a hidden saint (wali mastur) directly instructed by divine audition (ilqaʾ rabbani) without any recorded earthly shaykh."
+      },
+      "extendedBiography": "Originating from Nippur (Niffar) in southern Iraq, Muhammad ibn ʿAbd al-Jabbar al-Niffari wandered in deliberate obscurity between Iraq and Egypt without affiliating with formal khanaqahs or leaving entries in early Sufi tabaqat. His fragmentary manuscripts were gathered and arranged after his death in Egypt by his son or grandson, preserving one of the most original voices of tenth-century Islamic mysticism.\n\nIn Kitab al-Mawaqif (Book of Spiritual Stayings) and Kitab al-Mukhatabat (Book of Spiritual Addresses), al-Niffari cast his insights as direct divine locutions beginning 'He stayed me in...' (awqafani). Elevating contemplative standing (waqfa) above both ascetic action and discursive gnosis (maʿrifa), he forged a radical apophatic phenomenology later celebrated by Ibn ʿArabi, al-Shushtari, and al-Tilimsani.",
+      "historicalControversies": "Because al-Niffari wrote outside public scholarly networks, he avoided contemporary inquisitions during his lifetime. In later centuries, however, exoteric polemicists questioned his bold first-person divine locutions ('He stayed me and said to me...'), whereas commentators like ʿAfif al-Din al-Tilimsani and ʿAbd al-Wahhab al-Shaʿrani defended them as authentic non-legislative inspirations (ilham and mukhataba) fully subordinate to Prophetic revelation.",
+      "majorTeachings": [
+        "Waqfa (contemplative standing in the immediate presence of God) transcends both ordinary worshipper stations and conceptual gnosis (maʿrifa), which still retain subtle dualistic veils.",
+        "Every letter (harf), name, and mental concept becomes a veil whenever the contemplative relies upon the signifier rather than the Living Speaker.",
+        "'The wider the spiritual vision, the narrower the verbal expression' (kullama ittasaʿat al-ruʾya daqat al-ʿibara)."
+      ],
+      "manuscriptsTextualHeritage": "Al-Niffari's corpus survives in crucial thirteenth- and fourteenth-century manuscripts (including Oxford Bodleian, Istanbul Şehid Ali Paşa, and Gotha codices), critically edited and translated by A. J. Arberry in The Mawaqif and Mukhatabat of Muhammad Ibn ʿAbdi 'l-Jabbar al-Niffari (1935), supplemented by Paul Nwyia's discovery of additional fragments in Trois œuvres inédites de mystiques musulmans (1973).",
+      "philosophicalContributions": [
+        "Developed a systematic critique of linguistic and conceptual mediation ('the veil of the letter'), anticipating modern phenomenology of the unsayable.",
+        "Introduced the dialogical genre of mawqif (existential-contemplative halting point) later adopted into Akbarian metaphysics by Ibn ʿArabi and Emir ʿAbd al-Qadir al-Jazaʾiri."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad ibn ʿAbd al-Jabbar al-Niffari, The Mawaqif and Mukhatabat of Muhammad Ibn ʿAbdi 'l-Jabbar al-Niffari, ed. and trans. A. J. Arberry (London: Luzac / Gibb Memorial Series, 1935).",
+          "note": "Standard critical Arabic edition and English translation of both major works.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Paul Nwyia, Trois œuvres inédites de mystiques musulmans: Šaqiq al-Balhi, Ibn ʿAta, Niffari (Beirut: Dar el-Machreq, 1973).",
+          "note": "Edition of supplementary unpublished Niffari texts from Istanbul manuscripts.",
+          "sourceType": "Authored Treatise (Supplementary Fragments)"
+        },
+        {
+          "citation": "ʿAfif al-Din Sulayman al-Tilimsani, Sharh Mawaqif al-Niffari, ed. Jamal al-Marzuqi (Cairo: Markaz al-Mahrusa, 1997).",
+          "note": "Major thirteenth-century Akbarian commentary elucidating Niffari's metaphysics.",
+          "sourceType": "Classical Philosophical Commentary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Paul Nwyia",
+          "publication": "Dar el-Machreq",
+          "title": "Exégèse coranique et langage mystique: Nouvel essai sur le lexique technique des mystiques musulmans",
+          "year": "1970"
+        },
+        {
+          "author": "Michael A. Sells",
+          "publication": "SUNY Press",
+          "title": "Mystical Languages of Unsaying",
+          "year": "1994"
+        },
+        {
+          "author": "A. J. Arberry",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "al-Niffari",
+          "year": "1995"
+        }
+      ],
+      "spiritualPractices": [
+        "Itinerant anonymity and detachment from social recognition or institutional patronage (khumul).",
+        "Contemplative halting (waqfa) in silent receptivity before divine presence beyond petitionary thought."
+      ],
+      "spiritualTeachers": [],
+      "transmissionChains": [
+        {
+          "chainSummary": "Muhammad al-Niffari → posthumous family compilation in Egypt → thirteenth-century reception by Ibn ʿArabi, al-Shushtari, and ʿAfif al-Din al-Tilimsani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Textual & Akbarian Metaphysical Reception"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Sahib al-Mawaqif (Master of the Spiritual Stayings)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Solitary tenth-century Iraqi-Egyptian mystic unaffiliated with formal circles; later integrated into Akbarian metaphysics.",
+        "isDisputed": false,
+        "role": "Independent Mystical Philosopher",
+        "slug": "formative-sufi-era"
+      },
+      {
+        "affiliationNote": "Adopted posthumously as a foundational textual authority by Ibn ʿArabi, al-Tilimsani, and Emir ʿAbd al-Qadir.",
+        "isDisputed": false,
+        "role": "Precursor & Textual Authority",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Muhammad ibn ʿAbd al-Jabbar al-Niffari",
+    "originalScriptName": "محمد بن عبد الجبار النفري",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Kitab al-Mawaqif (Book of Spiritual Stayings)",
+      "Kitab al-Mukhatabat (Book of Spiritual Addresses)",
+      "ʿAfif al-Din al-Tilimsani, Sharh Mawaqif al-Niffari"
+    ],
+    "regionSlug": "baghdad-eiw",
+    "residenceCenters": [
+      "Niffar (Nippur)",
+      "Egypt"
+    ],
+    "shortSummary": "Enigmatic Iraqi mystical philosopher whose Kitab al-Mawaqif pioneered apophatic prose on contemplative standing before the Divine.",
+    "slug": "muhammad-al-niffari",
+    "teachingCenters": [
+      "Iraq",
+      "Egypt"
+    ],
+    "themes": [
+      "sufi-epistemology",
+      "marifah-gnosis",
+      "consciousness-phenomenology",
+      "ontology-metaphysics",
+      "haqiqah-ultimate-reality"
+    ],
+    "transmissionNotes": [
+      "Manuscript leaves compiled posthumously in Egypt by his descendant without formal tariqa ties.",
+      "Commented upon extensively in the Akbarian school by Ibn ʿArabi and ʿAfif al-Din al-Tilimsani."
+    ],
+    "transmissionRoleLabel": "Apophatic Mystical Philosopher & Author of al-Mawaqif",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu al-Qasim Ibrahim ibn Muhammad ibn Mahawayh al-Nasrabadhi",
+      "Ibrahim ibn Muhammad al-Nasrabadhi"
+    ],
+    "archiveId": "SSC-MPA-0155",
+    "biography": "Abu al-Qasim Ibrahim ibn Muhammad al-Nasrabadhi (d. 977) was the foremost Sufi shaykh and hadith scholar of tenth-century Khurasan, linking the ecstatic school of al-Shibli with later Nishapuri compilers.",
+    "birthPlace": "Nasrabadh (quarter of Nishapur), Khurasan",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Maʿla Cemetery, Mecca, Hijaz (beside Fudayl ibn ʿIyad)",
+    "chronologyNote": "d. Dhu al-Hijja 367 AH / July 978 CE (commonly cited as 977–978 CE)",
+    "civilizationalImpacts": [
+      "Unified the Baghdad Sufi school and Khurasani Malamati-influenced piety into classical Nishapuri Sufism.",
+      "Provided the core biographical and doctrinal archive through which al-Sulami and al-Qushayri codified Sufism."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 977,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Harmonization of ecstatic states with Prophetic Sunnah",
+      "Integration of hadith transmission and Sufi gnosis",
+      "Jadhba (divine attraction balancing ascetic effort)",
+      "Reverent sanctuary residence (mujawara) in Mecca"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Al-Nasrabadhi served as the decisive institutional and intellectual hinge between tenth-century Iraqi Sufism and eleventh-century Khurasani Sufi literature. By initiating Abu ʿAbd al-Rahman al-Sulami with the Sufi cloak (khirqa) and transmitting hundreds of Baghdad narratives alongside rigorous hadith scholarship, he enabled the grand Nishapuri synthesis later crystallized by al-Sulami, Abu Saʿid ibn Abi al-Khayr, and Abu al-Qasim al-Qushayri.",
+      "contemporaryRelevance": "Historians of classical Islam examine al-Nasrabadhi's career to trace how Baghdad Sufism merged with Shafiʿi-Ashʿari hadith culture in Nishapur and established enduring networks of scholarly residence (mujawara) in Mecca.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu ʿAbd al-Rahman al-Sulami",
+          "relationship": "Principal disciple, khirqa recipient, and compiler of Tabaqat al-Sufiyya",
+          "slug": "abu-abd-al-rahman-al-sulami"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu ʿAli al-Daqqaq",
+          "relationship": "Khurasani disciple and father-in-law/master of al-Qushayri",
+          "slug": "abu-ali-al-daqqaq"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu Saʿd al-Khargushi",
+          "relationship": "Nishapuri Sufi scholar and author of Tahdhib al-Asrar",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Tenth-century Nishapuri traditionalists briefly contested an ecstatic remark attributed to al-Nasrabadhi comparing paradise alongside divine contemplation to a prison, which he clarified in strictly orthodox terms of longing solely for the Creator rather than created rewards.",
+        "historicalEvidence": "His birth in Nishapur, travels for hadith and Sufi training around 330/941–942 across Baghdad, Syria, and Egypt, long leadership of Nishapur's Sufis, departure for Mecca in 366/976–977, and death there in Dhu al-Hijja 367 (977–978 CE) are recorded firsthand by his direct students al-Sulami and al-Hakim al-Naysaburi.",
+        "philosophicalCommentary": "Margaret Malamud, Alexander Knysh, and Jean-Jacques Thibon highlight al-Nasrabadhi's pivotal role in wedding Baghdad ecstatic mysticism with Shafiʿi hadith authority, laying the groundwork for Nishapur's madrasa-khanaqah synthesis.",
+        "traditionalNarrative": "Biographical narratives emphasize his awe-inspiring ecstatic states during samaʿ alongside scrupulous legal observance, recounting how he circumambulated the Kaʿba continuously during his final Meccan sojourn until buried beside the early ascetic Fudayl ibn ʿIyad."
+      },
+      "extendedBiography": "A native of Nishapur, Abu al-Qasim Ibrahim ibn Muhammad al-Nasrabadhi traveled across Iraq, Syria, and Egypt collecting hadith while studying in Baghdad under Abu Bakr al-Shibli, Abu ʿAli al-Rudhbari, and al-Murtaʿish. Returning to Khurasan around 942, he became Nishapur's leading Sufi shaykh, uniting rigorous hadith transmission with the ecstatic spirituality of the Baghdad circle.\n\nAl-Nasrabadhi paired strict fidelity to the Prophetic Sunnah with ardent mystical states, training major scholars including Abu ʿAbd al-Rahman al-Sulami, who codified his teachings and historical reports. In 976 he journeyed to Mecca as a resident contemplative (mujawir) at the Sanctuary, dying there in 367 AH (977–978 CE) and receiving burial beside Fudayl ibn ʿIyad.",
+      "historicalControversies": "In Nishapur, a traditionalist critic accused al-Nasrabadhi of disparaging Qur'anic descriptions of Paradise after hearing him state in an ecstatic discourse that created things are a prison for the gnostic who seeks only the Real. Leading Nishapuri hadith authorities, including al-Hakim al-Naysaburi, defended al-Nasrabadhi's impeccable reliability (thiqa) and Sunni orthodoxy, confirming his anchor statement: 'The root of Sufism is cleaving to the Book and the Sunnah and abandoning caprice and innovation.'",
+      "majorTeachings": [
+        "The foundation of Sufism is steadfast adherence to the Qur'an and the Prophetic Sunnah, abandoning egoistic passions and religious innovations, and honoring the sanctity of the shaykhs.",
+        "Spiritual striving (mujahada) purifies ethical conduct, yet ultimate proximity depends upon attractions of divine grace (jadhbat al-Haqq) that overtake human effort.",
+        "True contemplation seeks the Giver of blessings rather than resting satisfied in created spiritual consolations or paradisiacal rewards."
+      ],
+      "manuscriptsTextualHeritage": "Although al-Nasrabadhi's dictated hadith sessions (amali) and Sufi discourses do not survive as separate extant books, extensive first-hand dictations of his sayings, Qur'anic exegesis, and biographical transmissions from al-Shibli were recorded directly by his pupil Abu ʿAbd al-Rahman al-Sulami across Tabaqat al-Sufiyya and Haqaʾiq al-Tafsir, as well as in al-Qushayri's Risala and al-Hakim's Tarikh Naysabur.",
+      "philosophicalContributions": [
+        "Articulated the complementarity of divine attraction (jadhba) and disciplined human striving (suluk/mujahada), a dyad central to later Kubrawi and Naqshbandi theory.",
+        "Institutionalized the union of critical hadith transmission (isnad) with Sufi initiatic transmission (khirqa) in Khurasan."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyya, ed. Johannes Pedersen (Leiden: Brill, 1960), 488–492.",
+          "note": "First-hand biographical account and doctrinal sayings recorded by his primary disciple.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Abu al-Qasim al-Qushayri, al-Risala al-Qushayriyya, ed. ʿAbd al-Halim Mahmud and Mahmud ibn al-Sharif (Cairo: Dar al-Shaʿb, 1989).",
+          "note": "Preserves al-Nasrabadhi's teachings transmitted via al-Sulami and Abu ʿAli al-Daqqaq.",
+          "sourceType": "Classical Sufi Manual"
+        },
+        {
+          "citation": "Shams al-Din al-Dhahabi, Siyar Aʿlam al-Nubalaʾ, ed. Shuʿayb al-Arnaʾut, vol. 16 (Beirut: Muʾassasat al-Risala, 1985), 263–266.",
+          "note": "Preserves al-Hakim al-Naysaburi's lost Tarikh Naysabur testimony on al-Nasrabadhi's hadith authority and Meccan death.",
+          "sourceType": "Biographical Dictionary & Hadith Prosopography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jean-Jacques Thibon",
+          "publication": "Institut Français du Proche-Orient (IFPO)",
+          "title": "L'œuvre d'Abu ʿAbd al-Rahman al-Sulami (325/937–412/1021) et la formation du soufisme",
+          "year": "2009"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "Brill",
+          "title": "Islamic Mysticism: A Short History",
+          "year": "2000"
+        },
+        {
+          "author": "Margaret Malamud",
+          "publication": "International Journal of Middle East Studies 26, no. 3",
+          "title": "Sufi Organizations and Structures of Authority in Medieval Nishapur",
+          "year": "1994"
+        }
+      ],
+      "spiritualPractices": [
+        "Investiture of the initiatic cloak (khirqa) paired with formal transmission of Prophetic hadith.",
+        "Devotional sanctuary residence (mujawara) and perpetual circumambulation (tawaf) at the Kaʿba in Mecca."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu Bakr al-Shibli",
+          "relationship": "Primary Baghdad Sufi master whom al-Nasrabadhi considered unequaled",
+          "slug": "abu-bakr-al-shibli"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu ʿAli al-Rudhbari",
+          "relationship": "Master from Junayd's lineage whom al-Nasrabadhi met in Egypt",
+          "slug": "abu-ali-al-rudhbari"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu Muhammad al-Murtaʿish",
+          "relationship": "Baghdad Sufi teacher from Junayd's circle",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Qasim al-Junayd → Abu Bakr al-Shibli → Abu al-Qasim al-Nasrabadhi → Abu ʿAbd al-Rahman al-Sulami & Abu ʿAli al-Daqqaq → Abu al-Qasim al-Qushayri",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Baghdad–Nishapur Classical Sufi Lineage"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shaykh Khurasan wa-Mujawir al-Haram",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Chief transmitter of Junayd and Shibli's Baghdad tradition into Nishapur and tenth-century Khurasan.",
+        "isDisputed": false,
+        "role": "Principal Transmitter & Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu al-Qasim al-Nasrabadhi",
+    "originalScriptName": "أبو القاسم النصرآباذي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyya",
+      "Abu al-Qasim al-Qushayri, al-Risala al-Qushayriyya",
+      "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ"
+    ],
+    "regionSlug": "hijaz",
+    "residenceCenters": [
+      "Nishapur",
+      "Baghdad",
+      "Mecca"
+    ],
+    "shortSummary": "Leading Nishapuri Sufi master and hadith transmitter who carried Shibli's Baghdad teachings into Khurasan and the Hijaz.",
+    "slug": "abu-al-qasim-al-nasrabadhi",
+    "teachingCenters": [
+      "Nishapur",
+      "Mecca"
+    ],
+    "themes": [
+      "hadith-prophetic-piety",
+      "silsila-lineage-transmission",
+      "maqamat-ahwal",
+      "divine-love-devotion",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Principal transmitter of al-Shibli's Baghdad teachings to the Sufi networks of Nishapur.",
+      "Primary initiator and teacher of the Sufi biographer Abu ʿAbd al-Rahman al-Sulami."
+    ],
+    "transmissionRoleLabel": "Khurasani Hadith Scholar & Transmitter of Baghdad Sufism",
+    "verificationStatus": "verified"
+  }
+]

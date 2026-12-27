@@ -1,0 +1,1146 @@
+[
+  {
+    "alternateNames": [
+      "Sulayman ibn ʿAli al-Kumi al-Tilimsani",
+      "ʿAfif al-Din Sulayman al-Tilimsani"
+    ],
+    "archiveId": "SSC-MPA-0165",
+    "biography": "Born in Tlemcen, ʿAfif al-Din al-Tilimsani studied under Sadr al-Din al-Qunawi before settling in Damascus, where he authored major Akbari commentaries and celebrated Arabic mystical verse.",
+    "birthPlace": "Tlemcen (Maghrib)",
+    "birthYear": 1213,
+    "birthYearApprox": false,
+    "burialLocation": "Sufi Cemetery (Maqbarat al-Sufiyya), Damascus",
+    "chronologyNote": "610–690 AH / 1213–1291 CE; migrated from the Maghrib through Anatolia and Cairo before settling in Mamluk Damascus.",
+    "civilizationalImpacts": [
+      "Synthesized Maghribi-Andalusi metaphysics with classical Arabic ghazal and wine-poetry conventions in Damascus.",
+      "Established foundational Akbari commentaries on al-Niffari, al-Ansari, and Ibn Sina's Qasidat al-Nafs."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1291,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Radical unity of existence (wahdat al-wujud)",
+      "Poetic symbolization of divine beauty",
+      "Spiritual stations (manazil al-sa'irin)",
+      "Contemplative witness in phenomena"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Mystical Poetry (Diwan)",
+          "note": "Celebrated collection of Arabic ghazals and mystical odes circulated widely in Mamluk Syria and Egypt.",
+          "originalTitle": "ديوان عفيف الدين التلمساني",
+          "title": "Diwan ʿAfif al-Din al-Tilimsani"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Mystical Commentary",
+          "note": "Akbari ontological commentary on Muhammad ibn ʿAbd al-Jabbar al-Niffari's tenth-century Kitab al-Mawaqif.",
+          "originalTitle": "شرح مواقف النفري",
+          "title": "Sharh Mawaqif al-Niffari"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Sufi Manual Commentary",
+          "note": "Detailed metaphysical exposition of ʿAbd Allah al-Ansari's hundred spiritual stations, alongside a partial commentary on Fusus al-Hikam.",
+          "originalTitle": "شرح منازل السائرين",
+          "title": "Sharh Manazil al-Saʾirin"
+        }
+      ],
+      "civilizationalInfluence": "Al-Tilimsani bridged the Maghribi-Andalusi metaphysical school of Ibn al-ʿArabi and Ibn Sabʿin with the refined Arabic literary culture of Mamluk Syria and Egypt. His commentaries standardized an Akbari hermeneutic for reading earlier Sufi classics such as al-Niffari and al-Ansari, while his Diwan shaped Arabic devotional and erotic-mystical aesthetics for centuries.",
+      "contemporaryRelevance": "Modern scholarship examines al-Tilimsani as a crucial link in the early reception of Akbari thought outside Konya and as a master of Arabic mystical poetics whose hermeneutics illuminate thirteenth-century debates between philosophical Sufism and traditionalist theology.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical & Literary Record",
+          "name": "Muhammad ibn Sulayman al-Tilimsani (al-Shabb al-Zarif)",
+          "relationship": "Son and poetic disciple trained in Damascus literary-mystical circles",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Hostile polemicists led by Ibn Taymiyya and al-Dhahabi accused al-Tilimsani of antinomian monism and radical ittihad, whereas Mamluk court litterateurs and Sufi biographers praised his erudition, ethical refinement, and poetic mastery.",
+        "historicalEvidence": "Extensively documented in Mamluk biographical dictionaries (al-Safadi, Ibn Shakir al-Kutubi, al-Dhahabi) and numerous surviving dated manuscripts of his Diwan and prose commentaries on al-Niffari, al-Ansari, al-Fusus, and the Divine Names.",
+        "philosophicalCommentary": "Compared with Sadr al-Din al-Qunawi's measured ontological distinctions, al-Tilimsani articulated an uncompromising monistic metaphysics alongside subtle psychological analyses of the seeker's progression through spiritual stations.",
+        "traditionalNarrative": "Remembered in Levantine literary and Sufi memory as 'al-ʿAshiq' (the Lover), whose forty retreats in Anatolia unlocked visionary eloquence and whose gatherings in Damascus united high officials, scholars, and mystics."
+      },
+      "extendedBiography": "Sulayman ibn ʿAli al-Kumi, known as ʿAfif al-Din al-Tilimsani, was born in Tlemcen in 1213 CE. Migrating eastward, he spent formative years in Anatolia within the circle of Sadr al-Din al-Qunawi, undertaking forty-day retreats in Rum. After residing in Cairo, he settled in Mamluk Damascus, enjoying official patronage and literary renown until his death in 1291.\n\nIn Damascus, al-Tilimsani fused classical Arabic lyricism with Akbari ontology alongside his poet son, Muhammad al-Shabb al-Zarif. Beyond his celebrated Diwan, he authored major commentaries on Ibn al-ʿArabi's Fusus al-Hikam, al-Niffari's Mawaqif, and al-Ansari's Manazil al-Saʾirin, provoking fierce theological polemics from Hanbali critics such as Ibn Taymiyya.",
+      "historicalControversies": "Al-Tilimsani became one of the primary targets of Ibn Taymiyya's anti-monist polemics; Hanbali critics charged him with erasing the creator-creature boundary more radically than Ibn al-ʿArabi himself, labeling him 'al-fajir al-Tilimsani' in juristic tracts even as Mamluk administrators protected his standing in Damascus.",
+      "majorTeachings": [
+        "All multiplicity represents the self-disclosure of a single indivisible Divine Reality witnessed through purified contemplation.",
+        "Classical spiritual stations (manazil) serve as progressive epistemic unveilings culminating in realization of divine unity.",
+        "Sensory beauty and poetic eros act as transparent loci of manifestation (mazahir) awakening the heart to transcendent Love."
+      ],
+      "manuscriptsTextualHeritage": "Rich manuscript witnesses of his Diwan, Sharh Mawaqif al-Niffari, Sharh Manazil al-Saʾirin, Sharh Fusus al-Hikam, and Maʿani al-Asmaʾ al-Ilahiyya survive in Istanbul, Cairo, Damascus, Berlin, and Paris collections, with critical modern editions published in Cairo, Beirut, and Tunis.",
+      "philosophicalContributions": [
+        "Recast al-Ansari's Hanbali typology of a hundred spiritual stations into a systematic Akbari ontology of divine self-manifestation.",
+        "Integrated Avicennan psychology (via his commentary on Ibn Sina's Qasidat al-ʿAyniyya) with Sufi phenomenology of the heart and spirit."
+      ],
+      "primarySources": [
+        {
+          "citation": "Salah al-Din Khalil ibn Aybak al-Safadi, al-Wafi bi-l-Wafayat (biographical notice on Sulayman ibn ʿAli al-Tilimsani)",
+          "note": "Primary Mamluk prosopographical account preserving administrative roles, literary reputation, and contemporary testimonies.",
+          "sourceType": "Biographical Dictionary"
+        },
+        {
+          "citation": "ʿAfif al-Din al-Tilimsani, Sharh Mawaqif al-Niffari, ed. Jamal al-Marzuqi (Cairo, 1997)",
+          "note": "Demonstrates al-Tilimsani's hermeneutical synthesis of early Iraqi ecstatic aphorisms with Akbari metaphysics.",
+          "sourceType": "Authored Commentary"
+        },
+        {
+          "citation": "Shams al-Din al-Dhahabi, Tarikh al-Islam (events and obituaries of 690 AH)",
+          "note": "Records both al-Tilimsani's high social prestige in Damascus and traditionalist theological criticisms of his doctrines.",
+          "sourceType": "Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Yousef Casewit",
+          "publication": "NYU Press (Library of Arabic Literature)",
+          "title": "The Divine Names: A Mystical Theology of the Names of God in the Qur'an (ʿAfif al-Din al-Tilimsani)",
+          "year": "2023"
+        },
+        {
+          "author": "Alexander D. Knysh",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "al-Tilimsani, ʿAfif al-Din Sulayman b. ʿAli",
+          "year": "2000"
+        },
+        {
+          "author": "Paul Nwyia",
+          "publication": "Dar el-Machreq, Beirut",
+          "title": "Trois oeuvres inédites de mystiques musulmans: Šaqīq al-Balḫī, Ibn ʿAṭā, Niffarī",
+          "year": "1973"
+        }
+      ],
+      "spiritualPractices": [
+        "Repeated forty-day solitary retreats (arbaʿiniyya) practiced extensively during his years in Anatolia.",
+        "Poetic audition (samaʿ) and contemplative meditation upon the Divine Names as mirrors of cosmic manifestation."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical & Textual Attestation",
+          "name": "Sadr al-Din al-Qunawi",
+          "relationship": "Principal mentor and colleague in Akbari metaphysics during al-Tilimsani's residence in Anatolia",
+          "slug": "sadr-al-din-al-qunawi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ibn al-ʿArabi -> Sadr al-Din al-Qunawi -> ʿAfif al-Din al-Tilimsani (Anatolian-Damascene Akbari intellectual transmission).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "ʿAfif al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "First-generation commentator and poetic expositor linked directly to Sadr al-Din al-Qunawi and Damascene Akbari circles.",
+        "isDisputed": false,
+        "role": "Principal Commentator & Poet",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "ʿAfif al-Din al-Tilimsani",
+    "originalScriptName": "عفيف الدين سليمان بن علي التلمساني",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Diwan ʿAfif al-Din al-Tilimsani (collected poetry)",
+      "Sharh Mawaqif al-Niffari (commentary on al-Niffari)",
+      "Sharh Manazil al-Saʾirin (commentary on al-Ansari)"
+    ],
+    "regionSlug": "damascus-jerusalem-aleppo",
+    "residenceCenters": [
+      "Tlemcen",
+      "Konya",
+      "Cairo",
+      "Damascus"
+    ],
+    "shortSummary": "Maghribi-born Akbari poet and metaphysical commentator active in Anatolia, Cairo, and Mamluk Damascus.",
+    "slug": "afif-al-din-al-tilimsani",
+    "teachingCenters": [
+      "Damascus",
+      "Cairo"
+    ],
+    "themes": [
+      "unity-of-being",
+      "poetry-artistic-expression",
+      "maqamat-ahwal",
+      "divine-love-devotion",
+      "divine-names-attributes"
+    ],
+    "transmissionNotes": [
+      "Studied Akbari metaphysics in Anatolia alongside Sadr al-Din al-Qunawi.",
+      "Transmitted Niffari's Mawaqif and Ansari's Manazil through Akbari exegesis."
+    ],
+    "transmissionRoleLabel": "Akbari Metaphysical Poet & Commentator",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shaykh Ismaʿil ibn Ibrahim al-Jabarti",
+      "Abu al-Fidaʾ Ismaʿil al-Jabarti al-Zabidi"
+    ],
+    "archiveId": "SSC-MPA-0166",
+    "biography": "Shaykh Ismaʿil ibn Ibrahim al-Jabarti presided over the principal Sufi hospice community of Zabid under Rasulid patronage, transmitting Qadiri initiation and Akbari metaphysics to ʿAbd al-Karim al-Jili.",
+    "birthPlace": "Zabid, Tihama (Yemen)",
+    "birthYear": 1322,
+    "birthYearApprox": false,
+    "burialLocation": "Bab al-Shubariq Cemetery, Zabid, Yemen",
+    "chronologyNote": "722–806 AH / 1322–1403 CE; active in Zabid throughout the height of Rasulid royal patronage.",
+    "civilizationalImpacts": [
+      "Transformed Rasulid Zabid into a premier Red Sea center for studying Ibn al-ʿArabi's Futuhat and Fusus.",
+      "Secured royal Rasulid patronage for Sufi ribats against fierce anti-Akbari juristic opposition in Yemen."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1403,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Akbari ontology in Rasulid Yemen",
+      "Qadiri initiatic cloak (khirqa) discipline",
+      "Defense of Fusus al-Hikam orthodoxy"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Al-Jabarti anchored an institutional alliance between the Rasulid sultanate and Qadiri-Akbari Sufism in Zabid, creating a cosmopolitan Red Sea intellectual hub that drew scholars from Baghdad, Egypt, the Horn of Africa, and India and nurtured ʿAbd al-Karim al-Jili's doctrinal synthesis.",
+      "contemporaryRelevance": "Historians of Red Sea Islam and post-classical Sufism study al-Jabarti as a prime example of royal patronage, oral manuscript pedagogy, and intense juristic-mystical contestation in late medieval Yemen.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autobiographical & Biographical Attestation",
+          "name": "ʿAbd al-Karim al-Jili",
+          "relationship": "Principal metaphysical disciple and resident of al-Jabarti's Zabid circle",
+          "slug": "abd-al-karim-al-jili"
+        },
+        {
+          "evidenceType": "Chronicle & Tabaqat Record",
+          "name": "Ahmad ibn Abi Bakr al-Raddad",
+          "relationship": "Sufi successor in Zabid and Rasulid chief qadi of Yemen",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Yemeni Shafiʿi jurists led by Ismaʿil ibn al-Muqriʾ condemned al-Jabarti's circle for teaching Ibn al-ʿArabi's Fusus al-Hikam and practicing musical samaʿ, while Rasulid court chroniclers and Sufi tabaqat defended his Sunni rectitude and saintly authority.",
+        "historicalEvidence": "Well attested in Ahmad al-Sharji's Tabaqat al-Khawass, Ibn Hajar al-ʿAsqalani's Inbaʾ al-Ghumr, Rasulid court chronicles, and direct first-hand accounts embedded in ʿAbd al-Karim al-Jili's treatises.",
+        "philosophicalCommentary": "Rather than writing speculative books of his own, al-Jabarti functioned as a living institutional commentator who harmonized Qadiri devotional praxis with collective reading of Ibn al-ʿArabi's major works.",
+        "traditionalNarrative": "Venerated in Yemeni hagiography as the spiritual pole (qutb) of Zabid whose prayers protected the Rasulid realm and whose spiritual gaze awakened ʿAbd al-Karim al-Jili to visionary gnosis."
+      },
+      "extendedBiography": "Ismaʿil ibn Ibrahim al-Jabarti (1322–1403 CE) came from a family of Zeila origin settled in Yemen's Tihama plain and rose to lead the Sufi community of Rasulid Zabid. Trained in Shafiʿi law and Qadiri discipline, he directed a major hospice network backed by Rasulid sultans, notably al-Ashraf Ismaʿil. Leaving no surviving treatises, he taught orally, anchoring the study of Ibn al-ʿArabi's Fusus al-Hikam and Futuhat across southern Arabia.\n\nAl-Jabarti stood at the center of fierce Yemeni debates over Akbari metaphysics, defending Sufi ontology against jurists like Ibn al-Muqriʾ while cultivating communal audition (samaʿ). His enduring legacy rests on initiating and training ʿAbd al-Karim al-Jili and chief qadi Ahmad al-Raddad.",
+      "historicalControversies": "Al-Jabarti's public teaching of Ibn al-ʿArabi ignited the famous Yemeni controversy over wahdat al-wujud; jurists such as Ibn al-Muqriʾ issued fatwas declaring readers of Fusus al-Hikam heretics, prompting Rasulid sultans al-Ashraf Ismaʿil and al-Nasir Ahmad to intervene repeatedly to protect al-Jabarti's community.",
+      "majorTeachings": [
+        "Ibn al-ʿArabi's writings express authentic Muhammadan unveiling fully consonant with Qurʾanic revelation when read under an initiated master.",
+        "Initiatic companionship (suhba) and service within the Sufi ribat take precedence over purely theoretical book learning.",
+        "Regulated sacred audition (samaʿ) and communal remembrance awaken spiritual states in disciplined seekers."
+      ],
+      "manuscriptsTextualHeritage": "Al-Jabarti left no independent authored books; his teachings, pedagogical methods, and sayings were transmitted orally and preserved in the treatises of his disciple ʿAbd al-Karim al-Jili, the poetry and notices of Ahmad al-Raddad, and al-Sharji's Tabaqat al-Khawass.",
+      "philosophicalContributions": [
+        "Institutionalized the curricular pairing of Qadiri initiatic praxis with Akbari metaphysical texts in southern Arabia.",
+        "Fostered the hermeneutical environment in Zabid from which al-Jili's doctrine of al-Insan al-Kamil emerged."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad ibn Ahmad al-Sharji al-Zabidi, Tabaqat al-Khawass Ahl al-Sidq wa-l-Ikhlas",
+          "note": "Definitive fifteenth-century Yemeni Sufi biographical compendium detailing al-Jabarti's life, teachers, ribat, and miracles.",
+          "sourceType": "Sufi Tabaqat"
+        },
+        {
+          "citation": "ʿAbd al-Karim al-Jili, al-Insan al-Kamil fi Maʿrifat al-Awakhir wa-l-Awaʾil",
+          "note": "Contains direct personal reminiscences revering al-Jabarti as his spiritual master in Zabid.",
+          "sourceType": "Disciple Testimony"
+        },
+        {
+          "citation": "Ibn Hajar al-ʿAsqalani, Inbaʾ al-Ghumr bi-Abnaʾ al-ʿUmr (obituary for 806 AH)",
+          "note": "Contemporary Egyptian-Yemeni chronicle entry noting al-Jabarti's influence with Rasulid rulers and controversies over Ibn al-ʿArabi.",
+          "sourceType": "Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Alexander D. Knysh",
+          "publication": "Brill, Leiden",
+          "title": "Ibn ʿArabi in the Later Islamic Tradition: The Making of a Polemical Image in Medieval Islam (ch. 9: Ibn ʿArabi in Yemen)",
+          "year": "1999"
+        },
+        {
+          "author": "Fitzroy Morrissey",
+          "publication": "Oxford University Press / Routledge",
+          "title": "Sufism and the Scriptures: Metaphysics and Sacred History in the Thought of ʿAbd al-Karim al-Jili (on Zabid & al-Jabarti)",
+          "year": "2020"
+        },
+        {
+          "author": "Aziz El Kobaiti Idrissi",
+          "publication": "Centre Jacques-Berque / Berry & Red Sea Studies",
+          "title": "Islamic Mysticism in Rasulid Yemen: The Circle of Ismaʿil al-Jabarti in Zabid",
+          "year": "2013"
+        }
+      ],
+      "spiritualPractices": [
+        "Communal dhikr and musical audition (samaʿ) hosted inside the Sufi ribats of Zabid.",
+        "Investiture with the Qadiri initiatic cloak (khirqa) combined with guided study of Akbari texts."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Record",
+          "name": "Abu Bakr ibn Abi al-Qasim al-Ahdal",
+          "relationship": "Yemeni Sufi mentor in Tihama initiatic transmission",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Record",
+          "name": "ʿAbd Allah ibn Asʿad al-Yafiʿi",
+          "relationship": "Haramayn-Yemeni Qadiri scholar and spiritual authority connected to his early formation",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Yemeni & Haramayn Qadiri transmitters -> Ismaʿil al-Jabarti -> ʿAbd al-Karim al-Jili.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Qadiriyya"
+        },
+        {
+          "chainSummary": "Ibn al-ʿArabi -> Syrian/Hijazi Akbari manuscript transmitters -> Ismaʿil al-Jabarti -> Zabid Akbari school (al-Jili & al-Raddad).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Qutb al-Yaman Shaykh Ismaʿil",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Head of the Qadiri hospice community in Rasulid Zabid.",
+        "isDisputed": false,
+        "role": "Regional Master & Transmitter",
+        "slug": "qadiriyya"
+      },
+      {
+        "affiliationNote": "Principal institutional defender and teacher of Ibn al-ʿArabi's corpus in fourteenth-century Yemen.",
+        "isDisputed": false,
+        "role": "Lineage Custodian & Pedagogue",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Ismaʿil al-Jabarti",
+    "originalScriptName": "إسماعيل بن إبراهيم الجبرتي الزبيدي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Al-Sharji, Tabaqat al-Khawass Ahl al-Sidq wa-l-Ikhlas",
+      "ʿAbd al-Karim al-Jili, al-Insan al-Kamil (biographical notices)",
+      "Ibn Hajar al-ʿAsqalani, Inbaʾ al-Ghumr bi-Abnaʾ al-ʿUmr"
+    ],
+    "regionSlug": "yemen-zabid-sanaa",
+    "residenceCenters": [
+      "Zabid"
+    ],
+    "shortSummary": "Leading Qadiri-Akbari Sufi master of Rasulid Zabid who established Ibn al-ʿArabi's metaphysics in Yemen.",
+    "slug": "ismail-al-jabarti",
+    "teachingCenters": [
+      "Zabid"
+    ],
+    "themes": [
+      "unity-of-being",
+      "khanaqah-ribat-institutions",
+      "sama-sacred-music",
+      "silsila-lineage-transmission",
+      "political-mysticism"
+    ],
+    "transmissionNotes": [
+      "Received Qadiri initiation and Akbari texts through Yemeni and Haramayn masters in Zabid.",
+      "Primary spiritual master of ʿAbd al-Karim al-Jili and Rasulid court Sufi circles."
+    ],
+    "transmissionRoleLabel": "Custodian of the Zabid Qadiri-Akbari Circle",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Qutb al-Din ʿAbd al-Karim ibn Ibrahim al-Jili",
+      "ʿAbd al-Karim al-Jilani"
+    ],
+    "archiveId": "SSC-MPA-0167",
+    "biography": "Descended from the lineage of ʿAbd al-Qadir al-Jilani, ʿAbd al-Karim al-Jili studied under Ismaʿil al-Jabarti in Zabid and authored al-Insan al-Kamil, one of Islamic mysticism's most influential ontologies.",
+    "birthPlace": "Baghdad, Iraq",
+    "birthYear": 1365,
+    "birthYearApprox": false,
+    "burialLocation": "Ribat of Shaykh Ismaʿil al-Jabarti, Zabid, Yemen",
+    "chronologyNote": "767–c. 828 AH / 1365–c. 1424 CE (some later sources place his death between 1408 and 1428 CE in Zabid).",
+    "civilizationalImpacts": [
+      "Codified the metaphysics of al-Insan al-Kamil and Maratib al-Wujud across South Asian and Southeast Asian Islam.",
+      "Bridged Baghdadi Qadiri heritage, Rasulid Yemeni scholarship, and Indian Ocean intellectual networks."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1424,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "The Perfect Human (al-Insan al-Kamil)",
+      "Levels of existence (Maratib al-Wujud)",
+      "Muhammadan Reality (al-Haqiqa al-Muhammadiyya)",
+      "Divine self-disclosure (tajalli)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Metaphysical Treatise",
+          "note": "Classic sixty-three-chapter exposition of divine essence, names, attributes, cosmic emanation, and the Perfect Human.",
+          "originalTitle": "الإنسان الكامل في معرفة الأواخر والأوائل",
+          "title": "Al-Insan al-Kamil fi Maʿrifat al-Awakhir wa-l-Awaʾil"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Ontological Treatise",
+          "note": "Concise forty-level hierarchy of existence from Absolute Unmanifest Essence down to the microcosmic human synthesis.",
+          "originalTitle": "مراتب الوجود وحقيقة كل موجود",
+          "title": "Maratib al-Wujud wa-Haqiqat Kull Mawjud"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Esoteric Exegesis & Commentary",
+          "note": "Metaphysical treatise on the Basmala alongside his direct commentary Sharh Mushkilat al-Futuhat al-Makkiyya.",
+          "originalTitle": "الكهف والرقيم في شرح بسم الله الرحمن الرحيم",
+          "title": "Al-Kahf wa-l-Raqim fi Sharh Bismillah al-Rahman al-Rahim"
+        }
+      ],
+      "civilizationalInfluence": "Al-Jili's al-Insan al-Kamil and Maratib al-Wujud became standard textbooks of Sufi metaphysics from Ottoman Anatolia and Egypt to Mughal India, Aceh, and Java, shaping figures such as Hamza Fansuri, Shams al-Din al-Sumatrani, ʿAbd al-Ghani al-Nabulusi, and Muhammad Iqbal.",
+      "contemporaryRelevance": "Al-Jili remains central to contemporary philosophical theology, comparative mysticism, and academic studies of post-Akbari Islamic metaphysics, religious pluralism, and cosmological anthropology.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Manuscript & Regional Transmission Record",
+          "name": "Zabid Qadiri-Akbari Scholars (Circle of Ahmad al-Raddad)",
+          "relationship": "Collegial transmitters and copyists preserving al-Jili's treatises in Yemen and the Hijaz",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Exact death dates vary across biographical notices (811, 826, or 832 AH), and later theologians vigorously debated his cosmological treatment of non-Islamic scriptures and eschatological mercy, while Muhammad Iqbal reinterpreted his Perfect Human through modern dynamic philosophy.",
+        "historicalEvidence": "Autobiographical colophons and travel notices dated between 789 AH (Kochi, India) and 805–826 AH (Zabid, Cairo, Gaza, Sanaa) firmly anchor al-Jili's itinerary and authorship across dozens of extant manuscripts.",
+        "philosophicalCommentary": "Unlike passive epitomizers, al-Jili openly disagreed with Ibn al-ʿArabi on specific points of divine knowledge of immutable entities and divine power, constructing a highly architectonic descent of Absolute Being through Essence, Ahadiyya, Wahidiyya, and Lordship.",
+        "traditionalNarrative": "Revered in Qadiri and Akbari circles as Qutb al-Din, a visionary mystic who conversed spiritually with the prophets and saints across cosmic spheres and fulfilled the intellectual flowering of Zabid's saintly sanctuary."
+      },
+      "extendedBiography": "ʿAbd al-Karim ibn Ibrahim al-Jili (1365–c. 1424 CE) was born in Baghdad into a family linked to ʿAbd al-Qadir al-Jilani. After traveling through Persia and visiting India around 1387, he settled in Rasulid Yemen within the Zabid circle of Shaykh Ismaʿil al-Jabarti. Under al-Jabarti, he mastered Ibn al-ʿArabi's corpus and journeyed to Mecca, Cairo, and Gaza before returning to Zabid, where he died and was buried beside his master.\n\nAl-Jili composed over thirty works, foremost among them al-Insan al-Kamil and Maratib al-Wujud. Though rooted in Akbari metaphysics, he independently revised Ibn al-ʿArabi on divine knowledge, cosmic hierarchy, and eschatology, formulating a forty-degree ontological scale centered on the Muhammadan Reality.",
+      "historicalControversies": "Al-Jili's bold discussions in al-Insan al-Kamil regarding universal divine self-manifestation across religious communities, the metaphysical status of Satan and hellfire's eventual transformation, and critiques of exoteric theologians sparked enduring refutations by anti-Akbari jurists alongside protective commentaries by Ottoman and Arab Sufis.",
+      "majorTeachings": [
+        "The Perfect Human (al-Insan al-Kamil) is the comprehensive microcosmic mirror reflecting all Divine Names and the cosmic pole identified fundamentally with the Muhammadan Reality.",
+        "Absolute Existence descends from pure unqualified Essence (al-Dhat al-Sadhaj) through graded self-disclosures (Ahadiyya, Huwiyya, Aniyya, Wahidiyya) into created worlds.",
+        "Mystical realization progresses through illumination of the Divine Actions, Names, Attributes, and finally the Essence itself."
+      ],
+      "manuscriptsTextualHeritage": "Extensive manuscript corpora of al-Insan al-Kamil, al-Namus al-Aʿzam (partially extant), Sharh Mushkilat al-Futuhat, Maratib al-Wujud, and Qab Qawsayn survive in Cairo, Istanbul, Damascus, Berlin, and India Office libraries, supporting numerous nineteenth-century printings and modern critical editions.",
+      "philosophicalContributions": [
+        "Systematized the forty-stage emanationist ontology (Maratib al-Wujud) that became the pedagogical template for Southeast Asian Martabat Tujuh (Seven Grades) metaphysics.",
+        "Offered a critical internal revision of Ibn al-ʿArabi's metaphysics on divine omniscience, free agency, and the primacy of the unqualified Divine Essence."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Karim al-Jili, al-Insan al-Kamil fi Maʿrifat al-Awakhir wa-l-Awaʾil (Cairo editions / critical studies)",
+          "note": "Al-Jili's magnum opus containing both his systematic metaphysics and autobiographical references to Zabid and al-Jabarti.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "ʿAbd al-Karim al-Jili, Sharh Mushkilat al-Futuhat al-Makkiyya, ed. Yusuf Zaydan (Cairo, 1992)",
+          "note": "Exposition of Chapter 559 of Ibn al-ʿArabi's Futuhat demonstrating al-Jili's direct textual engagement in Yemen.",
+          "sourceType": "Authored Commentary"
+        },
+        {
+          "citation": "Shams al-Din al-Sakhawi, al-Dawʾ al-Lamiʿ li-Ahl al-Qarn al-Tasiʿ",
+          "note": "Fifteenth-century prosopographical notice recording al-Jili's presence in Yemen and reception among contemporaries.",
+          "sourceType": "Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Reynold A. Nicholson",
+          "publication": "Cambridge University Press",
+          "title": "Studies in Islamic Mysticism (ch. 2: 'The Perfect Man')",
+          "year": "1921"
+        },
+        {
+          "author": "Fitzroy Morrissey",
+          "publication": "Oxford University Press / Routledge",
+          "title": "Sufism and the Scriptures: Metaphysics and Sacred History in the Thought of ʿAbd al-Karim al-Jili",
+          "year": "2020"
+        },
+        {
+          "author": "Helmut Ritter & Alexander D. Knysh",
+          "publication": "Encyclopaedia of Islam (Brill)",
+          "title": "ʿAbd al-Karim al-Djili",
+          "year": "2014"
+        }
+      ],
+      "spiritualPractices": [
+        "Meditative concentration on the Prophetic form and qualities as outlined in Qab Qawsayn wa-Multaqa al-Namusayn.",
+        "Solitary retreat (khalwa) and graded dhikr attuned to the progressive illuminations of Actions, Names, and Attributes."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct Autobiographical Testimony",
+          "name": "Ismaʿil al-Jabarti",
+          "relationship": "Primary Qadiri-Akbari spiritual master in Zabid",
+          "slug": "ismail-al-jabarti"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Qadiri lineage & Ismaʿil al-Jabarti -> ʿAbd al-Karim al-Jili.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya"
+        },
+        {
+          "chainSummary": "Ibn al-ʿArabi -> Zabid Akbari circle of Ismaʿil al-Jabarti -> ʿAbd al-Karim al-Jili -> Ottoman, Indian & Malay Akbari commentators.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Qutb al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Genealogical descendant of ʿAbd al-Qadir al-Jilani and Qadiri initiate under Ismaʿil al-Jabarti in Zabid.",
+        "isDisputed": false,
+        "role": "Initiated Master & Scion",
+        "slug": "qadiriyya"
+      },
+      {
+        "affiliationNote": "Foremost fifteenth-century systematizer of Akbari ontology and author of al-Insan al-Kamil.",
+        "isDisputed": false,
+        "role": "Metaphysical Systematizer",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "ʿAbd al-Karim al-Jili",
+    "originalScriptName": "عبد الكريم بن إبراهيم الجيلي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Al-Insan al-Kamil fi Maʿrifat al-Awakhir wa-l-Awaʾil",
+      "Maratib al-Wujud wa-Haqiqat Kull Mawjud",
+      "Al-Kahf wa-l-Raqim fi Sharh Bismillah al-Rahman al-Rahim"
+    ],
+    "regionSlug": "yemen-zabid-sanaa",
+    "residenceCenters": [
+      "Baghdad",
+      "Zabid",
+      "Sanaa"
+    ],
+    "shortSummary": "Baghdad-born Akbari metaphysician in Zabid whose al-Insan al-Kamil systematized the doctrine of the Perfect Human.",
+    "slug": "abd-al-karim-al-jili",
+    "teachingCenters": [
+      "Zabid"
+    ],
+    "themes": [
+      "al-insan-al-kamil",
+      "unity-of-being",
+      "ontology-metaphysics",
+      "divine-names-attributes",
+      "cosmology"
+    ],
+    "transmissionNotes": [
+      "Initiated in Zabid into the Qadiri-Akbari circle of Shaykh Ismaʿil al-Jabarti.",
+      "Systematized Ibn al-ʿArabi's cosmology for South Arabian, Ottoman, and Malay Sufi traditions."
+    ],
+    "transmissionRoleLabel": "Systematizer of Post-Akbari Metaphysics",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "ʿAbd al-Rahman ibn Muhammad Mawla al-Dawila",
+      "al-Imam al-Saqqaf Ba ʿAlawi",
+      "al-Muqaddam al-Thani"
+    ],
+    "archiveId": "SSC-MPA-0168",
+    "biography": "ʿAbd al-Rahman ibn Muhammad al-Saqqaf reorganized the Ba ʿAlawi tradition in Tarim, introducing structured sacred audition, collective litanies, and mosque centers that shaped Hadrami Sufism.",
+    "birthPlace": "Tarim, Hadramawt (Yemen)",
+    "birthYear": 1338,
+    "birthYearApprox": false,
+    "burialLocation": "Zanbal Cemetery, Tarim, Hadramawt",
+    "chronologyNote": "739–819 AH / 1338–1416 CE; spent his entire career centered in Tarim and Wadi Hadramawt.",
+    "civilizationalImpacts": [
+      "Institutionalized Ba ʿAlawi communal dhikr, hadra gatherings, and mosque-centered pedagogy across Hadramawt.",
+      "Established the spiritual and genealogical framework later carried by Ba ʿAlawi scholars across the Indian Ocean."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1416,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of Ghazalian ethics and Prophetic sunna",
+      "Devotional audition with flute and frame drum",
+      "Genealogical and spiritual transmission (tariqa)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Called 'al-Muqaddam al-Thani' (the Second Foremost Master after Muhammad al-Faqih al-Muqaddam), al-Saqqaf transformed the Ba ʿAlawi family tradition into a cohesive institutional Sufi order in Tarim whose mosques, litanies, and Al al-Saqqaf descendants spread throughout East Africa, India, and the Malay-Indonesian archipelago.",
+      "contemporaryRelevance": "Al-Saqqaf's Masjid al-Saqqaf, weekly hadra liturgy, and synthesis of Shafiʿi jurisprudence with Ghazalian heart-purification remain living cornerstones of Ba ʿAlawi educational institutions in Tarim and global diaspora communities today.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Genealogical & Tabaqat Consensus",
+          "name": "ʿUmar al-Muhdar ibn ʿAbd al-Rahman al-Saqqaf",
+          "relationship": "Son, spiritual successor, and institutional naqib of the Ba ʿAlawi sayyids in Tarim",
+          "slug": null
+        },
+        {
+          "evidenceType": "Genealogical & Tabaqat Consensus",
+          "name": "Abu Bakr al-Sakran ibn ʿAbd al-Rahman al-Saqqaf",
+          "relationship": "Son, initiated master, and father of ʿAbd Allah al-ʿAydarus",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "His introduction of musical instruments (reed flute and tambourine) into devotional samaʿ in Tarim initially startled conservative Hadrami jurists before winning broad acceptance within Ba ʿAlawi practice as a medicinal awakening for distracted hearts.",
+        "historicalEvidence": "Documented in Hadrami genealogical registers, architectural foundations in Tarim (Masjid al-Saqqaf, founded c. 768 AH / 1366 CE), and classical Ba ʿAlawi biographical compendia including Khirid's al-Ghurar and al-Shilli's al-Mashraʿ al-Rawi.",
+        "philosophicalCommentary": "Al-Saqqaf subordinated abstract speculative metaphysics to ethical self-purification rooted in al-Ghazali's Ihyaʾ ʿUlum al-Din, famously stating that one who lacks spiritual adab and inner praxis possesses only barren outer forms.",
+        "traditionalNarrative": "Honored in Hadrami memory with the title 'al-Saqqaf' (the Roofer) because he spiritually sheltered and oversaw the awliyaʾ of his generation like a protective roof over a house, completing decades of sleepless Quranic vigils at Zanbal and ʿAynat."
+      },
+      "extendedBiography": "ʿAbd al-Rahman ibn Muhammad Mawla al-Dawila (1338–1416 CE), titled al-Saqqaf for spiritually 'roofing' and sheltering the saints of his era, was the key fourteenth-century organizer of the Ba ʿAlawi path in Tarim. Trained in Shafiʿi law and al-Ghazali's Ihyaʾ ʿUlum al-Din, he combined strict Prophetic orthopraxy with prolonged retreats and nocturnal vigils in Wadi Hadramawt.\n\nAl-Saqqaf gave lasting institutional form to Ba ʿAlawi devotion by founding Masjid al-Saqqaf in Tarim, codifying collective litanies (hadra), and introducing regulated sacred audition (samaʿ) to awaken spiritual longing. Through his sons, notably ʿUmar al-Muhdar and Abu Bakr al-Sakran, his lineage shaped Hadrami Sufi networks across the Indian Ocean.",
+      "historicalControversies": "When al-Saqqaf authorized devotional audition (samaʿ) accompanied by reed flute (shabbaba) and percussion for mystical poetry gatherings, local legal scholars questioned its permissibility; al-Saqqaf defended the practice strictly as an ethical remedy to soften hardened hearts and anchor youth in Prophetic devotion.",
+      "majorTeachings": [
+        "Authentic Sufism unites outward adherence to Shafiʿi-Sunni jurisprudence with inward purification modeled on al-Ghazali's Ihyaʾ ʿUlum al-Din.",
+        "Collective remembrance (hadra) and melodious Prophetic praise heal spiritual heedlessness and bind community solidarity.",
+        "Spiritual nobility requires humble service, seclusion, and continuous Qurʾanic recitation rather than mere claim to Prophetic descent."
+      ],
+      "manuscriptsTextualHeritage": "Al-Saqqaf prioritized oral instruction, liturgical composition, and institutional formation over book authorship; his maxims, devotional litanies (ahzab/awrad), and spiritual counsels survive in early Hadrami manuscript anthologies, Khirid's al-Ghurar, and al-Shilli's al-Mashraʿ al-Rawi.",
+      "philosophicalContributions": [
+        "Articulated the signature Ba ʿAlawi methodological balance integrating Prophetic genealogy, Shafiʿi legal rigor, and Ghazalian spiritual psychology.",
+        "Formulated a therapeutic justification for sacred music and sung qasidas within orthodox Hadrami devotional life."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad ibn ʿAli Khirid al-Tarimi (d. 1553), al-Ghurar: Bahaʾ al-Bahiyya wa-l-Durar al-Saniyya",
+          "note": "Earliest comprehensive Hadrami biographical and genealogical source detailing al-Saqqaf's life, sayings, and sons.",
+          "sourceType": "Biographical Compendium"
+        },
+        {
+          "citation": "Muhammad ibn Abi Bakr al-Shilli (d. 1682), al-Mashraʿ al-Rawi fi Manaqib Sadat Bani ʿAlawi",
+          "note": "Standard classical prosopography of the Ba ʿAlawi masters recording al-Saqqaf's institutional reforms and Masjid al-Saqqaf.",
+          "sourceType": "Sufi Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Engseng Ho",
+          "publication": "University of California Press",
+          "title": "The Graves of Tarim: Genealogy and Mobility across the Indian Ocean",
+          "year": "2006"
+        },
+        {
+          "author": "Anne K. Bang",
+          "publication": "RoutledgeCurzon",
+          "title": "Sufis and Scholars of the Sea: Family Networks in East Africa, 1860–1925 (foundational Ba ʿAlawi chapters)",
+          "year": "2003"
+        },
+        {
+          "author": "R. B. Serjeant",
+          "publication": "Luzac / Bulletin of SOAS",
+          "title": "The Saiyids of Hadramawt",
+          "year": "1957"
+        }
+      ],
+      "spiritualPractices": [
+        "Collective weekly hadra and regulated sacred audition (samaʿ) held at Masjid al-Saqqaf in Tarim.",
+        "Extended nocturnal Qurʾanic vigils and solitary spiritual retreats in palm groves and cemetery sanctuaries."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Genealogical & Tabaqat Record",
+          "name": "Muhammad ibn ʿAli Mawla al-Dawila",
+          "relationship": "Father and primary Ba ʿAlawi initiating master in Tarim",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Muhammad al-Faqih al-Muqaddam -> ʿAlawi al-Ghayur -> ʿAli Mawla al-Darak -> Muhammad Mawla al-Dawila -> ʿAbd al-Rahman al-Saqqaf.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Ba ʿAlawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "al-Muqaddam al-Thani / al-Imam al-Saqqaf",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Reorganizer of Ba ʿAlawi liturgical life in Tarim and eponymous ancestor of the Al al-Saqqaf branch.",
+        "isDisputed": false,
+        "role": "Second Institutionalizer & Master",
+        "slug": "ba-alawiyya"
+      }
+    ],
+    "name": "ʿAbd al-Rahman al-Saqqaf",
+    "originalScriptName": "عبد الرحمن بن محمد السقاف باعلوي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Al-Shilli, al-Mashraʿ al-Rawi fi Manaqib Al Ba ʿAlawi",
+      "Khirid, al-Ghurar: Bahaʾ al-Bahiyya wa-l-Durar al-Saniyya",
+      "Hadrami Ba ʿAlawi liturgical and oral hagiographical corpora"
+    ],
+    "regionSlug": "hadramawt-tarim",
+    "residenceCenters": [
+      "Tarim"
+    ],
+    "shortSummary": "Pivotal Ba ʿAlawi master of Tarim who institutionalized Hadrami devotional litanies, sacred audition, and spiritual retreats.",
+    "slug": "abd-al-rahman-al-saqqaf",
+    "teachingCenters": [
+      "Tarim"
+    ],
+    "themes": [
+      "sama-sacred-music",
+      "ritual-practice",
+      "silsila-lineage-transmission",
+      "hadith-prophetic-piety",
+      "tazkiyah-purification"
+    ],
+    "transmissionNotes": [
+      "Received Ba ʿAlawi transmission from his father Muhammad Mawla al-Dawila in Tarim.",
+      "Progenitor of the Al al-Saqqaf branch and mentor to his son ʿUmar al-Muhdar."
+    ],
+    "transmissionRoleLabel": "Institutionalizer of Ba ʿAlawi Liturgical Life",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu Bakr ibn ʿAbd Allah al-ʿAydarus al-ʿAdani",
+      "al-ʿAydarus al-ʿAdani",
+      "Sultan al-Malaʾ Abu Bakr al-ʿAydarus"
+    ],
+    "archiveId": "SSC-MPA-0169",
+    "biography": "Born in Tarim and settled in the port of Aden, Abu Bakr ibn ʿAbd Allah al-ʿAydarus expanded the Ba ʿAlawi order beyond Hadramawt through Arabic mystical poetry, civic hospitality, and maritime networks.",
+    "birthPlace": "Tarim, Hadramawt (Yemen)",
+    "birthYear": 1447,
+    "birthYearApprox": false,
+    "burialLocation": "Masjid al-ʿAydarus Shrine Complex, Crater, Aden, Yemen",
+    "chronologyNote": "851–914 AH / 1447–1508 CE; relocated from Tarim to Tahirid Aden c. 889 AH / 1484 CE.",
+    "civilizationalImpacts": [
+      "Became the venerated patron saint of Aden, anchoring maritime trade and pilgrimage hospitality on the Red Sea.",
+      "Integrated coffee into nocturnal Sufi dhikr vigils and extended ʿAydarusi networks to East Africa and Gujarat."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1508,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Sober Ghazalian Sufism in cosmopolitan ports",
+      "Devotional praise of the Prophet (madih nabawi)",
+      "Charitable hospitality and social mediation"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Initiatic Treatise",
+          "note": "Authoritative Ba ʿAlawi treatise detailing the etiquette, chains, and Prophetic foundations of investing the Sufi cloak (khirqa).",
+          "originalTitle": "الجزء اللطيف في التحكيم الشريف",
+          "title": "Al-Juzʾ al-Latif fi al-Tahkim al-Sharif"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Mystical Poetry (Diwan)",
+          "note": "Widely chanted Arabic collection of mystical odes, Prophetic panegyrics, and devotional songs performed across Yemen, East Africa, and South Asia.",
+          "originalTitle": "ديوان العدنـي (ديوان أبي بكر العيدروس)",
+          "title": "Diwan al-ʿAdani"
+        }
+      ],
+      "civilizationalInfluence": "By moving from inland Tarim to the international entrepôt of Aden, Abu Bakr al-ʿAydarus transformed the Ba ʿAlawiyya into a transoceanic Indian Ocean order. His shrine became Aden's premier civic and spiritual landmark, while ʿAydarusi scholars established influential courts and Sufi centers in Harar, Surat, Ahmadabad, Bijapur, and Aceh.",
+      "contemporaryRelevance": "Studied across Indian Ocean history, ethnomusicology, and Sufi studies for linking Red Sea maritime urbanism, early coffee culture, civic charity, and transnational Hadrami scholarly migration.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical & Hagiographical Attestation",
+          "name": "Muhammad ibn ʿUmar Bahraq al-Hadrami",
+          "relationship": "Prominent jurist-scholar disciple and author of al-ʿAydarus's primary biography",
+          "slug": null
+        },
+        {
+          "evidenceType": "Genealogical & Tabaqat Attestation",
+          "name": "Ahmad al-Musawa ibn Abi Bakr al-ʿAydarus",
+          "relationship": "Son and custodian of the ʿAydarus hospice and shrine in Aden",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Early sixteenth-century jurists in Mecca and Cairo later debated whether coffee—praised in al-ʿAydarus's circles as an aid to wakeful dhikr—was permissible or intoxicating, before Sunni scholarly consensus affirmed its legality.",
+        "historicalEvidence": "Exceptionally well documented by contemporaries including his disciple Bahraq al-Hadrami, Tahirid-era Yemeni chroniclers (Ibn al-Daybaʿ), surviving architectural endowments in Crater (Aden), and extant manuscripts of Al-Juzʾ al-Latif and his Diwan.",
+        "philosophicalCommentary": "Al-ʿAydarus translated Ba ʿAlawi genealogical sanctity and Ghazalian inner ethics into an accessible urban spirituality emphasizing generosity, intercession for the vulnerable, and accessible Arabic devotional verse.",
+        "traditionalNarrative": "Celebrated across Yemen and the Swahili coast as the 'Patron Saint of Aden' whose boundless charitable debt-spending was miraculously replenished and whose qasidas protected seafarers crossing the Bab al-Mandab and Indian Ocean."
+      },
+      "extendedBiography": "Abu Bakr ibn ʿAbd Allah al-ʿAydarus (1447–1508 CE), known as al-ʿAdani, was born into the premier Ba ʿAlawi family of Tarim. Trained by his father ʿAbd Allah al-ʿAydarus and uncle ʿAli al-Sakran in Shafiʿi law and Ghazalian Sufism, he visited the Haramayn before settling around 1484 in Tahirid Aden, where his mosque and hospice sheltered scholars, sailors, and the poor.\n\nIn Aden, al-ʿAydarus mediated civic disputes, composed his mystical Diwan and Al-Juzʾ al-Latif on khirqa investiture, and popularized coffee (qahwa) for nocturnal dhikr vigils. After his death, his shrine became Aden's spiritual focal point while his descendants spread ʿAydarusi networks across Harar, Gujarat, the Deccan, and Aceh.",
+      "historicalControversies": "Al-ʿAydarus's lavish borrowing to feed Aden's poor and indebted residents occasionally drew questions from cautious merchants and jurists, while his circle's embrace of brewed coffee berries (qahwa) for night vigils preceded the heated sixteenth-century Meccan legal debates over coffeehouses.",
+      "majorTeachings": [
+        "Initiatic investiture (tahkim and khirqa) binds the disciple in an unbroken moral covenant back to the Prophet Muhammad.",
+        "Open-handed hospitality, debt relief, and civic peace-making are integral fruits of spiritual realization in urban society.",
+        "Sung devotional poetry and wakeful nocturnal remembrance orient ordinary believers and scholars alike toward divine love."
+      ],
+      "manuscriptsTextualHeritage": "Manuscripts of Al-Juzʾ al-Latif fi al-Tahkim al-Sharif and Diwan al-ʿAdani are preserved in Tarim, Sanaa, Cairo, Leiden, and British Library collections, complemented by Bahraq's contemporary biography and ʿAbd al-Qadir al-ʿAydarus's sixteenth-century Gujarat chronicle al-Nur al-Safir.",
+      "philosophicalContributions": [
+        "Codified Ba ʿAlawi initiatic theory (tahkim and khirqa) in Al-Juzʾ al-Latif, harmonizing family transmission with universal Sufi silsilas.",
+        "Pioneered a cosmopolitan maritime model of Ba ʿAlawi Sufism adapted to multi-ethnic Indian Ocean port cities."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu Bakr ibn ʿAbd Allah al-ʿAydarus, al-Juzʾ al-Latif fi al-Tahkim al-Sharif",
+          "note": "Primary doctrinal and initiatic manual recording his Sufi chains and theology of khirqa investiture.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Muhammad ibn ʿUmar Bahraq al-Hadrami (d. 1524), Mawahib al-Quddus fi Manaqib Ibn al-ʿAydarus",
+          "note": "Eye-witness biography written by an accomplished Shafiʿi jurist and direct disciple in Aden.",
+          "sourceType": "Contemporary Biography"
+        },
+        {
+          "citation": "ʿAbd al-Qadir ibn Shaykh al-ʿAydarus (d. 1628), al-Nur al-Safir ʿan Akhbar al-Qarn al-ʿAshir",
+          "note": "Major sixteenth-century Indian Ocean chronicle documenting Abu Bakr al-ʿAydarus's legacy from Aden to Gujarat.",
+          "sourceType": "Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Scott S. Reese",
+          "publication": "University of Pennsylvania Press / IJMES",
+          "title": "Imperial Muslims: Islam, Community and Authority in the Indian Ocean Port of Aden (chapters on al-ʿAydarus)",
+          "year": "2018"
+        },
+        {
+          "author": "Oscar Löfgren & Ester Peskes",
+          "publication": "Encyclopaedia of Islam, THREE (Brill)",
+          "title": "al-ʿAydarus, Abu Bakr b. ʿAbd Allah",
+          "year": "2009"
+        },
+        {
+          "author": "Engseng Ho",
+          "publication": "University of California Press",
+          "title": "The Graves of Tarim: Genealogy and Mobility across the Indian Ocean",
+          "year": "2006"
+        }
+      ],
+      "spiritualPractices": [
+        "Nocturnal dhikr and Prophetic mawlid/qasida vigils sustained by communal coffee drinking.",
+        "Formal investiture of the Sufi cloak (tahkim wa-ilbas al-khirqa) paired with public hospitality at the Aden ribat."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical & Initiatic Attestation",
+          "name": "ʿAbd Allah ibn Abi Bakr al-ʿAydarus",
+          "relationship": "Father and primary Ba ʿAlawi spiritual master in Tarim (grandson of ʿAbd al-Rahman al-Saqqaf)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Initiatic Attestation",
+          "name": "ʿAli ibn Abi Bakr al-Sakran",
+          "relationship": "Paternal uncle and mentor in Ba ʿAlawi genealogy, law, and Sufi ethics after his father's death",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Rahman al-Saqqaf -> Abu Bakr al-Sakran -> ʿAbd Allah al-ʿAydarus -> Abu Bakr al-ʿAydarus al-ʿAdani.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Ba ʿAlawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Fakhr al-Din / Walī Madinat ʿAdan",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous expansionist master of the ʿAydarusiyya branch of the Ba ʿAlawiyya in Aden and the Indian Ocean.",
+        "isDisputed": false,
+        "role": "Branch Master & Maritime Patron",
+        "slug": "ba-alawiyya"
+      }
+    ],
+    "name": "Abu Bakr al-ʿAydarus",
+    "originalScriptName": "أبو بكر بن عبد الله العيدروس العدني",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Al-Juzʾ al-Latif fi al-Tahkim al-Sharif (treatise on khirqa)",
+      "Diwan al-ʿAdani (collected mystical poetry)",
+      "Bahraq al-Hadrami, Mawahib al-Quddus fi Manaqib Ibn al-ʿAydarus"
+    ],
+    "regionSlug": "hadramawt-tarim",
+    "residenceCenters": [
+      "Tarim",
+      "Aden"
+    ],
+    "shortSummary": "Ba ʿAlawi poet-saint and patron master of Aden who connected Hadrami Sufism with the Red Sea, East Africa, and India.",
+    "slug": "abu-bakr-al-aydarus",
+    "teachingCenters": [
+      "Aden",
+      "Tarim"
+    ],
+    "themes": [
+      "poetry-artistic-expression",
+      "khanaqah-ribat-institutions",
+      "social-reform-justice",
+      "initiation-bayah",
+      "contemplation-dhikr"
+    ],
+    "transmissionNotes": [
+      "Trained in Tarim under his father ʿAbd Allah al-ʿAydarus and his uncle ʿAli ibn Abi Bakr.",
+      "Established the ʿAydarusiyya branch of the Ba ʿAlawiyya reaching Harar, Gujarat, and Deccan."
+    ],
+    "transmissionRoleLabel": "Patron Master of Aden & Transoceanic Ba ʿAlawi Transmitter",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "ʿAʾisha bint Yusuf ibn Ahmad al-Baʿuniyya",
+      "ʿAʾisha al-Dimashqiyya al-Baʿuniyya"
+    ],
+    "archiveId": "SSC-MPA-0170",
+    "biography": "Trained in Damascus and licensed in Cairo to teach law and guide disciples, ʿAʾisha bint Yusuf al-Baʿuniyya composed classical Sufi manuals, Akbari-inflected love lyrics, and celebrated Prophetic panegyrics.",
+    "birthPlace": "Damascus, Syria",
+    "birthYear": 1456,
+    "birthYearApprox": true,
+    "burialLocation": "Damascus, Syria",
+    "chronologyNote": "c. 860–923 AH / c. 1456–1517 CE; active across late Mamluk Damascus, Cairo (1513–1516), and Aleppo before dying shortly after the Ottoman conquest.",
+    "civilizationalImpacts": [
+      "Produced the largest surviving corpus of Arabic Sufi prose and mystical poetry authored by a premodern woman.",
+      "Synthesized classical Qushayrian stations, Ansari's spiritual psychology, and badiʿiyya Prophetic praise poetry."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1517,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Fourfold stations: repentance, sincerity, dhikr, love",
+      "Devotional love of the Prophet (mahabbat al-nabi)",
+      "Mystical annihilation and subsistence (fanaʾ wa-baqaʾ)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Sufi Manual",
+          "note": "Systematic prose manual organizing the spiritual path around four foundational principles: repentance (tawba), sincerity (ikhlas), remembrance (dhikr), and love (mahabba).",
+          "originalTitle": "المنتخب في أصول الرتب في علم التصوف",
+          "title": "Al-Muntakhab fi Usul al-Rutab fi ʿIlm al-Tasawwuf"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Mystical Poetry (Diwan)",
+          "note": "Over three hundred mystical poems utilizing wine, union, and dawn imagery indebted to Ibn al-Farid and Damascene Akbari aesthetics.",
+          "originalTitle": "فيض الفضل وجمع الشمل",
+          "title": "Fayd al-Fadl wa-Jamʿ al-Shaml"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Prophetic Panegyric & Rhetorical Commentary",
+          "note": "Virtuoso 130-verse badiʿiyya praising the Prophet Muhammad with her own extensive philological and rhetorical commentary, alongside al-Mawrid al-Ahna on the Prophetic Mawlid.",
+          "originalTitle": "الفتح المبين في مدح الأمين",
+          "title": "Al-Fath al-Mubin fi Madh al-Amin"
+        }
+      ],
+      "civilizationalInfluence": "Al-Baʿuniyya stood at the apex of late Mamluk scholarly and mystical culture, demonstrating women's institutional authority as jurists, rhetoricians, and Sufi guides. Later Damascene luminaries including Najm al-Din al-Ghazzi and ʿAbd al-Ghani al-Nabulusi admired her rhetorical mastery and preserved her mystical and Prophetic poetry.",
+      "contemporaryRelevance": "Rediscovered through modern manuscript editions and translations, al-Baʿuniyya's works have reshaped global scholarship on gender, female religious authority, Arabic poetics, and Sufi psychology in premodern Islam.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical & Family Scholarly Record",
+          "name": "Ahmad ibn Mahmud ibn Abi al-Jud (Barakat al-Ansari)",
+          "relationship": "Son who accompanied her to Cairo and received her scholarly and devotional transmission",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Earlier modern literary surveys treated her chiefly as a rhetorical badiʿiyya poet, whereas recent manuscript scholarship has demonstrated that her entire poetic and legal career was anchored in her authority as a Qadiri-Urmawi Sufi master.",
+        "historicalEvidence": "Firmly documented through dated autograph and contemporary manuscripts in Damascus and Cairo (composed between 1503 and 1516), as well as detailed biographical entries by Ibn al-Hanbali, Najm al-Din al-Ghazzi, and Ibn al-ʿImad.",
+        "philosophicalCommentary": "In al-Muntakhab fi Usul al-Rutab, al-Baʿuniyya weaves Qurʾanic exegesis, Hadith, al-Sulami, al-Qushayri, al-Ansari, and al-Ghazali into a lucid architecture where sincere repentance and perpetual dhikr culminate in transformative divine love.",
+        "traditionalNarrative": "Celebrated in Damascene biographical memory as a prodigy blessed by a waking vision of the Prophet in Mecca at age eight and honored by Mamluk scholars and Sultan Qansuh al-Ghawri for surpassingly eloquent sanctity."
+      },
+      "extendedBiography": "ʿAʾisha bint Yusuf al-Baʿuniyya (c. 1456–1517 CE) belonged to a distinguished family of Shafiʿi jurists and poets in Mamluk Damascus. After a visionary childhood encounter with the Prophet during pilgrimage in Mecca, she mastered jurisprudence, Hadith, and Arabic poetics, entering the Urmawi branch of the Qadiriyya under Jamal al-Din Ismaʿil al-Hawwari and Muhyi al-Din Yahya al-Urmawi.\n\nIn Cairo from 1513, al-Baʿuniyya received formal licenses to teach law and issue fatwas, and in 1516 she met Sultan Qansuh al-Ghawri in Aleppo before returning to Damascus. Her prolific corpus—including the manual al-Muntakhab fi Usul al-Rutab, her Diwan Fayd al-Fadl, and Prophetic badiʿiyyat—articulates a classical synthesis of sincere repentance, remembrance, and mystical love.",
+      "historicalControversies": "Operating across elite male legal and literary networks in Damascus and Cairo—even surviving a bandit robbery of her manuscripts along the Nile delta route before reconstructing her works in Cairo—al-Baʿuniyya navigated Mamluk institutional hierarchies without doctrinal censure by grounding ecstatic love imagery in unimpeachable Shafiʿi scholarship and Prophetic devotion.",
+      "majorTeachings": [
+        "The entire mystical path rests upon four interlocking foundations: repentance (tawba), sincerity (ikhlas), remembrance (dhikr), and love (mahabba).",
+        "Love is the secret life-force of every spiritual station, transforming ascetic struggle into intimate union and witness of the Beloved.",
+        "Veneration and poetic praise of the Prophet Muhammad serve as the indispensable gateway to divine proximity and intercession."
+      ],
+      "manuscriptsTextualHeritage": "At least twelve known works—six surviving in substantial manuscripts in the Zahiriyya/Asad Library (Damascus), Dar al-Kutub (Cairo), and European collections, including autograph and near-contemporary copies dated 919–922 AH—have been critically edited and translated over the past two decades.",
+      "philosophicalContributions": [
+        "Synthesized five centuries of classical Sufi psychology (al-Qushayri, al-Ansari, al-Ghazali) with Ibn al-Farid's and Ibn al-ʿArabi's poetics of divine love in an accessible pedagogical manual.",
+        "Elevated the Arabic rhetorical genre of badiʿiyya into a vehicle of mystical prophetology and female scholarly self-authorization."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAʾisha al-Baʿuniyya, al-Muntakhab fi Usul al-Rutab fi ʿIlm al-Tasawwuf (ed. & trans. Th. Emil Homerin, 2014)",
+          "note": "Her principal prose Sufi treatise synthesizing classical authorities into four foundational spiritual stations.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "ʿAʾisha al-Baʿuniyya, Fayd al-Fadl wa-Jamʿ al-Shaml, ed. Mahdi Asʿad ʿArar (Beirut, 2010)",
+          "note": "Critical edition of her mystical Diwan containing dated poems and references to her Qadiri-Urmawi masters.",
+          "sourceType": "Authored Poetry Collection"
+        },
+        {
+          "citation": "Najm al-Din Muhammad al-Ghazzi, al-Kawakib al-Saʾira bi-Aʿyan al-Miʾa al-ʿAshira",
+          "note": "Major sixteenth-century Damascene biographical notice detailing her lineage, Cairo ijaza for iftaʾ, works, and royal audience.",
+          "sourceType": "Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Th. Emil Homerin",
+          "publication": "Oxford University Press / NYU Press (Library of Arabic Literature)",
+          "title": "ʿAʾishah al-Baʿuniyah: A Life in Praise of Love (and The Principles of Sufism)",
+          "year": "2019"
+        },
+        {
+          "author": "Th. Emil Homerin",
+          "publication": "Mamluk Studies Review",
+          "title": "Living Love: The Mystical Writings of ʿAʾishah al-Baʿuniyah (d. 922/1516)",
+          "year": "2003"
+        },
+        {
+          "author": "W. A. S. Khalidi & Th. Emil Homerin",
+          "publication": "Encyclopaedia of Islam, THREE (Brill)",
+          "title": "al-Baʿuniyya, ʿAʾisha",
+          "year": "2011"
+        }
+      ],
+      "spiritualPractices": [
+        "Continuous invocation of God (dhikr) progressing from the tongue to the heart and inmost secret (sirr).",
+        "Liturgical recitation of mawlid texts and composition of Prophetic panegyrics (madih nabawi) as contemplative devotion."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct Textual & Biographical Attestation",
+          "name": "Jamal al-Din Ismaʿil al-Hawwari",
+          "relationship": "Primary Qadiri-Urmawi initiating shaykh in Damascus",
+          "slug": null
+        },
+        {
+          "evidenceType": "Direct Textual & Biographical Attestation",
+          "name": "Muhyi al-Din Yahya al-Urmawi",
+          "relationship": "Successor Qadiri-Urmawi spiritual guide revered in her prose and poetry",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Syrian Urmawi-Qadiri masters -> Ismaʿil al-Hawwari & Yahya al-Urmawi -> ʿAʾisha al-Baʿuniyya.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya"
+        }
+      ]
+    },
+    "historicalClassification": "woman_mystic_teacher",
+    "honorificTitle": "Fadilat al-Zaman",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated master and author within the Damascene-Cairene Urmawi branch of the Qadiriyya.",
+        "isDisputed": false,
+        "role": "Initiated Master & Author",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "ʿAʾisha al-Baʿuniyya",
+    "originalScriptName": "عائشة بنت يوسف الباعونية",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Al-Muntakhab fi Usul al-Rutab fi ʿIlm al-Tasawwuf",
+      "Fayd al-Fadl wa-Jamʿ al-Shaml (mystical Diwan)",
+      "Al-Fath al-Mubin fi Madh al-Amin (badiʿiyya poem and commentary)"
+    ],
+    "regionSlug": "damascus-jerusalem-aleppo",
+    "residenceCenters": [
+      "Damascus",
+      "Cairo"
+    ],
+    "shortSummary": "Damascene Qadiri master, jurist, and poet who authored more Arabic mystical works than any other premodern woman.",
+    "slug": "aisha-al-bauniyya",
+    "teachingCenters": [
+      "Damascus",
+      "Cairo"
+    ],
+    "themes": [
+      "gender-spirituality",
+      "divine-love-devotion",
+      "maqamat-ahwal",
+      "poetry-artistic-expression",
+      "hadith-prophetic-piety"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Urmawi-Qadiri branch by Ismaʿil al-Hawwari and Yahya al-Urmawi in Syria.",
+      "Licensed in Mamluk Cairo to issue fatwas and teach Islamic law and Sufi sciences."
+    ],
+    "transmissionRoleLabel": "Qadiri-Urmawi Master, Jurist & Mystical Author",
+    "verificationStatus": "verified"
+  }
+]

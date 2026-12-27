@@ -1,0 +1,405 @@
+[
+  {
+    "alternateNames": [
+      "Abu Bakr Siraj al-Din",
+      "Shaykh Abu Bakr Siraj ad-Din"
+    ],
+    "archiveId": "SSC-MPA-0499",
+    "biography": "Martin Lings (1909–2005), known as Abu Bakr Siraj al-Din, served as Keeper of Oriental Manuscripts at the British Museum and authored foundational studies on Sufism and the Prophet.",
+    "birthPlace": "Burnage, Lancashire, England",
+    "birthYear": 1909,
+    "birthYearApprox": false,
+    "burialLocation": "Westerham, Kent, England",
+    "chronologyNote": "1909–2005 CE (1326–1426 AH)",
+    "civilizationalImpacts": [
+      "Introduced Shaykh Ahmad al-'Alawi's twentieth-century Shadhili renewal to Western academic readers.",
+      "Authored an acclaimed English Prophetic biography grounded in early classical Arabic sira sources.",
+      "Curated and catalogued rare Qur'anic and Arabic manuscripts at the British Museum and Library."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 2005,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Perennialist metaphysics and Islamic orthodoxy",
+      "Invocatory remembrance of the Supreme Name",
+      "Esoteric symbolism of Qur'anic calligraphy",
+      "Spiritual exemplarity of Shaykh Ahmad al-'Alawi"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Modern Print",
+          "genre": "Hagiographical & Historical Study",
+          "note": "Expanded from his SOAS doctoral dissertation originally published in 1961 as A Moslem Saint of the Twentieth Century.",
+          "originalTitle": "A Sufi Saint of the Twentieth Century: Shaikh Ahmad al-'Alawi",
+          "title": "A Sufi Saint of the Twentieth Century"
+        },
+        {
+          "attributionStatus": "Autograph / Modern Print",
+          "genre": "Doctrinal Introduction",
+          "note": "Concise synthetic exposition of Sufi doctrine, Qur'anic roots, and contemplative method.",
+          "originalTitle": "What is Sufism?",
+          "title": "What is Sufism?"
+        },
+        {
+          "attributionStatus": "Autograph / Modern Print",
+          "genre": "Mystical Treatise",
+          "note": "Published under his Islamic name Abu Bakr Siraj ed-Din, structuring Sufi stations around haqq al-yaqin, 'ayn al-yaqin, and 'ilm al-yaqin.",
+          "originalTitle": "The Book of Certainty (Kitab al-Yaqin)",
+          "title": "The Book of Certainty"
+        }
+      ],
+      "civilizationalInfluence": "Lings bridged British oriental manuscript scholarship and living North African Shadhili-'Alawi spirituality, providing English-speaking readers and Western Muslim communities with durable introductions to Sufi doctrine, Qur'anic calligraphic aesthetics, and early Prophetic historiography.",
+      "contemporaryRelevance": "His writings remain widely assigned in university courses on Islamic mysticism and widely read across contemporary Muslim communities, while his study of Shaykh Ahmad al-'Alawi continues to anchor historical research into modern Maghribi Sufism and European Traditionalist networks.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical & Oral Attestation",
+          "name": "Reza Shah-Kazemi",
+          "relationship": "Student and younger scholarly associate influenced by Lings's circle in Britain",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the relationship between Lings's commitment to Traditionalist perennialism—derived from Guénon and Schuon—and classical Sunni exclusivism, particularly regarding how the Maryamiyya branch diverged from North African 'Alawi institutional norms.",
+        "historicalEvidence": "British Museum curatorial records, SOAS academic archives, published memoirs (such as Mecca: From Before Genesis Until Now), and correspondence with René Guénon and Titus Burckhardt thoroughly document his career in Cairo and London.",
+        "philosophicalCommentary": "Lings articulated Sufi metaphysics through the triad of certainty (yaqin) and the symbolist cosmology of light and archetype, harmonizing classical Shadhili invocation with literary sensitivity shaped by Oxford philology.",
+        "traditionalNarrative": "Within Shadhili-'Alawi and Maryamiyya circles, Shaykh Abu Bakr Siraj al-Din is remembered as a dignified muqaddam and spiritual guide who preserved contemplative sobriety, traditional Islamic adab, and devotion to the Prophet in Europe."
+      },
+      "extendedBiography": "Born in Lancashire, Martin Lings studied English at Oxford under C. S. Lewis before lecturing in Lithuania and Cairo. Drawn to Islamic metaphysics through René Guénon and Frithjof Schuon, he entered Islam and the Shadhili-'Alawi order in 1938 as Abu Bakr Siraj al-Din. He lived in Egypt for over a decade in close association with Guénon until political unrest in 1952 forced his return to England.\n\nEarning a SOAS doctorate on the Algerian master Ahmad al-'Alawi, Lings served as Keeper of Oriental Manuscripts at the British Museum. Through books such as A Sufi Saint of the Twentieth Century, What is Sufism?, and his classical biography of the Prophet, alongside guiding disciples in Kent, he shaped Western understanding of Shadhili spirituality.",
+      "historicalControversies": "Lings's affiliation with Frithjof Schuon's Maryamiyya branch drew scrutiny both from salafi critics of Sufism and from historians analyzing Traditionalist universalism, though Lings himself maintained strict personal observance of Sunni ritual law and largely avoided late-career polemics within American perennialist branches.",
+      "majorTeachings": [
+        "Sufism is the intrinsic esoteric heart of Qur'anic revelation rather than an external historical borrowing.",
+        "Spiritual realization progresses through ascending degrees of certainty: knowledge, vision, and lived reality of truth.",
+        "Sacred art, liturgy, and Qur'anic calligraphy serve as contemplative supports reflecting divine archetypes."
+      ],
+      "manuscriptsTextualHeritage": "Beyond his printed English and Arabic works, Lings authored authoritative catalogues of Qur'anic manuscripts and illuminations at the British Library, notably The Quranic Art of Calligraphy and Illumination (1976).",
+      "philosophicalContributions": [
+        "Synthesized classical Shadhili-'Alawi doctrine of invocation with Traditionalist metaphysics of symbolism and primordial tradition.",
+        "Demonstrated aesthetic and metaphysical unity across Islamic calligraphy, sacred poetry, and contemplative epistemology."
+      ],
+      "primarySources": [
+        {
+          "citation": "Martin Lings, A Sufi Saint of the Twentieth Century: Shaikh Ahmad al-'Alawi (2nd ed., London: George Allen & Unwin, 1971).",
+          "note": "Includes translated selections from Ahmad al-'Alawi's Arabic diwan and treatises.",
+          "sourceType": "Authored Monograph & Translation"
+        },
+        {
+          "citation": "Abu Bakr Siraj ed-Din [Martin Lings], The Book of Certainty: The Sufi Doctrine of Faith, Vision and Gnosis (London: Rider, 1952).",
+          "note": "Exposition of Qur'anic symbolism and Sufi stations written during his Cairo years.",
+          "sourceType": "Authored Doctrinal Treatise"
+        },
+        {
+          "citation": "Martin Lings, The Quranic Art of Calligraphy and Illumination (London: World of Islam Festival Trust, 1976).",
+          "note": "Monumental study drawing on his curatorial work with early Kufic, Naskh, and Maghribi manuscripts.",
+          "sourceType": "Manuscript Catalogue & Art Study"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mark Sedgwick",
+          "publication": "Oxford University Press",
+          "title": "Against the Modern World: Traditionalism and the Secret Intellectual History of the Twentieth Century",
+          "year": "2004"
+        },
+        {
+          "author": "Ron Geaves",
+          "publication": "Continuum",
+          "title": "The Sufis of Britain: An Exploration of Muslim Identity",
+          "year": "2000"
+        },
+        {
+          "author": "Seyyed Hossein Nasr & William Chittick (eds.)",
+          "publication": "Sophia: The Journal of Traditional Studies (Memorial Issue on Martin Lings)",
+          "title": "In Memoriam: Martin Lings (Shaykh Abu Bakr Siraj al-Din)",
+          "year": "2005"
+        }
+      ],
+      "spiritualPractices": [
+        "Methodical invocation (dhikr) of the Divine Name paired with regular solitary retreat (khalwa).",
+        "Liturgical recitation of the Qur'an and traditional Shadhili-'Alawi litanies (awrad)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct Initiatic & Archival Record",
+          "name": "Frithjof Schuon ('Isa Nur al-Din Ahmad)",
+          "relationship": "Initiating shaykh in Basel (1938) within the Shadhili-'Alawi Maryamiyya lineage",
+          "slug": null
+        },
+        {
+          "evidenceType": "Direct Biographical & Epistolary Record",
+          "name": "René Guénon ('Abd al-Wahid Yahya)",
+          "relationship": "Senior intellectual mentor and close spiritual associate during Lings's Cairo residence (1940–1951)",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad al-'Alawi (Mostaganem) -> Frithjof Schuon ('Isa Nur al-Din) -> Martin Lings (Abu Bakr Siraj al-Din) in Cairo and England.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-'Alawiyya (Maryamiyya branch)"
+        }
+      ]
+    },
+    "historicalClassification": "modern_mystical_intellectual",
+    "honorificTitle": "Shaykh Abu Bakr Siraj al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated into the twentieth-century European branch descending from Shaykh Ahmad al-'Alawi of Mostaganem.",
+        "isDisputed": false,
+        "role": "Initiated Master & Scholar-Transmitter",
+        "slug": "alawiyya-darqawiyya"
+      },
+      {
+        "affiliationNote": "Transmitted classical Shadhili invocatory doctrine and litanies in Egypt and Britain.",
+        "isDisputed": false,
+        "role": "Modern European Representative",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "Martin Lings (Abu Bakr Siraj al-Din)",
+    "originalScriptName": "أبو بكر سراج الدين (مارتن لينغز)",
+    "periodSlug": "contemporary",
+    "primarySourcesBrief": [
+      "A Sufi Saint of the Twentieth Century (1961/1971)",
+      "What is Sufism? (1975)",
+      "The Book of Certainty (Kitab al-Yaqin, 1952)",
+      "Muhammad: His Life Based on the Earliest Sources (1983)"
+    ],
+    "regionSlug": "western-europe-diaspora",
+    "residenceCenters": [
+      "Lancashire",
+      "Oxford",
+      "Cairo",
+      "London",
+      "Westerham (Kent)"
+    ],
+    "shortSummary": "British Sufi scholar, curator of Arabic manuscripts, and Shadhili-'Alawi master who introduced classical Sufism to the West.",
+    "slug": "martin-lings-abu-bakr-siraj-al-din",
+    "teachingCenters": [
+      "Cairo",
+      "London",
+      "Westerham (Kent)"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "marifah-gnosis",
+      "hadith-prophetic-piety",
+      "poetry-artistic-expression",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Initiated in 1938 into the Shadhili-'Alawi Maryamiyya branch founded by Frithjof Schuon.",
+      "Guided a circle of Shadhili-'Alawi disciples in Cairo and later in Westerham, Kent."
+    ],
+    "transmissionRoleLabel": "Shadhili-'Alawi Master & Manuscript Scholar",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Michel Chodkiewicz"
+    ],
+    "archiveId": "SSC-MPA-0500",
+    "biography": "Michel Chodkiewicz (1929–2020) directed studies at the EHESS in Paris, producing landmark scholarship on Ibn 'Arabi's doctrine of sainthood and Emir 'Abd al-Qadir's Akbari thought.",
+    "birthPlace": "Paris, France",
+    "birthYear": 1929,
+    "birthYearApprox": false,
+    "burialLocation": "France",
+    "chronologyNote": "1929–2020 CE (1347–1441 AH)",
+    "civilizationalImpacts": [
+      "Transformed modern academic study of Ibn 'Arabi by demonstrating the strict Sharia basis of his works.",
+      "Recovered Emir 'Abd al-Qadir al-Jaza'iri's stature as a major nineteenth-century Akbari metaphysician."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 2020,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Akbari hagiology and the Seal of Sainthood",
+      "Literal fidelity in Ibn 'Arabi's Qur'anic exegesis",
+      "Continuity between Sharia observance and haqiqa",
+      "Spiritual transmission through Emir 'Abd al-Qadir"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Modern Print",
+          "genre": "Hagiological & Doctrinal Monograph",
+          "note": "Translated into English as Seal of the Saints: Prophethood and Sainthood in the Doctrine of Ibn 'Arabi (1993).",
+          "originalTitle": "Le Sceau des saints: Prophétie et sainteté dans la doctrine d'Ibn Arabî",
+          "title": "Seal of the Saints"
+        },
+        {
+          "attributionStatus": "Autograph / Modern Print",
+          "genre": "Hermeneutical & Legal Study",
+          "note": "Translated into English as An Ocean Without Shore: Ibn Arabi, the Book, and the Law (1993).",
+          "originalTitle": "Un océan sans rivage: Ibn Arabi, le Livre et la Loi",
+          "title": "An Ocean Without Shore"
+        },
+        {
+          "attributionStatus": "Critical Translation & Introduction",
+          "genre": "Annotated Textual Anthology",
+          "note": "Translated into English as The Spiritual Writings of Amir 'Abd al-Kader (1995), selecting metaphysical chapters from Kitab al-Mawaqif.",
+          "originalTitle": "Écrits spirituels (Émir Abd el-Kader)",
+          "title": "The Spiritual Writings of Amir 'Abd al-Kader"
+        }
+      ],
+      "civilizationalInfluence": "Through his seminars at the EHESS and his books translated into English, Arabic, Turkish, and Persian, Chodkiewicz decisively dismantled nineteenth-century orientalist portrayals of Ibn 'Arabi as an antinomian pantheist, re-anchoring Akbari studies in Qur'anic hermeneutics, hadith transmission, and Islamic jurisprudence.",
+      "contemporaryRelevance": "Chodkiewicz's analytical framework—particularly his mapping of the structure of al-Futuhat al-Makkiyya upon the chapters of the Qur'an and his typology of wilaya—remains indispensable for contemporary historians of medieval, Ottoman, and modern Islamic thought.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Academic & Biographical Record",
+          "name": "Claude Addas",
+          "relationship": "Daughter, student, and major historian of Ibn 'Arabi (author of Quest for the Red Sulphur)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Academic & Collaborative Record",
+          "name": "Denis Gril",
+          "relationship": "Close scholarly collaborator in French Akbari textual studies and the Illuminations de La Mecque project",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Academic debates persist over the extent to which Ibn 'Arabi's idiosyncratic legal rulings (fiqh) align with Zahiri methodology versus independent ijtihad illuminated by unveiling (kashf), an area Chodkiewicz foregrounded in Un océan sans rivage.",
+        "historicalEvidence": "Published French publishing records at Éditions du Seuil, EHESS seminar archives in Paris, and an extensive corpus of peer-reviewed monographs, critical editions, and journal articles in Studia Islamica and Journal of the Muhyiddin Ibn 'Arabi Society thoroughly verify his career.",
+        "philosophicalCommentary": "Chodkiewicz argued that for Ibn 'Arabi, esoteric realization never abrogates the outward letter of the Qur'an; rather, the literal Arabic form (zahir) is itself the inexhaustible locus of metaphysical unveiling when approached with strict legal fidelity.",
+        "traditionalNarrative": "Within European Muslim and Akbari scholarly circles, Chodkiewicz is respected as an erudite guardian of Shaykh al-Akbar's heritage who joined personal Islamic commitment and discrete initiatic sobriety with uncompromising philological precision."
+      },
+      "extendedBiography": "Born in Paris, Michel Chodkiewicz encountered Islamic mysticism in his youth through Arabic studies and travels in the Arab world, embracing Islam around age twenty. Alongside heading the French publishing house Éditions du Seuil, he pursued rigorous textual research and became Director of Studies at the École des Hautes Études en Sciences Sociales (EHESS).\n\nChodkiewicz transformed modern Akbari scholarship through Le Sceau des saints, Un océan sans rivage, and the collaborative Les Illuminations de La Mecque. Demonstrating that Ibn 'Arabi's metaphysics rests upon strict fidelity to Qur'anic letter and sacred law, he also restored Emir 'Abd al-Qadir al-Jaza'iri's nineteenth-century Akbari corpus to scholarly prominence.",
+      "historicalControversies": "Moving away from early exposure to Guénonian perennialism in post-war France, Chodkiewicz criticized ahistorical syncretism and insisted that Sufism cannot be detached from concrete Prophetic inheritance, Arabic philology, and Sharia observance—a stance that challenged both Western esotericists and anti-Sufi modernists.",
+      "majorTeachings": [
+        "Sainthood (wilaya) in Ibn 'Arabi's doctrine is strictly derivative of Prophetic inheritance (wiratha muhammadiyya).",
+        "Authentic Akbari hermeneutics intensifies fidelity to the literal Arabic wording of the Qur'an rather than bypassing it through allegory.",
+        "The structural architecture of al-Futuhat al-Makkiyya mirrors the stations of Qur'anic revelation and sacred law."
+      ],
+      "manuscriptsTextualHeritage": "Chodkiewicz examined extensive Damascus, Istanbul, and North African manuscript witnesses of Ibn 'Arabi, Awhad al-Din Balyani (Epistle on Absolute Unity), and Emir 'Abd al-Qadir's Kitab al-Mawaqif, guiding critical editions and annotated translations.",
+      "philosophicalContributions": [
+        "Established the structural correspondence between the 114 suras of the Qur'an and the chapter divisions of Ibn 'Arabi's Futuhat.",
+        "Clarified the taxonomy of cosmic saintly hierarchies (aqtab, abdal, afrad, malamatiyya) and the Seals of Sainthood in Islamic hagiology."
+      ],
+      "primarySources": [
+        {
+          "citation": "Michel Chodkiewicz, Le Sceau des saints: Prophétie et sainteté dans la doctrine d'Ibn Arabî (Paris: Gallimard, 1986).",
+          "note": "Foundational study of Akbari hagiology and Prophetic inheritance.",
+          "sourceType": "Authored Monograph"
+        },
+        {
+          "citation": "Michel Chodkiewicz, Un océan sans rivage: Ibn Arabi, le Livre et la Loi (Paris: Éditions du Seuil, 1992).",
+          "note": "Groundbreaking analysis of Qur'anic literalism and legal jurisprudence in al-Futuhat al-Makkiyya.",
+          "sourceType": "Authored Monograph"
+        },
+        {
+          "citation": "Ibn 'Arabi, Les Illuminations de La Mecque / The Meccan Illuminations, dir. Michel Chodkiewicz (Paris: Sindbad, 1988).",
+          "note": "Collaborative annotated anthology of key metaphysical and legal chapters from the Futuhat.",
+          "sourceType": "Critical Anthology & Translation"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Claude Addas",
+          "publication": "Islamic Texts Society",
+          "title": "Quest for the Red Sulphur: The Life of Ibn 'Arabi",
+          "year": "1993"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "SUNY Press",
+          "title": "Ibn 'Arabi in the Later Islamic Tradition: The Making of a Polemical Image in Medieval Islam",
+          "year": "1999"
+        },
+        {
+          "author": "Denis Gril",
+          "publication": "Journal of the Muhyiddin Ibn 'Arabi Society",
+          "title": "In Memoriam: Michel Chodkiewicz (1929–2020)",
+          "year": "2020"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative tadabbur (pondering) of the exact lexical and grammatical forms of the Qur'anic text.",
+        "Strict alignment of inward spiritual comportment with Prophetic Sunna and revealed jurisprudence."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Intellectual & Initiatic Engagement",
+          "name": "Michel Vâlsan (Shaykh Mustafa 'Abd al-'Aziz)",
+          "relationship": "Early Parisian exponent of Akbari texts whose French translations initially helped open Ibn 'Arabi studies in post-war France",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Muhyi al-Din Ibn 'Arabi -> Emir 'Abd al-Qadir al-Jaza'iri (Damascus textual transmission) -> Modern French Akbari textual school led by Michel Chodkiewicz at EHESS.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya (Textual & Intellectual Transmission)"
+        }
+      ]
+    },
+    "historicalClassification": "modern_mystical_intellectual",
+    "honorificTitle": "Ustadh & Akbari Historian",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Foremost twentieth-century European interpreter of Ibn 'Arabi and Emir 'Abd al-Qadir's metaphysical and legal corpus.",
+        "isDisputed": false,
+        "role": "Modern Scholar-Interpreter & Transmitter",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Michel Chodkiewicz",
+    "originalScriptName": "ميشيل شودكيفيتش",
+    "periodSlug": "contemporary",
+    "primarySourcesBrief": [
+      "Le Sceau des saints: Prophétie et sainteté (1986)",
+      "Un océan sans rivage: Ibn Arabi, le Livre et la Loi (1992)",
+      "Écrits spirituels d'Émir Abd el-Kader (1982)"
+    ],
+    "regionSlug": "western-europe-diaspora",
+    "residenceCenters": [
+      "Paris"
+    ],
+    "shortSummary": "French historian of Islamic mysticism and leading specialist on Ibn 'Arabi's hagiology, hermeneutics, and Akbari legacy.",
+    "slug": "michel-chodkiewicz",
+    "teachingCenters": [
+      "Paris (EHESS)"
+    ],
+    "themes": [
+      "wilayah-sainthood",
+      "quranic-esoteric-exegesis",
+      "jurisprudence-fiqh",
+      "unity-of-being",
+      "sufi-epistemology"
+    ],
+    "transmissionNotes": [
+      "Embraced Islam in his youth through direct engagement with Akbari and Shadhili lineages.",
+      "Transmitted rigorous philological and doctrinal study of Ibn 'Arabi at EHESS in Paris."
+    ],
+    "transmissionRoleLabel": "Historian of Akbari Metaphysics & Sainthood",
+    "verificationStatus": "verified"
+  }
+]

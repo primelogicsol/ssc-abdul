@@ -1,7 +1,5 @@
 import { NextResponse } from 'next/server';
-import { PrismaClient } from '@prisma/client';
-
-const prisma = new PrismaClient();
+import { prisma } from '@/lib/prisma';
 
 export async function GET() {
   try {
@@ -18,7 +16,6 @@ export async function GET() {
       },
     });
 
-    // Map Prisma camelCase fields to snake_case for frontend compatibility
     const mappedThemes = themes.map((t) => ({
       id: t.id,
       name: t.name,

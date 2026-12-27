@@ -1,0 +1,1265 @@
+[
+  {
+    "alternateNames": [
+      "Baha al-Din Muhammad al-Bukhari",
+      "Shah-i Naqshband",
+      "Khwaja Baha al-Din Naqshband"
+    ],
+    "archiveId": "SSC-MPA-0024",
+    "biography": "Fourteenth-century Central Asian master of Bukhara and eponym of the Naqshbandiyya order. He synthesized Khwajagan contemplative discipline around silent dhikr and inner awareness within active social life.",
+    "birthPlace": "Qasr-i Hinduvan (later Qasr-i Arifan), near Bukhara",
+    "birthYear": 1318,
+    "birthYearApprox": false,
+    "burialLocation": "Qasr-i Arifan, near Bukhara, Uzbekistan",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Codified the silent-dhikr Khwajagan methodology into the transregional Naqshbandiyya order.",
+      "Anchored Central Asian Sufism in strict Sunni legal-theological orthopraxy and worldly vocation.",
+      "Established Qasr-i Arifan near Bukhara as a premier pilgrimage complex of Transoxiana."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1389,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Dhikr-i khafi (silent remembrance of the heart)",
+      "Khalwat dar anjuman (solitude within society)",
+      "Wuquf-i qalbi (continuous heart vigilance)",
+      "Hosh dar dam (conscious awareness in breathing)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Through his synthesis of the Khwajagan rules of Abd al-Khaliq Ghijduwani, Bahauddin Naqshband shaped one of the most geographically expansive orders in Islamic history, influencing Timurid, Mughal, Ottoman, and Chinese Muslim intellectual and political spheres.",
+      "contemporaryRelevance": "Studied globally in religious studies and contemplative psychology for integrating rigorous inward mindfulness with ordinary civic, artisanal, and family responsibilities without monastic withdrawal.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary Malfuzat & Tabaqat",
+          "name": "Ala al-Din Attar",
+          "relationship": "Principal spiritual successor and son-in-law",
+          "slug": "ala-al-din-attar"
+        },
+        {
+          "evidenceType": "Authored Treatises & Tabaqat",
+          "name": "Khwaja Muhammad Parsa",
+          "relationship": "Leading scholarly disciple and doctrinal systematizer",
+          "slug": "muhammad-parsa"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Yaqub Charkhi",
+          "relationship": "Direct disciple and transmitter to Ubaydullah Ahrar",
+          "slug": "yaqub-charkhi"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later hagiographers debated whether the Awrad-i Baha'iyya litany reflects his verbatim composition or early post-mortem standardization, and differed over the relative weight of his Bakri versus Alid spiritual chains.",
+        "historicalEvidence": "Near-contemporary Timurid sources—notably Salah ibn Mubarak al-Bukhari's Anis al-Talibin and Muhammad Parsa's Risala-yi Qudsiyya—securely establish his chronology (1318–1389), Bukharan milieu, apprenticeship under Amir Kulal, and rejection of public sama.",
+        "philosophicalCommentary": "Through Muhammad Parsa's writings, Naqshband's practical aphorisms on heart-vigilance were swiftly integrated with Ibn Arabi's metaphysical vocabulary across fifteenth-century Transoxiana.",
+        "traditionalNarrative": "Naqshbandi hagiography emphasizes his spiritual adoption at birth by Baba al-Samasi and visionary Uwaysi initiation in a Bukharan cemetery by the spirit of Abd al-Khaliq Ghijduwani, redirecting him from vocal to silent dhikr."
+      },
+      "extendedBiography": "Muhammad ibn Muhammad Baha al-Din al-Bukhari, known as Shah-i Naqshband, was born in Qasr-i Arifan near Bukhara in 1318. Initiated outwardly by Amir Kulal and shaped by Baba al-Samasi, he also claimed Uwaysi spiritual instruction from the earlier Khwajagan master Abd al-Khaliq Ghijduwani. Rejecting ostentatious asceticism and vocalized audition, he anchored mystical practice in strict Sunni orthopraxy and inward sobriety.\n\nConsolidating the eleven Khwajagan contemplative principles, Naqshband emphasized silent remembrance of God (dhikr-i khafi), breath awareness, and solitude within society (khalwat dar anjuman). Following his death in 1389, his shrine at Qasr-i Arifan became Central Asia's premier pilgrimage center, while disciples Muhammad Parsa and Ala al-Din Attar disseminated his lineage across the Timurid world.",
+      "historicalControversies": "His repudiation of vocalized dhikr, musical audition (sama), and hereditary shrine privilege provoked debate with Yasawi and Kubrawi circles in fourteenth-century Transoxiana who defended vocal liturgy.",
+      "majorTeachings": [
+        "Primacy of silent, non-vocalized remembrance centered within the subtle heart (dhikr-i khafi).",
+        "Inward detachment amid active social engagement and lawful livelihood (khalwat dar anjuman).",
+        "Strict adherence to Prophetic Sunnah (azimat) over legal concessions and ecstatic display."
+      ],
+      "manuscriptsTextualHeritage": "Bahauddin Naqshband authored no formal prose treatises; his oral discourses and aphorisms were preserved shortly after his death by Salah ibn Mubarak al-Bukhari in Anis al-Talibin wa Uddat al-Salikin and by Muhammad Parsa in Risala-yi Qudsiyya, surviving in numerous Central Asian, Persian, and Ottoman manuscripts.",
+      "philosophicalContributions": [
+        "Completed the eleven Khwajagan contemplative principles by adding three wuquf rules (zamani, adadi, qalbi).",
+        "Reconciled Uwaysi trans-historical spiritual interiority with verifiable living master-disciple suhbah."
+      ],
+      "primarySources": [
+        {
+          "citation": "Salah ibn Mubarak al-Bukhari, Anis al-Talibin wa Uddat al-Salikin (composed c. 1383–1390)",
+          "note": "Earliest hagiographical compilation of Naqshband's sayings and life.",
+          "sourceType": "Early Hagiography / Malfuzat"
+        },
+        {
+          "citation": "Khwaja Muhammad Parsa, Risala-yi Qudsiyya",
+          "note": "Doctrinal commentary on Bahauddin Naqshband's oral teachings by his senior scholar-disciple.",
+          "sourceType": "Doctrinal Treatise"
+        },
+        {
+          "citation": "Fakhr al-Din Ali Safi, Rashahat Ayn al-Hayat (completed 1504)",
+          "note": "Classic Khwajagan-Naqshbandi biographical compendium preserving early Bukharan chains.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hamid Algar",
+          "publication": "Encyclopaedia Iranica / Encyclopaedia of Islam, Second Edition",
+          "title": "Baha' al-Din Naqshband",
+          "year": "1988"
+        },
+        {
+          "author": "Dina Le Gall",
+          "publication": "State University of New York Press",
+          "title": "A Culture of Sufism: Naqshbandis in the Ottoman World, 1450–1700",
+          "year": "2005"
+        },
+        {
+          "author": "Jurgen Paul",
+          "publication": "Franz Steiner Verlag",
+          "title": "Doctrine and Organization: The Khwajagan/Naqshbandiya in the First Generation after Baha'uddin",
+          "year": "1998"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent heart-remembrance coordinated with breath retention and attentive numbering (wuquf-i adadi).",
+        "Intimate spiritual companionship (suhbah) and heart-to-heart orientation (tawajjuh) over isolated retreat."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary Hagiography & Tabaqat",
+          "name": "Sayyid Amir Kulal",
+          "relationship": "Primary living Khwajagan initiating master",
+          "slug": "amir-kulal"
+        },
+        {
+          "evidenceType": "Primary Hagiography & Tabaqat",
+          "name": "Muhammad Baba al-Samasi",
+          "relationship": "Early spiritual patron who entrusted his training to Amir Kulal",
+          "slug": "baba-al-samasi"
+        },
+        {
+          "evidenceType": "Uwaysi Visionary Account in Anis al-Talibin",
+          "name": "Abd al-Khaliq Ghijduwani",
+          "relationship": "Uwaysi spiritual preceptor in silent dhikr",
+          "slug": "abd-al-khaliq-ghijduwani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Yusuf Hamadani -> Abd al-Khaliq Ghijduwani -> Arif Riwgari -> Mahmud Anjir Faghnawi -> Ali Ramitani -> Baba al-Samasi -> Amir Kulal -> Bahauddin Naqshband",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Khwajagan-Naqshbandiyya"
+        },
+        {
+          "chainSummary": "Direct trans-temporal (Uwaysi) spiritual instruction from Abd al-Khaliq Ghijduwani confirming silent remembrance",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Uwaysi-Khwajagan Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Shah-i Naqshband",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous master whose synthesis defined the Naqshbandiyya tariqa.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Culminating fourteenth-century master of the Bukharan Khwajagan chain.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "khwajagan"
+      },
+      {
+        "affiliationNote": "Documented Uwaysi spiritual link to Abd al-Khaliq Ghijduwani.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "uwaysi-tradition"
+      }
+    ],
+    "name": "Bahauddin Naqshband",
+    "originalScriptName": "بهاء الدین محمد نقشبند بخاری",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Salah ibn Mubarak al-Bukhari, Anis al-Talibin",
+      "Khwaja Muhammad Parsa, Risala-yi Qudsiyya",
+      "Fakhr al-Din Ali Safi, Rashahat Ayn al-Hayat"
+    ],
+    "regionSlug": "bukhara",
+    "residenceCenters": [
+      "Qasr-i Arifan (Bukhara)",
+      "Nasaf (Qarshi)"
+    ],
+    "shortSummary": "Eponymous founder of the Naqshbandiyya order in Bukhara who codified silent dhikr and sober spiritual vigilance.",
+    "slug": "bahauddin-naqshband",
+    "teachingCenters": [
+      "Qasr-i Arifan (Bukhara)",
+      "Bukhara"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "muraqabah-meditative-vigilance",
+      "suhbah-spiritual-companionship",
+      "uwaysi-transmission",
+      "institutional-orders"
+    ],
+    "transmissionNotes": [
+      "Initiated outwardly into the Khwajagan silsila by Sayyid Amir Kulal near Bukhara.",
+      "Revived silent dhikr through claimed Uwaysi transmission from Abd al-Khaliq Ghijduwani."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Naqshbandiyya Order",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Khwaja Nasir al-Din Ubaydullah Ahrar",
+      "Khwaja Ahrar",
+      "Hazrat-i Ishan"
+    ],
+    "archiveId": "SSC-MPA-0025",
+    "biography": "Fifteenth-century Naqshbandi shaykh of Tashkent and Samarkand who transformed the order into a dominant spiritual, agrarian, and political force across Timurid Transoxiana while mentoring leading scholars.",
+    "birthPlace": "Boghistan, near Tashkent",
+    "birthYear": 1404,
+    "birthYearApprox": false,
+    "burialLocation": "Samarkand (Khwaja Ahrar Complex), Uzbekistan",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Institutionalized Naqshbandi socio-political engagement and waqf stewardship across Timurid Central Asia.",
+      "Negotiated peace treaties among Timurid rulers and repealed non-sharia Mongol tamgha commercial taxes.",
+      "Trained khalifas who carried the Naqshbandiyya into Herat, Ottoman Anatolia, and Mughal India."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1490,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Rabita (contemplative heart-bond with the master)",
+      "Political stewardship to shield Muslims from tyranny",
+      "Suhbah (transformative spiritual companionship)",
+      "Khalwat dar anjuman in public and agrarian life"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Mystical Aphorisms & Epistles",
+          "note": "Collection of contemplative reflections on divine unity, spiritual states, and heart presence.",
+          "originalTitle": "فقرات العارفین",
+          "title": "Faqarat al-Arifin"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Sufi Practical Treatise",
+          "note": "Composed for his father on spiritual ethics; later translated into Chaghatay Turkic verse by Babur.",
+          "originalTitle": "رساله والدیه",
+          "title": "Risala-yi Walidiyya"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Exegetical Mystical Commentary",
+          "note": "Short treatise interpreting a quatrain of Abu Sa'id ibn Abi al-Khayr through Akbarian metaphysics.",
+          "originalTitle": "رساله حورائیه",
+          "title": "Risala-yi Hawra'iyya"
+        }
+      ],
+      "civilizationalInfluence": "Ahrar established the enduring model of the politically active, economically self-sufficient Naqshbandi shaykh, inspiring Timurid cultural figures like Jami and Navai as well as Mughal founder Babur.",
+      "contemporaryRelevance": "Examined extensively in economic and religious historiography through surviving fifteenth-century Samarkand waqf deeds, letters, and land records illustrating Sufi institutional governance.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Epistolary & Tabaqat Documentation",
+          "name": "Muhammad Qazi",
+          "relationship": "Senior khalifa, biographer, and transmitter to Makhdum-i A'zam",
+          "slug": "muhammad-qazi"
+        },
+        {
+          "evidenceType": "Authored Works & Letters",
+          "name": "Abd al-Rahman Jami",
+          "relationship": "Celebrated Herat poet-metaphysician closely bound to Ahrar's spiritual guidance",
+          "slug": "abd-al-rahman-jami"
+        },
+        {
+          "evidenceType": "Ottoman & Central Asian Tabaqat",
+          "name": "Abdullah Ilahi Simavi",
+          "relationship": "Anatolian disciple who introduced Ahrar's Naqshbandi line into the Ottoman Empire",
+          "slug": "abdullah-ilahi"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians debate whether Ahrar's immense landholdings represented conservative clerical consolidation against Turco-Mongol customary law (yasa) or protective charitable patronage buffering peasantry from warlord predation.",
+        "historicalEvidence": "Unusually rich documentary evidence—including original Persian waqfnamas, diplomatic letters preserved in the Majmu'a-yi Murasalat (Navai Album), and Timurid court chronicles—confirms his political arbitrations, fiscal wealth, and death in Samarkand in 1490.",
+        "philosophicalCommentary": "In Faqarat al-Arifin and Risala-yi Hawra'iyya, Ahrar integrated Ibn Arabi's ontology of divine self-disclosure (tajalli) into practical Naqshbandi heart-concentration.",
+        "traditionalNarrative": "Rashahat Ayn al-Hayat portrays Ahrar as receiving youthful dream visions of the Prophet and Jesus and wielding miraculous spiritual concentration (himmat) capable of deciding Timurid battles from afar."
+      },
+      "extendedBiography": "Khwaja Nasir al-Din Ubaydullah Ahrar was born near Tashkent in 1404 and trained in Samarkand and Herat, receiving Naqshbandi initiation from Yaqub Charkhi, a direct disciple of Bahauddin Naqshband. Settling in Samarkand, Ahrar articulated an ethic of engaged mysticism, arguing that spiritual masters should participate in public affairs to protect common people from unjust taxation and uphold sharia governance.\n\nSupported by vast agrarian endowments (awqaf), Ahrar mediated conflicts among Timurid rulers while presiding over intensive circles of suhbah and silent contemplation. His spiritual authority shaped figures such as Abd al-Rahman Jami, and following his death in 1490 his successors propelled the Naqshbandiyya into Mughal South Asia and the Ottoman Empire.",
+      "historicalControversies": "His alliance with Sultan Abu Sa'id Mirza against Ulugh Beg's successors and his campaign against Turco-Mongol commercial levies drew criticism from rival urban elites and court factions in Samarkand.",
+      "majorTeachings": [
+        "Spiritual masters bear an ethical duty to intercede with rulers on behalf of vulnerable subjects.",
+        "Rabita—maintaining inner affective alignment with an accomplished master—accelerates heart purification.",
+        "Lawful agrarian production and waqf administration serve as vehicles of spiritual service (khidmat)."
+      ],
+      "manuscriptsTextualHeritage": "Beyond manuscripts of Faqarat al-Arifin and Risala-yi Walidiyya, Ahrar's legacy includes an exceptional archive of original fifteenth-century Samarkand waqf charters and autograph letters preserved in Tashkent and Istanbul collections, alongside malfuzat compiled by Mir Abd al-Awwal Nishapuri and Muhammad Qazi.",
+      "philosophicalContributions": [
+        "Synthesized Ibn Arabi's metaphysics of perpetual theophany with Naqshbandi sober ethical activism.",
+        "Formulated a theory of spiritual concentration (tawajjuh and himmat) operating across contemplative and social planes."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mir Abd al-Awwal Nishapuri, Malfuzat-i Ahrar (Masmu'at)",
+          "note": "Firsthand record of Ubaydullah Ahrar's oral assemblies in Samarkand.",
+          "sourceType": "Malfuzat (Recorded Discourses)"
+        },
+        {
+          "citation": "Muhammad Qazi, Silsilat al-Arifin wa Tadhkirat al-Siddiqin",
+          "note": "Authoritative biography and doctrinal record by Ahrar's leading successor.",
+          "sourceType": "Hagiographical Biography"
+        },
+        {
+          "citation": "Fakhr al-Din Ali Safi, Rashahat Ayn al-Hayat (1504)",
+          "note": "Structured around Ahrar's life as the culmination of the fifteenth-century Khwajagan-Naqshbandiyya.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jo-Ann Gross and Asom Urunbaev",
+          "publication": "Brill",
+          "title": "The Letters of Khwaja 'Ubayd Allah Ahrar and His Associates",
+          "year": "2002"
+        },
+        {
+          "author": "Jurgen Paul",
+          "publication": "Klaus Schwarz Verlag",
+          "title": "Die politische und soziale Bedeutung der Naqshbandiyya in Mittelasien im 15. Jahrhundert",
+          "year": "1991"
+        },
+        {
+          "author": "Olga D. Chekhovich",
+          "publication": "Izdatel'stvo Nauka",
+          "title": "Samarkandskie dokumenty XV–XVI vv. (On the Estates of Khwaja Ahrar)",
+          "year": "1974"
+        }
+      ],
+      "spiritualPractices": [
+        "Rabita-yi sharif (visualizing and binding the heart to the spiritual guide in contemplation).",
+        "Disciplined suhbah combined with silent dhikr and charitable service (khidmat) to the community."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Malfuzat & Rashahat",
+          "name": "Yaqub Charkhi",
+          "relationship": "Primary initiating Naqshbandi master in Hissar",
+          "slug": "yaqub-charkhi"
+        },
+        {
+          "evidenceType": "Malfuzat & Tabaqat",
+          "name": "Nizam al-Din Khamush",
+          "relationship": "Bukharan Naqshbandi master with whom Ahrar associated in youth",
+          "slug": "nizam-al-din-khamush"
+        },
+        {
+          "evidenceType": "Malfuzat & Tabaqat",
+          "name": "Sa'd al-Din Kashghari",
+          "relationship": "Herat Naqshbandi master whose assemblies Ahrar frequented",
+          "slug": "sad-al-din-kashghari"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Bahauddin Naqshband -> Yaqub Charkhi -> Ubaydullah Ahrar -> Muhammad Qazi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya (Ahrari Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Hazrat-i Ishan",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Architect of the Ahrari branch that dominated late Timurid and early Mughal Naqshbandi transmission.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Ubaydullah Ahrar",
+    "originalScriptName": "خواجه عبیدالله احرار",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Ubaydullah Ahrar, Faqarat al-Arifin and Risala-yi Walidiyya",
+      "Mir Abd al-Awwal Nishapuri, Malfuzat-i Ahrar",
+      "Muhammad Qazi, Silsilat al-Arifin",
+      "Fakhr al-Din Ali Safi, Rashahat Ayn al-Hayat"
+    ],
+    "regionSlug": "samarkand",
+    "residenceCenters": [
+      "Tashkent",
+      "Herat",
+      "Samarkand"
+    ],
+    "shortSummary": "Preeminent Timurid-era Naqshbandi master in Samarkand who integrated contemplative authority with social stewardship.",
+    "slug": "ubaydullah-ahrar",
+    "teachingCenters": [
+      "Samarkand",
+      "Tashkent"
+    ],
+    "themes": [
+      "political-mysticism",
+      "suhbah-spiritual-companionship",
+      "contemplation-dhikr",
+      "institutional-orders",
+      "social-reform-justice"
+    ],
+    "transmissionNotes": [
+      "Received Naqshbandi ijaza from Yaqub Charkhi, direct disciple of Bahauddin Naqshband.",
+      "Transmitted the central Ahrari-Naqshbandi line to Transoxiana, Anatolia, and Mughal India."
+    ],
+    "transmissionRoleLabel": "Custodian and Consolidator of the Timurid Naqshbandiyya",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sayyid Ahmad Kasani",
+      "Makhdum-i A'zam",
+      "Ahmad ibn Jalal al-Din Khwajagi Kasani Dahbidi"
+    ],
+    "archiveId": "SSC-MPA-0026",
+    "biography": "Sayyid Ahmad Kasani, titled Makhdum-i A'zam, was the leading sixteenth-century Naqshbandi master of Transoxiana. Based in Dahbid near Samarkand, he authored over thirty Persian mystical treatises.",
+    "birthPlace": "Kasan, Fergana Valley",
+    "birthYear": 1461,
+    "birthYearApprox": false,
+    "burialLocation": "Dahbid, near Samarkand, Uzbekistan",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Produced the largest corpus of theoretical treatises in early sixteenth-century Central Asian Naqshbandi history.",
+      "Progenitor of the Khoja lineages (Aqtaghliq and Qarataghliq) that governed Tarim Basin cities in East Turkestan.",
+      "Consolidated Naqshbandi spiritual patronage under Shaybanid Uzbek rulers around Samarkand and Bukhara."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1542,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Jadhba (divine attraction preceding suluk)",
+      "Conditional permissibility of contemplative sama",
+      "Ethical counsel of rulers (nasihat al-salatin)",
+      "Sayyid genealogical and initiatic synthesis"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Epistolary Mystical Treatise",
+          "note": "Spiritual treatise composed for the Mughal emperor Zahir al-Din Muhammad Babur on Naqshbandi pathcraft.",
+          "originalTitle": "رساله بابریه",
+          "title": "Risala-yi Baburiyya"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Political Ethics & Sufi Counsel",
+          "note": "Mirror-for-princes outlining just Islamic governance and the ruler's obligations toward dervishes and subjects.",
+          "originalTitle": "رساله تنبیه السلاطین",
+          "title": "Risala-yi Tanbih al-Salatin"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Doctrinal Treatise on Audition",
+          "note": "Defense of regulated spiritual audition (sama) and ecstatic poetry for qualified contemplatives within a Naqshbandi framework.",
+          "originalTitle": "رساله سمعیه",
+          "title": "Risala-yi Sam'iyya"
+        }
+      ],
+      "civilizationalInfluence": "Makhdum-i A'zam bridged Timurid-Ahrari mysticism and Shaybanid Uzbek statecraft while founding the Dahbidiyya lineage; his Juybari successors dominated Bukhara and his descendants ruled Altishahr (Kashgar and Yarkand) into the eighteenth century.",
+      "contemporaryRelevance": "Central to Inner Asian and Xinjiang studies for understanding the intersection of Naqshbandi doctrinal literature, sacred genealogy, and trans-Pamir political networks.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Bukharan Chronicles & Tabaqat",
+          "name": "Khwaja Muhammad Islam Juybari",
+          "relationship": "Principal Bukharan successor and founder of the Juybari shaykh lineage",
+          "slug": "muhammad-islam-juybari"
+        },
+        {
+          "evidenceType": "Central Asian & Kashgar Tabaqat",
+          "name": "Khwaja Muhammad Amin (Ishan-i Kalan)",
+          "relationship": "Eldest son, Dahbid custodian, and progenitor of the Aqtaghliq Khojas",
+          "slug": "ishan-i-kalan"
+        },
+        {
+          "evidenceType": "Kashgar Chronicles & Tabaqat",
+          "name": "Khwaja Ishaq Wali",
+          "relationship": "Son and missionary founder of the Ishaqiyya (Qarataghliq) Khoja network in East Turkestan",
+          "slug": "ishaq-wali"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians debate the extent to which Kasani's more permissive stance toward sama and hereditary Alid charisma departed from earlier Bukharan Khwajagan sobriety to accommodate diverse Turco-Mongol and Yasawi constituencies.",
+        "historicalEvidence": "Over thirty surviving Persian treatises collected in sixteenth-century Majmu'a-yi Rasa'il codices, Shaybanid waqf deeds for Dahbid, and contemporaneous chronicles firmly establish his career under Muhammad Qazi and Shaybanid khans such as Ubaydullah Khan.",
+        "philosophicalCommentary": "His treatises systematically weave Jami's Akbarian metaphysics into pedagogical manuals on jadhba (divine attraction), suluk (methodical wayfaring), and fana.",
+        "traditionalNarrative": "Dahbidi hagiographies such as Jami al-Maqamat depict him as the supreme pole (qutb) of sixteenth-century Transoxiana whose spiritual baraka legitimized Shaybanid rule and unified Husayni Sayyid descent with Ahrari authority."
+      },
+      "extendedBiography": "Sayyid Ahmad ibn Jalal al-Din Kasani, celebrated as Makhdum-i A'zam, was born in Kasan in the Fergana Valley in 1461. Trained in Tashkent under Muhammad Qazi, a principal successor of Ubaydullah Ahrar, he emerged as the foremost Naqshbandi authority in Shaybanid Transoxiana. Settling on an estate at Dahbid near Samarkand, he advised Uzbek khans and Timurid princes, including Zahir al-Din Muhammad Babur.\n\nUnlike earlier Khwajagan masters who wrote sparingly, Kasani composed more than thirty Persian treatises systematizing Naqshbandi psychology, Akbarian metaphysics, political ethics, and contemplative audition. After his death in Dahbid in 1542, his spiritual and genealogical heirs established the powerful Khoja lineages of Bukhara and Eastern Turkestan, shaping Central Asian religious politics for centuries.",
+      "historicalControversies": "His qualified endorsement of spiritual audition (sama) in Risala-yi Sam'iyya generated debate among strict Naqshbandi traditionalists who insisted on Bahauddin Naqshband's total abstention from musical assemblies.",
+      "majorTeachings": [
+        "Priority of divine attraction (jadhba) combined with disciplined wayfaring (suluk) under a living guide.",
+        "Qualified spiritual capacity determines whether poetic audition (sama) aids or hinders contemplation.",
+        "Just rulers must protect sharia order and consult spiritually realized scholars (nasihat al-salatin)."
+      ],
+      "manuscriptsTextualHeritage": "Makhdum-i A'zam's more than thirty Persian treatises circulated widely as unified omnibus codices (Majmu'a-yi Rasa'il-i Makhdum-i A'zam), preserved in dozens of manuscripts in Tashkent (Al-Biruni Institute), St. Petersburg, Dushanbe, and Istanbul.",
+      "philosophicalContributions": [
+        "Systematized the comparative typology of Sufi orders and spiritual temperaments within post-Timurid Naqshbandi literature.",
+        "Synthesized Akbarian unity-of-being metaphysics with practical treatises on political counsel and spiritual psychology."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad Kasani (Makhdum-i A'zam), Majmu'a-yi Rasa'il (early 16th century)",
+          "note": "Collected corpus of over thirty doctrinal, ethical, and exegetical Persian treatises.",
+          "sourceType": "Authored Treatise Corpus"
+        },
+        {
+          "citation": "Abu al-Baqa ibn Baha al-Din ibn Makhdum-i A'zam, Jami al-Maqamat (completed 1617)",
+          "note": "Detailed hagiographical biography written by his grandson in Dahbid.",
+          "sourceType": "Family Hagiography / Malfuzat"
+        },
+        {
+          "citation": "Dust Muhammad ibn Nawruz Ahmad al-Falizkar, Silsilat al-Siddiqin wa Anis al-Ashiqin",
+          "note": "Early biographical account compiled by a direct disciple of Makhdum-i A'zam.",
+          "sourceType": "Biographical Hagiography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Alexandre Papas",
+          "publication": "Librairie Droz / Encyclopaedia of Islam, THREE",
+          "title": "Soufisme et politique entre Chine, Tibet et Turkestan oriental: Etude sur les Khwajas Naqshbandis du Turkestan oriental",
+          "year": "2005"
+        },
+        {
+          "author": "Bakhtiyar Babajanov",
+          "publication": "Cahiers d'Asie centrale",
+          "title": "La Naqshbandiyya sous les premiers Sheybanides",
+          "year": "1997"
+        },
+        {
+          "author": "Devin DeWeese",
+          "publication": "Journal of Islamic Studies",
+          "title": "The Mashayikh-i Turk and the Khojagan: Rethinking the Links between the Yasavi and Naqshbandi Sufi Traditions",
+          "year": "1996"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent dhikr paired with intense master-focused rabita and meditative self-accounting.",
+        "Contemplative audition of mystical verse restricted to advanced adepts of verified sobriety."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autographed Treatises & Tabaqat",
+          "name": "Muhammad Qazi",
+          "relationship": "Primary Naqshbandi initiating master and transmitter of Ubaydullah Ahrar's line",
+          "slug": "muhammad-qazi"
+        },
+        {
+          "evidenceType": "Jami al-Maqamat & Early Biographies",
+          "name": "Mawlana Mir Sayyid Ali",
+          "relationship": "Early teacher in Fergana who directed him toward formal Sufi pathcraft",
+          "slug": "mir-sayyid-ali-fergana"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Bahauddin Naqshband -> Yaqub Charkhi -> Ubaydullah Ahrar -> Muhammad Qazi -> Makhdum A'zam Dahbidi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Dahbidiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Makhdum-i A'zam",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Head of the sixteenth-century Dahbidi-Naqshbandi branch across Transoxiana and East Turkestan.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Makhdum A'zam Dahbidi",
+    "originalScriptName": "مخدوم اعظم احمد کاسانی دهبیدی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Ahmad Kasani, Risala-yi Baburiyya and Tanbih al-Salatin",
+      "Ahmad Kasani, Risala-yi Sam'iyya",
+      "Abu al-Baqa, Jami al-Maqamat (1617)"
+    ],
+    "regionSlug": "samarkand",
+    "residenceCenters": [
+      "Kasan (Fergana)",
+      "Tashkent",
+      "Dahbid (Samarkand)"
+    ],
+    "shortSummary": "Sixteenth-century Naqshbandi systematizer near Samarkand whose prolific treatises and descendants shaped Inner Asia.",
+    "slug": "makhdum-aazam-dahbidi",
+    "teachingCenters": [
+      "Dahbid (Samarkand)",
+      "Samarkand"
+    ],
+    "themes": [
+      "spiritual-psychology",
+      "political-mysticism",
+      "unity-of-being",
+      "sama-sacred-music",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Initiated by Muhammad Qazi, chief successor of Ubaydullah Ahrar, in Tashkent.",
+      "Founded the Dahbidi Naqshbandi sub-lineage leading to the Juybari and Kashgar Khojas."
+    ],
+    "transmissionRoleLabel": "Systematizer of the Dahbidi-Naqshbandi Lineage",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Amir-i Kabir",
+      "Shah-i Hamadan",
+      "Ali Thani",
+      "Ali ibn Shihab al-Din al-Hamadani"
+    ],
+    "archiveId": "SSC-MPA-0027",
+    "biography": "Persian Kubrawi master, Akbarian metaphysician, and ethicist revered in Kashmir as Shah-i Hamadan. His missionary journeys and disciples decisively shaped Kashmiri Islamic culture, crafts, and devotion.",
+    "birthPlace": "Hamadan, Persia",
+    "birthYear": 1314,
+    "birthYearApprox": false,
+    "burialLocation": "Kulob (Khatlan), Tajikistan",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Spearheaded the institutional Islamization of Kashmir through khanqah networks during the Shah Mir Sultanate.",
+      "Introduced Persianate artisanal crafts, shawl-weaving guilds, and collective Awrad-i Fathiyya liturgy to Kashmir.",
+      "Authored Zakhirat al-Muluk, a foundational Persian mirror-for-princes read across South and Central Asia."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1384,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Akbarian metaphysics of the Perfect Human",
+      "Kubrawi visionary psychology and subtle centers",
+      "Ethical kingship and justice (Zakhirat al-Muluk)",
+      "Collective liturgical invocation (Awrad-i Fathiyya)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Political Ethics & Sufi Governance",
+          "note": "Comprehensive ten-chapter Persian manual on Islamic ethics, social duties, and just kingship.",
+          "originalTitle": "ذخیرة الملوک",
+          "title": "Zakhirat al-Muluk"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Liturgical Invocation (Wird)",
+          "note": "Devotional litany recited aloud daily in Kashmiri mosques and khanqahs after dawn prayer.",
+          "originalTitle": "اوراد فتحیه",
+          "title": "Awrad-i Fathiyya"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Akbarian Metaphysical Commentary & Poetry",
+          "note": "Includes Mashariq al-Darari (commentary on Ibn Arabi's Fusus al-Hikam) and Chihil Asrar (forty mystical ghazals).",
+          "originalTitle": "مشارق الدراری / چهل اسرار",
+          "title": "Mashariq al-Darari and Chihil Asrar"
+        }
+      ],
+      "civilizationalInfluence": "Revered in Kashmir as Amir-i Kabir and Bani-yi Musalmani, Hamadani transformed Srinagar's religious and economic landscape—commemorated at Khanqah-e-Moula—while transmitting Kubrawi lineages into Badakhshan and Khuttalan.",
+      "contemporaryRelevance": "His Awrad-i Fathiyya remains the living sonic signature of Kashmiri mosque liturgy, while Zakhirat al-Muluk is studied in Islamic political philosophy and Persianate intellectual history.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary Biography (Khulasat al-Manaqib)",
+          "name": "Nur al-Din Ja'far Badakhshi",
+          "relationship": "Direct disciple and author of his earliest biography Khulasat al-Manaqib",
+          "slug": "jafar-badakhshi"
+        },
+        {
+          "evidenceType": "Kubrawi Tabaqat & Treatises",
+          "name": "Khwaja Ishaq Khatlani",
+          "relationship": "Principal Central Asian successor and son-in-law in Khatlan",
+          "slug": "ishaq-khatlani"
+        },
+        {
+          "evidenceType": "Kashmiri Chronicles & Waqf Records",
+          "name": "Mir Muhammad Hamadani",
+          "relationship": "Son and continuator of the Kubrawi mission in Kashmir",
+          "slug": "mir-muhammad-hamadani"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians such as A. Q. Rafiqi scrutinize traditional accounts of three separate visits to Kashmir accompanied by seven hundred sayyids, arguing for a single attested stay in Srinagar during Sultan Qutb al-Din's reign (c. 1379–1384), whereas traditionalists defend multiple journeys.",
+        "historicalEvidence": "His disciple Ja'far Badakhshi's Khulasat al-Manaqib (begun 1385, shortly after his death), extensive dated manuscript colophons of his Arabic and Persian works, and Kashmiri chronicles firmly attest his birth in Hamadan (1314), Kubrawi training, Kashmir sojourn, and death near Pakhli/Kunar in 1384.",
+        "philosophicalCommentary": "Unlike his teacher Ala al-Dawla Simnani—who critiqued Ibn Arabi's wahdat al-wujud—Hamadani embraced Akbarian ontology, writing a commentary on Fusus al-Hikam alongside treatises on physiognomy, dreams, and futuwwa.",
+        "traditionalNarrative": "Kashmiri sacred history celebrates Shah-i Hamadan arriving with seven hundred skilled Alid companions who peacefully established khanqahs, taught carpet, papier-mache, and pashmina crafts, and founded the site of Khanqah-e-Moula on the Jhelum River."
+      },
+      "extendedBiography": "Born into an Alid noble family in Hamadan in 1314, Mir Sayyid Ali Hamadani trained in the Kubrawiyya order under Ala al-Dawla Simnani and Mahmud Mazdaqani. Traveling widely across Persia, Central Asia, and South Asia, he synthesized Kubrawi visionary psychology with the metaphysical doctrines of Ibn Arabi, composing Arabic and Persian works on Sufi ethics, governance, and litanies.\n\nIn the late fourteenth century, Hamadani and his circle of disciples entered the Kashmir Valley under the Shah Mir sultans, establishing khanqah centers, promoting artisan guilds, and introducing collective chanting of the Awrad-i Fathiyya. Dying near Kunar in 1384 on his return journey and buried in Khatlan, he left a lasting imprint carried forward in Kashmir by his son Mir Muhammad Hamadani.",
+      "historicalControversies": "Doctrinally, he diverged from Ala al-Dawla Simnani's critique of Ibn Arabi by defending wahdat al-wujud; politically, chroniclers debated whether Timur's campaigns in Iran and Transoxiana prompted his eastward migration to Khatlan and Kashmir.",
+      "majorTeachings": [
+        "Harmonization of Kubrawi contemplative discipline with Ibn Arabi's ontology of divine manifestation.",
+        "Rulers are trustees obligated to uphold justice, public welfare, and sharia accountability (Zakhirat al-Muluk).",
+        "Integration of chivalric artisan ethics (futuwwa), lawful craft labor, and communal liturgical remembrance."
+      ],
+      "manuscriptsTextualHeritage": "Over seventy authentic Arabic and Persian treatises and epistles survive in manuscripts across Srinagar (Research and Publication Library), Tehran, Tashkent, London, and Vienna, including early copies of his Kubrawi ijazas and letters (Maktubat-i Amiriyya).",
+      "philosophicalContributions": [
+        "Bridged the Simnani-Kubrawi phenomenological school and the Akbarian metaphysical school of Qunawi and Qaysari.",
+        "Developed an ethical-political cosmology linking the human microcosm (al-insan al-kamil) to just governance."
+      ],
+      "primarySources": [
+        {
+          "citation": "Nur al-Din Ja'far Badakhshi, Khulasat al-Manaqib (composed 1385)",
+          "note": "Earliest firsthand biography compiled immediately after Hamadani's death by his close disciple.",
+          "sourceType": "Contemporary Biography"
+        },
+        {
+          "citation": "Mir Sayyid Ali Hamadani, Zakhirat al-Muluk and Maktubat-i Amiriyya",
+          "note": "Primary treatise on political ethics alongside his authentic correspondence with rulers and disciples.",
+          "sourceType": "Authored Treatise & Letters"
+        },
+        {
+          "citation": "Baba Dawud Khaki, Dastur al-Salikin and Wird al-Muridin (16th century)",
+          "note": "Kashmiri Sufi commentary documenting the liturgical transmission of Hamadani's Awrad and Kubrawi practice.",
+          "sourceType": "Regional Sufi Commentary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Aditya Prakashan (orig. Australian National University)",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Jamal J. Elias",
+          "publication": "Iranian Studies / Encyclopaedia Iranica",
+          "title": "A Second 'Ali: The Making of Sayyid 'Ali Hamadani in Popular Imagination",
+          "year": "2000"
+        },
+        {
+          "author": "Devin DeWeese",
+          "publication": "International Journal of Middle East Studies",
+          "title": "The Eclipse of the Kubraviyah in Central Asia",
+          "year": "1988"
+        }
+      ],
+      "spiritualPractices": [
+        "Choral recitation of the Awrad-i Fathiyya following obligatory dawn prayers.",
+        "Forty-day seclusion (chilla), dream auditing by the master, and futuwwa-based artisanal discipline."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Ijazas & Khulasat al-Manaqib",
+          "name": "Sharaf al-Din Mahmud Mazdaqani",
+          "relationship": "Primary initiating Kubrawi master in Mazdaqan",
+          "slug": "mahmud-mazdaqani"
+        },
+        {
+          "evidenceType": "Khulasat al-Manaqib & Early Chronicles",
+          "name": "Ala al-Dawla Simnani",
+          "relationship": "Senior Kubrawi master and early spiritual mentor",
+          "slug": "ala-al-dawla-simnani"
+        },
+        {
+          "evidenceType": "Khulasat al-Manaqib",
+          "name": "Taqi al-Din Ali Dusti Simnani",
+          "relationship": "Kubrawi instructor during his formative years after Simnani's death",
+          "slug": "ali-dusti-simnani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Najm al-Din Kubra -> Majd al-Din Baghdadi -> Radi al-Din Ali Lala -> Ahmad Gurpani -> Abd al-Rahman Isfarayini -> Ala al-Dawla Simnani -> Mahmud Mazdaqani -> Mir Sayyid Ali Hamadani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Kubrawiyya-Hamadaniyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Amir-i Kabir Shah-i Hamadan",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal fourteenth-century transmitter of the Simnani-Mazdaqani Kubrawi chain.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "kubrawiyya"
+      },
+      {
+        "affiliationNote": "Eponymous master of the Hamadaniyya branch across Kashmir and Khatlan.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "hamadaniyya-kubrawiyya"
+      },
+      {
+        "affiliationNote": "Commentator on Ibn Arabi's Fusus al-Hikam (Mashariq al-Darari).",
+        "isDisputed": false,
+        "role": "Philosophical Commentator",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Mir Sayyid Ali Hamadani",
+    "originalScriptName": "میر سید علی همدانی",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Mir Sayyid Ali Hamadani, Zakhirat al-Muluk",
+      "Mir Sayyid Ali Hamadani, Awrad-i Fathiyya and Chihil Asrar",
+      "Nur al-Din Ja'far Badakhshi, Khulasat al-Manaqib (1385)"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Hamadan",
+      "Mazdaqan",
+      "Khatlan (Kulob)",
+      "Srinagar"
+    ],
+    "shortSummary": "Fourteenth-century Persian Kubrawi master and Akbarian thinker whose missions transformed Islamic culture in Kashmir.",
+    "slug": "mir-sayyid-ali-hamadani",
+    "teachingCenters": [
+      "Srinagar",
+      "Khatlan (Kulob)"
+    ],
+    "themes": [
+      "unity-of-being",
+      "political-mysticism",
+      "khanaqah-ribat-institutions",
+      "ritual-practice",
+      "dreams-visions"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Kubrawiyya by Mahmud Mazdaqani and trained under Ala al-Dawla Simnani.",
+      "Established the Hamadaniyya-Kubrawiyya lineage in Kashmir and Central Asian Khatlan."
+    ],
+    "transmissionRoleLabel": "Founder of the Hamadaniyya-Kubrawiyya Mission in Kashmir",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Nund Rishi",
+      "Alamdar-e-Kashmir",
+      "Sheikh Nooruddin Wali",
+      "Sahazanand"
+    ],
+    "archiveId": "SSC-MPA-0028",
+    "biography": "Venerated as Nund Rishi and Alamdar-e-Kashmir, he founded the indigenous Kashmiri Rishi Sufi movement, articulating Quranic piety, radical asceticism, and ecological ethics in vernacular Kashmiri verse.",
+    "birthPlace": "Kaimoh (Kulgam district), Kashmir",
+    "birthYear": 1377,
+    "birthYearApprox": true,
+    "burialLocation": "Charar-e-Sharif, Budgam District, Kashmir",
+    "chronologyNote": "Traditional Kashmiri chronograms give 779–842 AH (1377–1438/1440 CE), with slight variation across Rishi-nama recensions.",
+    "civilizationalImpacts": [
+      "Founded the indigenous Kashmiri Rishi order uniting Islamic monotheism with local ascetic austerity.",
+      "Elevated vernacular Kashmiri (Koshur) into a literary vehicle of Quranic ethics through his shruks.",
+      "Articulated an enduring Kashmiri ecological ethic linking human survival to forest preservation."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1440,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Vernacular Quranic gnosis in Kashmiri shruks",
+      "Nafs-subjugation via vegetarian asceticism",
+      "Critique of clerical hypocrisy and caste hierarchy",
+      "Ecological stewardship of forests and sentient life"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Oral Corpus / Manuscript Compilation",
+          "genre": "Vernacular Mystical Poetry (Kashmiri Quatrains)",
+          "note": "Oral corpus of Kashmiri shruks compiled in seventeenth- and eighteenth-century Nur-nama and Rishi-nama manuscripts.",
+          "originalTitle": "شروک / کلام شیخ العالم",
+          "title": "Shruks (Kalam-i Sheikh al-Alam)"
+        }
+      ],
+      "civilizationalInfluence": "Revered across confessional boundaries as Sheikh al-Alam and Nund Rishi, he indigenized Islam across rural Kashmir without severing continuity with earlier meditative idioms, making Charar-e-Sharif Kashmir's foremost vernacular pilgrimage sanctuary.",
+      "contemporaryRelevance": "Celebrated in South Asian literary studies, interfaith scholarship, and environmental humanities for his Kashmiri aphorisms—such as \"Ann poshi teli yeli wan poshi\" (food will last so long as forests last)—linking ecological survival to non-violence and conservation.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Rishi-nama & Kashmiri Tabaqat",
+          "name": "Baba Bamuddin Rishi",
+          "relationship": "First major disciple and senior Rishi khalifa at Bamzoo (Mattan)",
+          "slug": "baba-bamuddin-rishi"
+        },
+        {
+          "evidenceType": "Rishi-nama & Kashmiri Tabaqat",
+          "name": "Baba Zainuddin Wali",
+          "relationship": "Principal successor stationed at Aishmuqam",
+          "slug": "baba-zainuddin-wali"
+        },
+        {
+          "evidenceType": "Rishi-nama & Kashmiri Tabaqat",
+          "name": "Baba Nasruddin Rishi",
+          "relationship": "Close companion, successor, and custodian at Charar-e-Sharif",
+          "slug": "baba-nasruddin-rishi"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the exact balance between indigenous Shaiva/Buddhist ascetic continuities and Persianate Kubrawi Islamization in Nooruddin's formation, as well as textual layering within the oral shruk corpus where verses occasionally overlap with Lal Ded's vakhs.",
+        "historicalEvidence": "Seventeenth-century Persian Kashmiri hagiographies (Baba Nasibuddin Ghazi's Nur-nama, Baba Dawud Mishkati's Asrar al-Abrar) and sultanate chronicles confirm his historical ministry under Sikandar and Zain-ul-Abidin, his dialogue with Mir Muhammad Hamadani, and his network of rural Rishi disciples.",
+        "philosophicalCommentary": "His shruks translate core Sufi concepts—tawhid, fana, remembrance of death (mawtu qabla an tamutu), and inner sincerity—into concrete agrarian and ecological metaphors accessible to Kashmiri villagers.",
+        "traditionalNarrative": "Kashmiri sacred biography recounts that as an infant Nund Rishi refused his mother's milk until fed by the mystic poetess Lal Ded (Lalleshwari), received direct Uwaysi grace from the Prophet Muhammad, and received a formal khat-i irshad (letter of spiritual recognition) from Mir Muhammad Hamadani."
+      },
+      "extendedBiography": "Sheikh Nooruddin Wali, popularly revered as Nund Rishi and Alamdar-e-Kashmir, was born in Kaimoh in southern Kashmir around 1377 to parents of Rajput convert lineage. Drawn early to solitary contemplation, cave retreats, and strict vegetarian austerity, he engaged constructively with Mir Muhammad Hamadani and Kubrawi scholars while grounding Islamic mysticism in indigenous Kashmiri ascetic sensibilities.\n\nComposing terse vernacular quatrains known as shruks, Nooruddin critiqued ritual hypocrisy, caste hierarchy, and clerical arrogance while teaching inner purification, remembrance of death, and reverence for forests and living creatures. His disciples formed the Kashmiri Rishi order, and after his death around 1440 his shrine at Charar-e-Sharif became the spiritual heart of Kashmiri devotional culture.",
+      "historicalControversies": "Orthodox Persianate ulama initially questioned the Rishi practices of celibacy, cave withdrawal, and abstention from meat, prompting Nooruddin's celebrated theological dialogue and mutual accommodation with Mir Muhammad Hamadani.",
+      "majorTeachings": [
+        "True Islam resides in taming egoistic greed, anger, and hypocrisy rather than ostentatious scholasticism.",
+        "Universal human equality before God, rejecting Brahmanical caste privilege and social elitism.",
+        "Non-harming toward living beings, frugal sustenance, and reverence for forests as a divine trust."
+      ],
+      "manuscriptsTextualHeritage": "Transmitted orally in Kashmiri for generations before being transcribed in Persian script with interlinear Persian exegesis in Baba Nasibuddin Ghazi's Nur-nama / Rishi-nama (c. 1630) and Baba Dawud Mishkati's Asrar al-Abrar (1653), preserved in Srinagar manuscript repositories.",
+      "philosophicalContributions": [
+        "Created a vernacular Kashmiri lexicon for Quranic eschatology, tawhid, and Sufi psychology of the nafs.",
+        "Synthesized world-renouncing Rishi austerity with socially active agrarian charity, tree-planting, and hospitality."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baba Nasibuddin Ghazi, Nur-nama (Rishi-nama) (completed c. 1630)",
+          "note": "Earliest comprehensive Persian hagiography preserving Kashmiri shruks with Persian commentary.",
+          "sourceType": "Hagiography & Poetic Compilation"
+        },
+        {
+          "citation": "Baba Dawud Mishkati, Asrar al-Abrar (composed 1653)",
+          "note": "Critical Kashmiri Sufi tabaqat situating Nooruddin and his Rishi disciples alongside Kubrawi masters.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Baharistan-i Shahi (early 17th-century Persian chronicle of Kashmir)",
+          "note": "Regional historical chronicle recording Shah Mir Sultanate context and Sultan Zain-ul-Abidin's reverence.",
+          "sourceType": "Regional Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar Publishers",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+          "year": "1994"
+        },
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Aditya Prakashan",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Chitralekha Zutshi",
+          "publication": "Oxford University Press",
+          "title": "Kashmir's Contested Pasts: Narratives, Sacred Geographies, and the Historical Imagination",
+          "year": "2014"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended cave seclusion (khalwah), breath mindfulness, and vegetarian dietary austerity.",
+        "Vernacular recitation of shruks paired with planting shade and fruit trees and serving travelers."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Traditional Kashmiri Hagiography (Nur-nama)",
+          "name": "Lal Ded (Lalleshwari)",
+          "relationship": "Elder Kashmiri mystic poetess revered as his formative spiritual nurturer",
+          "slug": "lal-ded"
+        },
+        {
+          "evidenceType": "Nur-nama & Asrar al-Abrar",
+          "name": "Mir Muhammad Hamadani",
+          "relationship": "Kubrawi master who conferred formal spiritual recognition and fraternal exchange",
+          "slug": "mir-muhammad-hamadani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Uwaysi Prophetic inspiration & Kashmiri Rishi founding -> Sheikh Nooruddin Noorani -> Baba Bamuddin, Baba Zainuddin, Baba Latifuddin, Baba Nasruddin",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Rishi Order (Silsila-yi Rishiyan)"
+        },
+        {
+          "chainSummary": "Mir Sayyid Ali Hamadani -> Mir Muhammad Hamadani -> Khat-i Irshad (certificate of spiritual affiliation) to Sheikh Nooruddin Noorani",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Kubrawiyya-Hamadaniyya Affiliation"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Sheikh al-Alam / Alamdar-e-Kashmir",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the indigenous Muslim Rishi order of the Kashmir Valley.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "rishi-order-kashmiriyya"
+      },
+      {
+        "affiliationNote": "Documented spiritual pact and khat-i irshad exchange with Mir Muhammad Hamadani.",
+        "isDisputed": true,
+        "role": "Affiliated Master",
+        "slug": "kubrawiyya"
+      }
+    ],
+    "name": "Sheikh Nooruddin Noorani",
+    "originalScriptName": "شیخ نورالدین نورانی (نند رشی)",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Kalam-i Sheikh al-Alam (Kashmiri Shruks)",
+      "Baba Nasibuddin Ghazi, Nur-nama (c. 1630)",
+      "Baba Dawud Mishkati, Asrar al-Abrar (1653)"
+    ],
+    "regionSlug": "charar-e-sharif",
+    "residenceCenters": [
+      "Kaimoh",
+      "Dreygam",
+      "Charar-e-Sharif"
+    ],
+    "shortSummary": "Patron saint of Kashmir and founder of the indigenous Rishi order, famed for vernacular Kashmiri mystical poetry.",
+    "slug": "sheikh-nooruddin-noorani",
+    "teachingCenters": [
+      "Kaimoh",
+      "Charar-e-Sharif"
+    ],
+    "themes": [
+      "vernacular-mystical-literature",
+      "asceticism-renunciation",
+      "ecological-ethical-stewardship",
+      "tazkiyah-purification",
+      "social-reform-justice"
+    ],
+    "transmissionNotes": [
+      "Founded the indigenous Kashmiri Rishi order via Uwaysi vocation and rural ascetic disciples.",
+      "Documented spiritual dialogue and affiliation with Kubrawi master Mir Muhammad Hamadani."
+    ],
+    "transmissionRoleLabel": "Founder of the Kashmiri Rishi Sufi Order",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Khwaja Moinuddin Hasan Chishti Sijzi",
+      "Gharib Nawaz",
+      "Sultan-ul-Hind"
+    ],
+    "archiveId": "SSC-MPA-0029",
+    "biography": "Born in Sistan and trained under Usman Harwani, Khwaja Moinuddin Chishti established the Chishti order in Ajmer in the late twelfth century, grounding Indo-Islamic Sufism in charity, humility, and love.",
+    "birthPlace": "Sistan (Sijistan), eastern Iran/Afghanistan borderland",
+    "birthYear": 1143,
+    "birthYearApprox": true,
+    "burialLocation": "Ajmer (Dargah Sharif), Rajasthan, India",
+    "chronologyNote": "Birth is conventionally placed around 536–537 AH (1141–1143 CE); his death in Ajmer in Rajab 633 AH (March 1236 CE) is firmly established.",
+    "civilizationalImpacts": [
+      "Implanted the Chishti order in South Asia, shaping Indo-Muslim devotional culture for eight centuries.",
+      "Established the Ajmer dargah ethos of open communal kitchens (langar) and cross-confessional hospitality.",
+      "Institutionalized independence from sultanate state stipends among early Indian Chishti masters."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1236,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ishq-i Ilahi (transformative love of God)",
+      "Khidmat-i khalq (unconditional service to humanity)",
+      "Tark-i dunya (renunciation of courtly patronage)",
+      "Sama (contemplative musical audition)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "As Gharib Nawaz, Moinuddin Chishti anchored the premier Sufi pilgrimage shrine of the Indian subcontinent at Ajmer—patronized later by Khalji, Sultanate, and Mughal emperors notably Akbar—and initiated the silsila linking Bakhtiyar Kaki, Fariduddin Ganjshakar, and Nizamuddin Awliya.",
+      "contemporaryRelevance": "Ajmer Sharif remains one of the world's largest pluralistic pilgrimage centers, while Moinuddin Chishti's ethic of hospitable service and sacred music informs contemporary studies of South Asian religious pluralism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Authentic Chishti Malfuzat & Siyar al-Awliya",
+          "name": "Qutbuddin Bakhtiyar Kaki",
+          "relationship": "Principal spiritual successor who established the Chishti center in Delhi",
+          "slug": "qutbuddin-bakhtiyar-kaki"
+        },
+        {
+          "evidenceType": "Khayr al-Majalis & Siyar al-Awliya",
+          "name": "Hamiduddin Nagauri (Sultan al-Tarikin)",
+          "relationship": "Prominent Rajput-region agrarian disciple stationed at Nagaur in Rajasthan",
+          "slug": "hamiduddin-nagauri"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Since Mohammad Habib's landmark textual critique, academic historians distinguish the sober early Chishti portrait in Fawa'id al-Fu'ad and Siyar al-Awliya from popular apocryphal malfuzat (Anis al-Arwah, Dalil al-Arifin) and late Mughal-era miracle cycles such as Siyar al-Aqtab.",
+        "historicalEvidence": "Authentic fourteenth-century Chishti sources—Amir Hasan Sijzi's Fawa'id al-Fu'ad (1322), Hamid Qalandar's Khayr al-Majalis (c. 1354), and Amir Khurd's Siyar al-Awliya (1388)—attest his Sistani origin, training under Usman Harwani, settlement in Ajmer around the Ghurid conquest, ethic of charity, and death in 1236.",
+        "philosophicalCommentary": "Early Chishti teaching transmitted from Moinuddin framed divine love (mahabba/ishq) and compassionate service to the distressed as the highest realization of Prophetic character, famously summarized in Siyar al-Awliya through the metaphors of river-like generosity, sun-like affection, and earth-like hospitality.",
+        "traditionalNarrative": "Later Chishti hagiography recounts his prophetic dream command in Medina to travel to Hindustan, his miraculous contest at Pushkar/Ana Sagar with Prithviraj Chauhan's court yogis led by Ajaipal, and his encounters in Iraq and Khorasan with Abd al-Qadir Jilani and Najm al-Din Kubra."
+      },
+      "extendedBiography": "Born in Sistan around 1143 and orphaned in youth, Moinuddin Hasan Sijzi traveled through Samarkand, Bukhara, and Iraq before becoming the lifelong disciple of the Chishti master Usman Harwani. After extensive journeys across Khorasan and Baghdad, where Chishti tradition places him in contact with leading twelfth-century masters, he settled at Ajmer around the time of the Ghurid conquest of northern India.\n\nIn Ajmer, Moinuddin Chishti established a khanqah grounded in radical generosity, voluntary poverty, spiritual audition (sama), and detachment from royal courts. Revered as Gharib Nawaz (Benefactor of the Poor), he died in Ajmer in 1236, while his chief successor Qutbuddin Bakhtiyar Kaki and subsequent Chishti masters expanded his lineage across the Indian subcontinent.",
+      "historicalControversies": "His lineage's defense of musical audition (sama) accompanied by Persian and Hindavi devotional verse periodically drew legal challenges from literalist Delhi Sultanate jurists, while modern historiography debates his precise date of arrival in Ajmer relative to Mu'izz al-Din Ghuri's 1192 victory at Tarain.",
+      "majorTeachings": [
+        "Supreme obedience consists in redressing the distress of the sorrowful, feeding the hungry, and aiding the helpless.",
+        "Cultivation of river-like generosity, sun-like universal affection, and earth-like humble hospitality.",
+        "Strict spiritual independence from state stipends (futuh-based subsistence over royal land grants)."
+      ],
+      "manuscriptsTextualHeritage": "Moinuddin Chishti left no verified authentic prose treatises; popular works circulated in his name—such as Anis al-Arwah, Dalil al-Arifin, Ganj al-Asrar, and a Persian Diwan—are demonstrated by critical scholarship to be later pseudepigraphic compilations, whereas authentic early testimonies survive in fourteenth-century Chishti malfuzat and Siyar al-Awliya.",
+      "philosophicalContributions": [
+        "Translated Khorasanian Chishti asceticism into an inclusive South Asian ethic of hospitality and compassionate service.",
+        "Grounded contemplative aesthetics of sama as an affective catalyst for divine love (ishq) and ego-effacement."
+      ],
+      "primarySources": [
+        {
+          "citation": "Amir Hasan Ala Sijzi, Fawa'id al-Fu'ad (compiled 1308–1322)",
+          "note": "Recorded conversations of Nizamuddin Awliya preserving the earliest authentic Chishti memories of Moinuddin.",
+          "sourceType": "Authentic Malfuzat"
+        },
+        {
+          "citation": "Hamid Qalandar, Khayr al-Majalis (compiled c. 1354)",
+          "note": "Discourses of Nasiruddin Chiragh-i Dihli containing early Chishti biographical traditions on Moinuddin and Nagauri.",
+          "sourceType": "Authentic Malfuzat"
+        },
+        {
+          "citation": "Sayyid Muhammad ibn Mubarak Kirmani (Amir Khurd), Siyar al-Awliya (completed 1388)",
+          "note": "Foundational fourteenth-century Chishti biographical compendium recording his core ethical maxims and silsila.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "P. M. Currie",
+          "publication": "Oxford University Press",
+          "title": "The Shrine and Cult of Mu'in al-Din Chishti of Ajmer",
+          "year": "1989"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. 1",
+          "year": "1978"
+        }
+      ],
+      "spiritualPractices": [
+        "Sama (regulated audition of devotional poetry to kindle longing and soften the spiritual heart).",
+        "Voluntary poverty (faqr), reliance on unsolicited offerings (futuh), and open communal feeding (langar)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Authentic Chishti Malfuzat & Siyar al-Awliya",
+          "name": "Khwaja Usman Harwani",
+          "relationship": "Primary initiating Chishti master whom he served for twenty years",
+          "slug": "usman-harwani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Ishaq Shami -> Abu Ahmad Abdal Chishti -> Abu Muhammad Chishti -> Abu Yusuf Chishti -> Mawdud Chishti -> Sharif Zandani -> Usman Harwani -> Moinuddin Chishti -> Qutbuddin Bakhtiyar Kaki",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Chishtiyya"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Gharib Nawaz / Sultan-ul-Hind",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the South Asian Chishti Sufi order centered at Ajmer.",
+        "isDisputed": false,
+        "role": "Regional Order Founder",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Moinuddin Chishti",
+    "originalScriptName": "خواجه معین الدین حسن چشتی سنجری",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Amir Hasan Sijzi, Fawa'id al-Fu'ad (1322)",
+      "Hamid Qalandar, Khayr al-Majalis (c. 1354)",
+      "Amir Khurd Kirmani, Siyar al-Awliya (1388)"
+    ],
+    "regionSlug": "ajmer",
+    "residenceCenters": [
+      "Sistan",
+      "Baghdad",
+      "Lahore",
+      "Ajmer"
+    ],
+    "shortSummary": "Founder of the Chishti Sufi order in South Asia whose Ajmer sanctuary anchored devotional hospitality and love.",
+    "slug": "moinuddin-chishti",
+    "teachingCenters": [
+      "Ajmer"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "sama-sacred-music",
+      "asceticism-renunciation",
+      "khanaqah-ribat-institutions",
+      "institutional-orders"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Chishti silsila by Khwaja Usman Harwani after years of itinerant service.",
+      "Transmitted the South Asian Chishti lineage through Qutbuddin Bakhtiyar Kaki in Delhi."
+    ],
+    "transmissionRoleLabel": "Founder of the Chishti Order in South Asia",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

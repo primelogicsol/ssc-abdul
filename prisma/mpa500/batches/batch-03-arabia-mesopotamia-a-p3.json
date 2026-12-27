@@ -1,0 +1,367 @@
+[
+  {
+    "alternateNames": [
+      "Rabi'a al-Shamiyya",
+      "Rabi'a bint Isma'il of Damascus",
+      "Rabi'a of Syria"
+    ],
+    "archiveId": "SSC-MPA-0142",
+    "biography": "Rabiʿa bint Ismaʿil al-Shamiyya (d. c. 829) was a prominent Syrian ascetic and mystical teacher in Damascus and Jerusalem, married to Ahmad ibn Abi al-Hawari and distinct from Rabiʿa of Basra.",
+    "birthPlace": "Damascus, Bilad al-Sham",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Mount Tor (Jabal Zayta / Mount of Olives), near Jerusalem",
+    "chronologyNote": "Active in early ninth-century Damascus and Jerusalem; classical biographical compendia place her death around 214 AH / 829 CE, occasionally up to 235 AH.",
+    "civilizationalImpacts": [
+      "Established a model of female spiritual patronage supporting ascetic circles in ninth-century Damascus.",
+      "Preserved Syrian bridal-love mysticism alongside ethical service within early Levantine piety networks."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 829,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Mahabba (unalloyed love for God)",
+      "Zuhd through charitable wealth expenditure",
+      "Khashya and reverential awe before God",
+      "Khidma (material service to ascetics)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Rabiʿa al-Shamiyya exemplifies the vital role of women as both contemplative authorities and material patrons in formative Levantine asceticism. Through her spiritual partnership with Ahmad ibn Abi al-Hawari, she bridged household wealth management with collective service to Damascus and Jerusalem renunciants, demonstrating an alternative to strict celibate withdrawal.",
+      "contemporaryRelevance": "Modern scholarship on gender and early Islamic spirituality engages her biography to recover regional diversity among ninth-century Sufi women and to disentangle Syrian female ascetic networks from the composite legend of Rabiʿa al-ʿAdawiyya of Basra.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Ahmad ibn Abi al-Hawari",
+          "relationship": "Husband, spiritual companion, and primary transmitter of her sayings",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Ascetic companions of Damascus",
+          "relationship": "Circle of Syrian renunciants supported and counselled in her household",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Medieval writers including Ibn Khallikan and later popular hagiographers conflated Rabiʿa bint Ismaʿil of Damascus with Rabiʿa al-ʿAdawiyya of Basra, particularly regarding her burial site near Jerusalem and select love verses.",
+        "historicalEvidence": "Early biographical notices in al-Sulami's Dhikr al-niswa al-mutaʿabbidat al-sufiyyat, Ibn al-Jawzi's Sifat al-safwa, and Ibn ʿAsakir's Tarikh madinat Dimashq preserve direct chains of transmission from her husband Ahmad ibn Abi al-Hawari.",
+        "philosophicalCommentary": "Her recorded states illustrate the transition in early ninth-century Syrian piety from purely penitential fear (khawf) toward experiential intimacy (uns) and contemplative love (mahabba).",
+        "traditionalNarrative": "Pious accounts celebrate her tearful nocturnal vigils, visionary perception of unseen realities, and selfless request that her husband marry additional wives so she could serve him and his brethren purely for God's sake."
+      },
+      "extendedBiography": "Rabiʿa bint Ismaʿil al-Shamiyya flourished in Damascus and Jerusalem in the early ninth century as a prominent figure among Syrian ascetics. Distinct from her earlier celibate namesake Rabiʿa al-ʿAdawiyya of Basra (d. 801), she possessed substantial personal wealth and married the Syrian ascetic transmitter Ahmad ibn Abi al-Hawari, chief disciple of Abu Sulayman al-Darani.\n\nBiographical notices by al-Sulami and Ibn al-Jawzi report that she initiated the marriage to dedicate her fortune to supporting Ibn Abi al-Hawari and his ascetic circle in chaste spiritual companionship. Her preserved sayings link rigorous nocturnal vigil with experiential awareness of divine love and awe, culminating in her burial on Mount Tor near Jerusalem around 829 CE.",
+      "historicalControversies": "The principal historiographical problem surrounding Rabiʿa al-Shamiyya is her recurrent conflation with Rabiʿa al-ʿAdawiyya of Basra. Medieval critics such as Ibn al-Jawzi and Ibn Taymiyya explicitly noted that traditions attributing a Jerusalem grave or marriage with Ahmad ibn Abi al-Hawari to Basran Rabiʿa actually belonged to Rabiʿa bint Ismaʿil of Syria.",
+      "majorTeachings": [
+        "True wealth finds spiritual legitimacy when expended in service (khidma) to seekers of God without worldly attachment.",
+        "Sensory phenomena such as calling voices or seasonal signs awaken immediate remembrance of divine majesty and judgment.",
+        "Spiritual companionship within marriage can operate as mutual support in devotion rather than sensual preoccupation."
+      ],
+      "manuscriptsTextualHeritage": "Rabiʿa bint Ismaʿil left no independent written treatises; her aphorisms, verses, and biographical anecdotes were transmitted orally by Ahmad ibn Abi al-Hawari and codified in tenth- to twelfth-century tabaqat manuscripts, notably al-Sulami's extant compendium on early Sufi women and Ibn ʿAsakir's Damascus history.",
+      "philosophicalContributions": [
+        "Integrated affective love mysticism (mahabba) with active social-charitable stewardship within the urban milieu of Damascus.",
+        "Articulated interiorized perception whereby ordinary auditory and visual impressions trigger contemplative recollection (tadhakkur)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Dhikr al-niswa al-mutaʿabbidat al-sufiyyat",
+          "note": "Contains a dedicated early biographical entry distinguishing Syrian Rabiʿa bint Ismaʿil through reports from Ahmad ibn Abi al-Hawari.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Ibn al-Jawzi, Sifat al-safwa",
+          "note": "Preserves Syrian female ascetic notices under Damascus and Jerusalem, separating her account from Basran ascetics.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Ibn ʿAsakir, Tarikh madinat Dimashq (Tarajim al-nisaʾ)",
+          "note": "Documents her Damascus lineage, marriage to Ibn Abi al-Hawari, and Syrian transmission chains.",
+          "sourceType": "Regional Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Rkia Elaroui Cornell",
+          "publication": "Fons Vitae",
+          "title": "Early Sufi Women: Dhikr an-Niswa al-Mutaʿabbidat as-Sufiyyat",
+          "year": "1999"
+        },
+        {
+          "author": "Margaret Smith",
+          "publication": "Cambridge University Press",
+          "title": "Rabiʿa the Mystic and Her Fellow-Saints in Islam",
+          "year": "1928"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "Brill",
+          "title": "Islamic Mysticism: A Short History",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Prolonged nocturnal prayer vigils (qiyam al-layl) combined with continuous fasting.",
+        "Deliberate charitable distribution of personal inheritance to sustain poor ascetics and mendicants."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Hakima al-Dimashqiyya",
+          "relationship": "Senior female mystic and ascetic teacher in Damascus",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu Sulayman al-Darani",
+          "relationship": "Preeminent Syrian ascetic master of her circle via Ahmad ibn Abi al-Hawari",
+          "slug": "abu-sulayman-al-darani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hakima al-Dimashqiyya -> Rabiʿa bint Ismaʿil al-Shamiyya -> Ahmad ibn Abi al-Hawari -> Syrian ascetic reporters in al-Sulami and Ibn ʿAsakir",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Early Damascus Female and Ascetic Circle"
+        }
+      ]
+    },
+    "historicalClassification": "woman_mystic_teacher",
+    "honorificTitle": "Sayyidat al-ʿAbidat bi-l-Sham",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Leading female figure in the ninth-century Damascus-Darayya ascetic and early Sufi network.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Rabiʿa bint Ismaʿil al-Shamiyya",
+    "originalScriptName": "رابعة بنت إسماعيل الشامية",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "al-Sulami, Dhikr al-niswa al-mutaʿabbidat al-sufiyyat",
+      "Ibn al-Jawzi, Sifat al-safwa",
+      "Ibn ʿAsakir, Tarikh madinat Dimashq"
+    ],
+    "regionSlug": "damascus-jerusalem-aleppo",
+    "residenceCenters": [
+      "Damascus",
+      "Jerusalem"
+    ],
+    "shortSummary": "Ninth-century Syrian mystic and patron of Damascus ascetics, distinct from Rabiʿa al-ʿAdawiyya of Basra.",
+    "slug": "rabia-bint-ismail-al-shamiyya",
+    "teachingCenters": [
+      "Damascus",
+      "Jerusalem"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "asceticism-renunciation",
+      "gender-spirituality",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Sayings transmitted primarily through her husband Ahmad ibn Abi al-Hawari.",
+      "Later hagiographies occasionally conflated her biography with Rabiʿa of Basra."
+    ],
+    "transmissionRoleLabel": "Syrian Ascetic Matron & Contemplative Teacher",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "ʿAbd al-Rahman ibn ʿAtiyya al-ʿAnsi al-Darani",
+      "Abu Sulayman al-ʿAnsi",
+      "Rayhanat al-Qulub"
+    ],
+    "archiveId": "SSC-MPA-0143",
+    "biography": "Abu Sulayman ʿAbd al-Rahman ibn ʿAtiyya al-Darani (d. 830) was the foremost early Syrian ascetic master of Darayya near Damascus, renowned for systematizing inward introspection and spiritual states.",
+    "birthPlace": "Wasit or Basra, Iraq (settled in Darayya, Syria)",
+    "birthYear": 755,
+    "birthYearApprox": true,
+    "burialLocation": "Darayya, southwest of Damascus, Syria",
+    "chronologyNote": "Born around 140 AH / c. 755–758 CE; classical sources concur on his death in Darayya in 215 AH / 830 CE (with a minor variant of 205 AH).",
+    "civilizationalImpacts": [
+      "Anchored the Syrian school of early Islamic mysticism centered in Darayya and Damascus.",
+      "Shaped Baghdad Sufi psychology through systematic criteria for testing inward spiritual inspirations."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 830,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ahwal and maqamat (states and stations)",
+      "Muhasabat al-nafs (self-examination)",
+      "Juʿ (disciplined spiritual hunger)",
+      "Discernment of inward inspirations (nukat)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Called Rayhanat al-Qulub ('Sweet Basil of Hearts') by classical biographers, Abu Sulayman al-Darani transformed Syrian renunciation from austere frontier asceticism into a refined science of inward psychology. His insistence on testing mystical inspirations against scriptural revelation became a cornerstone of sober Sunni Sufism from Baghdad to Nishapur.",
+      "contemporaryRelevance": "Contemporary historians of Islamic mysticism study al-Darani as a pivotal bridge between eighth-century Basran asceticism and ninth-century classical Sufi theory, highlighting his cognitive discipline and scriptural epistemology of religious experience.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Ahmad ibn Abi al-Hawari",
+          "relationship": "Chief disciple and primary compiler-transmitter of his teachings in Syria",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "al-Qasim ibn ʿUthman al-Juʿi",
+          "relationship": "Damascus ascetic disciple who continued his discipline of spiritual hunger",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While al-Sulami reports an expulsion or friction involving Damascus critics over discussions of visionary states and angelic discourse, mainstream Sunni authorities including Ahmad ibn Hanbal and Ibn Taymiyya praised his orthodoxy and adherence to scriptural criteria.",
+        "historicalEvidence": "Extensively documented through consistent isnads via Ahmad ibn Abi al-Hawari across al-Sulami's Tabaqat al-sufiyya, Abu Nuʿaym's Hilyat al-awliyaʾ, al-Qushayri's Risala, and Ibn ʿAsakir's Tarikh madinat Dimashq.",
+        "philosophicalCommentary": "His distinction between acquired ascetic effort and unmerited divine openings laid conceptual groundwork for the classical taxonomy of stations (maqamat) versus gifted states (ahwal).",
+        "traditionalNarrative": "Hagiographical accounts portray Darayya under his guidance as a sanctuary of contemplative weeping, austere fasting, and luminous night vigils visited by travelers from across Iraq and Bilad al-Sham."
+      },
+      "extendedBiography": "Abu Sulayman ʿAbd al-Rahman ibn ʿAtiyya al-Darani (c. 755–830), of Yemeni Arab descent with formative ties to Iraq, settled in Darayya southwest of Damascus, making it the premier center of early Syrian asceticism. Drawing on Basran pietists such as Rabah ibn ʿAmr al-Qaysi, he cultivated an analytical, heart-centered discipline in Greater Syria.\n\nTransmitted chiefly by his disciple Ahmad ibn Abi al-Hawari, al-Darani's aphorisms analyze subtle movements of the soul, disciplined hunger, and transient mystical states. Insisting that every inward inspiration (nukta) be verified by the twin witnesses of Qurʾan and Sunna, he articulated epistemological guardrails later celebrated by al-Junayd and al-Qushayri.",
+      "historicalControversies": "Early sources note occasional tension with literalist circles in Damascus regarding Syrian ascetics' claims to visionary insight or angelic communication, yet al-Darani preempted antinomian drift by famously declaring that no mystical inspiration enters his heart without being judged before the two just witnesses of the Qurʾan and the Sunna.",
+      "majorTeachings": [
+        "Every inward spiritual inspiration (nukta) must be authenticated by the twin witnesses of the Qurʾan and the Prophetic Sunna.",
+        "Disciplined hunger (juʿ) subdues the lower ego (nafs) and unlocks clarity of heart and contemplative sweetness.",
+        "True renunciation (zuhd) requires abandoning everything that distracts the heart from constant presence with God."
+      ],
+      "manuscriptsTextualHeritage": "Al-Darani authored no formal books; his extensive corpus of sayings and psychological observations circulated through the dictation notebooks of Ahmad ibn Abi al-Hawari and survives in major classical Arabic tabaqat manuscripts, especially Abu Nuʿaym al-Isfahani's Hilyat al-awliyaʾ (vol. 9) and Ibn ʿAsakir's Tarikh madinat Dimashq.",
+      "philosophicalContributions": [
+        "Formulated an early criterion of scriptural verification for mystical epistemology, reconciling experiential gnosis (maʿrifa) with revealed law.",
+        "Differentiated human ethical striving (mujahada) from gratuitous divine bestowals in the phenomenology of spiritual states."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-sufiyya",
+          "note": "First-generation entry among classical Sufi masters preserving core definitions of gnosis, sincerity, and scriptural verification.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Abu Nuʿaym al-Isfahani, Hilyat al-awliyaʾ wa-tabaqat al-asfiyaʾ",
+          "note": "Preserves the largest surviving dossier of al-Darani's discourses transmitted via Ahmad ibn Abi al-Hawari.",
+          "sourceType": "Biographical & Hadith Compendium"
+        },
+        {
+          "citation": "Abu al-Qasim al-Qushayri, al-Risala al-Qushayriyya",
+          "note": "Cites al-Darani as a foundational authority on sobriety, hunger, states, and testing inward inspirations.",
+          "sourceType": "Classical Sufi Manual"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Louis Massignon",
+          "publication": "University of Notre Dame Press",
+          "title": "Essay on the Origins of the Technical Language of Islamic Mysticism",
+          "year": "1997"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "Brill",
+          "title": "Islamic Mysticism: A Short History",
+          "year": "2000"
+        },
+        {
+          "author": "Richard Gramlich",
+          "publication": "Franz Steiner Verlag",
+          "title": "Alte Vorbilder des Sufitums, Erster Teil: Scheiche des Westens",
+          "year": "1995"
+        }
+      ],
+      "spiritualPractices": [
+        "Methodical spiritual hunger (juʿ) and reduction of sleep to refine contemplative alertness.",
+        "Continuous self-examination (muhasabat al-nafs) and meditative reflection on Qurʾanic verses during night prayer."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Rabah ibn ʿAmr al-Qaysi",
+          "relationship": "Basran ascetic master of divine love and scrupulous introspection",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "ʿAbd al-Wahid ibn Zayd (circle)",
+          "relationship": "Formative Basran ascetic tradition influencing his early Iraqi training",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Basran ascetic circle (Rabah ibn ʿAmr al-Qaysi) -> Abu Sulayman al-Darani -> Ahmad ibn Abi al-Hawari -> Abu al-Qasim al-Junayd and classical Sufi tabaqat compilers",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Syrian-Baghdad Formative Ascetic and Sufi Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "early_ascetic",
+    "honorificTitle": "Rayhanat al-Qulub",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal master of the early ninth-century Syrian ascetic and contemplative school at Darayya.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu Sulayman al-Darani",
+    "originalScriptName": "أبو سليمان عبد الرحمن بن عطية الداراني",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "al-Sulami, Tabaqat al-sufiyya",
+      "Abu Nuʿaym al-Isfahani, Hilyat al-awliyaʾ",
+      "al-Qushayri, al-Risala al-Qushayriyya",
+      "Ibn ʿAsakir, Tarikh madinat Dimashq"
+    ],
+    "regionSlug": "damascus-jerusalem-aleppo",
+    "residenceCenters": [
+      "Darayya",
+      "Damascus",
+      "Basra"
+    ],
+    "shortSummary": "Pioneering Syrian ascetic of Darayya who articulated early Sufi psychology of spiritual states and vigilance.",
+    "slug": "abu-sulayman-al-darani",
+    "teachingCenters": [
+      "Darayya",
+      "Damascus"
+    ],
+    "themes": [
+      "maqamat-ahwal",
+      "spiritual-psychology",
+      "asceticism-renunciation",
+      "sufi-epistemology",
+      "qalb-spiritual-heart"
+    ],
+    "transmissionNotes": [
+      "Principal sayings preserved via his foremost disciple Ahmad ibn Abi al-Hawari.",
+      "Cited extensively by al-Junayd, al-Sulami, and Abu Nuʿaym al-Isfahani."
+    ],
+    "transmissionRoleLabel": "Architect of Early Syrian Contemplative Psychology",
+    "verificationStatus": "verified"
+  }
+]

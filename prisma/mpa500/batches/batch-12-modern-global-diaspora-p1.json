@@ -1,0 +1,1251 @@
+[
+  {
+    "alternateNames": [
+      "John Gustaf Agelii",
+      "Shaykh ʿAbd al-Hadi ʿAqili",
+      "ʿAbd al-Hadi al-Maghribi"
+    ],
+    "archiveId": "SSC-MPA-0487",
+    "biography": "Born John Gustaf Agelii in Sala, Sweden, he embraced Islam, studied at al-Azhar under Shaykh ʿAbd al-Rahman ʿIllaysh, and became the first documented Sufi muqaddam to transmit Shadhili initiation in Paris.",
+    "birthPlace": "Sala, Sweden",
+    "birthYear": 1869,
+    "birthYearApprox": false,
+    "burialLocation": "Sala, Sweden (reinterred 1981 from L'Hospitalet de Llobregat, Spain)",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Pioneered the translation and exposition of Ibn ʿArabi's ontology in early twentieth-century European journals.",
+      "Established the first documented chain of traditional Shadhili Sufi initiation among Western European thinkers."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1917,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Akbari metaphysics of Supreme Identity",
+      "Harmony of Sharia and esoteric haqiqa",
+      "Pure art as contemplative universality",
+      "Malamati interiority in modern Europe"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Metaphysical Essays & Translations",
+          "note": "Published under the name Abdul-Hâdi between 1910 and 1912; later collected as Écrits pour La Gnose (Milan: Archè, 1988).",
+          "originalTitle": "Articles dans La Gnose",
+          "title": "Essays and Akbari Translations in La Gnose"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Cultural & Doctrinal Journalism",
+          "note": "Co-edited in Cairo (1904–1907) with Enrico Insabato to foster Islamic-European intellectual understanding.",
+          "originalTitle": "Il Convito / Al-Nadi",
+          "title": "Contributions to Il Convito / Al-Nadi"
+        }
+      ],
+      "civilizationalInfluence": "Aguéli bridged late-Ottoman Cairo's Akbari-Shadhili scholarly milieu and modern European intellectual life, introducing Ibn ʿArabi's metaphysical vocabulary into French letters and transmitting the Shadhili silsila that shaped René Guénon and the Traditionalist movement.",
+      "contemporaryRelevance": "Studied today across art history and Islamic studies as a pioneer of European Sufism, postcolonial anti-imperialist critique, and cross-cultural aesthetics uniting Post-Impressionist painting with Akbari metaphysics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Archival & Biographical Consensus",
+          "name": "René Guénon (ʿAbd al-Wahid Yahya)",
+          "relationship": "Initiated into the Shadhiliyya-ʿArabiyya in Paris c. 1911–1912",
+          "slug": "rene-guenon-abd-al-wahid-yahya"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the exact administrative scope of the Akbariyya society Aguéli founded in Paris in 1911 and the degree to which his anarchist aesthetics remained active alongside his strict Maliki-Akbari orthodoxy.",
+        "historicalEvidence": "Swedish municipal archives, French police files, Cairo issues of Il Convito / Al-Nadi, issues of La Gnose (1910–1912), and preserved correspondence with Émile Bernard and family in Sala confirm his chronology, al-Azhar studies, and Cairo residence.",
+        "philosophicalCommentary": "Aguéli's essays on 'Universalité en l'Islam' and 'L'Identité Suprême' represent the earliest attempt by a Muslim European initiate to articulate wahdat al-wujud in modern European philosophical prose.",
+        "traditionalNarrative": "Within Shadhili-Traditionalist accounts, Shaykh ʿAbd al-Hadi is revered as the providential western muqaddam of Shaykh ʿAbd al-Rahman ʿIllaysh who brought authentic Islamic initiation to Paris prior to World War I."
+      },
+      "extendedBiography": "Born John Gustaf Agelii in Sala, Sweden, Ivan Aguéli trained as a Post-Impressionist painter in Paris before embracing Islam around 1898. Moving to Cairo in 1902, he studied at al-Azhar and became a disciple of Shaykh ʿAbd al-Rahman ʿIllaysh, head of the Shadhiliyya-ʿArabiyya branch, who invested him as a muqaddam and supported his Cairo journal Il Convito / Al-Nadi.\n\nBack in Paris by 1910, Aguéli published pioneering French translations and essays on Ibn ʿArabi's metaphysics in La Gnose under the name Abdul-Hâdi and transmitted Shadhili initiation to René Guénon around 1911–1912. Deported from France to Spain during World War I, he died after being struck by a train near Barcelona in October 1917.",
+      "historicalControversies": "Monitored by French and British colonial intelligence for his anti-colonial sympathies, earlier anarchist associations in Paris, and ties to pro-Ottoman Egyptian circles, leading to his expulsion from France to neutral Spain in 1916.",
+      "majorTeachings": [
+        "Metaphysical realization of Supreme Identity grounded in Ibn ʿArabi's doctrine of wahdat al-wujud.",
+        "Inseparability of outward Maliki-Sunni Sharia observance from esoteric spiritual realization (haqiqa).",
+        "Pure art as an objective, contemplative science reflecting rhythmic cosmic harmony rather than sentimental individualism."
+      ],
+      "manuscriptsTextualHeritage": "Aguéli's preserved textual corpus consists of his French essays and Arabic-to-French translations in La Gnose (including the Risalat al-Ahadiyya attributed to the Akbari school), Italian and Arabic articles in Il Convito / Al-Nadi, and extensive correspondence archived at the Nationalmuseum and Aguéli Museum in Sweden.",
+      "philosophicalContributions": [
+        "Formulated a synthesis of Akbari ontology and modern European theories of pure visual form and symbolic proportion.",
+        "Articulated malamati inwardness as an authentic mode of Sufi presence within secularized Western society."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abdul-Hâdi (Ivan Aguéli), Écrits pour La Gnose, comprenant la traduction de l'arabe du Traité de l'Unité, ed. Gianfranco Bria / Archè (Milan, 1988).",
+          "note": "Collects his 1910–1912 doctrinal essays and Akbari translations.",
+          "sourceType": "Collected Primary Writings"
+        },
+        {
+          "citation": "Il Convito / Al-Nadi (Cairo, 1904–1907), bilingual Italian-Arabic periodical archives.",
+          "note": "Documents his collaboration with Shaykh ʿAbd al-Rahman ʿIllaysh in Cairo.",
+          "sourceType": "Archival Periodical"
+        },
+        {
+          "citation": "Aguéli Archive, Sala and Nationalmuseum Stockholm, correspondence with Axel Gauffin and Émile Bernard.",
+          "note": "Autograph letters detailing his aesthetics, conversion, and travels.",
+          "sourceType": "Archival Letters"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mark Sedgwick",
+          "publication": "Oxford University Press",
+          "title": "Against the Modern World: Traditionalism and the Secret Intellectual History of the Twentieth Century",
+          "year": "2004"
+        },
+        {
+          "author": "Mark Sedgwick (ed.)",
+          "publication": "Bloomsbury Academic",
+          "title": "Anarchist, Artist, Sufi: The Politics, Painting, and Esotericism of Ivan Aguéli",
+          "year": "2021"
+        },
+        {
+          "author": "Paul Chacornac",
+          "publication": "Éditions Traditionnelles",
+          "title": "La Vie simple de René Guénon",
+          "year": "1958"
+        }
+      ],
+      "spiritualPractices": [
+        "Shadhili dhikr and litanies transmitted through the ʿArabiyya-Shadhiliyya branch in Cairo.",
+        "Malamati concealment of spiritual rank combined with contemplative study of Akbari texts."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Shaykh ʿAbd al-Rahman ʿIllaysh",
+          "relationship": "Maliki jurist and Shadhili-ʿArabiyya master in Cairo who invested him as muqaddam",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu'l-Hasan al-Shadhili -> ... -> Mulay al-ʿArabi al-Darqawi -> Shaykh Muhammad al-ʿArabi -> Shaykh ʿAbd al-Rahman ʿIllaysh -> Ivan Aguéli (ʿAbd al-Hadi) -> René Guénon.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-ʿArabiyya"
+        },
+        {
+          "chainSummary": "Muhyi al-Din Ibn ʿArabi -> Egyptian Akbari-Shadhili circle of ʿAbd al-Qadir al-Jazaʾiri and Shaykh ʿAbd al-Rahman ʿIllaysh -> Ivan Aguéli.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya"
+        }
+      ]
+    },
+    "historicalClassification": "modern_mystical_intellectual",
+    "honorificTitle": "Shaykh ʿAbd al-Hadi",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Invested in Cairo as muqaddam of the Shadhiliyya-ʿArabiyya branch headed by Shaykh ʿAbd al-Rahman ʿIllaysh.",
+        "isDisputed": false,
+        "role": "Authorized Muqaddam",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Founded the Akbariyya circle in Paris and published early French translations of Akbari treatises in La Gnose.",
+        "isDisputed": false,
+        "role": "Doctrinal Transmitter",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Ivan Aguéli (ʿAbd al-Hadi ʿAqili)",
+    "originalScriptName": "عبد الهادي عقيلي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Essays in La Gnose (1910–1912) under the pen name Abdul-Hâdi",
+      "Articles in the Cairo bilingual journal Il Convito / Al-Nadi",
+      "Écrits pour La Gnose, comprenant la traduction de l'arabe"
+    ],
+    "regionSlug": "western-europe-diaspora",
+    "residenceCenters": [
+      "Sala",
+      "Paris",
+      "Cairo",
+      "Barcelona"
+    ],
+    "shortSummary": "Swedish painter and Shadhili muqaddam who introduced Ibn ʿArabi's metaphysics and Sufi initiation to Western Europe.",
+    "slug": "ivan-agueli-abd-al-hadi",
+    "teachingCenters": [
+      "Cairo",
+      "Paris"
+    ],
+    "themes": [
+      "unity-of-being",
+      "silsila-lineage-transmission",
+      "initiation-bayah",
+      "poetry-artistic-expression"
+    ],
+    "transmissionNotes": [
+      "Authorized as Shadhili-ʿArabiyya muqaddam in Cairo by Shaykh ʿAbd al-Rahman ʿIllaysh.",
+      "Initiated René Guénon and French intellectuals into the Shadhiliyya in Paris c. 1911."
+    ],
+    "transmissionRoleLabel": "Shadhili-ʿArabiyya Muqaddam and Akbari Transmitter",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "R. A. Nicholson"
+    ],
+    "archiveId": "SSC-MPA-0488",
+    "biography": "Sir Thomas Adams's Professor of Arabic at Cambridge, Nicholson produced the eight-volume critical edition, translation, and commentary of Rumi's Mathnawi alongside foundational early Sufi manuals.",
+    "birthPlace": "Keighley, Yorkshire, England",
+    "birthYear": 1868,
+    "birthYearApprox": false,
+    "burialLocation": "Shrewsbury, Shropshire, England",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Produced definitive editions of Sarraj's Kitab al-Lumaʿ, Hujwiri's Kashf al-Mahjub, and Rumi's Mathnawi.",
+      "Transformed Western academic views of Sufism through rigorous manuscript collation and philological commentary."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1945,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Historical philology of early Sufi terminology",
+      "Poetic metaphysics of Jalal al-Din Rumi",
+      "Doctrine of al-Insan al-Kamil in Islamic thought"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Critical Edition, Translation & Commentary",
+          "note": "8 volumes published in the E. J. W. Gibb Memorial Series (1925–1940); benchmark of modern Rumi scholarship.",
+          "originalTitle": "The Mathnawí of Jalálu'ddín Rúmí",
+          "title": "The Mathnawí of Jalálu'ddín Rúmí (8 vols.)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Monograph on Sufi Metaphysics & Poetry",
+          "note": "Examines Abu Saʿid ibn Abi'l-Khayr, ʿAbd al-Karim al-Jili's al-Insan al-Kamil, and Ibn al-Farid's Taʾiyya (Cambridge, 1921).",
+          "originalTitle": "Studies in Islamic Mysticism",
+          "title": "Studies in Islamic Mysticism"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Critical Edition & Translation",
+          "note": "Includes his 1911 English translation of Hujwiri's Kashf al-Mahjub and 1914 critical Arabic edition of Sarraj's Kitab al-Lumaʿ.",
+          "originalTitle": "The Kashf al-Mahjúb / The Kitáb al-Lumaʿ fi 'l-Tasawwuf",
+          "title": "Editions and Translations of Hujwiri and al-Sarraj"
+        }
+      ],
+      "civilizationalInfluence": "Nicholson's critical editions rescued tenth- and eleventh-century Sufi manuals from manuscript obscurity and provided the definitive philological apparatus for Jalal al-Din Rumi's Mathnawi used by scholars across Iran, South Asia, Turkey, and the West.",
+      "contemporaryRelevance": "His translations of Hujwiri's Kashf al-Mahjub and Rumi's Mathnawi remain standard academic references, exemplifying disciplined stemmatic textual criticism combined with deep philosophical sympathy for Islamic mysticism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Arthur John Arberry",
+          "relationship": "Doctoral student and successor in the Sir Thomas Adams Chair of Arabic at Cambridge",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Muhammad Iqbal (intellectual interlocutor)",
+          "relationship": "Translated Iqbal's Asrar-i Khudi (1920) and corresponded on Rumi's metaphysics",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While Nicholson's early works (such as The Mystics of Islam, 1914) entertained Neoplatonic and externalist influences on formative Sufism, his later philological work increasingly recognized the internal Islamic coherence of Sufi doctrine.",
+        "historicalEvidence": "Cambridge University archives, E. J. W. Gibb Memorial Trust records, British Academy proceedings, and his published manuscript collations provide complete documentation of his scholarly career.",
+        "philosophicalCommentary": "His 1921 analysis of ʿAbd al-Karim al-Jili's al-Insan al-Kamil introduced the Akbari Logos and Perfect Human theology to English-speaking philosophical scholarship.",
+        "traditionalNarrative": "Though never an initiated Sufi practitioner, Nicholson is held in high esteem by traditional Mevlevi, Iranian, and South Asian scholars—including Muhammad Iqbal and Badiʿ al-Zaman Furuzanfar—for the unmatched fidelity of his Mathnawi edition."
+      },
+      "extendedBiography": "Educated at Aberdeen and Trinity College, Cambridge, Reynold Alleyne Nicholson studied under Edward Granville Browne and succeeded him as Sir Thomas Adams's Professor of Arabic in 1926. Working from manuscript collections without traveling to the Islamic world, he published landmark critical editions and translations of Hujwiri's Kashf al-Mahjub (1911), Ibn ʿArabi's Tarjuman al-Ashwaq (1911), and Sarraj's Kitab al-Lumaʿ (1914).\n\nFrom 1925 to 1940, Nicholson completed his eight-volume Gibb Memorial critical edition, complete English translation, and commentary on Jalal al-Din Rumi's Mathnawi, alongside studies of Abu Saʿid ibn Abi'l-Khayr, Ibn al-Farid, and ʿAbd al-Karim al-Jili. Through his student A. J. Arberry, his philological rigor shaped modern academic Sufi studies.",
+      "historicalControversies": "Nicholson's 1920 translation of Muhammad Iqbal's Asrar-i Khudi sparked intense debate in Britain and India over Iqbal's critique of Hafiz and Neo-Platonic self-annihilation versus dynamic selfhood (khudi), while later historians led by Louis Massignon revised Nicholson's early thesis of Neoplatonic origins for early Sufism.",
+      "majorTeachings": [
+        "Rigorous stemmatic comparison of early Konya and Persian manuscripts is indispensable for recovering authentic Sufi doctrine.",
+        "Classical Sufism evolved from early ascetic piety into a comprehensive metaphysical doctrine of divine love and gnosis (maʿrifa).",
+        "Rumi's Mathnawi integrates Ashʿari theology, Akbari-era cosmology, and ecstatic love lyrics into a unified spiritual pedagogy."
+      ],
+      "manuscriptsTextualHeritage": "Collated the oldest surviving Konya manuscripts of Rumi's Mathnawi (dating to 677/1278) alongside rare manuscripts in London, Leiden, Berlin, and Istanbul for al-Sarraj's Kitab al-Lumaʿ, al-Hujwiri's Kashf al-Mahjub, and ʿAttar's Tadhkirat al-Awliyaʾ; personal papers are preserved at Cambridge University Library.",
+      "philosophicalContributions": [
+        "Systematically reconstructed al-Jili's metaphysics of al-Insan al-Kamil and Ibn al-Farid's Arabic mystical odes for comparative philosophy.",
+        "Demonstrated through commentary how Rumi's parables encode classical Arabic theological, Quranic, and hadith learning."
+      ],
+      "primarySources": [
+        {
+          "citation": "R. A. Nicholson (ed. and trans.), The Mathnawí of Jalálu'ddín Rúmí, 8 vols., E. J. W. Gibb Memorial Series (London: Luzac, 1925–1940).",
+          "note": "Critical Persian text (vols. 1, 3, 5), English translation (vols. 2, 4, 6), and commentary (vols. 7–8).",
+          "sourceType": "Critical Edition & Commentary"
+        },
+        {
+          "citation": "Abu Nasr al-Sarraj, The Kitáb al-Lumaʿ fi 'l-Tasawwuf, ed. R. A. Nicholson (Leiden and London: Brill / Luzac, 1914).",
+          "note": "Editio princeps of one of the oldest surviving Arabic compendia of Sufism.",
+          "sourceType": "Critical Arabic Edition"
+        },
+        {
+          "citation": "ʿAli ibn ʿUthman al-Jullabi al-Hujwiri, The Kashf al-Mahjúb: The Oldest Persian Treatise on Súfiism, trans. R. A. Nicholson (London: Luzac, 1911).",
+          "note": "Foundational English translation from Persian manuscripts.",
+          "sourceType": "Annotated Translation"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Arthur John Arberry",
+          "publication": "London: Luzac & Co.",
+          "title": "Oriental Essays: Portraits of Seven Scholars",
+          "year": "1960"
+        },
+        {
+          "author": "Franklin D. Lewis",
+          "publication": "Oneworld Publications",
+          "title": "Rumi: Past and Present, East and West",
+          "year": "2000"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "Brill",
+          "title": "Sufism: A New History of Islamic Mysticism",
+          "year": "2017"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative philological immersion in Arabic and Persian mystical poetry and classical Sufi commentaries.",
+        "Comparative lexical analysis of dhikr, fanaʾ, baqaʾ, and maʿrifa across tenth- to fourteenth-century Sufi manuals."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Edward Granville Browne",
+          "relationship": "Academic mentor in Persian literature and Islamic studies at the University of Cambridge",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Edward Granville Browne -> Reynold Alleyne Nicholson -> Arthur John Arberry (Cambridge philological school of Persian and Sufi textual scholarship).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Cambridge Academic Transmission of Mevlevi and Classical Sufi Texts"
+        }
+      ]
+    },
+    "historicalClassification": "modern_mystical_intellectual",
+    "honorificTitle": "Sir Thomas Adams's Professor of Arabic",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Non-initiated philologist whose eight-volume critical edition and commentary of Rumi's Mathnawi became foundational to modern Mevlevi textual scholarship.",
+        "isDisputed": true,
+        "role": "Textual Scholar & Translator",
+        "slug": "mevleviyya"
+      }
+    ],
+    "name": "Reynold Alleyne Nicholson",
+    "originalScriptName": "رينولد ألين نيكلسون",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "The Mathnawí of Jalálu'ddín Rúmí, 8 vols. (1925–1940)",
+      "The Kashf al-Mahjúb of al-Hujwírí, translation (1911)",
+      "The Kitáb al-Lumaʿ fi 'l-Tasawwuf of al-Sarráj (1914)",
+      "Studies in Islamic Mysticism (Cambridge, 1921)"
+    ],
+    "regionSlug": "western-europe-diaspora",
+    "residenceCenters": [
+      "Aberdeen",
+      "Cambridge",
+      "Chester"
+    ],
+    "shortSummary": "Cambridge Arabist and Persianist whose critical editions of Rumi, Hujwiri, and Sarraj laid the textual foundations of Sufi studies.",
+    "slug": "reynold-alleyne-nicholson",
+    "teachingCenters": [
+      "University of Cambridge"
+    ],
+    "themes": [
+      "education-knowledge-preservation",
+      "poetry-artistic-expression",
+      "al-insan-al-kamil",
+      "philosophy-mystical-thought"
+    ],
+    "transmissionNotes": [
+      "Succeeded Edward Granville Browne in the Sir Thomas Adams Chair of Arabic at Cambridge.",
+      "Trained Arthur John Arberry and shaped modern academic textual scholarship on Sufism."
+    ],
+    "transmissionRoleLabel": "Critical Philologist and Textual Editor of Classical Sufism",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "René-Jean-Marie-Joseph Guénon",
+      "ʿAbd al-Wahid Yahya"
+    ],
+    "archiveId": "SSC-MPA-0489",
+    "biography": "Born in Blois and initiated into the Shadhiliyya in Paris c. 1911, Guénon settled in Cairo in 1930 as Shaykh ʿAbd al-Wahid Yahya, affiliating with the Hamidiyya Shadhiliyya of Shaykh Salama al-Radi.",
+    "birthPlace": "Blois, France",
+    "birthYear": 1886,
+    "birthYearApprox": false,
+    "burialLocation": "Darassa Cemetery, Cairo, Egypt",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Founded the modern Traditionalist school of comparative metaphysics and critique of secular modernity.",
+      "Guided a generation of European intellectuals toward orthodox Islamic practice and Shadhili Sufism."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1951,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Primordial Tradition and transcendent metaphysics",
+      "Necessity of orthodox exoteric ritual and initiation",
+      "Critique of modern materialism and secularism",
+      "Esoteric symbolism of the spiritual heart"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Metaphysical & Civilizational Critique",
+          "note": "Classic Traditionalist diagnosis of modern Western materialism and loss of metaphysical principles (Paris, 1927; expanded in Le Règne de la Quantité, 1945).",
+          "originalTitle": "La Crise du monde moderne",
+          "title": "La Crise du monde moderne (The Crisis of the Modern World)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Symbolic Metaphysics",
+          "note": "Dedicated to the memory of Shaykh ʿAbd al-Rahman ʿIllaysh, drawing extensively on Akbari metaphysics of universal existence (Paris, 1931).",
+          "originalTitle": "Le Symbolisme de la Croix",
+          "title": "Le Symbolisme de la Croix (The Symbolism of the Cross)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Essays on Sufi Esotericism",
+          "note": "Posthumous collection (Paris: Gallimard, 1973) gathering Guénon's essays on tasawwuf, faqr, tawhid, and Akbari science of letters.",
+          "originalTitle": "Aperçus sur l'ésotérisme islamique et le taoïsme",
+          "title": "Aperçus sur l'ésotérisme islamique et le taoïsme"
+        }
+      ],
+      "civilizationalInfluence": "Guénon inaugurated the twentieth-century Traditionalist or Perennialist philosophical movement, refuting nineteenth-century occultism and scientism while channeling numerous European and North American thinkers into orthodox Islam and Shadhili-derived Sufi orders.",
+      "contemporaryRelevance": "Widely read in philosophy of religion, Islamic intellectual history, and civilizational critique for his analysis of modernity's quantitative reductionism and his insistence on linking esoteric contemplation to revealed sacred law.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Archival Correspondence & Biographical Consensus",
+          "name": "Michel Vâlsan (Shaykh Mustafa ʿAbd al-ʿAziz)",
+          "relationship": "French Akbari scholar and Shadhili shaykh deeply shaped by Guénon's metaphysical writings and correspondence",
+          "slug": null
+        },
+        {
+          "evidenceType": "Archival Correspondence & Biographical Consensus",
+          "name": "Titus Burckhardt (Ibrahim ʿIzz al-Din)",
+          "relationship": "Correspondent and visitor in Cairo who carried forward Guénon's exposition of sacred art and Sufi metaphysics",
+          "slug": "titus-burckhardt-ibrahim-izz-al-din"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the extent of Guénon's reliance on Hindu Advaita Vedanta terminology alongside Islamic Akbari metaphysics, as well as his late-life divergence from Frithjof Schuon regarding the ritual validity of Christian sacraments as initiatic rites.",
+        "historicalEvidence": "French academic records, journals La Gnose and Études Traditionnelles, Egyptian residency records, eyewitness accounts from Cairo contemporaries, and thousands of preserved letters establish his 1911–1912 initiation and 1930–1951 life in Cairo.",
+        "philosophicalCommentary": "Guénon distinguished pure metaphysics—the supra-rational knowledge of the Infinite and Universal Possibility via intellectual intuition—from modern discursive philosophy and syncretic occultism.",
+        "traditionalNarrative": "In Cairo's Hamidiyya Shadhiliyya circles and among European Traditionalists, Shaykh ʿAbd al-Wahid Yahya is remembered for his strict Maliki-Sunni piety, humility at Shaykh Salama al-Radi's majalis, and refusal ever to claim the rank of an independent Sufi shaykh."
+      },
+      "extendedBiography": "Born in Blois, France, René Guénon investigated Parisian esoteric circles before repudiating occultism in favor of orthodox traditional metaphysics. Around 1911–1912 he received Shadhili-ʿArabiyya initiation through Ivan Aguéli in Paris and authored foundational critiques of modern secularism, notably La Crise du monde moderne (1927) and Le Symbolisme de la Croix (1931).\n\nTraveling to Cairo in 1930, Guénon settled permanently in Egypt as Shaykh ʿAbd al-Wahid Yahya, observing strict Sunni practice, marrying into Shaykh Muhammad Ibrahim's family, and joining the Hamidiyya Shadhiliyya order of Shaykh Salama Hasan al-Radi. From Cairo he maintained wide correspondence until his death in 1951, guiding European thinkers including Titus Burckhardt and Michel Vâlsan.",
+      "historicalControversies": "Criticized by both modernist progressives for his uncompromising rejection of modern secular civilization and by Catholic Neo-Thomists (including Jacques Maritain) for subordinating theology to universal metaphysics, while later split with Frithjof Schuon's group over exoteric ritual orthodoxy (1948–1950).",
+      "majorTeachings": [
+        "Authentic spiritual realization requires both regular adherence to a revealed exoteric law (Sharia) and transmission through an unbroken initiatic chain (silsila).",
+        "Pure metaphysics transcends rationalist philosophy through direct intellectual intuition (al-ʿayn al-qalbiyya) centered in the spiritual heart.",
+        "Modern Western civilization represents an anomalous deviation severed from transcendent principles and sacred symbolism."
+      ],
+      "manuscriptsTextualHeritage": "Published seventeen books during his lifetime and hundreds of articles in Le Voile d'Isis / Études Traditionnelles (later compiled into ten posthumous volumes); his vast Cairo correspondence archive survives in private collections and French scholarly repositories.",
+      "philosophicalContributions": [
+        "Rehabilitated traditional sacred symbolism, cosmology, and the science of letters (ʿilm al-huruf) as coherent epistemological disciplines.",
+        "Developed a systematic metaphysical critique of modern quantification, historicism, and psychological individualism."
+      ],
+      "primarySources": [
+        {
+          "citation": "René Guénon, Le Symbolisme de la Croix (Paris: Véga, 1931), dedicated to Shaykh ʿAbd al-Rahman ʿIllaysh.",
+          "note": "Exposition of universal metaphysics rooted in Akbari-Shadhili teachings received via Aguéli.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "René Guénon, Aperçus sur l'ésotérisme islamique et le taoïsme (Paris: Gallimard, 1973).",
+          "note": "Collects his Arabic and French essays on tasawwuf, tawhid, and faqr, including articles first published in Cairo's al-Maʿrifa.",
+          "sourceType": "Collected Essays"
+        },
+        {
+          "citation": "René Guénon, Le Règne de la Quantité et les Signes des Temps (Paris: Gallimard, 1945).",
+          "note": "Mature metaphysical treatise composed in Cairo.",
+          "sourceType": "Authored Treatise"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Paul Chacornac",
+          "publication": "Éditions Traditionnelles",
+          "title": "La Vie simple de René Guénon",
+          "year": "1958"
+        },
+        {
+          "author": "Mark Sedgwick",
+          "publication": "Oxford University Press",
+          "title": "Against the Modern World: Traditionalism and the Secret Intellectual History of the Twentieth Century",
+          "year": "2004"
+        },
+        {
+          "author": "Jean-Pierre Laurant",
+          "publication": "Éditions du Cerf",
+          "title": "René Guénon: Les enjeux d'une lecture",
+          "year": "2006"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily Sunni canonical prayers, fasting, and regular participation in Hamidiyya Shadhiliyya dhikr and hadra gatherings in Cairo.",
+        "Contemplative meditation on sacred symbols, divine names, and the station of spiritual poverty (al-faqr)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Ivan Aguéli (Shaykh ʿAbd al-Hadi)",
+          "relationship": "Muqaddam who transmitted Shadhili-ʿArabiyya initiation to Guénon in Paris c. 1911–1912",
+          "slug": "ivan-agueli-abd-al-hadi"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Shaykh Salama Hasan al-Radi",
+          "relationship": "Founder of the Hamidiyya Shadhiliyya in Cairo whose circle Guénon attended from the 1930s until al-Radi's death in 1939",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh ʿAbd al-Rahman ʿIllaysh -> Ivan Aguéli (ʿAbd al-Hadi) -> René Guénon (ʿAbd al-Wahid Yahya).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-ʿArabiyya"
+        },
+        {
+          "chainSummary": "Abu'l-Hasan al-Shadhili -> ... -> Shaykh Marzuq al-Maliki -> Shaykh Salama Hasan al-Radi -> Cairo Hamidiyya Shadhiliyya affiliation of Shaykh ʿAbd al-Wahid Yahya.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Hamidiyya Shadhiliyya"
+        }
+      ]
+    },
+    "historicalClassification": "modern_mystical_intellectual",
+    "honorificTitle": "Shaykh ʿAbd al-Wahid Yahya",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated into the Shadhiliyya-ʿArabiyya via Ivan Aguéli in Paris (c. 1911) and affiliated in Cairo with Shaykh Salama al-Radi's Hamidiyya Shadhiliyya.",
+        "isDisputed": false,
+        "role": "Initiated Disciple",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "René Guénon (Shaykh ʿAbd al-Wahid Yahya)",
+    "originalScriptName": "عبد الواحد يحيى",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Aperçus sur l'ésotérisme islamique et le taoïsme (posth., 1973)",
+      "La Crise du monde moderne (Paris, 1927)",
+      "Le Règne de la Quantité et les Signes des Temps (1945)",
+      "Symboles fondamentaux de la Science sacrée (posth., 1962)"
+    ],
+    "regionSlug": "western-europe-diaspora",
+    "residenceCenters": [
+      "Blois",
+      "Paris",
+      "Sétif",
+      "Cairo"
+    ],
+    "shortSummary": "French metaphysician and Shadhili initiate in Cairo whose Traditionalist works critiqued modern materialism via metaphysics.",
+    "slug": "rene-guenon-abd-al-wahid-yahya",
+    "teachingCenters": [
+      "Paris",
+      "Cairo"
+    ],
+    "themes": [
+      "ontology-metaphysics",
+      "initiation-bayah",
+      "silsila-lineage-transmission",
+      "philosophy-mystical-thought",
+      "qalb-spiritual-heart"
+    ],
+    "transmissionNotes": [
+      "Received Shadhili initiation via Ivan Aguéli in Paris around 1911–1912.",
+      "Affiliated in Cairo with the Hamidiyya Shadhiliyya of Shaykh Salama al-Radi."
+    ],
+    "transmissionRoleLabel": "Shadhili Initiate and Traditionalist Metaphysician",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Louis Fernand Jules Massignon"
+    ],
+    "archiveId": "SSC-MPA-0490",
+    "biography": "Chair of Muslim Sociology at the Collège de France, Massignon recovered early Baghdad Sufi manuscripts, proved the Quranic origins of Sufi mystical terminology, and pioneered Catholic-Muslim dialogue.",
+    "birthPlace": "Nogent-sur-Marne, France",
+    "birthYear": 1883,
+    "birthYearApprox": false,
+    "burialLocation": "Pordic, Brittany, France",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Demonstrated against earlier Orientalists that early Sufi terminology arose internally from Quranic meditation.",
+      "Influenced the Second Vatican Council's Nostra Aetate declaration on Christian respect for Islam."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1962,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Quranic genesis of technical Sufi terminology",
+      "Hallajian theology of mystical love and witness",
+      "Sacred hospitality and Abrahamic badaliyya"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Historical & Textual Monograph",
+          "note": "First published in 2 volumes (Paris: Geuthner, 1922) and posthumously in an expanded 4-volume edition (Gallimard, 1975; English trans. by Herbert Mason, 1982).",
+          "originalTitle": "La Passion de Husayn Ibn Mansûr Hallâj, martyr mystique de l'Islam",
+          "title": "La Passion de Husayn Ibn Mansûr Hallâj (The Passion of al-Hallaj)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Lexical & Historical Study",
+          "note": "Landmark 1922 study demonstrating that eighth- to tenth-century Sufi technical vocabulary arose organically from Quranic meditation.",
+          "originalTitle": "Essai sur les origines du lexique technique de la mystique musulmane",
+          "title": "Essay on the Origins of the Technical Language of Islamic Mysticism"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Critical Arabic Editions",
+          "note": "Critical editions and reconstructions of al-Hallaj's surviving corpus from dispersed manuscripts across Istanbul, Baghdad, Cairo, and Europe.",
+          "originalTitle": "Kitâb al-Tawâsîn / Akhbâr al-Hallâj / Dîwân al-Hallâj",
+          "title": "Critical Editions of al-Hallaj's Tawasin, Akhbar, and Diwan"
+        }
+      ],
+      "civilizationalInfluence": "Massignon revolutionized modern Islamic studies by overturning externalist theories of Sufi origins, recovering the literary and social world of ninth- and tenth-century Abbasid Baghdad, and inspiring the Catholic Church's theological recognition of Islam as a fellow Abrahamic faith in Vatican II.",
+      "contemporaryRelevance": "Remains essential reading in Sufi historiography for his methodological principle of understanding mystical traditions from within their own scriptural axis, as well as in contemporary Abrahamic interfaith ethics and peacebuilding.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Henry Corbin",
+          "relationship": "Student and successor at the École Pratique des Hautes Études whom Massignon guided toward Suhrawardi",
+          "slug": "henry-corbin"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "ʿAbd al-Rahman Badawi",
+          "relationship": "Egyptian philosopher and historian of Sufism who interacted closely with Massignon's Hallajian and early Sufi editions",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Louis Gardet & Georges Anawati",
+          "relationship": "Catholic scholars of Islamic theology and mysticism mentored by Massignon",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians of Sufism note that Massignon privileged al-Hallaj's sacrificial love-mysticism (wahdat al-shuhud as loving witness) as the apex of authentic Sufism while judging Ibn ʿArabi's later ontology (wahdat al-wujud) harshly as monistic—an assessment challenged by Henry Corbin, Michel Chodkiewicz, and William Chittick.",
+        "historicalEvidence": "Collège de France archives, Bibliothèque Nationale de France (Fonds Massignon), diplomatic records, and his meticulously footnoted manuscript editions document fifty-four years of fieldwork and philological scholarship.",
+        "philosophicalCommentary": "Massignon developed an experiential hermeneutic of 'interior displacement'—insisting that a historian can only comprehend another religious tradition by placing oneself spiritually at its axial center rather than viewing it as an external specimen.",
+        "traditionalNarrative": "Revered across Catholic-Muslim interfaith circles for the 'Visitation of the Stranger' in Iraq in May 1908, where the hospitality of Mahmud Shukri al-Alusi and Hajj ʿAli al-Alusi saved his life and awakened his lifelong spiritual bond with al-Hallaj and the Muslim world."
+      },
+      "extendedBiography": "Born near Paris, Louis Massignon underwent a decisive spiritual turning point in Iraq in 1908 when the Muslim Alusi family of Baghdad sheltered him during detention and introduced him to manuscripts on Husayn ibn Mansur al-Hallaj. Returning to Catholic faith—later ordained a Melkite priest in Cairo in 1950—he spent five decades reconstructing al-Hallaj's life and textual legacy.\n\nAppointed to the Collège de France in 1926, Massignon published La Passion d'al-Hallâj and his Essai sur les origines du lexique technique de la mystique musulmane (1922), proving that early Sufi terminology grew organically from Quranic meditation rather than foreign borrowing. Mentoring scholars such as Henry Corbin, he transformed Sufi studies and Catholic-Muslim dialogue.",
+      "historicalControversies": "Edward Said in Orientalism (1978) analyzed Massignon as both the most sympathetic genius of French Orientalism and a scholar occasionally entangled in French colonial roles, though Massignon publicly protested French repression during the Algerian War and was physically assaulted for defending Algerian prisoners and Muslim dignity.",
+      "majorTeachings": [
+        "Early Sufi technical vocabulary (such as hal, maqam, wajd, and haqiqa) emerged directly from interiorized recitation and grammatical contemplation of the Quran.",
+        "Al-Hallaj's martyrdom in 309/922 Baghdad crystallized debates over divine love, prophetic law, and mystical witness within Sunni and Shiʿi Islam.",
+        "Sacred hospitality toward the stranger (ikram al-dayf) and compassionate spiritual substitution (badaliyya) unite the Abrahamic traditions."
+      ],
+      "manuscriptsTextualHeritage": "Uncovered, collated, and edited dispersed Arabic, Persian, and Turkish manuscripts of al-Hallaj's Kitab al-Tawasin (including Ruzbihan Baqli's Persian commentary), Akhbar al-Hallaj, and Diwan al-Hallaj; his vast personal archive is housed in the Fonds Louis Massignon at the Bibliothèque Nationale de France in Paris.",
+      "philosophicalContributions": [
+        "Established historical-lexical analysis of scriptural interiorization as the standard method for studying early Islamic mysticism.",
+        "Formulated an Abrahamic theology of hospitality, witness, and nonviolent solidarity linking Hallajian spirituality, Charles de Foucauld, and Mahatma Gandhi."
+      ],
+      "primarySources": [
+        {
+          "citation": "Louis Massignon, La Passion de Husayn Ibn Mansûr Hallâj, martyr mystique de l'Islam, exécuté à Bagdad le 26 mars 922, 4 vols., rev. ed. (Paris: Gallimard, 1975).",
+          "note": "Definitive posthumous edition incorporating forty additional years of manuscript discoveries.",
+          "sourceType": "Critical Historiographical Monograph"
+        },
+        {
+          "citation": "Louis Massignon, Essai sur les origines du lexique technique de la mystique musulmane (Paris: Geuthner, 1922; rev. ed. Vrin, 1954).",
+          "note": "Traces Sufi technical terms from Hasan al-Basri to al-Hallaj.",
+          "sourceType": "Philological Monograph"
+        },
+        {
+          "citation": "Al-Hallâj, Kitâb al-Tawâsîn, ed. Louis Massignon (Paris: Geuthner, 1913).",
+          "note": "Critical edition integrating Ruzbihan Baqli's Sharh-i Shathiyyat.",
+          "sourceType": "Critical Arabic/Persian Edition"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mary Louise Gude",
+          "publication": "University of Notre Dame Press",
+          "title": "Louis Massignon: The Crucible of Compassion",
+          "year": "1996"
+        },
+        {
+          "author": "Christian S. Krokus",
+          "publication": "Catholic University of America Press",
+          "title": "The Theology of Louis Massignon: Islam, Christ, and the Church",
+          "year": "2017"
+        },
+        {
+          "author": "Carl W. Ernst",
+          "publication": "Shambhala Publications",
+          "title": "The Shambhala Guide to Sufism",
+          "year": "1997"
+        }
+      ],
+      "spiritualPractices": [
+        "Intercessory prayer, Friday fasting, and spiritual substitution (badaliyya) practiced alongside Cairo coworker Mary Kahil in solidarity with Muslims.",
+        "Annual interfaith pilgrimage of the Seven Sleepers of Ephesus (Ahl al-Kahf) established at Vieux-Marché in Brittany in 1954."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Hajj ʿAli al-Alusi & Mahmud Shukri al-Alusi",
+          "relationship": "Baghdad Muslim hosts and scholars who sheltered Massignon in 1908 and supplied manuscripts on al-Hallaj",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Charles de Foucauld",
+          "relationship": "Catholic desert hermit and spiritual confidant in his return to contemplative faith",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Baghdad Alusi manuscript circle & European Orientalist philology -> Louis Massignon -> Henry Corbin, George Makdisi, and Roger Arnaldez.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "French Academic Historiography of Formative Iraqi Sufism"
+        }
+      ]
+    },
+    "historicalClassification": "modern_mystical_intellectual",
+    "honorificTitle": "Professor at the Collège de France",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Catholic scholar rather than an initiated Sufi; recovered and edited the primary manuscript corpus of al-Hallaj and ninth–tenth century Baghdad Sufism.",
+        "isDisputed": true,
+        "role": "Historiographical Reconstructor",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Louis Massignon",
+    "originalScriptName": "لويس ماسينيون",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "La Passion de Husayn Ibn Mansûr Hallâj, 2 vols. (1922; 4 vols. 1975)",
+      "Essai sur les origines du lexique technique de la mystique musulmane",
+      "Kitâb al-Tawâsîn of al-Hallâj, critical edition (Paris, 1913)"
+    ],
+    "regionSlug": "western-europe-diaspora",
+    "residenceCenters": [
+      "Paris",
+      "Cairo",
+      "Baghdad"
+    ],
+    "shortSummary": "French Orientalist whose monumental study of al-Hallaj reconstructed the technical lexicon and history of formative Iraqi Sufism.",
+    "slug": "louis-massignon",
+    "teachingCenters": [
+      "Collège de France, Paris",
+      "École Pratique des Hautes Études, Paris"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "interfaith-dialogue",
+      "quranic-esoteric-exegesis",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Reconstructed al-Hallaj's Akhbar and Tawasin from dispersed Arabic and Persian manuscripts.",
+      "Trained Henry Corbin, Abd al-Rahman Badawi, and George Makdisi in Paris."
+    ],
+    "transmissionRoleLabel": "Historian of Early Iraqi Sufism and Abrahamic Interfaith Thinker",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Henri Corbin"
+    ],
+    "archiveId": "SSC-MPA-0491",
+    "biography": "Successor to Massignon in Paris and founder of the Bibliothèque Iranienne in Tehran, Corbin edited Suhrawardi, Ruzbihan Baqli, and Haydar Amuli while articulating the metaphysics of the imaginal world.",
+    "birthPlace": "Paris, France",
+    "birthYear": 1903,
+    "birthYearApprox": false,
+    "burialLocation": "Montmorency, Val-d'Oise, France",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Refuted the thesis that Islamic philosophy ended with Averroes by mapping Persian Ishraqi and Sadrian thought.",
+      "Introduced the concept of the mundus imaginalis into modern comparative philosophy and religious studies."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1978,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Mundus imaginalis (ʿalam al-mithal)",
+      "Creative imagination and theophanic vision",
+      "Taʾwil as spiritual hermeneutics",
+      "Continuity of post-Avicennan Persian hikmat"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Philosophical Monograph on Ibn ʿArabi",
+          "note": "Published in Paris (Flammarion, 1958); English translation published as Alone with the Alone: Creative Imagination in the Sufism of Ibn ʿArabi (1969).",
+          "originalTitle": "L'Imagination créatrice dans le soufisme d'Ibn ʿArabî",
+          "title": "Creative Imagination in the Sufism of Ibn ʿArabi (Alone with the Alone)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Multi-Volume Philosophical History",
+          "note": "Four-volume synthesis covering Twelver Shiʿi gnosis, Suhrawardi's Ishraqi tradition, Ruzbihan Baqli, Haydar Amuli, and the School of Isfahan (Gallimard, 1971–1972).",
+          "originalTitle": "En Islam iranien: aspects spirituels et philosophiques (4 vols.)",
+          "title": "En Islam iranien (4 vols.)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Critical Arabic & Persian Editions",
+          "note": "Critical editions of Suhrawardi's Opera Metaphysica et Mystica (1945, 1952, 1970), Ruzbihan Baqli's ʿAbhar al-ʿAshiqin (1958) and Sharh-i Shathiyyat (1966), and Haydar Amuli's Jamiʿ al-Asrar (1969).",
+          "originalTitle": "Bibliothèque Iranienne Critical Editions",
+          "title": "Critical Editions of Suhrawardi, Ruzbihan Baqli, and Haydar Amuli"
+        }
+      ],
+      "civilizationalInfluence": "Corbin redrew the map of Islamic intellectual history by demonstrating that philosophical metaphysics flourished in Persia after Ibn Rushd through Suhrawardi, Ibn ʿArabi's eastern commentators, the Kubrawiyya, and Mulla Sadra, while fostering modern intellectual exchange between Tehran and European philosophy.",
+      "contemporaryRelevance": "Foundational across Akbari, Ishraqi, Kubrawi, and Shiʿi studies; his phenomenology of taʾwil and the mundus imaginalis continues to inform philosophy of religion, aesthetics, and depth psychology worldwide.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Seyyed Hossein Nasr",
+          "relationship": "Close colleague and co-teacher in Tehran who co-authored Histoire de la philosophie islamique with Corbin",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Christian Jambet & Pierre Lory",
+          "relationship": "French philosophers and historians of Islamic mysticism trained by Corbin at the École Pratique des Hautes Études",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Hermann Landolt & William C. Chittick (academic lineage)",
+          "relationship": "Scholars of Kubrawi and Akbari Sufism associated with the Tehran Institute of Islamic Studies milieu shaped by Corbin and Toshihiko Izutsu",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Academic critics including Michel Chodkiewicz and Hamid Algar noted that Corbin downplayed the central role of Sharia jurisprudence, institutional tariqa structures, and Sunni frameworks in Ibn ʿArabi and Persian Sufism in favor of individualized visionary phenomenology and Shiʿi esotericism.",
+        "historicalEvidence": "Archives of the École Pratique des Hautes Études (Paris), the Institut Français d'Iranologie de Téhéran, the Eranos Yearbook (Ascona), and twenty-two volumes of the Bibliothèque Iranienne fully document his textual editions and dialogues.",
+        "philosophicalCommentary": "Applying phenomenological hermeneutics drawn from his early study of Heidegger, Corbin interpreted Sufi and Ishraqi texts not as museum artifacts of historicism, but as modes of spiritual perception unveiling the intermediate ontological realm of ʿalam al-mithal.",
+        "traditionalNarrative": "In Iranian philosophical circles, Corbin is remembered for his twenty years of autumn discussions in Tehran with Allamah Muhammad Husayn Tabatabaʾi and for declaring himself philosophically an 'Ishraqi' seeker of the Light of Glory across Abrahamic and Iranian wisdom traditions."
+      },
+      "extendedBiography": "Born in Paris, Henry Corbin studied philosophy under Étienne Gilson, translated Heidegger, and turned to Islamic mysticism when Louis Massignon gave him a copy of Suhrawardi's Hikmat al-Ishraq. Working in Istanbul from 1939 to 1945, he prepared critical editions of Suhrawardi's corpus before founding the Bibliothèque Iranienne in Tehran to publish unpublished Persian and Arabic mystical texts.\n\nSucceeding Massignon at the École Pratique des Hautes Études in 1954 and engaging Allamah Tabatabaʾi in Tehran, Corbin edited Ruzbihan Baqli and Haydar Amuli and authored landmark studies on Ibn ʿArabi, Kubrawi visionary psychology, and En Islam iranien. Coining mundus imaginalis for ʿalam al-mithal, he proved the continuing vitality of post-Avicennan Islamic philosophy.",
+      "historicalControversies": "Corbin's sharp separation between esoteric personal spirituality (batin) and socio-legal exotericism (zahir), alongside his thesis that authentic Islamic esotericism naturally converges with Shiʿi gnosis, generated sustained scholarly debate among historians of Sunni Sufism and Akbari jurisprudence.",
+      "majorTeachings": [
+        "Between the intelligible world of pure spirits and the sensible physical world stands an autonomous ontological realm of subtle forms: the mundus imaginalis (ʿalam al-mithal).",
+        "Active or creative imagination (himma / khayal) in Ibn ʿArabi and Suhrawardi is an organ of noetic perception capable of witnessing divine theophanies (tajalliyat), not mere subjective fantasy.",
+        "Esoteric hermeneutics (taʾwil) leads revealed scripture and cosmic symbols back to their archetypal spiritual origin without reducing them to rationalist allegory."
+      ],
+      "manuscriptsTextualHeritage": "Transcribed and critically edited dozens of previously unedited Arabic and Persian manuscripts in Istanbul (Süleymaniye, Ragıp Paşa, Ayasofya) and Iran (Tehran, Mashhad, Shiraz), including Suhrawardi's metaphysical corpus, Ruzbihan Baqli, Najm al-Din Kubra's visionary photisms, ʿAziz al-Din Nasafi, and Haydar Amuli; personal archives reside at the Humathèque Condorcet (Fonds Henry et Stella Corbin).",
+      "philosophicalContributions": [
+        "Formulated a phenomenological hermeneutic of Islamic esotericism bridging continental European philosophy and post-Avicennan Iranian hikmat.",
+        "Mapped Kubrawi photisms and visionary physiology ('The Man of Light in Iranian Sufism') as a rigorous phenomenology of subtle consciousness."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shihâboddîn Yahyâ Sohrawardî, Œuvres philosophiques et mystiques (Opera Metaphysica et Mystica), ed. Henry Corbin, vols. 1–2 (Istanbul, 1945; Tehran/Paris, 1952).",
+          "note": "Editio princeps of Suhrawardi's metaphysical and Ishraqi treatises.",
+          "sourceType": "Critical Arabic & Persian Edition"
+        },
+        {
+          "citation": "Rûzbehân Baqlî Shîrâzî, Le Jasmin des Fidèles d'amour (Kitâb-e ʿAbhar al-ʿâshiqîn) & Commentaire sur les paradoxes des Soufis (Sharh-e Shathîyât), ed. Henry Corbin and Mohammad Moʿin (Tehran/Paris, 1958, 1966).",
+          "note": "Critical Persian editions in the Bibliothèque Iranienne series.",
+          "sourceType": "Critical Persian Edition"
+        },
+        {
+          "citation": "Henry Corbin, L'Imagination créatrice dans le soufisme d'Ibn ʿArabî (Paris: Flammarion, 1958).",
+          "note": "Seminal study of Akbari theophany, creative imagination, and sympathetic prayer.",
+          "sourceType": "Philosophical Monograph"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Daryush Shayegan",
+          "publication": "Albin Michel",
+          "title": "Henry Corbin: Penseur de l'islam spirituel",
+          "year": "2011"
+        },
+        {
+          "author": "Hermann Landolt",
+          "publication": "International Journal of Middle East Studies 31/3",
+          "title": "Henry Corbin, 1903–1978: Between Philosophy and Orientalism",
+          "year": "1999"
+        },
+        {
+          "author": "Nile Green",
+          "publication": "Cambridge University Press",
+          "title": "Sufism: A Global History",
+          "year": "2012"
+        }
+      ],
+      "spiritualPractices": [
+        "Phenomenological taʾwil and contemplative reading of Ishraqi, Akbari, and Kubrawi visionary texts as living spiritual exercises.",
+        "Sustained cross-traditional philosophical suhba (spiritual dialogue) conducted annually in Tehran with Allamah Tabatabaʾi and Shaykhi masters."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Louis Massignon",
+          "relationship": "Academic mentor in Paris who handed Corbin Suhrawardi's Hikmat al-Ishraq in 1928",
+          "slug": "louis-massignon"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Allamah Muhammad Husayn Tabatabaʾi",
+          "relationship": "Iranian gnostic and philosopher with whom Corbin held regular metaphysical dialogues in Tehran (1958–1978)",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Étienne Gilson & Louis Massignon -> Henry Corbin -> Seyyed Hossein Nasr (co-laborer), Christian Jambet, and Pierre Lory.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Franco-Iranian Philosophical Hermeneutics of Ishraqi and Akbari Mysticism"
+        }
+      ]
+    },
+    "historicalClassification": "modern_mystical_intellectual",
+    "honorificTitle": "Directeur d'études at the École Pratique des Hautes Études",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Edited Suhrawardi's Opera Metaphysica et Mystica from Istanbul and Iranian manuscripts and engaged living Iranian hikmat masters in Tehran.",
+        "isDisputed": true,
+        "role": "Textual Editor & Philosophical Interpreter",
+        "slug": "ishraqiyya-hikmat"
+      },
+      {
+        "affiliationNote": "Authored Creative Imagination in the Sufism of Ibn ʿArabi and edited Haydar Amuli's Shiʿi-Akbari synthesis Jamiʿ al-Asrar.",
+        "isDisputed": true,
+        "role": "Hermeneutical Interpreter",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Henry Corbin",
+    "originalScriptName": "هنري كوربان",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "L'Imagination créatrice dans le soufisme d'Ibn ʿArabî (1958)",
+      "En Islam iranien: aspects spirituels et philosophiques, 4 vols.",
+      "Œuvres philosophiques et mystiques of Suhrawardî, critical eds.",
+      "L'Homme de lumière dans le soufisme iranien (1961)"
+    ],
+    "regionSlug": "western-europe-diaspora",
+    "residenceCenters": [
+      "Paris",
+      "Istanbul",
+      "Tehran"
+    ],
+    "shortSummary": "French philosopher-Orientalist who edited Suhrawardi and Ruzbihan Baqli and interpreted Akbari and Persian mystical thought.",
+    "slug": "henry-corbin",
+    "teachingCenters": [
+      "École Pratique des Hautes Études, Paris",
+      "University of Tehran"
+    ],
+    "themes": [
+      "ishraqi-illuminationism",
+      "philosophy-mystical-thought",
+      "cosmology",
+      "sufi-epistemology",
+      "quranic-esoteric-exegesis"
+    ],
+    "transmissionNotes": [
+      "Studied with Louis Massignon in Paris and engaged Allamah Tabatabaʾi in Tehran.",
+      "Edited critical Arabic and Persian texts of Suhrawardi, Ruzbihan Baqli, and Haydar Amuli."
+    ],
+    "transmissionRoleLabel": "Philosopher-Historian of Ishraqi Hikmat and Persian Sufism",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sidi Ibrahim ʿIzz al-Din",
+      "Ibrahim Burckhardt"
+    ],
+    "archiveId": "SSC-MPA-0492",
+    "biography": "Scion of a patrician Basel family, Burckhardt embraced Islam in Fez in the 1930s, entered the Shadhili-Darqawi-ʿAlawi lineage, and authored foundational studies on Sufi metaphysics, sacred art, and Fez.",
+    "birthPlace": "Florence, Italy",
+    "birthYear": 1908,
+    "birthYearApprox": false,
+    "burialLocation": "Bois-de-Vaux Cemetery, Lausanne, Switzerland",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Directed UNESCO's architectural preservation campaign in the historic medina of Fez during the 1970s.",
+      "Provided pioneering European translations of selections from Ibn ʿArabi's Fusus and al-Darqawi's letters."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1984,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Akbari metaphysics in Introduction to Sufi Doctrine",
+      "Sacred art and Islamic architecture as theophany",
+      "Spiritual poverty (faqr) in Darqawi teaching",
+      "Traditional cosmology and spiritual alchemy"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Doctrinal Compendium",
+          "note": "First published as Du Soufisme (Lyon, 1951) and expanded as Introduction aux doctrines ésotériques de l'Islam (1955); concise synthesis of Akbari and Shadhili doctrine.",
+          "originalTitle": "Introduction aux doctrines ésotériques de l'Islam",
+          "title": "An Introduction to Sufi Doctrine"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "History & Metaphysics of Sacred Art",
+          "note": "Published for the World of Islam Festival in London (1976), demonstrating how tawhid shapes mosque architecture, calligraphy, and geometric arabesque.",
+          "originalTitle": "Art of Islam: Language and Meaning",
+          "title": "Art of Islam: Language and Meaning"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Annotated Sufi Translations",
+          "note": "Includes partial French translations of Ibn ʿArabi's Fusus al-Hikam (La Sagesse des prophètes, 1955), al-Jili's al-Insan al-Kamil (De l'Homme universel, 1953), and Mulay al-ʿArabi al-Darqawi's Rasaʾil (Letters of a Sufi Master, 1969).",
+          "originalTitle": "La Sagesse des prophètes / De l'Homme universel / Letters of a Sufi Master",
+          "title": "Translations of Ibn ʿArabi, ʿAbd al-Karim al-Jili, and al-Darqawi"
+        }
+      ],
+      "civilizationalInfluence": "Burckhardt forged the modern Traditionalist interpretation of Islamic art and urbanism—influencing architects, museum curators, and UNESCO's Master Plan for Fez—while introducing generations of European readers to authentic Moroccan Darqawi spirituality and Akbari metaphysics.",
+      "contemporaryRelevance": "His works on Islamic art, traditional urbanism in Fez, and Sufi doctrine remain widely taught in Islamic art history, heritage conservation, and Sufi studies for integrating technical craft knowledge with metaphysical insight.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Jean-Louis Michon (ʿAli ʿAbd al-Khaliq)",
+          "relationship": "French specialist in Moroccan Sufism (Ibn ʿAjiba) and UNESCO colleague closely associated with Burckhardt in Lausanne and Fez",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "William Stoddart & Seyyed Hossein Nasr (collaborators)",
+          "relationship": "Traditionalist scholars mentored and influenced by Burckhardt's writings on Sufi doctrine and Islamic sacred art",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Academic historians of Islamic art (such as Oleg Grabar and Gülru Necipoğlu) critiqued Burckhardt's perennialist hermeneutic for treating Islamic aesthetics through timeless metaphysical archetypes rather than regional dynastic politics and socio-historical change, while historians of Traditionalism examine his lifelong loyalty to Frithjof Schuon's Maryamiyya alongside his deep personal grounding in traditional Moroccan Islam.",
+        "historicalEvidence": "Swiss civil archives, Urs Graf-Verlag editorial records (Olten/Lausanne), UNESCO mission reports on the preservation of Fez (1972–1977), and correspondence with René Guénon and Moroccan scholars verify his residence in Fez, translations, and conservation work.",
+        "philosophicalCommentary": "Burckhardt articulated an aesthetics of aniconism in which Islamic geometry, calligraphy, and courtyard light manifest divine unity (tawhid) by dissolving egoic fixation and restoring contemplative equilibrium.",
+        "traditionalNarrative": "Remembered in Fez and among European Shadhili-Darqawi circles as Sidi Ibrahim ʿIzz al-Din, who lived in the old medina of Fez in the 1930s wearing traditional Moroccan dress, studied classical Arabic texts with Qarawiyyin scholars, and later returned to help safeguard Fez's endangered craft guilds and sanctuaries."
+      },
+      "extendedBiography": "Born in Florence to the Swiss sculptor Carl Burckhardt and raised in Basel alongside childhood friend Frithjof Schuon, Titus Burckhardt traveled to Morocco in the early 1930s. Embracing Islam in Fez as Ibrahim ʿIzz al-Din, he studied Arabic near the Qarawiyyin, received initiation in 1933 from Mulay ʿAli al-Darqawi—grandson of Mulay al-ʿArabi al-Darqawi—and later joined Schuon's ʿAlawi-derived order in Switzerland.\n\nUniting textual scholarship with art history, Burckhardt authored An Introduction to Sufi Doctrine and translated selections of Ibn ʿArabi's Fusus al-Hikam, al-Jili's al-Insan al-Kamil, and al-Darqawi's Rasaʾil. In the 1970s he served as UNESCO specialist for the preservation of historic Fez and published Art of Islam (1976), analyzing how tawhid shapes Islamic sacred architecture.",
+      "historicalControversies": "French Protectorate authorities in Morocco viewed his full adoption of Muslim religious life and friendship with Moroccan ulama in Fez with suspicion during the 1930s, prompting his return to Switzerland; in later scholarship, his association with Schuon's European branch has been weighed against his strictly orthodox presentation of Islamic art and Darqawi Sufism.",
+      "majorTeachings": [
+        "Islamic sacred art is the exteriorization of contemplative tawhid, translating metaphysical unity into spatial harmony, arabesque rhythm, and Quranic calligraphy.",
+        "Sufi doctrine unites intellectual discernment of the Absolute (maʿrifa) with practical effacement of egoic pretension through spiritual poverty (faqr) and invocation (dhikr).",
+        "Traditional pre-modern cities such as Fez embody an integrated spiritual ecology linking mosque, artisanal guild, domestic sanctuary, and natural water stewardship."
+      ],
+      "manuscriptsTextualHeritage": "Worked directly from classical Arabic lithographs and manuscripts acquired in Fez and Cairo—including Bali Efendi's and Qashani's commentaries on Ibn ʿArabi's Fusus al-Hikam, al-Jili's al-Insan al-Kamil, and Moroccan copies of Mulay al-ʿArabi al-Darqawi's Rasaʾil—while directing facsimile editions of medieval illuminated manuscripts at Urs Graf-Verlag.",
+      "philosophicalContributions": [
+        "Established a systematic philosophy of Islamic sacred art and architecture grounded in Akbari metaphysics rather than Western figurative art-historical norms.",
+        "Reinterpreted medieval spiritual alchemy as an inward cosmological psychology of soul-transmutation rather than proto-chemistry."
+      ],
+      "primarySources": [
+        {
+          "citation": "Titus Burckhardt, Introduction aux doctrines ésotériques de l'Islam (Alger/Lyon: Messerschmitt / Derain, 1955; English trans. An Introduction to Sufi Doctrine, Lahore, 1959).",
+          "note": "Concise doctrinal exposition of Akbari ontology, cosmology, and contemplative method.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Muhyî-d-Dîn Ibn ʿArabî, La Sagesse des prophètes (Fuçûç al-Hikam), trans. and annotated by Titus Burckhardt (Paris: Albin Michel, 1955).",
+          "note": "Pioneering annotated European translation of key chapters of Fusus al-Hikam using classical commentaries.",
+          "sourceType": "Annotated Translation"
+        },
+        {
+          "citation": "Titus Burckhardt, Fez, City of Islam (Fès, ville d'Islam, Olten, 1960; English trans. Cambridge: Islamic Texts Society, 1992).",
+          "note": "Combines firsthand 1930s ethnographic memory of Fez's saints and scholars with architectural and spiritual history.",
+          "sourceType": "Historical & Cultural Monograph"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "William Stoddart (ed.)",
+          "publication": "World Wisdom",
+          "title": "The Essential Titus Burckhardt: Reflections on Sacred Art, Faiths, and Civilizations (with Biographical Introduction and Nasr Foreword)",
+          "year": "2003"
+        },
+        {
+          "author": "Mark Sedgwick",
+          "publication": "Oxford University Press",
+          "title": "Against the Modern World: Traditionalism and the Secret Intellectual History of the Twentieth Century",
+          "year": "2004"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "Brill",
+          "title": "Ibn ʿArabi in the Later Islamic Tradition: The Making of a Polemical Image in Medieval Islam",
+          "year": "1999"
+        }
+      ],
+      "spiritualPractices": [
+        "Methodical invocation of the Divine Name (dhikr al-ism al-mufrad) and recitation of Shadhili-Darqawi litanies (awrad).",
+        "Cultivation of Darqawi spiritual poverty (faqr), sobriety, and aesthetic contemplation of sacred calligraphy and traditional craft."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Shaykh Mulay ʿAli ibn Ahmad al-Darqawi",
+          "relationship": "Grandson of Mulay al-ʿArabi al-Darqawi who initiated Burckhardt into the Darqawiyya in Fez in 1933",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Frithjof Schuon (ʿIsa Nur al-Din Ahmad)",
+          "relationship": "Childhood friend and leader of the ʿAlawi-derived European branch with whom Burckhardt aligned after returning to Basel in 1935",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu'l-Hasan al-Shadhili -> ... -> Mulay al-ʿArabi al-Darqawi -> Shaykh Ahmad al-Darqawi -> Shaykh Mulay ʿAli al-Darqawi -> Titus Burckhardt (Ibrahim ʿIzz al-Din).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-Darqawiyya (Fez)"
+        },
+        {
+          "chainSummary": "Shaykh Ahmad al-ʿAlawi (Mostaganem) -> Frithjof Schuon -> Titus Burckhardt (Swiss/Lausanne ʿAlawi-Maryami branch).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "ʿAlawiyya-Darqawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "modern_mystical_intellectual",
+    "honorificTitle": "Sidi Ibrahim ʿIzz al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Practiced within the Moroccan Shadhili tradition and translated foundational Shadhili-Darqawi and Akbari works.",
+        "isDisputed": false,
+        "role": "Initiated Practitioner & Expositor",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Initiated in Fez in 1933 by Mulay ʿAli al-Darqawi, grandson of Mulay al-ʿArabi al-Darqawi, whose Rasaʾil he later translated.",
+        "isDisputed": false,
+        "role": "Initiated Disciple & Translator",
+        "slug": "darqawiyya"
+      },
+      {
+        "affiliationNote": "Aligned upon returning to Switzerland in 1935 with Frithjof Schuon's ʿAlawi-derived branch in Basel and Lausanne.",
+        "isDisputed": false,
+        "role": "Affiliated Representative",
+        "slug": "alawiyya-darqawiyya"
+      }
+    ],
+    "name": "Titus Burckhardt (Ibrahim ʿIzz al-Din)",
+    "originalScriptName": "إبراهيم عز الدين",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Introduction aux doctrines ésotériques de l'Islam (1955)",
+      "La Sagesse des prophètes (Fusus al-Hikam translation, 1955)",
+      "Letters of a Sufi Master: The Shaikh al-ʿArabī ad-Darqāwī (1969)",
+      "Art of Islam: Language and Meaning (London, 1976)"
+    ],
+    "regionSlug": "western-europe-diaspora",
+    "residenceCenters": [
+      "Basel",
+      "Fez",
+      "Bern",
+      "Lausanne"
+    ],
+    "shortSummary": "Swiss historian of sacred art and Darqawi-ʿAlawi initiate who translated Ibn ʿArabi, al-Jili, and Mulay al-ʿArabi al-Darqawi.",
+    "slug": "titus-burckhardt-ibrahim-izz-al-din",
+    "teachingCenters": [
+      "Lausanne",
+      "Fez"
+    ],
+    "themes": [
+      "unity-of-being",
+      "al-insan-al-kamil",
+      "poetry-artistic-expression",
+      "asceticism-renunciation",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Initiated in Fez by Shaykh ʿAli al-Darqawi and linked to the ʿAlawi-Maryami branch.",
+      "Translated selections from Ibn ʿArabi's Fusus, Jili's Insan al-Kamil, and Darqawi's Rasaʾil."
+    ],
+    "transmissionRoleLabel": "Shadhili-Darqawi Initiate, Translator, and Historian of Sacred Art",
+    "verificationStatus": "verified"
+  }
+]

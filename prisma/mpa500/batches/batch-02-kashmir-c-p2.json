@@ -1,0 +1,1034 @@
+[
+  {
+    "alternateNames": [
+      "Baba Rajab Rishi",
+      "Shaykh Rajab-ud-Din Rishi"
+    ],
+    "archiveId": "SSC-MPA-0092",
+    "biography": "Baba Rajab-ud-Din Rishi (d. c. 1620) was an early Mughal-era Kashmiri Rishi master in Srinagar. Recorded in Waqiat-i-Kashmir, he wedded Rishi austerity with Sunni piety.",
+    "birthPlace": "Kashmir Valley",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Srinagar, Kashmir",
+    "chronologyNote": "Active in Srinagar during the reigns of Mughal emperors Akbar and Jahangir; died c. 1620 CE according to later Kashmiri tazkira reckonings.",
+    "civilizationalImpacts": [
+      "Bridged indigenous Kashmiri Rishi asceticism with urban Sunni religious life in Srinagar.",
+      "Sustained contemplative shrine culture in Srinagar during early Mughal integration."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1620,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Riyadat (ascetic self-discipline)",
+      "Sharia-integrated Rishi piety",
+      "Qana'at (contented detachment)",
+      "Silent vigil and dhikr"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Baba Rajab-ud-Din Rishi contributed to the urban stabilization of the indigenous Kashmiri Rishi movement in Srinagar during the early seventeenth century, demonstrating that traditional Rishi asceticism could flourish alongside Persianate madrasa and Suhrawardi khanqah institutions.",
+      "contemporaryRelevance": "His memory highlights the historical adaptability of Kashmir's indigenous Rishi ethos as it transitioned from rural forest retreats into urban neighborhoods of Srinagar while preserving humility, simplicity, and social service.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians debate whether the seventeenth-century Sunni ritual conformity of urban Rishis like Baba Rajab-ud-Din represented organic internal evolution or gradual assimilation under Suhrawardi-Makhdumi pressure.",
+        "historicalEvidence": "Attested in Khwaja Muhammad Azam Dedamari's Waqiat-i-Kashmir (1747) and Pir Ghulam Hasan Khuihami's Tarikh-i-Hasan (Asrar al-Akhyar) as a respected Rishi saint buried in Srinagar who lived into the early seventeenth century.",
+        "philosophicalCommentary": "Represents the synthesis between vernacular Kashmiri world-renunciation and classical Sunni orthopraxy that Mohammad Ishaq Khan identifies as central to Kashmir's long-term transition to Islam.",
+        "traditionalNarrative": "Local Srinagar shrine memory venerates him for unceasing nocturnal vigils, strict abstinence from luxurious food, and quiet intercessory barakah for townspeople avoiding courtly politics."
+      },
+      "extendedBiography": "Baba Rajab-ud-Din Rishi (d. c. 1620 CE) was a Kashmiri Rishi master active in Srinagar during early Mughal rule under Akbar and Jahangir. Recorded in Khwaja Muhammad Azam Dedamari's Waqiat-i-Kashmir (1747) and Pir Ghulam Hasan Khuihami's Tarikh-i-Hasan, he belonged to the cohort of ascetics who carried Sheikh Noor-ud-Din Noorani's contemplative ethos into the valley's capital.\n\nSituated amid Srinagar's ascendant Suhrawardi-Makhdumi scholarly milieu, he wedded Rishi austerities—dietary restraint, nocturnal vigil, and voluntary poverty—with Sunni ritual observance. His life exemplifies the early modern alignment of indigenous Kashmiri Rishi asceticism with urban Sunni devotional culture.",
+      "historicalControversies": "Early orthodox ulama in Kashmir occasionally criticized celibate and vegetarian Rishi practices as departures from prophetic custom, though later Rishi masters in Srinagar gained broad acceptance through visible adherence to congregational prayer and Sharia norms.",
+      "majorTeachings": [
+        "True asceticism requires inward detachment from worldly status alongside fidelity to obligatory ritual worship.",
+        "Restraint of bodily appetite purifies the heart from arrogance, envy, and dependence on political patrons.",
+        "Quiet service and accessibility to ordinary townspeople fulfill the ethical spirit of Sheikh Noor-ud-Din's path."
+      ],
+      "manuscriptsTextualHeritage": "Left no authored treatises; his biographical notice and spiritual profile survive in eighteenth- and nineteenth-century Persian tazkiras of Kashmir, notably Dedamari's Waqiat-i-Kashmir and Khuihami's Asrar al-Akhyar.",
+      "philosophicalContributions": [
+        "Demonstrated practical reconciliation between indigenous Kashmiri ascetic renunciation and normative Sunni devotional law.",
+        "Articulated an urban mode of Rishi interiority independent of royal Mughal endowment networks."
+      ],
+      "primarySources": [
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (completed 1160 AH / 1747 CE), biographical notices of early Mughal-era saints.",
+          "note": "Primary eighteenth-century Persian historical and hagiographical chronicle of Srinagar's Sufi masters.",
+          "sourceType": "Persian Historical Chronicle & Tazkira"
+        },
+        {
+          "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan, Vol. III: Asrar al-Akhyar (late 19th century).",
+          "note": "Compiles earlier Persian tazkira entries and Srinagar shrine traditions concerning Kashmiri Rishis.",
+          "sourceType": "Regional Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar Publishers",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+          "year": "1994"
+        },
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Bharatiya Vidya Prakashan / Goodword",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "G.M.D. Sufi",
+          "publication": "University of the Punjab",
+          "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+          "year": "1949"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended nocturnal prayer vigils (shab-bidari) paired with silent remembrance of God.",
+        "Strict dietary simplicity, voluntary poverty, and avoidance of state gifts."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Traditional Silsila",
+          "name": "Sheikh Noor-ud-Din Noorani",
+          "relationship": "Foundational Rishi Order Exemplar",
+          "slug": "sheikh-noor-ud-din-noorani"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Baba Hardi Rishi",
+          "relationship": "Senior Sixteenth-Century Rishi Predecessor in Kashmir",
+          "slug": "baba-hardi-rishi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sheikh Noor-ud-Din Noorani -> Baba Bam-ud-Din / Senior Kashmiri Rishi Elders -> Sixteenth-Century Rishi Circles -> Baba Rajab-ud-Din Rishi",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Rishi Order (Kashmiriyya)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Qudwat al-Rishiyyin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Early Mughal-era urban Kashmiri Rishi master active in Srinagar.",
+        "isDisputed": false,
+        "role": "Ascetic Master",
+        "slug": "rishi-order-kashmiriyya"
+      }
+    ],
+    "name": "Baba Rajab-ud-Din Rishi",
+    "originalScriptName": "بابا رجب الدین رشی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Khwaja Azam Dedamari, Waqiat-i-Kashmir (1747)",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan (Asrar al-Akhyar)"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar"
+    ],
+    "shortSummary": "Early Mughal-era Kashmiri Rishi master of Srinagar noted in Waqiat-i-Kashmir for ascetic discipline and contemplative piety.",
+    "slug": "baba-rajabuddin-rishi",
+    "teachingCenters": [
+      "Srinagar"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "contemplation-dhikr",
+      "tazkiyah-purification",
+      "ritual-practice"
+    ],
+    "transmissionNotes": [
+      "Continued the Noorani Rishi ascetic lineage within early Mughal Srinagar.",
+      "Biographical memory preserved in Khwaja Azam Dedamari's Waqiat-i-Kashmir."
+    ],
+    "transmissionRoleLabel": "Early Mughal Kashmiri Rishi Master",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Baba Langar Rishi",
+      "Langar Mal Rishi"
+    ],
+    "archiveId": "SSC-MPA-0093",
+    "biography": "Baba Langar Mal Rishi (d. c. 1545) was a Rishi ascetic of northern Kashmir's Lolab forests. Documented in Asrar al-Abrar, he united austere retreat with open hospitality.",
+    "birthPlace": "Northern Kashmir",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Kupwara-Lolab region, Northern Kashmir",
+    "chronologyNote": "Flourished in northern Kashmir during the late Shah Miri Sultanate and Mirza Haidar Dughlat's regency; died c. 1545 CE.",
+    "civilizationalImpacts": [
+      "Institutionalized rural forest langar hospitality along northern Kashmir travel routes.",
+      "Modelled Rishi ecological stewardship through tree-planting and non-harm in Lolab."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1545,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Khidmat-i-khalq (service to creatures)",
+      "Langar (sacred forest hospitality)",
+      "Ahimsa-inflected Rishi abstinence",
+      "Khalwat dar jangal (forest seclusion)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By anchoring contemplative retreats and open communal kitchens in the woodland frontier of northern Kashmir, Baba Langar Mal Rishi helped embed Islamic devotional vocabulary within agrarian and forest communities far from Srinagar's courtly centers.",
+      "contemporaryRelevance": "Serves as an enduring Kashmiri exemplar of ecological ethics, food justice, and non-sectarian hospitality rooted in contemplative humility toward all living creatures.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars examine how rural Rishis like Baba Langar Mal adapted pre-Islamic Kashmiri forest-renunciant idioms into an explicitly Islamic ethic of service to God's creatures without formal madrasa credentialing.",
+        "historicalEvidence": "Recorded in Baba Naseeb-ud-Din Ghazi's Rishinama and Baba Dawood Mishkati's Asrar al-Abrar (1653), which preserve early seventeenth-century oral testimonies from northern Kashmir regarding his forest hospice and ascetic regimen.",
+        "philosophicalCommentary": "Illustrates the Rishi theological conviction that feeding the hungry and planting shade-giving trees constitute active forms of worship equivalent to supererogatory liturgy.",
+        "traditionalNarrative": "Hagiographical accounts recount that wild animals of the Lolab forests peacefully approached his retreat and that his modest kitchen miraculously sufficed for every traveler crossing the northern passes."
+      },
+      "extendedBiography": "Baba Langar Mal Rishi (d. c. 1545 CE) was a Kashmiri Rishi ascetic active in the forested Kupwara-Lolab valleys of northern Kashmir during the late Shah Miri period. Documented in Baba Naseeb-ud-Din Ghazi's Rishinama and Baba Dawood Mishkati's Asrar al-Abrar (1653), his career reflects the rural expansion of the Rishi order established by Sheikh Noor-ud-Din Noorani.\n\nHis sobriquet recalls the open communal kitchen (langar) he sustained in woodland precincts to shelter and feed travelers, peasants, and the poor. By uniting solitary dhikr, vegetarian restraint, and tree-planting with ungrudging service to creation, he exemplified the ecological and charitable asceticism that anchored Islam in northern Kashmir's countryside.",
+      "historicalControversies": "While certain Persianate jurists questioned extreme forest seclusion and abstinence from meat among rural Rishis, hagiographers such as Naseeb-ud-Din Ghazi and Mishkati defended Baba Langar Mal's way of life as authentic altruistic piety.",
+      "majorTeachings": [
+        "Feeding hungry wayfarers and villagers without distinction is the highest outward fruit of contemplative remembrance.",
+        "Self-denial in food and shelter liberates resources for communal charity and frees the ego from greed.",
+        "Planting trees and protecting forest habitats honor the Creator through care for all sentient beings."
+      ],
+      "manuscriptsTextualHeritage": "Left no written works; his biography was gathered from northern Kashmiri oral memory into Persian prose and verse in Baba Naseeb-ud-Din Ghazi's Rishinama and Baba Dawood Mishkati's Asrar al-Abrar (1653).",
+      "philosophicalContributions": [
+        "Embodied an indigenous Kashmiri ethic of sacred hospitality (langar) integrated with solitary forest contemplation.",
+        "Translated Sufi concepts of self-effacement (fana-yi nafs) into ecological stewardship and non-injury."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1063 AH / 1653 CE), chapter on Kashmiri Rishis.",
+          "note": "Key seventeenth-century Persian source preserving accounts of rural Rishi ascetics and their charitable practices.",
+          "sourceType": "Persian Hagiographical Compendium"
+        },
+        {
+          "citation": "Baba Naseeb-ud-Din Ghazi, Noornama / Rishinama (early 17th century MS, Research & Publication Dept., Srinagar).",
+          "note": "Earliest major Persian compilation gathering regional oral traditions of Sheikh Noor-ud-Din's Rishi successors.",
+          "sourceType": "Persian Manuscript Tazkira"
+        },
+        {
+          "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan, Vol. III: Asrar al-Akhyar.",
+          "note": "Summarizes northern Kashmiri shrine geography and Rishi notices.",
+          "sourceType": "Regional Historical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar Publishers",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+          "year": "1994"
+        },
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Bharatiya Vidya Prakashan",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        }
+      ],
+      "spiritualPractices": [
+        "Solitary forest retreat (khalwat) combined with continuous silent dhikr and fasting on wild herbs.",
+        "Maintaining an open charitable kitchen (langar) and planting fruit and shade trees for travelers."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Traditional Silsila",
+          "name": "Sheikh Noor-ud-Din Noorani",
+          "relationship": "Eponymous Founder of the Kashmiri Rishi Lineage",
+          "slug": "sheikh-noor-ud-din-noorani"
+        },
+        {
+          "evidenceType": "Tabaqat Attestation",
+          "name": "Baba Latif-ud-Din Rishi",
+          "relationship": "Northern Kashmir Rishi Precursor Chain",
+          "slug": "baba-latif-ud-din-rishi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sheikh Noor-ud-Din Noorani -> Baba Latif-ud-Din Rishi -> Northern Kashmir Rural Rishi Elders -> Baba Langar Mal Rishi",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Rishi Order (Kashmiriyya)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Khadim al-Fuqara",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Rural Rishi ascetic of northern Kashmir renowned for forest seclusion and communal hospitality.",
+        "isDisputed": false,
+        "role": "Ascetic Master",
+        "slug": "rishi-order-kashmiriyya"
+      }
+    ],
+    "name": "Baba Langar Mal Rishi",
+    "originalScriptName": "بابا لنگر مل رشی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+      "Baba Naseeb-ud-Din Ghazi, Rishinama",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan"
+    ],
+    "regionSlug": "kupwara-lolab",
+    "residenceCenters": [
+      "Lolab Valley",
+      "Kupwara"
+    ],
+    "shortSummary": "Sixteenth-century Kashmiri Rishi ascetic of northern Kashmir famed in Asrar al-Abrar for forest hospitality and service.",
+    "slug": "baba-langar-mal-rishi",
+    "teachingCenters": [
+      "Lolab Valley"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "ecological-ethical-stewardship",
+      "khalwah-spiritual-retreat",
+      "contemplation-dhikr"
+    ],
+    "transmissionNotes": [
+      "Exemplified northern Kashmir's rural Rishi tradition tracing to Noor-ud-Din.",
+      "Oral accounts gathered by Baba Naseeb-ud-Din Ghazi and Baba Dawood Mishkati."
+    ],
+    "transmissionRoleLabel": "Northern Kashmir Rishi Ascetic & Langar Custodian",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shaykh Dawood Mishkati",
+      "Mulla Dawood Mishkati"
+    ],
+    "archiveId": "SSC-MPA-0094",
+    "biography": "Baba Dawood Mishkati (c. 1605–1686) was a Suhrawardi Hadith scholar and khalifa of Baba Naseeb-ud-Din Ghazi. His Asrar al-Abrar (1653) is a premier Persian chronicle of Kashmiri Sufis.",
+    "birthPlace": "Srinagar, Kashmir",
+    "birthYear": 1605,
+    "birthYearApprox": true,
+    "burialLocation": "Srinagar, Kashmir",
+    "chronologyNote": "Born c. 1605 CE in Srinagar; completed Asrar al-Abrar in 1063 AH / 1653 CE and died in 1097 AH / 1686 CE.",
+    "civilizationalImpacts": [
+      "Authored Asrar al-Abrar (1653), preserving critical biographies of Kashmiri Rishis and Sufis.",
+      "Elevated Hadith scholarship in Mughal Srinagar through mastery of Mishkat al-Masabih.",
+      "Documented Lal Ded and Noor-ud-Din Noorani within Persianate Islamic historiography."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1686,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Hadith-grounded Sufi ethics",
+      "Suhrawardi-Rishi historical synthesis",
+      "Critical hagiographical verification",
+      "Tazkiyat al-nafs (purification of self)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Undisputed",
+          "genre": "Persian Sufi Hagiography & Regional Tazkira",
+          "note": "Completed in 1063 AH / 1653 CE; essential primary source on Kubrawi, Suhrawardi, and Rishi figures of Kashmir.",
+          "originalTitle": "اسرار الابرار",
+          "title": "Asrar al-Abrar"
+        }
+      ],
+      "civilizationalInfluence": "Mishkati shaped all subsequent historiography of Kashmiri Sufism: Khwaja Muhammad Azam Dedamari, Baba Abd al-Wahhab Nuri, and Pir Ghulam Hasan Khuihami relied extensively on Asrar al-Abrar for both immigrant Persianate orders and indigenous Kashmiri mystics.",
+      "contemporaryRelevance": "Modern historians value Mishkati for his unusually observant and non-polemical documentation of vernacular Kashmiri asceticism, including one of the richest premodern Persian discussions of Lal Ded alongside Sheikh Noor-ud-Din Noorani.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Tabaqat Attestation (Waqiat-i-Kashmir)",
+          "name": "Mulla Abd al-Nabi Kashmiri",
+          "relationship": "Srinagar Hadith Student in Mishkati's Circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians analyze how Mishkati framed pre-Islamic and early vernacular ascetics such as Lal Ded through Persian Sufi categories of majdhub (divinely enraptured) gnosis while acknowledging their indigenous yogic-ascetic milieu.",
+        "historicalEvidence": "His dates, Hadith pedagogy, discipleship under Baba Naseeb-ud-Din Ghazi (d. 1637), and authorship of Asrar al-Abrar (1063 AH / 1653 CE) are verified by extant manuscripts in Srinagar and London as well as Dedamari's Waqiat-i-Kashmir.",
+        "philosophicalCommentary": "Mishkati's prose demonstrates an intellectual maturation of the Makhdumi-Suhrawardi school, moving from sixteenth-century sectarian polemics toward integrative historical archive-building in Mughal Kashmir.",
+        "traditionalNarrative": "Kashmiri scholarly memory celebrates his prodigious memory, recounting that he could recite the entire Mishkat al-Masabih with chains and commentary from heart, earning his enduring title 'Mishkati'."
+      },
+      "extendedBiography": "Baba Dawood Mishkati (c. 1605–1686 CE) was a prominent Suhrawardi scholar, Hadith master, and Sufi chronicler of Mughal Srinagar. Initiated by Baba Naseeb-ud-Din Ghazi in the Makhdumi-Suhrawardi lineage, he earned the sobriquet \"Mishkati\" for memorizing and teaching the Hadith collection Mishkat al-Masabih across decades of urban instruction.\n\nIn 1653 (1063 AH), he completed Asrar al-Abrar, a landmark Persian hagiographical compendium of Kashmiri Sufis and Muslim Rishis. Evaluating written tazkiras alongside oral traditions, Mishkati preserved nuanced accounts of Lal Ded, Sheikh Noor-ud-Din Noorani, and Makhdumi saints, integrating Sunni Hadith scholarship with appreciative documentation of Kashmir's ascetic heritage.",
+      "historicalControversies": "Unlike stricter jurists who dismissed non-literate rural Rishis, Mishkati defended genuine Rishi austerity while distinguishing disciplined contemplative renunciation from antinomian mendicancy.",
+      "majorTeachings": [
+        "Authentic mystical realization harmonizes inward spiritual unveiling (kashf) with rigorous fidelity to prophetic Hadith.",
+        "Indigenous Kashmiri Rishi asceticism merits scholarly respect as a sincere path of ego-purification and service.",
+        "Hagiographical writing must weigh oral memory critically rather than uncritically multiplying miracle tales."
+      ],
+      "manuscriptsTextualHeritage": "Multiple Persian manuscripts of Asrar al-Abrar (1063 AH / 1653 CE) survive in the Research and Publication Department Library (Oriental Research Library), Srinagar, as well as South Asian and British manuscript collections.",
+      "philosophicalContributions": [
+        "Developed a comparative Persianate historiographical framework accommodating vernacular Kashmiri mystics alongside classical tariqa masters.",
+        "Synthesized Suhrawardi Hadith scholarship with ethical appreciation of Rishi renunciation."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baba Dawood Mishkati, Asrar al-Abrar (MS 1063 AH / 1653 CE, Oriental Research Library, Srinagar).",
+          "note": "Autobiographical notices and direct accounts of his master Baba Naseeb-ud-Din Ghazi and earlier Kashmiri saints.",
+          "sourceType": "Authored Persian Manuscript"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747 CE), notice on Baba Dawood Mishkati (d. 1097 AH).",
+          "note": "Confirms his Hadith teaching, death date, and stature in seventeenth-century Srinagar.",
+          "sourceType": "Persian Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Bharatiya Vidya Prakashan",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar Publishers",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+          "year": "1994"
+        },
+        {
+          "author": "Chitralekha Zutshi",
+          "publication": "Oxford University Press",
+          "title": "Kashmir's Contested Pasts: Narratives, Sacred Geographies, and the Historical Imagination",
+          "year": "2014"
+        }
+      ],
+      "spiritualPractices": [
+        "Pedagogical recitation and contemplative study of prophetic Hadith (Mishkat al-Masabih).",
+        "Suhrawardi-Makhdumi litanies (awrad), supererogatory fasting, and spiritual companionship (suhbah)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Attestation (Asrar al-Abrar)",
+          "name": "Baba Naseeb-ud-Din Ghazi",
+          "relationship": "Initiating Suhrawardi Shaykh and Hagiographical Mentor",
+          "slug": "baba-naseeb-ud-din-ghazi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sheikh Hamza Makhdoom -> Baba Dawood Khaki -> Baba Naseeb-ud-Din Ghazi -> Baba Dawood Mishkati",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Suhrawardiyya-Makhdumiyya (Kashmir)"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Muhaddith-i-Kashmir",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated into the Kashmiri Suhrawardi line through Baba Naseeb-ud-Din Ghazi.",
+        "isDisputed": false,
+        "role": "Scholar & Initiated Khalifa",
+        "slug": "suhrawardiyya"
+      },
+      {
+        "affiliationNote": "Third-generation intellectual custodian of Sheikh Hamza Makhdoom's Srinagar school.",
+        "isDisputed": false,
+        "role": "Hagiographer & Hadith Master",
+        "slug": "suhrawardiyya-makhdumiyya-kashmir"
+      }
+    ],
+    "name": "Baba Dawood Mishkati",
+    "originalScriptName": "بابا داؤد مشکاتی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+      "Khwaja Azam Dedamari, Waqiat-i-Kashmir (1747)",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar"
+    ],
+    "shortSummary": "Seventeenth-century Kashmiri Suhrawardi Hadith scholar and author of Asrar al-Abrar on Kashmir's Sufi and Rishi heritage.",
+    "slug": "baba-dawood-mishkati",
+    "teachingCenters": [
+      "Srinagar"
+    ],
+    "themes": [
+      "hadith-prophetic-piety",
+      "education-knowledge-preservation",
+      "silsila-lineage-transmission",
+      "tazkiyah-purification"
+    ],
+    "transmissionNotes": [
+      "Initiated and trained in Hadith and Sufism by Baba Naseeb-ud-Din Ghazi.",
+      "Transmitted Makhdumi-Suhrawardi and Rishi history via Asrar al-Abrar (1653)."
+    ],
+    "transmissionRoleLabel": "Suhrawardi Hadith Master & Author of Asrar al-Abrar",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shaykh Ali Raina",
+      "Maulana Ali Raina"
+    ],
+    "archiveId": "SSC-MPA-0095",
+    "biography": "Mulla Ali Raina (d. c. 1615) was a Kashmiri Suhrawardi scholar and brother of Sheikh Hamza Makhdoom. His Tadhkirat al-Arifin (1587) is an eyewitness biography of the Makhdumi circle.",
+    "birthPlace": "Tujjar Sharif (near Sopore), Kashmir",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Srinagar, Kashmir",
+    "chronologyNote": "Completed Tadhkirat al-Arifin in 995 AH / 1587 CE, eleven years after Sheikh Hamza Makhdoom's death (1576), and died c. 1615 CE.",
+    "civilizationalImpacts": [
+      "Produced Tadhkirat al-Arifin (1587), anchoring primary historiography of Sheikh Hamza Makhdoom.",
+      "Documented sixteenth-century Kashmir's Sunni-Suhrawardi revival and khanqah pedagogy."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1615,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Suhbah (transformative companionship)",
+      "Sunna-bound Suhrawardi sobriety",
+      "Muraqabah and nocturnal vigil",
+      "Wilayah and saintly witness"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Undisputed",
+          "genre": "Persian Sufi Biography (Malfuzat-Tazkira)",
+          "note": "Completed in 995 AH / 1587 CE; primary eyewitness biography of Sheikh Hamza Makhdoom and his disciples.",
+          "originalTitle": "تذکرۃ العارفین",
+          "title": "Tadhkirat al-Arifin"
+        }
+      ],
+      "civilizationalInfluence": "Tadhkirat al-Arifin provided the foundational biographical framework through which Sheikh Hamza Makhdoom came to be remembered as 'Mahbub al-Alamin' and 'Sultan al-Arifin', shaping Kashmiri Sunni-Sufi identity for centuries.",
+      "contemporaryRelevance": "Offers historians indispensable firsthand insight into social, sectarian, and contemplative dynamics in sixteenth-century Kashmir on the eve of the 1586 Mughal conquest.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Textual Citation in Kashmiri Tazkiras",
+          "name": "Baba Naseeb-ud-Din Ghazi",
+          "relationship": "Junior Makhdumi Circle Scholar and Hagiographical Transmitter",
+          "slug": "baba-naseeb-ud-din-ghazi"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Critical historians such as A.Q. Rafiqi cross-read Mulla Ali Raina's miracle narratives against Baba Dawood Khaki's juridical-mystical treatises to separate pious wonder-stories from historical political conflicts during Chak rule.",
+        "historicalEvidence": "Directly attested through surviving manuscripts of Tadhkirat al-Arifin dated 995 AH / 1587 CE (Oriental Research Library, Srinagar) and corroborated by Dedamari's Waqiat-i-Kashmir and Mishkati's Asrar al-Abrar.",
+        "philosophicalCommentary": "Articulates the Makhdumi doctrine that ecstatic spiritual openings (ahwal) must remain governed by prophetic law (Sharia) and disciplined spiritual guardianship.",
+        "traditionalNarrative": "Revered within the Makhdumi tradition as both kinsman and intimate spiritual confidant who witnessed Sheikh Hamza Makhdoom's childhood asceticism in Tujjar and mature teaching on Koh-i-Maran (Hari Parbat)."
+      },
+      "extendedBiography": "Mulla Ali Raina (d. c. 1615 CE) was a Kashmiri Suhrawardi scholar born into the Raina family of Tujjar Sharif. As both brother and initiated disciple of Sheikh Hamza Makhdoom (d. 1576), he participated directly in Srinagar's Makhdumi khanqah during the late Shah Miri, Chak, and early Mughal transitions.\n\nIn 1587 (995 AH), he completed Tadhkirat al-Arifin, a foundational eyewitness Persian biography of Sheikh Hamza Makhdoom alongside Baba Dawood Khaki's treatises. Recording Makhdumi contemplative disciplines, Sunni juridical commitment, and exchanges with Kashmiri Rishis, his work remains an indispensable primary source for sixteenth-century Kashmiri Sufism.",
+      "historicalControversies": "Tadhkirat al-Arifin reflects sixteenth-century Sunni-Shi'i tensions under the Chak rulers, portraying Sheikh Hamza Makhdoom's firm defense of Sunni orthodoxy alongside outreach to rural communities.",
+      "majorTeachings": [
+        "Intimate companionship (suhbah) with a perfected shaykh reorients the seeker's heart more reliably than solitary speculation.",
+        "Strict adherence to the prophetic Sunna anchors visionary spiritual states against delusion.",
+        "Disciplined dhikr, nocturnal vigil, and meditation at saintly shrines cultivate inward vigilance (muraqabah)."
+      ],
+      "manuscriptsTextualHeritage": "Manuscripts of Tadhkirat al-Arifin (completed 995 AH / 1587 CE) are preserved in the Research and Publication Department (Oriental Research Library), Srinagar, and cited across all later Persian histories of Kashmir.",
+      "philosophicalContributions": [
+        "Codified eyewitness phenomenology of Suhrawardi contemplative training and muraqabah in sixteenth-century Kashmir.",
+        "Documented institutional convergence between Suhrawardi ulama and indigenous Kashmiri Rishi ascetics."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mulla Ali Raina, Tadhkirat al-Arifin (completed 995 AH / 1587 CE; MS Oriental Research Library, Srinagar).",
+          "note": "Firsthand biographical and doctrinal record of Sheikh Hamza Makhdoom and his companions.",
+          "sourceType": "Authored Persian Manuscript"
+        },
+        {
+          "citation": "Baba Dawood Khaki, Dastur al-Salikin & Wird al-Muridin (late 16th century).",
+          "note": "Contemporary Makhdumi texts corroborating the Srinagar circle described by Mulla Ali Raina.",
+          "sourceType": "Contemporary Sufi Treatise"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747 CE).",
+          "note": "Records Mulla Ali Raina's kinship, scholarship, and hagiographical contribution.",
+          "sourceType": "Persian Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Bharatiya Vidya Prakashan",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar Publishers",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+          "year": "1994"
+        }
+      ],
+      "spiritualPractices": [
+        "Suhrawardi dhikr-i-jahri and silent meditative vigilance (muraqabah) under shaykh supervision.",
+        "Nocturnal prayer vigils and forty-day spiritual retreats (chilla) in Srinagar's Makhdumi circle."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Text (Tadhkirat al-Arifin)",
+          "name": "Sheikh Hamza Makhdoom",
+          "relationship": "Brother and Initiating Suhrawardi Shaykh",
+          "slug": "sheikh-hamza-makhdoom"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sayyid Jamal-ud-Din Bukhari -> Sheikh Hamza Makhdoom -> Mulla Ali Raina",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Suhrawardiyya-Makhdumiyya (Kashmir)"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Makhdumi Biographer & Khalifa",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated disciple and khalifa of Sheikh Hamza Makhdoom following Sayyid Jamal-ud-Din Bukhari's investiture.",
+        "isDisputed": false,
+        "role": "Initiated Scholar-Disciple",
+        "slug": "suhrawardiyya"
+      },
+      {
+        "affiliationNote": "Primary family witness and earliest prose biographer of the Makhdumi order in Kashmir.",
+        "isDisputed": false,
+        "role": "Primary Biographer & Khalifa",
+        "slug": "suhrawardiyya-makhdumiyya-kashmir"
+      }
+    ],
+    "name": "Mulla Ali Raina",
+    "originalScriptName": "ملا علی رینہ",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Mulla Ali Raina, Tadhkirat al-Arifin (1587)",
+      "Baba Dawood Khaki, Dastur al-Salikin",
+      "Khwaja Azam Dedamari, Waqiat-i-Kashmir (1747)"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Tujjar Sharif",
+      "Srinagar"
+    ],
+    "shortSummary": "Sixteenth-century Kashmiri Suhrawardi scholar, brother of Sheikh Hamza Makhdoom, and author of Tadhkirat al-Arifin (1587).",
+    "slug": "mulla-ali-raina",
+    "teachingCenters": [
+      "Srinagar"
+    ],
+    "themes": [
+      "suhbah-spiritual-companionship",
+      "wilayah-sainthood",
+      "muraqabah-meditative-vigilance",
+      "silsila-lineage-transmission",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Initiated directly by his brother Sheikh Hamza Makhdoom in Srinagar.",
+      "Recorded eyewitness Makhdumi teachings in Tadhkirat al-Arifin (1587)."
+    ],
+    "transmissionRoleLabel": "Suhrawardi Scholar & Author of Tadhkirat al-Arifin",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mulla Muhammad Murad Tang",
+      "Khwaja Muhammad Murad Tang"
+    ],
+    "archiveId": "SSC-MPA-0096",
+    "biography": "Muhammad Murad Tang (d. c. 1722) was a Srinagar Naqshbandi-Mujaddidi scholar who taught Khwaja Azam Dedamari. He wrote Tuhfat al-Fuqara on Mughal Kashmir's Naqshbandi and Qadiri masters.",
+    "birthPlace": "Srinagar, Kashmir",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Srinagar, Kashmir",
+    "chronologyNote": "Compiled Tuhfat al-Fuqara in the early eighteenth century (c. 1706–1710 CE) and died in Srinagar c. 1134 AH / 1722 CE.",
+    "civilizationalImpacts": [
+      "Compiled Tuhfat al-Fuqara, preserving records of Mughal Kashmir's Naqshbandi and Qadiri saints.",
+      "Shaped eighteenth-century Kashmiri historical writing by training Khwaja Azam Dedamari."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1722,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Naqshbandi-Mujaddidi sobriety (sahw)",
+      "Dhikr-i-khafi (silent heart remembrance)",
+      "Ittiba-i-Sunna (prophetic emulation)",
+      "Multi-tariqa archival historiography"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Undisputed",
+          "genre": "Persian Sufi Hagiography (Tazkira)",
+          "note": "Early eighteenth-century Persian chronicle of Naqshbandi-Mujaddidi and Qadiri saints active in Mughal Kashmir.",
+          "originalTitle": "تحفۃ الفقراء",
+          "title": "Tuhfat al-Fuqara"
+        }
+      ],
+      "civilizationalInfluence": "Through Tuhfat al-Fuqara and his direct pedagogical mentorship of Khwaja Muhammad Azam Dedamari, Muhammad Murad Tang laid the archival foundation for eighteenth-century Kashmiri Islamic historiography, linking Sirhindi-Mujaddidi networks with Srinagar's urban intelligentsia.",
+      "contemporaryRelevance": "Provides crucial historical documentation of how transregional Mughal Sufi orders—especially the Naqshbandiyya-Mujaddidiyya and Qadiriyya—interacted with older Kashmiri Kubrawi, Suhrawardi, and Rishi institutions.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autobiographical Attestation (Waqiat-i-Kashmir)",
+          "name": "Khwaja Muhammad Azam Dedamari",
+          "relationship": "Direct Student and Historical Successor in Srinagar",
+          "slug": "khwaja-muhammad-azam-dedamari"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians assess Tuhfat al-Fuqara to trace the competing influence of Khwaja Khawand Mahmud's Husaini-Naqshbandi line versus Shaykh Ahmad Sirhindi's Mujaddidi deputies among Srinagar's scholarly elite.",
+        "historicalEvidence": "Attested by extant manuscripts of Tuhfat al-Fuqara and directly commemorated by his student Khwaja Muhammad Azam Dedamari in Waqiat-i-Kashmir (1747), recording his death in 1134 AH / 1722 CE.",
+        "philosophicalCommentary": "Exemplifies late Mughal Kashmiri Sufi cosmopolitanism, wherein sober Naqshbandi-Mujaddidi commitment to prophetic Sunna coexisted with deep reverence for Qadiri devotional circles.",
+        "traditionalNarrative": "Remembered in Srinagar's scholarly families as an erudite ascetic teacher whose personal humility and fidelity to saintly biography inspired Dedamari to undertake his monumental history of Kashmir."
+      },
+      "extendedBiography": "Muhammad Murad Tang (d. c. 1722 CE) was a Kashmiri scholar, Naqshbandi-Mujaddidi affiliate, and Sufi chronicler active in late Mughal Srinagar. Immersed in the city's Persianate scholarly and khanqah circles, he taught religious sciences and mystical biography, counting the historian Khwaja Muhammad Azam Dedamari among his direct students.\n\nIn the early eighteenth century he compiled Tuhfat al-Fuqara, a primary Persian tazkira charting the growth of Naqshbandi-Mujaddidi and Qadiri networks in Mughal Kashmir. Preserving accounts of Sirhindi deputies and Srinagar's Qadiri masters, his work formed a crucial historiographical bridge to Dedamari's Waqiat-i-Kashmir.",
+      "historicalControversies": "Seventeenth- and eighteenth-century Srinagar witnessed doctrinal debates between Sirhindi's wahdat al-shuhud formulation and Akbari wahdat al-wujud circles associated with Mulla Shah Badakhshi; Murad Tang's chronicle documents the consolidation of sober Mujaddidi piety among urban ulama.",
+      "majorTeachings": [
+        "Silent remembrance of the heart (dhikr-i-khafi) anchors contemplative awareness amid active scholarly and civic duty.",
+        "Steadfast emulation of the prophetic Sunna (ittiba-i-Sunna) is the touchstone of authentic saintly authority.",
+        "Preserving verified lives of the pious (awliya) transmits ethical adab across generations of seekers."
+      ],
+      "manuscriptsTextualHeritage": "Persian manuscripts of Tuhfat al-Fuqara survive in Srinagar (Oriental Research Library) and South Asian collections, and large sections were incorporated and acknowledged by Dedamari in Waqiat-i-Kashmir.",
+      "philosophicalContributions": [
+        "Mapped the institutional implantation of Naqshbandi-Mujaddidi and Qadiri spiritual pedagogy in late Mughal Kashmir.",
+        "Modelled non-sectarian tazkira methodology honoring multiple Sunni Sufi orders within Srinagar's sacred landscape."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad Murad Tang, Tuhfat al-Fuqara (early 18th century MS, Oriental Research Library, Srinagar).",
+          "note": "Primary Persian source on Mughal-era Naqshbandi-Mujaddidi and Qadiri masters in Kashmir.",
+          "sourceType": "Authored Persian Manuscript"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1160 AH / 1747 CE).",
+          "note": "Contains firsthand tribute to Muhammad Murad Tang (d. 1134 AH) as Dedamari's teacher and source.",
+          "sourceType": "Persian Historical Chronicle"
+        },
+        {
+          "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan, Vol. III: Asrar al-Akhyar.",
+          "note": "Cites Tuhfat al-Fuqara and records Murad Tang among Srinagar's learned Sufi chroniclers.",
+          "sourceType": "Regional Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. II: From Sixteenth Century to Modern Century",
+          "year": "1983"
+        },
+        {
+          "author": "Chitralekha Zutshi",
+          "publication": "Oxford University Press",
+          "title": "Kashmir's Contested Pasts: Narratives, Sacred Geographies, and the Historical Imagination",
+          "year": "2014"
+        },
+        {
+          "author": "G.M.D. Sufi",
+          "publication": "University of the Punjab",
+          "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+          "year": "1949"
+        }
+      ],
+      "spiritualPractices": [
+        "Naqshbandi silent heart-remembrance (dhikr-i-khafi) and meditative bond with the master (rabita).",
+        "Textual study, Hadith instruction, and biographical commemoration of Sufi exemplars."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Silsila Attestation in Tuhfat al-Fuqara",
+          "name": "Khwaja Muhammad Ma'sum Sirhindi",
+          "relationship": "Principal Mujaddidi Silsila Authority Transmitted to Srinagar",
+          "slug": "khwaja-muhammad-masum"
+        },
+        {
+          "evidenceType": "Tabaqat Attestation",
+          "name": "Shaykh Muhammad Murad Bukhari",
+          "relationship": "Senior Naqshbandi-Mujaddidi Master Active in Mughal Kashmir",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh Ahmad Sirhindi -> Khwaja Muhammad Ma'sum Sirhindi -> Kashmiri Mujaddidi Deputies in Srinagar -> Muhammad Murad Tang -> Khwaja Muhammad Azam Dedamari",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Naqshbandiyya-Mujaddidiyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Mu'arrikh al-Awliya",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Affiliated with Srinagar's Naqshbandi scholarly circles in late Mughal Kashmir.",
+        "isDisputed": false,
+        "role": "Scholar & Chronicler",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Transmitter and biographer of the Sirhindi-Mujaddidi silsila in Srinagar.",
+        "isDisputed": false,
+        "role": "Initiated Scholar & Biographer",
+        "slug": "mujaddidiyya"
+      }
+    ],
+    "name": "Muhammad Murad Tang",
+    "originalScriptName": "محمد مراد تنگ",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Muhammad Murad Tang, Tuhfat al-Fuqara",
+      "Khwaja Azam Dedamari, Waqiat-i-Kashmir (1747)",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar"
+    ],
+    "shortSummary": "Late Mughal Kashmiri Naqshbandi-Mujaddidi scholar and author of Tuhfat al-Fuqara chronicling Srinagar's Sufi lineages.",
+    "slug": "muhammad-murad-tang",
+    "teachingCenters": [
+      "Srinagar"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "education-knowledge-preservation",
+      "contemplation-dhikr",
+      "institutional-orders",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Transmitted Naqshbandi-Mujaddidi and Qadiri biographies in Tuhfat al-Fuqara.",
+      "Mentored historian Khwaja Muhammad Azam Dedamari in Srinagar."
+    ],
+    "transmissionRoleLabel": "Naqshbandi-Mujaddidi Chronicler & Author of Tuhfat al-Fuqara",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abd al-Wahhab Nuri Kashmiri",
+      "Shaykh Abd al-Wahhab Nuri"
+    ],
+    "archiveId": "SSC-MPA-0097",
+    "biography": "Baba Abd al-Wahhab Nuri (d. c. 1768) was a Kashmiri Kubrawi scholar of Srinagar's Khanqah-i-Mualla. He authored Futuhat-i-Kubrawiyya, an encyclopedic chronicle of the Kubrawi order.",
+    "birthPlace": "Srinagar, Kashmir",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Srinagar, Kashmir",
+    "chronologyNote": "Completed Futuhat-i-Kubrawiyya c. 1162 AH / 1748–1749 CE in Srinagar and died c. 1182 AH / 1768 CE during early Afghan rule.",
+    "civilizationalImpacts": [
+      "Composed Futuhat-i-Kubrawiyya, the most expansive late Persian archive of Kashmiri Kubrawis.",
+      "Preserved endangered Central Asian and Kashmiri silsila genealogies during Mughal-Afghan transition."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1768,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Kubrawi-Hamadani silsila continuity",
+      "Awrad-i-Fathiyya liturgical devotion",
+      "Kashf and visionary spiritual states",
+      "Sacred geography of Kashmiri shrines"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Undisputed",
+          "genre": "Encyclopedic Persian Sufi History & Tazkira",
+          "note": "Compiled c. 1162 AH / 1748–1749 CE; comprehensive chronicle of Central Asian and Kashmiri Kubrawi-Hamadani saints and indigenous Rishis.",
+          "originalTitle": "فتوحات کبرویہ",
+          "title": "Futuhat-i-Kubrawiyya"
+        }
+      ],
+      "civilizationalInfluence": "Futuhat-i-Kubrawiyya consolidated four centuries of Kubrawi-Hamadani memory in Kashmir at a moment when newer Naqshbandi and Qadiri lineages had eclipsed early Kubrawi political prominence, ensuring the survival of rare Central Asian and Kashmiri biographical traditions.",
+      "contemporaryRelevance": "Indispensable to modern scholarship on Central Asian and Kashmiri Sufism for preserving otherwise lost excerpts from older Kubrawi treatises, khanqah endowments, and accounts of Mir Sayyid Ali Hamadani's deputies.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars such as A.Q. Rafiqi and Devin DeWeese critically evaluate Nuri's harmonizing silsila reconstructions, noting where eighteenth-century shrine memory retrojected seamless institutional links onto fourteenth- and fifteenth-century Kubrawi figures.",
+        "historicalEvidence": "Verified by multiple extant manuscripts of Futuhat-i-Kubrawiyya (compiled c. 1162 AH / 1749 CE, preserved in Srinagar's Oriental Research Library) and nineteenth-century notices in Pir Ghulam Hasan Khuihami's Tarikh-i-Hasan placing his death around 1182 AH / 1768 CE.",
+        "philosophicalCommentary": "Reaffirms Mir Sayyid Ali Hamadani's vision of Srinagar as 'Shah-i-Hamadan' sacred space, binding collective liturgical recitation of Awrad-i-Fathiyya to civic and spiritual protection amid political upheaval.",
+        "traditionalNarrative": "Venerated at Khanqah-i-Mualla as a tireless custodian of Shah-i-Hamadan's spiritual archive who adopted the nisba 'Nuri' in devotion to his Kubrawi initiating master and luminous lineage."
+      },
+      "extendedBiography": "Baba Abd al-Wahhab Nuri (d. c. 1768 CE) was a Kashmiri Kubrawi scholar and hagiographer linked to Srinagar's Khanqah-i-Mualla. Active during the late Mughal collapse and early Afghan Durrani rule, he devoted his career to preserving the genealogical and liturgical heritage of the Hamadaniyya-Kubrawiyya order in Kashmir.\n\nAround 1749 (1162 AH), Nuri completed Futuhat-i-Kubrawiyya, an encyclopedic Persian tazkira tracing the Kubrawi lineage from Najm al-Din Kubra and Mir Sayyid Ali Hamadani through generations of Kashmiri Kubrawi and Rishi saints. Drawing on older manuscripts and khanqah archives, it remains an indispensable source for Kashmiri Sufi history.",
+      "historicalControversies": "Writing amid Sunni-Shi'i claims over early Kubrawi masters such as Sayyid Ali Hamadani and Mir Shams al-Din Iraqi's Nurbakhshi offshoot, Nuri firmly articulated an orthodox Sunni Hamadani-Kubrawi genealogy centered on Khanqah-i-Mualla.",
+      "majorTeachings": [
+        "Continuity of the Kubrawi-Hamadani silsila sustains spiritual illumination and ethical order across eras of political crisis.",
+        "Collective recitation of Mir Sayyid Ali Hamadani's Awrad-i-Fathiyya purifies the heart and binds the community in tawhid.",
+        "Kashmir's sacred landscape unites Central Asian Kubrawi scholarship with the indigenous ascetic sanctity of the Rishis."
+      ],
+      "manuscriptsTextualHeritage": "Substantial Persian manuscripts of Futuhat-i-Kubrawiyya survive in the Research and Publication Department (Oriental Research Library), Srinagar, and university archives in Kashmir, extensively cited in modern critical historiography.",
+      "philosophicalContributions": [
+        "Synthesized transregional Central Asian Kubrawi genealogy with localized Kashmiri shrine historiography.",
+        "Articulated late premodern Kubrawi self-identity through liturgical continuity and archival preservation."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baba Abd al-Wahhab Nuri, Futuhat-i-Kubrawiyya (c. 1162 AH / 1749 CE; MS Oriental Research Library, Srinagar).",
+          "note": "Encyclopedic primary compilation of Central Asian and Kashmiri Kubrawi biographies and silsilas.",
+          "sourceType": "Authored Persian Manuscript"
+        },
+        {
+          "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan, Vol. III: Asrar al-Akhyar (late 19th century).",
+          "note": "Records Baba Abd al-Wahhab Nuri's life, Kubrawi affiliation, and death in 1182 AH / 1768 CE.",
+          "sourceType": "Regional Historical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Bharatiya Vidya Prakashan",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar Publishers",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+          "year": "1994"
+        },
+        {
+          "author": "Shahzad Bashir",
+          "publication": "Stanford University Press",
+          "title": "Messianic Hopes and Mystical Visions: The Nurbakhshiya Between Medieval and Modern Islam",
+          "year": "2003"
+        }
+      ],
+      "spiritualPractices": [
+        "Congregational morning recitation of Awrad-i-Fathiyya at Khanqah-i-Mualla in Srinagar.",
+        "Kubrawi forty-day retreats (arba'in / chilla), silent remembrance, and visionary self-examination."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Silsila Attestation (Futuhat-i-Kubrawiyya)",
+          "name": "Mir Sayyid Ali Hamadani",
+          "relationship": "Foundational Kubrawi-Hamadani Lineage Master",
+          "slug": "mir-sayyid-ali-hamadani"
+        },
+        {
+          "evidenceType": "Textual Attestation (Futuhat-i-Kubrawiyya)",
+          "name": "Shaykh Yaqub Sarfi",
+          "relationship": "Kashmiri Kubrawi-Hamadani Silsila Predecessor",
+          "slug": "shaykh-yaqub-sarfi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Najm al-Din Kubra -> Mir Sayyid Ali Hamadani -> Mir Muhammad Hamadani -> Kashmiri Hamadani-Kubrawi Masters (including Shaykh Yaqub Sarfi's line) -> Baba Abd al-Wahhab Nuri",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Hamadaniyya-Kubrawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Muhaqqiq-i-Kubrawiyya",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Eighteenth-century Kashmiri chronicler and initiate of the Kubrawi order in Srinagar.",
+        "isDisputed": false,
+        "role": "Kubrawi Scholar & Hagiographer",
+        "slug": "kubrawiyya"
+      },
+      {
+        "affiliationNote": "Custodian of Mir Sayyid Ali Hamadani's Khanqah-i-Mualla genealogical and liturgical archive.",
+        "isDisputed": false,
+        "role": "Lineage Chronicler",
+        "slug": "hamadaniyya-kubrawiyya"
+      }
+    ],
+    "name": "Baba Abd al-Wahhab Nuri",
+    "originalScriptName": "بابا عبدالوہاب نوری",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Baba Abd al-Wahhab Nuri, Futuhat-i-Kubrawiyya",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar"
+    ],
+    "shortSummary": "Eighteenth-century Kashmiri Kubrawi scholar of Srinagar and author of the encyclopedic chronicle Futuhat-i-Kubrawiyya.",
+    "slug": "abd-al-wahhab-nuri",
+    "teachingCenters": [
+      "Srinagar"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "khanaqah-ribat-institutions",
+      "education-knowledge-preservation",
+      "ritual-practice",
+      "institutional-orders"
+    ],
+    "transmissionNotes": [
+      "Affiliated with the Hamadaniyya-Kubrawiyya circle of Khanqah-i-Mualla.",
+      "Synthesized Central Asian and Kashmiri Kubrawi chains in Futuhat-i-Kubrawiyya."
+    ],
+    "transmissionRoleLabel": "Kubrawi Scholar & Author of Futuhat-i-Kubrawiyya",
+    "verificationStatus": "verified"
+  }
+]

@@ -1,0 +1,1212 @@
+[
+  {
+    "alternateNames": [
+      "Şeyh Hamîdüddîn Aksarâyî",
+      "Somuncu Baba",
+      "Ebû Hâmid Hamîdüddîn-i Velî",
+      "Şeyh Hâmid-i Kayserî"
+    ],
+    "archiveId": "SSC-MPA-0381",
+    "biography": "Trained in Damascus, Tabriz, and Ardabil under Khwaja Ala al-Din Ali, Şeyh Hamid-i Veli taught anonymously in Bursa before initiating Hacı Bayram Veli in Aksaray.",
+    "birthPlace": "Kayseri, Anatolia",
+    "birthYear": 1331,
+    "birthYearApprox": true,
+    "burialLocation": "Aksaray (with rival shrine tradition in Darende, Malatya), Turkey",
+    "chronologyNote": "Traditional dates c. 1331–1412 CE (731–815 AH); resided in Bursa during the construction of Ulu Cami (completed 1399/1400).",
+    "civilizationalImpacts": [
+      "Transmitted Safavi-Khalwati retreat and dhikr discipline into western Ottoman Anatolia.",
+      "Initiated Hacı Bayram Veli, laying the spiritual foundation for the Bayramiyya tradition.",
+      "Exemplified artisanal livelihood and Malamati anonymity in early Ottoman urban piety."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1412,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Malamati concealment through humble labor",
+      "Sevenfold esoteric exegesis of al-Fatiha",
+      "Khalwah (secluded forty-day retreat)",
+      "Halal livelihood and selfless charity"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Attributed in late manuscript copies; authorship debated by modern philologists",
+          "genre": "Hadith Commentary",
+          "note": "Forty-hadith commentary preserved in Ottoman manuscript collections under the name Hamîdüddîn Aksarâyî.",
+          "originalTitle": "شرح حديث أربعين",
+          "title": "Şerh-i Hadîs-i Erbaîn"
+        },
+        {
+          "attributionStatus": "Attributed; potentially compiled by later Bayrami-Aksarayi circles",
+          "genre": "Liturgical & Contemplative Manual",
+          "note": "Short treatise outlining the etiquette and vocal/silent modes of dhikr.",
+          "originalTitle": "رساله ذكريه",
+          "title": "Risâle-i Zikriyye"
+        }
+      ],
+      "civilizationalInfluence": "By bridging the Ardabili Safavi lodge of Khwaja Ala al-Din Ali with emerging Ottoman urban society in Bursa and central Anatolia, Şeyh Hamid-i Veli catalyzed the rise of the Bayramiyya—the foremost indigenous Anatolian Sufi order—while embedding artisanal ethics and anti-ostentatious piety in early Ottoman religious culture.",
+      "contemporaryRelevance": "Somuncu Baba remains an enduring emblem of humble service, ethical labor, and inward sincerity in Turkish spiritual culture, commemorated at major shrine complexes in both Aksaray and Darende.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat & Hagiographical Consensus",
+          "name": "Hacı Bayram Veli",
+          "relationship": "Chief disciple and designated khalifa in Aksaray",
+          "slug": "haci-bayram-veli"
+        },
+        {
+          "evidenceType": "Biographical Compendia",
+          "name": "Şeyh Yusuf Hakîkî Baba",
+          "relationship": "Son and spiritual successor at the Aksaray lodge",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Compendia",
+          "name": "Şeyh Halil Taybî",
+          "relationship": "Elder son settled in Darende",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Local traditions in Aksaray and Darende both claim his burial site; archival waqf records and early Ottoman tabaqat strongly anchor his final years and grave in Aksaray, while Darende preserves familial descendants linked to his son Halil Taybî. Authorship of short treatises bearing his name is also debated.",
+        "historicalEvidence": "Ottoman biographical dictionaries (Taşköprüzade's al-Shaqa'iq al-Nu'maniyya, Mecdi, Lami'i's Nafahat translation) and Aksaray endowment records confirm his training under Khwaja Ala al-Din Ali of Ardabil, residence in Bursa, relocation to Aksaray, death in 815/1412, and initiation of Hacı Bayram Veli.",
+        "philosophicalCommentary": "His reported seven-layered interpretation of Surah al-Fatiha before Molla Fenârî and the Bursa ulama illustrates the convergence of Qunawian-Akbari hermeneutics and experiential Ardabili Sufism in early fifteenth-century Bursa.",
+        "traditionalNarrative": "Hagiographical accounts portray him baking bread stamped with quiet baraka in Bursa, miraculously praying at all doors of the Ulu Cami after its 1399 inauguration, and departing the city immediately once public veneration threatened his anonymity."
+      },
+      "extendedBiography": "Born in Kayseri, Hamidüddin Aksarâyî studied religious sciences in Damascus before entering the Safavi circle of Khwaja Ala al-Din Ali in Ardabil. Sent to Anatolia, he settled in Bursa under Bayezid I, practicing Malamati self-effacement as a humble baker until his sevenfold exegesis of Surah al-Fatiha at the inauguration of Bursa's Ulu Cami in 1399 revealed his spiritual rank.\n\nShunning courtly celebrity, he departed Bursa for southern Anatolia and later settled in Aksaray alongside his chief disciple, Hacı Bayram Veli. Before his death in 1412, he conferred full initiatic authority upon Hacı Bayram, thereby transmitting Safavi-Khalwati contemplative discipline into the formative indigenous matrix of Ottoman Anatolian Sufism.",
+      "historicalControversies": "While trained at the pre-Shi'i Sunni-Shafi'i Safavi lodge of Ardabil under Khwaja Ala al-Din Ali, later Ottoman biographers carefully emphasized his Sunni orthodoxy to distinguish his Bayrami spiritual progeny from the sixteenth-century militant Qizilbash-Safavid movement.",
+      "majorTeachings": [
+        "Concealment of spiritual station through ordinary manual labor and service to the community.",
+        "Multi-layered Qur'anic understanding uniting exoteric jurisprudence with esoteric unveiling.",
+        "Strict detachment from royal patronage and worldly fame to preserve sincerity (ikhlas)."
+      ],
+      "manuscriptsTextualHeritage": "Şeyh Hamid-i Veli taught primarily through oral suhbah and retreat supervision; several concise treatises (Şerh-i Hadîs-i Erbaîn, Risâle-i Zikriyye, Silâhü'l-Mürîdîn) survive in late Ottoman manuscripts with debated attribution, alongside extensive biographical notices in Bayrami menakıbnames and Ottoman tabaqat.",
+      "philosophicalContributions": [
+        "Exemplified the synthesis of Malamati self-effacement with structured Khalwati-Safavi retreat methodology.",
+        "Demonstrated stratified esoteric Qur'anic hermeneutics intelligible to both jurists and mystics in Bursa's scholarly milieu."
+      ],
+      "primarySources": [
+        {
+          "citation": "Taşköprüzade Ahmed Efendi, al-Shaqa'iq al-Nu'maniyya fi Ulama al-Dawla al-Uthmaniyya (notices on early Bayezid-era mashayikh).",
+          "note": "Foundational sixteenth-century Ottoman biographical dictionary recording his training and link to Hacı Bayram.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        },
+        {
+          "citation": "Sarı Abdullah Efendi, Semerâtü'l-Fuâd fî'l-Mebde' ve'l-Meâd (Istanbul, 1288 AH).",
+          "note": "Major Bayrami-Melami source preserving spiritual genealogies and anecdotes on Hamid-i Veli.",
+          "sourceType": "Sufi Genealogical & Hagiographical Compendium"
+        },
+        {
+          "citation": "Lâmiî Çelebi, Nefahâtü'l-Üns Tercümesi (Ottoman expansion of Jami's Nafahat al-Uns).",
+          "note": "Early Ottoman hagiographical notice detailing Anatolian saints.",
+          "sourceType": "Tabaqat / Hagiography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Haşim Şahin",
+          "publication": "TDV İslâm Ansiklopedisi, vol. 37",
+          "title": "Somuncu Baba",
+          "year": "2009"
+        },
+        {
+          "author": "Fuat Bayramoğlu",
+          "publication": "Türk Tarih Kurumu",
+          "title": "Hacı Bayram-ı Velî: Yaşamı, Soyu, Vakfı",
+          "year": "1983"
+        },
+        {
+          "author": "Ahmet Yaşar Ocak",
+          "publication": "TDV İslâm Ansiklopedisi, vol. 5",
+          "title": "Bayramiyye",
+          "year": "1992"
+        }
+      ],
+      "spiritualPractices": [
+        "Arba'in (forty-day solitary retreat) inherited from the Ardabil-Khalwati method.",
+        "Combination of vocal and heart-centered dhikr integrated with daily artisanal breadmaking."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Khwaja Ala al-Din Ali (Hodja Ali) Erdebilî",
+          "relationship": "Initiating Safavi pir in Ardabil who dispatched him to Anatolia",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Tradition",
+          "name": "Şeyh Musa Kayserî",
+          "relationship": "Father and early spiritual instructor in Kayseri",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Safi al-Din Ardabili -> Sadr al-Din Musa -> Khwaja Ala al-Din Ali -> Şeyh Hamid-i Veli -> Hacı Bayram Veli",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Safaviyya to Bayramiyya Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Somuncu Baba / Kutbü'l-Aktâb",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated in Ardabil under Khwaja Ala al-Din Ali during the order's Sunni contemplative phase.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "safaviyya"
+      },
+      {
+        "affiliationNote": "Immediate spiritual progenitor and initiating shaykh of Hacı Bayram Veli.",
+        "isDisputed": false,
+        "role": "Precursor & Initiating Master",
+        "slug": "bayramiyya"
+      }
+    ],
+    "name": "Şeyh Hamid-i Veli (Somuncu Baba)",
+    "originalScriptName": "شيخ حامد الولي صومونجي بابا",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Taşköprüzade, al-Shaqa'iq al-Nu'maniyya",
+      "Sarı Abdullah Efendi, Semerâtü'l-Fuâd",
+      "Lâmiî Çelebi, Nefahâtü'l-Üns Tercümesi"
+    ],
+    "regionSlug": "bursa",
+    "residenceCenters": [
+      "Kayseri",
+      "Damascus",
+      "Ardabil",
+      "Bursa",
+      "Aksaray"
+    ],
+    "shortSummary": "Anatolian Safavi master and ascetic baker of Bursa whose initiation of Hacı Bayram Veli seeded the Bayramiyya order.",
+    "slug": "somuncu-baba-hamid-i-veli",
+    "teachingCenters": [
+      "Bursa",
+      "Aksaray"
+    ],
+    "themes": [
+      "malamati-self-effacement",
+      "khalwah-spiritual-retreat",
+      "quranic-esoteric-exegesis",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Initiated in Ardabil by Khwaja Ala al-Din Ali of the early Sunni Safavi lineage.",
+      "Conferred full khilafa upon Hacı Bayram Veli in Aksaray prior to 1412."
+    ],
+    "transmissionRoleLabel": "Safavi-Bayrami Bridge Master",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Şemseddin Mehmed Buhârî",
+      "Emîr Şemseddîn Muhammed bin Alî el-Hüseynî el-Buhârî",
+      "Emir Buhârî"
+    ],
+    "archiveId": "SSC-MPA-0382",
+    "biography": "A Husayni sayyid from Bukhara trained in Kubrawi contemplative lineages, Emir Sultan settled in Bursa, married into the Ottoman dynasty, and guided early imperial piety.",
+    "birthPlace": "Bukhara, Transoxiana",
+    "birthYear": 1368,
+    "birthYearApprox": false,
+    "burialLocation": "Emir Sultan Shrine Complex, Bursa, Turkey",
+    "chronologyNote": "770–833 AH / 1368–1429 CE; died during a plague outbreak in Bursa under Murad II.",
+    "civilizationalImpacts": [
+      "Anchored Kubrawi spiritual prestige and Central Asian sayyid authority in Ottoman Bursa.",
+      "Mediated dynastic crises and legitimized early Ottoman rule through spiritual counsel.",
+      "Inspired Bursa's Emir Sultan complex, a premier pilgrimage and ceremonial site for centuries."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1429,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Kubrawi-Hamadani contemplative vigilance",
+      "Ahl al-Bayt reverence inside Sunni Sufism",
+      "Moral counsel (nasiha) to temporal rulers"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Emir Sultan elevated Bursa into a sacred dynastic capital on par with Timurid Central Asian centers, forging an enduring alliance between Central Asian sayyid-Sufi charisma and the Ottoman household while embedding Kubrawi-Nurbakhshi devotion within Anatolian urban life.",
+      "contemporaryRelevance": "His mosque and mausoleum in Bursa remain among Turkey's most visited devotional sites, representing the historic spiritual bond between Transoxiana and Anatolia.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Ottoman Biographical & Waqf Records",
+          "name": "Hasan Hoca (Şeyh Hasan Efendi)",
+          "relationship": "Principal disciple and successor at the Emir Sultan zawiya in Bursa",
+          "slug": null
+        },
+        {
+          "evidenceType": "Hagiographical & Biographical Sources",
+          "name": "Lutfullah Karamanî",
+          "relationship": "Close disciple and deputy in central Anatolia",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later Nurbakhshi sources connect him directly to Muhammad Nurbakhsh through Khwaja Ishaq Khuttalani, whereas Ottoman Sunni biographers downplayed messianic Nurbakhshi associations to present him purely as an orthodox Kubrawi-Husayni saint.",
+        "historicalEvidence": "Ottoman court chronicles, endowment deeds (waqfiyyas) of Hundi Fatma Hatun, and sixteenth-century biographical notices (Taşköprüzade, Baldırzade's Ravza-i Evliya) securely attest his Bukharan Husayni lineage, arrival in Bursa under Bayezid I, royal marriage, and death in 833/1429.",
+        "philosophicalCommentary": "Though not a speculative writer, his close companionship with Molla Fenârî linked Kubrawi visionary practice with Bursa's emerging Akbari philosophical elite.",
+        "traditionalNarrative": "Menakıbnames recount that Prophet Muhammad directed him in a waking vision at Medina to travel to Anatolia accompanied by miraculous lamps, and describe his defense of Bayezid I against critiques of courtly excess alongside spiritual intervention during the 1422 siege of Constantinople."
+      },
+      "extendedBiography": "Born in Bukhara into a prominent Husayni sayyid family, Şemseddin Mehmed Buhârî undertook the pilgrimage to Mecca and resided in Medina before migrating to Anatolia during the reign of Bayezid I. Settling in Bursa, where he earned the title Emir Sultan and wedded Bayezid's daughter Hundi Fatma Hatun, he established a major dervish lodge that anchored Kubrawi spiritual culture in the early Ottoman capital.\n\nHolding considerable moral authority across the turbulent Ottoman Interregnum and the reign of Murad II, Emir Sultan mediated dynastic tensions, girded Murad II prior to campaign, and maintained close fellowship with Molla Fenârî and Somuncu Baba. Though leaving no written treatises, his Bursa shrine complex endured as one of the foremost pilgrimage and ceremonial centers of Ottoman religious life.",
+      "historicalControversies": "His marriage to Bayezid I's daughter Hundi Fatma Hatun initially provoked royal wrath when conducted with courtly consent during Bayezid's absence, reconciled according to Ottoman chronicles through the mediation of Molla Fenârî; modern historians also examine his exact relation to the Nurbakhshi schism within the Kubrawiyya.",
+      "majorTeachings": [
+        "Synthesis of Prophetic lineage (siyada) with rigorous Sunni-Kubrawi ethical discipline.",
+        "Spiritual stewardship over political power through principled counsel and intercession for the populace.",
+        "Hospitality, communal feeding, and contemplative dhikr centered in the urban zawiya."
+      ],
+      "manuscriptsTextualHeritage": "Emir Sultan left no authenticated authored works; his teachings, spiritual genealogy, and historical role survive through Ottoman tabaqat, endowment charters, and rich hagiographical cycles such as Senâyî's Menâkıb-ı Emîr Sultan and Yahyâ bin Bahşî's Menâkıb-ı Cevâhir.",
+      "philosophicalContributions": [
+        "Embodied the Kubrawi ideal of the socially engaged saint (wali) guiding civic and imperial order during dynastic crisis.",
+        "Facilitated intellectual cross-fertilization in Bursa between Transoxianan Kubrawi spirituality and Qunawian-Akbari scholarship."
+      ],
+      "primarySources": [
+        {
+          "citation": "Yahyâ bin Bahşî, Menâkıb-ı Cevâhir (sixteenth-century Ottoman hagiography of Emir Sultan).",
+          "note": "Early hagiographical compilation recording Emir Sultan's Bursa circle and succession.",
+          "sourceType": "Hagiography (Menakıbname)"
+        },
+        {
+          "citation": "Taşköprüzade Ahmed Efendi, al-Shaqa'iq al-Nu'maniyya fi Ulama al-Dawla al-Uthmaniyya.",
+          "note": "Authoritative Ottoman biographical entry confirming his Bukharan background and standing under Bayezid I and Murad II.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        },
+        {
+          "citation": "Baldırzâde Selîsî Şeyh Mehmed, Ravza-i Evliyâ (Bursa saints biographical compendium).",
+          "note": "Detailed local Bursa biographical record of his zawiya and successors.",
+          "sourceType": "Regional Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hüseyin Algül & Nihat Azamat",
+          "publication": "TDV İslâm Ansiklopedisi, vol. 11",
+          "title": "Emîr Sultan",
+          "year": "1995"
+        },
+        {
+          "author": "Devin DeWeese",
+          "publication": "International Journal of Middle East Studies, vol. 20",
+          "title": "The Eclipse of the Kubravīyah in Central Asia",
+          "year": "1988"
+        },
+        {
+          "author": "J.H. Mordtmann & F. Taeschner",
+          "publication": "Encyclopaedia of Islam, Second Edition (EI2)",
+          "title": "Emīr Sulṭān",
+          "year": "1965"
+        }
+      ],
+      "spiritualPractices": [
+        "Kubrawi silent and vocal dhikr paired with meditative vigilance (muraqabah).",
+        "Periodic solitary seclusion (khalwah) and communal zawiya hospitality in Bursa."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Kubrawi Silsila Records",
+          "name": "Sayyid Ali Hamadani (via Khwaja Ishaq Khuttalani circle)",
+          "relationship": "Kubrawi-Hamadani initiatic lineage master",
+          "slug": "sayyid-ali-hamadani"
+        },
+        {
+          "evidenceType": "Biographical Tradition",
+          "name": "Amir Kulal (early childhood baraka in Bukhara)",
+          "relationship": "Family spiritual patron in Bukhara",
+          "slug": "amir-kulal"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Najm al-Din Kubra -> ... -> Sayyid Ali Hamadani -> Khwaja Ishaq Khuttalani -> Emir Sultan -> Hasan Hoca",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Kubrawiyya-Hamadaniyya Bursa Branch"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Emir Sultan / Şemsü'l-Mille ve'd-Dîn",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Transmitted the Central Asian Kubrawi-Hamadani lineage into early Ottoman Bursa.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "kubrawiyya"
+      }
+    ],
+    "name": "Emir Sultan (Şemseddin Mehmed Buhârî)",
+    "originalScriptName": "أمير سلطان شمس الدين محمد البخاري",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Yahyâ bin Bahşî, Menâkıb-ı Cevâhir",
+      "Taşköprüzade, al-Shaqa'iq al-Nu'maniyya",
+      "Baldırzâde Mehmed, Ravza-i Evliyâ"
+    ],
+    "regionSlug": "bursa",
+    "residenceCenters": [
+      "Bukhara",
+      "Medina",
+      "Bursa"
+    ],
+    "shortSummary": "Bukharan sayyid and Kubrawi-Nurbakhshi master who became the premier spiritual patron of early Ottoman Bursa.",
+    "slug": "emir-sultan-bursa",
+    "teachingCenters": [
+      "Bursa"
+    ],
+    "themes": [
+      "wilayah-sainthood",
+      "political-mysticism",
+      "muraqabah-meditative-vigilance",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Transmitted the Kubrawi-Hamadani lineage from Transoxiana to early Ottoman Bursa.",
+      "Appointed Şeyh Hasan Hoca as successor over the Emir Sultan zawiya in Bursa."
+    ],
+    "transmissionRoleLabel": "Kubrawi Master & Ottoman Patron Saint",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Molla Fenârî",
+      "Shams al-Din Muhammad ibn Hamza al-Fanari",
+      "İbnü'l-Fenârî"
+    ],
+    "archiveId": "SSC-MPA-0383",
+    "biography": "Appointed the first Ottoman Shaykh al-Islam under Murad II, Molla Fenârî harmonized Hanafi jurisprudence, Avicennan logic, and Ibn Arabi's metaphysics through his landmark commentary Misbah al-Uns.",
+    "birthPlace": "Transoxiana or Fenar (Anatolia)",
+    "birthYear": 1350,
+    "birthYearApprox": false,
+    "burialLocation": "Molla Fenârî Mosque Courtyard, Bursa, Turkey",
+    "chronologyNote": "Safar 751 – Rajab 834 AH / April 1350 – March 1431 CE; appointed first Ottoman mufti al-anam (Shaykh al-Islam) in 1424.",
+    "civilizationalImpacts": [
+      "Institutionalized the office of Ottoman Shaykh al-Islam uniting fiqh and philosophical Sufism.",
+      "Authored Misbah al-Uns, canonizing Qunawi's Akbari metaphysics across Ottoman and Persianate schools.",
+      "Shaped the classical Ottoman madrasa curriculum in logic, usul al-fiqh, and Qur'anic exegesis."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1431,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ilm-i ilahi as science of divine self-disclosure",
+      "Five Divine Presences (al-hadarat al-khams)",
+      "Non-entified Essence and immutable archetypes",
+      "Harmony of demonstrative reason and unveiling"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph-tradition & universally attested",
+          "genre": "Metaphysical Sufi Commentary",
+          "note": "Comprehensive Arabic commentary on Sadr al-Din al-Qunawi's Miftah al-Ghayb, foundational for Ottoman and Iranian Akbari studies.",
+          "originalTitle": "مصباح الأنس بين المعقول والمشهود في شرح مفتاح غيب الجمع والوجود",
+          "title": "Misbâhu'l-Üns beyne'l-Ma'kûl ve'l-Meşhûd"
+        },
+        {
+          "attributionStatus": "Universally attested",
+          "genre": "Qur'anic Exegesis",
+          "note": "Philosophical and mystical commentary on Surah al-Fatiha synthesizing kalam, bayan, and Akbari hermeneutics.",
+          "originalTitle": "عين الأعيان في تفسير القرآن",
+          "title": "Aynü'l-A'yân (Tefsîrü'l-Fâtiha)"
+        },
+        {
+          "attributionStatus": "Universally attested",
+          "genre": "Legal Theory (Usul al-Fiqh)",
+          "note": "Monumental synthesis of Hanafi and Shafi'i legal methodology composed over thirty years.",
+          "originalTitle": "فصول البدائع في أصول الشرائع",
+          "title": "Fusûlü'l-Bedâyi' fî Usûli'ş-Şerâyi'"
+        }
+      ],
+      "civilizationalInfluence": "Molla Fenârî forged the intellectual architecture of the Ottoman learned hierarchy (ilmiye), legitimizing Ibn Arabi and Qunawi at the apex of state-sponsored scholarship while exerting profound influence on later Ottoman thinkers and Safavid-Qajar hikmat philosophers from Mulla Sadra to Aqa Muhammad Rida Qumshei.",
+      "contemporaryRelevance": "Studied globally in Islamic philosophy and Sufi metaphysics, Misbah al-Uns remains a primary bridge text for understanding how post-classical Islamic civilization unified logic, kalam, law, and mystical ontology.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical & Madrasa Records",
+          "name": "Molla Yegan (Mehmed bin Armağan)",
+          "relationship": "Leading student and successor in Ottoman Bursa madrasas",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "İbn Hacer el-Askalânî (mutual ijazah exchange in Cairo)",
+          "relationship": "Scholarly interlocutor during Fenârî's Cairo visits",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Dictionaries",
+          "name": "Kadı-zâde-i Rûmî",
+          "relationship": "Early pupil in rational and mathematical sciences in Bursa",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate his exact birthplace—whether a village named Fenar near Yenişehir/Bursa or Transoxiana/Khorasan prior to family migration—and whether his teaching of Misbah al-Uns occurred inside formal madrasa sessions or private scholarly circles during vacations.",
+        "historicalEvidence": "Mamluk and Ottoman chronicles (Ibn Hajar's Inba al-Ghumr, Taşköprüzade's Shaqa'iq), surviving waqf deeds, and dated manuscripts confirm his birth in 751/1350, studies in Anatolia and Cairo, judicial tenure in Bursa, 1419 and 1430 pilgrimages, appointment as mufti under Murad II, and death in 834/1431.",
+        "philosophicalCommentary": "Fenârî recast Qunawi's Miftah al-Ghayb within an Avicennan-Aristotelian epistemological framework (al-ma'qul wa-l-mashhud), arguing that metaphysical gnosis possesses universal principles verifiable through purified intellectual intuition (kashf).",
+        "traditionalNarrative": "Ottoman anecdotes celebrate his moral independence as qadi—reportedly rejecting Sultan Bayezid I's courtroom testimony when the monarch neglected congregational prayers—and his spiritual deference toward Somuncu Baba and Abdüllatif Kudsi."
+      },
+      "extendedBiography": "Educated in Anatolia under Cemaleddin Aksarâyî and in Cairo under Akmal al-Din al-Babarti, Şemseddin Mehmed Fenârî served as qadi of Bursa before Murad II appointed him chief mufti in 1424, making him the first Ottoman Shaykh al-Islam. His career established the archetype of the Ottoman scholar uniting jurisprudence, logic, and mystical philosophy.\n\nReceiving the Akbari heritage through his father Hamza, a student of Sadr al-Din al-Qunawi, Fenârî authored Misbah al-Uns, the definitive commentary on Qunawi's Miftah al-Ghayb. By articulating divine self-disclosure in rigorous philosophical terms, he secured Akbari metaphysics within Ottoman madrasa and Sufi learning.",
+      "historicalControversies": "While Mamluk critics of Ibn Arabi in Cairo viewed Akbari ontology with suspicion—prompting discreet caution during Fenârî's visits to Egypt—his elevated rank as Ottoman chief mufti shielded Akbari metaphysics from legal condemnation within the Ottoman realm.",
+      "majorTeachings": [
+        "Metaphysical gnosis (ilm-i ilahi) investigates the relationship between the Absolute Essence and cosmic manifestation through the Divine Names.",
+        "Rational demonstration (ma'qul) and contemplative witnessing (mashhud) converge when the intellect is purified of inner veils.",
+        "Qur'anic revelation encompasses layered meanings corresponding to the ontological degrees of the cosmos and the human heart."
+      ],
+      "manuscriptsTextualHeritage": "Scores of manuscripts of Misbah al-Uns, Ayn al-A'yan, Fusul al-Bada'i', and al-Fawa'id al-Fanariyya survive across Istanbul (Süleymaniye, Ragıp Paşa), Cairo, and Tehran libraries, accompanied by extensive supercommentaries and marginal glosses from both Ottoman and Iranian scholars.",
+      "philosophicalContributions": [
+        "Systematized Qunawi's Miftah al-Ghayb into a formal metaphysical science structured around subject, principles, and inquiries on the model of Avicennan burhan.",
+        "Formulated an influential synthesis of semantic theory (ilm al-bayan), Ash'ari-Maturidi kalam, and Akbari ontology in his exegesis of Surah al-Fatiha."
+      ],
+      "primarySources": [
+        {
+          "citation": "Molla Fenârî, Misbâhu'l-Üns beyne'l-Ma'kûl ve'l-Meşhûd (critical ed. Muhammad Khwajawi, Tehran, 1374 SH).",
+          "note": "Primary metaphysical text commenting on Qunawi's Miftah al-Ghayb.",
+          "sourceType": "Authored Philosophical-Sufi Treatise"
+        },
+        {
+          "citation": "Ibn Hajar al-Asqalani, Inbâ' al-Ghumr bi-Abnâ' al-Umr (obituary notice for 834 AH).",
+          "note": "Contemporary Cairo eyewitness notice describing Fenârî's erudition and knowledge of Ibn Arabi's school.",
+          "sourceType": "Contemporary Chronicle / Obituary"
+        },
+        {
+          "citation": "Taşköprüzade Ahmed Efendi, al-Shaqa'iq al-Nu'maniyya fi Ulama al-Dawla al-Uthmaniyya.",
+          "note": "Detailed early Ottoman biography of his teachers, offices, and works.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "İbrahim Hakkı Aydın",
+          "publication": "TDV İslâm Ansiklopedisi, vol. 30",
+          "title": "Molla Fenârî",
+          "year": "2005"
+        },
+        {
+          "author": "Ekrem Demirli",
+          "publication": "İslam Araştırmaları Dergisi",
+          "title": "Sadreddin Konevî'den Molla Fenârî'ye Ekberî Geleneğin Osmanlı'ya İntikali",
+          "year": "2008"
+        },
+        {
+          "author": "J.R. Walsh",
+          "publication": "Encyclopaedia of Islam, Second Edition (EI2)",
+          "title": "Fenārī-zāde / Molla Fenārī",
+          "year": "1965"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative orientation toward the All-Comprehensive Divine Name alongside Zainiyya companionship with Abdüllatif Kudsi.",
+        "Integration of juridical scrupulosity (wara') with meditative Qur'anic recitation and hermeneutic reflection."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Note in Misbah al-Uns",
+          "name": "Hamza al-Fanari (his father)",
+          "relationship": "Transmitter of Sadr al-Din al-Qunawi's Miftah al-Ghayb lineage",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Dictionaries",
+          "name": "Şeyh Hamid-i Veli (Somuncu Baba) & Abdüllatif Kudsi",
+          "relationship": "Spiritual companions and guides in Bursa",
+          "slug": "somuncu-baba-hamid-i-veli"
+        },
+        {
+          "evidenceType": "Madrasa Ijazah Records",
+          "name": "Cemaleddin Aksarâyî & Akmal al-Din al-Babarti",
+          "relationship": "Masters in rational, exegetical, and Hanafi legal sciences",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ibn Arabi -> Sadr al-Din al-Qunawi -> Hamza al-Fanari -> Şemseddin Molla Fenârî",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya Textual & Initiatic Transmission of Miftah al-Ghayb"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Şeyhülislâm / Şemsü'l-Mille ve'd-Dîn",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Received direct familial transmission of Qunawi's Miftah al-Ghayb and authored its canonical commentary.",
+        "isDisputed": false,
+        "role": "Philosophical Commentator & Transmitter",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Şemseddin Mehmed Molla Fenârî",
+    "originalScriptName": "شمس الدين محمد بن حمزة الفناري",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Molla Fenârî, Misbâhu'l-Üns",
+      "Molla Fenârî, Aynü'l-A'yân (Tefsîrü'l-Fâtiha)",
+      "Ibn Hajar al-Asqalani, Inbâ' al-Ghumr",
+      "Taşköprüzade, al-Shaqa'iq al-Nu'maniyya"
+    ],
+    "regionSlug": "bursa",
+    "residenceCenters": [
+      "Bursa",
+      "Cairo",
+      "Karaman"
+    ],
+    "shortSummary": "First Ottoman Shaykh al-Islam and Akbari metaphysician who synthesized Sadrian-Qunawian ontology with classical jurisprudence.",
+    "slug": "molla-fanari",
+    "teachingCenters": [
+      "Bursa"
+    ],
+    "themes": [
+      "unity-of-being",
+      "ontology-metaphysics",
+      "philosophy-mystical-thought",
+      "jurisprudence-fiqh",
+      "sufi-epistemology"
+    ],
+    "transmissionNotes": [
+      "Received Qunawi's Miftah al-Ghayb directly from his father Hamza, a disciple of Qunawi.",
+      "Transmitted Akbari metaphysics and rational sciences to the formative Ottoman ilmiye."
+    ],
+    "transmissionRoleLabel": "First Ottoman Shaykh al-Islam & Akbari Exegete",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mehmed Şemseddin bin Hamza",
+      "Ak Şeyh",
+      "Shaykh Aq Shams al-Din al-Dimashqi al-Rumi"
+    ],
+    "archiveId": "SSC-MPA-0384",
+    "biography": "Born in Damascus and trained in medicine, Akşemseddin succeeded Hacı Bayram Veli, founded the Şemsiyye-Bayramiyya branch, and advised Mehmed II during the 1453 conquest of Constantinople.",
+    "birthPlace": "Damascus, Bilad al-Sham",
+    "birthYear": 1389,
+    "birthYearApprox": false,
+    "burialLocation": "Gazi Süleyman Paşa Mosque Courtyard, Göynük (Bolu), Turkey",
+    "chronologyNote": "792–863 AH / 1389–1459 CE; counseled Mehmed II at Constantinople in 1453 before retiring to Göynük.",
+    "civilizationalImpacts": [
+      "Guided Mehmed II during 1453 and identified Abu Ayyub al-Ansari's tomb, shaping sacred Istanbul.",
+      "Founded the Sunni-orthoprax Şemsiyye branch of the Bayramiyya order across Anatolia.",
+      "Authored Maddat al-Hayat, advancing early clinical observations on invisible seeds of contagion."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1459,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Balance of Shari'a fidelity and Akbari gnosis",
+      "Spiritual unveiling (kashf) via ascetic retreat",
+      "Dual healing of bodily illness and spiritual heart",
+      "Independence of the Sufi master from state co-optation"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Universally attested",
+          "genre": "Sufi Apologetic Treatise (Arabic)",
+          "note": "Written in defense of Sufi visionary experience, divine light, and the orthodoxy of ecstatic masters.",
+          "originalTitle": "الرسالة النورية",
+          "title": "Risâletü'n-Nûriyye"
+        },
+        {
+          "attributionStatus": "Universally attested",
+          "genre": "Sufi Metaphysical Apologetic (Arabic)",
+          "note": "Refutation of Zainiyya critics accusing Ibn Arabi and Bayrami Sufis of pantheistic heresy.",
+          "originalTitle": "دفع مطاعن الصوفية",
+          "title": "Def'u Matâini's-Sûfiyye"
+        },
+        {
+          "attributionStatus": "Universally attested",
+          "genre": "Medical & Pharmacological Compendium (Turkish)",
+          "note": "Vernacular medical treatise containing the celebrated passage on diseases spreading via invisible living seeds (tohum).",
+          "originalTitle": "مادة الحياة",
+          "title": "Mâddetü'l-Hayât"
+        }
+      ],
+      "civilizationalInfluence": "Akşemseddin forged the enduring symbolic link between Ottoman imperial victory and Prophetic memory through the discovery of Eyüp Sultan's shrine, while steering the mainstream Bayramiyya toward scholarly Sunni discipline and contributing to early Ottoman vernacular medical literature.",
+      "contemporaryRelevance": "Celebrated in both Turkish history of science for his pre-microscopic theory of disease transmission and Sufi studies for maintaining spiritual autonomy vis-à-vis Sultan Mehmed II after 1453.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical & Menakıb Records",
+          "name": "İbrahim Tennûrî",
+          "relationship": "Principal khalifa in Kayseri and author of Gülzar-ı Manevi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Hamdullah Hamdi (youngest son)",
+          "relationship": "Son, disciple, and noted Ottoman mesnevi poet in Göynük",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical Letters & Chronicles",
+          "name": "Sultan Mehmed II (Fatih)",
+          "relationship": "Imperial patron and spiritual disciple during the 1453 campaign",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Following Hacı Bayram Veli's death in 1430, the Bayramiyya split between Akşemseddin's Shari'a-observant, retreat-practicing Şemsiyye branch and Ömer Dede Sikkînî's antinomian-leaning Melamiyye-i Bayramiyye branch; modern historians also caution against anachronistically overstating his 'microbe' passage while recognizing its genuine epidemiological insight.",
+        "historicalEvidence": "Autograph-tradition letters from Akşemseddin to Mehmed II preserved in the Topkapı Palace Archives, fifteenth-century chronicles (Tursun Bey), Enîsî's Menâkıb-ı Akşemseddin, and Taşköprüzade's Shaqa'iq securely document his life, 1453 counsel, discovery of Eyüp's grave, and retirement to Göynük until 863/1459.",
+        "philosophicalCommentary": "In Def'u Mata'in, Akşemseddin mounted a learned defense of Ibn Arabi, Ibn al-Farid, and Junaydian Sufism, arguing that criticisms of wahdat al-wujud stem from literalist misreadings of Sufi technical terminology.",
+        "traditionalNarrative": "Hagiographical narratives recount how he initially left Hacı Bayram in pride to seek Zain al-Din al-Khafi in Aleppo until a visionary dream brought him back in humility to Ankara, and describe him refusing Mehmed II's plea to enter khalwah himself so the young sultan would not neglect sovereign duty."
+      },
+      "extendedBiography": "Born in Damascus into the lineage of Umar al-Suhrawardi, Mehmed Şemseddin migrated to Anatolia in youth, mastered medicine and jurisprudence, and served as a mudarris in Osmancık. Entering the circle of Hacı Bayram Veli in Ankara, he became his chief successor and led the Şemsiyye branch of the Bayramiyya after 1430.\n\nDuring the 1453 siege of Constantinople, Akşemseddin counseled Sultan Mehmed II and identified the tomb of Abu Ayyub al-Ansari, shaping the sacred geography of Ottoman Istanbul. Withdrawing soon after to Göynük to avoid court patronage, he wrote Sufi treatises defending Akbari spirituality alongside Maddat al-Hayat, a medical work positing invisible seeds of disease transmission.",
+      "historicalControversies": "Engaged in doctrinal debate with Zainiyya critics in Jerusalem and Anatolia who attacked Ibn Arabi's school, and parted doctrinally from fellow Bayrami disciple Ömer Dede Sikkînî over liturgical headgear, vocal dhikr, and formal seclusion.",
+      "majorTeachings": [
+        "Authentic spiritual unveiling (kashf) must remain anchored in Prophetic law and disciplined forty-day retreat.",
+        "Akbari expressions of divine unity denote experiential annihilation of illusory otherness, not incarnationism (hulul).",
+        "The physician-sage serves creation by diagnosing both humoral contagions of the body and maladies of the nafs."
+      ],
+      "manuscriptsTextualHeritage": "Surviving archival letters in Topkapı Palace (TSMA, E. 5584) corroborate his direct correspondence with Mehmed II, alongside abundant Ottoman manuscripts of Risâletü'n-Nûriyye, Def'u Matâin, Makâmât-ı Evliyâ, and Mâddetü'l-Hayât in Istanbul collections.",
+      "philosophicalContributions": [
+        "Articulated an early Ottoman apologetic framework defending Ibn Arabi's ontology within Hanafi-Maturidi orthodoxy.",
+        "Formulated a naturalistic account of person-to-person disease contagion via minute invisible seeds (tohum) in Maddat al-Hayat."
+      ],
+      "primarySources": [
+        {
+          "citation": "Hüseyin Enîsî, Menâkıb-ı Akşemseddin (early sixteenth-century biography based on immediate Göynük witnesses).",
+          "note": "Primary biographical narrative of his training, 1453 role, and retirement.",
+          "sourceType": "Hagiography / Early Biography"
+        },
+        {
+          "citation": "Akşemseddin, Topkapı Palace Archive Letters to Sultan Mehmed II (TSMA, no. E. 5584).",
+          "note": "Original archival letter advising Mehmed II during the naval setback of the 1453 siege.",
+          "sourceType": "Archival Document"
+        },
+        {
+          "citation": "Taşköprüzade Ahmed Efendi, al-Shaqa'iq al-Nu'maniyya fi Ulama al-Dawla al-Uthmaniyya.",
+          "note": "Canonical Ottoman scholarly biography detailing his works and disciples.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Orhan F. Köprülü & Mustafa Uzun",
+          "publication": "TDV İslâm Ansiklopedisi, vol. 2",
+          "title": "Akşemseddin",
+          "year": "1989"
+        },
+        {
+          "author": "Ali İhsan Yurd & Mustafa Kaçalin",
+          "publication": "Marmara Üniversitesi İlahiyat Fakültesi Vakfı Yayınları",
+          "title": "Akşemseddin: Hayatı ve Eserleri",
+          "year": "1994"
+        },
+        {
+          "author": "H.J. Kissling",
+          "publication": "Encyclopaedia of Islam, Second Edition (EI2)",
+          "title": "Aq Shams al-Dīn",
+          "year": "1960"
+        }
+      ],
+      "spiritualPractices": [
+        "Strict arba'in (forty-day seclusion) combined with fasting and continuous dhikr.",
+        "Visionary contemplation (muraqabah) and spiritual dream interpretation."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested & Archival Consensus",
+          "name": "Hacı Bayram Veli",
+          "relationship": "Initiating pir in Ankara who designated him chief khalifa",
+          "slug": "haci-bayram-veli"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Şeyh Hamid-i Veli -> Hacı Bayram Veli -> Akşemseddin -> İbrahim Tennûrî",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Bayramiyya (Şemsiyye-i Bayramiyye Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Ak Şeyh / Tabîbü'l-Ervâh ve'l-Ebdân",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Chief khalifa of Hacı Bayram Veli and eponymous head of the Şemsiyye-Bayramiyya branch.",
+        "isDisputed": false,
+        "role": "Principal Successor & Branch Leader",
+        "slug": "bayramiyya"
+      }
+    ],
+    "name": "Akşemseddin (Mehmed Şemseddin)",
+    "originalScriptName": "آق شمس الدين محمد بن حمزة",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Akşemseddin, Risâletü'n-Nûriyye & Def'u Matâin",
+      "Akşemseddin, Mâddetü'l-Hayât",
+      "Hüseyin Enîsî, Menâkıb-ı Akşemseddin",
+      "Topkapı Archive Letter to Mehmed II (TSMA E.5584)"
+    ],
+    "regionSlug": "ankara-central-anatolia",
+    "residenceCenters": [
+      "Damascus",
+      "Amasya / Osmancık",
+      "Ankara",
+      "Istanbul",
+      "Göynük"
+    ],
+    "shortSummary": "Principal successor of Hacı Bayram Veli, pioneering Ottoman physician, and spiritual counselor to Sultan Mehmed II.",
+    "slug": "ak-shams-al-din",
+    "teachingCenters": [
+      "Beypazarı",
+      "Göynük"
+    ],
+    "themes": [
+      "khalwah-spiritual-retreat",
+      "dreams-visions",
+      "unity-of-being",
+      "political-mysticism",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Designated principal successor of Hacı Bayram Veli, founding the Şemsiyye-Bayramiyya branch.",
+      "Transmitted Bayrami khilafa to İbrahim Tennûrî and subsequent Anatolian masters."
+    ],
+    "transmissionRoleLabel": "Şemsiyye-Bayrami Master & Scholar-Physician",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abdullah İznikî",
+      "Eşrefzâde Abdullah Rûmî",
+      "İbnü'l-Eşref"
+    ],
+    "archiveId": "SSC-MPA-0385",
+    "biography": "Trained under Hacı Bayram Veli and Shaykh Hüseyin Hamevî, Eşrefoğlu Rûmî founded the Eşrefiyye Qadiri branch in İznik and authored foundational Old Anatolian Turkish Sufi works.",
+    "birthPlace": "İznik (Nicaea), Anatolia",
+    "birthYear": 1353,
+    "birthYearApprox": true,
+    "burialLocation": "Eşrefoğlu Rûmî Shrine and Mosque Complex, İznik, Turkey",
+    "chronologyNote": "Died 874 AH / 1469 CE (gravestone and chronicle consensus); traditional birth dates vary between 754/1353 and c. 779/1377.",
+    "civilizationalImpacts": [
+      "Founded the Eşrefiyye branch, spearheading Qadiri institutional expansion in Ottoman lands.",
+      "Authored Müzekki'n-Nüfûs in 1448, shaping Turkish vernacular moral and Sufi psychology.",
+      "Composed mystical hymns (ilahis) in syllabic and aruz meters sung across Ottoman tekkes."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1469,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Seven progressive stages of the nafs (atwar-i sab'a)",
+      "Vernacular tazkiyah for common believers",
+      "Synthesis of Bayrami discipline and Qadiri dhikr",
+      "Ecstatic divine love tempered by Shari'a adab"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Universally attested (dated Ramadan 852 / Nov 1448)",
+          "genre": "Vernacular Sufi Psychology & Ethics Treatise",
+          "note": "Landmark Old Anatolian Turkish prose guide to diagnosing and purifying the soul's lower states.",
+          "originalTitle": "مذكي النفوس",
+          "title": "Müzekki'n-Nüfûs"
+        },
+        {
+          "attributionStatus": "Universally attested",
+          "genre": "Sufi Order Manual",
+          "note": "Concise Turkish treatise on Ahl al-Bayt devotion, shaykh-murid adab, and the necessity of spiritual guidance.",
+          "originalTitle": "طريقتنامه",
+          "title": "Tarîkatnâme"
+        },
+        {
+          "attributionStatus": "Universally attested",
+          "genre": "Mystical Poetry Collection",
+          "note": "Collection of Turkish mystical lyrics and ilahis in the tradition of Yunus Emre reflecting ardent divine love.",
+          "originalTitle": "ديوان أشرف أوغلي رومي",
+          "title": "Dîvân-ı Eşrefoğlu Rûmî"
+        }
+      ],
+      "civilizationalInfluence": "Alongside Yazıcıoğlu Mehmed's Muhammediye, Eşrefoğlu Rûmî's Müzekki'n-Nüfûs served for five centuries as one of the premier household and lodge texts of Ottoman Turkish popular piety, while his İznik lodge served as the mother center introducing the Qadiriyya throughout western Anatolia and the Balkans.",
+      "contemporaryRelevance": "Müzekki'n-Nüfûs remains widely read in modern Turkish editions as a classic of Islamic spiritual psychology, and his hymns continue to be performed in traditional Turkish Sufi music repertoires.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Hagiographical & Lodge Succession Records",
+          "name": "Abdurrahim Tırsî",
+          "relationship": "Son-in-law, principal khalifa, and successor at the İznik Eşrefiyye lodge",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Hagiographical tradition gives his birth year as 754/1353—implying a lifespan of over 115 years—whereas modern historians note that his marriage to Hacı Bayram Veli's daughter and literary activity in 1448 point more plausibly to a birth date in the late fourteenth century (c. 1377–1390). Some ecstatic shathiyyat verses in his Divan also sparked debate among conservative jurists.",
+        "historicalEvidence": "Dated colophons of Müzekki'n-Nüfûs (852/1448), early Ottoman tabaqat (Taşköprüzade, Lami'i), Abdullah Veliyyüddin Bursevî's Menâkıb-ı Eşrefzâde, and İznik shrine records firmly attest his training under Hacı Bayram Veli and Hüseyin Hamevî, founding of the Eşrefiyye in İznik, and death in 874/1469.",
+        "philosophicalCommentary": "While rooted in ecstatic love poetry reminiscent of Yunus Emre and Hallajian motifs in his Divan, Eşrefoğlu adopted a sober, pedagogically lucid Ghazalian-Qadiri framework in Müzekki'n-Nüfûs tailored to transform the commanding ego (nafs-i ammara) into the tranquil soul (nafs-i mutma'inna).",
+        "traditionalNarrative": "Menakıb accounts relate that while studying as assistant (danişmend) to Alaeddin Ali Tûsî in Bursa, an encounter with an ecstatic dervish prompted him to abandon academic careerism for menial service at Hacı Bayram Veli's Ankara threshold before traveling to Hama."
+      },
+      "extendedBiography": "Born Abdullah in İznik to a Husayni sayyid family, Eşrefoğlu Rûmî left madrasa study in Bursa to serve Hacı Bayram Veli in Ankara, completing years of ascetic discipline and marrying his master's daughter. Hacı Bayram subsequently sent him to Hama in Syria, where Shaykh Hüseyin Hamevî conferred Qadiri initiation and khilafa upon him.\n\nReturning to İznik, Eşrefoğlu founded the Eşrefiyye branch, driving the early institutional spread of the Qadiriyya across Anatolia and Rumelia. Through his Old Anatolian Turkish prose classic Müzekki'n-Nüfûs, his manual Tarîkatnâme, and devotional hymns, he made Sufi psychology and soul-purification accessible to vernacular readers.",
+      "historicalControversies": "Summoned briefly toward Istanbul after court rumors questioned his charismatic following in İznik, he reportedly withdrew with imperial respect; later puritanical Kadızadeli preachers occasionally scrutinized ecstatic couplets in his Divan while holding Müzekki'n-Nüfûs in high esteem.",
+      "majorTeachings": [
+        "Methodical purification of the soul progresses from nafs-i ammara through lawwama and mulhima to mutma'inna via dhikr and humility.",
+        "Deliberate composition in clear spoken Turkish is a religious duty so ordinary believers are not deprived of inner ethical guidance.",
+        "Sincere love of the Prophet's family (Ahl al-Bayt) and strict observance of the Sunnah anchor every authentic tariqa."
+      ],
+      "manuscriptsTextualHeritage": "Hundreds of Ottoman manuscript copies and nineteenth-century lithograph/print editions of Müzekki'n-Nüfûs, Tarîkatnâme, and Dîvân survive across Turkish and European libraries, attesting to continuous copying from the mid-fifteenth century onward.",
+      "philosophicalContributions": [
+        "Pioneered technical psychological vocabulary in Old Anatolian Turkish prose for mapping ego-defenses, spiritual stations, and purification of the heart.",
+        "Harmonized Anatolian Bayrami asceticism with Syrian Qadiri liturgical organization into an enduring Ottoman institutional synthesis."
+      ],
+      "primarySources": [
+        {
+          "citation": "Eşrefoğlu Rûmî, Müzekki'n-Nüfûs (ed. Abdullah Uçman, Istanbul, 1996; composed 852/1448).",
+          "note": "Dated vernacular prose masterpiece on purification of the nafs.",
+          "sourceType": "Authored Sufi Treatise"
+        },
+        {
+          "citation": "Abdullah Veliyyüddin Bursevî, Menâkıb-ı Eşrefzâde (seventeenth-century Eşrefiyye hagiography).",
+          "note": "Detailed family and order chronicle recording his training in Ankara and Hama.",
+          "sourceType": "Order Hagiography (Menakıbname)"
+        },
+        {
+          "citation": "Taşköprüzade Ahmed Efendi, al-Shaqa'iq al-Nu'maniyya fi Ulama al-Dawla al-Uthmaniyya.",
+          "note": "Early Ottoman biographical notice confirming his dual Bayrami and Qadiri training.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mustafa Güneş & Abdullah Uçman",
+          "publication": "TDV İslâm Ansiklopedisi, vol. 11",
+          "title": "Eşrefoğlu Rûmî",
+          "year": "1995"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "University of North Carolina Press",
+          "title": "Mystical Dimensions of Islam",
+          "year": "1975"
+        },
+        {
+          "author": "Mustafa Kara",
+          "publication": "Dergâh Yayınları",
+          "title": "Bursa'da Tarikatlar ve Tekkeler",
+          "year": "2001"
+        }
+      ],
+      "spiritualPractices": [
+        "Vocal communal Qadiri dhikr (devran) paired with forty-day solitary retreats (arba'in).",
+        "Chanting of vernacular Turkish hymns (ilahi) to awaken longing (ishq) and contrition."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Hacı Bayram Veli",
+          "relationship": "First initiating shaykh and father-in-law in Ankara",
+          "slug": "haci-bayram-veli"
+        },
+        {
+          "evidenceType": "Classical Tabaqat & Order Records",
+          "name": "Şeyh Hüseyin Hamevî",
+          "relationship": "Qadiri master in Hama (descendant of Abd al-Qadir al-Jilani) who granted him khilafa",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Tradition",
+          "name": "Emir Sultan (early counsel in Bursa)",
+          "relationship": "Early spiritual adviser who directed him toward Hacı Bayram Veli",
+          "slug": "emir-sultan-bursa"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abd al-Qadir al-Jilani -> ... -> Şeyh Hüseyin Hamevî (Hama) -> Eşrefoğlu Rûmî -> Abdurrahim Tırsî",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Qadiriyya (Eşrefiyye Branch)"
+        },
+        {
+          "chainSummary": "Şeyh Hamid-i Veli -> Hacı Bayram Veli -> Eşrefoğlu Rûmî",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Bayramiyya Formative Training"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Pîr-i Sânî-i Kâdiriyye / Eşrefzâde",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the Eşrefiyye branch of the Qadiriyya centered in İznik.",
+        "isDisputed": false,
+        "role": "Branch Founder (Eşrefiyye)",
+        "slug": "qadiriyya"
+      },
+      {
+        "affiliationNote": "Completed eleven years of suluk and married into the family of Hacı Bayram Veli before Qadiri investiture.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "bayramiyya"
+      }
+    ],
+    "name": "Eşrefoğlu Rûmî",
+    "originalScriptName": "أشرف أوغلي عبد الله الرومي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Eşrefoğlu Rûmî, Müzekki'n-Nüfûs (1448)",
+      "Eşrefoğlu Rûmî, Tarîkatnâme & Dîvân",
+      "Abdullah Veliyyüddin Bursevî, Menâkıb-ı Eşrefzâde",
+      "Taşköprüzade, al-Shaqa'iq al-Nu'maniyya"
+    ],
+    "regionSlug": "bursa",
+    "residenceCenters": [
+      "İznik",
+      "Bursa",
+      "Ankara",
+      "Hama"
+    ],
+    "shortSummary": "Anatolian mystic-poet and founder of the Eşrefiyye Qadiri branch whose Müzekki'n-Nüfûs shaped Turkish vernacular piety.",
+    "slug": "eshrefoglu-rumi",
+    "teachingCenters": [
+      "İznik"
+    ],
+    "themes": [
+      "tazkiyah-purification",
+      "nafs-selfhood",
+      "vernacular-mystical-literature",
+      "poetry-artistic-expression",
+      "institutional-orders"
+    ],
+    "transmissionNotes": [
+      "Trained under Hacı Bayram Veli in Ankara before receiving Qadiri khilafa from Hüseyin Hamevî in Hama.",
+      "Founded the Eşrefiyye Qadiri branch in İznik and appointed Abdurrahim Tırsî as successor."
+    ],
+    "transmissionRoleLabel": "Founder of the Eşrefiyye Qadiri Branch",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Hızır Balî",
+      "Pîr-i Sânî Balım Sultan",
+      "Bâlî Sultan Dimetokavî"
+    ],
+    "archiveId": "SSC-MPA-0386",
+    "biography": "Summoned from Dimetoka to Hacıbektaş under Bayezid II around 1501, Balım Sultan centralized Bektashi governance, codified its initiatic liturgy, and instituted its celibate dervish rank.",
+    "birthPlace": "Dimetoka (Didymoteicho), Western Thrace",
+    "birthYear": 1457,
+    "birthYearApprox": true,
+    "burialLocation": "Balım Sultan Mausoleum, Hacı Bektaş Veli Complex, Nevşehir, Turkey",
+    "chronologyNote": "c. 862–923 AH / c. 1457–1517 CE (some endowment inscriptions suggest death c. 1519); installed at Hacıbektaş c. 1501 under Bayezid II.",
+    "civilizationalImpacts": [
+      "Codified the twelve-post ayin-i cem liturgy and centralized hierarchy of the Bektashiyya.",
+      "Instituted the celibate (mücerred) baba rank centered at the Hacıbektaş mother convent.",
+      "Integrated Rumelian and Anatolian heterodox dervishes into an imperial Ottoman Sufi order."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1517,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Codified twelve-post liturgical assembly (ayin-i cem)",
+      "Consecrated celibacy (mücerredlik) for lodge babas",
+      "Esoteric devotion to the Twelve Imams (tevella)",
+      "Four Gateways and Forty Stations pedagogy"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By giving durable organizational statutes, centralized leadership (dedebaba), and uniform ritual form to scattered Abdalan-ı Rum, Kalenderi, and Hurufi-inflected communities, Balım Sultan ensured the institutional survival of the Bektashiyya across the Balkans, Anatolia, and Egypt until 1826 and beyond.",
+      "contemporaryRelevance": "Honored throughout Balkan and Turkish Bektashi communities as Pir-i Sani ('the Second Founder'), his institutional and liturgical framework continues to govern Babagan Bektashi communities in Albania, North Macedonia, Kosovo, and Turkey today.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Bektashi Institutional Tradition & Shrine Records",
+          "name": "Sersem Ali Baba (later sixteenth-century Dedebaba successor)",
+          "relationship": "Institutional successor in the celibate Dedebaba lineage established by Balım Sultan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "The Bektashiyya remains divided over his genealogy and celibacy reform: the Babagan (celibate) branch considers him a spiritual son of Hacı Bektaş Veli raised by Mürsel Bali and Seyyid Ali Sultan's lodge, whereas the Çelebi branch traces biological descent from Hacı Bektaş and disputes the primacy of the celibate Dedebaba office. Historians also debate the precise extent of Hurufi symbolism absorbed under his codification.",
+        "historicalEvidence": "Ottoman imperial waqf assignments under Bayezid II, the architectural inscription on Balım Sultan's türbe at Hacıbektaş (built by Şehsuvaroğlu Ali Bey in 925/1519), and sixteenth-century archival registers verify his origin at the Seyyid Ali Sultan (Kızıldeli) zawiya in Dimetoka, transfer to Hacıbektaş around 1501, and death between 1517 and 1519.",
+        "philosophicalCommentary": "Balım Sultan translated fluid frontier antinomianism and Alid-Imami esoteric symbolism—including triadic Haqq-Muhammad-Ali devotion and the Twelve Imams—into a disciplined initiatic mystery rite compatible with Ottoman imperial governance and Janissary allegiance.",
+        "traditionalNarrative": "Bektashi sacred legend portrays his virgin birth to a Bulgarian princess who tasted honey or a miraculous flower blessed at the Kızıldeli monastery—hence the name Balım ('my honey')—and recounts how the sacred hearth lamp at Hacıbektaş ignited spontaneously upon his arrival from Thrace."
+      },
+      "extendedBiography": "Raised at the Seyyid Ali Sultan convent in Dimetoka in Thrace, Hızır Balî—known as Balım Sultan—emerged from the Abdalan-ı Rum dervish milieu of Ottoman Rumelia. Around 1501, Sultan Bayezid II installed him over the central shrine-lodge (pir evi) of Hacı Bektaş Veli in Anatolia to bring dispersed dervish communities under cohesive oversight amid rising Safavid-Qizilbash unrest.\n\nVenerated as Pir-i Sani ('the Second Founder'), Balım Sultan codified the twelve-office initiatic liturgy (ayin-i cem), defined the hierarchy culminating in the dedebaba, and instituted the celibate mücerred branch. His reforms consolidated the Bektashiyya into a disciplined Ottoman order closely linked to the Janissary corps.",
+      "historicalControversies": "His introduction of vowed celibacy, ritual ear-piercing (mengûş), ceremonial candle arrangements, and esoteric Alid-Hurufi motifs drew recurring criticism from strict Sunni Ottoman ulama while generating centuries-long jurisdictional rivalry between celibate Babagan leaders and hereditary Çelebi claimants at Hacıbektaş.",
+      "majorTeachings": [
+        "Spiritual rebirth through formal initiation (ikrar) before a recognized murshid within the congregational cem assembly.",
+        "Hierarchical progression of the seeker from muhib and dervish to baba, halifebaba, and dedebaba.",
+        "Undivided devotion to spiritual service expressed by the elite mücerred dervish rank detached from family and property ties."
+      ],
+      "manuscriptsTextualHeritage": "Balım Sultan left no signed personal treatises; his liturgical ordinances and institutional statutes are preserved in Bektashi erkânnâme manuscripts (ritual manuals), Vilâyetnâme recensions, and archival endowment deeds of the Kızıldeli and Hacıbektaş lodges.",
+      "philosophicalContributions": [
+        "Institutionalized esoteric Twelver-Alid and Anatolian frontier mystical symbolism within a regulated Sufi initiatic liturgy.",
+        "Created a self-perpetuating celibate monastic-style leadership structure unique within mainstream Ottoman tariqa organization."
+      ],
+      "primarySources": [
+        {
+          "citation": "Bektashi Erkânnâme Manuscripts (sixteenth–nineteenth-century ritual manuals attributing liturgical statutes to Balım Sultan).",
+          "note": "Primary liturgical codifications of the twelve-post ayin-i cem and mücerred rite.",
+          "sourceType": "Order Ritual Manual (Erkânnâme)"
+        },
+        {
+          "citation": "Tomb Inscription of Balım Sultan Mausoleum, Hacıbektaş (commissioned by Dulkadirid Şehsuvaroğlu Ali Bey, 925/1519).",
+          "note": "Epigraphic primary evidence dating his death and high standing at the central shrine.",
+          "sourceType": "Epigraphic Inscription"
+        },
+        {
+          "citation": "Ottoman Tapu Tahrir and Evkaf Registers for Kızıldeli (Dimetoka) and Hacıbektaş Lodges (reign of Bayezid II).",
+          "note": "Imperial fiscal and endowment documentation confirming state patronage of his lodges.",
+          "sourceType": "Ottoman Archival Register"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "John Kingsley Birge",
+          "publication": "Luzac & Co.",
+          "title": "The Bektashi Order of Dervishes",
+          "year": "1937"
+        },
+        {
+          "author": "Suraiya Faroqhi",
+          "publication": "Klaus Schwarz Verlag / Brill",
+          "title": "Der Bektaschi-Orden in Anatolien (vom späten fünfzehnten Jahrhundert bis 1826)",
+          "year": "1981"
+        },
+        {
+          "author": "Ahmet Yaşar Ocak",
+          "publication": "TDV İslâm Ansiklopedisi, vol. 5",
+          "title": "Balım Sultan",
+          "year": "1992"
+        }
+      ],
+      "spiritualPractices": [
+        "Congregational initiatic liturgy (ayin-i cem) structured around twelve symbolic ritual posts and sacred nefes hymns.",
+        "Consecrated celibacy rite (mücerred erkânı) marked by ear-piercing at the threshold of Balım Sultan's shrine."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Bektashi Lodge Tradition & Archival Context",
+          "name": "Mürsel Balî (elder of the Kızıldeli / Seyyid Ali Sultan convent in Dimetoka)",
+          "relationship": "Father or spiritual mentor at the Seyyid Ali Sultan lodge in Thrace",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hacı Bektaş Veli -> Seyyid Ali Sultan (Kızıldeli) Lodge Tradition -> Mürsel Balî -> Balım Sultan -> Babagan Dedebaba Succession",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Bektashiyya (Babagan / Mücerred Institutional Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Pîr-i Sânî (The Second Founder)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Codified the classical institutional hierarchy, liturgy, and celibate Babagan branch of the Bektashiyya around 1501.",
+        "isDisputed": false,
+        "role": "Institutional Codifier (Pir-i Sani)",
+        "slug": "bektashiyya"
+      }
+    ],
+    "name": "Balım Sultan",
+    "originalScriptName": "باليم سلطان خضر بالي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Bektashi Erkânnâme Ritual Manuscripts",
+      "Balım Sultan Türbe Inscription, Hacıbektaş (925/1519)",
+      "Ottoman Evkaf Registers of Kızıldeli & Hacıbektaş"
+    ],
+    "regionSlug": "ankara-central-anatolia",
+    "residenceCenters": [
+      "Dimetoka (Didymoteicho)",
+      "Hacıbektaş (Sulucakarahöyük)"
+    ],
+    "shortSummary": "Revered as the 'Second Founder' of the Bektashiyya, he codified the order's central hierarchy, celibate rank, and liturgy.",
+    "slug": "balim-sultan",
+    "teachingCenters": [
+      "Dimetoka",
+      "Hacıbektaş"
+    ],
+    "themes": [
+      "institutional-orders",
+      "ritual-practice",
+      "initiation-bayah",
+      "khanaqah-ribat-institutions",
+      "political-mysticism"
+    ],
+    "transmissionNotes": [
+      "Transferred from the Seyyid Ali Sultan convent in Dimetoka to head Hacıbektaş around 1501.",
+      "Established the celibate Babagan Dedebaba succession at the central Bektashi shrine."
+    ],
+    "transmissionRoleLabel": "Second Founder & Institutional Codifier of the Bektashiyya",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

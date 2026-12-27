@@ -1,0 +1,1035 @@
+[
+  {
+    "alternateNames": [
+      "Hacı Bektaş-ı Veli",
+      "Sayyid Muhammad ibn Ibrahim Ata",
+      "Hünkar Hacı Bektaş"
+    ],
+    "archiveId": "SSC-MPA-0041",
+    "biography": "Migrating from Nishapur to central Anatolia during the thirteenth-century Mongol upheavals, Haji Bektash Veli guided Turcoman communities and became the eponymous saint of the Bektashi order.",
+    "birthPlace": "Nishapur, Khurasan",
+    "birthYear": 1209,
+    "birthYearApprox": true,
+    "burialLocation": "Hacıbektaş (formerly Sulucakarahöyük), Nevşehir, Turkey",
+    "chronologyNote": "Traditional dates c. 1209–1271 CE derive from waqf registers and late medieval Anatolian chronologies; fourteenth-century sources confirm his presence around the 1240 Babai movement.",
+    "civilizationalImpacts": [
+      "Shaped Alevi-Bektashi spiritual identity, ritual culture, and vernacular devotional life across Anatolia.",
+      "Served as the patron saint of the Ottoman Janissary corps, linking frontier Sufism to imperial institutions."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1271,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Dört Kapı Kırk Makam (Four Gateways, Forty Stations)",
+      "Inner ethical purification over external formalism",
+      "Unity of sharia, tariqa, marifa, and haqiqa"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Traditionally Attributed",
+          "genre": "Mystical Treatise",
+          "note": "Originally composed in Arabic and preserved primarily through fourteenth- and fifteenth-century Anatolian Turkish translations and versifications.",
+          "originalTitle": "Maqalat",
+          "title": "Maqalat-ı Hacı Bektaş-ı Veli"
+        }
+      ],
+      "civilizationalInfluence": "Haji Bektash Veli's shrine in Sulucakarahöyük became one of the foremost pilgrimage centers of Anatolia and the Balkans. Through the formalization of the Bektashi order under Balim Sultan in the early sixteenth century and its official bond with the Ottoman Janissary corps, his legacy shaped urban military culture, rural Turcoman and Alevi religious life, and intercommunal accommodation across southeastern Europe.",
+      "contemporaryRelevance": "Venerated across modern Turkey, the Balkans, and the global Alevi-Bektashi diaspora as an exemplar of humanistic ethics, gender-inclusive communal worship, and inward moral integrity, his annual commemoration at Hacıbektaş remains a major cultural and spiritual gathering.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Hagiographical & Tabaqat Tradition",
+          "name": "Kadıncık Ana (Fatma Bacı)",
+          "relationship": "Principal spiritual custodian and host at Sulucakarahöyük",
+          "slug": null
+        },
+        {
+          "evidenceType": "Hagiographical Tradition",
+          "name": "Sarı İsmail",
+          "relationship": "Close disciple and transmitter in the Vilayetname tradition",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the extent of Haji Bektash Veli's personal adherence to Sunni-aligned Khurasani mysticism as reflected in the Maqalat versus the non-conformist Qalandari and heterodox Turcoman practices documented by Aflaki and later institutionalized in Bektashism.",
+        "historicalEvidence": "Fourteenth-century sources including Shams al-Din Ahmad Aflaki's Manaqib al-Arifin, Elvan Çelebi's Menakıbü'l-Kudsiyye, and Aşıkpaşazade's chronicle attest to Haji Bektash as a Khurasani mystic associated with Baba Ilyas al-Khurasani who settled in central Anatolia without taking up arms in the 1240 Babai uprising.",
+        "philosophicalCommentary": "The fourfold schema of Sharia, Tariqa, Marifa, and Haqiqa articulated in the Maqalat bridges classical Khurasani Sufi pedagogy with accessible vernacular moral instruction for frontier communities.",
+        "traditionalNarrative": "Bektashi hagiography codified in the late fifteenth-century Vilayetname portrays him as a miracle-working sayyid sent directly from Khurasan by Ahmad Yasawi via Luqman Paranda to spiritualize Rum and bless the early Ottoman enterprise."
+      },
+      "extendedBiography": "Born in Nishapur in Khurasan, Haji Bektash Veli migrated westward into Seljuk Anatolia during the thirteenth-century Mongol invasions and settled in Sulucakarahöyük (modern Hacıbektaş). Fourteenth-century sources, including Aflaki and Elvan Çelebi, portray him as an ecstatic Khurasani dervish associated with Baba Rasul (Baba Ilyas al-Khurasani), though he did not participate directly in the Babai revolt of 1240.\\n\\nAt his Anatolian lodge, he cultivated vernacular spiritual instruction among Turcoman pastoralists and local rural populations. The Maqalat attributed to him outlines the Four Gateways and Forty Stations of spiritual realization, while his institutional legacy was consolidated into the centralized Bektashi order by Balim Sultan around 1501.",
+      "historicalControversies": "Following the abolition of the Janissary corps in 1826, Ottoman authorities closed or reassigned many Bektashi lodges under accusations of heterodoxy, though the order revived in the late nineteenth century and persisted strongly in Albania and Anatolia. Modern historiography since Fuad Köprülü and Ahmet Yaşar Ocak has critically distinguished the thirteenth-century historical dervish from sixteenth-century Bektashi institutional theology.",
+      "majorTeachings": [
+        "Progression of the seeker through the Four Gateways (Sharia, Tariqa, Marifa, Haqiqa) and Forty Stations of ethical perfection.",
+        "Mastery over hand, tongue, and loins (eline, diline, beline sahip olmak) as the core discipline of moral self-restraint.",
+        "Recognition of divine presence within human beings and service to humanity as direct devotion to God."
+      ],
+      "manuscriptsTextualHeritage": "No autograph manuscripts survive from Haji Bektash Veli's hand. The textual tradition centers on prose and verse Turkish recensions of the Arabic Maqalat (notably Hatiboğlu's 1409 versification), minor attributed tracts such as Kitab al-Fawa'id, and the late fifteenth-century Vilayetname compiled by Uzun Firdevsi.",
+      "philosophicalContributions": [
+        "Adapted Khurasani four-stage mystical epistemology into an accessible pedagogical framework for Anatolian vernacular society.",
+        "Integrated Malamati-Qalandari inwardness with communal solidarity and social hospitality at the frontier zawiya."
+      ],
+      "primarySources": [
+        {
+          "citation": "Maqalat-ı Hacı Bektaş-ı Veli (critical ed. Esad Coşan, Ankara, 1986).",
+          "note": "Primary doctrinal treatise attributed to Haji Bektash detailing the Four Gateways and Forty Stations.",
+          "sourceType": "Attributed Treatise"
+        },
+        {
+          "citation": "Vilayetname: Manakıb-ı Hünkar Hacı Bektaş-ı Veli (ed. Abdülbaki Gölpınarlı, Istanbul, 1958).",
+          "note": "Foundational late fifteenth-century Bektashi hagiography preserving oral traditions of his Anatolian circle.",
+          "sourceType": "Hagiography"
+        },
+        {
+          "citation": "Shams al-Din Ahmad Aflaki, Manaqib al-Arifin (completed 1353).",
+          "note": "Early Mevlevi biographical source offering an external fourteenth-century perspective on Haji Bektash and Baba Rasul.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "John Kingsley Birge",
+          "publication": "Luzac & Co.",
+          "title": "The Bektashi Order of Dervishes",
+          "year": "1937"
+        },
+        {
+          "author": "Ahmet Yaşar Ocak",
+          "publication": "Türk Tarih Kurumu",
+          "title": "Babailer İsyanından Kızılbaşlığa: Anadolu'da İslam Heterodoksisinin Doğuşu ve Gelişimi",
+          "year": "2000"
+        },
+        {
+          "author": "Irène Mélikoff",
+          "publication": "Brill",
+          "title": "Hadji Bektach: un mythe et ses avatars",
+          "year": "1998"
+        }
+      ],
+      "spiritualPractices": [
+        "Communal spiritual instruction (sohbet) and shared ritual hospitality centered on the Anatolian lodge hearth.",
+        "Ethical self-examination across forty graduated stations of humility, truthfulness, and service."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Early Historical Attestation",
+          "name": "Baba Ilyas al-Khurasani (Baba Rasul)",
+          "relationship": "Anatolian Wafa'i-Babai spiritual master in Amasya",
+          "slug": null
+        },
+        {
+          "evidenceType": "Traditional Hagiography",
+          "name": "Luqman Paranda",
+          "relationship": "Khurasani teacher linking him to Ahmad Yasawi in the Vilayetname",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad Yasawi -> Luqman Paranda -> Haji Bektash Veli -> Abdal Musa -> Kaygusuz Abdal -> Balim Sultan",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Bektashiyya-Yasawiyya Traditional Chain"
+        },
+        {
+          "chainSummary": "Dede Garkın -> Baba Ilyas al-Khurasani -> Haji Bektash Veli -> Kadıncık Ana & Sulucakarahöyük Abdals",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Anatolian Wafa'i-Babai Frontier Circle"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Hünkar Hacı Bektaş-ı Veli",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous patron saint whose Sulucakarahöyük zawiya became the mother lodge of the Bektashi order formalized under Balim Sultan.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "bektashiyya"
+      },
+      {
+        "affiliationNote": "Connected in traditional Bektashi hagiography to Ahmad Yasawi via Luqman Paranda, reflecting Khurasani spiritual continuity.",
+        "isDisputed": true,
+        "role": "Traditional Khurasani Link",
+        "slug": "yasawiyya"
+      }
+    ],
+    "name": "Haji Bektash Veli",
+    "originalScriptName": "حاجی بکتاش ولی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Maqalat (attributed Arabic-Turkish mystical treatise)",
+      "Vilayetname-i Haci Bektas-i Veli (hagiography)",
+      "Aflaki, Manaqib al-Arifin (fourteenth-century notice)"
+    ],
+    "regionSlug": "ankara-central-anatolia",
+    "residenceCenters": [
+      "Nishapur",
+      "Sulucakarahöyük (Hacıbektaş)"
+    ],
+    "shortSummary": "Thirteenth-century Khurasani mystic in Anatolia and eponymous patron of the Bektashi Sufi order.",
+    "slug": "haji-bektash-veli",
+    "teachingCenters": [
+      "Sulucakarahöyük (Hacıbektaş)"
+    ],
+    "themes": [
+      "institutional-orders",
+      "maqamat-ahwal",
+      "vernacular-mystical-literature",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Linked in Bektashi hagiography to Ahmad Yasawi through Luqman Paranda and Baba Ilyas.",
+      "Institutionalized as a formal tariqa in the early sixteenth century by Balim Sultan."
+    ],
+    "transmissionRoleLabel": "Eponymous Patron of the Bektashiyya",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Derviş Yunus",
+      "Miskin Yunus",
+      "Koca Yunus"
+    ],
+    "archiveId": "SSC-MPA-0042",
+    "biography": "Active in central Anatolia during the late Seljuk transition, Yunus Emre forged Old Anatolian Turkish into a classical vehicle for Sufi metaphysics, moral self-reckoning, and divine love.",
+    "birthPlace": "Sarıköy (Eskişehir region), Central Anatolia (probable)",
+    "birthYear": 1240,
+    "birthYearApprox": true,
+    "burialLocation": "Yunusemre (Sarıköy), Eskişehir, Turkey (among multiple Anatolian shrines)",
+    "chronologyNote": "An early manuscript memorandum records his birth around 638/1240–1241 and death in 720/1320–1321 at age eighty-two; his Risalat al-Nushiyya carries the explicit Hijri composition date 707 (1307–1308 CE).",
+    "civilizationalImpacts": [
+      "Established Old Anatolian Turkish as a literary and liturgical language for Sufi poetry across Ottoman lands.",
+      "Provided the foundational repertoire of ilahi hymns sung across Turkish and Balkan Sufi gatherings."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1321,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Aşk-ı ilahi (transformative divine love)",
+      "Gönül (the human heart as throne of the Divine)",
+      "Fana of egoism and non-sectarian compassion"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Mystical Poetry Collection",
+          "note": "Critically sifted from later namesake poems by Abdülbaki Gölpınarlı and Mustafa Tatcı based on fourteenth- and fifteenth-century manuscripts.",
+          "originalTitle": "Divan-ı Yunus Emre",
+          "title": "Divan"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Didactic Masnavi",
+          "note": "Allegorical poem of nearly six hundred couplets dated 707 AH (1307–1308 CE) analyzing the struggle between intellect, ego-soul, and moral virtues.",
+          "originalTitle": "Risalat al-Nushiyya",
+          "title": "Risalat al-Nushiyya (Treatise of Good Counsel)"
+        }
+      ],
+      "civilizationalInfluence": "Yunus Emre stands as the foundational architect of Turkish mystical poetry. Using seemingly effortless spoken Anatolian diction (sahl-i mumtani), his hymns bridged elite Persianate Sufi metaphysics and popular Turcoman oral culture, entering the liturgical sama and dhikr repertoires of Halveti, Celveti, Kadiri, Mevlevi, and Bektashi lodges alike.",
+      "contemporaryRelevance": "Celebrated internationally—including a UNESCO anniversary commemoration—as a voice of universal human dignity, inward sincerity, and peace, Yunus Emre's verses remain living spiritual currency across contemporary Turkish literature, music, and global Sufi communities.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Manuscript & Poetic Tradition",
+          "name": "Aşık Yunus",
+          "relationship": "Later fourteenth/fifteenth-century namesake poet continuing the Yunus hymn tradition",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Multiple Anatolian towns claim his tomb, and rival scholarly schools interpret him variously as an urban-educated Sunni mystic steeped in Rumi and Ibn Arabi or as a rural Babai-Bektashi folk bard.",
+        "historicalEvidence": "Internal references in Yunus Emre's authentic poems establish his discipleship under Tapduk Emre, his spiritual lineage through Barak Baba and Saru Saltuk, his contemporaries including Rumi (whom he recalls seeing in gatherings), and the 1307–1308 completion date of Risalat al-Nushiyya.",
+        "philosophicalCommentary": "His lyrics render wahdat al-wujud and spiritual psychology into concrete existential imagery, portraying the fragile human heart (gönül) as the true sanctuary whose desecration invalidates outward ritual piety.",
+        "traditionalNarrative": "The Bektashi Vilayetname recounts that Yunus approached Haji Bektash Veli asking for grain during a famine rather than spiritual blessing (himmet), realized his error, and was sent for forty years of wood-carrying service at Tapduk Emre's threshold."
+      },
+      "extendedBiography": "Yunus Emre lived in central-western Anatolia, likely near Sarıköy along the Sakarya River valley, during the political fragmentation following Seljuk decline and Mongol suzerainty. According to his own verse and early Ottoman notices, he underwent prolonged spiritual discipline under Tapduk Emre, an Anatolian shaykh connected to Barak Baba and Saru Saltuk within Khurasani-Anatolian dervish networks.\\n\\nComposing his didactic Risalat al-Nushiyya in 1307–1308 and an enduring Divan in syllabic folk meter alongside quantitative prosody, Yunus translated complex concepts of tawhid, mortality, and divine love into unadorned Anatolian Turkish. Although Bektashi hagiography integrated him into Haji Bektash Veli's circle, his hymns transcended sectarian boundaries across Ottoman tekkes.",
+      "historicalControversies": "Over centuries, hundreds of poems by later dervishes named Yunus were interpolated into manuscripts of his Divan, prompting modern philological reconstruction. Sixteenth-century Ottoman Shaykh al-Islam Ebussuud Efendi also issued fatwas condemning literalist readings of certain ecstatic verses attributed to Yunus while many Ottoman ulama defended their esoteric orthodoxy.",
+      "majorTeachings": [
+        "Primacy of divine love (aşk) over dry formalism as the transformative engine of spiritual awakening.",
+        "Sanctity of the human heart (gönül) as the dwelling place of the Friend, demanding humility toward all creatures.",
+        "Moral vigilance over pride, wrath, avarice, and hypocrisy through constant remembrance of death and accountability."
+      ],
+      "manuscriptsTextualHeritage": "The oldest surviving codices containing Risalat al-Nushiyya and core Divan poems—including the Fatih, Yahya Efendi, Ritter, and Karaman manuscripts—date from the fourteenth and fifteenth centuries, preserving Old Anatolian Turkish phonology alongside growing anthologies of oral ilahi variants.",
+      "philosophicalContributions": [
+        "Naturalized Persian and Arabic Sufi technical vocabulary into indigenous Turkish poetic idioms without sacrificing metaphysical precision.",
+        "Articulated an ethical ontology centered on the broken, humble heart (gönül) as the direct locus of divine self-disclosure."
+      ],
+      "primarySources": [
+        {
+          "citation": "Yunus Emre Divanı (critical ed. Mustafa Tatcı, Ankara: Kültür Bakanlığı, 1990).",
+          "note": "Standard critical edition separating early manuscript poems from later namesake attributions.",
+          "sourceType": "Authored Text"
+        },
+        {
+          "citation": "Risalat al-Nushiyya ve Divan (ed. Abdülbaki Gölpınarlı, Istanbul, 1965).",
+          "note": "Facsimile and transcription based on the early Fatih manuscript tradition.",
+          "sourceType": "Manuscript Edition"
+        },
+        {
+          "citation": "Vilayetname-i Hacı Bektaş-ı Veli (late 15th century).",
+          "note": "Classic hagiographical narrative of Yunus Emre's initiation through Haji Bektash Veli and Tapduk Emre.",
+          "sourceType": "Hagiography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Fuad Köprülü",
+          "publication": "University of Texas Press (trans. Gary Leiser & Robert Dankoff)",
+          "title": "Early Mystics in Turkish Literature",
+          "year": "2006"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "University of North Carolina Press",
+          "title": "Mystical Dimensions of Islam",
+          "year": "1975"
+        },
+        {
+          "author": "Talat Sait Halman",
+          "publication": "Indiana University Turkish Studies",
+          "title": "Yunus Emre and His Mystical Poetry",
+          "year": "1981"
+        }
+      ],
+      "spiritualPractices": [
+        "Chanting of vernacular devotional hymns (ilahi) during communal dhikr and contemplative gatherings.",
+        "Ascetic service (hizmet) at the dervish lodge combined with inward remembrance and self-effacement (miskinlik)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Verse & Historical Consensus",
+          "name": "Tapduk Emre",
+          "relationship": "Initiating spiritual master praised directly in Yunus Emre's poems",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Saru Saltuk -> Barak Baba -> Tapduk Emre -> Yunus Emre",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Anatolian Qalandari-Babai Poetic Attestation"
+        },
+        {
+          "chainSummary": "Haji Bektash Veli -> Tapduk Emre -> Yunus Emre",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Bektashi Hagiographical Attribution"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Derviş Yunus",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Disciple of Tapduk Emre (linked in Yunus's own verse to Barak Baba and Saru Saltuk); retrospectively incorporated into the Bektashi tradition via the Vilayetname.",
+        "isDisputed": true,
+        "role": "Retrospective Attribution",
+        "slug": "bektashiyya"
+      }
+    ],
+    "name": "Yunus Emre",
+    "originalScriptName": "یونس امره",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Divan-ı Yunus Emre (collected mystical lyrics)",
+      "Risalat al-Nushiyya (didactic masnavi dated 1307–1308)",
+      "Vilayetname-i Hacı Bektaş-ı Veli (hagiographical notice)"
+    ],
+    "regionSlug": "ankara-central-anatolia",
+    "residenceCenters": [
+      "Sarıköy (Sakarya Valley)",
+      "Karaman (disputed)"
+    ],
+    "shortSummary": "Pioneering Anatolian Sufi poet whose vernacular Turkish lyrics articulated divine love and human dignity.",
+    "slug": "yunus-emre",
+    "teachingCenters": [
+      "Sakarya Valley (Central Anatolia)"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "poetry-artistic-expression",
+      "vernacular-mystical-literature",
+      "qalb-spiritual-heart"
+    ],
+    "transmissionNotes": [
+      "Initiated by the Anatolian master Tapduk Emre within the Barak Baba and Saru Saltuk circle.",
+      "Later claimed retrospectively by Bektashi, Halveti, and Mevlevi hagiographical traditions."
+    ],
+    "transmissionRoleLabel": "Vernacular Master of Anatolian Sufi Verse",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Mahmud ibn Fazlullah",
+      "Şeyh Mahmud-ı Üsküdari",
+      "Aziz Mahmud Hüdayi"
+    ],
+    "archiveId": "SSC-MPA-0043",
+    "biography": "Trained as an Ottoman jurist before renouncing judicial office under Üftade in Bursa, Aziz Mahmud Hüdayi established the Celvetiyye order in Üsküdar and counseled multiple Ottoman sultans.",
+    "birthPlace": "Şereflikoçhisar, Central Anatolia",
+    "birthYear": 1541,
+    "birthYearApprox": false,
+    "burialLocation": "Aziz Mahmud Hüdayi Complex, Üsküdar, Istanbul, Turkey",
+    "chronologyNote": "Born 948/1541 in Şereflikoçhisar, initiated by Üftade in Bursa in 984/1577, and died in Safar 1038/October 1628 in Üsküdar with exact dates preserved in autograph and court records.",
+    "civilizationalImpacts": [
+      "Guided Ottoman court spirituality as advisor to Sultans Murad III, Ahmed I, and Osman II in Istanbul.",
+      "Built the Üsküdar charitable complex integrating soup kitchens, liturgical music, and manuscript scholarship."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1628,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Celvet (divine manifestation within worldly service)",
+      "Synthesis of Sharia observance and Sufi inner life",
+      "Fana in the shaykh and prophetic emulation"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Spiritual Diary & Conversations",
+          "note": "Detailed Arabic record of his daily visions, dream interpretations, and spiritual instruction under Üftade in Bursa between 1577 and 1580.",
+          "originalTitle": "Waqi'at-i Hudayi",
+          "title": "Vakıat-ı Hüdayi"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Mystical Poetry Collection",
+          "note": "Turkish devotional poems and ilahi hymns widely set to Ottoman classical modes in Sufi ceremonies.",
+          "originalTitle": "Divan-ı İlahiyat",
+          "title": "Divan-ı İlahiyat"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Ethical & Sufi Treatise",
+          "note": "Arabic treatise synthesizing Quranic-Prophetic ethics with Sufi purification of the soul.",
+          "originalTitle": "Jami' al-Fada'il wa-Qami' al-Radha'il",
+          "title": "Camiu'l-fezail ve kamiu'r-rezail"
+        }
+      ],
+      "civilizationalInfluence": "Aziz Mahmud Hüdayi transformed the Celvetiyye into one of imperial Istanbul's most prestigious urban Sufi orders. Bridging high madrasa learning, courtly advisory authority, charitable waqf governance, and accessible vernacular hymnody, his Üsküdar lodge nurtured leading Ottoman composers, calligraphers, statesmen, and later Celveti masters such as İsmail Hakkı Bursevi.",
+      "contemporaryRelevance": "His restored Üsküdar külliye remains one of Istanbul's busiest spiritual, charitable, and educational centers, while his Vakıat continues to draw international scholarly attention as one of the richest first-person ego-documents in early modern Islamic mysticism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Archival Record",
+          "name": "Şaban Dede (Mukim Şaban Efendi)",
+          "relationship": "Designated khalifa and successor at the Üsküdar Celveti lodge",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Archival Record",
+          "name": "Sultan Ahmed I",
+          "relationship": "Ottoman ruler who sought Hüdayi's spiritual counsel and dream interpretations",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians examine how Hüdayi balanced Akbari metaphysical concepts inherited from Üftade with scrupulous Sunni legalism during the rising seventeenth-century Kadızadeli polemics in Istanbul.",
+        "historicalEvidence": "Autograph manuscripts in Istanbul libraries (especially Hacı Selim Ağa Library), Ottoman imperial waqf deeds, correspondence with Sultans Murad III and Ahmed I, and his dated Arabic diary Vakıat provide exceptionally dense archival documentation of his career.",
+        "philosophicalCommentary": "Hüdayi conceptualized celvet not as abandonment of contemplative inwardness, but as the mature return from halvet (retreat) into society clothed with divine attributes for public service and guidance.",
+        "traditionalNarrative": "Popular Istanbul lore highlights his dramatic act of selling liver in the markets of Bursa wearing his judicial robes to crush scholarly pride at Üftade's command, as well as his miraculous protection of travelers crossing the Bosphorus."
+      },
+      "extendedBiography": "Born in Şereflikoçhisar and educated at Istanbul's leading madrasas, Aziz Mahmud Hüdayi served as a scholar and deputy judge in Edirne, Cairo, Damascus, and Bursa. In 1577, an encounter with the Bayrami master Mehmed Muhyiddin Üftade prompted him to resign his judicial post, divest his possessions, and complete three years of rigorous ascetic training recorded in his Arabic diary, the Vakıat.\\n\\nSettling in Üsküdar, Istanbul, he founded his major Sufi complex in 1595 and articulated the Celvetiyye path, emphasizing spiritual presence with God amid active social engagement (celvet) following seclusion (halvet). Revered across social strata, he preached at the Sultan Ahmed Mosque's inauguration, composed widely sung Turkish hymns, and authored over thirty Arabic and Turkish treatises.",
+      "historicalControversies": "While puritanical preachers criticized Sufi music and royal patronage in seventeenth-century Istanbul, Hüdayi's impeccable credentials as a trained qadi and hadith scholar insulated the Celvetiyye from state repression and positioned him as an orthodox mediator between palace, ulama, and tekke.",
+      "majorTeachings": [
+        "Complementarity of halvet (contemplative seclusion) and celvet (re-emergence into society saturated with divine awareness).",
+        "Radical humility achieved by breaking the subtle pride of learning, rank, and asceticism through service to the poor.",
+        "Integration of outward Prophetic Sunna with continuous remembrance of God (dhikr) and dream-vision introspection."
+      ],
+      "manuscriptsTextualHeritage": "Over thirty authentic Arabic and Turkish works by Hüdayi survive, many in autograph or author-supervised copies housed at the Hacı Selim Ağa and Süleymaniye libraries in Istanbul, including the multi-volume Vakıat, Tarikatname, Nefaisü'l-mecalis, and Divan-ı İlahiyat.",
+      "philosophicalContributions": [
+        "Formulated a systematic Ottoman theology of celvet reconciling Ibn Arabi's ontology of divine manifestation with Sunni juridical sobriety.",
+        "Pioneered first-person phenomenological documentation of Sufi dream interpretation and master-disciple psychology in the Vakıat."
+      ],
+      "primarySources": [
+        {
+          "citation": "Aziz Mahmud Hüdayi, Waqi'at (MS Hacı Selim Ağa Library, Hüdayi Efendi 249–250).",
+          "note": "Autograph-tradition Arabic diary recording his spiritual training under Üftade and subsequent visions.",
+          "sourceType": "Autograph Manuscript Tradition"
+        },
+        {
+          "citation": "Aziz Mahmud Hüdayi, Divan-ı İlahiyat (ed. Mustafa Tatcı & Musa Yıldız, Istanbul, 2005).",
+          "note": "Critical edition of his Turkish mystical hymns.",
+          "sourceType": "Authored Text"
+        },
+        {
+          "citation": "Nev'izade Atayi, Hada'iq al-Haqa'iq fi Takmilat al-Shaqa'iq (17th century).",
+          "note": "Near-contemporary Ottoman biographical dictionary documenting Hüdayi's scholarly and Sufi career.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hasan Kamil Yılmaz",
+          "publication": "Erkam Yayınları",
+          "title": "Azîz Mahmûd Hüdâyî: Hayatı, Eserleri, Tarîkatı",
+          "year": "1999"
+        },
+        {
+          "author": "Derin Terzioğlu",
+          "publication": "Studia Islamica",
+          "title": "Man in the Image of God in the Image of the Times: Sufi Self-Narratives and the Diary of Niyazi-i Mısri",
+          "year": "2002"
+        },
+        {
+          "author": "Alexandre Papas",
+          "publication": "Brill (Encyclopaedia of Islam, THREE)",
+          "title": "Aziz Mahmud Hüdayi",
+          "year": "2015"
+        }
+      ],
+      "spiritualPractices": [
+        "Audible communal remembrance (ism-i celal dhikr) accompanied by measured Celveti ilahi chanting.",
+        "Systematic recording and shaykh-guided interpretation of dreams and waking visionary states (vakıa)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Diary & Archival Consensus",
+          "name": "Mehmed Muhyiddin Üftade",
+          "relationship": "Initiating Bayrami-Celveti master in Bursa (1577–1580)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Madrasa & Sufi Biographical Record",
+          "name": "Nazırzade Ramazan Efendi",
+          "relationship": "Academic patron and early Halveti-aligned mentor in Istanbul, Cairo, and Bursa",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hacı Bayram-ı Veli -> Akşemseddin -> İbrahim Tennuri -> Hızır Dede -> Muhyiddin Üftade -> Aziz Mahmud Hüdayi -> Şaban Dede -> İsmail Hakkı Bursevi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Celvetiyya-Bayramiyya Chain"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Kutbü'l-Aktab Hüdayi Hazretleri",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Systematized and gave institutional form to the Celvetiyye order out of the Bayrami heritage of his master Mehmed Muhyiddin Üftade.",
+        "isDisputed": false,
+        "role": "Institutional Founder",
+        "slug": "celvetiyya"
+      }
+    ],
+    "name": "Aziz Mahmud Hudayi",
+    "originalScriptName": "عزيز محمود هدائى",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Vakıat-ı Hüdayi (Arabic spiritual diary under Üftade)",
+      "Divan-ı İlahiyat (Turkish devotional hymns)",
+      "Camiu'l-fezail ve kamiu'r-rezail (ethical treatise)"
+    ],
+    "regionSlug": "istanbul",
+    "residenceCenters": [
+      "Şereflikoçhisar",
+      "Edirne",
+      "Cairo",
+      "Bursa",
+      "Üsküdar (Istanbul)"
+    ],
+    "shortSummary": "Ottoman scholar, poet, and founder of the Celvetiyye order who guided sultans from his Üsküdar lodge.",
+    "slug": "aziz-mahmud-hudayi",
+    "teachingCenters": [
+      "Bursa",
+      "Üsküdar (Istanbul)"
+    ],
+    "themes": [
+      "institutional-orders",
+      "political-mysticism",
+      "tazkiyah-purification",
+      "poetry-artistic-expression",
+      "dreams-visions"
+    ],
+    "transmissionNotes": [
+      "Initiated in Bursa by Mehmed Muhyiddin Üftade, carrying forward the Bayramiyye heritage.",
+      "Institutionalized the Celvetiyye branch at his Üsküdar dargah in imperial Istanbul."
+    ],
+    "transmissionRoleLabel": "Founder of the Celvetiyye Order",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mehmed Niyazi-i Mısri",
+      "Şeyh Mısri Efendi",
+      "Malatyalı Mehmed ibn Ali"
+    ],
+    "archiveId": "SSC-MPA-0044",
+    "biography": "Educated in Malatya and Cairo before initiation under Ümmi Sinan, Niyazi-i Mısri led a Halveti lodge in Bursa, composed classic Akbari Turkish poetry, and endured repeated exile on Lemnos.",
+    "birthPlace": "Aspuzu (Soğanlı), Malatya, Eastern Anatolia",
+    "birthYear": 1618,
+    "birthYearApprox": false,
+    "burialLocation": "Lemnos (Limni) Island, Greece",
+    "chronologyNote": "Born 12 Rabi' I 1027 (9 March 1618) in Aspuzu near Malatya and died in exile at dawn on Wednesday, 20 Rajab 1105 (16 March 1694) on the Aegean island of Lemnos.",
+    "civilizationalImpacts": [
+      "Defended Sufi metaphysics and audible dhikr against Kadızadeli puritanism in seventeenth-century Ottoman society.",
+      "Enriched Ottoman Turkish mystical literature through his Divan-ı İlahiyat and esoteric prose commentaries."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1694,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Wahdat al-wujud in Akbari poetic exegesis",
+      "Seven stages of the soul (atwar-i sab'a)",
+      "Esoteric science of letters (ilm al-huruf)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Mystical Poetry Collection",
+          "note": "Celebrated anthology of Turkish aruz and syllabic lyrics blending Yunus Emre's clarity with Ibn Arabi's metaphysics.",
+          "originalTitle": "Divan-ı İlahiyat",
+          "title": "Divan-ı İlahiyat-ı Niyazi-i Mısri"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Mystical Treatise",
+          "note": "Turkish prose compendium expounding Sharia, Tariqa, Haqiqa, and the spiritual psychology of the soul.",
+          "originalTitle": "Mawa'id al-'Irfan wa-'Awa'id al-Ihsan",
+          "title": "Mevaidü'l-irfan ve avaidü'l-ihsan"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Autobiographical Notebook & Esoteric Diary",
+          "note": "Autograph journal compiled during exile on Lemnos recording personal trials, political critiques, visions, and Hurufi calculations.",
+          "originalTitle": "Majmu'a-yi Kalimat-i Qudsiyya",
+          "title": "Mecmua-i Kelimat-ı Kudsiyye (Niyazi-i Mısri's Diary)"
+        }
+      ],
+      "civilizationalInfluence": "Niyazi-i Mısri became one of the two most widely sung mystical poets of Ottoman Turkish culture alongside Yunus Emre. His Mısriyye sub-branch of the Halvetiyye thrived in Bursa, Istanbul, Edirne, and the Aegean islands, while later Sufi thinkers such as Seyyid Muhammed Nurü'l-Arabi wrote extensive Akbari commentaries on his poems.",
+      "contemporaryRelevance": "Studied closely by modern historians of early modern subjectivity for his remarkably candid autograph diaries, Niyazi-i Mısri remains a touchstone in Turkish devotional music and philosophical Sufism as a principled conscience who spoke truth to imperial power.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Biographical Record",
+          "name": "Şeyh Kasım Çelebi",
+          "relationship": "Adopted spiritual son and deputy at the Bursa Mısri lodge",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Compendium",
+          "name": "Kavala Şeyhi Mustafa Efendi",
+          "relationship": "Authorized Mısriyye khalifa and early transmitter",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars debate whether Mısri's late esoteric writings on the prophetic aspect (nübüvvet) of Hasan and Husayn and his apocalyptic letter-mysticism reflected messianic political dissent against the Köprülü regime or internal Akbari-cifr visionary hermeneutics.",
+        "historicalEvidence": "Autograph diaries preserved in Bursa (İnebey Manuscript Library), Ottoman imperial decrees (mühimme defterleri) ordering his banishment to Rhodes and Lemnos, and İbrahim Rakım's intimate biography Vakıat-ı Niyazi-i Mısri offer precise eyewitness testimony to his teachings and exiles.",
+        "philosophicalCommentary": "Synthesizing Ibn Arabi's ontology with the Halveti scheme of the sevenfold ascent of the soul (atwar-i sab'a), Mısri treated poetic paradox and Quranic ta'wil as transformative instruments for awakening the Muhammadan reality within the seeker.",
+        "traditionalNarrative": "Mısriyye hagiography venerates him as a fearless pole of sanctity whose chains in Lemnos were honored at his island shrine and whose warnings regarding corrupt viziers and military setbacks proved prophetic."
+      },
+      "extendedBiography": "Born Mehmed in Aspuzu near Malatya, Niyazi-i Mısri studied jurisprudence, theology, and Sufism in Diyarbakır, Mardin, Baghdad, and Cairo's al-Azhar—earning the epithet Mısri—before returning to Anatolia. In 1646 he became a disciple of the Halveti-Ahmedi master Ümmi Sinan in Elmalı, receiving investiture as khalifa in 1655 and establishing a vibrant dergah in Bursa in 1669.\\n\\nA fearless critic of Kadızadeli anti-Sufi preachers and Ottoman administrative corruption, Mısri combined Ibn Arabi's metaphysics with esoteric Hurufi and apocalyptic reflections on the spiritual rank of Hasan and Husayn. His political candor and bold esoteric sermons led Grand Vizier Köprülü circles to banish him repeatedly to Rhodes and Lemnos, where he died in exile in 1694.",
+      "historicalControversies": "Clashing sharply with the puritanical court preacher Vani Mehmed Efendi and Grand Viziers Fazıl Ahmed and Fazıl Mustafa Köprülü, Mısri was exiled first to Rhodes (1673) and later for over fifteen years to Lemnos (1677–1692, and again 1693–1694) after refusing state orders to abandon public marches and controversial esoteric teachings.",
+      "majorTeachings": [
+        "Purification of the soul through seven ascending stations (atwar-i sab'a) anchored in the seven divine names of the Halveti path.",
+        "Realization of wahdat al-wujud wherein all phenomenal multiplicity is beheld as the self-disclosure (tajalli) of the One Real.",
+        "Defense of sama, devran (circular dhikr), and esoteric Quranic exegesis against literalist anti-Sufi polemicists."
+      ],
+      "manuscriptsTextualHeritage": "Over thirty Arabic and Turkish works survive in dense manuscript circulation across Bursa and Istanbul, including his autograph Lemnos notebooks (Bursa İnebey Library, Orhan 690), Risale-i Devriyye, Risale-i Es'ile ve Ecvibe-i Mutasavvıfane, Tefsir-i Fatiha, and his celebrated Divan.",
+      "philosophicalContributions": [
+        "Articulated cyclical cosmology (devriyye)—tracing the soul's descent from divine unity through elemental realms and its conscious return in the Perfect Human—in classic Ottoman verse.",
+        "Integrated Akbari metaphysics with seventeenth-century Ottoman political critique and first-person visionary diary writing."
+      ],
+      "primarySources": [
+        {
+          "citation": "Niyazi-i Mısri, Mecmua-i Kelimat-ı Kudsiyye (MS Bursa İnebey Library, Orhan 690).",
+          "note": "Autograph diary and esoteric miscellany written during exile on Lemnos.",
+          "sourceType": "Autograph Manuscript"
+        },
+        {
+          "citation": "Niyazi-i Mısri Divanı (critical ed. Kenan Erdoğan, Ankara, 1998).",
+          "note": "Critical scholarly edition of his collected Turkish mystical poetry.",
+          "sourceType": "Authored Text"
+        },
+        {
+          "citation": "İbrahim Rakım Efendi, Vakıat-ı Niyazi-i Mısri (early 18th century).",
+          "note": "Primary biographical account composed by one of his direct disciples in Bursa.",
+          "sourceType": "Biographical Memoir"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mustafa Aşkar",
+          "publication": "İnsan Yayınları",
+          "title": "Niyâzî-i Mısrî ve Tasavvuf Anlayışı",
+          "year": "1998"
+        },
+        {
+          "author": "Derin Terzioğlu",
+          "publication": "Harvard University (Ph.D. Dissertation)",
+          "title": "Sufi and Dissident in the Ottoman Empire: Niyazi-i Mısri (1618–1694)",
+          "year": "1999"
+        },
+        {
+          "author": "Abdülbaki Gölpınarlı",
+          "publication": "Şarkiyat Mecmuası",
+          "title": "Niyâzî-i Mısrî",
+          "year": "1972"
+        }
+      ],
+      "spiritualPractices": [
+        "Halveti devran (rhythmic communal remembrance of the Seven Divine Names) accompanied by ilahi recitation.",
+        "Forty-day solitary retreats (erba'in/halvet) paired with dream analysis and letter-science contemplation."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical & Historical Consensus",
+          "name": "Elmalılı Ümmi Sinan (Yusuf Sinan Efendi)",
+          "relationship": "Initiating Halveti-Ahmedi master in Elmalı and Uşak (1646–1655)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical Account",
+          "name": "Şeyh Hüseyin Malati",
+          "relationship": "Early Halveti instructor in Malatya prior to Mısri's travels to Cairo",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Yiğitbaşı Veli Ahmed Şemseddin -> Ramazan Mahfi -> Elmalılı Eroğlu Nuri -> Ümmi Sinan -> Niyazi-i Mısri -> Kasım Çelebi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khalwatiyya-Ahmediyya-Misriyya Chain"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Pir Niyazi-i Mısri",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Authorized khalifa of the Ahmediyye branch under Ümmi Sinan and eponym of the Mısriyye sub-branch of the Halvetiyye in Bursa.",
+        "isDisputed": false,
+        "role": "Branch Eponym & Master",
+        "slug": "khalwatiyya"
+      },
+      {
+        "affiliationNote": "Major seventeenth-century Ottoman exponent and poetic interpreter of Ibn Arabi's school of wahdat al-wujud.",
+        "isDisputed": false,
+        "role": "Metaphysical Exponent",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Niyazi Misri",
+    "originalScriptName": "نيازى مصرى",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Divan-ı İlahiyat (collected Turkish mystical poems)",
+      "Mevaidü'l-irfan ve avaidü'l-ihsan (mystical essays)",
+      "Mecmua-i Kelimat-ı Kudsiyye (autobiographical diary)"
+    ],
+    "regionSlug": "bursa",
+    "residenceCenters": [
+      "Malatya",
+      "Cairo",
+      "Elmalı",
+      "Uşak",
+      "Bursa",
+      "Lemnos"
+    ],
+    "shortSummary": "Seventeenth-century Ottoman Halveti master, Akbari metaphysician, and visionary Turkish mystical poet.",
+    "slug": "niyazi-misri",
+    "teachingCenters": [
+      "Uşak",
+      "Bursa",
+      "Lemnos"
+    ],
+    "themes": [
+      "unity-of-being",
+      "poetry-artistic-expression",
+      "quranic-esoteric-exegesis",
+      "nafs-selfhood"
+    ],
+    "transmissionNotes": [
+      "Received Halveti Ahmediyye khilafa from Elmalılı Ümmi Sinan after nine years of training.",
+      "Founded the Mısriyye sub-branch of the Halvetiyye centered at his Bursa dergah."
+    ],
+    "transmissionRoleLabel": "Master of the Halveti-Mısriyye Tradition",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Diya al-Din Khalid al-Shahrazuri",
+      "Mevlana Halid-i Bağdadi",
+      "Khalid al-Naqshbandi al-Mujaddidi"
+    ],
+    "archiveId": "SSC-MPA-0045",
+    "biography": "Born in Shahrazur and initiated in Delhi by Shah Ghulam Ali, Mawlana Khalid al-Baghdadi established the Naqshbandiyya-Khalidiyya across Iraq, Anatolia, and Syria before settling in Damascus.",
+    "birthPlace": "Qaradagh (Shahrazur region), near Sulaymaniyya, Iraqi Kurdistan",
+    "birthYear": 1779,
+    "birthYearApprox": false,
+    "burialLocation": "Mount Qasiyun (Salihiyya), Damascus, Syria",
+    "chronologyNote": "Born around 1193/1779 in Qaradagh, traveled to Delhi in 1224/1809–1810, settled in Damascus in 1238/1823, and died there during the plague on 13 Dhu al-Qa'da 1242 (9 June 1827).",
+    "civilizationalImpacts": [
+      "Catalyzed Naqshbandiyya-Khalidiyya expansion across Ottoman, Caucasian, and Southeast Asian Muslim societies.",
+      "Aligned Sufi spiritual renewal with Sunni legal scholarship, shaping modern Islamic reform and social resilience."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1827,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Rabita (contemplative heart-bond with the master)",
+      "Strict adherence to Sunni Sharia and Prophetic Sunna",
+      "Silent heart remembrance (dhikr-i khafi) and khalwa"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Doctrinal & Methodological Treatise",
+          "note": "Arabic legal and mystical defense of rabita (visualizing the spiritual master for heart concentration) within Sunni orthodoxy.",
+          "originalTitle": "Risala fi Ithbat al-Rabita",
+          "title": "Risala fi Ithbat al-Rabita"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Epistolary Collection",
+          "note": "Arabic and Persian letters instructing deputies and scholars on Sharia compliance, Naqshbandi dhikr, and social discipline.",
+          "originalTitle": "Maktubat-i Mawlana Khalid (Bughyat al-Wajid)",
+          "title": "Bughyat al-Wajid fi Maktubat Mawlana Khalid"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Sufi Manual & Poetry",
+          "note": "Persian mystical divan and practical manual (Risala-yi Khalidiyya) detailing the etiquette of silent remembrance and khatm-i khwajagan.",
+          "originalTitle": "Divan-i Mawlana Khalid & Risala fi Adab al-Dhikr",
+          "title": "Divan-i Mawlana Khalid & Risala-yi Khalidiyya"
+        }
+      ],
+      "civilizationalInfluence": "Mawlana Khalid built the most dynamic Sufi reform network of the nineteenth-century Ottoman world. Through Kurdish, Arab, Turkish, Daghestani, and Malay-Indonesian deputies centered in Baghdad, Istanbul, Damascus, and Mecca, the Khalidiyya galvanized Sunni scholarly renewal, inspired anticolonial resistance movements in the Caucasus and Kurdistan, and shaped modern Turkish and Syrian religious institutions.",
+      "contemporaryRelevance": "The Naqshbandiyya-Khalidiyya remains one of the largest living Sufi traditions globally, extending from Damascus, Kurdistan, and Turkey to Malaysia and Indonesia, while Mawlana Khalid's synthesis of rigorous fiqh scholarship and contemplative discipline remains central to contemporary studies of Islamic modernity.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Epistolary Record",
+          "name": "Abdallah al-Harawi (Shaykh Abdallah Şemdini)",
+          "relationship": "Senior Kurdish khalifa in Nehri and ancestor of major Anatolian-Kurdish Khalidi lines",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Biographical Record",
+          "name": "Ibn Abidin (Muhammad Amin ibn Umar)",
+          "relationship": "Foremost late Hanafi jurist of Damascus who joined Mawlana Khalid's circle and defended him legally",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Epistolary Record",
+          "name": "Isma'il al-Shirwani",
+          "relationship": "Khalifa who transmitted the Khalidiyya into Daghestan and the Caucasian renewal movement",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians debate the political intentions behind Mawlana Khalid's directive to pray for the survival of the Ottoman Sultanate against European powers and Wahhabi challenges, weighing quietist ulama loyalism against activist socio-religious mobilization.",
+        "historicalEvidence": "Extensive Arabic and Persian letters collected by his nephew As'ad Sahib (Bughyat al-Wajid), Ottoman administrative correspondence, his Delhi ijaza from Shah Ghulam Ali dated 1810, and contemporary Damascene notices by Ibn Abidin verify his itinerary, teachings, and deputy appointments.",
+        "philosophicalCommentary": "Continuing Ahmad Sirhindi's Mujaddidi emphasis on subordinating ecstatic states to Prophetic law, Mawlana Khalid institutionalized forty-day khalwa retreats and exclusive rabita focused on himself to preserve doctrinal cohesion across a transregional network.",
+        "traditionalNarrative": "Khalidi biographical accounts recount spiritual intimations during his Mecca pilgrimage pointing him eastward toward India, and describe how Shah Ghulam Ali set him to humble menial service at the Delhi khanaqah before unveiling lofty Mujaddidi stations within months."
+      },
+      "extendedBiography": "Born into the Mikaili Kurdish tribe near Sulaymaniyya, Diya al-Din Khalid al-Shahrazuri mastered Shafi'i jurisprudence, kalam, and Persian poetry in Iraqi madrasas. Seeking spiritual realization after his 1805 pilgrimage, he traveled overland to Delhi in 1809, where Shah Ghulam Ali Dihlavi conferred full khilafa upon him in the Naqshbandiyya-Mujaddidiyya alongside Qadiri, Suhrawardi, Kubrawi, and Chishti authorizations.\\n\\nReturning to Iraq in 1811, Mawlana Khalid taught in Sulaymaniyya and Baghdad before settling permanently in Damascus in 1823 until his death from plague in 1827. Insisting on strict Sunni legal observance, silent dhikr, intensive retreats, and contemplative rabita, he deputized over sixty ulama-khalifas who made the Khalidiyya the foremost Sufi network of the late Ottoman Empire.",
+      "historicalControversies": "Upon returning from Delhi, Mawlana Khalid faced sharp polemics from rival shaykhs in Sulaymaniyya and Baghdad who accused his emphasis on exclusive rabita of innovation; eminent jurists including Ibn Abidin in Damascus authored treatises refuting the charges and affirming his Sunni orthodoxy.",
+      "majorTeachings": [
+        "Uncompromising conformity to Sunni Sharia and Prophetic Sunna as the indispensable criterion of authentic sainthood.",
+        "Practice of rabita (binding the heart in meditative concentration to the perfected guide) alongside silent heart dhikr.",
+        "Revitalization of intensive secluded retreat (khalwa/arba'iniyya) within the Naqshbandi path to accelerate inner purification."
+      ],
+      "manuscriptsTextualHeritage": "Mawlana Khalid's corpus comprises Arabic legal-theological glosses (including his commentary on Sialkoti and Aqaid al-Adudiyya), his Persian Divan printed in Istanbul in 1844, treatises on rabita and adab al-dhikr, and over a hundred authenticated Arabic and Persian letters preserved in Istanbul, Baghdad, and Damascus manuscripts.",
+      "philosophicalContributions": [
+        "Reconfigured Indian Mujaddidi spiritual methodology for Ottoman madrasa-trained ulama by fusing Sunni scholastic theology with concentrated contemplative psychology.",
+        "Developed centralized organizational cohesion through direct rabita and standardized khatm-i khwajagan manuals across geographically dispersed deputies."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad As'ad Sahib (ed.), Bughyat al-Wajid fi Maktubat Hadrat Mawlana Khalid (Damascus, 1915).",
+          "note": "Foundational printed collection of Mawlana Khalid's Arabic correspondence with deputies and Ottoman officials.",
+          "sourceType": "Authored Epistles"
+        },
+        {
+          "citation": "Mawlana Khalid al-Baghdadi, Risala fi Ithbat al-Rabita (Istanbul, 1867).",
+          "note": "Primary doctrinal treatise justifying the practice of spiritual rabita through Quran, Hadith, and Sufi precedent.",
+          "sourceType": "Authored Text"
+        },
+        {
+          "citation": "Uthman ibn Sanad al-Basri, Asfa al-Mawarid min Salsal Ahwal al-Imam Khalid (Cairo, 1895).",
+          "note": "Contemporary Iraqi biographical work written during Mawlana Khalid's lifetime.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Butrus Abu-Manneh",
+          "publication": "International Journal of Middle East Studies",
+          "title": "The Naqshbandiyya-Mujaddidiyya in the Ottoman Lands in the Early 19th Century",
+          "year": "1982"
+        },
+        {
+          "author": "Albert Hourani",
+          "publication": "Cambridge University Press (The Emergence of the Modern Middle East)",
+          "title": "Sufism and Modern Islam: Mawlana Khalid and the Naqshbandi Order",
+          "year": "1981"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Journal of the History of Sufism",
+          "title": "Devotional Practices of the Khalidi Naqshbandis of Ottoman Turkey",
+          "year": "2007"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent remembrance of the heart (dhikr-i khafi) coordinated with breath awareness and the Naqshbandi lata'if.",
+        "Communal recitation of the Khatm-i Khwajagan behind closed doors accompanied by rabita and forty-day khalwa retreats."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Documented Ijaza & Historical Consensus",
+          "name": "Shah Ghulam Ali Dihlavi (Shah Abdallah)",
+          "relationship": "Initiating Naqshbandi-Mujaddidi and multi-order master in Delhi (1809–1810)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Record",
+          "name": "Sayyid Abd al-Karim al-Barzinji",
+          "relationship": "Kurdish ulama mentor and early Qadiri teacher in Sulaymaniyya prior to his Indian journey",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad Sirhindi -> Muhammad Ma'sum -> Sayf al-Din -> Nur Muhammad Badayuni -> Mirza Mazhar Jan-i Janan -> Shah Ghulam Ali Dihlavi -> Mawlana Khalid al-Baghdadi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Mujaddidiyya-Khalidiyya Chain"
+        },
+        {
+          "chainSummary": "Abd al-Qadir al-Jilani -> Indian Qadiri-Mujaddidi Synthesis -> Mirza Mazhar Jan-i Janan -> Shah Ghulam Ali Dihlavi -> Mawlana Khalid al-Baghdadi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya & Five-Tariqa Delhi Authorization"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Mawlana Diya al-Din Khalid Dhu al-Janahayn",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous founder of the Khalidiyya sub-order, which rapidly became the dominant Naqshbandi branch across the Ottoman world and Southeast Asia.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "khalidiyya"
+      },
+      {
+        "affiliationNote": "Initiated into the Naqshbandi-Mujaddidi line (alongside Qadiri authorization) in Delhi by Shah Ghulam Ali Dihlavi in 1809–1810.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Transmitted Ahmad Sirhindi's Mujaddidi reformist lineage from Delhi into Kurdish, Arab, and Turkish scholarly centers.",
+        "isDisputed": false,
+        "role": "Ottoman Reformist Transmitter",
+        "slug": "mujaddidiyya"
+      }
+    ],
+    "name": "Mawlana Khalid al-Baghdadi",
+    "originalScriptName": "مولانا خالد البغدادي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Risala fi Ithbat al-Rabita (treatise on spiritual bond)",
+      "Bughyat al-Wajid fi Maktubat Mawlana Khalid (letters)",
+      "Divan-i Mawlana Khalid (Persian mystical poetry)"
+    ],
+    "regionSlug": "damascus-jerusalem-aleppo",
+    "residenceCenters": [
+      "Sulaymaniyya",
+      "Delhi",
+      "Baghdad",
+      "Damascus"
+    ],
+    "shortSummary": "Kurdish scholar and Naqshbandi-Mujaddidi reformer who founded the transregional Khalidiyya branch in Damascus.",
+    "slug": "mawlana-khalid-al-baghdadi",
+    "teachingCenters": [
+      "Sulaymaniyya",
+      "Baghdad",
+      "Damascus"
+    ],
+    "themes": [
+      "reform-renewal",
+      "silsila-lineage-transmission",
+      "contemplation-dhikr",
+      "jurisprudence-fiqh",
+      "khalwah-spiritual-retreat"
+    ],
+    "transmissionNotes": [
+      "Received full Naqshbandi-Mujaddidi and Qadiri khilafa from Shah Ghulam Ali in Delhi in 1810.",
+      "Deputized over sixty ulama khalifas across Iraq, Syria, Anatolia, and the Caucasus."
+    ],
+    "transmissionRoleLabel": "Founder of the Naqshbandiyya-Khalidiyya",
+    "verificationStatus": "verified"
+  }
+]

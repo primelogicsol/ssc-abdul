@@ -1,0 +1,1028 @@
+[
+  {
+    "alternateNames": [
+      "Muhammad ibn Abd Allah ibn Masarra al-Jabali",
+      "Abu Abd Allah ibn Masarra"
+    ],
+    "archiveId": "SSC-MPA-0052",
+    "biography": "Born near Cordoba, Muhammad ibn Masarra established an ascetic mountain retreat in the Sierra of Cordoba, pioneering early Andalusi mystical exegesis and contemplative philosophy.",
+    "birthPlace": "Cordoba, al-Andalus",
+    "birthYear": 883,
+    "birthYearApprox": false,
+    "burialLocation": "Cordoba, al-Andalus (Spain)",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Inaugurated the Andalusi tradition of combining Quranic esoteric exegesis with Neoplatonic cosmology.",
+      "Established the earliest documented contemplative community in the Cordoban Sierra during Umayyad rule."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 931,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "I'tibar (contemplative inference)",
+      "Science of sacred letters ('ilm al-huruf)",
+      "Harmony of revelation and intellect",
+      "Ascetic purification of the soul"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Authentic (Dublin Chester Beatty MS 3168)",
+          "genre": "Contemplative Epistle / Exegesis",
+          "note": "Demonstrates ascent of the intellect from cosmic signs to divine unity matching prophetic revelation.",
+          "originalTitle": "رسالة الاعتبار",
+          "title": "Risalat al-I'tibar (Epistle on Contemplation)"
+        },
+        {
+          "attributionStatus": "Verified Authentic (Dublin Chester Beatty MS 3168)",
+          "genre": "Esoteric Exegesis / Cosmology",
+          "note": "Analyzes the disconnected Quranic letters (fawatih) as ontological principles of creation.",
+          "originalTitle": "كتاب خواص الحروف وحقائقها وأصولها",
+          "title": "Kitab Khawass al-Huruf (Book of the Properties of Letters)"
+        }
+      ],
+      "civilizationalInfluence": "Ibn Masarra laid the intellectual cornerstone for the Andalusi mu'tabirun tradition, bridging early eastern asceticism, Mu'tazili-inflected theological discussions, and Neoplatonic letter cosmology. Later masters—especially Ibn Barrajan and Muhyiddin Ibn Arabi—explicitly drew upon his science of letters and contemplative methodology.",
+      "contemporaryRelevance": "The rediscovery of Ibn Masarra's authentic manuscripts in the twentieth century overturned older historiographical reconstructions of pseudo-Empedoclean philosophy, making his corpus central to modern scholarship on the intersection of early Sufism, philosophy, and Quranic hermeneutics in al-Andalus.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Andalusi Biographical Dictionaries (Ibn al-Faradi)",
+          "name": "Isma'il ibn Abd Allah al-Ru'ayni",
+          "relationship": "Later leader of the Masarri ascetic community in Cordoba",
+          "slug": null
+        },
+        {
+          "evidenceType": "Andalusi Biographical Dictionaries (Ibn Hayyan)",
+          "name": "Khalil ibn Abd al-Malik",
+          "relationship": "Companion and transmitter in the Cordoban mountain circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Miguel Asín Palacios famously attributed a pseudo-Empedoclean emanationist system to Ibn Masarra based on later reports by Sa'id al-Andalusi and Ibn Hazm; following Muhammad Kamal Ja'far's discovery of Chester Beatty MS 3168 in 1972, scholars such as Sarah Stroumsa, Sara Sviri, and Pilar Garrido Clemente overturned the pseudo-Empedoclean thesis.",
+        "historicalEvidence": "Attested in contemporary and near-contemporary Andalusi chronicles (Ibn Hayyan's al-Muqtabis, Ibn al-Faradi's Tarikh 'Ulama' al-Andalus) and two surviving authentic treatises copied in manuscript.",
+        "philosophicalCommentary": "His method of i'tibar shows close structural parallels with Neoplatonic ascent while remaining anchored in Quranic proof-texts and letter symbolism rather than Peripatetic syllogism.",
+        "traditionalNarrative": "Remembered by hostile Maliki chroniclers as a covert heterodox thinker, yet preserved within Akbarian Sufi memory—particularly in Ibn Arabi's al-Futuhat al-Makkiyya—as one of the greatest masters of spiritual letters and cosmic architecture."
+      },
+      "extendedBiography": "Muhammad ibn Abd Allah ibn Masarra al-Jabali was born in Cordoba in 883 CE and received early training from his father in theology and ascetic discipline. After traveling to Kairouan and Mecca, where he encountered eastern Sufi and theological circles, he returned to al-Andalus under Abd al-Rahman III. Withdrawing to a mountain retreat in the Cordoban Sierra, he guided disciples in strict asceticism, moral scrutiny, and contemplative inference (i'tibar).\n\nAlthough Umayyad authorities posthumously condemned his followers and burned his books in the 950s, two authentic treatises survived in manuscript. These texts reveal an original synthesis of Quranic exegesis, sacred letter symbolism, and cosmology that shaped later Andalusi mysticism.",
+      "historicalControversies": "Roughly two decades after his death, Umayyad Caliph Abd al-Rahman III issued public edicts (952–957 CE) condemning the Masarriyya movement, ordering the burning of his writings and forced recantations by suspected adherents amid political-religious consolidation against Fatimid Isma'ili and esoteric currents.",
+      "majorTeachings": [
+        "Contemplative inference (i'tibar) leads rational reflection upward through nature's signs to confirm prophetic revelation without contradiction.",
+        "The disconnected letters opening Quranic surahs correspond to the primordial ontological degrees of the cosmos and Divine Names.",
+        "Ascetic self-accounting (muhasaba) and withdrawal from worldly ambition are prerequisites for luminous intellectual perception."
+      ],
+      "manuscriptsTextualHeritage": "Thought lost after tenth-century Umayyad book burnings until Muhammad Kamal Ibrahim Ja'far identified Risalat al-I'tibar and Kitab Khawass al-Huruf in Chester Beatty Library MS Ar. 3168 (Dublin); another lost work, Kitab al-Tabsira, is cited in classical sources.",
+      "philosophicalContributions": [
+        "Articulated a distinctively Quranic Neoplatonism in which cosmic hierarchy is read as a book parallel to revealed scripture.",
+        "Integrated early Islamic letter science ('ilm al-huruf) with epistemological demonstration centuries before classical Akbarian synthesis."
+      ],
+      "primarySources": [
+        {
+          "citation": "Chester Beatty Library MS 3168 (Dublin): Risalat al-I'tibar and Kitab Khawass al-Huruf, ed. M. K. I. Ja'far (Cairo, 1978) / ed. Pilar Garrido Clemente (2007).",
+          "note": "Sole surviving manuscript witness of his authentic treatises.",
+          "sourceType": "Autograph-Tradition Manuscript / Critical Edition"
+        },
+        {
+          "citation": "Ibn al-Faradi, Tarikh 'Ulama' al-Andalus, entry on Muhammad ibn Abd Allah ibn Masarra.",
+          "note": "Primary tenth/eleventh-century Andalusi biographical notice.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        },
+        {
+          "citation": "Ibn Hayyan al-Qurtubi, al-Muqtabis fi Tarikh Rijal al-Andalus, vol. V.",
+          "note": "Preserves official Umayyad decrees against the Masarri circle.",
+          "sourceType": "Court Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Sarah Stroumsa and Sara Sviri",
+          "publication": "Jerusalem Studies in Arabic and Islam 36",
+          "title": "The Beginnings of Mystical Philosophy in al-Andalus: Ibn Masarra and His Epistle on Contemplation",
+          "year": "2009"
+        },
+        {
+          "author": "Pilar Garrido Clemente",
+          "publication": "Universidad de Salamanca",
+          "title": "Estudio, traducción y edición de la obra de Ibn Masarra de Córdoba",
+          "year": "2007"
+        },
+        {
+          "author": "Michael Ebstein",
+          "publication": "Brill",
+          "title": "Mysticism and Philosophy in al-Andalus: Ibn Masarra, Ibn al-'Arabi and the Isma'ili Tradition",
+          "year": "2014"
+        }
+      ],
+      "spiritualPractices": [
+        "Secluded communal asceticism and agricultural self-sufficiency at his mountain estate (al-jabal) outside Cordoba.",
+        "Methodical self-examination (muhasabat al-nafs) combined with meditative reading of Quranic signs and cosmic phenomena."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical Tabaqat (Ibn al-Faradi)",
+          "name": "Abd Allah ibn Masarra",
+          "relationship": "Father and primary early instructor in theology and asceticism",
+          "slug": null
+        },
+        {
+          "evidenceType": "Indirect Textual Attestation (cited in Khawass al-Huruf)",
+          "name": "Sahl al-Tustari (textual influence via disciples in Mecca)",
+          "relationship": "Eastern mystical exegetical authority whose circle Ibn Masarra encountered in the Hijaz",
+          "slug": "sahl-al-tustari"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sahl al-Tustari's eastern exegetical disciples in Mecca/Kairouan -> Ibn Masarra -> Cordoban mountain circle -> later Andalusi mu'tabirun reception (Ibn Barrajan, Ibn Arabi).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Andalusi Contemplative (Mu'tabirun) Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Al-Jabali (Sage of the Cordoban Mountain)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Early Andalusi contemplative circle (Masarriyya) predating institutionalized tariqa orders.",
+        "isDisputed": false,
+        "role": "Early Andalusi Contemplative Pioneer",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Ibn Masarra",
+    "originalScriptName": "محمد بن عبد الله بن مسرة الجبلي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Risalat al-I'tibar (Epistle on Contemplation)",
+      "Kitab Khawass al-Huruf (Properties of Letters)",
+      "Ibn al-Faradi, Tarikh 'Ulama' al-Andalus"
+    ],
+    "regionSlug": "cordoba",
+    "residenceCenters": [
+      "Cordoba",
+      "Sierra of Cordoba"
+    ],
+    "shortSummary": "Foundational Andalusi mystic-philosopher integrating Quranic contemplation, ascetic discipline, and letter symbolism.",
+    "slug": "ibn-masarra",
+    "teachingCenters": [
+      "Cordoba"
+    ],
+    "themes": [
+      "philosophy-mystical-thought",
+      "quranic-esoteric-exegesis",
+      "cosmology",
+      "asceticism-renunciation",
+      "sufi-epistemology"
+    ],
+    "transmissionNotes": [
+      "Studied eastern traditions in Kairouan and Mecca before teaching in Cordoba.",
+      "Cited by Ibn Arabi as an early authority on cosmological letter symbolism."
+    ],
+    "transmissionRoleLabel": "Pioneering Andalusi Mystic-Philosopher",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Abu al-'Abbas Ahmad ibn Muhammad ibn al-'Arif al-Sanhaji",
+      "Abu al-'Abbas Ibn al-'Arif"
+    ],
+    "archiveId": "SSC-MPA-0053",
+    "biography": "Ahmad ibn al-Arif led a vibrant mystical circle in twelfth-century Almería before being summoned to Marrakesh, authoring an influential critique of attachment to spiritual stations.",
+    "birthPlace": "Almería, al-Andalus",
+    "birthYear": 1088,
+    "birthYearApprox": false,
+    "burialLocation": "Marrakesh, Morocco",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Transformed Almería into a premier hub of Andalusi Sufism during the waning decades of Almoravid rule.",
+      "Authored Mahasin al-Majalis, reorienting classical Sufi station theory toward radical divine absorption."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1141,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Critique of attachment to spiritual stations",
+      "Distinction of the elite gnostic (khass)",
+      "Mahabbah (pure unconditioned divine love)",
+      "Fana' of secondary spiritual motives"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Authentic",
+          "genre": "Treatise on Mystical Stations",
+          "note": "Reinterprets classical Sufi stations (repentance, patience, trust, love) by showing how each remains an imperfection for the realized elite (al-khawass).",
+          "originalTitle": "محاسن المجالس",
+          "title": "Mahasin al-Majalis (The Attractions of Mystical Sessions)"
+        },
+        {
+          "attributionStatus": "Verified Epistolary Corpus",
+          "genre": "Spiritual Letters and Counsel",
+          "note": "Collected letters and poetic fragments compiled by his disciple Abu Bakr Atiq ibn Mu'min under Miftah al-Sa'ada.",
+          "originalTitle": "مفتاح السعادة وتحقيق طريق الإرادة",
+          "title": "Miftah al-Sa'ada (Epistles and Poems of Ibn al-'Arif)"
+        }
+      ],
+      "civilizationalInfluence": "Ibn al-Arif made Almería the spiritual epicenter of late Almoravid al-Andalus. His aphoristic subversion of spiritual pride in stations directly influenced Ibn Arabi—who repeatedly quotes Mahasin al-Majalis in al-Futuhat al-Makkiyya—and shaped Maghribi hagiographical memory in Marrakesh, where he is honored among the precursor saints of the city.",
+      "contemporaryRelevance": "Mahasin al-Majalis remains a foundational text in academic studies of western Islamic mysticism, illustrating how Andalusi Sufis critically engaged eastern works such as al-Ansari al-Harawi's Manazil al-Sa'irin to forge an uncompromisingly theocentric spirituality.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Andalusi Biographical & Textual Sources",
+          "name": "Abu Bakr Muhammad ibn al-Husayn al-Mayurqi",
+          "relationship": "Close companion and fellow mystic summoned alongside him in 1141",
+          "slug": null
+        },
+        {
+          "evidenceType": "Akbarian Biographical Testimony (Ruh al-Quds / Futuhat)",
+          "name": "Abu Abd Allah al-Ghazzal",
+          "relationship": "Direct Almería disciple who later instructed Muhyiddin Ibn Arabi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Manuscript Compilation (Miftah al-Sa'ada)",
+          "name": "Abu Bakr Atiq ibn Mu'min",
+          "relationship": "Disciple and compiler of Ibn al-Arif's letters and discourses",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Earlier Orientalist scholarship following Asín Palacios postulated an organized clandestine 'School of Almería' linking Ibn Masarra directly to Ibn al-Arif in political opposition to the Almoravids; recent historians (Claude Addas, Yousef Casewit, Vincent Cornell) demonstrate instead a looser network of non-insurrectionary ascetics and Hadith scholars distinct from Ibn Qasi's later armed muridun revolt.",
+        "historicalEvidence": "Well documented in Ibn Bashkuwal's Kitab al-Sila, Ibn al-Abbar's Mu'jam, and al-Tadili's al-Tashawwuf (completed 1220 in Marrakesh), alongside surviving manuscripts of Mahasin al-Majalis and his letters.",
+        "philosophicalCommentary": "His critique of stations turns Ansari's tripartite hierarchy into a radical phenomenology of annihilation (fana') in which clinging to any virtue constitutes a veil (hijab) between servant and Lord.",
+        "traditionalNarrative": "Maghribi hagiography reports that a jealous Almoravid judge poisoned Ibn al-Arif with an eggplant dish during his detention in Marrakesh, after which Sultan Ali ibn Yusuf repented and honored his burial."
+      },
+      "extendedBiography": "Abu al-'Abbas Ahmad ibn Muhammad ibn al-Arif was born in Almería in 1088 CE to a family of Tangier origin. Pursuing Hadith, Quranic readings (qira'at), and philology across eastern al-Andalus, he trained in asceticism under Abd al-Baqi ibn Burriyal. Emerging as the spiritual center of Almería, he guided a wide circle of seekers through epistolary counsel and his treatise on mystical stations, Mahasin al-Majalis.\n\nAlarmed by his growing following, Almoravid jurists persuaded Sultan Ali ibn Yusuf to summon him alongside Ibn Barrajan to Marrakesh in 1141. Although cleared by the sultan, Ibn al-Arif died shortly thereafter in Marrakesh, where his tomb became one of the Maghrib's revered Sufi shrines.",
+      "historicalControversies": "Summoned in chains from Almería to Marrakesh in 536/1141 amid Almoravid anxieties over charismatic Sufi leaders and the looming Almohad threat; although exonerated by Sultan Ali ibn Yusuf, his sudden death sparked persistent accounts of poisoning by the Qadi of Ceuta or Almería.",
+      "majorTeachings": [
+        "Classical spiritual stations (will, asceticism, trust, patience) are necessary disciplines for novices ('awamm) but subtle veils of self-regard for the realized elite ('khawass).",
+        "True gnosis (ma'rifa) and love (mahabba) erase consciousness of one's own spiritual states in pure contemplation of God alone.",
+        "Outward fidelity to the Prophetic Sunnah and humility in social duties anchor authentic inward annihilation."
+      ],
+      "manuscriptsTextualHeritage": "Mahasin al-Majalis survives in multiple Escorial, Berlin, Cairo, and Rabat manuscripts (critically edited and translated by Miguel Asín Palacios in 1933); his correspondence and poetry survive primarily through Atiq ibn Mu'min's Miftah al-Sa'ada (ed. Ismat Dandash, 1993).",
+      "philosophicalContributions": [
+        "Reframed Abd Allah al-Ansari's architecture of spiritual stations into an apophatic critique of spiritual egoism.",
+        "Articulated an early western Islamic psychology of non-attachment to charismatic states (ahwal) and miracles (karamat)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn al-'Arif, Mahasin al-Majalis, ed. and trans. Miguel Asín Palacios (Paris: Paul Geuthner, 1933).",
+          "note": "Standard critical edition of his principal mystical treatise.",
+          "sourceType": "Authored Mystical Treatise"
+        },
+        {
+          "citation": "Ibn Bashkuwal, Kitab al-Sila fi Tarikh A'immat al-Andalus.",
+          "note": "Near-contemporary twelfth-century Andalusi biographical entry by his acquaintance.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        },
+        {
+          "citation": "Ibn al-Zayyat al-Tadili, al-Tashawwuf ila Rijal al-Tasawwuf (completed 617/1220).",
+          "note": "Earliest major Moroccan Sufi hagiography detailing his summons, death, and shrine in Marrakesh.",
+          "sourceType": "Regional Hagiography / Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "B. Halff / A. Faure",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Ibn al-'Arif",
+          "year": "1971"
+        },
+        {
+          "author": "Claude Addas",
+          "publication": "Islamic Texts Society",
+          "title": "Quest for the Red Sulphur: The Life of Ibn 'Arabi (ch. on the School of Almería)",
+          "year": "1993"
+        },
+        {
+          "author": "Vincent J. Cornell",
+          "publication": "University of Texas Press",
+          "title": "Realm of the Saint: Power and Authority in Moroccan Sufism",
+          "year": "1998"
+        }
+      ],
+      "spiritualPractices": [
+        "Epistolary spiritual direction (murassala) and intimate contemplative sessions (majalis) focused on remembrance of God.",
+        "Scrupulous ethical service in civic life combined with ascetic detachment from spiritual status and public acclaim."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical Dictionaries (Ibn Bashkuwal / Ibn al-Abbar)",
+          "name": "Abu Bakr Abd al-Baqi ibn Muhammad ibn Burriyal al-Hijari",
+          "relationship": "Principal Andalusi ascetic master and Hadith teacher",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Dictionaries (Ibn Bashkuwal)",
+          "name": "Abu al-Hasan al-Barji",
+          "relationship": "Almería teacher in Hadith and pious scholarship who defended al-Ghazali's Ihya'",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abd al-Baqi ibn Burriyal -> Ibn al-Arif -> Abu Abd Allah al-Ghazzal -> Muhyiddin Ibn Arabi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Almería Mystical Circle to Akbarian Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shaykh of Almería (Abu al-'Abbas)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Central master of the twelfth-century Almería Sufi network prior to formal tariqa institutionalization.",
+        "isDisputed": false,
+        "role": "Master of the Almería Circle",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Ibn al-Arif",
+    "originalScriptName": "أبو العباس أحمد بن محمد بن العريف الصنهاجي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Mahasin al-Majalis (Attractions of Mystical Sessions)",
+      "Miftah al-Sa'ada (surviving epistolary fragments)",
+      "Ibn Bashkuwal, Kitab al-Sila",
+      "al-Tadili, al-Tashawwuf ila Rijal al-Tasawwuf"
+    ],
+    "regionSlug": "murcia-almeria-granada",
+    "residenceCenters": [
+      "Almería",
+      "Zaragoza",
+      "Valencia",
+      "Marrakesh"
+    ],
+    "shortSummary": "Influential Almería Sufi master whose Mahasin al-Majalis analyzed spiritual stations and the ethics of gnosis.",
+    "slug": "ibn-al-arif",
+    "teachingCenters": [
+      "Almería"
+    ],
+    "themes": [
+      "maqamat-ahwal",
+      "divine-love-devotion",
+      "fana-baqa",
+      "marifah-gnosis",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Initiated into Andalusi ascetic-mystical practice by Abd al-Baqi ibn Burriyal.",
+      "Shaped the Almería mystical network that preceded Abu Madyan and Ibn Arabi."
+    ],
+    "transmissionRoleLabel": "Master of the Almería Sufi Circle",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu al-Hakam Abd al-Salam ibn Abd al-Rahman ibn Barrajan al-Lakhmi",
+      "Abu al-Hakam Ibn Barrajan"
+    ],
+    "archiveId": "SSC-MPA-0054",
+    "biography": "Abd al-Salam ibn Barrajan was a leading twelfth-century Sevillian scholar of Hadith and mystical exegesis who articulated the correspondence between revelation, cosmos, and human intellect.",
+    "birthPlace": "Seville, al-Andalus",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Marrakesh, Morocco",
+    "chronologyNote": "Born late 11th c. CE in Seville/Ifriqiya family; exact birth year unrecorded; died in Marrakesh 536 AH / 1141 CE",
+    "civilizationalImpacts": [
+      "Synthesized Andalusi Hadith scholarship, Quranic exegesis, and cosmological mysticism into the mu'tabirun school.",
+      "Pioneered ontological formulations such as al-Haqq al-makhluq bihi later expanded within Akbarian metaphysics."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1141,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "I'tibar (crossing from signs to unseen reality)",
+      "al-Haqq al-makhluq bihi (Real by which created)",
+      "Universal Servant (al-'abd al-kulli)",
+      "Theophanic exegesis of the Divine Names"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Authentic",
+          "genre": "Theological-Mystical Commentary",
+          "note": "Monumental exposition of the Beautiful Names of God examining lexical meaning, cosmic manifestation, and devotional realization.",
+          "originalTitle": "شرح أسماء الله الحسنى",
+          "title": "Sharh Asma' Allah al-Husna (Commentary on the Beautiful Names of God)"
+        },
+        {
+          "attributionStatus": "Verified Authentic",
+          "genre": "Quranic Exegesis (Tafsir)",
+          "note": "Major contemplative Quranic commentary containing his famous astrological-scriptural prediction of Jerusalem's 1187 Muslim recapture.",
+          "originalTitle": "تنبيه الأفهام إلى تدبر الكتاب الحكيم وتعرف الآيات والنبأ العظيم",
+          "title": "Tanbih al-Afham ila Tadabbur al-Kitab al-Hakim"
+        },
+        {
+          "attributionStatus": "Verified Authentic",
+          "genre": "Esoteric Quranic Exegesis",
+          "note": "Supplementary Quranic commentary recorded largely via oral dictation in his late teaching sessions, focusing on Surat al-Rum and cosmic cycles.",
+          "originalTitle": "إيضاح الحكمة بأحكام العبرة",
+          "title": "Idah al-Hikma bi-Ahkam al-'Ibra"
+        }
+      ],
+      "civilizationalInfluence": "Celebrated in Mamluk and Ottoman circles after his prediction in Surat al-Rum commentary accurately calculated Saladin's 583/1187 reconquest of Jerusalem, Ibn Barrajan exercised profound structural influence on Ibn Arabi's cosmology, doctrine of the Universal Servant, and theology of the Divine Names.",
+      "contemporaryRelevance": "Recent critical editions and monographs (notably by Yousef Casewit, Gerhard Böwering, and Denis Gril) have restored Ibn Barrajan as a towering indigenous Andalusi thinker distinct from eastern Khurasani Sufism, illuminating how Hadith scholarship and mystical cosmology converged in twelfth-century Seville.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Andalusi Biographical Dictionaries (Ibn al-Abbar)",
+          "name": "Abu al-Qasim Ahmad ibn Muhammad ibn al-Hajj al-Ishbili",
+          "relationship": "Sevillian student and transmitter of his Quranic and Hadith instruction",
+          "slug": null
+        },
+        {
+          "evidenceType": "Andalusi Biographical Dictionaries (Ibn Abd al-Malik al-Marrakushi)",
+          "name": "Abd al-Haqq ibn Abd al-Rahman al-Azdi al-Ishbili (Ibn al-Kharrat)",
+          "relationship": "Prominent Hadith scholar and transmitter of Ibn Barrajan's works",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later chroniclers such as Ibn Khaldun and al-Sha'rani claimed that rural followers proclaimed Ibn Barrajan an imam in dozens of villages, triggering his arrest; modern textual analysis of his own writings shows political quietism and withdrawal from corrupt rulers rather than Mahdist rebellion.",
+        "historicalEvidence": "Extensively documented in Andalusi and Maghribi tabaqat (Ibn al-Abbar, al-Tadili, Ibn al-Zubayr) and an immense surviving manuscript corpus spanning four major works preserved across Istanbul, Escorial, Rabat, and Cairo libraries.",
+        "philosophicalCommentary": "Ibn Barrajan identified himself not primarily as a sufi wearing the khirqa, but among the mu'tabirun (contemplatives) who read the cosmos, human microcosm, and Quran as three mutually mirroring books of divine self-disclosure.",
+        "traditionalNarrative": "Renowned across medieval Islam as 'al-Ghazali of al-Andalus' and revered for two posthumous signs: Ali ibn Hirzihim's miraculous mass funeral gathering in Marrakesh after official refusal, and his celebrated forecast of Jerusalem's liberation forty-six years before 1187."
+      },
+      "extendedBiography": "Abu al-Hakam Abd al-Salam ibn Barrajan descended from an Ifriqiyan family settled in Seville in the late eleventh century. Trained in Hadith under Ibn Manzur alongside Quranic readings and theology, he withdrew to rural Aljarafe west of Seville to lead an ascetic life of contemplation. Operating independently of eastern khirqa lineages, he composed landmark commentaries on the Divine Names and the Quran centered on contemplative crossing (i'tibar).\n\nSummoned to Marrakesh in 1141 by Almoravid Sultan Ali ibn Yusuf amid official suspicion of Andalusi mystics, Ibn Barrajan died shortly after interrogation. When court officials denied him funeral rites, the Moroccan ascetic Ali ibn Hirzihim mobilized townspeople to accord him an honored public burial.",
+      "historicalControversies": "Interrogated in Marrakesh in 536/1141 before Almoravid court jurists troubled by his popular authority in rural Seville and his critique of worldly ulama; when he died in detention, the sultan initially ordered his body cast on the municipal refuse mound without funeral prayer until Ali ibn Hirzihim intervened.",
+      "majorTeachings": [
+        "Revelation (the Quran), the macrocosm (al-'alam), and the human microcosm are three consonant books of divine signs united by contemplative crossing (i'tibar).",
+        "God creates and sustains cosmic order through al-Haqq al-makhluq bihi (the Real by means of which the heavens and earth are created), prefiguring cosmic manifestation of the Divine Names.",
+        "Devotional realization (ta'abbud) of the Beautiful Names aligns the human heart with the Universal Servant (al-'abd al-kulli) mediating between God and creation."
+      ],
+      "manuscriptsTextualHeritage": "Over fifty manuscripts preserve his four authentic works—al-Irshad (fragments in Sharh), Sharh Asma' Allah al-Husna (ed. Purificación de la Torre, 2000), Tanbih al-Afham (ed. Mhammed Adluni, 2011; ed. Fateh Hosni Abd al-Karim, 2013), and Idah al-Hikma (ed. Gerhard Böwering and Yousef Casewit, Brill, 2015)—primarily in Ottoman Istanbul collections.",
+      "philosophicalContributions": [
+        "Developed an indigenous Andalusi ontology correlating Divine Names, cosmological cycles (dawr), and scriptural hermeneutics prior to Ibn Arabi.",
+        "Formulated the triadic correspondence of macrocosm, microcosm, and scripture through the epistemological bridge of i'tibar."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn Barrajan, A Qur'an Commentary by Ibn Barrajan of Seville (Idah al-Hikma bi-Ahkam al-'Ibra), ed. Gerhard Böwering and Yousef Casewit (Leiden: Brill, 2015).",
+          "note": "Critical edition from Istanbul manuscripts Mahmud Paşa 305–306 and Murat Molla 35–36.",
+          "sourceType": "Critical Edition of Authored Tafsir"
+        },
+        {
+          "citation": "Ibn Barrajan, Sharh Asma' Allah al-Husna, ed. Purificación de la Torre (Madrid: CSIC, 2000).",
+          "note": "Critical edition of his foundational Divine Names commentary.",
+          "sourceType": "Authored Theological-Mystical Commentary"
+        },
+        {
+          "citation": "Ibn al-Abbar, al-Takmila li-Kitab al-Sila, notice on Abd al-Salam ibn Abd al-Rahman ibn Barrajan.",
+          "note": "Principal Andalusi biographical notice recording his teachers and works.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Yousef Casewit",
+          "publication": "Cambridge University Press",
+          "title": "The Mystics of al-Andalus: Ibn Barrajan and Islamic Thought in the Twelfth Century",
+          "year": "2017"
+        },
+        {
+          "author": "José Bellver",
+          "publication": "Al-Qantara 34/2",
+          "title": "\"Al-Ghazali of al-Andalus\": Ibn Barrajan, Mahdism, and the Emergence of Learned Sufism on the Iberian Peninsula",
+          "year": "2013"
+        },
+        {
+          "author": "Denis Gril",
+          "publication": "Journal of the Muhyiddin Ibn 'Arabi Society 41",
+          "title": "The Reading of the Qur'an and the Contemplation of the Universe according to Ibn Barrajan",
+          "year": "2007"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative recitation and reflection (tadabbur) upon Quranic verses paired with observation of natural signs and celestial cycles.",
+        "Devotional assumption of character traits (takhalluq) and humble servanthood (ta'abbud) before each of the Beautiful Divine Names."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical Dictionaries (Ibn al-Abbar)",
+          "name": "Abu Abd Allah Muhammad ibn Ahmad ibn Manzur al-Qaysi",
+          "relationship": "Sevillian transmitter from whom Ibn Barrajan audited Sahih al-Bukhari",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Early Andalusi Mu'tabirun (Ibn Masarra textual legacy) & Sevillian Hadith circles (Ibn Manzur) -> Ibn Barrajan -> Abd al-Haqq al-Ishbili -> Muhyiddin Ibn Arabi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Andalusi Mu'tabirun and Hadith-Mystical Synthesis"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Al-Ghazali of al-Andalus (Abu al-Hakam)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Leading exponent of the Andalusi mu'tabirun contemplative tradition outside formal khirqa orders.",
+        "isDisputed": false,
+        "role": "Master of the Andalusi Mu'tabirun",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Ibn Barrajan",
+    "originalScriptName": "أبو الحكم عبد السلام بن عبد الرحمن بن برجان اللخمي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Sharh Asma' Allah al-Husna (Divine Names Commentary)",
+      "Tanbih al-Afham ila Tadabbur al-Kitab al-Hakim",
+      "Idah al-Hikma bi-Ahkam al-'Ibra",
+      "Ibn al-Abbar, al-Takmila li-Kitab al-Sila"
+    ],
+    "regionSlug": "seville",
+    "residenceCenters": [
+      "Seville",
+      "Aljarafe (rural Seville)",
+      "Marrakesh"
+    ],
+    "shortSummary": "Sevillian Quranic exegete and mystic-theologian renowned for contemplative cosmology and divine names commentary.",
+    "slug": "ibn-barrajan",
+    "teachingCenters": [
+      "Seville"
+    ],
+    "themes": [
+      "quranic-esoteric-exegesis",
+      "divine-names-attributes",
+      "cosmology",
+      "hadith-prophetic-piety",
+      "sufi-epistemology"
+    ],
+    "transmissionNotes": [
+      "Studied Sahih al-Bukhari under Abu Abd Allah ibn Manzur in Seville.",
+      "His cosmology and letter-cycle calculations directly influenced Ibn Arabi."
+    ],
+    "transmissionRoleLabel": "Andalusi Contemplative Exegete & Hadith Master",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu Abd Allah Muhammad ibn Ali ibn Muhammad ibn Arabi al-Ta'i al-Hatimi",
+      "al-Shaykh al-Akbar",
+      "Muhyiddin Ibn 'Arabi",
+      "Ibn Suraqa"
+    ],
+    "archiveId": "SSC-MPA-0055",
+    "biography": "Born in Murcia and buried in Damascus, Muhyiddin Ibn Arabi articulated a comprehensive metaphysics of divine self-disclosure, imagination, and sainthood that reshaped global Islamic thought.",
+    "birthPlace": "Murcia, al-Andalus",
+    "birthYear": 1165,
+    "birthYearApprox": false,
+    "burialLocation": "Mount Qasiyun (Salihiyya), Damascus, Syria",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Formulated the metaphysical lexicon of divine self-disclosure across Persian, Ottoman, and South Asian Sufism.",
+      "Bridged Maghribi sanctity and eastern philosophical theology through his Damascus teaching circle.",
+      "Inspired centuries of Akbarian commentaries on Fusus al-Hikam across Arabic, Persian, Turkish, and Malay."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1240,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tajalli (perpetual divine self-disclosure)",
+      "al-Insan al-Kamil (the Perfect Human)",
+      "Barzakh and the Ontological Imagination",
+      "Khatm al-Awliya' (Seal of Sainthood)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Authentic (Konya Autograph MS Evkaf Müzesi 1845–1881)",
+          "genre": "Mystical-Metaphysical Summa",
+          "note": "Monumental 560-chapter encyclopedia covering metaphysics, Quranic hermeneutics, jurisprudence, spiritual stations, letters, and cosmology.",
+          "originalTitle": "الفتوحات المكية",
+          "title": "al-Futuhat al-Makkiyya (The Meccan Openings)"
+        },
+        {
+          "attributionStatus": "Verified Authentic (Kiliç Ali Paşa MS 612 audited by Qunawi)",
+          "genre": "Metaphysical Treatise on Prophetic Wisdom",
+          "note": "Twenty-seven chapters examining modes of divine wisdom manifested through twenty-seven prophets from Adam to Muhammad.",
+          "originalTitle": "فصوص الحكم",
+          "title": "Fusus al-Hikam (The Bezels of Wisdom)"
+        },
+        {
+          "attributionStatus": "Verified Authentic",
+          "genre": "Mystical Poetry & Self-Commentary",
+          "note": "Lyrical nasib odes inspired in Mecca and accompanied by his own metaphysical commentary, Dhakha'ir al-A'laq.",
+          "originalTitle": "ترجمان الأشواق",
+          "title": "Tarjuman al-Ashwaq (The Interpreter of Desires)"
+        }
+      ],
+      "civilizationalInfluence": "Known across the Islamic world as al-Shaykh al-Akbar (the Greatest Master), Ibn Arabi provided the overarching metaphysical syntax for post-thirteenth-century Sufism and Islamic philosophy—from Qunawi, Jami, and Ottoman state-sponsored commentaries to Mulla Sadra's transcendent theosophy, Hamza Fansuri in Aceh, and Abd al-Qadir al-Jaza'iri in Damascus.",
+      "contemporaryRelevance": "With hundreds of authenticated works and autograph audition certificates (sama'at), Ibn Arabi stands at the center of modern global scholarship on comparative metaphysics, hermeneutics of imagination, interreligious theology of beauty and mercy, and consciousness studies.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autograph Audition Certificates (Sama'at) & Works",
+          "name": "Sadr al-Din al-Qunawi",
+          "relationship": "Stepson/foster-ward, chief intellectual heir, and systematizer of Akbarian metaphysics",
+          "slug": "sadr-al-din-al-qunawi"
+        },
+        {
+          "evidenceType": "Autograph Audition Certificates & Commentary Notes",
+          "name": "Isma'il ibn Sawdakin al-Nuri",
+          "relationship": "Intimate companion and transcriber of Ibn Arabi's oral commentaries in Aleppo and Damascus",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autograph Audition Certificates & Futuhat Accounts",
+          "name": "Abu Muhammad Abd Allah Badr al-Habashi",
+          "relationship": "Lifelong companion and spiritual disciple from Fez to Anatolia and Syria",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While later tradition coined the phrase wahdat al-wujud (Unity of Being) as his signature doctrine, William Chittick and Michel Chodkiewicz demonstrated that Ibn Arabi never used the exact compound formula himself, emphasizing instead the simultaneous transcendence (tanzih) and immanence (tashbih) of the Real through perpetual non-repeating self-disclosure (tajalli).",
+        "historicalEvidence": "Uniquely rich archival documentation: the 37-volume Konya autograph manuscript of the second recension of al-Futuhat al-Makkiyya (completed 1238), his auto-bibliography Fihrist al-Mu'allafat and Ijaza to King al-Muzaffar, and dated audition certificates (sama'at) naming hundreds of attendees.",
+        "philosophicalCommentary": "Through Sadr al-Din al-Qunawi and Dawud al-Qaysari, Ibn Arabi's visionary Quranic lexicon was translated into rigorous ontological categories interacting directly with Avicennan metaphysics and Suhrawardian illuminationism.",
+        "traditionalNarrative": "Venerated across Ottoman and Arab lands as the reviver of religion (Muhyi al-Din) whose tomb in Salihiyya was monumentalized by Sultan Selim I in 1517–1518 with a mosque and soup kitchen following the Ottoman entry into Damascus."
+      },
+      "extendedBiography": "Abu Abd Allah Muhammad ibn Ali ibn Arabi was born in Murcia in 1165 CE and raised in Almohad Seville, where an early visionary retreat drew the attention of Ibn Rushd. Throughout al-Andalus and North Africa he studied Hadith and trained with diverse spiritual masters, including women saints such as Fatima of Cordoba and disciples of Abu Madyan. Departing the Islamic West in 1200, he arrived in Mecca in 1202, initiating his encyclopedic magnum opus, al-Futuhat al-Makkiyya.\n\nTravelling through Baghdad, Konya, and Aleppo before settling permanently in Damascus in 1223, Ibn Arabi composed Fusus al-Hikam and auditioned manuscripts with disciples led by Sadr al-Din al-Qunawi. Dying in Damascus in 1240, he bequeathed an unrivaled corpus integrating Quranic hermeneutics, ontology, and spiritual realization.",
+      "historicalControversies": "Beginning in late thirteenth-century Mamluk Syria—most notably in the polemics of Ibn Taymiyya—critics accused Fusus al-Hikam of obliterating the Creator-creature boundary (ittihad/hulul) and rehabilitating Pharaoh's faith, sparking centuries of fierce legal-theological debate alongside robust defenses by scholars such as Fairuzabadi, al-Suyuti, and Abd al-Ghani al-Nabulusi.",
+      "majorTeachings": [
+        "The Real (al-Haqq) perpetually discloses Itself in cosmic forms without ever repeating a single theophany (la takrar fi al-tajalli), uniting incomparability (tanzih) and similarity (tashbih).",
+        "The Perfect Human (al-insan al-kamil) integrates all Divine Names as a polished mirror of the All-Merciful, grounding cosmic stewardship and prophetic inheritance.",
+        "Ontological and psychic imagination (khayal) operates as an isthmus (barzakh) where spiritual meanings take sensory form and sensory forms reveal divine realities."
+      ],
+      "manuscriptsTextualHeritage": "Osman Yahia's Histoire et classification de l'oeuvre d'Ibn 'Arabi cataloged over 800 attributed titles, of which modern archival research (Stephen Hirtenstein, Jane Clark, Muhyiddin Ibn Arabi Society Archive Project) confirms roughly 300–350 authentic surviving works anchored by the 37-volume Konya autograph of al-Futuhat al-Makkiyya.",
+      "philosophicalContributions": [
+        "Constructed a comprehensive ontology of Divine Names, fixed entities (al-a'yan al-thabita), and levels of presence (hadarat) bridging revelation and metaphysics.",
+        "Elevated creative and visionary imagination ('alam al-khayal) to a central epistemological and cosmological category in Islamic philosophy."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn 'Arabi, al-Futuhat al-Makkiyya, Konya Türk ve İslam Eserleri Müzesi MS 1845–1881 (37-vol. autograph, 636/1238); Bulaq/Dar Sadir eds.",
+          "note": "Holograph second recension written and audited by Ibn Arabi in Damascus.",
+          "sourceType": "Autograph Manuscript & Printed Edition"
+        },
+        {
+          "citation": "Ibn 'Arabi, Fusus al-Hikam, ed. Abu al-'Ala 'Afifi (Cairo, 1946).",
+          "note": "Critical edition based on Qunawi's transmitted recension.",
+          "sourceType": "Authored Metaphysical Treatise"
+        },
+        {
+          "citation": "Ibn 'Arabi, Risalat Ruh al-Quds fi Muhasabat al-Nafs (Epistle written 600/1203).",
+          "note": "First-person biographical portraits of over fifty Andalusi and Maghribi masters he knew personally.",
+          "sourceType": "Autobiographical & Hagiographical Epistle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Claude Addas",
+          "publication": "Islamic Texts Society",
+          "title": "Quest for the Red Sulphur: The Life of Ibn 'Arabi",
+          "year": "1993"
+        },
+        {
+          "author": "William C. Chittick",
+          "publication": "State University of New York Press",
+          "title": "The Sufi Path of Knowledge: Ibn al-'Arabi's Metaphysics of Imagination",
+          "year": "1989"
+        },
+        {
+          "author": "Michel Chodkiewicz",
+          "publication": "Islamic Texts Society",
+          "title": "Seal of the Saints: Prophethood and Sainthood in the Doctrine of Ibn 'Arabi",
+          "year": "1993"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended solitary retreat (khalwa), nocturnal vigil, and continuous dhikr anchored strictly in Prophetic sunnah and literal Quranic phrasing.",
+        "Disciplined daily self-accounting (muhasaba), recording every fleeting thought and action at night as learned from his Andalusi masters."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "First-Person Account (Ruh al-Quds & Futuhat)",
+          "name": "Abu al-'Abbas Ahmad al-'Uryabi",
+          "relationship": "First personal master on the Sufi path in Seville who guided him in invocation of Allah",
+          "slug": null
+        },
+        {
+          "evidenceType": "First-Person Account (Ruh al-Quds & Futuhat)",
+          "name": "Abu Ya'qub Yusuf ibn Yakhlaf al-Kumi",
+          "relationship": "Maghribi companion of Abu Madyan who trained Ibn Arabi in Fez and Seville",
+          "slug": null
+        },
+        {
+          "evidenceType": "First-Person Account (Ruh al-Quds)",
+          "name": "Fatima bint Ibn al-Muthanna of Cordoba",
+          "relationship": "Venerable woman saint in Seville whom Ibn Arabi served for years as a spiritual mother",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Madyan Shu'ayb (via Yusuf al-Kumi & Abd al-'Aziz al-Mahdawi) & Andalusi khirqa/Akbarian investiture -> Muhyiddin Ibn Arabi -> Sadr al-Din al-Qunawi -> Mu'ayyad al-Din al-Jandi -> Abd al-Razzaq al-Kashani -> Dawud al-Qaysari.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya Metaphysical & Initiatic Lineage"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Al-Shaykh al-Akbar (The Greatest Master)",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous fountainhead of the Akbariyya intellectual and initiatic khirqa transmission across the Islamic world.",
+        "isDisputed": false,
+        "role": "Eponymous Founder (al-Shaykh al-Akbar)",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Ibn Arabi (Muhyiddin)",
+    "originalScriptName": "محيي الدين محمد بن علي بن عربي الحاتمي الطائي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "al-Futuhat al-Makkiyya (The Meccan Openings)",
+      "Fusus al-Hikam (The Bezels of Wisdom)",
+      "Tarjuman al-Ashwaq (Interpreter of Desires)",
+      "Ruh al-Quds fi Muhasabat al-Nafs"
+    ],
+    "regionSlug": "murcia-almeria-granada",
+    "residenceCenters": [
+      "Murcia",
+      "Seville",
+      "Fez",
+      "Mecca",
+      "Konya",
+      "Aleppo",
+      "Damascus"
+    ],
+    "shortSummary": "Preeminent Andalusi mystic-metaphysician known as Shaykh al-Akbar, author of al-Futuhat al-Makkiyya and Fusus al-Hikam.",
+    "slug": "ibn-arabi",
+    "teachingCenters": [
+      "Seville",
+      "Mecca",
+      "Konya",
+      "Aleppo",
+      "Damascus"
+    ],
+    "themes": [
+      "unity-of-being",
+      "al-insan-al-kamil",
+      "wilayah-sainthood",
+      "divine-names-attributes",
+      "quranic-esoteric-exegesis"
+    ],
+    "transmissionNotes": [
+      "Trained under Andalusi and Maghribi masters linked to Abu Madyan's circle.",
+      "Transmitted Akbarian metaphysics eastward through Sadr al-Din al-Qunawi."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Akbariyya School",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Qutb al-Din Abu Muhammad Abd al-Haqq ibn Ibrahim ibn Muhammad ibn Nasr ibn Sab'in al-Mursi",
+      "Ibn Dara (symbolic pen-name)"
+    ],
+    "archiveId": "SSC-MPA-0056",
+    "biography": "Born in the Ricote valley of Murcia, Abd al-Haqq ibn Sab'in synthesized Aristotelian-Neoplatonic philosophy and radical Sufi monism before teaching in North Africa and dying in Mecca.",
+    "birthPlace": "Ricote (Murcia), al-Andalus",
+    "birthYear": 1217,
+    "birthYearApprox": true,
+    "burialLocation": "Mecca, Hijaz (Saudi Arabia)",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Authored the Sicilian Questions for Frederick II, engaging Mediterranean courtly philosophy on metaphysics.",
+      "Founded the Sab'iniyya current, uniting philosophical verification with popular Maghribi strophic Sufi poetry."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1270,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "al-Wahda al-Mutlaqa (Absolute Unity)",
+      "Muhaqqiq (realized philosopher-mystic)",
+      "Critique of Peripatetic autonomy from gnosis",
+      "Ilm al-tahqiq (science of verification)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Authentic (Oxford Bodleian MS Hunt. 534)",
+          "genre": "Philosophical-Mystical Correspondence",
+          "note": "Replies to four Aristotelian problems (eternity of the world, scope of metaphysics, categories, immortality of the soul) sent by Emperor Frederick II.",
+          "originalTitle": "الكلام على المسائل الصقلية",
+          "title": "al-Kalam 'ala al-Masa'il al-Siqilliyya (The Sicilian Questions)"
+        },
+        {
+          "attributionStatus": "Verified Authentic",
+          "genre": "Philosophical-Mystical Summa",
+          "note": "Critiques logic, jurisprudence, theology, Peripatetic philosophy, and conventional Sufism to guide the seeker to the rank of the realized verifier (muhaqqiq).",
+          "originalTitle": "بد العارف وعقيدة المحقق المقرب الكاشف وطريق السالك المتبتل العاكف",
+          "title": "Budd al-'Arif (The Escape/Prerequisite of the Gnostic)"
+        },
+        {
+          "attributionStatus": "Verified Authentic Epistolary Collection",
+          "genre": "Mystical Epistles & Invocations",
+          "note": "Includes al-Risala al-Faqiriyya, al-Ahd (Initiatic Covenant), and treatises on sacred letters and absolute unity.",
+          "originalTitle": "رسائل ابن سبعين",
+          "title": "Rasa'il Ibn Sab'in (Collected Epistles)"
+        }
+      ],
+      "civilizationalInfluence": "Ibn Sab'in stood at the crossroads of late Almohad falsafa, esoteric letter mysticism, and radical Sufi monism. Through the Sicilian Questions he participated in one of medieval Europe's most celebrated cross-Mediterranean philosophical exchanges, while through his chief disciple Abu al-Hasan al-Shushtari his school's teachings permeated Andalusi and North African vernacular zajal and muwashshah devotional song for centuries.",
+      "contemporaryRelevance": "Studied extensively in modern historiography of Mediterranean philosophy and late Almohad intellectual history (Anna Akasoy, Vincent Cornell, Patrizia Spallino), Ibn Sab'in exemplifies an alternative model of philosophical Sufism distinct from Ibn Arabi's Akbarian school.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Shushtari's Qasida Nuniyya & Maghribi Biographical Sources",
+          "name": "Abu al-Hasan Ali ibn Abd Allah al-Shushtari",
+          "relationship": "Chief disciple in Bougie and leader of the Sab'iniyya poetic-mystical brotherhood",
+          "slug": "abu-al-hasan-al-shushtari"
+        },
+        {
+          "evidenceType": "Biographical Sources (al-Ghubrini, 'Unwan al-Diraya)",
+          "name": "Sab'iniyya fuqara' of Bougie and Mecca",
+          "relationship": "Circle of ascetic mendicants (fuqara') bound by Ibn Sab'in's initiatic covenant (al-'ahd)",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Hostile Mamluk biographers (al-Kutubi, Ibn Taghribirdi, drawing on Qutb al-Din al-Qastallani) alleged that Ibn Sab'in died in Mecca by slashing his wrists out of desire to unite with God; other medieval authorities (al-Fasi in al-'Iqd al-Thamin, Ibn Kathir) reject or omit the suicide story, with al-Fasi reporting allegations that he was poisoned by political rivals connected to Yemen.",
+        "historicalEvidence": "Attested in thirteenth/fourteenth-century Maghribi and Mamluk sources (al-Ghubrini's 'Unwan al-Diraya, Ibn al-Khatib's al-Ihata, al-Fasi's history of Mecca), al-Shushtari's autobiographical Nuniyya listing their philosophical-mystical silsila, and surviving manuscripts of Budd al-'Arif and the Sicilian Questions.",
+        "philosophicalCommentary": "Unlike Ibn Arabi's nuanced dialectic of Divine Names and barzakhi imagination, Ibn Sab'in asserted al-wahda al-mutlaqa ('Allah faqat'—God alone, without real ontological alterity), constructing an explicit genealogy uniting Hermes, Plato, Aristotle, al-Farabi, Ibn Sina, Suhrawardi, and Sufi masters under the higher synthesis of the muhaqqiq.",
+        "traditionalNarrative": "Remembered in Maghribi memory both as a brilliant prodigy who outwitted the Christian emperor's philosophers from Ceuta in his twenties and as an uncompromising ascetic sage of the Sab'iniyya order sheltered by the Zaydi-leaning Sharif of Mecca."
+      },
+      "extendedBiography": "Qutb al-Din Abd al-Haqq ibn Sab'in was born around 1217 CE in the Ricote valley of Murcia. Educated in philology, law, medicine, Peripatetic philosophy, and letter mysticism in the circle of Ibn Dihaq, he migrated to Ceuta amid the Christian advance in Murcia. Around 1240 he won wide renown by composing the Sicilian Questions in response to philosophical inquiries sent by Emperor Frederick II.\n\nExpelled from Maghribi towns and opposed by jurists in Cairo over his doctrine of Absolute Unity (al-wahda al-mutlaqa), he found protection in Mecca under Sharif Abu Numayy. Mentoring disciples including the poet Abu al-Hasan al-Shushtari, Ibn Sab'in taught in Mecca until his death in 1270.",
+      "historicalControversies": "Repeatedly banished from Ceuta, Bougie, and Tunis—where jurist Abu Bakr ibn Khalas led charges of heresy—and fiercely attacked in Mamluk Egypt and Syria by Ibn Taymiyya and Qutb al-Din al-Qastallani as the foremost proponent of uncompromising philosophical monism (al-wahda al-mutlaqa).",
+      "majorTeachings": [
+        "Absolute Unity (al-wahda al-mutlaqa) affirms that Pure Existence belongs solely to God ('Allah faqat'), rendering multiplicity an illusory mental relation rather than autonomous reality.",
+        "The realized verifier (muhaqqiq) transcends the partial perspectives of the jurist, Ash'ari theologian, Peripatetic philosopher, and conventional Sufi ascetic through direct unveiling.",
+        "Radical poverty (faqr) and fidelity to the initiatic covenant ('ahd) strip away social pretension and intellectual vanity."
+      ],
+      "manuscriptsTextualHeritage": "The Sicilian Questions survive uniquely in Bodleian Library MS Huntington 534 (ed. Şerefettin Yaltkaya, 1941; Anna Akasoy, 2006); Budd al-'Arif was critically edited by George Kattoura (Beirut, 1978), and his shorter epistles were edited by Abd al-Rahman Badawi (Rasa'il Ibn Sab'in, Cairo, 1965).",
+      "philosophicalContributions": [
+        "Pioneered the explicit theoretical doctrine of Absolute Unity (al-wahda al-mutlaqa), sharpening the philosophical debate over Sufi monism in late medieval Islam.",
+        "Constructed an explicit trans-historical genealogy (observed in Budd al-'Arif and Shushtari's Nuniyya) integrating Greek-Islamic hikmat, Ishraqi wisdom, and Andalusi Sufism."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn Sab'in, al-Kalam 'ala al-Masa'il al-Siqilliyya, Bodleian MS Hunt. 534; ed. Şerefettin Yaltkaya (Paris, 1941).",
+          "note": "Philosophical replies addressed to Emperor Frederick II of Hohenstaufen.",
+          "sourceType": "Authored Philosophical-Mystical Treatise"
+        },
+        {
+          "citation": "Ibn Sab'in, Budd al-'Arif, ed. George Kattoura (Beirut: Dar al-Andalus, 1978).",
+          "note": "Major theoretical treatise on logic, philosophy, and mystical verification.",
+          "sourceType": "Authored Philosophical-Mystical Summa"
+        },
+        {
+          "citation": "al-Ghubrini, 'Unwan al-Diraya fi-man 'Urifa min al-'Ulama' fi al-Mi'a al-Sabi'a bi-Bijaya.",
+          "note": "Firsthand-tradition thirteenth-century Bougie biographical record of Ibn Sab'in and al-Shushtari.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Anna Akasoy",
+          "publication": "Brill",
+          "title": "Philosophie und Mystik in der späten Almohadenzeit: Die Sizilianischen Fragen des Ibn Sab'in",
+          "year": "2006"
+        },
+        {
+          "author": "Vincent J. Cornell",
+          "publication": "Journal of the Muhyiddin Ibn 'Arabi Society 22",
+          "title": "The Way of the Axial Intellect: The Islamic Hermetism of Ibn Sab'in",
+          "year": "1997"
+        },
+        {
+          "author": "A. Faure",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Ibn Sab'in",
+          "year": "1971"
+        }
+      ],
+      "spiritualPractices": [
+        "Binding initiatic covenant (al-'ahd) committing mendicant disciples (fuqara') to absolute poverty, detachment, and relentless remembrance of 'Allah faqat'.",
+        "Contemplative engagement with sacred letter combinations and meditative intellectual stripping (tajrid) of secondary causes."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical Sources (Ibn al-Khatib / Badawi) & Shushtari's Nuniyya",
+          "name": "Abu Ishaq Ibrahim ibn Yusuf ibn al-Mar'a (Ibn Dihaq) — via his Murcia circle",
+          "relationship": "Andalusi theologian-mystic whose commentarial and initiatic lineage formed Ibn Sab'in",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hermetic-Philosophical & Andalusi Mystical Hikmat (Ibn Masarra, Suhrawardi, Ibn Dihaq) -> Abd al-Haqq ibn Sab'in -> Abu al-Hasan al-Shushtari -> Sab'iniyya / Shadhili-Shushtari transmission.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Sab'iniyya Philosophical-Mystical Hikmat Lineage"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Qutb al-Din (Pole of Religion)",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the Sab'iniyya philosophical-mystical order integrating Andalusi Sufism with Greek-Islamic hikmat and Ishraqi wisdom.",
+        "isDisputed": false,
+        "role": "Founder of the Sab'iniyya Hikmat Current",
+        "slug": "ishraqiyya-hikmat"
+      }
+    ],
+    "name": "Ibn Sab'in",
+    "originalScriptName": "قطب الدين أبو محمد عبد الحق بن إبراهيم بن سبعين المرسي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "al-Kalam 'ala al-Masa'il al-Siqilliyya (Sicilian Questions)",
+      "Budd al-'Arif (The Escape of the Gnostic)",
+      "Rasa'il Ibn Sab'in (Collected Epistles)"
+    ],
+    "regionSlug": "murcia-almeria-granada",
+    "residenceCenters": [
+      "Murcia (Ricote)",
+      "Ceuta",
+      "Bougie (Béjaïa)",
+      "Tunis",
+      "Cairo",
+      "Mecca"
+    ],
+    "shortSummary": "Late Almohad Andalusi philosopher-mystic who formulated radical divine unity (wahda mutlaqa) and answered Frederick II.",
+    "slug": "ibn-sabin",
+    "teachingCenters": [
+      "Ceuta",
+      "Bougie (Béjaïa)",
+      "Mecca"
+    ],
+    "themes": [
+      "unity-of-being",
+      "philosophy-mystical-thought",
+      "ishraqi-illuminationism",
+      "interfaith-dialogue",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Initiated in Andalusi philosophical Sufism via the lineage of Ibn Dihaq.",
+      "Guided the celebrated mystical poet Abu al-Hasan al-Shushtari as master."
+    ],
+    "transmissionRoleLabel": "Founder of the Sab'iniyya Philosophical-Mystical School",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

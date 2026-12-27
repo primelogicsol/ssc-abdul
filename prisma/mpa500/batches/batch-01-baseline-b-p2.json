@@ -1,0 +1,1045 @@
+[
+  {
+    "alternateNames": [
+      "Shams al-Din Muhammad ibn 'Ali ibn Malikdad Tabrizi",
+      "Shams-i Tabrizi",
+      "Shams-i Paranda"
+    ],
+    "archiveId": "SSC-MPA-0019",
+    "biography": "Shams al-Din Muhammad Tabrizi was an itinerant Persian darwish whose intense spiritual companionship with Jalal al-Din Rumi in Konya catalyzed the poetic and institutional genesis of the Mevlevi tradition.",
+    "birthPlace": "Tabriz, Azerbaijan (Northwestern Iran)",
+    "birthYear": 1185,
+    "birthYearApprox": true,
+    "burialLocation": "Disputed (commemorative shrines in Konya, Anatolia and Khoy, Iran)",
+    "chronologyNote": "Born c. 1185 CE in Tabriz; arrived in Konya in November 1244 CE and vanished permanently around 1247–1248 CE.",
+    "civilizationalImpacts": [
+      "Catalyzed Jalal al-Din Rumi's transformation from a scholastic jurist into Persia's foremost mystical poet.",
+      "Preserved an incisive vernacular critique of scholasticism and Sufi formalism in the compiled Maqalat-i Shams."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1248,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Mutuality of spiritual companionship (suhbah)",
+      "Direct prophetic inheritance (mutaba'at)",
+      "Malamati critique of ostentatious piety",
+      "Transformative divine love ('ishq)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated Oral Compilation",
+          "genre": "Recorded Oral Discourses (Maqalat)",
+          "note": "Transcribed from Shams's spoken sessions in Konya by Rumi's circle, including Sultan Walad; critically edited by Muhammad-'Ali Muwahhid.",
+          "originalTitle": "مقالات شمس تبریزی",
+          "title": "Maqalat-i Shams-i Tabrizi"
+        }
+      ],
+      "civilizationalInfluence": "Although Shams founded no khanaqah and rejected formal discipleship, his encounter with Jalal al-Din Rumi stands among the most consequential spiritual dialogues in Islamic history. Rumi immortalized his name as the signature (takhallus) of the Diwan-i Shams-i Tabrizi, embedding Shams's uncompromising interiority at the heart of Mevlevi devotional culture across Anatolia, Iran, and South Asia.",
+      "contemporaryRelevance": "Modern critical editions of the Maqalat have recovered Shams from hagiographical legend, revealing an articulate, fiercely independent thinker whose reflections on authenticity, dialogical awakening, and prophetic ethics resonate in contemporary philosophy of religion.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary Discourse & Hagiographical Attestation",
+          "name": "Jalal al-Din Muhammad Rumi",
+          "relationship": "Companion in suhbah and principal spiritual interlocutor in Konya",
+          "slug": "jalaluddin-rumi"
+        },
+        {
+          "evidenceType": "Autobiographical Verse Testimony (Ibtida-nama)",
+          "name": "Sultan Walad",
+          "relationship": "Attendant disciple who escorted Shams back from Damascus and preserved his discourses",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Late hagiographer Shams al-Din Aflaki alleged that Shams was assassinated in Konya by jealous disciples (implicating Rumi's son 'Ala' al-Din), whereas earlier sources like Sultan Walad's Ibtida-nama state simply that Shams vanished suddenly from Konya, while strong regional tradition places his later burial in Khoy.",
+        "historicalEvidence": "Contemporary internal evidence from the Maqalat-i Shams, Rumi's letters and ghazals, and Sultan Walad's Ibtida-nama (composed 1291) securely establish Shams's arrival in Konya on 26 Jumada II 642 AH (29 November 1244), his departure to Damascus in 1246, his return, and his final disappearance c. 1247–1248.",
+        "philosophicalCommentary": "In the Maqalat, Shams distinguishes mere imitation (taqlid) and ecstatic display from genuine following (mutaba'at) of the Prophet's inward state, critiquing even celebrated mystics and philosophers when their expressions diverged from prophetic sobriety.",
+        "traditionalNarrative": "Mevlevi sacred memory portrays Shams as the 'Flying Sun' (Shams-i Paranda), a hidden qutb sent by divine decree to set Rumi ablaze with mystical love and unlock the treasury of the Mathnawi and Diwan-i Kabir."
+      },
+      "extendedBiography": "Born in Tabriz, Shams al-Din Muhammad studied Shafi'i jurisprudence before pursuing itinerant asceticism under masters such as Abu Bakr Sallabaf of Tabriz, Rukn al-Din Sajasi, and Baba Kamal al-Din Jumdi. Travelling incognito as a merchant across Syria and Anatolia to evade public veneration, he arrived in Konya in November 1244 and initiated an intense spiritual companionship (suhbah) with Jalal al-Din Rumi.\n\nTheir dialogue provoked friction among Rumi's students, prompting Shams's withdrawal to Damascus in 1246 before Sultan Walad escorted him back. Shams vanished permanently around 1247–1248 under disputed circumstances. His recorded discourses, the Maqalat, reveal an uncompromising critic of spiritual pretension who grounded realization in direct inner emulation (mutaba'at) of the Prophet.",
+      "historicalControversies": "Shams's unconventional demeanor, sharp tongue against hypocritical scholars and professional shaykhs, and exclusive seclusion with Rumi alienated segments of Konya's scholarly and disciple community, fueling the tensions surrounding both his Damascus exile and mysterious disappearance.",
+      "majorTeachings": [
+        "Primacy of face-to-face spiritual companionship (suhbah) over bookish scholasticism and solitary retreat.",
+        "Strict inward emulation of the Prophet Muhammad (mutaba'at) rather than outward mimicry of ecstatic saints.",
+        "Malamati concealment of spiritual rank behind ordinary attire and livelihood to prevent egoic inflation."
+      ],
+      "manuscriptsTextualHeritage": "The Maqalat survive in early Konya manuscript witnesses copied within the early Mevlevi circle (including manuscripts preserved in the Mevlâna Museum and Istanbul libraries), often as unpolished, fragmentary notes capturing Shams's colloquial Persian, dialectical wit, and Arabic citations.",
+      "philosophicalContributions": [
+        "Articulated a dialogical epistemology in which truth emerges through the mirror of a realized spiritual companion rather than discursive syllogisms.",
+        "Critiqued speculative philosophy and pantheistic antinomianism alike, insisting on the personal, transcendent, yet intimately transformative reality of the Divine."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shams al-Din Muhammad Tabrizi, Maqalat-i Shams-i Tabrizi, ed. Muhammad-'Ali Muwahhid, 2 vols. (Tehran: Khwarazmi, 1990).",
+          "note": "Definitive critical edition based on thirteenth- and fourteenth-century Konya manuscripts.",
+          "sourceType": "Primary Discourse Compilation"
+        },
+        {
+          "citation": "Sultan Walad, Ibtida-nama (Walad-nama), ed. Jalal al-Din Huma'i (Tehran, 1937).",
+          "note": "Earliest eyewitness verse chronicle by Rumi's eldest son documenting Shams's arrival, Damascus journey, and disappearance.",
+          "sourceType": "Contemporary Chronicle / Mathnawi"
+        },
+        {
+          "citation": "Shams al-Din Ahmad Aflaki, Manaqib al-'Arifin, ed. Tahsin Yazıcı, 2 vols. (Ankara: Türk Tarih Kurumu, 1959–1961).",
+          "note": "Fourteenth-century Mevlevi hagiography preserving rich oral traditions alongside legendary embellishments.",
+          "sourceType": "Classical Hagiography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Franklin D. Lewis",
+          "publication": "Oneworld Publications",
+          "title": "Rumi: Past and Present, East and West — The Life, Teachings and Poetry of Jalâl al-Din Rumi",
+          "year": "2000"
+        },
+        {
+          "author": "William C. Chittick",
+          "publication": "SUNY Press",
+          "title": "Me & Rumi: The Autobiography of Shams-i Tabrizi",
+          "year": "2004"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "Shambhala / SUNY Press",
+          "title": "The Triumphal Sun: A Study of the Works of Jalaloddin Rumi",
+          "year": "1978"
+        }
+      ],
+      "spiritualPractices": [
+        "Intensive dialogical companionship (suhbah) and forty-day mutual retreat (chilla) focused on direct heart-to-heart transmission.",
+        "Participation in spiritually disciplined audition and movement (sama') as an expression of inward longing rather than public spectacle."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Reference in Maqalat",
+          "name": "Abu Bakr Sallabaf Tabrizi",
+          "relationship": "Early spiritual mentor in Tabriz; basket-weaver mystic",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary Discourse & Tabaqat Attestation",
+          "name": "Baba Kamal al-Din Jumdi (Jandi)",
+          "relationship": "Kubrawi-affiliated spiritual teacher encountered during Shams's travels",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Tabaqat Consensus",
+          "name": "Rukn al-Din Sajasi",
+          "relationship": "Suhrawardi-lineaged master in northwestern Iran",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Bakr Sallabaf / Rukn al-Din Sajasi -> Shams al-Din Tabrizi -> Jalal al-Din Rumi -> Husam al-Din Chalabi & Sultan Walad (Mevleviyya)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Mevleviyya Foundational Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Sultan al-Ma'shuqin (Sultan of the Beloveds)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Revered as the spiritual awakener of Jalal al-Din Rumi and foundational catalyst of the Mevlevi path, though he held no institutional office.",
+        "isDisputed": false,
+        "role": "Foundational Spiritual Catalyst",
+        "slug": "mevleviyya"
+      },
+      {
+        "affiliationNote": "Embodied Khurasanian-Azerbaijani Malamati ethos of blame-courting sincerity and concealment of sainthood.",
+        "isDisputed": false,
+        "role": "Exemplar of Malamati Ethos",
+        "slug": "malamatiyya"
+      }
+    ],
+    "name": "Shams of Tabriz",
+    "originalScriptName": "شمس‌الدین محمد تبریزی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Maqalat-i Shams-i Tabrizi (recorded discourses)",
+      "Sultan Walad, Ibtida-nama (Walad-nama)",
+      "Shams al-Din Aflaki, Manaqib al-'Arifin"
+    ],
+    "regionSlug": "tabriz-ardabil",
+    "residenceCenters": [
+      "Tabriz",
+      "Damascus",
+      "Aleppo",
+      "Erzurum",
+      "Konya"
+    ],
+    "shortSummary": "Itinerant Persian mystic and spiritual catalyst of Rumi whose Maqalat reshaped Anatolian ecstatic Sufism.",
+    "slug": "shams-of-tabriz",
+    "teachingCenters": [
+      "Konya",
+      "Damascus"
+    ],
+    "themes": [
+      "suhbah-spiritual-companionship",
+      "divine-love-devotion",
+      "malamati-self-effacement",
+      "hadith-prophetic-piety"
+    ],
+    "transmissionNotes": [
+      "Studied under Baba Kamal al-Din Jumdi and Rukn al-Din Sajasi before arriving in Konya.",
+      "Transmitted radical interiorized mysticism to Rumi through intensive suhbah (1244–1247)."
+    ],
+    "transmissionRoleLabel": "Itinerant Spiritual Catalyst & Master of Suhbah",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Khwaja Shams al-Din Muhammad Hafiz-i Shirazi",
+      "Lisan al-Ghayb",
+      "Tarjuman al-Asrar"
+    ],
+    "archiveId": "SSC-MPA-0020",
+    "biography": "Khwaja Shams al-Din Muhammad Hafiz was a Shirazi Qur'an scholar and master lyric poet whose polysemous ghazals synthesized Malamati anti-hypocrisy, gnostic symbolism, and Persian courtly aesthetics.",
+    "birthPlace": "Shiraz, Fars (Iran)",
+    "birthYear": 1315,
+    "birthYearApprox": true,
+    "burialLocation": "Hafiziyya (Musalla Gardens), Shiraz, Iran",
+    "chronologyNote": "Born c. 1315 CE (some sources place between 1315 and 1325 CE) in Shiraz; died in 1390 CE (792 AH) in Shiraz.",
+    "civilizationalImpacts": [
+      "Elevated the Persian ghazal into the premier vehicle of metaphysical ambiguity across the Persianate world.",
+      "Shaped Ottoman, Mughal, and Central Asian literary education and contemplative hermeneutics for six centuries."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1390,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Rindi (inspired antinomian nonconformity)",
+      "Malamati critique of religious hypocrisy (riya)",
+      "Theophanic beauty in poetic polysemy (iham)",
+      "Pre-eternal covenant of love ('ahd-i alast)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated (Posthumously Compiled Corpus)",
+          "genre": "Mystical & Courtly Lyric Poetry (Ghazals, Qita'at, Ruba'iyyat)",
+          "note": "Compiled shortly after Hafiz's death by his scholarly associate Muhammad Gulandam; critically edited by Parviz Natil Khanlari and Qasim Ghani / Muhammad Qazwini.",
+          "originalTitle": "دیوان حافظ شیرازی",
+          "title": "Diwan-i Hafiz"
+        }
+      ],
+      "civilizationalInfluence": "Known across Iran, Anatolia, Central Asia, and South Asia as Lisan al-Ghayb ('Tongue of the Unseen'), Hafiz's Diwan stood alongside the Qur'an and Rumi's Mathnawi in domestic, scholarly, and khanaqah life, generating major Sufi commentaries in Persian, Ottoman Turkish (such as Sudi Bosnevi and Ismail Ankaravi), and Urdu.",
+      "contemporaryRelevance": "Hafiz's incisive critique of sanctimonious moral policing and weaponized piety, paired with his celebration of divine grace, aesthetic beauty, and spiritual humility, makes his Diwan an enduring touchstone in global literary and mystical studies.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Contemporary Preface Testimony",
+          "name": "Muhammad Gulandam",
+          "relationship": "Fellow scholar in Qiwam al-Din 'Abdullah's Shiraz madrasa circle and first compiler of Hafiz's Diwan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern and classical commentators debate the precise balance between literal courtly eroticism/panegyric and esoteric Sufi allegory in Hafiz's ghazals, as well as whether he ever took formal bay'ah under a specific tariqa shaykh such as Mahmud 'Attar of Shiraz.",
+        "historicalEvidence": "Muhammad Gulandam's early fifteenth-century preface, dated manuscript colophons from the early 800s AH, and internal historical allusions in the Diwan confirm Hafiz's mastery of Qur'anic readings (qira'at) and Zamakhshari's Kashshaf, his teaching post in Shiraz, and his patronage ties to Shah Abu Ishaq Inju, Shah Shuja', and vizier Hajji Qiwam al-Din Hasan.",
+        "philosophicalCommentary": "Hafiz deploys rhetorical amphibology (iham) as an epistemological strategy, holding earthly beauty, tavern imagery, and transcendent divine manifestation in deliberate suspension so that no rigid dogmatism can claim monopoly over truth.",
+        "traditionalNarrative": "Later tadhkiras recount Hafiz's miraculous night-vigil reception of poetic and Qur'anic illumination at the shrine of Baba Kuhi or through Khidr, and describe his legendary meeting with Timur in Shiraz around 1387."
+      },
+      "extendedBiography": "Born in Shiraz, Shams al-Din Muhammad earned the pen-name Hafiz by memorizing the Qur'an and studied Arabic theology, exegesis, and literature, including Zamakhshari's Kashshaf. Serving as a court poet and madrasa scholar under Injuid and Muzaffarid patrons—notably Abu Ishaq Inju and Shah Shuja'—he navigated political upheaval and clerical orthodoxy in fourteenth-century Fars.\n\nThough unaffiliated with a single institutional khanaqah, Hafiz steeped his ghazals in the mystical lexicon of Ruzbihan Baqli, 'Attar, and 'Iraqi. Using rhetorical amphibology (iham) and the persona of the inspired nonconformist (rind), his Diwan critiqued ostentatious piety while celebrating pre-eternal divine love, becoming a canonical text across the Persianate world.",
+      "historicalControversies": "During the strict moral enforcement of the Muzaffarid ruler Mubariz al-Din Muhammad (r. 1353–1358), who closed Shiraz's taverns, Hafiz mocked state-enforced puritanism and hypocritical ascetics (zahidan). Later tradition records that literalist detractors briefly contested his burial rites until an augury (fal) drawn from his own verse vindicated him.",
+      "majorTeachings": [
+        "Sincerity of broken-hearted love ('ishq) surpasses outward asceticism tarnished by self-righteous hypocrisy (riya' and zur).",
+        "Human free will and moral pretension remain humbled before pre-eternal divine grace and the Covenant of Alast.",
+        "The Pir-i Mughan (Magian Elder) symbolizes the realized spiritual guide free from social conceit and institutional corruption."
+      ],
+      "manuscriptsTextualHeritage": "Because Hafiz constantly revised his ghazals orally and did not finalize an autograph recension before 1390, fifteenth-century manuscripts exhibit fluid poem counts (roughly 400 to 500 authentic ghazals); milestone critical editions by Qazwini-Ghani (1941) and Khanlari (1980–1983) rely on manuscripts dated between 805 and 827 AH.",
+      "philosophicalContributions": [
+        "Perfected poetic polysemy (iham) to unite theophanic aesthetics (tajalli-yi jamal) with ethical critique of institutional religion.",
+        "Developed the figure of the rind into a coherent existential philosophy combining inward humility, joyful surrender, and intellectual freedom."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shams al-Din Muhammad Hafiz, Diwan-i Hafiz, ed. Parviz Natil Khanlari, 2 vols. (Tehran: Khwarazmi, 1983).",
+          "note": "Standard critical edition collating the fourteen earliest dated fifteenth-century manuscripts.",
+          "sourceType": "Critical Primary Poetic Corpus"
+        },
+        {
+          "citation": "Muhammad Gulandam, Muqaddima-yi Diwan-i Hafiz, in Diwan-i Khwaja Shams al-Din Muhammad Hafiz, ed. Muhammad Qazwini and Qasim Ghani (Tehran, 1941).",
+          "note": "Earliest biographical notice written by Hafiz's contemporary classmate in Shiraz.",
+          "sourceType": "Contemporary Biographical Preface"
+        },
+        {
+          "citation": "'Abd al-Rahman Jami, Nafahat al-Uns min Hadarat al-Quds, ed. Mahmud 'Abidi (Tehran, 1991).",
+          "note": "Fifteenth-century Sufi biographical compendium recognizing Hafiz's stature as 'Lisan al-Ghayb' despite uncertain formal tariqa affiliation.",
+          "sourceType": "Classical Sufi Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Leonard Lewisohn (ed.)",
+          "publication": "I.B. Tauris / Institute of Ismaili Studies",
+          "title": "Hafiz and the Religion of Love in Classical Persian Poetry",
+          "year": "2010"
+        },
+        {
+          "author": "Ehsan Yarshater et al.",
+          "publication": "Encyclopaedia Iranica, Vol. XI",
+          "title": "Hafez (Multi-part Encyclopaedia Iranica Entry)",
+          "year": "2002"
+        },
+        {
+          "author": "Julie Scott Meisami",
+          "publication": "Oneworld Publications",
+          "title": "Structure and Meaning in Medieval Arabic and Persian Poetry: Orient Pearls",
+          "year": "2003"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative Qur'anic recitation, memorization, and dawn vigil supplication (du'a-yi sahar).",
+        "Bibliomantic contemplation and spiritual reflection through poetic audition (tafa'ul and sama' in Persianate devotional culture)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Contemporary Preface (Muhammad Gulandam)",
+          "name": "Qiwam al-Din 'Abdullah Shirazi",
+          "relationship": "Principal teacher of Qur'anic sciences, theology, and Arabic literature in Shiraz",
+          "slug": null
+        },
+        {
+          "evidenceType": "Late Tabaqat Attribution (Disputed)",
+          "name": "Shaykh Mahmud 'Attar Shirazi",
+          "relationship": "Shirazi Sufi pir linked to Hafiz in later hagiographical accounts",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ruzbihan Baqli Shirazi & Farid al-Din 'Attar (literary-mystical legacy) -> Hafiz Shirazi -> Persianate Sufi poetic commentary tradition (Jami, Sudi, Shahidi)",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Shirazi Malamati-Gnostic Poetic Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Lisan al-Ghayb (Tongue of the Unseen)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Adopted the Khurasanian and Shirazi Malamati ethic of self-blame and exposure of false piety without leading an institutional lodge.",
+        "isDisputed": false,
+        "role": "Poetic Exponent of Malamati Ethos",
+        "slug": "malamatiyya"
+      },
+      {
+        "affiliationNote": "Jami noted in Nafahat al-Uns that no definitive formal pir is verified for Hafiz, leading later tradition to frame his link to 'Attar and Ruzbihan's Shirazi milieu in Uwaysi or independent terms.",
+        "isDisputed": true,
+        "role": "Independent Gnostic Poet / Attributed Uwaysi Reception",
+        "slug": "uwaysi-tradition"
+      }
+    ],
+    "name": "Hafiz Shirazi",
+    "originalScriptName": "خواجه شمس‌الدین محمد حافظ شیرازی",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Diwan-i Hafiz (critical recensions via Muhammad Gulandam)",
+      "Muhammad Gulandam, Preface to Diwan-i Hafiz",
+      "'Abd al-Rahman Jami, Nafahat al-Uns"
+    ],
+    "regionSlug": "shiraz",
+    "residenceCenters": [
+      "Shiraz",
+      "Yazd"
+    ],
+    "shortSummary": "Supreme master of the Persian mystical ghazal whose Diwan fused Qur'anic exegesis, Malamati irony, and divine love.",
+    "slug": "hafiz-shirazi",
+    "teachingCenters": [
+      "Shiraz"
+    ],
+    "themes": [
+      "poetry-artistic-expression",
+      "divine-love-devotion",
+      "malamati-self-effacement",
+      "quranic-esoteric-exegesis"
+    ],
+    "transmissionNotes": [
+      "Trained in Qur'anic sciences in Shiraz outside formal institutional khanaqah leadership.",
+      "Absorbed the Shirazi mystical aesthetics of Ruzbihan Baqli and 'Attar's poetic legacy."
+    ],
+    "transmissionRoleLabel": "Master of the Gnostic Ghazal & Qur'anic Exegete",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Sayyid Nur al-Din Ni'matullah ibn 'Abdullah Wali",
+      "Shah Ni'matullah Kirmani",
+      "Sayyid Nur al-Din Mahanī"
+    ],
+    "archiveId": "SSC-MPA-0021",
+    "biography": "Sayyid Nur al-Din Shah Ni'matullah Wali was a Syrian-born Sufi master and metaphysician who founded the Ni'matullahi order in Kirman and popularized Ibn 'Arabi's ontology in Iran and the Deccan.",
+    "birthPlace": "Aleppo (Halab), Syria (or Kuhbanan in alternate regional notices)",
+    "birthYear": 1330,
+    "birthYearApprox": true,
+    "burialLocation": "Shrine of Shah Ni'matullah Wali, Mahan, Kirman, Iran",
+    "chronologyNote": "Born c. 1330–1331 CE (730–731 AH) in Aleppo; died in April 1431 CE (Rajab 834 AH) in Kirman/Mahan at roughly one hundred lunar years of age.",
+    "civilizationalImpacts": [
+      "Founded the Ni'matullahiyya, one of the most enduring Sufi orders in Iran and the Bahmani Deccan.",
+      "Authored over a hundred Persian treatises translating Akbarian metaphysics into accessible prose and verse."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1431,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Unity of Being (wahdat al-wujud) in Persian prose",
+      "Theophanic manifestation of Divine Names",
+      "Perpetual remembrance of the heart (dhikr-i qalbi)",
+      "Integration of spiritual poverty (faqr) and service"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Metaphysical & Exegetical Treatises (Rasa'il)",
+          "note": "Collection of over 120 short Persian and Arabic treatises commenting on Ibn 'Arabi's Fusus al-Hikam, Fakhr al-Din 'Iraqi's Lama'at, and Sufi terminology; edited in 4 vols. by Javad Nurbakhsh.",
+          "originalTitle": "رسائل حضرت سید نورالدین شاه نعمت‌الله ولی",
+          "title": "Rasa'il-i Shah Ni'matullah Wali"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Mystical Lyric & Didactic Poetry",
+          "note": "Extensive Persian Diwan expressing wahdat al-wujud through accessible metaphors such as sea and wave, drop and ocean.",
+          "originalTitle": "دیوان شاه نعمت‌الله ولی",
+          "title": "Diwan-i Shah Ni'matullah Wali"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Commentarial Metaphysics",
+          "note": "Persian glosses and commentary elucidating the bezels of wisdom of Muhyi al-Din Ibn 'Arabi.",
+          "originalTitle": "شرح فصوص الحکم",
+          "title": "Sharh-i Fusus al-Hikam"
+        }
+      ],
+      "civilizationalInfluence": "Shah Ni'matullah's shrine complex at Mahan—patronized initially by the Bahmani sultan Ahmad Shah Wali of the Deccan and expanded under Safavid and Qajar rulers—became an architectural jewel of Iran. His descendants bridged Timurid Persia and South Asia in Bidar, and the order's late eighteenth-century revival from the Deccan back into Iran by Ma'sum 'Ali Shah made the Ni'matullahiyya modern Iran's most prominent Sufi order.",
+      "contemporaryRelevance": "Through global Ni'matullahi branches in Iran, Europe, and North America, Shah Ni'matullah's wedding of social hospitality, productive livelihood, silent heart-dhikr, and Akbarian universalism remains a living model of socially engaged contemplative spirituality.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical Chronicle & Familial Silsila",
+          "name": "Shah Khalilullah (Burhan al-Din Khalilullah)",
+          "relationship": "Son, designated successor (qutb), and transmitter of the Ni'matullahi seat to Bidar in the Bahmani Deccan",
+          "slug": null
+        },
+        {
+          "evidenceType": "Literary & Biographical Attestation",
+          "name": "Shah Da'i ila Allah Shirazi",
+          "relationship": "Prominent fifteenth-century Shirazi Sufi poet and commentator affiliated with the Ni'matullahi spiritual lineage",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Originally a Sunni mystic adhering to the Shafi'i legal school while deeply venerating the Twelve Imams as a Husayni sayyid, Shah Ni'matullah was retrospectively claimed as exclusively Twelver Shi'i after the Ni'matullahi order aligned with Shi'ism during the Safavid era.",
+        "historicalEvidence": "Two early fifteenth-/sixteenth-century Persian biographies by 'Abd al-Aziz ibn Shir Malik Wa'izi and 'Abd al-Razzaq Kirmani, Timurid chronicles, Bahmani court records, and his extensive dated Rasa'il firmly establish his apprenticeship under 'Abdullah Yafi'i in Mecca, his sojourn in Transoxiana, his settlement in Mahan, and his correspondence with Sultan Ahmad Shah Bahmani.",
+        "philosophicalCommentary": "Shah Ni'matullah's pedagogical genius lay in distilling the dense technical Arabic ontology of Ibn 'Arabi and Sadr al-Din Qunawi into lucid Persian epistles and lyrics, employing everyday analogies—such as water and ice, or ocean and waves—to demonstrate how multiplicity manifests the Single Real without pantheistic confusion.",
+        "traditionalNarrative": "Hagiographies celebrate his miraculous longevity, spiritual sway over kings, prophetic qasidas foretelling future dynasties, and rivalry in Samarkand with Amir Kulal's Khwajagan circle before Timur respectfully asked him to leave Transoxiana because 'two kings cannot share one realm.'"
+      },
+      "extendedBiography": "Born in Aleppo to a Husayni sayyid lineage, Sayyid Nur al-Din Ni'matullah studied theology in Shiraz before travelling widely. In Mecca, he spent seven years as principal disciple of the Yemeni scholar and Qadiri-Misri master 'Abdullah Yafi'i (d. 1367). He later taught in Transoxiana near Samarkand until Timur requested his departure, eventually settling permanently in Kirman and Mahan.\n\nAt Mahan, Shah Ni'matullah combined communal agrarian work with prolific scholarship, composing over a hundred treatises (rasa'il) and a vast Diwan expounding Ibn 'Arabi's metaphysics. At the invitation of Sultan Ahmad Shah Bahmani, he dispatched his descendants to Bidar, establishing enduring Ni'matullahi networks across Iran and the Deccan.",
+      "historicalControversies": "His rapidly growing following among Chaghatay-Turkic tribes in Transoxiana aroused political caution at Timur's court, reportedly encouraged by rival Naqshbandi/Khwajagan figures, prompting his relocation from Samarkand to Herat and finally Kirman.",
+      "majorTeachings": [
+        "All phenomena are theophanic loci (mazahir) of the One Divine Essence manifested through the Divine Names, likened to waves upon a single ocean.",
+        "Authentic dervishhood rejects mendicant idleness, integrating agriculture, craft, and hospitality to guests with inward detachment.",
+        "Continuous remembrance of the heart (dhikr-i qalbi) and contemplative reflection (fikr) purify consciousness without sectarian rigidity."
+      ],
+      "manuscriptsTextualHeritage": "Numerous fifteenth- and sixteenth-century manuscript collections of Shah Ni'matullah's Rasa'il and Diwan survive in Tehran, Mashhad, Istanbul, Hyderabad, and London, edited in modern scholarly print by Jean Aubin (biographical materials) and Javad Nurbakhsh (4-volume Rasa'il).",
+      "philosophicalContributions": [
+        "Vernacularized the school of Ibn 'Arabi and Qunawi into systematic yet accessible Persian prose treatises covering ontology, divine names, and human perfection.",
+        "Harmonized Shafi'i Sunni Sufi jurisprudence and Qadiri-Shadhili contemplative ethics with profound 'Alid devotion, creating a bridge across pre-Safavid confessional boundaries."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shah Ni'matullah Wali, Rasa'il-i Hazrat-i Sayyid Nur al-Din Shah Ni'matullah Wali, ed. Javad Nurbakhsh, 4 vols. (Tehran: Khaniqah-i Ni'matullahi, 1976–1978).",
+          "note": "Collected metaphysical, exegetical, and practical Sufi treatises.",
+          "sourceType": "Authored Metaphysical Corpus"
+        },
+        {
+          "citation": "Jean Aubin (ed.), Matériaux pour la biographie de Shah Ni'matullah Wali Kermani (Tehran & Paris: Institut Franco-Iranien, 1956).",
+          "note": "Critical edition of the two primary Persian hagiographies by 'Abd al-Razzaq Kirmani and 'Abd al-'Aziz Wa'izi.",
+          "sourceType": "Primary Biographical Chronicles"
+        },
+        {
+          "citation": "Shah Ni'matullah Wali, Kulliyat-i Ash'ar-i Shah Ni'matullah Wali, ed. Javad Nurbakhsh (Tehran, 1973).",
+          "note": "Complete poetic Diwan including ghazals, tarji'at, and ruba'iyyat.",
+          "sourceType": "Primary Poetic Diwan"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Terry Graham",
+          "publication": "Oneworld Publications (in The Heritage of Sufism, Vol. II, ed. Leonard Lewisohn)",
+          "title": "Shah Ni'matullah Wali: Founder of the Ni'matullahi Sufi Order",
+          "year": "1999"
+        },
+        {
+          "author": "Hamid Algar & J. Burton-Page",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Ni'mat-Allāhiyya",
+          "year": "1995"
+        },
+        {
+          "author": "Nasrollah Pourjavady & Peter Lamborn Wilson",
+          "publication": "Imperial Iranian Academy of Philosophy",
+          "title": "Kings of Love: The Poetry and History of the Ni'matullahi Sufi Order",
+          "year": "1978"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent and vocalized dhikr centered in the spiritual heart (dhikr-i qalbi) paired with meditative contemplation (muraqaba and fikr).",
+        "Communal service (khidmat), farming, and open-table hospitality (sofra) devoid of distinctive mendicant uniform."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Verse & Historical Consensus",
+          "name": "'Abdullah ibn As'ad al-Yafi'i",
+          "relationship": "Primary initiating shaykh in Mecca (1360–1367) transmitting the Qadiri and Egyptian Abu Madyan/Salih Barbari lineages",
+          "slug": null
+        },
+        {
+          "evidenceType": "Early Biographical Notice ('Abd al-'Aziz Wa'izi)",
+          "name": "Rukn al-Din Shirazi & Shams al-Din Makki",
+          "relationship": "Early teachers in theology, jurisprudence, and rhetoric in Shiraz",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Madyan / Qadiri-Misri Masters -> Salih Barbari -> 'Abdullah al-Yafi'i -> Shah Ni'matullah Wali -> Shah Khalilullah (Ni'matullahiyya)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Ni'matullahiyya Foundational Silsila"
+        },
+        {
+          "chainSummary": "Muhyi al-Din Ibn 'Arabi -> Sadr al-Din Qunawi -> 'Abd al-Razzaq Kashani / Fakhr al-Din 'Iraqi textual transmission -> Shah Ni'matullah Wali",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya Doctrinal Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Shah Wali / Sayyid Nur al-Din",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous founder who organized the Ni'matullahi tariqa centered at Mahan and Kirman.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "nimatullahiyya"
+      },
+      {
+        "affiliationNote": "Principal fifteenth-century Persian commentator and popularizer of Ibn 'Arabi's Fusus al-Hikam and wahdat al-wujud.",
+        "isDisputed": false,
+        "role": "Principal Persian Expositor",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Shah Nimatullah Wali",
+    "originalScriptName": "سید نورالدین شاه نعمت‌الله ولی",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Rasa'il-i Hazrat-i Sayyid Nur al-Din Shah Ni'matullah Wali",
+      "Diwan-i Shah Ni'matullah Wali",
+      "'Abd al-Razzaq Kirmani, Manaqib-i Hazrat-i Shah Ni'matullah"
+    ],
+    "regionSlug": "kirman-mahan",
+    "residenceCenters": [
+      "Aleppo",
+      "Shiraz",
+      "Mecca",
+      "Samarkand / Shahrisabz",
+      "Herat",
+      "Kirman & Mahan"
+    ],
+    "shortSummary": "Eponymous founder of the Ni'matullahi order who synthesized Akbarian metaphysics with Persian devotional poetry.",
+    "slug": "shah-nimatullah-wali",
+    "teachingCenters": [
+      "Mahan",
+      "Kirman",
+      "Shahrisabz"
+    ],
+    "themes": [
+      "unity-of-being",
+      "institutional-orders",
+      "contemplation-dhikr",
+      "poetry-artistic-expression",
+      "divine-names-attributes"
+    ],
+    "transmissionNotes": [
+      "Initiated in Mecca by 'Abdullah Yafi'i into the Qadiri-Shadhili-Misri spiritual lineage.",
+      "Established major Ni'matullahi centers in Mahan and Bidar through his descendants."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Ni'matullahiyya & Akbarian Master",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Khwaja Ahmad Yasawi",
+      "Hazrat-i Turkistan",
+      "Pīr-i Turkistan",
+      "Ata Yasawi"
+    ],
+    "archiveId": "SSC-MPA-0022",
+    "biography": "Khwaja Ahmad Yasawi was a twelfth-century Central Asian Sufi master of Yasi whose teachings catalyzed the Islamization of nomadic Turkic peoples and gave rise to the Yasawi order and Turkic hikmat poetry.",
+    "birthPlace": "Sayram (Isfijab), Southern Kazakhstan",
+    "birthYear": 1093,
+    "birthYearApprox": true,
+    "burialLocation": "Mausoleum of Khwaja Ahmad Yasawi, Turkestan (Yasi), Kazakhstan",
+    "chronologyNote": "Birth c. 1093–1103 CE is approximate; traditional death date is 562 AH / 1166–1167 CE, though critical studies by Devin DeWeese suggest he may have lived into the late twelfth or early thirteenth century.",
+    "civilizationalImpacts": [
+      "Anchored Sufi institutional life across the Qipchaq steppe and Turkestan from his sanctuary at Yasi.",
+      "Inspired a vast Turkic vernacular devotional tradition crystallized in the Diwan-i Hikmat corpus.",
+      "Prompted Timur's monumental mausoleum complex in Turkestan, a premier pilgrimage site of Central Asia."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1166,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Ascetic retreat and forty-day seclusion (khalwah)",
+      "Vocalized communal remembrance (dhikr-i arra)",
+      "Vernacular Turkic moral wisdom (hikmat)",
+      "Ethical self-accountability and poverty (faqr)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Attributed / Composite Tradition",
+          "genre": "Turkic Didactic & Mystical Syllabic Verse (Hikmat)",
+          "note": "Extant manuscripts date from the sixteenth–seventeenth centuries onward and represent a cumulative Yasawi school anthology rooted in Ahmad Yasawi's vernacular pedagogical legacy.",
+          "originalTitle": "دیوان حکمت",
+          "title": "Diwan-i Hikmat"
+        },
+        {
+          "attributionStatus": "Attributed / Disputed Later Compilation",
+          "genre": "Sufi Ethical & Ascetic Treatise",
+          "note": "Persian/Turkic tract detailing forty stations across shari'at, tariqat, ma'rifat, and haqiqat; attributed to his legacy though textually redacted later.",
+          "originalTitle": "فقرنامه",
+          "title": "Faqr-nama"
+        }
+      ],
+      "civilizationalInfluence": "Venerated across Central Asia as Hazrat-i Turkistan ('the Saint of Turkestan'), Ahmad Yasawi bridged Perso-Islamic urban scholarship and the nomadic Turkic steppe. His order radiated across Transoxiana, Khwarazm, the Volga-Ural region, and—through itinerant Khorasanian-Turkic dervishes—into Seljuk and early Ottoman Anatolia, while Timur's 1389–1399 mausoleum elevated Yasi to Central Asia's spiritual heartland.",
+      "contemporaryRelevance": "Following the independence of the Central Asian republics, Khwaja Ahmad Yasawi's shrine in Turkestan (a UNESCO World Heritage site) and the hikmat literary heritage have become central symbols of shared Turkic spiritual, ethical, and cultural identity.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat & Genealogical Attestation",
+          "name": "Mansur Ata",
+          "relationship": "Son of Arslan Baba and principal early khalifa in the hereditary Ata lineage of Yasi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat & Turkic Literary Attestation",
+          "name": "Sulayman Baqirghani (Hakim Ata)",
+          "relationship": "Foremost disciple and verifiable composer of early Turkic Sufi hikmat verse in Khwarazm",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus (Rashahat & Jawahir al-Abrar)",
+          "name": "Sufi Muhammad Danishmand Zarnuqi",
+          "relationship": "Senior khalifa transmitting Yasawi teachings and recorded discourses in Turkestan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historiography led by Devin DeWeese has revised Fuad Köprülü's earlier thesis by demonstrating that the Rashahat 'Ayn al-Hayat retrojected a neat subordination of Yasawi (as third khalifa of Yusuf Hamadani alongside 'Abd al-Khaliq Ghijduwani) to serve fifteenth-century Naqshbandi polemics against vocal dhikr, whereas internal Yasawi sources preserve a more autonomous Syr Darya lineage.",
+        "historicalEvidence": "Early thirteenth- to sixteenth-century genealogical documents (nasab-namas), Hazini's Jawahir al-Abrar (1593), Safi's Rashahat 'Ayn al-Hayat (1504), and archaeological/epigraphic evidence from Timur's late fourteenth-century shrine securely attest to Yasawi's historical leadership at Yasi, his familial sayyid/'Alid-linked prestige, and his foundational role in the Yasawi silsila.",
+        "philosophicalCommentary": "The Yasawi path translated the quadripartite structure of shari'at, tariqat, ma'rifat, and haqiqat into vivid vernacular imagery of death-awareness, humility, service to the poor, and ecstatic yearning for divine proximity accessible to non-Arabophone populations.",
+        "traditionalNarrative": "Sacred biography relates that the aged Companion-linked mystic Arslan Baba delivered a prophetic trust (amanat)—a date from the Prophet Muhammad—to the young Ahmad in Sayram, and that upon reaching age sixty-three (the Prophet's lifespan), Yasawi descended into an underground cell (chillakhana) at Yasi to spend his remaining years in subterranean contemplation."
+      },
+      "extendedBiography": "Born in Sayram (Isfijab), Ahmad Yasawi received early training in local Turkic Sufi circles tied to Arslan Baba before studying in the Khurasanian-Transoxianan tradition associated with Yusuf Hamadani. Returning to Yasi (modern Turkestan) on the Syr Darya frontier, he established a major center serving both settled townsfolk and pastoralist Turkic tribes.\n\nYasawi combined rigorous ascetic discipline, forty-day retreats (khalwah), and vocalized communal dhikr with moral instruction in vernacular Turkic. Succeeded by Mansur Ata and Sulayman Baqirghani (Hakim Ata), his eponymous Yasawiyya shaped Central Asian and Anatolian piety, while Timur's monumental shrine at Yasi cemented his enduring veneration.",
+      "historicalControversies": "In subsequent centuries, Naqshbandi authors criticized Yasawi circles for practicing rhythmic vocalized remembrance (dhikr-i jahr / dhikr-i arra), communal sama', and hereditary succession, prompting Yasawi apologists like 'Alim Shaykh 'Aliyabadi and Hazini to defend vocal dhikr through Prophetic and Suhrawardi/Hamadani precedents.",
+      "majorTeachings": [
+        "Integration of strict prophetic law (shari'at) with inner purification along the fourfold ascent of shari'at, tariqat, ma'rifat, and haqiqat.",
+        "Radical humility, remembrance of mortality, and generous service to orphans, travellers, and the destitute on the steppe frontier.",
+        "Vernacularization of Islamic mystical ethics into syllabic Turkic verse (hikmat) intelligible to pastoralist and rural communities."
+      ],
+      "manuscriptsTextualHeritage": "While oral and early written hikmats circulated through disciples like Sulayman Baqirghani, surviving Diwan-i Hikmat codices date predominantly from the seventeenth to nineteenth centuries across Central Asia, the Volga basin, and Istanbul, complemented by recently studied Central Asian nasab-nama scrolls and Chaghatay/Persian Yasawi manuals such as Risala-yi Sarmadi.",
+      "philosophicalContributions": [
+        "Demonstrated that high Islamic mystical pedagogy could be articulated authentically outside Arabic and Persian through Turkic poetic meter and folk idioms.",
+        "Synthesized Khorasanian khanaqah retreat discipline with communal, rhythmic vocalized dhikr suited to collective solidarity in nomadic-sedentary borderlands."
+      ],
+      "primarySources": [
+        {
+          "citation": "Sultan Ahmad Hazini, Jawahir al-Abrar min Amwaj al-Bihar, ed. Cihan Okuyucu (Kayseri, 1995; MS Istanbul University Library).",
+          "note": "Key sixteenth-century internal Yasawi doctrinal and biographical compendium written by a Central Asian Yasawi master.",
+          "sourceType": "Primary Order Compendium"
+        },
+        {
+          "citation": "Fakhr al-Din 'Ali ibn Husayn Wa'iz Kashifi (Safi), Rashahat 'Ayn al-Hayat, ed. 'Ali Asghar Mu'iniyan, 2 vols. (Tehran, 1977).",
+          "note": "Influential 1504 Khwajagani-Naqshbandi biographical history linking Yasawi and Ghijduwani as fellow khalifas of Yusuf Hamadani.",
+          "sourceType": "Classical Sufi Tabaqat"
+        },
+        {
+          "citation": "Khwaja Ahmad Yasawi (attributed), Diwan-i Hikmat, various Chaghatay manuscripts and Kazan/Tashkent critical editions.",
+          "note": "Traditional anthology of Turkic syllabic mystical poems preserving the Yasawi pedagogical voice.",
+          "sourceType": "Attributed Vernacular Corpus"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Devin DeWeese",
+          "publication": "Islamic Studies 35/2 (1996) & Brill",
+          "title": "The Mashā'ikh-i Turk and the Khojagān: Rethinking the Links between the Yasavī and Naqshbandī Sufi Traditions",
+          "year": "1996"
+        },
+        {
+          "author": "Mehmed Fuad Köprülü (trans. Gary Leiser & Robert Dankoff)",
+          "publication": "Purdue University Press",
+          "title": "Early Mystics in Turkish Literature",
+          "year": "2006"
+        },
+        {
+          "author": "Thierry Zarcone",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Yasawiyya",
+          "year": "2002"
+        }
+      ],
+      "spiritualPractices": [
+        "Rhythmic vocalized communal remembrance known as the 'saw dhikr' (dhikr-i arra), engaging breath and chest resonance.",
+        "Forty-day subterranean ascetic seclusion (chilla / khalwah) in dedicated underground retreat chambers (chillakhana)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Internal Yasawi Tradition & Nasab-namas",
+          "name": "Arslan Baba",
+          "relationship": "Early Turkic spiritual mentor in Sayram/Otrar region",
+          "slug": null
+        },
+        {
+          "evidenceType": "Khwajagani-Yasawi Tabaqat Tradition (Rashahat & Jawahir al-Abrar)",
+          "name": "Abu Ya'qub Yusuf Hamadani",
+          "relationship": "Khorasanian Sufi master in Merv/Bukhara associated with Yasawi's formal training (chronology critically debated)",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Arslan Baba & Abu Ya'qub Yusuf Hamadani (or Abu al-Najib Suhrawardi link in alternate Yasawi sources) -> Ahmad Yasawi -> Mansur Ata & Hakim Ata Sulayman Baqirghani -> Zangi Ata (Yasawiyya)",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Yasawiyya Central Asian Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Hazrat-i Sultan / Pir-i Turkistan",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous founder of the Yasawi Sufi order centered at Yasi (Turkestan).",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "yasawiyya"
+      },
+      {
+        "affiliationNote": "Classical Khwajagani-Naqshbandi tabaqat (notably Rashahat 'Ayn al-Hayat) classify him as third khalifa of Yusuf Hamadani alongside 'Abd al-Khaliq Ghijduwani, though modern scholarship notes historical revisionism in that link.",
+        "isDisputed": true,
+        "role": "Co-disciple in Yusuf Hamadani Circle (Traditional Attribution)",
+        "slug": "khwajagan"
+      }
+    ],
+    "name": "Ahmad Yasawi",
+    "originalScriptName": "خواجه احمد یسوی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Diwan-i Hikmat (attributed Turkic poetic corpus)",
+      "Fakhr al-Din 'Ali Safi, Rashahat 'Ayn al-Hayat",
+      "Sultan Ahmad Hazini, Jawahir al-Abrar min Amwaj al-Bihar"
+    ],
+    "regionSlug": "turkestan-fergana",
+    "residenceCenters": [
+      "Sayram (Isfijab)",
+      "Bukhara",
+      "Yasi (Turkestan)"
+    ],
+    "shortSummary": "Pioneering Central Asian Sufi master and eponym of the Yasawiyya who fostered Turkic vernacular mystical piety.",
+    "slug": "ahmad-yasawi",
+    "teachingCenters": [
+      "Yasi (Turkestan)"
+    ],
+    "themes": [
+      "institutional-orders",
+      "vernacular-mystical-literature",
+      "khalwah-spiritual-retreat",
+      "contemplation-dhikr",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Linked in classical hagiography to Arslan Baba and Yusuf Hamadani's Central Asian circle.",
+      "Transmitted the Yasawi lineage through Hakim Ata (Sulayman Baqirghani) and Mansur Ata."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Yasawiyya & Pioneer of Turkic Sufism",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Abu al-Jannab Ahmad ibn 'Umar ibn Muhammad al-Khwarazmi",
+      "Shaykh-i Wali-Tarash",
+      "al-Tammat al-Kubra"
+    ],
+    "archiveId": "SSC-MPA-0023",
+    "biography": "Abu al-Jannab Najm al-Din Kubra was a Khwarazmian hadith scholar and Sufi master who founded the Kubrawi order and formulated a systematic phenomenology of visionary photisms and subtle centers.",
+    "birthPlace": "Khiva / Khwarazm (modern Uzbekistan/Turkmenistan border region)",
+    "birthYear": 1145,
+    "birthYearApprox": false,
+    "burialLocation": "Konye-Urgench (Old Gurganj), Turkmenistan",
+    "chronologyNote": "Born in 540 AH / 1145 CE in Khwarazm; martyred during the Mongol sack of Gurganj in Jumada I 618 AH / July 1221 CE.",
+    "civilizationalImpacts": [
+      "Codified the Usul al-'Ashara, becoming a foundational manual of Sufi retreat discipline across Islamdom.",
+      "Pioneered systematic visionary psychology in Fawa'ih al-Jamal, shaping Central Asian and Persian mysticism.",
+      "Founded the Kubrawiyya, whose branches deeply influenced Iran, Central Asia, and Kashmir."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1221,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Phenomenology of colored photisms (alwan)",
+      "Subtle organs of consciousness (lata'if)",
+      "Heavenly witness (shahid fi al-sama')",
+      "Ten foundational rules of suluk (usul al-'ashara)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Visionary Phenomenology & Spiritual Diary",
+          "note": "Kubra's masterwork in Arabic analyzing subtle centers, colored lights, demonic vs. angelic thoughts (khawatir), and the heavenly counterpart; critically edited by Fritz Meier (1957).",
+          "originalTitle": "فوائح الجمال وفواتح الجلال",
+          "title": "Fawa'ih al-Jamal wa-Fawatih al-Jalal"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Practical Rule of the Sufi Path",
+          "note": "Concise Arabic manual formulating the 'way of Junayd' into ten rules of contemplative discipline; commented upon across Kubrawi, Mevlevi, Khalwati, and Naqshbandi circles.",
+          "originalTitle": "الأصول العشرة",
+          "title": "Al-Usul al-'Ashara"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Manual of Seclusion & Spiritual Guidance",
+          "note": "Arabic epistle guiding the sincere seeker on purification, silence, fasting, dhikr, and reliance upon a qualified shaykh; complemented by his unfinished esoteric tafsir 'Ayn al-Hayat.",
+          "originalTitle": "رسالة إلى الهائم الخائف من لومة اللائم",
+          "title": "Risala ila al-Ha'im al-Kha'if min Lawmat al-La'im"
+        }
+      ],
+      "civilizationalInfluence": "Renowned as Shaykh-i Wali-Tarash ('the Maker of Saints') for awakening sanctity through his spiritual gaze (nazar), Kubra trained an extraordinary generation of masters whose writings—such as Najm al-Din Razi's Mirsad al-'Ibad and 'Ala' al-Dawla Simnani's physiology of the seven subtle centers—shaped Ilkhanid Iran, Timurid Central Asia, the Hamadaniyya mission in Kashmir, and Dhahabiyya/Nurbakhshiyya traditions.",
+      "contemporaryRelevance": "Made famous in comparative philosophy by Fritz Meier and Henry Corbin, Kubra's clinical self-observation of suprasensory perception, active imagination, and psychospiritual stages offers one of premodern literature's richest phenomenologies of meditative consciousness.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary Letters, Ijazas & Tabaqat Consensus",
+          "name": "Majd al-Din Baghdadi",
+          "relationship": "Senior khalifa in Khwarazm and teacher of Najm al-Din Razi Daya and Farid al-Din 'Attar (attributed)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical Testimony in Mirsad al-'Ibad",
+          "name": "Najm al-Din Razi (Daya)",
+          "relationship": "Disciple trained in Kubra's Khwarazm circle who carried Kubrawi teachings westward to Anatolia and Iraq before the Mongols",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary Texts & Tabaqat Consensus",
+          "name": "Sa'd al-Din Hamuya & Baba Kamal Jandi",
+          "relationship": "Principal khalifas transmitting Kubrawi metaphysics in Khurasan and Turkestan respectively",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later hagiographies included Bahā' al-Din Walad (Rumi's father) and Farid al-Din 'Attar among Kubra's direct initiates, whereas critical scholarship (Fritz Meier and Franklin Lewis) shows Baha' al-Din Walad operated independently despite shared Khwarazmian-Balkh cultural horizons, while Majd al-Din Baghdadi's link to 'Attar carries stronger plausibility.",
+        "historicalEvidence": "Kubra's own signed Arabic treatises and ijazas, contemporary/near-contemporary biographical dictionaries by Ibn al-Fuwati, Yaqut al-Hamawi, and al-Dhahabi, and direct eyewitness-derived accounts from his immediate disciples (Razi and Hamuya) securely establish his hadith scholarship, his three Sufi initiators, his Gurganj khanaqah, and his death during the 1221 Mongol assault.",
+        "philosophicalCommentary": "In Fawa'ih al-Jamal, Kubra articulates the principle that 'like is known only by like': when the seeker purifies the microcosmic subtle substance (latifa), an inner eye opens to behold chromatic lights—progressing from dark blue and red to emerald green (the light of the living heart) and pure colorless radiance—culminating in encounter with the celestial twin or 'Witness in Heaven' (shaykh al-ghayb).",
+        "traditionalNarrative": "Classical accounts relate that Genghis Khan offered Kubra safe passage out of Gurganj prior to the final assault, which the seventy-six-year-old master refused in solidarity with his townspeople, dying sword in hand while grasping the forelock of a Mongol soldier."
+      },
+      "extendedBiography": "Born in Khwarazm, Ahmad ibn 'Umar earned the title Najm al-Din Kubra for his brilliance in theological debate. While studying hadith across Egypt and western Iran, he underwent Sufi initiation under Ruzbihan al-Wazzan al-Misri, Isma'il al-Qasri, and 'Ammar al-Bidlisi, synthesizing Suhrawardi-aligned retreat discipline with rigorous contemplative self-observation.\n\nReturning to Gurganj, Kubra led a renowned khanaqah that trained Majd al-Din Baghdadi, Najm al-Din Razi, Sa'd al-Din Hamuya, and Baba Kamal Jandi. In Arabic works such as Fawa'ih al-Jamal, he mapped subtle centers (lata'if) and colored photisms experienced in seclusion. Refusing to flee the Mongol invasion, he died during the sack of Gurganj in 1221.",
+      "historicalControversies": "Before embracing Sufism, Kubra engaged in sharp scholastic disputations as a Shafi'i-Ash'ari hadith specialist; later, tensions between his growing spiritual authority and the Khwarazmshah Muhammad ibn Tekish reached a flashpoint around 1219 when the ruler executed Kubra's beloved disciple Majd al-Din Baghdadi by drowning in the Oxus.",
+      "majorTeachings": [
+        "The Ten Principles (al-Usul al-'Ashara)—repentance, asceticism, trust, contentment, seclusion, continual dhikr, turning wholly to God, patience, vigilance, and satisfaction—condense the quickest path to realization.",
+        "Discernment of inward thoughts (ilm al-khawatir) allows the retreatant to distinguish egoic, satanic, angelic, and divine inspirations.",
+        "Visionary colors and lights experienced in khalwah correspond objectively to states of the soul's purification from nafs to qalb, ruh, and sirr."
+      ],
+      "manuscriptsTextualHeritage": "Kubra's concise Arabic treatises—notably Fawa'ih al-Jamal, al-Usul al-'Ashara, Risala ila al-Ha'im, Fawz al-Najat, and the early chapters of the Sufi Qur'an commentary 'Ayn al-Hayat (continued by Najm al-Din Razi and 'Ala' al-Dawla Simnani)—survive in rich Anatolian, Iranian, and Central Asian manuscript traditions critically established by Fritz Meier and Muhammad Riyad.",
+      "philosophicalContributions": [
+        "Laid the systematic groundwork for the Kubrawi theory of subtle physiology (lata'if) and chromatic visionary epistemology later expanded by Razi and Simnani.",
+        "Formulated a rigorous hermeneutics of extrasensory perception (dhawq and mukashafa) that treats inner visions as diagnostic mirrors of ontological transformation rather than mere hallucinations."
+      ],
+      "primarySources": [
+        {
+          "citation": "Najm al-Din Kubra, Die Fawā'ih al-ğamāl wa-fawātih al-ğalāl des Nağm ad-Dīn al-Kubrā, ed. Fritz Meier (Wiesbaden: Franz Steiner Verlag, 1957).",
+          "note": "Monumental critical Arabic text and German historical-doctrinal study of Kubra's life and visionary psychology.",
+          "sourceType": "Critical Authored Treatise"
+        },
+        {
+          "citation": "Najm al-Din Kubra, Al-Usul al-'Ashara & Risala ila al-Ha'im al-Kha'if, ed. Marijan Molé, in Annales Islamologiques 4 (1963): 1–78.",
+          "note": "Critical edition of Kubra's foundational manuals on retreat and contemplative discipline.",
+          "sourceType": "Authored Practical Manuals"
+        },
+        {
+          "citation": "Shams al-Din al-Dhahabi, Siyar A'lam al-Nubala', ed. Shu'ayb al-Arna'ut, Vol. 22 (Beirut: Mu'assasat al-Risala, 1985), pp. 111–113.",
+          "note": "Classical Arabic biographical notice attesting to Kubra's stature as muhaddith, Sufi master, and martyr of Khwarazm.",
+          "sourceType": "Classical Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Fritz Meier",
+          "publication": "Franz Steiner Verlag",
+          "title": "Die Fawā'ih al-ğamāl wa-fawātih al-ğalāl des Nağm ad-Dīn al-Kubrā: Eine Darstellung mystischer Erfahrungen im Islam aus der Zeit um 1200 n. Chr.",
+          "year": "1957"
+        },
+        {
+          "author": "Henry Corbin (trans. Nancy Pearson)",
+          "publication": "Bollingen Series / Princeton University Press",
+          "title": "The Man of Light in Iranian Sufism",
+          "year": "1978"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Kubrā, Shaykh Abu 'l-Djannāb Ahmad b. 'Umar Nadjm al-Dīn",
+          "year": "1986"
+        }
+      ],
+      "spiritualPractices": [
+        "Disciplined forty-day seclusion (khalwah / arba'iniyya) governed by perpetual ablution, fasting, silence, rejection of distracting thoughts, and tie of the heart (rabt al-qalb) to the shaykh.",
+        "Graduated formulaic remembrance (dhikr of la ilaha illa Allah) coordinated with breath and inward monitoring of visionary photisms."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical & Ijaza Attestation",
+          "name": "Ruzbihan al-Wazzan al-Misri",
+          "relationship": "Initiating shaykh in Cairo (disciple of Abu al-Najib al-Suhrawardi) and father-in-law",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical & Ijaza Attestation",
+          "name": "Isma'il al-Qasri",
+          "relationship": "Khuzistani Sufi master (linked to Kumayl/Junaydi khirqa) who invested Kubra with the cloak of initiation",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical & Ijaza Attestation",
+          "name": "'Ammar ibn Yasir al-Bidlisi",
+          "relationship": "Kurdish-Anatolian master (disciple of Abu al-Najib al-Suhrawardi) who guided Kubra's decisive retreat before sending him back to Khwarazm",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Najib al-Suhrawardi -> 'Ammar al-Bidlisi & Ruzbihan al-Wazzan al-Misri (with Isma'il al-Qasri) -> Najm al-Din Kubra -> Majd al-Din Baghdadi, Najm al-Din Razi & Sa'd al-Din Hamuya (Kubrawiyya)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Kubrawiyya Foundational Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Shaykh-i Wali-Tarash (Maker of Saints)",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous founder of the Kubrawiyya order established at his Gurganj khanaqah in Khwarazm.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "kubrawiyya"
+      }
+    ],
+    "name": "Najmuddin Kubra",
+    "originalScriptName": "ابوالجناب نجم‌الدین کبری خوارزمی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Fawa'ih al-Jamal wa-Fawatih al-Jalal",
+      "Al-Usul al-'Ashara (The Ten Principles)",
+      "Risala ila al-Ha'im al-Kha'if",
+      "'Ayn al-Hayat (Sufi Qur'anic commentary)"
+    ],
+    "regionSlug": "khwarazm",
+    "residenceCenters": [
+      "Khiva / Gurganj (Khwarazm)",
+      "Nishapur",
+      "Tabriz",
+      "Alexandria & Cairo",
+      "Dizful (Khuzistan)"
+    ],
+    "shortSummary": "Khwarazmian founder of the Kubrawiyya renowned for his phenomenology of photisms and subtle spiritual centers.",
+    "slug": "najmuddin-kubra",
+    "teachingCenters": [
+      "Gurganj (Khwarazm)"
+    ],
+    "themes": [
+      "khalwah-spiritual-retreat",
+      "dreams-visions",
+      "spiritual-psychology",
+      "institutional-orders",
+      "sufi-epistemology"
+    ],
+    "transmissionNotes": [
+      "Initiated by Ruzbihan al-Wazzan al-Misri, Isma'il al-Qasri, and 'Ammar al-Bidlisi.",
+      "Trained Majd al-Din Baghdadi, Najm al-Din Razi Daya, and Sa'd al-Din Hamuya in Khwarazm."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Kubrawiyya & Phenomenologist of Visionary States",
+    "verificationStatus": "verified"
+  }
+]

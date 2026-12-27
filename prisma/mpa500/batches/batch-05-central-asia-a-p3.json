@@ -1,0 +1,437 @@
+[
+  {
+    "alternateNames": [
+      "al-Fadl ibn Muhammad al-Farmadi",
+      "Fadlallah Abu ʿAli al-Farmadhi",
+      "Rukn al-Islam Farmadi"
+    ],
+    "archiveId": "SSC-MPA-0257",
+    "biography": "Eleventh-century Khorasanian master who united Nishapuri Shafiʿi scholarship with Bistami-Kharaqani experiential Sufism, mentoring Abu Hamid al-Ghazali, Ahmad al-Ghazali, and Yusuf al-Hamadani.",
+    "birthPlace": "Farmad (near Tus, Khorasan, present-day Iran)",
+    "birthYear": 1016,
+    "birthYearApprox": true,
+    "burialLocation": "Farmad (outskirts of Tus, Razavi Khorasan, Iran)",
+    "chronologyNote": "c. 407–477 AH / 1016–1084 CE",
+    "civilizationalImpacts": [
+      "Mentored both Abu Hamid and Ahmad al-Ghazali, shaping classical Sunni mystical theology and Persian love theory.",
+      "Served as a crucial Khorasanian link in the silsila leading directly to the Central Asian Khwajagan-Naqshbandiyya.",
+      "Enjoyed the patronage of Seljuq vizier Nizam al-Mulk, integrating khanqah pedagogy with madrasa scholarship."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1084,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of Shafiʿi law and experiential dhikr",
+      "Suhbah (transformative master-disciple companionship)",
+      "Muhasabat al-nafs (rigorous self-examination)",
+      "Mahabbah (ardent divine love in homiletic preaching)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Although he left no surviving independent monograph, al-Farmadi reshaped Islamic spiritual history through his disciples: via Abu Hamid al-Ghazali he influenced the ethical-mystical synthesis of Ihyaʾ ʿUlum al-Din; via Ahmad al-Ghazali he catalyzed Persian love mysticism; and via Yusuf al-Hamadani he transmitted Khorasanian contemplative discipline into the Central Asian Khwajagan and Naqshbandiyya. Seljuq state elites, notably Nizam al-Mulk, patronized his circle in Nishapur and Tus, reinforcing the alliance between Shafiʿi madrasa learning and khanqah spirituality.",
+      "contemporaryRelevance": "Studied in contemporary scholarship on Seljuq-era Khorasan as the indispensable pedagogical bridge connecting Nishapuri classical Sufism with both Ghazalian philosophical theology and Central Asian tariqa formations.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autobiographical and classical tabaqat attestation (al-Munqidh min al-Dalal; Subki)",
+          "name": "Abu Hamid Muhammad al-Ghazali",
+          "relationship": "Instructed him in practical dhikr and spiritual exercises in Tus prior to Ghazali's Baghdad tenure",
+          "slug": "abu-hamid-al-ghazali"
+        },
+        {
+          "evidenceType": "Classical biographical and Khwajagan hagiographical consensus",
+          "name": "Khwaja Yusuf al-Hamadani",
+          "relationship": "Principal spiritual successor transmitting his method to Merv and Transoxiana",
+          "slug": "yusuf-hamadani"
+        },
+        {
+          "evidenceType": "Persian Sufi biographical tradition",
+          "name": "Ahmad al-Ghazali",
+          "relationship": "Early mentor in experiential devotion and homiletic love mysticism in Tus",
+          "slug": "ahmad-al-ghazali"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Chronological scrutiny renders a prolonged direct discipleship under Abu al-Hasan al-Kharaqani (d. 425/1033) uncertain, leading historians such as Hamid Algar and Fritz Meier to examine whether al-Farmadi's Kharaqani affiliation was brief in youth, mediated through Abu al-Qasim Gurgani, or framed retrospectively as Uwaysi/spiritual transmission.",
+        "historicalEvidence": "His dates, Nishapuri Shafiʿi training under al-Qushayri, discipleship under Abu al-Qasim al-Gurgani in Tus, public preaching in Nishapur and Merv, patronage by Nizam al-Mulk, and death in 477/1084 are firmly attested by his near-contemporary ʿAbd al-Ghafir al-Farisi and later Shafiʿi tabaqat works, alongside Abu Hamid al-Ghazali's own testimony.",
+        "philosophicalCommentary": "Al-Farmadi exemplifies the eleventh-century Khorasanian convergence of sober Baghdadi-Nishapuri psychological analysis (via Junayd and Qushayri) with the ardent experiential intimacy of the Bistami-Kharaqani stream.",
+        "traditionalNarrative": "Naqshbandi and Khorasanian hagiographies celebrate him as possessing two spiritual wings—scholarly sobriety from al-Qushayri and ecstatic interiority directly from Abu al-Hasan al-Kharaqani—making him a pivotal link of the Naqshbandi Golden Chain."
+      },
+      "extendedBiography": "Born al-Fadl ibn Muhammad in Farmad near Tus around 1016 CE, Abu ʿAli al-Farmadi studied Shafiʿi law in Nishapur before training in Sufism under Abu al-Qasim al-Qushayri and Abu al-Qasim al-Gurgani. Hagiographical tradition also links his spiritual formation to the ecstatic lineage of Abu al-Hasan al-Kharaqani. Celebrated across Tus, Nishapur, and Merv for stirring Persian sermons, he commanded deep respect from the Seljuq vizier Nizam al-Mulk.\n\nAl-Farmadi stands at a critical crossroads of Sufi transmission as the spiritual mentor of Abu Hamid al-Ghazali, Ahmad al-Ghazali, and Yusuf al-Hamadani. Through them he bridged classical Khorasanian piety, Persian love mysticism, and the Central Asian Khwajagan-Naqshbandi lineage before his death at Tus in 477/1084.",
+      "historicalControversies": "Historians debate the exact nature and chronology of his contact with Abu al-Hasan al-Kharaqani, who died when al-Farmadi was roughly seventeen, as well as the extent to which later Naqshbandi silsila historiography foregrounded his Kharaqani link over his well-documented Nishapuri training under al-Qushayri and al-Gurgani.",
+      "majorTeachings": [
+        "Integration of outward adherence to Sunni sacred law with unceasing inward remembrance of God (dhikr).",
+        "Absolute sincerity in master-disciple companionship (suhbah) and service (khidmah) to efface egoic pride.",
+        "Awakening the spiritual heart through evocative homiletic counsel (waʿz) rooted in divine love (mahabbah)."
+      ],
+      "manuscriptsTextualHeritage": "Al-Farmadi left no extant authored treatises; his homiletic aphorisms, anecdotes of spiritual training, and pedagogical counsels were transmitted orally and preserved in Arabic and Persian biographical compendia, notably ʿAbd al-Ghafir al-Farisi's continuation of the history of Nishapur, al-Ghazali's writings, al-Subki's Tabaqat, and Jami's Nafahat al-Uns.",
+      "philosophicalContributions": [
+        "Synthesized Nishapuri sober ethical psychology (Qushayri) with Khorasanian ecstatic love mysticism (Kharaqani/Gurgani).",
+        "Provided the practical contemplative methodology that informed Abu Hamid al-Ghazali's later critique of purely theoretical theology."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Ghafir al-Farisi, al-Muntakhab min al-Siyaq li-Tarikh Naysabur",
+          "note": "Near-contemporary Nishapuri biographical notice recording his training, preaching, and death in 477 AH.",
+          "sourceType": "Classical Biographical Dictionary (Tabaqat)"
+        },
+        {
+          "citation": "Taj al-Din al-Subki, Tabaqat al-Shafiʿiyya al-Kubra",
+          "note": "Preserves biographical accounts of his Shafiʿi education, relationship with Qushayri and Nizam al-Mulk, and mentorship of Ghazali.",
+          "sourceType": "Jurisprudential Biographical Compendium"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-Uns min Hadarat al-Quds",
+          "note": "Records his dual spiritual transmission from Gurgani/Qushayri and Kharaqani within the Khwajagan-Naqshbandi heritage.",
+          "sourceType": "Sufi Hagiographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hamid Algar",
+          "publication": "Encyclopaedia Iranica, Vol. IX",
+          "title": "Fārmadī, Abū ʿAlī Fażl",
+          "year": "1999"
+        },
+        {
+          "author": "Dina Le Gall",
+          "publication": "State University of New York Press",
+          "title": "A Culture of Sufism: Naqshbandis in the Ottoman World, 1450–1700",
+          "year": "2005"
+        },
+        {
+          "author": "Frank Griffel",
+          "publication": "Oxford University Press",
+          "title": "Al-Ghazālī's Philosophical Theology",
+          "year": "2009"
+        }
+      ],
+      "spiritualPractices": [
+        "Methodical silent and vocal recollection (dhikr) assigned to scholars transitioning from discursive learning to interior purification.",
+        "Homiletic assembly (majlis al-waʿz) and penitential self-accounting (muhasabah) cultivated within urban khanqahs."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Contemporary Nishapuri tabaqat attestation (ʿAbd al-Ghafir al-Farisi)",
+          "name": "Abu al-Qasim al-Qushayri",
+          "relationship": "Master in Nishapuri Shafiʿi scholarship and classical Sufi ethics",
+          "slug": "abu-al-qasim-al-qushayri"
+        },
+        {
+          "evidenceType": "Classical tabaqat and Persian hagiographical consensus",
+          "name": "Abu al-Qasim al-Gurgani (al-Kurragani)",
+          "relationship": "Principal Sufi director in Tus guiding his advanced contemplative training",
+          "slug": "abu-al-qasim-gurgani"
+        },
+        {
+          "evidenceType": "Hagiographical silsila tradition (chronologically debated direct vs. mediated contact)",
+          "name": "Abu al-Hasan al-Kharaqani",
+          "relationship": "Transmitter of the Bistami-Kharaqani lineage in Naqshbandi silsila accounts",
+          "slug": "abu-al-hasan-kharaqani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Hasan al-Kharaqani (and Abu al-Qasim Gurgani) -> Abu ʿAli al-Farmadi -> Khwaja Yusuf al-Hamadani -> ʿAbd al-Khaliq al-Ghujduwani",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Khwajagan / Naqshbandiyya Golden Chain"
+        },
+        {
+          "chainSummary": "Abu al-Qasim al-Qushayri & Abu al-Qasim al-Gurgani -> Abu ʿAli al-Farmadi -> Abu Hamid al-Ghazali & Ahmad al-Ghazali",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khorasanian Classical & Ghazalian Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Rukn al-Islām / Shaykh al-Mashāyikh",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Key Khorasanian link transmitting Qushayri, Gurgani, and Kharaqani teachings to Yusuf al-Hamadani.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "khwajagan"
+      },
+      {
+        "affiliationNote": "Bridged Nishapuri classical Sufi synthesis and Seljuq-era khanqah pedagogy.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu ʿAli al-Farmadi",
+    "originalScriptName": "أبو علي الفارمدي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "ʿAbd al-Ghafir al-Farisi, al-Siyaq li-Tarikh Naysabur",
+      "Taj al-Din al-Subki, Tabaqat al-Shafiʿiyya al-Kubra",
+      "ʿAbd al-Rahman Jami, Nafahat al-Uns"
+    ],
+    "regionSlug": "merv-sarakhs",
+    "residenceCenters": [
+      "Tus",
+      "Nishapur",
+      "Merv"
+    ],
+    "shortSummary": "Khorasanian Sufi master of Tus and Nishapur who transmitted the heritage of Qushayri and Kharaqani to Ghazali and Yusuf Hamadani.",
+    "slug": "abu-ali-farmadi",
+    "teachingCenters": [
+      "Tus",
+      "Nishapur",
+      "Merv"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "suhbah-spiritual-companionship",
+      "contemplation-dhikr",
+      "tazkiyah-purification",
+      "divine-love-devotion"
+    ],
+    "transmissionNotes": [
+      "Bridged Abu al-Qasim al-Qushayri and Abu al-Qasim Gurgani with Yusuf al-Hamadani.",
+      "Instructed Abu Hamid al-Ghazali in practical dhikr and spiritual discipline at Tus."
+    ],
+    "transmissionRoleLabel": "Khorasanian Pivot Connecting Qushayri and Kharaqani to Ghazali and the Khwajagan",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Abu Yaʿqub Yusuf ibn Ayyub al-Hamadani",
+      "Khwaja Abu Yaʿqub Hamadani",
+      "Yusuf ibn Ayyub al-Buzanjirdi"
+    ],
+    "archiveId": "SSC-MPA-0258",
+    "biography": "Baghdad-trained scholar and disciple of Abu ʿAli al-Farmadi who settled in Merv and Bukhara, authoring Rutbat al-Hayat and mentoring Ahmad Yasawi and ʿAbd al-Khaliq al-Ghujduwani.",
+    "birthPlace": "Buzanjird (near Hamadan, western Iran)",
+    "birthYear": 1048,
+    "birthYearApprox": true,
+    "burialLocation": "Merv (Sultan Kala, Mary, Turkmenistan; reinterred after initial burial near Bamyan)",
+    "chronologyNote": "c. 440–535 AH / 1048–1140 CE",
+    "civilizationalImpacts": [
+      "Established the spiritual matrix from which both the Turkic Yasawiyya and Persianate Khwajagan emerged.",
+      "Anchored sober, shariʿa-grounded khanqah pedagogy in Merv and Bukhara across Transoxiana and Khorasan.",
+      "Authored Rutbat al-Hayat, an early Persian mystical treatise analyzing spiritual psychology and contemplation."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1140,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Living awareness through perpetual inward dhikr",
+      "Harmony of Sunni jurisprudence and ascetic discipline",
+      "Hierarchy of rational, moral, and gnostic vitality",
+      "Social engagement combined with inward detachment"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Persian Mystical & Psychological Treatise",
+          "note": "Analyzes spiritual vitality, stations of the heart, and contemplative remembrance in question-and-answer form.",
+          "originalTitle": "رتبة الحياة",
+          "title": "Rutbat al-Hayat"
+        },
+        {
+          "attributionStatus": "Disputed / Possibly Reworked by Later Circles",
+          "genre": "Cosmological-Anthropological Epistle",
+          "note": "Short Persian treatise on humanity's microcosmic stewardship; some scholars debate editorial layers.",
+          "originalTitle": "رسالة در أن الكون مسخر للإنسان",
+          "title": "Risala dar anna al-kawn musakhkhar li-l-insan"
+        }
+      ],
+      "civilizationalInfluence": "Operating from his khanqah in Merv—\"the Kaʿba of Khorasan\"—and teaching extensively in Bukhara and Samarqand, Yusuf al-Hamadani forged the institutional and spiritual bridge between Iranian Khorasan and Transoxiana. Through his four deputy successors, his circle bifurcated into the two most influential Sufi traditions of Central Asia: the Turkic-speaking Yasawiyya across the Eurasian steppe and the Persianate urban Khwajagan, which evolved into the global Naqshbandiyya.",
+      "contemporaryRelevance": "His shrine in Merv remains a major pilgrimage site in Central Asia, while historians examine his career and Rutbat al-Hayat to understand how Khorasanian Shafiʿi Sufism adapted to Hanafi Transoxiana and Turkic frontier societies.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Samʿani attestation and Khwajagan-Yasawi hagiographical consensus",
+          "name": "Khwaja ʿAbd al-Khaliq al-Ghujduwani",
+          "relationship": "Fourth principal khalifa who codified the eight foundational principles of the Khwajagan",
+          "slug": "abd-al-khaliq-ghujduwani"
+        },
+        {
+          "evidenceType": "Central Asian hagiographical and silsila consensus (Maqamat; Rashahat)",
+          "name": "Khwaja Ahmad Yasawi",
+          "relationship": "Third principal khalifa who carried his teaching to Turkestan and founded the Yasawiyya",
+          "slug": "ahmad-yasawi"
+        },
+        {
+          "evidenceType": "Direct biographical attestation in Kitab al-Ansab",
+          "name": "Abu Saʿd ʿAbd al-Karim al-Samʿani",
+          "relationship": "Historian and hadith scholar of Merv who studied directly at Hamadani's ribat",
+          "slug": "abu-sad-al-samani"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians (notably Wilferd Madelung, Hamid Algar, and Jürgen Paul) note a discrepancy between early Arabic sources like al-Samʿani—which record Hamadani's training in Shafiʿi law under Abu Ishaq al-Shirazi—and later Central Asian Khwajagan/Hanafi sources that portray him as a lifelong Hanafi jurist, as well as debates over the authorship of Maqamat-i Yusuf Hamadani.",
+        "historicalEvidence": "His birth in Buzanjird, Baghdad legal and hadith studies under Abu Ishaq al-Shirazi, establishment of a ribat in Merv, journeys to Bukhara and Herat, and death in 535/1140 are directly documented by his personal pupil Abu Saʿd al-Samʿani in Kitab al-Ansab and corroborated by Ibn Khallikan and al-Dhahabi.",
+        "philosophicalCommentary": "In Rutbat al-Hayat, true 'life' (hayat) is defined not by biological animation or worldly comfort, but by the heart's conscious Presence with God through continuous inward dhikr—foreshadowing the Khwajagan doctrine of hush dar dam (awareness in breathing).",
+        "traditionalNarrative": "Khwajagan and Naqshbandi tradition venerates him as the axial pole who appointed four successive khalifas—ʿAbdallah Barqi, Hasan Andaqi, Ahmad Yasawi, and ʿAbd al-Khaliq Ghujduwani—and credits him with travels and miraculous counsel spanning Baghdad, Samarqand, and Khorasan."
+      },
+      "extendedBiography": "Born in Buzanjird near Hamadan around 440/1048, Abu Yaʿqub Yusuf al-Hamadani studied Shafiʿi law in Baghdad under Abu Ishaq al-Shirazi before training in Sufism under Abu ʿAli al-Farmadi in Khorasan. Settling primarily in Merv with prolonged teaching stays in Bukhara, Samarqand, and Herat, he combined rigorous hadith scholarship, manual self-support, and sober contemplative discipline.\n\nHamadani serves as the foundational preceptor of Central Asian tariqa Sufism: among his four principal khalifas, Ahmad Yasawi shaped Turkic steppe mysticism while ʿAbd al-Khaliq al-Ghujduwani organized the Khwajagan-Naqshbandi method. He authored the Persian treatise Rutbat al-Hayat and died near Bamyan in 535/1140, after which his body was reinterred at his shrine in Merv.",
+      "historicalControversies": "Scholarship critically evaluates two main issues: first, his retrospectively Hanafized legal identity in Transoxanian hagiography versus early Shafiʿi biographical records; second, the precise textual history of Risala-yi Sahibiyya / Maqamat-i Yusuf Hamadani (traditionally attributed to Ghujduwani) and spurious meetings with ʿAbd al-Qadir al-Jilani elaborated in later hagiographies.",
+      "majorTeachings": [
+        "True spiritual vitality (hayat) resides in perpetual inward remembrance that transforms sensory and rational faculties.",
+        "Strict conformity to prophetic sunna paired with economic self-reliance, humility, and service to ordinary believers.",
+        "Balanced integration of solitary contemplative vigilance with active moral guidance inside urban society."
+      ],
+      "manuscriptsTextualHeritage": "His Persian treatise Rutbat al-Hayat survives in securely attested manuscripts and was critically edited by Muhammad Amin Riyahi (Tehran, 1983). Early biographical data survive in his pupil al-Samʿani's Arabic Kitab al-Ansab, alongside the Persian hagiographical treatise Risala-yi Sahibiyya (Maqamat-i Yusuf Hamadani, edited by Saʿid Nafisi) and Fakhr al-Din ʿAli Safi's Rashahat ʿAyn al-Hayat.",
+      "philosophicalContributions": [
+        "Articulated a tripartite spiritual psychology distinguishing bodily satisfaction, moral-ascetic striving, and gnostic illumination of the heart.",
+        "Laid the theoretical groundwork for silent contemplative vigilance and 'solitude within society' (khalwat dar anjuman) later codified by the Khwajagan."
+      ],
+      "primarySources": [
+        {
+          "citation": "Yusuf al-Hamadani, Rutbat al-Hayat (ed. Muhammad Amin Riyahi, Tehran, 1983)",
+          "note": "Authentic Persian prose treatise on contemplative psychology and spiritual ranks of life.",
+          "sourceType": "Authored Mystical Treatise"
+        },
+        {
+          "citation": "Abu Saʿd ʿAbd al-Karim al-Samʿani, Kitab al-Ansab",
+          "note": "Eyewitness biographical account by a prominent Merv scholar who personally studied under Hamadani.",
+          "sourceType": "Contemporary Biographical & Genealogical Chronicle"
+        },
+        {
+          "citation": "ʿAbd al-Khaliq Ghujduwani (attrib.), Risala-yi Sahibiyya / Maqamat-i Yusuf Hamadani (ed. Saʿid Nafisi)",
+          "note": "Foundational Khwajagan account of Hamadani's character, spiritual practices, and four khalifas.",
+          "sourceType": "Early Khwajagan Hagiography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Wilferd Madelung",
+          "publication": "Studia Islamica / Festschrift studies on Yusuf al-Hamadani and the Hanafi-Maturidi milieu",
+          "title": "Yūsuf al-Hamadānī and the Naqšbandiyya",
+          "year": "1987"
+        },
+        {
+          "author": "Jürgen Paul",
+          "publication": "Franz Steiner Verlag",
+          "title": "Doctrine and Organization: The Khwājagān/Naqshbandīya in the First Generation after Bahāʾuddīn",
+          "year": "1998"
+        },
+        {
+          "author": "Devin DeWeese",
+          "publication": "Journal of the History of Sufism / Brill studies on Yasawi and Khwajagan origins",
+          "title": "The Mashāʾikh-i Turk and the Khojagān: Rethinking the Links between the Yasavī and Naqshbandī Sufi Traditions",
+          "year": "1996"
+        }
+      ],
+      "spiritualPractices": [
+        "Sustained silent recollection of the heart synchronized with disciplined watchfulness over incoming thoughts (khawatir).",
+        "Ascetic self-support through manual agriculture and craftwork while hosting seekers and mendicants in the Merv ribat."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical biographical and Khwajagan silsila consensus",
+          "name": "Abu ʿAli al-Farmadi",
+          "relationship": "Primary Sufi master who initiated him into Khorasanian contemplative practice",
+          "slug": "abu-ali-farmadi"
+        },
+        {
+          "evidenceType": "Early Arabic tabaqat attestation (Samʿani; Ibn Khallikan)",
+          "name": "Abu Ishaq Ibrahim al-Shirazi",
+          "relationship": "Teacher in Shafiʿi jurisprudence and legal disputation in Baghdad",
+          "slug": "abu-ishaq-al-shirazi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu ʿAli al-Farmadi -> Khwaja Yusuf al-Hamadani -> Khwaja ʿAbd al-Khaliq al-Ghujduwani -> Khwajagan-Naqshbandiyya masters",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Khwajagan / Naqshbandiyya"
+        },
+        {
+          "chainSummary": "Abu ʿAli al-Farmadi -> Khwaja Yusuf al-Hamadani -> Khwaja Ahmad Yasawi -> Turkic Yasawiyya masters",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Yasawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Ghawth al-Zamān / Imām al-Khwājagān",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Foundational master of Merv and Bukhara whose four khalifas established the Khwajagan circle.",
+        "isDisputed": false,
+        "role": "Foundational Preceptor",
+        "slug": "khwajagan"
+      },
+      {
+        "affiliationNote": "Revered in the Naqshbandi Golden Chain as the direct master of ʿAbd al-Khaliq al-Ghujduwani.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Initiated and deputized Ahmad Yasawi as his third khalifa in Bukhara before returning to Merv.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "yasawiyya"
+      }
+    ],
+    "name": "Khwaja Yusuf al-Hamadani",
+    "originalScriptName": "خواجه يوسف الهمداني",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Yusuf al-Hamadani, Rutbat al-Hayat",
+      "Abu Saʿd al-Samʿani, Kitab al-Ansab",
+      "ʿAbd al-Khaliq Ghujduwani (attrib.), Risala-yi Sahibiyya",
+      "ʿAbd al-Rahman Jami, Nafahat al-Uns"
+    ],
+    "regionSlug": "merv-sarakhs",
+    "residenceCenters": [
+      "Baghdad",
+      "Merv",
+      "Bukhara",
+      "Samarqand",
+      "Herat"
+    ],
+    "shortSummary": "Foundational Khorasanian and Transoxanian master of Merv and Bukhara whose disciples launched the Khwajagan and Yasawiyya lineages.",
+    "slug": "yusuf-hamadani",
+    "teachingCenters": [
+      "Merv",
+      "Bukhara",
+      "Samarqand",
+      "Herat"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "contemplation-dhikr",
+      "tariqah-contemplative-method",
+      "asceticism-renunciation",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Transmitted Abu ʿAli al-Farmadi's Khorasanian method into Merv, Bukhara, and Samarqand.",
+      "Appointed four principal khalifas including Ahmad Yasawi and ʿAbd al-Khaliq Ghujduwani."
+    ],
+    "transmissionRoleLabel": "Foundational Preceptor of the Central Asian Khwajagan, Yasawiyya, and Naqshbandiyya",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

@@ -1,0 +1,1227 @@
+[
+  {
+    "alternateNames": [
+      "Nana Asma'u",
+      "Asmaʾu bint ʿUthman dan Fodio",
+      "Asmaʾu Fodio"
+    ],
+    "archiveId": "SSC-MPA-0448",
+    "biography": "Nana Asmaʾu was a Qadiri scholar and quadrilingual poet of the Sokoto Caliphate who authored Arabic and vernacular mystical treatises and organized the Yan Taru pedagogical network for rural women.",
+    "birthPlace": "Degel, Gobir (modern-day Sokoto State, Nigeria)",
+    "birthYear": 1793,
+    "birthYearApprox": false,
+    "burialLocation": "Hubbare of Shaykh ʿUthman ibn Fudi, Sokoto, Nigeria",
+    "chronologyNote": "1793–1864 CE (1208–1280 AH); active throughout the consolidation of the Sokoto Caliphate.",
+    "civilizationalImpacts": [
+      "Founded the Yan Taru movement, training women leaders (jajis) to educate rural communities across Hausaland.",
+      "Produced a quadrilingual corpus in Arabic, Fulfulde, Hausa, and Tamasheq integrating Qadiri ethics and law.",
+      "Archived the intellectual and spiritual history of the Sokoto reform alongside her brother Muhammad Bello."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1864,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tazkiyat al-nafs through prophetic sunna",
+      "Vernacular Sufi pedagogy (Yan Taru)",
+      "Qadiri devotional intercession and dhikr",
+      "Ethical governance and communal piety"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Didactic Theological & Sufi Treatise",
+          "note": "Composed in 1839 CE on esoteric medicine, Quranic healing, and Prophetic devotion.",
+          "originalTitle": "تبشير الإخوان بالتوسل بسور القرآن عند الخالق المنان",
+          "title": "Tabshir al-Ikhwan bi-l-Tawassul bi-Suwar al-Qurʾan"
+        },
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Ethical & Ascetic Manual",
+          "note": "Composed in 1820 CE summarizing salvific virtues, spiritual obstacles, and accountability.",
+          "originalTitle": "تنبيه الغافلين وتذكير العاقلين إلى طرق الصالحين",
+          "title": "Tanbih al-Ghafilin wa-Tadhkir al-ʿAqilin"
+        },
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Biographical & Hagiographical Verse",
+          "note": "Fulfulde and Hausa poem celebrating Sufi women saints from early Islam to West Africa.",
+          "originalTitle": "Sufi Women (Hausa: Wakokin Mata Masu Zuhudu)",
+          "title": "Poem on Sufi Women (Wayyoo Allah / Sufi Women)"
+        }
+      ],
+      "civilizationalInfluence": "Nana Asmaʾu institutionalized women's religious scholarship in West Africa through the Yan Taru system, creating an enduring grassroots model of vernacular Islamic literacy that outlasted precolonial and colonial transitions in northern Nigeria and Niger.",
+      "contemporaryRelevance": "Her extant corpus of over sixty dated works provides historians with primary documentation of West African Qadiri Sufism and continues to inspire contemporary Muslim women's educational initiatives in Nigeria and the diaspora.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autograph Rosters & Vernacular Elegies",
+          "name": "Yan Taru Jajis (Titled Women Instructors of Sokoto)",
+          "relationship": "Commissioned female pedagogical leaders who carried her poems to rural villages",
+          "slug": null
+        },
+        {
+          "evidenceType": "Archival Correspondence & Family Chronicles",
+          "name": "Maryam bint ʿUthman ibn Fudi (Uwardeji)",
+          "relationship": "Younger sister and successor as head of the Yan Taru women's network in Sokoto",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Earlier colonial historiography overlooked her independent authorship or subsumed it under male Fodiyo leaders, an omission corrected by critical editions of her manuscripts.",
+        "historicalEvidence": "Over sixty dated manuscripts in Arabic, Fulfulde, and Hausa preserved in the Waziri Junaidu family archive in Sokoto verify her chronology, political counsel, and pedagogical organization.",
+        "philosophicalCommentary": "Her adaptation of classical Qadiri hagiography into Hausa and Fulfulde verse localized transregional Sufi sainthood within West African social ethics.",
+        "traditionalNarrative": "Revered across Hausaland as 'Uwar Gari' (Mother of All) and an exemplar of saintly erudition, ascetic discipline, and charitable leadership within the Fodiyo household."
+      },
+      "extendedBiography": "Born in Degel a decade before her father Shaykh ʿUthman ibn Fudi launched the Sokoto reform, Nana Asmaʾu received rigorous classical training in Quranic exegesis, Maliki jurisprudence, hadith, and Qadiri mysticism within a household of women and men scholars. Married to Waziri Gidado dan Laima and closely advising her brother Caliph Muhammad Bello, she copied manuscripts, organized the caliphal archive, and composed over sixty dated works in Arabic, Fulfulde, Hausa, and Tamasheq.\n\nAround 1830, Asmaʾu established the Yan Taru ('The Associates'), appointing senior women instructors known as jajis—bestowed with the malfa hat of scholarly office—to lead rural women in memorization of didactic verse covering prayer, creed, Sufi ethics, and social welfare. Through this network, she integrated newly conquered and pastoral populations into Qadiri devotional culture without coercion, remaining an influential counselor in Sokoto until her death in 1864.",
+      "historicalControversies": "Modern debates examine how the Yan Taru movement balanced genuine female scholarly agency with the patriarchal legal norms and state-consolidation goals of the Sokoto Caliphate, replacing indigenous Bori spirit cults with orthodox Qadiri piety.",
+      "majorTeachings": [
+        "Purification of the lower soul from pride, envy, and heedlessness through adherence to the Prophetic Sunna.",
+        "Accessible vernacular instruction in creed, ritual obligation, and mystical remembrance for non-Arabic speakers.",
+        "Inclusion of historical Sufi women within the normative chain of Islamic sanctity and moral emulation."
+      ],
+      "manuscriptsTextualHeritage": "Her multilingual corpus survives in Ajami (Arabic-script Hausa and Fulfulde) and classical Arabic manuscripts preserved primarily in the Waziri Junaidu archive in Sokoto and Nigerian university collections, critically edited and translated by Jean Boyd and Beverly Mack.",
+      "philosophicalContributions": [
+        "Demonstrated how classical Sufi ethics and eschatology could be systematically transposed into oral-poetic vernacular registers for mass pedagogy.",
+        "Articulated a gendered genealogy of wilayah linking early ascetic women of Basra and Baghdad directly to West African Qadiri female pietists."
+      ],
+      "primarySources": [
+        {
+          "citation": "Nana Asmaʾu, Tabshir al-Ikhwan bi-l-Tawassul bi-Suwar al-Qurʾan (MS Waziri Junaidu Archive, Sokoto, dated 1255/1839).",
+          "note": "Dated Arabic prose treatise on Quranic devotion and spiritual healing.",
+          "sourceType": "Autograph / Family Archive Manuscript"
+        },
+        {
+          "citation": "Nana Asmaʾu, Tanbih al-Ghafilin wa-Tadhkir al-ʿAqilin (Sokoto, dated 1235/1820).",
+          "note": "Early Arabic didactic work outlining eschatology, repentance, and Sufi conduct.",
+          "sourceType": "Classical Manuscript Treatise"
+        },
+        {
+          "citation": "Waziri Gidado dan Laima, Rawd al-Jinan fi Dhikr Baʿd Manaqib al-Shaykh ʿUthman (Sokoto archival MSS).",
+          "note": "Contemporary family chronicle attesting the scholarly household and spiritual milieu of Degel and Sokoto.",
+          "sourceType": "Contemporary Biographical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Beverly B. Mack and Jean Boyd",
+          "publication": "Indiana University Press",
+          "title": "One Woman's Jihad: Nana Asma'u, Scholar and Scribe",
+          "year": "2000"
+        },
+        {
+          "author": "Jean Boyd and Beverly B. Mack (eds.)",
+          "publication": "Michigan State University Press",
+          "title": "Collected Works of Nana Asma'u, Daughter of Usman 'dan Fodiyo (1793–1864)",
+          "year": "1997"
+        },
+        {
+          "author": "Jean Boyd",
+          "publication": "Frank Cass",
+          "title": "The Caliph's Sister: Nana Asma'u, 1793–1865, Teacher, Poet and Islamic Leader",
+          "year": "1989"
+        }
+      ],
+      "spiritualPractices": [
+        "Recitation of Qadiri wird litanies and Prophetic panegyrics in collective women's study circles.",
+        "Pedagogical memorization and chanting of Ajami didactic verse during rural Yan Taru pilgrimages."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical & Family Manuscript Attestation",
+          "name": "Shaykh ʿUthman ibn Fudi",
+          "relationship": "Father, Qadiri master, and primary teacher in jurisprudence and Sufism",
+          "slug": "uthman-dan-fodio"
+        },
+        {
+          "evidenceType": "Sokoto Family Chronicles & Elegies",
+          "name": "Muhammad Bello ibn ʿUthman ibn Fudi",
+          "relationship": "Elder brother, intellectual collaborator, and caliphal mentor",
+          "slug": null
+        },
+        {
+          "evidenceType": "Elegiac Poems & Family Records",
+          "name": "Habiba and Joda Kawuuri",
+          "relationship": "Early female teachers in Quranic recitation and foundational religious sciences",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Initiated into the Qadiriyya-Mukhtariyya through her father Shaykh ʿUthman ibn Fudi, tracing through Shaykh Jibril ibn ʿUmar and the Kunti masters back to ʿAbd al-Qadir al-Jilani.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya of Sokoto"
+        }
+      ]
+    },
+    "historicalClassification": "woman_mystic_teacher",
+    "honorificTitle": "Uwar Gari (Mother of All)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal female scholar, poet, and pedagogical organizer of the Fodiyo Qadiri tradition in Sokoto.",
+        "isDisputed": false,
+        "role": "Initiated Master & Pedagogical Reformer",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Nana Asmaʾu bint ʿUthman ibn Fudi",
+    "originalScriptName": "نانا أسماء بنت عثمان بن فودي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Tabshir al-Ikhwan bi-l-Tawassul bi-Suwar al-Qurʾan (1839)",
+      "Tanbih al-Ghafilin wa-Tadhkir al-ʿAqilin (1820)",
+      "Collected Ajami & Arabic Qasaʾid (Waziri Junaidu Archive)"
+    ],
+    "regionSlug": "nigeria-mali-hausaland",
+    "residenceCenters": [
+      "Degel",
+      "Sokoto",
+      "Wurno"
+    ],
+    "shortSummary": "Qadiri Sufi scholar, quadrilingual poet of Sokoto, and founder of the Yan Taru rural women's education network.",
+    "slug": "nana-asmau",
+    "teachingCenters": [
+      "Sokoto",
+      "Wurno"
+    ],
+    "themes": [
+      "gender-spirituality",
+      "education-knowledge-preservation",
+      "vernacular-mystical-literature",
+      "tazkiyah-purification",
+      "social-reform-justice"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Qadiriyya by her father Shaykh ʿUthman ibn Fudi in Degel and Sokoto.",
+      "Transmitted Qadiri devotion and Islamic literacy through titled female instructors (jajis)."
+    ],
+    "transmissionRoleLabel": "Qadiri Scholar-Poet & Founder of the Yan Taru Women's Network",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Al-Hajj ʿUmar al-Futi",
+      "ʿUmar ibn Saʿid Tall",
+      "El Hadj Omar Tall"
+    ],
+    "archiveId": "SSC-MPA-0449",
+    "biography": "Al-Hajj ʿUmar Tall was a West African Tijani scholar and khalifa whose Arabic treatise Rimah Hizb al-Rahim codified Tijani metaphysics, initiation rules, and spiritual authority across the Western Sudan.",
+    "birthPlace": "Halwar, Futa Toro (modern-day northern Senegal)",
+    "birthYear": 1794,
+    "birthYearApprox": true,
+    "burialLocation": "Cliffs of Déguembéré, Bandiagara Escarpment, Mali",
+    "chronologyNote": "c. 1794–1864 CE (c. 1209–1280 AH); appointed Tijani khalifa for West Africa in Mecca c. 1828–1830.",
+    "civilizationalImpacts": [
+      "Authored Rimah Hizb al-Rahim, universally printed on the margins of Jawahir al-Maʿani as a core Tijani text.",
+      "Established the Tijaniyya as a major mass Sufi order across Senegal, Guinea, Mali, and Hausaland.",
+      "Assembled a vast West African Arabic manuscript library at Segu later seized and housed in Paris (BnF)."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1864,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Khatm al-Wilaya al-Muhammadiyya in Tijani doctrine",
+      "Exclusive Tijani affiliation and adab al-murid",
+      "Synthesis of Shadhili, Khalwati, and Akbari sources",
+      "Istikhara and visionary Prophetic guidance"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Doctrinal & Mystical Compendium",
+          "note": "Completed in 1845 CE; foundational fifty-five-chapter exposition of Tijani initiation, adab, and sainthood.",
+          "originalTitle": "رماح حزب الرحيم على نحور حزب الرجيم",
+          "title": "Rimah Hizb al-Rahim ʿala Nuhur Hizb al-Rajim"
+        },
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Political-Theological Apologia",
+          "note": "Composed in 1852 CE defending his reformist campaign and correspondence with regional rulers.",
+          "originalTitle": "سفينة السعادة لأهل الضعف والنجادة",
+          "title": "Safinat al-Saʿada li-Ahl al-Duʿf wa-l-Najada"
+        },
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Theological & Mystical Treatise",
+          "note": "Early treatise composed in Mecca/Sokoto on esoteric exegesis and spiritual discernment.",
+          "originalTitle": "سيوف السعيد المعتقد في أهل الله كالتجاني على رقبة الشقي الطريد المنتقد الجاني",
+          "title": "Suyuf al-Saʿid al-Muʿtaqid fi Ahl Allah ka-l-Tijani"
+        }
+      ],
+      "civilizationalInfluence": "Al-Hajj ʿUmar Tall transformed the Tijaniyya from a localized North African brotherhood into one of sub-Saharan Africa's largest Sufi orders while producing a canonical Arabic work studied from Fez and Cairo to Kano and Dakar.",
+      "contemporaryRelevance": "His Rimah remains indispensable in Tijani seminaries worldwide, while the Bibliothèque nationale de France's 'Fonds Archinard'—comprising his captured Segu library—serves as a premier archive of precolonial West African Islamic scholarship.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Manuscript Ijazas & Segu Archival Records",
+          "name": "Ahmad al-Kabir al-Madani ibn ʿUmar Tall",
+          "relationship": "Eldest son, political successor at Segu, and Tijani muqaddam",
+          "slug": null
+        },
+        {
+          "evidenceType": "West African Tijani Silsila Records",
+          "name": "Alfa Mayoro Welle and Alfa Umar Tierno Bayla",
+          "relationship": "Initiated Tijani muqaddams transmitting the Umarian chain across Senegambia",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Polemics between Qadiri scholars of Massina/Sokoto and Umarian Tijanis contested both the exclusivity of the Tijani wird and the legitimacy of warfare against fellow Muslim polities such as Hamdallahi.",
+        "historicalEvidence": "Extensive Arabic correspondence, the dated manuscript of Rimah (1261/1845), French colonial dispatches, and the Segu library collection (BnF Fonds Archinard) document his itinerary and governance.",
+        "philosophicalCommentary": "Bernd Radtke's philological studies demonstrate that the Rimah weaves together extensive citations from al-Shaʿrani, Ibn al-ʿArabi, and ʿAbd al-ʿAziz al-Dabbagh's al-Ibriz into a coherent Tijani epistemology.",
+        "traditionalNarrative": "Venerated in Umarian Tijani memory as the divinely guided khalifa of Ahmad al-Tijani for Sudanic Africa whose disappearance in the Bandiagara cliffs in 1864 became shrouded in saintly legend."
+      },
+      "extendedBiography": "Born in Halwar in Futa Toro around 1794, ʿUmar ibn Saʿid Tall mastered Arabic grammar, Maliki law, and hadith before receiving initial Tijani initiation from ʿAbd al-Karim al-Naqil of Futa Jallon. Departing on pilgrimage in 1826, he spent three years in the Hijaz studying under Muhammad al-Ghali Abu Talib—a direct companion of Ahmad al-Tijani—who invested him as khalifa of the Tijaniyya for West Africa. Returning through Cairo, Bornu, and a multi-year residence at Muhammad Bello's court in Sokoto, he settled at Jegunko and Dinguiraye, completing his magnum opus Rimah Hizb al-Rahim in 1845.\n\nFrom 1852 onward, ʿUmar launched a sweeping military and reformist movement across Bambuk, Kaarta, Segu, and Massina, colliding with both French colonial expansion along the Senegal River and established Qadiri elites in Hamdallahi. Besieged during a rebellion in Massina, he died in the cliffs of Déguembéré near Bandiagara in 1864, leaving an enduring West African Tijani scholarly tradition.",
+      "historicalControversies": "His 1862 conquest of the Muslim Qadiri caliphate of Hamdallahi (Massina), opposed by Shaykh Ahmad al-Bakkai al-Kunti of Timbuktu, generated major West African legal and theological debates over takfir, Sufi rivalry, and legitimate jihad.",
+      "majorTeachings": [
+        "Strict observance of Tijani litanies (lazim, wazifa, haylala) combined with fidelity to the Prophetic Sunna.",
+        "Defense of Ahmad al-Tijani's rank as Seal of Muhammadan Sainthood (Khatm al-Wilaya al-Muhammadiyya).",
+        "Harmonization of shariʿa jurisprudence with unveiled mystical gnosis drawn from classical Sufi masters."
+      ],
+      "manuscriptsTextualHeritage": "His personal and state library at Segu—captured by French forces in 1890 and transferred to the Bibliothèque nationale de France as the Fonds Archinard—preserves hundreds of West African and Middle Eastern manuscripts; the Rimah has been printed repeatedly in Cairo, Beirut, and Fez on the margins of ʿAli Harazim's Jawahir al-Maʿani.",
+      "philosophicalContributions": [
+        "Synthesized Akbari ontology and ʿAbd al-ʿAziz al-Dabbagh's illuminationist psychology (al-Ibriz) to justify direct Prophetic wakeful vision (ruʾyat al-Nabi yaqazatan).",
+        "Codified a rigorous manual of Sufi disciplehood (adab al-murid) that structured corporate Tijani identity across diverse African societies."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿUmar ibn Saʿid al-Futi, Rimah Hizb al-Rahim ʿala Nuhur Hizb al-Rajim (printed on margins of Jawahir al-Maʿani, Cairo, 1345/1927; MSS in BnF Fonds Archinard).",
+          "note": "Primary doctrinal treatise completed in 1261/1845.",
+          "sourceType": "Authored Doctrinal Compendium"
+        },
+        {
+          "citation": "Bibliothèque nationale de France, Manuscrits arabes (Fonds Archinard, Segu Library of al-Hajj ʿUmar).",
+          "note": "Autograph letters, ijazas, and state papers from Segu.",
+          "sourceType": "Archival Manuscript Collection"
+        },
+        {
+          "citation": "Muhammad Bello & Ahmad al-Bakkai al-Kunti, West African Arabic Polemical Correspondence (BnF & CEDRAB Timbuktu MSS).",
+          "note": "Primary epistolary debates surrounding Tijani claims and the Massina campaign.",
+          "sourceType": "Contemporary Epistolary Archive"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "David Robinson",
+          "publication": "Clarendon Press / Oxford University Press",
+          "title": "The Holy War of Umar Tal: The Western Sudan in the Mid-Nineteenth Century",
+          "year": "1985"
+        },
+        {
+          "author": "Jamil M. Abun-Nasr",
+          "publication": "Oxford University Press",
+          "title": "The Tijaniyya: A Sufi Order in the Modern World",
+          "year": "1965"
+        },
+        {
+          "author": "Bernd Radtke",
+          "publication": "Sudanic Africa 6: 73–113",
+          "title": "Studies on the Sources of the Kitab Rimah Hizb al-Rahim of al-Hajj 'Umar",
+          "year": "1995"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily individual performance of the Tijani lazim and collective chanting of the wazifa and Friday haylala.",
+        "Retreat (khalwa) and ritual istikhara prayers seeking spiritual clarity before major doctrinal and political decisions."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Explicit Ijaza Recorded in Rimah Hizb al-Rahim",
+          "name": "Sayyid Muhammad al-Ghali Abu Talib al-Tijani",
+          "relationship": "Meccan Tijani master who appointed him khalifa for West Africa",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical Account in Rimah Hizb al-Rahim",
+          "name": "Shaykh ʿAbd al-Karim ibn Ahmad al-Naqil al-Futi",
+          "relationship": "First initiator into the Tijaniyya in Futa Jallon prior to his Hijaz pilgrimage",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad al-Tijani -> Sayyid Muhammad al-Ghali Abu Talib (in Mecca/Medina) -> al-Hajj ʿUmar ibn Saʿid al-Futi Tall -> West African Umarian Tijani muqaddams.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Tijaniyya (Umarian Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Khalifat Khatm al-Awliyaʾ",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Invested in the Hijaz by Muhammad al-Ghali as supreme Tijani khalifa for Sudanic West Africa and author of the Rimah.",
+        "isDisputed": false,
+        "role": "Principal Regional Khalifa & Doctrinal Codifier",
+        "slug": "tijaniyya"
+      }
+    ],
+    "name": "Al-Hajj ʿUmar ibn Saʿid al-Futi Tall",
+    "originalScriptName": "الحاج عمر بن سعيد الفوتي تال",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Rimah Hizb al-Rahim ʿala Nuhur Hizb al-Rajim (1845)",
+      "Safinat al-Saʿada li-Ahl al-Duʿf wa-l-Najada (1852)",
+      "Segu Arabic Manuscript Archive (BnF Fonds Archinard)"
+    ],
+    "regionSlug": "nigeria-mali-hausaland",
+    "residenceCenters": [
+      "Halwar (Futa Toro)",
+      "Mecca",
+      "Sokoto",
+      "Dinguiraye",
+      "Segu"
+    ],
+    "shortSummary": "West African Tijani khalifa, statesman, and author of Rimah Hizb al-Rahim, the order's chief doctrinal compendium.",
+    "slug": "al-hajj-umar-ibn-said-tall",
+    "teachingCenters": [
+      "Jegunko",
+      "Dinguiraye",
+      "Segu"
+    ],
+    "themes": [
+      "wilayah-sainthood",
+      "silsila-lineage-transmission",
+      "political-mysticism",
+      "adab-spiritual-etiquette",
+      "dreams-visions"
+    ],
+    "transmissionNotes": [
+      "Appointed Tijani khalifa for West Africa in Mecca by Muhammad al-Ghali Abu Talib (c. 1828–1830).",
+      "Transmitted the Umarian Tijani silsila across Senegambia, Futa Jallon, Mali, and Hausaland."
+    ],
+    "transmissionRoleLabel": "West African Tijani Khalifa & Author of Rimah Hizb al-Rahim",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sidiyya ibn al-Mukhtar ibn al-Hayba al-Intishayi",
+      "Cheikh Sidia al-Kabir"
+    ],
+    "archiveId": "SSC-MPA-0450",
+    "biography": "Shaykh Sidiyya al-Kabir was a Kunti-trained Qadiri master in Boutilimit who assembled one of West Africa's premier manuscript libraries and mediated regional peace across nineteenth-century Mauritania.",
+    "birthPlace": "Trarza (southwest Mauritania)",
+    "birthYear": 1775,
+    "birthYearApprox": true,
+    "burialLocation": "Boutilimit, Trarza Region, Mauritania",
+    "chronologyNote": "1775–1868 CE (1189–1284 AH); studied for sixteen years in the Azawad under the Kunti masters before settling in Boutilimit.",
+    "civilizationalImpacts": [
+      "Founded the zawiya and renowned Saharan manuscript library of Boutilimit, acquired from Morocco and Cairo.",
+      "Established a non-militarized Qadiri arbitration network mediating disputes among Hassaniyya warrior emirates.",
+      "Reinvigorated Maliki usul al-fiqh, classical Arabic philology, and Ghazalian Qadiri Sufism in Mauritania."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1868,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Sulh (peaceful mediation) and social equilibrium",
+      "Qadiriyya-Mukhtariyya contemplative discipline",
+      "Integration of Maliki usul al-fiqh and tasawwuf",
+      "Economic self-sufficiency of the desert zawiya"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Epistolary Legal & Sufi Corpus",
+          "note": "Extensive fatwas, mediation letters, and Sufi counsel preserved in the Boutilimit family archive.",
+          "originalTitle": "رسائل وفتاوى الشيخ سيدي الكبير",
+          "title": "Rasaʾil wa-Fatawa al-Shaykh Sidiyya al-Kabir"
+        },
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Devotional & Didactic Poetry",
+          "note": "Classical Arabic qasaʾid praising the Prophet, the Kunti shaykhs, and Qadiri spiritual discipline.",
+          "originalTitle": "ديوان الشيخ سيدي الكبير",
+          "title": "Diwan al-Shaykh Sidiyya al-Kabir"
+        }
+      ],
+      "civilizationalInfluence": "Shaykh Sidiyya al-Kabir demonstrated how Sufi charisma, legal scholarship, and well-managed pastoral/agricultural endowments could sustain civic order in stateless Saharan societies without resort to armed jihad.",
+      "contemporaryRelevance": "The Boutilimit manuscript collection—catalogued by Mauritanian and international scholars—remains a cornerstone of Saharan intellectual heritage and an exemplar of Islamic conflict resolution in the Sahel.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Boutilimit Family Archive & Colonial/Local Chronicles",
+          "name": "Shaykh Sidiyya Baba (ibn Sidi Muhammad ibn Sidiyya)",
+          "relationship": "Grandson, intellectual heir, and custodian of the Boutilimit Qadiri zawiya and library",
+          "slug": null
+        },
+        {
+          "evidenceType": "Mauritanian Biographical Dictionaries",
+          "name": "Sidi Muhammad ibn al-Shaykh Sidiyya al-Kabir",
+          "relationship": "Son, scholar-poet, and immediate successor at Boutilimit",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the extent to which his non-violent arbitration model laid the structural groundwork for his grandson Shaykh Sidiyya Baba's later accommodationist policy toward French colonial rule.",
+        "historicalEvidence": "Over a thousand extant letters, fatwas, book-purchase receipts from Marrakesh, and library inventories preserved in Boutilimit (analyzed by Charles C. Stewart) document his economic, legal, and Sufi networks in detail.",
+        "philosophicalCommentary": "His teaching stressed usul al-fiqh and ijtihad within the Maliki framework alongside Ghazalian heart-purification, countering narrow legalism among Saharan jurists.",
+        "traditionalNarrative": "Honored across Mauritania and Senegal as a pole (qutb) of peaceful sanctity whose baraka protected caravans, reconciled warring Hassani factions, and made Boutilimit an oasis of learning."
+      },
+      "extendedBiography": "Born around 1775 into the modest Awlad Ibiri clerical clan of Trarza in southwestern Mauritania, Sidiyya ibn al-Mukhtar traveled east to the Azawad around 1810 to study with Sidi al-Mukhtar al-Kunti, arriving just before the elder master's death and remaining for sixteen years under his son and successor Sidi Muhammad al-Kunti. Initiated as a senior muqaddam of the Qadiriyya-Mukhtariyya, he mastered classical theology, Maliki legal theory, and Sufi metaphysics before returning west via Marrakesh, where he purchased chests of printed and manuscript books.\n\nSettling at Boutilimit in Trarza, Shaykh Sidiyya built a thriving mahadra (desert academy), agricultural wells, and a vast library spanning jurisprudence, hadith, grammar, and Sufism. Leveraging moral neutrality and redistributive hospitality rather than military force, he mediated dynastic conflicts across Trarza, Brakna, and Tagant until his death in 1868.",
+      "historicalControversies": "Unlike contemporaneous West African reformers who waged armed jihad, Shaykh Sidiyya rejected clerical warfare in Trarza and also engaged in scholarly rivalry with the Fadiliyya Qadiri branch of Muhammad Fadil ibn Mamin over esoteric practices and authority.",
+      "majorTeachings": [
+        "Primacy of peaceful reconciliation (islah dhat al-bayn) and clerical independence from warrior predation.",
+        "Grounding of Qadiri mystical states in rigorous command of Arabic philology, hadith, and legal methodology (usul).",
+        "Stewardship of wealth, wells, and livestock to fund free education, sanctuary, and famine relief."
+      ],
+      "manuscriptsTextualHeritage": "The Ahl Shaykh Sidiyya library in Boutilimit—housing thousands of manuscripts and early lithographs imported from Morocco and Egypt alongside local Saharan compositions—was microfilmed and catalogued in cooperation with the University of Illinois and IMRS Nouakchott.",
+      "philosophicalContributions": [
+        "Revived the study of classical usul al-fiqh in nineteenth-century Shinqit to curb rigid imitation (taqlid) in Saharan jurisprudence.",
+        "Institutionalized the Kunti model of unarmed Sufi moral authority within the segmentary tribal order of southwestern Mauritania."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahl Shaykh Sidiyya Manuscript Collection, Boutilimit (microfilmed in Haroun Ould Sidiyya / University of Illinois Mauritanian Arabic Manuscript Project).",
+          "note": "Original letters, legal opinions, and book acquisition lists of Shaykh Sidiyya al-Kabir.",
+          "sourceType": "Family Zawiya Manuscript Archive"
+        },
+        {
+          "citation": "Ahmad ibn al-Amin al-Shinqiti, al-Wasit fi Tarajim Udabaʾ Shinqit (Cairo, 1911).",
+          "note": "Classic Mauritanian biographical compendium recording his poetry and scholarly stature.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Charles C. Stewart with E. K. Stewart",
+          "publication": "Clarendon Press / Oxford University Press",
+          "title": "Islam and Social Order in Mauritania: A Case Study from the Nineteenth Century",
+          "year": "1973"
+        },
+        {
+          "author": "David Robinson",
+          "publication": "Ohio University Press",
+          "title": "Paths of Accommodation: Muslim Societies and French Colonial Authorities in Senegal and Mauritania, 1880–1920",
+          "year": "2000"
+        },
+        {
+          "author": "Ulrich Rebstock",
+          "publication": "Markus Wiener Publishers",
+          "title": "Maurische Literaturgeschichte",
+          "year": "2001"
+        }
+      ],
+      "spiritualPractices": [
+        "Transmission and daily recitation of the Kunti Qadiri wird and collective dhikr in the Boutilimit zawiya.",
+        "Hospitality, almsgiving, and sanctuary (hurma) practiced as integral obligations of the Sufi master."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Ijazas & Boutilimit Archival Correspondence",
+          "name": "Shaykh Sidi Muhammad ibn Sidi al-Mukhtar al-Kunti",
+          "relationship": "Primary Qadiri Sufi master and teacher during sixteen years in the Azawad",
+          "slug": null
+        },
+        {
+          "evidenceType": "Kunti Silsila & Biographical Chronicles",
+          "name": "Shaykh Sidi al-Mukhtar al-Kunti",
+          "relationship": "Foundational Kunti Qadiri master whose circle he joined at the end of his life",
+          "slug": "sidi-al-mukhtar-al-kunti"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Kunti masters -> Sidi al-Mukhtar al-Kunti -> Sidi Muhammad al-Kunti -> Shaykh Sidiyya al-Kabir -> Ahl Shaykh Sidiyya of Boutilimit.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya-Mukhtariyya (Sidiyya Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Shaykh al-Mashayikh of Shinqit",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Senior western Mauritanian custodian of the Kunti Qadiriyya-Mukhtariyya centered at Boutilimit.",
+        "isDisputed": false,
+        "role": "Regional Lineage Custodian & Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Shaykh Sidiyya al-Kabir",
+    "originalScriptName": "الشيخ سيدي الكبير بن المختار بن الهيبة",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Rasaʾil wa-Fatawa al-Shaykh Sidiyya (Boutilimit Archive)",
+      "Diwan al-Shaykh Sidiyya al-Kabir",
+      "Al-Shinqiti, al-Wasit fi Tarajim Udabaʾ Shinqit (1911)"
+    ],
+    "regionSlug": "senegal-mauritania",
+    "residenceCenters": [
+      "Azawad",
+      "Boutilimit (Trarza)"
+    ],
+    "shortSummary": "Mauritanian Qadiri master trained in the Kunti lineage who built Boutilimit's famed library and arbitration network.",
+    "slug": "shaykh-sidiyya-al-kabir",
+    "teachingCenters": [
+      "Boutilimit"
+    ],
+    "themes": [
+      "education-knowledge-preservation",
+      "social-reform-justice",
+      "jurisprudence-fiqh",
+      "silsila-lineage-transmission",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Trained for sixteen years in the Azawad under Sidi Muhammad ibn Sidi al-Mukhtar al-Kunti.",
+      "Established the Boutilimit Qadiri zawiya, transmitting the Kunti wird across Mauritania and Senegal."
+    ],
+    "transmissionRoleLabel": "Custodian of the Qadiriyya-Mukhtariyya in Mauritania",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Ibrahim ibn Salih al-Rashid al-Duwayhi",
+      "Sidi Ibrahim al-Rashid"
+    ],
+    "archiveId": "SSC-MPA-0451",
+    "biography": "Shaykh Ibrahim al-Rashid was a Sudanese master of the Ahmadiyya-Idrisiyya in Mecca who preserved Ahmad ibn Idris's litanies and transmitted the Rashidi path across East Africa, Egypt, and the Malay world.",
+    "birthPlace": "Al-Kuru, near Dongola (Northern Sudan)",
+    "birthYear": 1813,
+    "birthYearApprox": false,
+    "burialLocation": "Al-Maʿla Cemetery, Mecca, Hijaz",
+    "chronologyNote": "1813–1874 CE (1228–1291 AH); attended Ahmad ibn Idris in Sabya until 1837, later establishing his central zawiya in Mecca.",
+    "civilizationalImpacts": [
+      "Preserved and compiled the oral homilies, prayers, and hagiography of Ahmad ibn Idris in ʿIqd al-Durar al-Nafis.",
+      "Trained disciples who founded the Salihiyya in Somalia and the Dandarawiyya across Egypt, Syria, and Malaya.",
+      "Maintained a non-hereditary, cosmopolitan Idrisi teaching lodge in Mecca connecting pilgrims from three continents."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1874,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tariqa Muhammadiyya and direct Prophetic attachment",
+      "Recitation of the Idrisi Ahzab and Al-Salat al-ʿAzimiyya",
+      "Charismatic merit over hereditary Sufi succession",
+      "Ijtihad grounded in Quran, Sunna, and taqwa"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Hagiography & Recorded Teachings",
+          "note": "Primary biographical source on Ahmad ibn Idris's miracles, homilies, and deathbed counsel in Sabya.",
+          "originalTitle": "عقد الدرر النفيس في بعض كرامات ومناقب مولانا أحمد بن إدريس",
+          "title": "ʿIqd al-Durar al-Nafis fi Baʿd Karamat wa-Manaqib Mawlana Ahmad ibn Idris"
+        },
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Epistolary & Doctrinal Defense",
+          "note": "Treatise defending the authenticity of the Idrisi-Rashidi litanies and spiritual chain.",
+          "originalTitle": "رسالة تبيين المحجة والرد على من أخطأ الحجة",
+          "title": "Risalat Tabyin al-Mahajja"
+        }
+      ],
+      "civilizationalInfluence": "Through his Meccan zawiya, Ibrahim al-Rashid turned the intimate teaching circle of Ahmad ibn Idris into a transoceanic spiritual network stretching from the Nile Valley and the Horn of Africa to Kelantan and Negeri Sembilan in the Malay Peninsula.",
+      "contemporaryRelevance": "The Ahmadiyya-Idrisiyya-Rashidiyya (and its Dandarawi and Salihi offshoots) remains one of the most influential Sufi traditions in contemporary Malaysia, Singapore, Sudan, and Somalia.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Rashidi & Salihi Silsila Documentation",
+          "name": "Shaykh Muhammad ibn Salih al-Rashidi (1854–1919)",
+          "relationship": "Nephew and spiritual successor in Mecca; eponymous founder of the Salihiyya order in Somalia",
+          "slug": null
+        },
+        {
+          "evidenceType": "Meccan & Egyptian Archival/Hagiographical Sources",
+          "name": "Shaykh Muhammad Ahmad al-Dandarawi (1839–1911)",
+          "relationship": "Upper Egyptian disciple who spread the Rashidi-Dandarawi branch to Egypt, Syria, and Southeast Asia",
+          "slug": null
+        },
+        {
+          "evidenceType": "Sudanese Biographical Chronicles",
+          "name": "Shaykh ʿAbdullahi al-Dufari",
+          "relationship": "Sudanese khalifa who consolidated the Rashidiyya in the Nile Valley",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Rivalries among Ahmad ibn Idris's three leading heirs—Muhammad ibn ʿAli al-Sanusi, Muhammad ʿUthman al-Mirghani, and the younger Ibrahim al-Rashid—centered on who legitimately held leadership of the undivided Idrisi path in Mecca.",
+        "historicalEvidence": "Ottoman-Meccan judicial records of his 1856–1857 trial before the Majlis al-ʿUlamaʾ, eyewitness Hajj accounts, and his printed Arabic works establish his biography and institutional struggles in the Hijaz.",
+        "philosophicalCommentary": "Mark Sedgwick and R. S. O'Fahey highlight how Ibrahim al-Rashid resisted dynastic routinization longer than the Khatmiyya or Sanusiyya, keeping charismatic, non-hereditary succession alive for an extra generation.",
+        "traditionalNarrative": "Rashidi tradition portrays him as the youngest and most devoted attendant present at Ahmad ibn Idris's deathbed in Sabya (1837), inheriting the master's personal prayer rug and secret prayers."
+      },
+      "extendedBiography": "Born in 1813 at al-Kuru near Dongola in northern Sudan to a learned Shaiqiyya religious family, Ibrahim ibn Salih al-Rashid traveled to Sabya in ʿAsir around 1832 to join the circle of the Moroccan reformer Ahmad ibn Idris. Serving the elderly master intimately until Ibn Idris's death in 1837, al-Rashid prioritized faithful preservation of his teacher's litanies—especially al-Salat al-ʿAzimiyya and al-Istighfar al-Kabir—without founding an autonomous dynastic order of his own.\n\nAfter propagating the Idrisi path in Upper Egypt and northern Sudan, he settled permanently in Mecca in the 1850s. Vindicated before a council of Meccan ʿulamaʾ when rivals challenged his orthodoxy, he attracted Sudanese, Somali, Syrian, and Malay pilgrims to his zawiya until his death in Mecca in 1874, bequeathing the Rashidiyya, Salihiyya, and Dandarawiyya lineages.",
+      "historicalControversies": "In Mecca during the late 1850s, detractors accused him before the Ottoman-appointed clerical council of claiming unmediated Prophetic authority for Idrisi prayers; his eloquent defense before the council won formal exoneration and heightened prestige among Southeast Asian and African pilgrims.",
+      "majorTeachings": [
+        "Devotion to the living spiritual presence of the Prophet through Ahmad ibn Idris's distinctive salawat and ahzab.",
+        "Fidelity to the original non-sectarian ethos of Ahmad ibn Idris rather than hereditary family monopolies.",
+        "Direct ethical engagement with Quran and Sunna purified of juristic partisanship."
+      ],
+      "manuscriptsTextualHeritage": "His biographical compilation ʿIqd al-Durar al-Nafis (first printed in Cairo, 1315/1897) and collections of Idrisi ahzab circulated widely in Cairo, Mecca, Khartoum, and Kota Bharu, preserving the earliest firsthand portrait of Ahmad ibn Idris in Sabya.",
+      "philosophicalContributions": [
+        "Exemplified the 'Tariqa Muhammadiyya' paradigm in nineteenth-century Mecca by centering Sufi liturgy on Prophetic invocation rather than speculative metaphysics.",
+        "Articulated a meritocratic model of spiritual khilafa that facilitated rapid indigenization across Somali and Malay societies."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibrahim al-Rashid, ʿIqd al-Durar al-Nafis fi Baʿd Karamat wa-Manaqib Mawlana Ahmad ibn Idris (Cairo, 1315/1897).",
+          "note": "Firsthand compilation of Ahmad ibn Idris's teachings and wonders.",
+          "sourceType": "Authored Hagiographical & Doctrinal Text"
+        },
+        {
+          "citation": "Majmuʿ Ahzab wa-Awrad wa-Rasaʾil Mawlana Ahmad ibn Idris (transmitted via Ibrahim al-Rashid, Cairo printings).",
+          "note": "Liturgical corpus preserved and disseminated by the Rashidi zawiya in Mecca.",
+          "sourceType": "Liturgical & Epistolary Collection"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mark Sedgwick",
+          "publication": "Brill",
+          "title": "Saints and Sons: The Making and Remaking of the Rashidi Ahmadi Sufi Order, 1799–2000",
+          "year": "2005"
+        },
+        {
+          "author": "R. S. O'Fahey",
+          "publication": "Hurst & Company / Northwestern University Press",
+          "title": "Enigmatic Saint: Ahmad Ibn Idris and the Idrisi Tradition",
+          "year": "1990"
+        },
+        {
+          "author": "Ali Salih Karrar",
+          "publication": "Hurst & Company",
+          "title": "The Sufi Brotherhoods in the Sudan",
+          "year": "1992"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily recitation of Ahmad ibn Idris's al-Salat al-ʿAzimiyya, al-Istighfar al-Kabir, and the Tahlil Makhsus.",
+        "Congregational dhikr (hadra) and liturgical study circles hosted for international pilgrims at his Meccan zawiya."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Firsthand Account in ʿIqd al-Durar al-Nafis",
+          "name": "Sayyid Ahmad ibn Idris al-Fasi",
+          "relationship": "Direct Sufi master whom he served in Sabya from c. 1832 until 1837",
+          "slug": "ahmad-ibn-idris"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-ʿAziz al-Dabbagh -> ʿAbd al-Wahhab al-Tazi -> Ahmad ibn Idris -> Shaykh Ibrahim al-Rashid -> Rashidiyya, Salihiyya, and Dandarawiyya branches.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Idrisiyya (Ahmadiyya-Rashidiyya)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Khalifat Mawlana Ahmad ibn Idris",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal custodian of the undivided Idrisi teaching in Mecca and eponym of the Rashidi-Ahmadi branch.",
+        "isDisputed": false,
+        "role": "Principal Direct Successor & Eponymous Transmitter",
+        "slug": "idrisiyya"
+      }
+    ],
+    "name": "Shaykh Ibrahim al-Rashid",
+    "originalScriptName": "الشيخ إبراهيم بن صالح الرشيد الدويحي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "ʿIqd al-Durar al-Nafis fi Manaqib Ahmad ibn Idris (1897)",
+      "Risalat Tabyin al-Mahajja",
+      "Majmuʿ Ahzab wa-Awrad Ahmad ibn Idris"
+    ],
+    "regionSlug": "sudan-east-africa",
+    "residenceCenters": [
+      "Dongola (Sudan)",
+      "Sabya (ʿAsir)",
+      "Luxor / Upper Egypt",
+      "Mecca"
+    ],
+    "shortSummary": "Sudanese disciple of Ahmad ibn Idris in Mecca whose Rashidi lineage spread across Sudan, Somalia, and Southeast Asia.",
+    "slug": "ibrahim-al-rashid",
+    "teachingCenters": [
+      "Dongola",
+      "Mecca"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "hadith-prophetic-piety",
+      "contemplation-dhikr",
+      "reform-renewal",
+      "institutional-orders"
+    ],
+    "transmissionNotes": [
+      "Served Ahmad ibn Idris directly in Sabya (c. 1832–1837) and preserved his core liturgical corpus.",
+      "Transmitted the Rashidi-Idrisi silsila in Mecca to founders of the Salihiyya and Dandarawiyya orders."
+    ],
+    "transmissionRoleLabel": "Custodian of the Ahmadiyya-Idrisiyya & Founder of the Rashidi Lineage",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Uways ibn Muhammad al-Qadiri",
+      "Sheekh Uweys al-Baraawi",
+      "Awes al-Qadiri"
+    ],
+    "archiveId": "SSC-MPA-0452",
+    "biography": "Shaykh Uways al-Barawi was a Baghdad-trained Qadiri master from Brava whose Uwaysiyya network and vernacular devotional poetry catalyzed Sufi expansion across Somalia, Zanzibar, Tanganyika, and eastern Congo.",
+    "birthPlace": "Brava (Barawa), Benaadir Coast, Somalia",
+    "birthYear": 1847,
+    "birthYearApprox": false,
+    "burialLocation": "Biyooley, Bakool Region, southern Somalia",
+    "chronologyNote": "1847–1909 CE (1263–1327 AH); studied at the Jilani shrine in Baghdad (c. 1870–1880) and killed at Biyooley in April 1909.",
+    "civilizationalImpacts": [
+      "Founded the Uwaysiyya Qadiri branch, initiating hundreds of khalifas from southern Somalia to Lake Tanganyika.",
+      "Composed devotional qasaʾid in Arabic and Somali/Chimwiini dialects enabling oral mass adoption of Qadiri dhikr.",
+      "Forged cosmopolitan Sufi alliances with the Busaʿidi sultans of Zanzibar across the Swahili Coast and interior."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1909,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tawassul (saintly intercession) and ziyara",
+      "Vocal collective dhikr and vernacular qasaʾid",
+      "Direct Qadiri spiritual investiture from Baghdad",
+      "Agrarian Sufi settlements (jamaʿat) in southern Somalia"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Liturgical & Poetic Anthology",
+          "note": "Arabic panegyrics for the Prophet and ʿAbd al-Qadir al-Jilani collected in al-Jawhar al-Nafis.",
+          "originalTitle": "قصائد وأوراد الشيخ أويس البراوي (في الجوهر النفيس)",
+          "title": "Arabic Qasaʾid and Qadiri Litanies (preserved in al-Jawhar al-Nafis)"
+        },
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Vernacular Devotional & Polemical Verse",
+          "note": "Arabic-script Somali, Tunni, and Chimwiini poems including his famous satire against Salihiyya militants.",
+          "originalTitle": "الأشعار الصومالية والبراوية للشيخ أويس",
+          "title": "Vernacular Somali and Chimwiini Devotional Qasaʾid"
+        }
+      ],
+      "civilizationalInfluence": "By combining direct custodial authorization from Baghdad's Jilani shrine with accessible local-language chanting and Zanzibar's caravan routes, Shaykh Uways spearheaded the widest grassroots spread of Islam in late nineteenth-century East and Central Africa.",
+      "contemporaryRelevance": "His annual ziyara at Biyooley draws tens of thousands of Somali pilgrims, and his Qadiri qasaʾid remain staples of Thursday-night dhikr gatherings in Somalia, Zanzibar, mainland Tanzania, Kenya, and eastern DR Congo.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "East African Qadiri Ijazas & Zanzibari Records",
+          "name": "Shaykh ʿUmar al-Qullatayni (d. 1926)",
+          "relationship": "Principal Zanzibari khalifa who led the Uwaysiyya network across Zanzibar and Tanganyika",
+          "slug": null
+        },
+        {
+          "evidenceType": "East African Qadiri Ijazas & Chronicles",
+          "name": "Shaykh Zahur ibn Muhyi al-Din al-Barawi",
+          "relationship": "Senior khalifa who propagated the Uwaysiyya in Tabora and inland Tanganyika",
+          "slug": null
+        },
+        {
+          "evidenceType": "Hagiographical Compilation al-Jawhar al-Nafis",
+          "name": "Shaykh ʿAbd al-Rahman ibn Shaykh ʿUmar al-ʿAli al-Qadiri",
+          "relationship": "Somali Qadiri custodian and compiler of Shaykh Uways's hagiography and poems",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "German and British colonial administrators suspected the Zanzibari-linked Uwaysiyya network of anti-colonial political conspiracy during the 1908 'Mecca Letter' affair in Tanganyika, though historians view it primarily as a devotional expansion.",
+        "historicalEvidence": "Zanzibari sultanate records, Italian and German colonial archives, signed ijazas across East Africa, and early Cairo printings of Somali Qadiri hagiographies firmly establish his travels, disciples, and 1909 assassination.",
+        "philosophicalCommentary": "Scott Reese and Anne Bang demonstrate how Shaykh Uways bridged elite Arabic ocean-wide textual networks with non-elite agro-pastoralist oral culture in the East African interior.",
+        "traditionalNarrative": "Venerated throughout the Horn and Swahili Coast as a martyr (shahid) of saintly devotion who miraculously revived the Qadiriyya directly at ʿAbd al-Qadir al-Jilani's tomb in Baghdad."
+      },
+      "extendedBiography": "Born in 1847 into a modest Tunni-linked artisan family in the cosmopolitan Swahili-Somali port of Brava (Barawa), Uways ibn Muhammad studied Quranic sciences and Shafiʿi law under local Qadiri scholar Shaykh Muhammad Tayni before traveling around 1870 to Baghdad. There he spent nearly a decade at the shrine of ʿAbd al-Qadir al-Jilani under its custodian, Sayyid Mustafa ibn Salman al-Kilani, receiving formal investiture to propagate the Qadiriyya in East Africa.\n\nReturning around 1880 via the Hijaz to Brava, Shaykh Uways established rural agricultural settlements (jamaʿat) in southern Somalia and made frequent voyages to Zanzibar, where Sultans Barghash, Hamid ibn Thuwayni, and Hamud patronized him. Dispatching khalifas along caravan routes into Tanganyika and eastern Congo, he strongly defended saintly intercession (tawassul) against the militant Salihiyya movement of Sayyid Muhammad ʿAbdille Hasan, whose partisans assassinated him at Biyooley in April 1909.",
+      "historicalControversies": "Shaykh Uways engaged in fierce doctrinal and poetic polemics with Sayyid Muhammad ʿAbdille Hasan's Salihiyya Dervish movement over grave visitation, tawassul, and takfir of fellow Muslims, culminating in the Salihiyya raid on his jamaʿa at Biyooley where he and his companions were killed.",
+      "majorTeachings": [
+        "Legitimacy and spiritual efficacy of tawassul (seeking intercession through the Prophet and saints) and shrine ziyara.",
+        "Inclusive initiation of artisans, freed slaves, farmers, and interior converts into vocal Qadiri dhikr circles.",
+        "Integration of devotional joy, poetic chanting, and communal agricultural labor within rural Sufi jamaʿat."
+      ],
+      "manuscriptsTextualHeritage": "His Arabic and vernacular poems, ijazas, and miracle accounts were compiled by Somali Qadiri scholar ʿAbd al-Rahman ibn Shaykh ʿUmar in al-Jawhar al-Nafis fi Khawass al-Shaykh Uways (printed in Cairo, 1964) and Majmuʿat al-Qasaʾid, alongside manuscript copies across Brava, Zanzibar, and Dar es Salaam.",
+      "philosophicalContributions": [
+        "Pioneered the adaptation of Arabic-script Somali and Chimwiini phonological conventions for transmitting classical Qadiri theology to oral communities.",
+        "Articulated a classical Sunni-Sufi defense of saintly mediation against early twentieth-century puritanical anti-tawassul polemics in the Horn of Africa."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Rahman ibn Shaykh ʿUmar al-ʿAli al-Qadiri, Jalaʾ al-ʿAynayn fi Manaqib al-Shaykhayn al-Shaykh al-Wali Hajj Uways al-Qadiri wa-l-Shaykh al-Kamil ʿAbd al-Rahman al-Zaylaʿi (Cairo, 1954).",
+          "note": "Primary Somali Qadiri hagiographical and documentary source.",
+          "sourceType": "Biographical & Hagiographical Compendium"
+        },
+        {
+          "citation": "ʿAbd al-Rahman ibn Shaykh ʿUmar (ed.), al-Jawhar al-Nafis fi Khawass al-Shaykh Uways (Cairo: Matbaʿat al-Mashhad al-Husayni, 1964).",
+          "note": "Contains Shaykh Uways's Arabic qasaʾid, prayers, and silsila records.",
+          "sourceType": "Compiled Primary Liturgical & Poetic Corpus"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Bradford G. Martin",
+          "publication": "Cambridge University Press",
+          "title": "Muslim Brotherhoods in Nineteenth-Century Africa",
+          "year": "1976"
+        },
+        {
+          "author": "Scott S. Reese",
+          "publication": "Brill",
+          "title": "Renewers of the Age: Holy Men and Social Discourse in Colonial Benaadir",
+          "year": "2008"
+        },
+        {
+          "author": "Anne K. Bang",
+          "publication": "Brill",
+          "title": "Islamic Sufi Networks in the Western Indian Ocean (c. 1880–1940)",
+          "year": "2014"
+        }
+      ],
+      "spiritualPractices": [
+        "Loud congregational Qadiri dhikr accompanied by rhythmic breathing and chanting of Arabic and vernacular qasaʾid.",
+        "Annual pious visitation (ziyara) to saintly tombs and communal recitation of the Qadiri ratib and Mawlid al-Barzanji."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Ijazas Recorded in Jalaʾ al-ʿAynayn & Jawhar al-Nafis",
+          "name": "Sayyid Mustafa ibn al-Sayyid Salman al-Kilani",
+          "relationship": "Custodian (naqib) of the Jilani shrine in Baghdad who invested him with the Qadiri khilafa",
+          "slug": null
+        },
+        {
+          "evidenceType": "Bravanese Biographical Sources",
+          "name": "Shaykh Muhammad Tayni al-Barawi",
+          "relationship": "Early Qadiri mentor in Brava who encouraged his journey to Baghdad",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Kilani shrine custodians of Baghdad -> Sayyid Mustafa ibn Salman al-Kilani -> Shaykh Uways ibn Muhammad al-Barawi -> East African Uwaysiyya khalifas.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya (Uwaysiyya Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Muhyi al-Tariqa al-Qadiriyya fi Sharq Ifriqiya",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the Uwaysiyya sub-branch of the Qadiriyya linking Baghdad directly to Somalia, Zanzibar, and mainland East Africa.",
+        "isDisputed": false,
+        "role": "Regional Revivalist & Eponym of the Uwaysiyya Branch",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Shaykh Uways ibn Muhammad al-Barawi",
+    "originalScriptName": "الشيخ أويس بن محمد البراوي القادري",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Al-Jawhar al-Nafis fi Khawass al-Shaykh Uways (1964)",
+      "Jalaʾ al-ʿAynayn fi Manaqib al-Shaykhayn (1954)",
+      "Vernacular Somali & Chimwiini Qadiri Qasaʾid"
+    ],
+    "regionSlug": "sudan-east-africa",
+    "residenceCenters": [
+      "Brava (Barawa)",
+      "Baghdad",
+      "Zanzibar",
+      "Biyooley"
+    ],
+    "shortSummary": "Somali Qadiri master of Brava and Zanzibar who led the Uwaysiyya Sufi revival across East and Central Africa.",
+    "slug": "uwais-al-barawi",
+    "teachingCenters": [
+      "Brava",
+      "Zanzibar",
+      "Biyooley"
+    ],
+    "themes": [
+      "vernacular-mystical-literature",
+      "contemplation-dhikr",
+      "wilayah-sainthood",
+      "institutional-orders",
+      "social-reform-justice"
+    ],
+    "transmissionNotes": [
+      "Invested in Baghdad at the shrine of ʿAbd al-Qadir al-Jilani by Sayyid Mustafa ibn Salman al-Kilani.",
+      "Appointed Qadiri khalifas across Somalia, Zanzibar, Tanganyika, Kenya, and eastern Congo."
+    ],
+    "transmissionRoleLabel": "Founder of the East African Uwaysiyya Qadiri Revival",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Habib Ahmad ibn Sumayt",
+      "Sayyid Ahmad bin Abu Bakar bin Sumayt al-ʿAlawi"
+    ],
+    "archiveId": "SSC-MPA-0453",
+    "biography": "Sayyid Ahmad ibn Sumayt was a Comorian-born Ba ʿAlawi Sufi master and chief Shafiʿi qadi of Zanzibar who integrated Hadrami spiritual pedagogy, Ghazalian ethics, and jurisprudence across the Swahili Coast.",
+    "birthPlace": "Itsandra, Grande Comore (Ngazidja), Comoros",
+    "birthYear": 1861,
+    "birthYearApprox": false,
+    "burialLocation": "Malindi Friday Mosque Precinct, Stone Town, Zanzibar",
+    "chronologyNote": "1861–1925 CE (1277–1343 AH); studied in Hadramawt in the 1880s and served as Qadi of Zanzibar from 1883/1888 until 1925.",
+    "civilizationalImpacts": [
+      "Anchored the Hadrami Ba ʿAlawi revival and Ghazalian ethical pedagogy across Zanzibar, Kenya, and the Comoros.",
+      "Authored authoritative commentaries on ʿAbdallah ibn ʿAlawi al-Haddad that were printed in Cairo and Mecca.",
+      "Trained two generations of East African Shafiʿi jurists and Sufi educators, including Shaykh ʿAbdallah Bakathir."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1925,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tariqat al-Sada Ba ʿAlawi and Ghazalian ihyaʾ",
+      "Synthesis of Shafiʿi fiqh and inward ikhlas",
+      "Prophetic genealogy (nasab) and ethical adab",
+      "Transoceanic Hadrami-Swahili scholarly kinship"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Sufi Commentary & Hagiography",
+          "note": "Printed in Cairo (1332/1914); commentary on his father's poem celebrating the Ba ʿAlawi way.",
+          "originalTitle": "تحفة اللبيب شرح لامية الحبيب",
+          "title": "Tuhfat al-Labib Sharh Lamiyyat al-Habib"
+        },
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Mystical & Ethical Commentary",
+          "note": "Printed in Mecca (1315/1897); major commentary on the didactic Sufi verse of Imam ʿAbdallah al-Haddad.",
+          "originalTitle": "منهل الوراد من فيض الإمداد بشرح منظومة سيدي عبد الله بن علوي الحداد",
+          "title": "Manhal al-Wurrad min Fayd al-Imdad"
+        },
+        {
+          "attributionStatus": "Securely Attributed",
+          "genre": "Shafiʿi Legal Terminology Treatise",
+          "note": "Concise manual clarifying technical terminology in al-Nawawi's Minhaj al-Talibin for East African students.",
+          "originalTitle": "الابتهاج في بيان اصطلاح المنهاج",
+          "title": "Al-Ibtihaj fi Bayan Istilah al-Minhaj"
+        }
+      ],
+      "civilizationalInfluence": "Sayyid Ahmad ibn Sumayt linked the scholarly revival of nineteenth-century Hadramawt directly to the Swahili Coast, shaping the curriculum of East African ribats and mosques—most notably through Riyadha Mosque networks in Lamu and Zanzibar's scholarly circles—for over a century.",
+      "contemporaryRelevance": "His commentaries on Imam al-Haddad remain standard texts in Ba ʿAlawi seminaries from Tarim to Lamu, Mombasa, and Dar es Salaam, while his annual hawliya in Zanzibar honors his legacy of balanced Ghazalian spirituality.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "East African Biographical Works (Farsy) & Ijazas",
+          "name": "Sayyid ʿUmar ibn Ahmad ibn Sumayt (1886–1976)",
+          "relationship": "Son, Sufi disciple, biographer, and later Chief Qadi of the Comoros and Zanzibar",
+          "slug": null
+        },
+        {
+          "evidenceType": "Rihla of Bakathir & Zanzibari Chronicles",
+          "name": "Shaykh ʿAbdallah ibn Muhammad Bakathir al-Kindi (1860–1925)",
+          "relationship": "Lifelong companion, disciple, and co-architect of Ba ʿAlawi education in Zanzibar and Lamu",
+          "slug": null
+        },
+        {
+          "evidenceType": "Swahili Ulama Biographies (Farsy)",
+          "name": "Shaykh Muhsin ibn ʿAli al-Barwani and Zanzibari Shafiʿi scholars",
+          "relationship": "Students trained in his Stone Town majlis in al-Ghazali's Ihyaʾ and al-Nawawi's Minhaj",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians examine how Ibn Sumayt navigated British protectorate judicial reforms in Zanzibar—preserving Shafiʿi integrity while subtly interacting with modernist ideas circulating from Cairo's Muhammad ʿAbduh circle.",
+        "historicalEvidence": "Zanzibar National Archives judicial registers, early Meccan and Cairene printings of his books, his son ʿUmar ibn Sumayt's biography al-Nahfa al-Shadhiyya, and Farsy's Swahili chronicle provide exhaustive documentation.",
+        "philosophicalCommentary": "Anne Bang highlights Ibn Sumayt as the consummate ocean-faring Ba ʿAlawi scholar-jurist who translated Hadrami genealogical sanctity into institutional Islamic education across colonial East Africa.",
+        "traditionalNarrative": "Revered across the Comoros, Zanzibar, Kenya, and Hadramawt as a Habib and axial scholar-saint whose daily life embodied al-Ghazali's Ihyaʾ ʿUlum al-Din and Imam al-Haddad's counsel."
+      },
+      "extendedBiography": "Born in 1861 at Itsandra on Grande Comore to the Hadrami Ba ʿAlawi merchant-scholar Abu Bakr ibn Sumayt and a Comorian noblewoman, Ahmad ibn Sumayt mastered maritime astronomy, Shafiʿi jurisprudence, and foundational Arabic sciences before sailing in 1880 to his ancestral homeland of Hadramawt. In Shibam, Tarim, and Seiyun he studied intensively under the foremost Ba ʿAlawi masters of the era, including Habib ʿAydarus ibn ʿUmar al-Hibshi and Habib ʿAli ibn Muhammad al-Habashi.\n\nAppointed qadi in Zanzibar by Sultan Barghash in 1883—and returning in 1888 after sojourns in Istanbul, Cairo, Mecca, and Java—he served for nearly four decades as Zanzibar's preeminent Shafiʿi jurist and Sufi teacher. From his house in Malindi quarter, he taught al-Ghazali's Ihyaʾ, authored printed commentaries on Imam al-Haddad, and mentored East Africa's leading ʿulamaʾ until his death in 1925.",
+      "historicalControversies": "In 1886 he briefly left Zanzibar after tensions with Sultan Barghash over judicial autonomy, traveling to Ottoman Istanbul where Sultan ʿAbdülhamid II decorated him via Sayyid Fadl Pasha; upon returning under British protectorate rule, he worked discreetly to shield Islamic family courts and waqf endowments from colonial encroachment.",
+      "majorTeachings": [
+        "Inseparability of outward Shafiʿi legal rectitude and inward heart-purification modeled on al-Ghazali's Ihyaʾ ʿUlum al-Din.",
+        "Devotion to the ethical sobriety, Prophetic love, and litanies of Imam ʿAbdallah ibn ʿAlawi al-Haddad.",
+        "Cultivation of cosmopolitan Islamic learning connecting East Africa with Hadramawt, Mecca, Cairo, and Southeast Asia."
+      ],
+      "manuscriptsTextualHeritage": "Unlike earlier East African scholars whose works remained exclusively in local manuscript, Ibn Sumayt actively utilized printing presses in Mecca and Cairo between 1897 and 1914 to publish Manhal al-Wurrad, Tuhfat al-Labib, and al-Kawkab al-Zahir, while his personal library survives in family custody in Zanzibar and Moroni.",
+      "philosophicalContributions": [
+        "Systematized the Sufi poetry of Imam al-Haddad into prose pedagogical commentaries suited for East African and Indian Ocean madrasa curricula.",
+        "Harmonized classical Ba ʿAlawi spiritual conservatism with selective administrative and educational engagement in the modern Western Indian Ocean."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad ibn Abi Bakr ibn Sumayt, Tuhfat al-Labib Sharh Lamiyyat al-Habib (Cairo: Matbaʿat Dar al-Kutub al-ʿArabiyya, 1332/1914).",
+          "note": "Contains extensive autobiographical and lineage notices on Ba ʿAlawi masters.",
+          "sourceType": "Authored Printed Sufi Commentary"
+        },
+        {
+          "citation": "ʿUmar ibn Ahmad ibn Sumayt, al-Nahfa al-Shadhiyya min al-Riyad al-Hadramiyya wa-Tarjamat Sayyidina al-Imam Ahmad ibn Sumayt (privately printed / Tarim & Moroni MSS).",
+          "note": "Primary biography written by his son and spiritual successor.",
+          "sourceType": "Filial Biographical Chronicle"
+        },
+        {
+          "citation": "ʿAbdallah ibn Muhammad Bakathir, Rihlat al-Ashwaq al-Qawiyya ila Mawatin al-Sada al-ʿAlawiyya (Cairo, 1939).",
+          "note": "Firsthand travelogue documenting Hadrami teachers shared with Ibn Sumayt.",
+          "sourceType": "Contemporary Sufi Travelogue (Rihla)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Anne K. Bang",
+          "publication": "RoutledgeCurzon",
+          "title": "Sufis and Scholars of the Sea: Family Networks in East Africa, 1860–1925",
+          "year": "2003"
+        },
+        {
+          "author": "Abdallah Salih Farsy (trans. and ed. Randall L. Pouwels)",
+          "publication": "University of Wisconsin-Madison African Studies Program",
+          "title": "The Shafi'i Ulama of East Africa, ca. 1830–1970: A Hagiographic Account",
+          "year": "1989"
+        },
+        {
+          "author": "Randall L. Pouwels",
+          "publication": "Cambridge University Press",
+          "title": "Horn and Crescent: Cultural Change and Traditional Islam on the East African Coast, 800–1900",
+          "year": "1987"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily recitation of the Ratib al-Haddad, Wird al-Latif, and collective Ba ʿAlawi mawlid assemblies in Stone Town.",
+        "Contemplative reading circles on al-Ghazali's Ihyaʾ ʿUlum al-Din and Bidayat al-Hidaya between sunset and night prayers."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Explicit Ijazas in Tuhfat al-Labib & Bakathir's Rihla",
+          "name": "Habib ʿAydarus ibn ʿUmar al-Hibshi (1821–1896)",
+          "relationship": "Principal Ba ʿAlawi Sufi master in Ghurfa, Hadramawt",
+          "slug": null
+        },
+        {
+          "evidenceType": "Explicit Attestation in Tuhfat al-Labib",
+          "name": "Habib ʿAli ibn Muhammad al-Habashi (1843–1915)",
+          "relationship": "Hadrami Ba ʿAlawi master in Seiyun and author of Simt al-Durar",
+          "slug": null
+        },
+        {
+          "evidenceType": "Filial Biography & Tuhfat al-Labib",
+          "name": "Sayyid Abu Bakr ibn ʿAbdallah ibn Sumayt (d. 1874)",
+          "relationship": "Father and foundational Ba ʿAlawi guide in Grande Comore",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Muhammad ibn ʿAli Ba ʿAlawi (al-Faqih al-Muqaddam) -> ʿAbdallah ibn ʿAlawi al-Haddad -> Habib ʿAydarus ibn ʿUmar al-Hibshi -> Sayyid Ahmad ibn Abi Bakr ibn Sumayt -> East African Ba ʿAlawi scholars.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Ba ʿAlawiyya (Tariqat al-Sada Ba ʿAlawi)"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Al-Habib al-ʿAllama",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Leading East African representative of the Hadrami Ba ʿAlawi order centered in Zanzibar and the Comoros.",
+        "isDisputed": false,
+        "role": "Initiated Master & Regional Scholar-Custodian",
+        "slug": "ba-alawiyya"
+      }
+    ],
+    "name": "Sayyid Ahmad ibn Abi Bakr ibn Sumayt",
+    "originalScriptName": "السيد أحمد بن أبي بكر بن سميط العلوي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Tuhfat al-Labib Sharh Lamiyyat al-Habib (1914)",
+      "Manhal al-Wurrad min Fayd al-Imdad (1897)",
+      "Al-Ibtihaj fi Bayan Istilah al-Minhaj"
+    ],
+    "regionSlug": "sudan-east-africa",
+    "residenceCenters": [
+      "Itsandra (Grande Comore)",
+      "Shibam & Tarim (Hadramawt)",
+      "Zanzibar"
+    ],
+    "shortSummary": "Comorian-Zanzibari Ba ʿAlawi master and chief Shafiʿi jurist who anchored Ghazalian Sufism on the Swahili Coast.",
+    "slug": "ahmad-ibn-abi-bakr-ibn-sumayt",
+    "teachingCenters": [
+      "Zanzibar",
+      "Itsandra (Grande Comore)"
+    ],
+    "themes": [
+      "jurisprudence-fiqh",
+      "tazkiyah-purification",
+      "adab-spiritual-etiquette",
+      "education-knowledge-preservation",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Initiated in Hadramawt by Habib ʿAydarus ibn ʿUmar al-Hibshi and Habib ʿAli al-Habashi.",
+      "Transmitted the Ba ʿAlawi silsila and Ghazalian curriculum across Zanzibar, Lamu, and the Comoros."
+    ],
+    "transmissionRoleLabel": "Chief Shafiʿi Jurist & Ba ʿAlawi Master of the Swahili Coast",
+    "verificationStatus": "verified"
+  }
+]

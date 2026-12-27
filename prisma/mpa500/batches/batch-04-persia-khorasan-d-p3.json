@@ -1,0 +1,649 @@
+[
+  {
+    "alternateNames": [
+      "Mirza Hasan Isfahani",
+      "Safi ʿAli Shah",
+      "Mirza Hasan Yazdi Isfahani"
+    ],
+    "archiveId": "SSC-MPA-0242",
+    "biography": "Mirza Hasan Isfahani, titled Safi ʿAli Shah, led a major urban branch of the Niʿmatullahi order in Qajar Tehran and composed influential Persian mystical verse, notably his esoteric Tafsir-i Safi.",
+    "birthPlace": "Isfahan, Qajar Iran",
+    "birthYear": 1835,
+    "birthYearApprox": false,
+    "burialLocation": "Khanqah of Safi ʿAli Shah, Tehran, Iran",
+    "chronologyNote": "1251–1316 AH / 1835–1899 CE",
+    "civilizationalImpacts": [
+      "Composed Tafsir-i Safi, the most widely read complete Persian rhymed mystical commentary on the Quran.",
+      "Integrated Qajar court elites and urban guilds into Tehran's Safiʿalishahi khanqah and Society of Brotherhood."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1899,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Versified esoteric exegesis (tafsir-i irfani)",
+      "Wilayah (Imamic and Sufi spiritual authority)",
+      "Adab and ethical chivalry (futuwwat)",
+      "Unity of outer law and inner gnosis"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph and Early Lithograph Consensus",
+          "genre": "Versified Quranic Exegesis (Mathnawi)",
+          "note": "Complete esoteric commentary on the Quran in over 30,000 Persian couplets, first lithographed in Tehran during the author's lifetime.",
+          "originalTitle": "تفسیر صفی",
+          "title": "Tafsir-i Safi"
+        },
+        {
+          "attributionStatus": "Verified Authorship",
+          "genre": "Mystical Mathnawi",
+          "note": "Didactic and devotional mathnawi focusing on the esoteric meaning of Husayn's martyrdom at Karbala and spiritual wayfaring.",
+          "originalTitle": "زبدة الاسرار",
+          "title": "Zubdat al-Asrar"
+        },
+        {
+          "attributionStatus": "Verified Authorship",
+          "genre": "Mystical Prose Treatise",
+          "note": "Exposition of Sufi metaphysics, spiritual etiquette (adab), and the stations of gnosis.",
+          "originalTitle": "عرفان الحق",
+          "title": "ʿIrfan al-Haqq"
+        }
+      ],
+      "civilizationalInfluence": "Safi ʿAli Shah reshaped urban Persianate Sufism in late Qajar Iran by translating intricate Sufi hermeneutics into accessible classical Persian verse and cultivating a civic network in Tehran. Under his appointed successor, the Qajar statesman ʿAli Khan Zahir al-Dawla (Safa ʿAli Shah), his circle was formalized as the Anjuman-i Ukhuwwat (Society of Brotherhood), bridging traditional Sufi initiation with modern philanthropic, constitutionalist, and cultural associations.",
+      "contemporaryRelevance": "Tafsir-i Safi remains continuously in print as a landmark of modern Persian mystical poetry and vernacular Quranic hermeneutics, while the Safiʿalishahi lineage endures as one of the three principal modern branches of the Niʿmatullahi order alongside the Gunabadi and Munawwarʿalishahi (Dhul-Riyasatayn) lines.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Written Succession Patent and Khanqah Chronicles",
+          "name": "ʿAli Khan Qajar Zahir al-Dawla (Safa ʿAli Shah)",
+          "relationship": "Principal khalifa in Tehran and founder of the Anjuman-i Ukhuwwat",
+          "slug": null
+        },
+        {
+          "evidenceType": "Contemporary Biographical Compendia",
+          "name": "Hajj Sayyid Mahmud Khan Naʾini (Hadi ʿAli Shah)",
+          "relationship": "Senior disciple and claimant within the post-1899 Safiʿalishahi succession",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical Tabaqat (Taraʾiq al-Haqaʾiq)",
+          "name": "Maʿsum ʿAli Shah Shirazi (Muhammad Maʿsum Naʾib al-Sadr)",
+          "relationship": "Associate and chronicler of Qajar-era Niʿmatullahi masters",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Rival Niʿmatullahi branches debate whether Safi ʿAli Shah held unrestricted independent qutbiyya from Rahmat ʿAli Shah or acted initially under Munawwar ʿAli Shah's authorization before establishing an autonomous Tehran lineage.",
+        "historicalEvidence": "Safi ʿAli Shah's chronology, travels to India and Mecca, Qajar patronage in Tehran, and authorship of lithographed works including Zubdat al-Asrar (1872) and Tafsir-i Safi (completed ca. 1890) are thoroughly documented in nineteenth-century Persian print editions, state memoirs, and Maʿsum ʿAli Shah's Taraʾiq al-Haqaʾiq.",
+        "philosophicalCommentary": "His exegesis subordinates technical scholastic terminology to Rumi-inspired poetic pedagogy, reading Quranic narratives as interior stages of heart-purification centered on Imamic wilayah.",
+        "traditionalNarrative": "Safiʿalishahi hagiography portrays him as a divinely guided master whose spiritual charisma disarmed hostile Tehran clerics and harmonized courtly service with dervish poverty."
+      },
+      "extendedBiography": "Born in Isfahan into a merchant family from Yazd, Mirza Hasan Isfahani traveled extensively across Iran and India before receiving initiation from the Niʿmatullahi pole Zayn al-ʿAbidin Rahmat ʿAli Shah in Shiraz. Following Rahmat ʿAli Shah's death in 1861, he associated for a period with Munawwar ʿAli Shah and journeyed to India and the Hijaz, publishing his celebrated mathnawi Zubdat al-Asrar before settling permanently in Qajar Tehran.\n\nIn Tehran, Safi ʿAli Shah established a major khanqah attracting Qajar statesmen, literati, and artisans, founding the Safiʿalishahi branch later organized by his successor Zahir al-Dawla as the Anjuman-i Ukhuwwat. His crowning work, Tafsir-i Safi, rendered esoteric Quranic exegesis into accessible Persian mathnawi verse.",
+      "historicalControversies": "Following Rahmat ʿAli Shah's death in 1861, the Niʿmatullahi order experienced a triadic bifurcation among followers of Munawwar ʿAli Shah, Saʿadat ʿAli Shah, and later Safi ʿAli Shah, whose break with Munawwar ʿAli Shah generated polemical disputes over sole spiritual polehood (qutbiyya). Additionally, after Safi ʿAli Shah's death in 1899, internal tensions arose between Zahir al-Dawla's civic Anjuman-i Ukhuwwat and traditionalist claimants to standard khanqah leadership.",
+      "majorTeachings": [
+        "The Quran possesses concentric outer and esoteric layers best unlocked through love, Imamic devotion (wilayah), and purified intuition rather than dry dialectic.",
+        "Authentic dervishhood requires ethical chivalry (futuwwat), social service, and earning a lawful livelihood rather than idle mendicancy.",
+        "Inner realization (haqiqa) never abrogates outward religious law (shariʿa), which serves as the protective vessel of spiritual transformation."
+      ],
+      "manuscriptsTextualHeritage": "Unlike earlier masters whose works circulated primarily in restricted manuscripts, Safi ʿAli Shah actively utilized nineteenth-century Persian lithograph printing in Bombay and Tehran to disseminate Zubdat al-Asrar, ʿIrfan al-Haqq, Mizan al-Maʿrifa, and Tafsir-i Safi, supported by autographs and archival papers preserved at his Tehran khanqah and the Iranian Parliament Library.",
+      "philosophicalContributions": [
+        "Demonstrated the viability of classical Persian mathnawi verse as a systematic vehicle for full-scale Quranic esoteric exegesis in the modern period.",
+        "Reconciled traditional Sufi master-disciple adab with late Qajar concepts of civic fraternity and ethical reform."
+      ],
+      "primarySources": [
+        {
+          "citation": "Safi ʿAli Shah, Mirza Hasan Isfahani. Tafsir-i Safi. Lithograph ed., Tehran, 1308 AH / 1890–91 CE (multiple modern critical reprints).",
+          "note": "Complete Persian versified esoteric Quranic commentary.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Safi ʿAli Shah, Mirza Hasan Isfahani. Zubdat al-Asrar and ʿIrfan al-Haqq. Tehran printed editions.",
+          "note": "Core poetic and prose expositions of his mystical theology and ethics.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Maʿsum ʿAli Shah Shirazi, Muhammad Maʿsum. Taraʾiq al-Haqaʾiq. Ed. Muhammad Jaʿfar Mahjub, 3 vols., Tehran: Kitabkhana-yi Barani, 1960–1966.",
+          "note": "Monumental late-Qajar biographical encyclopedia documenting Safi ʿAli Shah and nineteenth-century Niʿmatullahi branches.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Leonard Lewisohn",
+          "publication": "British Journal of Middle Eastern Studies 25, no. 1 (1998): 41–67",
+          "title": "An Introduction to the History of Modern Persian Sufism, Part I: The Niʿmatullahi Order: Persecution, Revival and Schism",
+          "year": "1998"
+        },
+        {
+          "author": "Nile Green",
+          "publication": "Iran 42 (2004): 201–218",
+          "title": "A Persian Sufi in British India: The Travels of Mirza Hasan Safi ʿAli Shah (1251/1835–1316/1899)",
+          "year": "2004"
+        },
+        {
+          "author": "Matthijs van den Bos",
+          "publication": "Syracuse University Press",
+          "title": "Mystic Regimes: Sufism and the State in Iran, from the Late Qajar Era to the Islamic Republic",
+          "year": "2002"
+        }
+      ],
+      "spiritualPractices": [
+        "Heart-centered remembrance of God (dhikr-i qalbi) combined with meditative reflection on Quranic verses.",
+        "Cultivation of communal spiritual companionship (suhbat) and ethical self-accounting (muhasaba) expressed in Mizan al-Maʿrifa."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested Initiation",
+          "name": "Hajj Zayn al-ʿAbidin Rahmat ʿAli Shah Shirazi",
+          "relationship": "Initiating Niʿmatullahi master in Shiraz",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested Association",
+          "name": "Aqa Muhammad Hasan Munawwar ʿAli Shah",
+          "relationship": "Senior Niʿmatullahi master with whom Safi ʿAli Shah associated following Rahmat ʿAli Shah's death in 1861",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shah Niʿmatullah Wali -> Maʿsum ʿAli Shah Dakkani -> Nur ʿAli Shah Isfahani -> Majdhub ʿAli Shah -> Mast ʿAli Shah -> Rahmat ʿAli Shah -> Safi ʿAli Shah -> Safa ʿAli Shah (Zahir al-Dawla).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Niʿmatullahiyya (Safiʿalishahi Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Safi ʿAli Shah",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated by Rahmat ʿAli Shah in Shiraz; established the autonomous Safiʿalishahi Niʿmatullahi line in Qajar Tehran.",
+        "isDisputed": false,
+        "role": "Eponymous Branch Master (Safiʿalishahi)",
+        "slug": "nimatullahiyya"
+      }
+    ],
+    "name": "Mirza Hasan Safi ʿAli Shah",
+    "originalScriptName": "میرزا حسن صفی‌علیشاه اصفهانی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Safi ʿAli Shah, Tafsir-i Safi (versified Quran commentary)",
+      "Safi ʿAli Shah, Zubdat al-Asrar (mystical mathnawi)",
+      "Safi ʿAli Shah, ʿIrfan al-Haqq and Mizan al-Maʿrifa",
+      "Maʿsum ʿAli Shah Shirazi, Taraʾiq al-Haqaʾiq"
+    ],
+    "regionSlug": "isfahan",
+    "residenceCenters": [
+      "Isfahan",
+      "Shiraz",
+      "Hyderabad",
+      "Tehran"
+    ],
+    "shortSummary": "Qajar-era Niʿmatullahi Sufi master, poet, and author of the versified Persian Quranic commentary Tafsir-i Safi.",
+    "slug": "safi-ali-shah-isfahani",
+    "teachingCenters": [
+      "Tehran",
+      "Isfahan"
+    ],
+    "themes": [
+      "quranic-esoteric-exegesis",
+      "poetry-artistic-expression",
+      "wilayah-sainthood",
+      "institutional-orders",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Niʿmatullahiyya by Rahmat ʿAli Shah in Shiraz before teaching in Tehran.",
+      "Appointed Zahir al-Dawla (Safa ʿAli Shah) to lead his Tehran khanqah and fraternal circle."
+    ],
+    "transmissionRoleLabel": "Eponymous Master of the Safiʿalishahi Niʿmatullahi Branch",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Hajj Mulla Sultan Muhammad Gunabadi",
+      "Sultan ʿAli Shah",
+      "Sultan Muhammad Bidukhti Khurasani"
+    ],
+    "archiveId": "SSC-MPA-0243",
+    "biography": "Trained in Hikmat under Hadi Sabzawari and initiated by Saʿadat ʿAli Shah, Sultan Muhammad Gunabadi founded the Gunabadi Niʿmatullahi lineage in Bidukht and wedded Shiʿi philosophy to Sufi exegesis.",
+    "birthPlace": "Bidukht, Gunabad, Khurasan, Qajar Iran",
+    "birthYear": 1835,
+    "birthYearApprox": false,
+    "burialLocation": "Mazar-i Sultani, Bidukht, Gunabad, Khurasan, Iran",
+    "chronologyNote": "1251–1327 AH / 1835–1909 CE",
+    "civilizationalImpacts": [
+      "Consolidated the Gunabadi Niʿmatullahiyya, which became modern Iran's largest institutional Sufi order.",
+      "Authored Bayan al-Saʿada fi Maqamat al-ʿIbada, bridging Sadrian metaphysics and Shiʿi Quranic exegesis."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1909,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of Sadrian Hikmat and Shiʿi Sufism",
+      "Wilayah as the inner reality of prophethood",
+      "Harmony of shariʿa, tariqa, and haqiqa",
+      "Contemplative remembrance (dhikr-i qalbi)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph and Early Lithograph Consensus",
+          "genre": "Arabic Mystical-Philosophical Quranic Exegesis",
+          "note": "Monumental multi-volume Arabic commentary uniting Twelver Shiʿi hadith, Sadrian metaphysics, and Sufi hermeneutics; first lithographed in Tehran in 1314 AH / 1896–97 CE.",
+          "originalTitle": "بيان السعادة في مقامات العبادة",
+          "title": "Bayan al-Saʿada fi Maqamat al-ʿIbada"
+        },
+        {
+          "attributionStatus": "Verified Authorship",
+          "genre": "Persian Doctrinal Treatise",
+          "note": "Systematic treatise articulating the metaphysics and initiatic transmission of Imamic and Sufi sainthood (wilayah).",
+          "originalTitle": "ولایت‌نامه",
+          "title": "Wilayat-nama"
+        },
+        {
+          "attributionStatus": "Verified Authorship",
+          "genre": "Persian Ethical and Mystical Treatises",
+          "note": "Expositions of practical wayfaring, divine unity, and harmony between Twelver Shiʿi jurisprudence and initiatic Sufism.",
+          "originalTitle": "بشارة المؤمنین و مجمع السعادات",
+          "title": "Bisharat al-Muʾminin and Majmaʿ al-Saʿadat"
+        }
+      ],
+      "civilizationalInfluence": "By anchoring the Niʿmatullahi path in rigorous Twelver Shiʿi jurisprudence, Sadrian transcendent philosophy (hikmat-i mutaʿaliya), and an ethic of gainful employment rather than dervish mendicancy, Sultan ʿAli Shah legitimized institutional Sufism for generations of Iranian scholars, jurists, and lay practitioners. His rural center in Bidukht became an enduring spiritual metropolis and pilgrimage site for the Sultanʿalishahi (Gunabadi) order across Iran and its diaspora.",
+      "contemporaryRelevance": "Sultan ʿAli Shah's Bayan al-Saʿada and Wilayat-nama remain foundational texts in modern Shiʿi Sufi studies and Gunabadi pedagogy, exemplifying how nineteenth-century Iranian thinkers synthesized Mulla Sadra's school of Sabzawar with formal tariqa initiation.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Written Succession Patent (Ijaza-yi Irshad)",
+          "name": "Hajj Mulla ʿAli Gunabadi (Nur ʿAli Shah II)",
+          "relationship": "Son and designated spiritual pole (qutb) of the Gunabadi order",
+          "slug": null
+        },
+        {
+          "evidenceType": "Documented Shaykh Appointment",
+          "name": "Hajj Shaykh ʿAbd Allah Haʾiri Mazandarani (Rahmat ʿAli Shah)",
+          "relationship": "Authorized shaykh and scholar disciple",
+          "slug": null
+        },
+        {
+          "evidenceType": "Documented Shaykh Appointment",
+          "name": "Shaykh Muhammad Kazim Turshizi (Mudhaffar ʿAli Shah)",
+          "relationship": "Authorized shaykh in Khurasan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Other Niʿmatullahi branches trace post-1861 supreme leadership through Munawwar ʿAli Shah rather than Saʿadat ʿAli Shah, whereas Gunabadi historiography upholds Rahmat ʿAli Shah's investiture of Saʿadat ʿAli Shah and the latter's formal designation of Sultan ʿAli Shah.",
+        "historicalEvidence": "Sultan ʿAli Shah's studies in Mashhad, Najaf, and Sabzawar, his 1863 initiation and later investiture by Saʿadat ʿAli Shah, his lithographed Arabic and Persian corpus, and his assassination in Bidukht in March 1909 are corroborated by autograph ijaza documents, contemporary Qajar chronicles, and shrine archives in Gunabad.",
+        "philosophicalCommentary": "His thought treats Sabzawari's Sadrian ontology of graded being (tashkik al-wujud) as the conceptual grammar for experiential fanaʾ and the unbroken esoteric authority (wilayah) of the Twelfth Imam mediated through authorized Sufi poles.",
+        "traditionalNarrative": "Gunabadi chronicles recount his humility during menial service to the unlettered merchant-mystic Saʿadat ʿAli Shah, portraying his 1909 death by strangulation as a martyrdom mirroring earlier Shiʿi-Sufi witnesses."
+      },
+      "extendedBiography": "Born in Bidukht, Gunabad, Sultan Muhammad studied jurisprudence in Mashhad and Najaf before mastering transcendent philosophy (hikmat) in Sabzawar under Hajj Mulla Hadi Sabzawari. In 1863 he met Hajj Muhammad Kazim Isfahani (Saʿadat ʿAli Shah), who initiated him into the Niʿmatullahiyya and designated him his spiritual successor as Sultan ʿAli Shah.\n\nEstablishing his center in Bidukht, he rejected mendicancy in favor of productive labor, strict observance of Twelver Shiʿi law, and intellectual discipline. Through major works such as Bayan al-Saʿada and Wilayat-nama, he harmonized Sadrian metaphysics with initiatic Sufism, consolidating the Gunabadi branch before his violent death in 1909 amid clerical opposition.",
+      "historicalControversies": "Sultan ʿAli Shah faced fierce opposition from anti-Sufi exoteric clerics in Khurasan who accused him of claiming quasi-Imamic authority, culminating in his murder at his residence in Bidukht in 1909 during the tumultuous Constitutional era. Concurrently, his lineage stood at the center of the post-1861 Niʿmatullahi succession schism separating the Saʿadatʿalishahi/Gunabadi branch from the Munawwarʿalishahi and Safiʿalishahi orders.",
+      "majorTeachings": [
+        "True Sufi realization (haqiqa) is inseparable from fidelity to Twelver Shiʿi jurisprudence (shariʿa) and inner devotion to Imamic wilayah.",
+        "Dervishes must abandon begging and distinctive mendicant garb, supporting themselves and society through honorable work.",
+        "Discursive philosophical reason (hikmat) and heart-purification (tazkiya) complement each other in unveiling Quranic realities."
+      ],
+      "manuscriptsTextualHeritage": "Autograph manuscripts, succession decrees (fayz-namas and ijazas), and glosses on Mulla Sadra and Sabzawari are preserved in the Sultani Library in Bidukht (Gunabad) and Tehran archives, alongside late nineteenth-century Tehran lithographs of Bayan al-Saʿada and critical editions issued by Haqiqat Press in Tehran.",
+      "philosophicalContributions": [
+        "Integrated Hadi Sabzawari's Sadrian metaphysics directly into a complete Arabic Sufi-Shiʿi commentary on the Quran (Bayan al-Saʿada).",
+        "Formulated a rigorous theological model of mediated wilayah during the Major Occultation of the Twelfth Imam in Wilayat-nama."
+      ],
+      "primarySources": [
+        {
+          "citation": "Sultan ʿAli Shah Gunabadi, Sultan Muhammad. Bayan al-Saʿada fi Maqamat al-ʿIbada. Lithograph ed., Tehran, 1314 AH / 1896–97 CE; 4-vol. reprint, Tehran University Press / Intisharat-i Haqiqat.",
+          "note": "Magnum opus of Arabic esoteric and philosophical Quranic commentary.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Sultan ʿAli Shah Gunabadi, Sultan Muhammad. Wilayat-nama. Tehran: Intisharat-i Haqiqat (critical reprints).",
+          "note": "Foundational Persian exposition of wilayah and initiatic authority.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Sultani Library Archival Ijazat and Hajj Shaykh Muhammad Hasan Salih ʿAli Shah, Pand-i Salih. Tehran: Intisharat-i Haqiqat.",
+          "note": "Lineage charters and authoritative Gunabadi institutional documentation.",
+          "sourceType": "Lineage Archive and Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Leonard Lewisohn",
+          "publication": "British Journal of Middle Eastern Studies 25, no. 1 (1998): 41–67 & 26, no. 1 (1999): 36–59",
+          "title": "An Introduction to the History of Modern Persian Sufism (Parts I & II)",
+          "year": "1998"
+        },
+        {
+          "author": "Reza Tabandeh",
+          "publication": "Leiden University Press / Gingko Library",
+          "title": "The Rise of the Niʿmatullahi Order: Shiʿite Sufi Masters Against Islamic Fundamentalism in 19th-Century Persia",
+          "year": "2021"
+        },
+        {
+          "author": "Matthijs van den Bos",
+          "publication": "Syracuse University Press",
+          "title": "Mystic Regimes: Sufism and the State in Iran, from the Late Qajar Era to the Islamic Republic",
+          "year": "2002"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent remembrance of the heart (dhikr-i khafi / qalbi) imparted upon formal covenant of allegiance (bayʿat).",
+        "Regular contemplative gatherings (majalis-i fuqara), nocturnal vigil, and strict adherence to obligatory juristic rites."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Written Succession Patent and Historical Consensus",
+          "name": "Hajj Muhammad Kazim Isfahani (Saʿadat ʿAli Shah, Tawus al-ʿUrafaʾ)",
+          "relationship": "Initiating Niʿmatullahi master and spiritual predecessor",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested Seminary Instruction",
+          "name": "Hajj Mulla Hadi Sabzawari",
+          "relationship": "Teacher of Sadrian transcendent philosophy (hikmat) in Sabzawar",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shah Niʿmatullah Wali -> Maʿsum ʿAli Shah Dakkani -> Nur ʿAli Shah Isfahani -> Majdhub ʿAli Shah -> Mast ʿAli Shah -> Rahmat ʿAli Shah -> Saʿadat ʿAli Shah -> Sultan ʿAli Shah Gunabadi -> Nur ʿAli Shah II.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Niʿmatullahiyya (Sultanʿalishahi / Gunabadi Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Sultan ʿAli Shah",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Designated successor of Saʿadat ʿAli Shah; established the Gunabadi (Sultanʿalishahi) Niʿmatullahi seat in Bidukht.",
+        "isDisputed": false,
+        "role": "Eponymous Branch Master (Sultanʿalishahi / Gunabadi)",
+        "slug": "nimatullahiyya"
+      },
+      {
+        "affiliationNote": "Direct philosophical pupil of Hajj Mulla Hadi Sabzawari who integrated Sadrian Hikmat into Sufi hermeneutics.",
+        "isDisputed": false,
+        "role": "Sadrian Philosophical Expositor",
+        "slug": "ishraqiyya-hikmat"
+      }
+    ],
+    "name": "Sultan Muhammad Gunabadi (Sultan ʿAli Shah)",
+    "originalScriptName": "سلطان‌محمد گنابادی (سلطان‌علیشاه)",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Sultan ʿAli Shah, Bayan al-Saʿada fi Maqamat al-ʿIbada",
+      "Sultan ʿAli Shah, Wilayat-nama (treatise on wilayah)",
+      "Sultan ʿAli Shah, Bisharat al-Muʾminin and Majmaʿ al-Saʿadat",
+      "Sultani Library ijazat and Gunabadi lineage chronicles"
+    ],
+    "regionSlug": "nishapur",
+    "residenceCenters": [
+      "Bidukht (Gunabad)",
+      "Sabzawar",
+      "Mashhad",
+      "Najaf"
+    ],
+    "shortSummary": "Khurasani philosopher-mystic and Gunabadi Niʿmatullahi master who authored the esoteric commentary Bayan al-Saʿada.",
+    "slug": "sultan-ali-shah-gunabadi",
+    "teachingCenters": [
+      "Bidukht (Gunabad)",
+      "Sabzawar"
+    ],
+    "themes": [
+      "quranic-esoteric-exegesis",
+      "philosophy-mystical-thought",
+      "wilayah-sainthood",
+      "silsila-lineage-transmission",
+      "jurisprudence-fiqh"
+    ],
+    "transmissionNotes": [
+      "Received the Niʿmatullahi mantle and succession patent from Saʿadat ʿAli Shah Isfahani.",
+      "Transmitted leadership of the Gunabadi branch to his son Hajj Mulla ʿAli Nur ʿAli Shah II."
+    ],
+    "transmissionRoleLabel": "Eponymous Pole of the Sultanʿalishahi (Gunabadi) Niʿmatullahi Order",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Ayatollah Sayyid ʿAli Qadi",
+      "Mirza ʿAli Qadi Tabrizi",
+      "Sayyid ʿAli Aqa Qadi Tabatabaʾi"
+    ],
+    "archiveId": "SSC-MPA-0244",
+    "biography": "Born in Tabriz and active in Najaf, Sayyid ʿAli Qadi Tabatabaʾi transmitted the school of Mulla Husaynquli Hamadani, shaping modern Shiʿi practical gnosis through disciples such as ʿAllama Tabatabaʾi.",
+    "birthPlace": "Tabriz, Azerbaijan, Qajar Iran",
+    "birthYear": 1866,
+    "birthYearApprox": false,
+    "burialLocation": "Wadi al-Salam Cemetery, Najaf, Iraq",
+    "chronologyNote": "1282–1366 AH / 1866–1947 CE (some biographical notices record 1285 AH / 1869 CE for birth)",
+    "civilizationalImpacts": [
+      "Revitalized non-tariqa practical ʿirfan within the Twelver Shiʿi seminaries of Najaf and subsequently Qum.",
+      "Shaped the spiritual hermeneutics of ʿAllama Tabatabaʾi's monumental Quranic commentary Tafsir al-Mizan."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1947,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Maʿrifat al-nafs (contemplative self-knowledge)",
+      "Muraqaba (sustained spiritual vigilance)",
+      "Practical gnosis (ʿirfan-i ʿamali) within fiqh",
+      "Tawhid-i afʿali and experiential annihilation"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Manuscript and Printed Fragments",
+          "genre": "Arabic Quranic Exegesis",
+          "note": "Incomplete mystical and philological Quranic commentary extending from Surah al-Fatiha into Surah al-Anʿam, introducing the method of explaining the Quran by the Quran later expanded by his pupil ʿAllama Tabatabaʾi.",
+          "originalTitle": "تفسير القرآن الكريم (آية الله القاضي)",
+          "title": "Tafsir al-Qurʾan (Incomplete Exegesis up to Surah al-Anʿam)"
+        },
+        {
+          "attributionStatus": "Verified Epistolary Corpus",
+          "genre": "Spiritual Epistles and Practical Instructions",
+          "note": "Letters and concise manuals of spiritual wayfaring (dastur al-ʿamal) addressed to disciples, preserved and published in modern collections such as Uswat al-ʿArifin and Ruh-i Mujarrad.",
+          "originalTitle": "رسائل و دستورالعمل‌های عرفانی سید علی قاضی",
+          "title": "Rasaʾil wa Dastur al-ʿAmalha-yi ʿIrfani (Epistles and Spiritual Counsels)"
+        }
+      ],
+      "civilizationalInfluence": "More than any other twentieth-century mentor, Sayyid ʿAli Qadi bridged the gap between Twelver Shiʿi seminary scholarship (hawza) and experiential mysticism. By training ʿAllama Muhammad Husayn Tabatabaʾi, Muhammad Taqi Bahjat, Sayyid Hashim Haddad, and Shaykh ʿAbbas Quchani in Najaf, he catalyzed the modern intellectual and contemplative revival of theoretical and practical ʿirfan in Qum, Tehran, and Mashhad without formal Sufi khanqah titles.",
+      "contemporaryRelevance": "Sayyid ʿAli Qadi stands today as the archetypal modern exemplar of Shiʿi sayr wa suluk (spiritual wayfaring), widely studied across academic and seminary circles for his pedagogy of contemplative self-knowledge (maʿrifat al-nafs), silence, and meditative vigilance (muraqaba).",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autobiographical Testimony and Direct Transmission",
+          "name": "ʿAllama Sayyid Muhammad Husayn Tabatabaʾi",
+          "relationship": "Principal philosophical-exegetical disciple and transmitter to Qum",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Consensus (Ruh-i Mujarrad)",
+          "name": "Sayyid Hashim Musawi Haddad",
+          "relationship": "Foremost successor in experiential tawhid and practical wayfaring in Karbala",
+          "slug": null
+        },
+        {
+          "evidenceType": "Written Wasiyya and Seminary Consensus",
+          "name": "Shaykh ʿAbbas Hatif Quchani and Shaykh Muhammad Taqi Bahjat",
+          "relationship": "Appointed spiritual executor in Najaf (Quchani) and prominent jurist-gnostic disciple (Bahjat)",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the genealogical boundary between Qadi's hawza-based school of ʿirfan-i ʿamali and earlier Sufi orders—specifically whether Mulla Husaynquli Hamadani's line drew solely on textual Akbarian-Sadrian synthesis and Uwaysi inspiration or inherited covert Dhahabi/Nurbakhshi initiatic methods via Sayyid ʿAli Shushtari.",
+        "historicalEvidence": "Qadi's family lineage in Tabriz, juristic credentials as a mujtahid in Najaf, spiritual apprenticeship under Sayyid Ahmad Karbalaʾi, surviving letters, and transformative mentorship of ʿAllama Tabatabaʾi (1925–1935) are richly attested by eyewitness accounts of his direct students.",
+        "philosophicalCommentary": "His teaching operationalized Ibn ʿArabi's unity of being (wahdat al-wujud) and Mulla Sadra's substantial motion of the soul (harakat-i jawhari) into a disciplined phenomenology of inner attention, culminating in experiential realization of divine unity in acts, attributes, and essence.",
+        "traditionalNarrative": "Seminary biographies celebrate his extreme material poverty, prolonged nocturnal prostrations in the mosques of Kufa and Sahla, and visionary unveilings, framing him as a hidden saint concealed behind juristic modesty."
+      },
+      "extendedBiography": "Born in Tabriz into a learned sayyid family, Sayyid ʿAli Qadi received early philosophical and spiritual training from his father, Sayyid Husayn Qadi, before settling in Najaf in the 1890s. There he mastered jurisprudence while completing intensive spiritual wayfaring (sayr wa suluk) under Sayyid Ahmad Karbalaʾi, a foremost disciple of Mulla Husaynquli Hamadani.\n\nLeading Najaf's non-institutional school of practical gnosis (ʿirfan-i ʿamali), Qadi taught contemplative self-knowledge (maʿrifat al-nafs), night vigils, and perpetual vigilance (muraqaba) informed by Akbarian metaphysics and Sadrian Hikmat. Despite austere poverty, his circle formed twentieth-century luminaries including ʿAllama Tabatabaʾi, Sayyid Hashim Haddad, and Muhammad Taqi Bahjat.",
+      "historicalControversies": "Because anti-mystical jurists in Najaf suspected practical ʿirfan and Akbarian ontology (wahdat al-wujud) of heterodox Sufism, Qadi conducted his spiritual instruction discreetly outside formal seminary podiums and endured social ostracism and financial hardship from critics opposed to philosophy and mysticism in the hawza.",
+      "majorTeachings": [
+        "Self-knowledge (maʿrifat al-nafs) through disciplined inner stillness and concentration is the direct key to experiential knowledge of God.",
+        "Unremitting spiritual vigilance (muraqaba) and strict guard over the tongue and heart outweigh mechanical multiplication of litanies without presence.",
+        "Authentic gnosis requires complete conformity to prophetic and Imamic sacred law paired with interior detachment from worldly prestige."
+      ],
+      "manuscriptsTextualHeritage": "Qadi prioritized oral spiritual direction (tarbiyat) over prolific authorship; his textual legacy comprises manuscripts of his incomplete Arabic Tafsir, juristic glosses on Akhund Khurasani's Kifayat al-Usul, poetry, and spiritual letters preserved by disciples such as Shaykh ʿAbbas Quchani, ʿAllama Tabatabaʾi, and Sayyid Muhammad Husayn Husayni Tihrani.",
+      "philosophicalContributions": [
+        "Pioneered the intratextual hermeneutic of interpreting Quranic verses through one another (tafsir al-Qurʾan bi-l-Qurʾan), directly inspiring ʿAllama Tabatabaʾi's Tafsir al-Mizan.",
+        "Translated Akbarian ontology and Sadrian psychology into a non-tariqa contemplative curriculum integrated within Twelver Shiʿi seminary training."
+      ],
+      "primarySources": [
+        {
+          "citation": "Tabatabaʾi, Muhammad Husayn. Risalat al-Wilaya and autobiographical memoirs in Mihr-i Taban. Qum and Tehran editions.",
+          "note": "Direct testimony on Qadi's hermeneutical and contemplative mentorship by his foremost philosophical disciple.",
+          "sourceType": "Disciple Testimony and Treatise"
+        },
+        {
+          "citation": "Husayni Tihrani, Sayyid Muhammad Husayn. Ruh-i Mujarrad and Mihr-i Taban. Mashhad: Intisharat-i ʿAllama Tabatabaʾi.",
+          "note": "Primary repository of Qadi's surviving letters, oral counsels, and Najaf circle biographies.",
+          "sourceType": "Biographical and Epistolary Compendium"
+        },
+        {
+          "citation": "Karbalaʾi Tihrani, Sayyid Ahmad, and Muhammad Husayn Gharawi Isfahani. Tadhkirat al-Muttaqin / al-Mukatabat. Tehran/Qum editions.",
+          "note": "Foundational correspondence of Qadi's teacher Sayyid Ahmad Karbalaʾi on wahdat al-wujud and spiritual wayfaring.",
+          "sourceType": "Lineage Primary Text"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hamid Algar",
+          "publication": "Journal of Islamic Studies 17, no. 3 (2006): 326–351",
+          "title": "ʿAllama Sayyid Muhammad Husayn Tabatabaʾi: Philosopher, Exegete, and Gnostic",
+          "year": "2006"
+        },
+        {
+          "author": "Ata Anzali",
+          "publication": "University of South Carolina Press",
+          "title": "\"Mysticism\" in Iran: The Safavid Roots of a Modern Concept",
+          "year": "2017"
+        },
+        {
+          "author": "Sajjad H. Rizvi",
+          "publication": "Journal of Shiʿa Islamic Studies 3, no. 4 (2010): 381–410",
+          "title": "“Only the Imam Knows Best” the Maktab-i Tafkik's Attack on Philosophy and Mysticism (with analysis of the school of Najaf and Sayyid ʿAli Qadi)",
+          "year": "2010"
+        }
+      ],
+      "spiritualPractices": [
+        "Graded meditative vigilance (muraqaba) paired with daily spiritual self-accounting (muhasaba) and guarded silence.",
+        "Pre-dawn night vigil (tahajjud), prolonged prostration (sajda-yi Yunasiyya), and solitary retreat in the Mosque of Kufa."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested Direct Mentorship",
+          "name": "Sayyid Ahmad Karbalaʾi Tihrani",
+          "relationship": "Primary master in practical gnosis (sayr wa suluk) in Najaf",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested Filial Training",
+          "name": "Mirza Sayyid Husayn Qadi Tabatabaʾi Tabrizi",
+          "relationship": "Father and first spiritual mentor, himself trained by Imamquli Nakhjawani",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested Association in Najaf",
+          "name": "Sayyid Murtada Kashmiri",
+          "relationship": "Senior ascetic and teacher of ethics in Najaf",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sayyid ʿAli Shushtari -> Mulla Husaynquli Hamadani -> Sayyid Ahmad Karbalaʾi Tihrani -> Sayyid ʿAli Qadi Tabatabaʾi -> ʿAllama Muhammad Husayn Tabatabaʾi, Sayyid Hashim Haddad, and Muhammad Taqi Bahjat.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Najaf School of Practical ʿIrfan (Hikmat-Akbari Synthesis)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Aqa-yi Qadi (Master of the Gnostics)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Preeminent twentieth-century master of the Najaf school of practical gnosis (ʿirfan-i ʿamali) rooted in Sadrian Hikmat and Mulla Husaynquli Hamadani's pedagogy.",
+        "isDisputed": false,
+        "role": "Master of Practical ʿIrfan (School of Najaf)",
+        "slug": "ishraqiyya-hikmat"
+      },
+      {
+        "affiliationNote": "Experiential interpreter of Ibn ʿArabi's ontology of wahdat al-wujud within Twelver Shiʿi spiritual wayfaring.",
+        "isDisputed": false,
+        "role": "Experiential Akbarian Interpreter",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Sayyid ʿAli Qadi Tabatabaʾi",
+    "originalScriptName": "سید علی قاضی طباطبایی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Sayyid ʿAli Qadi, Epistles and incomplete Tafsir al-Qurʾan",
+      "Muhammad Husayn Husayni Tihrani, Ruh-i Mujarrad",
+      "Muhammad Husayn Husayni Tihrani, Mihr-i Taban",
+      "ʿAllama Muhammad Husayn Tabatabaʾi, Risalat al-Wilaya"
+    ],
+    "regionSlug": "tabriz-ardabil",
+    "residenceCenters": [
+      "Tabriz",
+      "Najaf"
+    ],
+    "shortSummary": "Twentieth-century Shiʿi master of practical gnosis (ʿirfan-i ʿamali) in Najaf and spiritual mentor of ʿAllama Tabatabaʾi.",
+    "slug": "sayyid-ali-qadi-tabatabai",
+    "teachingCenters": [
+      "Najaf"
+    ],
+    "themes": [
+      "tazkiyah-purification",
+      "muraqabah-meditative-vigilance",
+      "nafs-selfhood",
+      "unity-of-being",
+      "spiritual-authority-shaykhhood"
+    ],
+    "transmissionNotes": [
+      "Trained in practical gnosis under Sayyid Ahmad Karbalaʾi, heir to Mulla Husaynquli Hamadani.",
+      "Mentored ʿAllama Tabatabaʾi, Muhammad Taqi Bahjat, and Sayyid Hashim Haddad in Najaf."
+    ],
+    "transmissionRoleLabel": "Principal Twentieth-Century Master of Practical Shiʿi ʿIrfan in Najaf",
+    "verificationStatus": "verified"
+  }
+]

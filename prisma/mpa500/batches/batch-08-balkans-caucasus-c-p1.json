@@ -1,0 +1,1226 @@
+[
+  {
+    "alternateNames": [
+      "Ibrahim Hakki Erzurumi",
+      "Erzurumlu İbrahim Hakkı",
+      "İbrahim Hakkı Efendi"
+    ],
+    "archiveId": "SSC-MPA-0396",
+    "biography": "Anatolian Qadiri scholar and astronomer trained in Erzurum and Tillo under İsmail Fakirullah. His 1757 Marifetname synthesized Islamic cosmology, astronomy, and Sufi ethics in Ottoman Turkish.",
+    "birthPlace": "Hasankale (Pasinler), Erzurum, Ottoman Empire",
+    "birthYear": 1703,
+    "birthYearApprox": false,
+    "burialLocation": "Tillo (Aydınlar), Siirt, Turkey (beside Shaykh İsmail Fakirullah's mausoleum)",
+    "chronologyNote": "1115–1194 AH / 1703–1780 CE",
+    "civilizationalImpacts": [
+      "Authored Marifetname (1757), making astronomy, anatomy, and Sufi metaphysics accessible in Ottoman Turkish.",
+      "Engineered the solar-alignment mechanism (ışık hadisesi) at his master İsmail Fakirullah's tomb in Tillo."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1780,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Self-knowledge as pathway to divine gnosis",
+      "Integration of astronomy and mystical cosmology",
+      "Tafwid and trust in divine providence",
+      "Ethical refinement of the human microcosm"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph and widely copied manuscript tradition",
+          "genre": "Encyclopedic Cosmological and Sufi Compendium",
+          "note": "Completed in 1170/1757; integrates astronomy, natural philosophy, anatomy, and Sufi ethics in Ottoman Turkish.",
+          "originalTitle": "معرفتنامه (Marifetnâme)",
+          "title": "Marifetnâme"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Mystical Poetry Collection",
+          "note": "Compiled in 1755 under the subtitle İlâhînâme, containing his celebrated devotional poem Tefvîznâme.",
+          "originalTitle": "ديوان إبراهيم حقي (إلهي نامه)",
+          "title": "Dîvân (İlâhînâme)"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Sufi Epistles Anthology",
+          "note": "Collection of prose and verse treatises on spiritual conduct, gnosis, and metaphysics.",
+          "originalTitle": "مجموعة العرفانية",
+          "title": "Mecmûatü'l-İrfâniyye"
+        }
+      ],
+      "civilizationalInfluence": "Marifetname became one of the most widely read vernacular compendia across late Ottoman Anatolia, the Balkans, and Cairo/Bulaq print culture, bridging madrasa natural philosophy, anatomical observation, and Qadiri ethical pedagogy for non-Arabophone readers.",
+      "contemporaryRelevance": "Studied in the history of Ottoman science and religion for his comparative presentation of Ptolemaic and post-Copernican heliocentric astronomy alongside classical Sufi microcosm-macrocosm doctrine.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autobiographical and familial manuscript attestation",
+          "name": "İsmail Fehim Efendi",
+          "relationship": "Son, student, and transmitter of his scholarly corpus in Tillo",
+          "slug": null
+        },
+        {
+          "evidenceType": "Regional biographical attestation",
+          "name": "Şakir Efendi of Erzurum",
+          "relationship": "Son and continuator of his scholarly lineage",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern commentators debate the extent to which Marifetname endorsed heliocentric astronomy as scientific reform versus presenting it within a theological argument that divine omnipotence accommodates multiple cosmological models.",
+        "historicalEvidence": "Extensive autobiographical notices embedded within Marifetname, dated autograph manuscripts in Tillo, archival records of his 1747 and 1755 visits to Sultan Mahmud I's library in Istanbul, and the surviving architectural refraction mechanism in Tillo firmly establish his chronology and oeuvre.",
+        "philosophicalCommentary": "Frames empirical investigation of the macrocosm (afaq) and human anatomy (anfus) as twin hermeneutical mirrors leading to experiential ma'rifa of God.",
+        "traditionalNarrative": "Regional Anatolian memory venerates his lifelong devotion (fana fi al-shaykh) to İsmail Fakirullah, epitomized by his vow that the first equinoctial sunbeams of spring must touch his master's grave before illuminating Tillo."
+      },
+      "extendedBiography": "Born in Hasankale near Erzurum in 1703, İbrahim Hakkı joined his father Osman Efendi in Tillo (modern Aydınlar, Siirt), where both entered the spiritual circle of the Qadiri master İsmail Fakirullah. After studying Arabic, Persian, mathematics, and astronomy in Erzurum and visiting Sultan Mahmud I's palace library in Istanbul, he returned permanently to Tillo in 1763, marrying Fakirullah's daughter and teaching until his death in 1780.\n\nCompleted in 1757, his encyclopedic Turkish treatise Marifetname paired traditional emanationist cosmology and anatomical observation with discussions of post-Copernican astronomy, arguing that studying physical creation deepens ma'rifa of the Creator. He also composed the popular devotional poem Tefvizname and designed a famous equinoctial refraction apparatus over his teacher's mausoleum.",
+      "historicalControversies": "Conservative ulama occasionally criticized his inclusion of the 'new astronomy' (hey'et-i cedide) and physiognomy (kiyafetname) within a religious manual, prompting his explicit defense that astronomical inquiry strengthens Sunni theological conviction.",
+      "majorTeachings": [
+        "Whoever knows his own physical and spiritual constitution (nafs) attains experiential knowledge of his Lord.",
+        "Complete surrender of personal scheming to divine providence (tafwid) transforms trials into hidden grace.",
+        "Contemplation of celestial harmony and bodily anatomy reinforces inward Sufi purification."
+      ],
+      "manuscriptsTextualHeritage": "Hundreds of Ottoman manuscripts of Marifetname survive in Istanbul (Süleymaniye Library), Erzurum, and Tillo family collections; the text was repeatedly printed in Bulaq (1835), Kazan, and Istanbul from the nineteenth century onward alongside fifteen authenticated works.",
+      "philosophicalContributions": [
+        "Vernacular synthesis of classical Islamic emanationist cosmology with early modern astronomical models in Ottoman Turkish.",
+        "Systematic correlation between human physiological microcosm and psychological stages of the nafs."
+      ],
+      "primarySources": [
+        {
+          "citation": "İbrahim Hakkı Erzurûmî, Marifetnâme (completed 1170/1757; Bulaq ed. 1251/1835)",
+          "note": "Contains detailed autobiographical epilogue documenting his family, teachers, and chronology.",
+          "sourceType": "Authored Encyclopedic Treatise"
+        },
+        {
+          "citation": "İbrahim Hakkı Erzurûmî, Mecmûatü'l-İrfâniyye and İnsâniyye manuscripts (Süleymaniye Library)",
+          "note": "Primary prose and verse epistles on Qadiri spiritual ethics and gnosis.",
+          "sourceType": "Manuscript Corpus"
+        },
+        {
+          "citation": "Bursalı Mehmed Tâhir, Osmanlı Müellifleri, vol. 1 (Istanbul, 1333/1915)",
+          "note": "Late Ottoman bio-bibliographical inventory of İbrahim Hakkı's surviving manuscripts.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mustafa Çağrıcı",
+          "publication": "TDV İslâm Ansiklopedisi, vol. 21",
+          "title": "İbrâhim Hakkı Erzurûmî",
+          "year": "2000"
+        },
+        {
+          "author": "Ekmeleddin İhsanoğlu",
+          "publication": "Ashgate / Variorum",
+          "title": "Science, Technology and Learning in the Ottoman Empire",
+          "year": "2004"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "University of North Carolina Press",
+          "title": "Mystical Dimensions of Islam",
+          "year": "1975"
+        }
+      ],
+      "spiritualPractices": [
+        "Qadiri vocal and silent dhikr integrated with meditative reflection (tafakkur) on cosmic order.",
+        "Devotional recitation of ilahis and ethical self-accounting guided by adab toward the spiritual master."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical account in Marifetname",
+          "name": "İsmail Fakirullah of Tillo",
+          "relationship": "Primary Qadiri initiating shaykh and spiritual mentor",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical account in Marifetname",
+          "name": "Derviş Osman Efendi",
+          "relationship": "Father and initial guide into ascetic piety",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical attestation",
+          "name": "Hâzık Mehmed Efendi (Erzurum Mufti)",
+          "relationship": "Instructor in Arabic, Persian, and classical Islamic sciences",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Qadiri-Uwaisi Anatolian transmission through Shaykh İsmail Fakirullah of Tillo (d. 1734) to İbrahim Hakkı Erzurûmî.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya (Tillo-Erzurum branch)"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Arif-i Billah",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated at Tillo under Shaykh İsmail Fakirullah into the Qadiri contemplative lineage.",
+        "isDisputed": false,
+        "role": "Initiated Master and Scholarly Expositor",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "İbrahim Hakkı Erzurûmî",
+    "originalScriptName": "إبراهيم حقي الأرضرومي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "İbrahim Hakkı Erzurûmî, Marifetnâme (completed 1170/1757)",
+      "İbrahim Hakkı Erzurûmî, Dîvân (İlâhînâme)",
+      "İbrahim Hakkı Erzurûmî, İnsâniyye and Mecmûatü'l-İrfâniyye"
+    ],
+    "regionSlug": "ankara-central-anatolia",
+    "residenceCenters": [
+      "Erzurum",
+      "Tillo (Siirt)",
+      "Istanbul"
+    ],
+    "shortSummary": "Eighteenth-century Ottoman Qadiri polymath, astronomer, and author of the encyclopedic Turkish Sufi compendium Marifetname.",
+    "slug": "ibrahim-hakki-erzurumi",
+    "teachingCenters": [
+      "Tillo (Siirt)",
+      "Erzurum"
+    ],
+    "themes": [
+      "cosmology",
+      "marifah-gnosis",
+      "education-knowledge-preservation",
+      "spiritual-psychology"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Qadiriyya at Tillo by Shaykh İsmail Fakirullah (d. 1734).",
+      "Transmitted Qadiri devotional discipline and scholarly pedagogy in Erzurum and Tillo."
+    ],
+    "transmissionRoleLabel": "Qadiri Polymath and Cosmological Encyclopedist",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mehmed Esad Dede",
+      "Şeyh Galib",
+      "Galib Dede",
+      "Es'ad"
+    ],
+    "archiveId": "SSC-MPA-0397",
+    "biography": "Postnişin of Istanbul's Galata Mevlevihane and culmination of the Sebk-i Hindî poetic style in Ottoman Turkish. His 1783 mesnevi Hüsn ü Aşk allegorized the soul's perilous journey toward divine beauty.",
+    "birthPlace": "Yenikapı, Istanbul, Ottoman Empire",
+    "birthYear": 1757,
+    "birthYearApprox": false,
+    "burialLocation": "Galata Mevlevihane Courtyard Mausoleum, Beyoğlu, Istanbul, Turkey",
+    "chronologyNote": "1171–1213 AH / 1757–1799 CE",
+    "civilizationalImpacts": [
+      "Revitalized Galata Mevlevihane as an intellectual and musical hub during Sultan Selim III's reform era.",
+      "Composed Hüsn ü Aşk, widely recognized as the pinnacle of Ottoman mystical allegory and Sebk-i Hindî poetics."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      }
+    ],
+    "deathYear": 1799,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Allegory of Beauty (Hüsn) and Love (Aşk)",
+      "Unity of lover, beloved, and divine reality",
+      "Heartland of Kalb as mirror of epiphany",
+      "Poetic imagination in Sebk-i Hindî symbolism"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph-era manuscripts and critical editions",
+          "genre": "Mystical Allegorical Mesnevi",
+          "note": "Composed in 1197/1783 in 2,101 couplets; masterpiece of Ottoman Mevlevi allegory.",
+          "originalTitle": "حسن و عشق (Hüsn ü Aşk)",
+          "title": "Hüsn ü Aşk"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Classical Ottoman Poetry Collection",
+          "note": "Compiled ca. 1780 and expanded thereafter with qasidas, ghazals, and Mevlevi tarji'-bands.",
+          "originalTitle": "ديوان شيخ غالب",
+          "title": "Dîvân-ı Şeyh Gâlib"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Mevlevi Commentary and Biographical Treatise",
+          "note": "Persian-Turkish commentary on Yusuf Sineçak's anthology of Rumi's Mathnawi alongside Es-Sohbetü's-Sâfiyye.",
+          "originalTitle": "شرح جزيره مثنوي",
+          "title": "Şerh-i Cezîre-i Mesnevî"
+        }
+      ],
+      "civilizationalInfluence": "Widely acclaimed as the last great master of classical Ottoman divan poetry, Şeyh Gâlib demonstrated the creative vitality of Ottoman Turkish mystical verse while strengthening the cultural alliance between the Mevleviyya, court music, and Sultan Selim III's circle.",
+      "contemporaryRelevance": "Remains a cornerstone of Turkish literary modernity and comparative Sufi aesthetics, inspiring twentieth- and twenty-first-century Turkish novelists, literary theorists, and musicians exploring symbolic interiority.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Galata Mevlevihane register and tezkire attestation",
+          "name": "Esrar Dede",
+          "relationship": "Close Mevlevi disciple, fellow divan poet, and author of Tezkire-i Şuarâ-yı Mevleviyye",
+          "slug": null
+        },
+        {
+          "evidenceType": "Mevlevi biographical sources",
+          "name": "Neyzen Ali Nutkî Dede's Galata circle dervishes",
+          "relationship": "Initiated Mevlevi dervishes and musicians under his postnişin tenure",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Literary historians debate whether Hüsn ü Aşk represents an autonomous proto-modern break from Persianate convention or a conscious Ottoman culmination of Suhrawardian, Akbari, and Sebk-i Hindî motifs drawn from Rumi and Bedil.",
+        "historicalEvidence": "Yenikapı Mevlevihane registers recorded by Ali Nutkî Dede (Defter-i Dervişân), Esrar Dede's contemporary biographical notice, Ottoman court waqf records of the 1791–1792 Galata renovation, and dated manuscripts confirm every stage of his career.",
+        "philosophicalCommentary": "In Hüsn ü Aşk, the seeker Aşk traverses perilous landscapes of negation accompanied by Suhan (Logos/Spiritual Guide) only to realize at the Fortress of the Heart that Aşk IS Hüsn—an experiential unveiling of ontological non-duality.",
+        "traditionalNarrative": "Mevlevi tradition recalls that Gâlib composed Hüsn ü Aşk in six months after challenging claims at a literary gathering that Nabi's Hayrâbâd could never be surpassed, attributing his inspiration solely to Mawlana Jalal al-Din Rumi."
+      },
+      "extendedBiography": "Born Mehmed Esad in the Yenikapı Mevlevihane district of Istanbul in 1757, Şeyh Gâlib received early instruction in Persian and Mevlevi literature from his father Mustafa Reşid Efendi and Hoca Neş'et. In 1784 he traveled to Konya to begin the arduous 1,001-day Mevlevi initiatory service (çile), completing it in Istanbul at the Yenikapı lodge under Ali Nutkî Dede before assuming leadership (postnişin) of the Galata Mevlevihane in 1791.\n\nAt age twenty-six he composed the 2,101-couplet mesnevi Hüsn ü Aşk, adapting Rumi's spiritual psychology and the dense metaphorics of the Indian style (Sebk-i Hindî) into an original Turkish allegory in which Love discovers his ontological identity with Divine Beauty. Enjoying close rapport with Sultan Selim III, Gâlib restored the Galata lodge and fostered Mevlevi sacred music until his death in 1799.",
+      "historicalControversies": "His sudden departure from the central Konya lodge during his çile was mediated peacefully by Çelebi Seyyid Ebûbekir, who permitted him to complete his 1,001-day discipline at Istanbul's Yenikapı Mevlevihane out of deference to his father's longing.",
+      "majorTeachings": [
+        "Spiritual realization culminates in discovering the ultimate identity of Love (Aşk) and Divine Beauty (Hüsn) within the purified Heart.",
+        "Without the mediation of Suhan—the living Word and realized Mevlevi guide—the seeker perishes in illusory multiplicity.",
+        "Man is the supreme copy and microcosmic compendium (hoşça bak zâtına kim zübde-i âlemsin sen) of cosmic creation."
+      ],
+      "manuscriptsTextualHeritage": "Luxury presentation manuscripts prepared for Sultan Selim III and Beyhan Sultan survive in Topkapı Palace and Istanbul University libraries, alongside Bulaq (1836) printings and Victoria Rowe Holbrook's English translation and study.",
+      "philosophicalContributions": [
+        "Aesthetic transposition of Akbari-Mevlevi unity of witness and being into Sebk-i Hindî imaginal poetics.",
+        "Mapping of Sufi psychological faculties onto symbolic topography (Tribe of Banu Mahabbat, School of Adab, Fortress of Kalb)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ali Nutkî Dede, Defter-i Dervişân (Yenikapı Mevlevihane Register, Süleymaniye Library)",
+          "note": "Records exact dates of Gâlib's 1,001-day çile entry, completion (1787), and Galata appointment (1791).",
+          "sourceType": "Archival Lodge Register"
+        },
+        {
+          "citation": "Esrar Dede, Tezkire-i Şuarâ-yı Mevleviyye (compiled 1797)",
+          "note": "Firsthand biographical account by his closest Mevlevi disciple.",
+          "sourceType": "Mevlevi Biographical Dictionary"
+        },
+        {
+          "citation": "Şeyh Gâlib, Hüsn ü Aşk (completed 1197/1783)",
+          "note": "Includes autobiographical closing verses praising Mawlana Rumi as his sole master of spiritual diction.",
+          "sourceType": "Authored Mystical Poem"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Victoria Rowe Holbrook",
+          "publication": "University of Texas Press",
+          "title": "The Unreadable Shores of Love: Turkish Modernity and Mystic Romance",
+          "year": "1994"
+        },
+        {
+          "author": "Walter G. Andrews and Mehmet Kalpaklı",
+          "publication": "University of Washington Press",
+          "title": "Ottoman Lyric Poetry: An Anthology (and EI2 entry 'Ghalib Dede')",
+          "year": "1997"
+        },
+        {
+          "author": "Şedit Yüksel",
+          "publication": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Yayınları",
+          "title": "Şeyh Galip: Eserleri ve Edebi Kişiliği",
+          "year": "1963"
+        }
+      ],
+      "spiritualPractices": [
+        "The 1,001-day Mevlevi initiatory service (çile) combining kitchen service, humility, and cell meditation.",
+        "Presiding over the Mevlevi mukabele (whirling sema ceremony) and Mathnawi recitation (mesnevihanlık)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Yenikapı Defter-i Dervişân archival record",
+          "name": "Ali Nutkî Dede",
+          "relationship": "Postnişin of Yenikapı Mevlevihane under whom Gâlib completed his 1,001-day çile",
+          "slug": null
+        },
+        {
+          "evidenceType": "Mevlevi tezkire attestation",
+          "name": "Çelebi Seyyid Ebûbekir Dede",
+          "relationship": "Central Konya Mevlevi leader who initiated his çile in 1784",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical consensus",
+          "name": "Mustafa Reşid Efendi & Hoca Neş'et",
+          "relationship": "Father (Mevlevi adept) and Persian literary mentor in Istanbul",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mevlevi initiatory transmission via Çelebi Seyyid Ebûbekir of Konya and Ali Nutkî Dede of Yenikapı Mevlevihane to Şeyh Gâlib as postnişin of Galata Mevlevihane (1791–1799).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Mevleviyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Postnişîn-i Mevlevîhâne-i Galata",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Served as postnişin (head shaykh) of Galata Mevlevihane in Istanbul from 1791 until his death in 1799.",
+        "isDisputed": false,
+        "role": "Postnişin and Mystical Poet",
+        "slug": "mevleviyya"
+      }
+    ],
+    "name": "Şeyh Gâlib (Mehmed Esad Dede)",
+    "originalScriptName": "شيخ غالب محمد أسعد دده",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Şeyh Gâlib, Hüsn ü Aşk (completed 1197/1783)",
+      "Şeyh Gâlib, Dîvân-ı Şeyh Gâlib",
+      "Esrar Dede, Tezkire-i Şuarâ-yı Mevleviyye (1797)"
+    ],
+    "regionSlug": "istanbul",
+    "residenceCenters": [
+      "Istanbul",
+      "Konya"
+    ],
+    "shortSummary": "Last great classical Ottoman divan poet, Mevlevi shaykh of Galata, and author of the mystical romance Hüsn ü Aşk.",
+    "slug": "sheikh-galib",
+    "teachingCenters": [
+      "Istanbul (Galata Mevlevihane)"
+    ],
+    "themes": [
+      "poetry-artistic-expression",
+      "divine-love-devotion",
+      "sama-sacred-music",
+      "vernacular-mystical-literature"
+    ],
+    "transmissionNotes": [
+      "Completed the 1,001-day Mevlevi çile at Konya under Çelebi Seyyid Ebûbekir and Yenikapı.",
+      "Appointed postnişin of Galata Mevlevihane in 1791 with patronage of Sultan Selim III."
+    ],
+    "transmissionRoleLabel": "Mevlevi Postnişin and Master of Mystical Allegory",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Ahmed Ziyauddin Gumushanevi",
+      "Gümüşhaneli Ahmed Ziyâüddin Efendi",
+      "Ahmad Diya al-Din al-Kumushkhanawi"
+    ],
+    "archiveId": "SSC-MPA-0398",
+    "biography": "Nineteenth-century Khalidi-Naqshbandi shaykh and hadith scholar in Istanbul. He systematized Sufi doctrine in Jami al-Usul fi al-Awliya and established provincial lending libraries and waqf funds.",
+    "birthPlace": "Emirler, Gümüşhane, Ottoman Empire",
+    "birthYear": 1813,
+    "birthYearApprox": false,
+    "burialLocation": "Süleymaniye Mosque Graveyard (near Kanuni Sultan Süleyman's tomb), Istanbul, Turkey",
+    "chronologyNote": "1228–1311 AH / 1813–1893 CE",
+    "civilizationalImpacts": [
+      "Founded the Fatma Sultan Dârülhadis tekke in Istanbul and four endowed public libraries in northern Anatolia.",
+      "Compiled the three-volume devotional anthology Mecmûatü'l-Ahzâb and printed affordable hadith collections."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1893,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Strict synthesis of Sunnah, hadith, and tariqa",
+      "Codification of wilayah and spiritual stations",
+      "Rabita and silent Naqshbandi recollection",
+      "Communal service through waqf and printing"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Printed during author's lifetime (Istanbul 1859; Cairo)",
+          "genre": "Systematic Treatise on Sufi Theory and Sainthood",
+          "note": "Comprehensive Arabic manual codifying concepts of wilayah, tariqa principles, and Khalidi terminology.",
+          "originalTitle": "جامع الأصول في الأولياء (Câmiu'l-Usûl fi'l-Evliyâ)",
+          "title": "Jâmi' al-Usûl fi al-Awliyâ'"
+        },
+        {
+          "attributionStatus": "Printed during author's lifetime (1858)",
+          "genre": "Hadith Compendium and Commentary",
+          "note": "Alphabetically arranged collection of over 7,000 prophetic traditions with marginal commentary Levâmiu'l-Ukûl.",
+          "originalTitle": "راموز الأحاديث (Râmûzü'l-Ehâdîs)",
+          "title": "Râmûz al-Ahâdîth"
+        },
+        {
+          "attributionStatus": "Printed during author's lifetime",
+          "genre": "Three-Volume Liturgical and Devotional Anthology",
+          "note": "Monumental 2,000-page compilation of prophetic supplications and litanies of major Sufi orders.",
+          "originalTitle": "مجموعة الأحزاب (Mecmûatü'l-Ahzâb)",
+          "title": "Majmû'at al-Ahzâb"
+        }
+      ],
+      "civilizationalInfluence": "Gümüşhanevî's Ziyâiyye sub-branch of the Khalidiyya became one of the principal engines of Sunni religious revival, print literacy, and contemporary Naqshbandi institutional continuity in modern Turkey as well as Kazan, Egypt, and the Malay-Indonesian world.",
+      "contemporaryRelevance": "His enduring waqf model—combining oral hadith certification, mass printing, mutual-aid savings funds, and public libraries—remains a premier case study in nineteenth-century Islamic internal reform during Ottoman Tanzimat modernization.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Khilafa records and succession registers",
+          "name": "Hasan Hilmi Efendi of Kastamonu",
+          "relationship": "First successor (postnişin) at the Gümüşhanevî Dârülhadis lodge in Istanbul",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical and silsila records",
+          "name": "İsmail Necâti Efendi of Safranbolu & Ömer Ziyâüddin Dağıstânî",
+          "relationship": "Senior khulafa who carried the Gümüşhanevî-Khalidi silsila into the twentieth century",
+          "slug": null
+        },
+        {
+          "evidenceType": "Printed biography by disciple",
+          "name": "Mustafa Fevzi b. Numan",
+          "relationship": "Disciple and author of the primary verse biography Menâkıb-ı Hasbiyye",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians debate the political relationship between the Gümüşhanevî lodge and Sultan Abdülhamid II, noting both shared Pan-Islamic commitment to Sunni revival and palace caution regarding Gümüşhanevî's autonomous charitable savings funds.",
+        "historicalEvidence": "Late Ottoman state archives (BOA), endowment deeds (vakfiye) for his Anatolian libraries, contemporary printed editions of over fifty works, and Mustafa Fevzi's firsthand biography establish a richly documented historical record.",
+        "philosophicalCommentary": "Systematically harmonized Akbari concepts of sainthood with Maturidi theology and Naqshbandi-Mujaddidi legal sobriety, insisting that authentic kashf can never contravene prophetic hadith.",
+        "traditionalNarrative": "Khalidi tradition recounts that Mawlana Khalid al-Baghdadi instructed his deputy Ahmed Ervâdî specifically to travel to Istanbul to initiate and train the destined master who would illuminate Anatolia through hadith."
+      },
+      "extendedBiography": "Born in Gümüşhane in 1813 and raised in Trabzon, Ahmed Ziyâüddin moved to Istanbul in 1831 to study at the Bayezid and Mahmudpaşa madrasas, receiving his scholarly diploma in 1844. In 1845 he met the Syrian scholar Abdülfettah el-Ukarî and soon entered the Khalidi-Naqshbandi path under Ahmed b. Süleyman el-Ervâdî, who conferred full khilafa upon him after two forty-day retreats at the Fatma Sultan Mosque near Babıali.\n\nTransforming the Fatma Sultan complex into a Dârülhadis and Sufi lodge, Gümüşhanevî championed print technology, interest-free mutual aid funds, and endowed libraries in Rize, Of, Bayburt, and Gümüşhane. He authored Jami al-Usul fi al-Awliya to harmonize Sufi terminology with Sunni jurisprudence, served during the 1877–1878 Russo-Ottoman War, and trained over a hundred deputies before his death in Istanbul in 1893.",
+      "historicalControversies": "During the Tanzimat banking reforms, Gümüşhanevî organized a collective interest-free endowment fund (yardımlaşma sandığı) of 18,000 gold liras to bypass interest-bearing credit and finance a printing press and four libraries without state subsidies.",
+      "majorTeachings": [
+        "Spiritual realization is inseparable from scrupulous adherence to the prophetic Sunnah and rigorous study of hadith.",
+        "Sufi fellowships must serve society practically through free book lending, printing, and interest-free economic solidarity.",
+        "Every mystical state and station of wilayah must be weighed against the criteria of Sunni jurisprudence and kalam."
+      ],
+      "manuscriptsTextualHeritage": "Unlike earlier masters reliant solely on scribal copying, Gümüşhanevî actively oversaw lithographic and movable-type editions of his Arabic treatises in Istanbul and Cairo, distributing thousands of free copies to madrasa students from Morocco to Java.",
+      "philosophicalContributions": [
+        "Encyclopedic lexical systematization of classical Sufi technical terms within a strict hadith-centered Khalidi framework in Jami al-Usul.",
+        "Institutional synthesis of traditional khalwa/hatm-i hacegan discipline with modern print and philanthropic organization."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mustafa Fevzi b. Numan, Hediyyetü'l-Hâlidîn fî Menâkıb-ı Kutbi'l-Ârifîn Mevlânâ Ahmed Ziyâüddin (Istanbul, 1313/1895)",
+          "note": "Primary biographical source composed two years after his death by a direct disciple.",
+          "sourceType": "Contemporary Hagiographical Biography"
+        },
+        {
+          "citation": "Ahmed Ziyâüddin Gümüşhanevî, Câmiu'l-Usûl fi'l-Evliyâ (Istanbul, 1276/1859)",
+          "note": "Authoritative statement of his Sufi methodology, orders survey, and silsila records.",
+          "sourceType": "Authored Doctrinal Manual"
+        },
+        {
+          "citation": "Ottoman Prime Ministry Archives (BOA) vakfiye and Meclis-i Meşâyih records on Fatma Sultan Tekkesi",
+          "note": "Official records of his Istanbul Dârülhadis lodge and provincial library endowments.",
+          "sourceType": "Archival Endowment Records"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Butrus Abu-Manneh",
+          "publication": "Studies on Islam and the Ottoman Empire in the 19th Century (Isis Press)",
+          "title": "Shaykh Ahmed Ziya'üddin el-Gümüşhanevi and the Ziya'i-Khalidi Sub-Order",
+          "year": "2001"
+        },
+        {
+          "author": "İrfan Gündüz",
+          "publication": "Seha Neşriyat",
+          "title": "Gümüşhânevî Ahmed Ziyâüddin (ks): Hayatı, Eserleri, Tarîkat Anlayışı ve Hâlidiyye Tarîkatı",
+          "year": "1984"
+        },
+        {
+          "author": "Thierry Zarcone",
+          "publication": "Encyclopaedia of Islam, THREE (Brill)",
+          "title": "Gümüşhanevi, Ahmed Ziyaüddin",
+          "year": "2016"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent Naqshbandi dhikr (dhikr-i khafi), rabita, and communal Hatm-i Hâcegân circles.",
+        "Annual complete oral recitation and certification of Ramuz al-Ahadith coupled with forty-day Khalidi retreats."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Ijazah and printed silsila documentation",
+          "name": "Ahmed b. Süleyman el-Ervâdî (Mufti of Tripoli)",
+          "relationship": "Initiating Khalidi-Naqshbandi master and hadith transmitter who granted him khilafa in 1848",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical attestation",
+          "name": "Abdülfettah el-Ukarî",
+          "relationship": "Syrian Khalidi scholar in Istanbul who prepared his initial entry onto the path",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mawlana Khalid al-Baghdadi (d. 1827) -> Ahmed b. Süleyman el-Ervâdî (d. 1858) -> Ahmed Ziyâüddin Gümüşhanevî (d. 1893), founding the Ziyâiyye branch of the Khalidiyya.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khalidiyya-Naqshbandiyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Kutbü'l-Ârifîn ve Muhaddis-i Rûm",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Transmitted the main Ottoman urban scholarly lineage of the Naqshbandi path in late imperial Istanbul.",
+        "isDisputed": false,
+        "role": "Senior Hadith Scholar and Master",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Eponymous founder of the Ziyâiyye sub-branch of the Khalidi-Naqshbandi order at Fatma Sultan Tekkesi.",
+        "isDisputed": false,
+        "role": "Sub-Branch Founder (Ziyâiyye-Khalidiyya)",
+        "slug": "khalidiyya"
+      }
+    ],
+    "name": "Ahmed Ziyâüddin Gümüşhanevî",
+    "originalScriptName": "أحمد ضياء الدين الكمشخانوي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Ahmed Ziyâüddin Gümüşhanevî, Câmiu'l-Usûl fi'l-Evliyâ (1859)",
+      "Ahmed Ziyâüddin Gümüşhanevî, Râmûzü'l-Ehâdîs (1858)",
+      "Mustafa Fevzi, Hediyyetü'l-Hâlidîn (Istanbul, 1895)"
+    ],
+    "regionSlug": "istanbul",
+    "residenceCenters": [
+      "Gümüşhane",
+      "Trabzon",
+      "Istanbul"
+    ],
+    "shortSummary": "Late Ottoman Khalidi-Naqshbandi master, hadith scholar, and founder of the Gümüşhanevî lodge and lending libraries.",
+    "slug": "ahmed-ziyauddin-gumushanevi",
+    "teachingCenters": [
+      "Istanbul (Fatma Sultan Dârülhadis)",
+      "Rize & Of (Library Networks)"
+    ],
+    "themes": [
+      "hadith-prophetic-piety",
+      "reform-renewal",
+      "wilayah-sainthood",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Khalidiyya in Istanbul by Ahmed Ervâdî, deputy of Mawlana Khalid.",
+      "Authorized over one hundred khulafa across Anatolia, the Balkans, Egypt, and Southeast Asia."
+    ],
+    "transmissionRoleLabel": "Founder of the Ziyâiyye-Khalidi Sub-Branch and Hadith Revivalist",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sari Saltik",
+      "Sarı Saltık Baba",
+      "Şerif Hızır",
+      "Baba Saltuk"
+    ],
+    "archiveId": "SSC-MPA-0399",
+    "biography": "Thirteenth-century Anatolian-Balkan dervish who accompanied Turcoman settlers into Dobruja ca. 1263. His Balkan shrines became focal sites of Bektashi memory and interconfessional veneration.",
+    "birthPlace": "Anatolia (exact birthplace unrecorded in contemporary sources)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Babadag, Dobruja, Romania (principal historical tomb among multiple symbolic Balkan makams)",
+    "chronologyNote": "fl. second half of 7th/13th century; d. ca. 697/1297–1298 CE",
+    "civilizationalImpacts": [
+      "Anchored early Turcoman Muslim settlement in Dobruja, notably around Babadag in modern Romania.",
+      "Inspired multiple makam shrines across the Balkans that fostered shared Muslim-Christian pilgrimage practices."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1297,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Frontier dervish mission (kolonizatör derviş)",
+      "Charismatic sainthood across religious borders",
+      "Antinomian piety in early Turcoman Babai circles"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Served as the foundational patron saint of early Muslim communities in Rumelia and Dobruja; Sultan Bayezid II constructed an imperial mausoleum and endowment complex over his tomb at Babadag in 1484, cementing his place in Ottoman Balkan sacral geography.",
+      "contemporaryRelevance": "Widely studied by historians and anthropologists of Southeastern Europe for illuminating pre-Ottoman Turcoman migration, Bektashi institutionalization, and shared Muslim-Christian shrine veneration (such as identifications with St. Nicholas and St. Spyridon).",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Early fifteenth-century chronicle and hagiographical tradition",
+          "name": "Barak Baba (d. 1307–1308)",
+          "relationship": "Prominent ecstatic Anatolian-Ilkhanid dervish attested in early sources as Sarı Saltuk's disciple",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholarship (Köprülü, Ocak, Kiel, Karamustafa) distinguishes the historical thirteenth-century Babai/Haydari frontier dervish of Dobruja from his sixteenth-century institutional co-optation as an orthodox warrior-scholar (in Kemâlpaşazâde/Ebussuûd) or formal Bektashi missionary.",
+        "historicalEvidence": "Ibn Battuta's ca. 1332 travelogue notice of the town 'Baba Saltuk', Yazıcıoğlu Ali's early fifteenth-century Seljuk chronicle recording the 1263–1264 Dobruja migration under İzzeddin Keykâvus II, and Mamluk notices of his disciple Barak Baba confirm his thirteenth-century historical existence.",
+        "philosophicalCommentary": "Exemplifies the mobile, charismatic 'renunciant-colonizer' spirituality of thirteenth-century Turcoman frontier mysticism prior to standardized tariqa boundaries.",
+        "traditionalNarrative": "In the Vilâyetnâme of Hacı Bektaş and the epic Saltuknâme (ca. 1473–1480), Sarı Saltuk slays a seven-headed dragon at Kaliakra with a wooden sword and requests seven (or twelve) coffins to be buried across Christian lands so Muslims would follow and venerate his shrines."
+      },
+      "extendedBiography": "Sarı Saltuk was a thirteenth-century Turcoman dervish leader who migrated from Anatolia into the Dobruja region of the eastern Balkans around 1263–1264 alongside Seljuk followers of Sultan İzzeddin Keykâvus II under Byzantine settlement arrangements. When the Moroccan traveler Ibn Battuta passed through a Pontic steppe settlement named Baba Saltuk around 1332, locals described Saltuk as an ecstatic contemplative whose utterances occasionally troubled jurists.\n\nAlthough later incorporated into the Bektashi pantheon as a disciple dispatched by Hacı Bektaş Veli, fifteenth-century sources also connect him with Mahmud Hayranî of Akşehir and Haydari-Qalandari milieus. Around 1473 Prince Cem commissioned Ebü'l-Hayr Rûmî to compile the epic Saltukname, while shrines at Babadag, Kaliakra, Krujë, and Blagaj preserved his multi-confessional cult.",
+      "historicalControversies": "Ibn Battuta already noted juridical unease over statements attributed to Baba Saltuk; in the sixteenth century, Ottoman Şeyhülislâm Ebussuûd Efendi issued a famous fatwa describing Saltuk as a Christian monk turned ascetic wasted by austerity, whereas Bektashi lodges revered him as a supreme wali.",
+      "majorTeachings": [
+        "Charismatic saintly presence anchors communal solidarity and hospitality on contested religious frontiers.",
+        "Ecstatic devotion and heroic service transcend formal scholastic boundaries in vernacular Turcoman piety.",
+        "Shared sacred spaces can mediate coexistence between Muslim settlers and indigenous Balkan Christian populations."
+      ],
+      "manuscriptsTextualHeritage": "Sarı Saltuk left no authored writings; his oral cycle was gathered between 1473 and 1480 by Ebü'l-Hayr Rûmî at the behest of Ottoman Prince Cem into the three-volume Turkish prose epic Saltuknâme (oldest complete manuscript dated 1591 at Topkapı Palace Library, H. 1612).",
+      "philosophicalContributions": [
+        "Formation of a vernacular frontier model of wilayah integrating heroic ghaza memory with inclusive shrine sanctity.",
+        "Symbolic multiplication of saintly presence (the 'seven coffins' motif) across pluralistic Balkan landscapes."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn Battuta, Tuhfat al-Nuzzâr (Rihla), account of 'Baba Saltuk' town (ca. 1332)",
+          "note": "Earliest near-contemporary witness confirming his historical memory within thirty-five years of his death.",
+          "sourceType": "Medieval Travelogue"
+        },
+        {
+          "citation": "Yazıcıoğlu Ali, Tevârîh-i Âl-i Selçuk (composed ca. 1424 for Murad II)",
+          "note": "Documents Sarı Saltuk crossing into Dobruja with Seljuk Turcoman clans around 1263–1264.",
+          "sourceType": "Historical Chronicle"
+        },
+        {
+          "citation": "Ebü'l-Hayr Rûmî, Saltuknâme (compiled ca. 1473–1480; ed. Ş. H. Akalın)",
+          "note": "Comprehensive compilation of oral legends collected from Balkan shrines at Babadag and Rumelia.",
+          "sourceType": "Hagiographical Epic Compilation"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Ahmet Yaşar Ocak",
+          "publication": "Türk Tarih Kurumu",
+          "title": "Sarı Saltık: Popüler İslâm'ın Balkanlar'daki Destanî Öncüsü (XIII. Yüzyıl)",
+          "year": "2002"
+        },
+        {
+          "author": "Machiel Kiel",
+          "publication": "Studies on the Ottoman Architecture of the Balkans (Variorum / EI2)",
+          "title": "The Türbe of Sarı Saltık at Babadag-Dobrudja: Brief Historical and Architectonical Notes",
+          "year": "1990"
+        },
+        {
+          "author": "Ahmet T. Karamustafa",
+          "publication": "Oneworld Publications",
+          "title": "God's Unruly Friends: Dervish Groups in the Islamic Middle Period 1200–1550",
+          "year": "1994"
+        }
+      ],
+      "spiritualPractices": [
+        "Itinerant dervish asceticism, ecstatic contemplation (mukashafa), and communal zawiya hospitality on the frontier.",
+        "Shrine pilgrimage (ziyara) and votive sacrifices later institutionalized at Bektashi tekkes across the Balkans."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Fifteenth-century hagiographical attribution (Saltukname)",
+          "name": "Seyyid Mahmud Hayranî of Akşehir (d. 1268–1269)",
+          "relationship": "Anatolian Sufi master credited in Saltukname with girding Sarı Saltuk for mission",
+          "slug": null
+        },
+        {
+          "evidenceType": "Bektashi Vilayetname tradition (historically debated)",
+          "name": "Hacı Bektaş Veli (d. ca. 1271)",
+          "relationship": "Venerated Babai master said in Bektashi tradition to have dispatched Saltuk to Rumelia",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Thirteenth-century Anatolian Babai/Haydari dervish transmission (linked variously to Mahmud Hayranî and Hacı Bektaş) -> Sarı Saltuk -> Barak Baba (d. 1307).",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Early Anatolian Dervish / Retroactive Bektashiyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Gâzî-Evliyâ Baba Saltuk",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Historically a pre-order thirteenth-century Babai/Haydari Turcoman dervish; retrospectively canonized from the fifteenth century onward as a chief Balkan saint of the Bektashiyya.",
+        "isDisputed": true,
+        "role": "Retrospective Patron Saint and Pioneer Dervish",
+        "slug": "bektashiyya"
+      }
+    ],
+    "name": "Sarı Saltuk",
+    "originalScriptName": "صاري صالتوق",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Ibn Battuta, Rihla (visit to Baba Saltuk town, ca. 1332)",
+      "Yazıcıoğlu Ali, Tevârîh-i Âl-i Selçuk (ca. 1424)",
+      "Ebü'l-Hayr Rûmî, Saltuknâme (compiled ca. 1473–1480)"
+    ],
+    "regionSlug": "balkans",
+    "residenceCenters": [
+      "Anatolia",
+      "Dobruja (Babadag)",
+      "Crimea (Kaffa sojourn)"
+    ],
+    "shortSummary": "Thirteenth-century Turcoman dervish pioneer in Dobruja and the Balkans, early attested by Ibn Battuta and revered in Bektashi lore.",
+    "slug": "sari-saltuk",
+    "teachingCenters": [
+      "Babadag (Dobruja)",
+      "Kaliakra (Bulgaria)"
+    ],
+    "themes": [
+      "wilayah-sainthood",
+      "interfaith-dialogue",
+      "institutional-orders",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Linked in early Ottoman chronicles to Mahmud Hayranî, Hacı Bektaş, or Rifa'i-Haydari circles.",
+      "Retrospectively integrated as a principal Balkan missionary saint of the Bektashi order."
+    ],
+    "transmissionRoleLabel": "Balkan Frontier Dervish Pioneer and Venerated Bektashi Saint",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Shaykh Bedreddin",
+      "Badr al-Din Mahmud b. Isra'il al-Simawi",
+      "İbn Kâdî Simavna",
+      "Simavna Kadısıoğlu Şeyh Bedreddin"
+    ],
+    "archiveId": "SSC-MPA-0400",
+    "biography": "Hanafi jurist, Ottoman kazasker, and bold interpreter of Ibn Arabi's metaphysics in al-Waridat. Implicated in the 1416 revolts associated with his disciples, he was executed by Mehmed I at Serres in 1420.",
+    "birthPlace": "Simavna (Kyprinos, near Edirne), Thrace",
+    "birthYear": 1359,
+    "birthYearApprox": true,
+    "burialLocation": "Sultan II. Mahmud Mausoleum Complex, Divanyolu, Istanbul (reinterred in 1961 from Serres, Greece)",
+    "chronologyNote": "760–823 AH / ca. 1359–1420 CE",
+    "civilizationalImpacts": [
+      "Authored authoritative Hanafi legal texts (Lata'if al-Isharat, Jami al-Fusulayn) long taught in Ottoman madrasas.",
+      "Inspired early fifteenth-century Balkan-Anatolian messianic movements and persistent Akbari debates in Rum."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1420,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Immanentist reading of Wahdat al-Wujud",
+      "Spiritualized eschatology in al-Waridat",
+      "Synthesis of Hanafi fiqh and Akbari gnosis",
+      "Egalitarian interconfessional solidarity"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated (multiple 15th–17th c. manuscripts and Sufi commentaries)",
+          "genre": "Mystical-Philosophical Aphorisms and Dictations",
+          "note": "Esoteric Arabic meditations on ontology, angelology, and eschatology dictated during his final years.",
+          "originalTitle": "الواردات (al-Wâridât)",
+          "title": "Al-Wâridât"
+        },
+        {
+          "attributionStatus": "Autograph-era legal consensus",
+          "genre": "Hanafi Judicial Compendium",
+          "note": "Composed in Edirne (1410–1411) during his kazasker tenure; remained a standard manual for Ottoman qadis.",
+          "originalTitle": "جامع الفصولين (Câmiu'l-Fusûleyn)",
+          "title": "Jâmi' al-Fusûlayn"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Hanafi Jurisprudence Treatise and Self-Commentary",
+          "note": "Completed alongside its commentary Tashil during his confinement in İznik (1413–1415).",
+          "originalTitle": "لطائف الإشارات وتسهيل (Letâifü'l-İşârât)",
+          "title": "Latâ'if al-Ishârât (with commentary al-Tashîl)"
+        }
+      ],
+      "civilizationalInfluence": "Embodied a paradoxical dual legacy in Ottoman civilization: his Hanafi legal compendia remained indispensable in state courts for centuries, while his radical Akbari ontology and the 1416 revolts shaped enduring debates over orthodoxy, messianism, and state authority in Rum.",
+      "contemporaryRelevance": "Since Nâzım Hikmet's 1936 epic poem and modern critical editions of his Menakıbname and al-Waridat, Bedreddin has stood at the center of historiographical debate over early Ottoman heterodoxy, Akbari philosophy, and Balkan interreligious egalitarianism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Ottoman and Byzantine (Doukas) contemporary chronicles",
+          "name": "Börklüce Mustafa (d. 1416)",
+          "relationship": "Close kethüda and disciple who led an interconfessional communal uprising on the Karaburun Peninsula",
+          "slug": null
+        },
+        {
+          "evidenceType": "Fifteenth-century manuscript attestation",
+          "name": "Hafız Halil b. İsmail",
+          "relationship": "Grandson whose father İsmail recorded Bedreddin's family tradition in the Menâkıb-ı Şeyh Bedreddin",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars (Balivet, Ocak, Kastritsis, Binbaş) contest both twentieth-century Marxist portrayals of Bedreddin as a secular proto-socialist and hostile chroniclers' caricatures of mere political treason, situating him instead within fifteenth-century post-Timurid messianic intellectual networks linking Cairo, Tabriz, and Rumelia.",
+        "historicalEvidence": "Dated colophons of Jami al-Fusulayn (1411) and al-Tashil (İznik, 1415), Byzantine historian Doukas's account of Börklüce Mustafa's Karaburun commune, Ottoman chronicles (Âşıkpaşazâde, Neşrî), and his grandson Hafız Halil's ca. 1455–1460 Menâkıbname firmly anchor his career and 1420 trial at Serres.",
+        "philosophicalCommentary": "In al-Waridat, Bedreddin pushed Akbari monism toward a strongly immanentist ontology in which divine manifestation operates strictly through cosmic regularities and bodily resurrection, angels, and eschatological imagery denote spiritual realities rather than physicalist literalities.",
+        "traditionalNarrative": "Follower memory preserved in the Simavî/Bedreddinî lodges of Deliorman and Serres portrayed him as a wronged qutb and impeccable jurist whose blood spelled the Shahada on the ground after Mawlana Haydar al-Harawi issued a political fatwa permitting his execution while declaring his property inviolable."
+      },
+      "extendedBiography": "Born ca. 1359 in Simavna near Edirne, Mahmud b. İsrail studied law and rational sciences in Bursa, Konya, and Cairo. In Mamluk Cairo he tutored Sultan Faraj b. Barquq and entered Sufi discipline under Sayyid Husayn Akhlati, returning to Rum where he served Musa Çelebi as military judge (kazasker) in Edirne from 1411 to 1413.\n\nAfter Mehmed I ended the Ottoman Interregnum, Bedreddin was confined to İznik, writing Hanafi legal manuals and dictating his Akbari treatise al-Waridat. When revolts led by his followers Börklüce Mustafa and Torlak Kemal erupted in 1416, he crossed into Wallachia and Deliorman; captured by Ottoman forces, he was tried and hanged at Serres in 1420.",
+      "historicalControversies": "Tried before Persianate scholar Mawlana Haydar al-Harawi at Serres in 1420 for sedition against Sultan Mehmed I; later Ottoman scholars such as Sofyalı Bâlî Efendi and Nûreddinzâde penned refutations of al-Waridat's denial of corporeal eschatology, whereas Aziz Mahmud Hüdâyî and Abdullah İlâhî commented more nuancedly on its Akbari vocabulary.",
+      "majorTeachings": [
+        "Absolute Being manifests wholly within cosmic existence according to the intrinsic preparedness (isti'dad) of things.",
+        "Scriptural descriptions of paradise, hell, and angelic forces signify real spiritual states of consciousness rather than crude corporeal forms.",
+        "True realization dissolves sectarian arrogance, fostering ethical solidarity across Muslim and Christian communities."
+      ],
+      "manuscriptsTextualHeritage": "Numerous manuscripts of Jami al-Fusulayn, Lata'if al-Isharat, and al-Waridat survive in Süleymaniye and provincial Turkish libraries; al-Waridat generated major Sufi commentaries by Muhyiddin Mehmed Yavsî (father of Ebussuûd Efendi) and Abdullah İlâhî alongside polemical refutations.",
+      "philosophicalContributions": [
+        "Naturalistic and immanentist radicalization of Ibn Arabi's ontology of Divine Names and immutable entities (a'yan thabita).",
+        "Systematic dual mastery of exoteric Hanafi positive law and esoteric Akbari phenomenology of post-mortem consciousness."
+      ],
+      "primarySources": [
+        {
+          "citation": "Hafız Halil b. İsmail, Menâkıb-ı Şeyh Bedreddin İbn İsrail (composed ca. 1455–1460; ed. Gölpınarlı & Sungurbey)",
+          "note": "Detailed verse biography by Bedreddin's grandson drawing directly on eyewitness family memory.",
+          "sourceType": "Familial Biographical Chronicle"
+        },
+        {
+          "citation": "Şeyh Bedreddin, al-Wâridât (multiple 15th–16th c. MSS, Süleymaniye Library)",
+          "note": "Primary text of his metaphysical and eschatological dictations.",
+          "sourceType": "Authored Philosophical Treatise"
+        },
+        {
+          "citation": "Doukas, Historia Byzantina (mid-15th c.) & Âşıkpaşazâde, Tevârîh-i Âl-i Osman",
+          "note": "Independent Byzantine and early Ottoman accounts of the 1416 revolts and Serres execution.",
+          "sourceType": "Contemporary Chronicles"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Michel Balivet",
+          "publication": "Les Éditions Isis (Istanbul)",
+          "title": "Islam mystique et révolution armée dans les Balkans ottomans: Vie du Cheikh Bedreddîn le 'Hallâj des Turcs' (1358/59–1416)",
+          "year": "1995"
+        },
+        {
+          "author": "İlker Evrim Binbaş",
+          "publication": "Cambridge University Press",
+          "title": "Intellectual Networks in Timurid Iran: Sharaf al-Dîn 'Alî Yazdî and the Islamicate Republic of Letters",
+          "year": "2016"
+        },
+        {
+          "author": "Ahmet Yaşar Ocak",
+          "publication": "Türk Tarih Kurumu",
+          "title": "Osmanlı Toplumunda Zındıklar ve Mülhidler (15.–17. Yüzyıllar)",
+          "year": "1998"
+        }
+      ],
+      "spiritualPractices": [
+        "Rigorous forty-day retreats (arba'iniyya) and ascetic fasting adopted in Cairo under Sayyid Husayn Akhlati.",
+        "Meditative receptivity to inward divine inspirations (waridat) combined with disciplined legal scholarship."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Menakıbname and Mamluk biographical records",
+          "name": "Sayyid Husayn Akhlati (d. 1397)",
+          "relationship": "Initiating Sufi master in Mamluk Cairo who directed Bedreddin from pure scholasticism to ascetic gnosis",
+          "slug": null
+        },
+        {
+          "evidenceType": "Mamluk and Ottoman biographical dictionaries",
+          "name": "Mubarakshah al-Mantiqi & Akmal al-Din al-Babarti",
+          "relationship": "Teachers in logic, philosophy, and Hanafi jurisprudence in Cairo",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Akbari-esoteric Cairo circle of Sayyid Husayn Akhlati (d. 1397) -> Şeyh Bedreddin of Simavna (d. 1420) -> Bedreddinî/Simavî circles in Deliorman and Thrace.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya (Cairo-Rumelian esoteric transmission)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Kâdî-i Simavna ve Sâhibü'l-Vâridât",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Trained in Akbari metaphysics within Sayyid Husayn Akhlati's Cairo circle and authored al-Waridat, a landmark of Ottoman Akbari controversy.",
+        "isDisputed": false,
+        "role": "Radical Akbari Philosopher and Jurist",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Şeyh Bedreddin Mahmud of Simavna",
+    "originalScriptName": "شيخ بدر الدين محمود بن إسرائيل السماوي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Şeyh Bedreddin, al-Wâridât (mystical-philosophical dictations)",
+      "Şeyh Bedreddin, Câmiu'l-Fusûleyn and Letâifü'l-İşârât",
+      "Hafız Halil b. İsmail, Menâkıb-ı Şeyh Bedreddin (ca. 1455)"
+    ],
+    "regionSlug": "balkans",
+    "residenceCenters": [
+      "Edirne",
+      "Cairo",
+      "İznik",
+      "Deliorman & Serres"
+    ],
+    "shortSummary": "Ottoman jurist, Akbari mystical philosopher, and author of al-Waridat whose Balkan socio-religious movement ended in execution.",
+    "slug": "shaykh-bedreddin-simavi",
+    "teachingCenters": [
+      "Cairo",
+      "Edirne",
+      "İznik"
+    ],
+    "themes": [
+      "unity-of-being",
+      "philosophy-mystical-thought",
+      "jurisprudence-fiqh",
+      "political-mysticism",
+      "social-reform-justice"
+    ],
+    "transmissionNotes": [
+      "Initiated in Cairo by the Akbari-linked master Sayyid Husayn Akhlati (d. 1397).",
+      "His al-Waridat provoked both Sufi commentaries and orthodox Ottoman refutations."
+    ],
+    "transmissionRoleLabel": "Akbari Mystical Philosopher, Hanafi Jurist, and Balkan Reformer",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Sayyid Yahya Shirvani",
+      "Seyyid Yahyâ-yı Şirvânî",
+      "Sayyid Yahya Bakuvi",
+      "Pîr-i Sânî of the Khalwatiyya"
+    ],
+    "archiveId": "SSC-MPA-0401",
+    "biography": "Born in Shamakhi and active in Baku at the Shirvanshah court, Sayyid Yahya reorganized the Khalwatiyya into a major missionary order. Virtually all subsequent Khalwati branches descend through his deputies.",
+    "birthPlace": "Shamakhi, Shirvan (modern Azerbaijan)",
+    "birthYear": 1400,
+    "birthYearApprox": true,
+    "burialLocation": "Mausoleum of Sayyid Yahya Bakuvi, Palace of the Shirvanshahs, Icherisheher, Baku, Azerbaijan",
+    "chronologyNote": "ca. 800–868/869 AH / ca. 1400–1464 CE",
+    "civilizationalImpacts": [
+      "Standardized Khalwati litany and retreat discipline via Wird al-Sattar, earning recognition as Pir-i Thani.",
+      "Transformed Baku into a transregional Sufi center dispatching deputies across Azerbaijan, Anatolia, and Egypt."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1464,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Seven stages of the soul (atwar-i sab'a)",
+      "Structured forty-day retreat (khalwa)",
+      "Recitation of the litany Wird al-Sattar",
+      "Purification through the Seven Divine Names"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Universally attested across all Khalwati manuscripts and branches",
+          "genre": "Order Litany (Wird)",
+          "note": "Foundational Arabic liturgical prayer recited daily across virtually every branch of the Khalwatiyya.",
+          "originalTitle": "ورد الستار (Wird al-Sattâr)",
+          "title": "Wird al-Sattâr"
+        },
+        {
+          "attributionStatus": "Authenticated (unique old MSS in Istanbul libraries)",
+          "genre": "Persian Treatise on Sufi Psychology and Path",
+          "note": "Detailed exposition of spiritual stations, divine attributes, and Khalwati contemplative discipline.",
+          "originalTitle": "شفاء الأسرار (Shifâ' al-Asrâr)",
+          "title": "Shifâ' al-Asrâr"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Sufi Doctrinal Epistles",
+          "note": "Includes Kashf al-Qulûb, Asrâr al-Tâlibîn, and Ma'ârif explaining the seven stages of the soul and rules of khalwa.",
+          "originalTitle": "كشف القلوب وأسرار الطالبين",
+          "title": "Kashf al-Qulûb and Asrâr al-Tâlibîn"
+        }
+      ],
+      "civilizationalInfluence": "By transforming a localized Azerbaijani ascetic lineage into a codified, expansive tariqa, Sayyid Yahya became the genealogical hinge of the Khalwatiyya, which subsequently grew into the largest Sufi order of the Ottoman Empire, Egypt (al-Azhar), and the Balkans.",
+      "contemporaryRelevance": "Recognized by UNESCO in 2013–2014 on the 550th anniversary of his passing; his restored mausoleum in Baku's Old City stands as a major monument of Caucasian Islamic intellectual heritage and classical Sufi psychology.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Lâmiî Çelebi and Hulvî Khalwati tabaqat consensus",
+          "name": "Dede Ömer Rûşenî (d. 1487)",
+          "relationship": "Principal khalifa in Tabriz/Karabakh from whom the Gülşenî, Demirtaşî, and Egyptian Khalwati branches descend",
+          "slug": null
+        },
+        {
+          "evidenceType": "Ottoman Khalwati tabaqat consensus",
+          "name": "Habib Karamânî (d. 1496) & Pîr Mehmed Erzincânî (d. 1474)",
+          "relationship": "Senior deputies who implanted Sayyid Yahya's Khalwati rule across central and eastern Anatolia",
+          "slug": null
+        },
+        {
+          "evidenceType": "Caucasian and Ottoman biographical sources",
+          "name": "Yusuf Ziyâüddin Müskürî & Şükrullah Halvetî",
+          "relationship": "Deputies active across Shirvan, Dagestan, and Azerbaijan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians examine the precise chronology of his move from Shamakhi to Baku and reject exaggerated hagiographical totals of '10,000 disciples' while affirming his verified dispatch of key deputies who structured all major post-1464 Khalwati sub-orders.",
+        "historicalEvidence": "His extant fifteenth-century octagonal mausoleum within the Shirvanshah Palace complex in Baku, dated Persian and Arabic manuscripts of nearly twenty treatises in Istanbul libraries, and early sixteenth-century notices by Lâmiî Çelebi (1521) and Taşköprîzâde confirm his career.",
+        "philosophicalCommentary": "Codified the signature Khalwati sevenfold spiritual psychology (atwar-i sab'a), correlating progressive purification of the nafs (from ammara to kamila) with specific Divine Names (al-Asma al-Sab'a), subtle centers, and visionary light colors during seclusion.",
+        "traditionalNarrative": "Khalwati hagiography (such as Hulvî's Lemezât) recounts that Sayyid Yahya passed his final months in continuous supererogatory fasting and absorption in dhikr inside his Baku khanaqah, winning the title Pîr-i Sânî (Second Founder) alongside Umar al-Khalwati."
+      },
+      "extendedBiography": "Born into a prominent Husayni family in Shamakhi around 1400, Sayyid Yahya al-Shirwani renounced courtly status under the Shirvanshahs to enter Khalwati discipline with Shaykh Sadr al-Din al-Shirwani. After his master's death, Yahya settled in Baku under Shirvanshah Khalilullah I, establishing a major khanaqah inside the palace precinct where his mausoleum still stands.\n\nHonored across the order as Pir-i Thani (the Second Master after Umar al-Khalwati), he codified Khalwati retreat methodology and seven-stage spiritual psychology in Persian and Arabic works including Shifa al-Asrar, Kashf al-Qulub, and the litany Wird al-Sattar. Through deputies such as Dede Ömer Ruşeni and Habib Karamani, his Baku circle seeded the major Anatolian, Egyptian, and Balkan branches of the Khalwatiyya.",
+      "historicalControversies": "Following Sadr al-Din al-Shirwani's death in Shamakhi, tension arose between supporters of Sadr al-Din's son Pirzade and Sayyid Yahya over spiritual leadership, prompting Yahya's peaceful relocation to Baku, which unexpectedly catalyzed the order's international expansion.",
+      "majorTeachings": [
+        "The seeker traverses seven ascending stages of the soul (atwar-i sab'a) through systematic invocation of the Seven Divine Names.",
+        "Periodic cellular seclusion (khalwa) coupled with strict fasting, silence, and dream-monitoring by an authorized shaykh purifies the heart.",
+        "Liturgical fidelity to Wird al-Sattar aligns communal devotion with inward annihilation of egoic attributes."
+      ],
+      "manuscriptsTextualHeritage": "Approximately nineteen authentic Persian and Arabic treatises and a subtle Persian mystical Divan survive predominantly in Istanbul collections (Süleymaniye, Nuruosmaniye, İstanbul Üniversitesi), while Wird al-Sattar generated dozens of Arabic and Ottoman Turkish commentaries.",
+      "philosophicalContributions": [
+        "Architectural systematization of the sevenfold psychology of the nafs (atwar-i sab'a) integrated with photisms and Divine Names.",
+        "Institutional codification of Khalwati adab, retreat rules, and liturgical identity via Wird al-Sattar."
+      ],
+      "primarySources": [
+        {
+          "citation": "Sayyid Yahya al-Shirwani, Shifâ' al-Asrâr and Wird al-Sattâr (15th–16th c. MSS, Süleymaniye Library)",
+          "note": "Primary doctrinal and liturgical texts authored in Baku.",
+          "sourceType": "Authored Sufi Treatises"
+        },
+        {
+          "citation": "Lâmiî Çelebi, Nefehâtü'l-Üns Tercümesi (completed 927/1521)",
+          "note": "Early Ottoman biographical supplement documenting Sayyid Yahya and his first-generation Anatolian deputies.",
+          "sourceType": "Classical Biographical Compendium"
+        },
+        {
+          "citation": "Mahmud Cemâleddin el-Hulvî, Lemezât-ı Hulviyye ez Lemezât-ı Ulviyye (completed 1621)",
+          "note": "Comprehensive Khalwati hagiographical chronicle detailing Sayyid Yahya's life, Baku khanaqah, and four principal branches.",
+          "sourceType": "Order Tabaqat Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "John J. Curry",
+          "publication": "Brill",
+          "title": "The Transformation of Muslim Mystical Thought in the Ottoman Empire: The Rise of the Halveti Order, 1350–1650",
+          "year": "2010"
+        },
+        {
+          "author": "B. G. Martin",
+          "publication": "Oriens (Brill)",
+          "title": "A Short History of the Khalwati Order of Dervishes",
+          "year": "1972"
+        },
+        {
+          "author": "Mehmet Rıhtım",
+          "publication": "Qafqaz Üniversitesi Yayınları",
+          "title": "Seyyid Yahya Bakuvi ve Halvetilik",
+          "year": "2005"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily communal and individual recitation of Wird al-Sattar according to strict vocal etiquette.",
+        "Secluded cellular retreats (khalwa/arba'in) progressing through invocation of the Seven Names (al-Asma al-Sab'a)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Unanimous Khalwati silsila and tabaqat consensus",
+          "name": "Shaykh Sadr al-Din al-Shirwani (d. ca. 1455)",
+          "relationship": "Initiating Khalwati master and father-in-law in Shamakhi",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Umar al-Khalwati (d. 1397) -> Akhi Miram al-Khalwati -> Hajji Izz al-Din Turkmani -> Sadr al-Din al-Shirwani -> Sayyid Yahya al-Shirwani al-Bakuwi (d. 1464) -> Rûşeniyye, Cemâliyye, Ahmediyye, and Şemsiyye branches.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Khalwatiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Pîr-i Sânî-i Tarîkat-ı Halvetiyye",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Revered universally across the order as Pir-i Thani ('the Second Founder') from whom the four main historical branches of the Khalwatiyya descend.",
+        "isDisputed": false,
+        "role": "Second Founder (Pir-i Thani) and Liturgical Codifier",
+        "slug": "khalwatiyya"
+      }
+    ],
+    "name": "Sayyid Yahya al-Shirwani al-Bakuwi",
+    "originalScriptName": "سيد يحيى الشرواني الباكوي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Sayyid Yahya al-Shirwani, Wird al-Sattâr (foundational Khalwati litany)",
+      "Sayyid Yahya al-Shirwani, Shifâ' al-Asrâr (Persian Sufi treatise)",
+      "Mahmud Cemâleddin el-Hulvî, Lemezât-ı Hulviyye (1621)"
+    ],
+    "regionSlug": "caucasus",
+    "residenceCenters": [
+      "Shamakhi",
+      "Baku"
+    ],
+    "shortSummary": "Fifteenth-century Caucasian master revered as Pir-i Thani of the Khalwatiyya and author of its litany Wird al-Sattar.",
+    "slug": "yahya-al-shirwani-al-bakuwi",
+    "teachingCenters": [
+      "Baku (Shirvanshah Khanaqah)",
+      "Shamakhi"
+    ],
+    "themes": [
+      "khalwah-spiritual-retreat",
+      "nafs-selfhood",
+      "divine-names-attributes",
+      "silsila-lineage-transmission",
+      "ritual-practice"
+    ],
+    "transmissionNotes": [
+      "Initiated in Shamakhi by Shaykh Sadr al-Din al-Shirwani (d. ca. 1455).",
+      "Dispatched khulafa such as Dede Ömer Rûşenî and Habib Karamânî across Iran and Anatolia."
+    ],
+    "transmissionRoleLabel": "Pir-i Thani (Second Master) and Codifier of the Khalwatiyya",
+    "verificationStatus": "verified"
+  }
+]

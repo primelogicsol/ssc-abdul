@@ -1,5 +1,6 @@
 'use client';
 
+import { useMemo } from 'react';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -12,18 +13,22 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
-import { Search, X, Filter, GitBranch, Globe, Clock, Sparkles } from 'lucide-react';
+import { Search, X, GitBranch, Globe, Clock, Sparkles } from 'lucide-react';
 import { Lineage } from '@/lib/database.types';
 
 interface LineageWithHierarchy extends Lineage {
   level?: number;
   display_order?: number;
+  parent_lineage_id?: string | null;
+  lineage_type?: string | null;
+  group_label?: string | null;
 }
 
 interface Theme {
   id: string;
   name: string;
   slug: string;
+  category?: string;
   display_order?: number;
 }
 
@@ -42,6 +47,7 @@ interface RegionWithHierarchy {
   level: number;
   parent_region_id?: string | null;
   display_order?: number;
+  group_label?: string | null;
 }
 
 interface SaintFiltersProps {
@@ -69,75 +75,41 @@ interface SaintFiltersProps {
 }
 
 const THEME_CLUSTERS = [
-  { label: 'Core Metaphysical Themes', range: [100, 199] },
-  { label: 'Spiritual Psychology & Inner Science', range: [200, 299] },
-  { label: 'Devotional & Ritual Life', range: [300, 399] },
-  { label: 'Transmission & Authority', range: [400, 499] },
-  { label: 'Intellectual & Theological Engagement', range: [500, 599] },
-  { label: 'Social & Civilizational Dimensions', range: [600, 699] },
+  { label: 'Core Metaphysical Themes', category: 'metaphysical', range: [100, 199] as [number, number] },
+  { label: 'Spiritual Psychology & Inner Science', category: 'psychology', range: [200, 299] as [number, number] },
+  { label: 'Devotional & Ritual Life', category: 'devotional', range: [300, 399] as [number, number] },
+  { label: 'Transmission & Authority', category: 'transmission', range: [400, 499] as [number, number] },
+  { label: 'Intellectual & Theological Engagement', category: 'intellectual', range: [500, 599] as [number, number] },
+  { label: 'Social & Civilizational Dimensions', category: 'civilizational', range: [600, 699] as [number, number] },
 ];
 
-const LINEAGE_GROUPS = [
-  { label: 'Formative Period', slugs: ['formative-sufi-era'] },
-  {
-    label: 'Major Classical Orders',
-    slugs: [
-      'qadiriyya', 'naqshbandiyya', 'chishtiyya', 'shadhiliyya',
-      'suhrawardiyya', 'rifaiyya', 'kubrawiyya', 'mevleviyya',
-      'yasawiyya', 'bektashiyya', 'tijaniyya', 'sanusiyya',
-    ],
-  },
-  {
-    label: 'Sub-Branches',
-    slugs: ['mujaddidiyya', 'khalidiyya', 'nizamiyya', 'sabiriyya', 'rishi-order-kashmiriyya'],
-  },
+const LINEAGE_GROUP_ORDER = [
+  'Formative & Pre-Institutional',
+  'Major Classical Orders',
+  'Regional & Reformist Orders',
+  'Sub-Orders & Regional Branches',
+  'Non-Institutional & Philosophical Traditions',
 ];
 
-const REGION_GROUPS: { label: string; slugs: string[] }[] = [
-  {
-    label: 'Early Islamic World',
-    slugs: ['early-islamic-world', 'hijaz', 'basra', 'kufa', 'baghdad-eiw'],
-  },
-  {
-    label: 'Persia & Greater Iran',
-    slugs: ['persia-iran', 'nishapur', 'herat', 'isfahan', 'shiraz'],
-  },
-  {
-    label: 'Central Asia',
-    slugs: ['central-asia', 'bukhara', 'samarkand', 'khwarazm'],
-  },
-  {
-    label: 'South Asia',
-    slugs: ['south-asia', 'ajmer', 'delhi', 'lahore', 'multan', 'kashmir'],
-  },
-  {
-    label: 'Anatolia',
-    slugs: ['anatolia', 'konya', 'bursa'],
-  },
-  {
-    label: 'North Africa',
-    slugs: ['north-africa', 'fez', 'tunisia', 'cairo'],
-  },
-  {
-    label: 'Al-Andalus',
-    slugs: ['al-andalus', 'cordoba', 'seville'],
-  },
-  {
-    label: 'Ottoman World',
-    slugs: ['ottoman-world', 'istanbul', 'edirne'],
-  },
-  {
-    label: 'Arabian Peninsula',
-    slugs: ['arabian-peninsula'],
-  },
-  {
-    label: 'Other Regions',
-    slugs: [
-      'levant', 'sub-saharan-africa', 'balkans',
-      'caucasus', 'southeast-asia', 'china', 'global-diaspora',
-    ],
-  },
-];
+function resolveLineageGroupLabel(lineage: LineageWithHierarchy): string {
+  if (lineage.group_label) return lineage.group_label;
+  if (lineage.slug === 'formative-sufi-era' || lineage.lineage_type === 'pre_institutional') {
+    return 'Formative & Pre-Institutional';
+  }
+  if ((lineage.level ?? 0) >= 1 || lineage.lineage_type === 'sub_order') {
+    return 'Sub-Orders & Regional Branches';
+  }
+  if (
+    lineage.lineage_type === 'independent_way' ||
+    lineage.lineage_type === 'philosophical_school'
+  ) {
+    return 'Non-Institutional & Philosophical Traditions';
+  }
+  if (lineage.lineage_type === 'regional_tradition') {
+    return 'Regional & Reformist Orders';
+  }
+  return 'Major Classical Orders';
+}
 
 export function SaintFilters({
   searchQuery,
@@ -162,24 +134,104 @@ export function SaintFilters({
   filteredCount,
   totalCount,
 }: SaintFiltersProps) {
-  const lineageMap = new Map((allLineages || lineages).map((l) => [l.slug, l]));
-  const regionMap = new Map((allRegions || regions).map((r) => [r.slug, r]));
-  const themeMap = new Map((allThemes || themes).map((t) => [t.slug, t]));
-  const availableLineageIds = new Set(lineages.map((l) => l.id));
-  const availableRegionIds = new Set(regions.map((r) => r.id));
-  const availableThemeIds = new Set(themes.map((t) => t.id));
+  const fullLineages = allLineages || lineages;
+  const fullRegions = allRegions || regions;
+  const fullThemes = allThemes || themes;
+
+  const availableLineageIds = useMemo(() => new Set(lineages.map((l) => l.id)), [lineages]);
+  const availableRegionIds = useMemo(() => new Set(regions.map((r) => r.id)), [regions]);
+  const availableThemeIds = useMemo(() => new Set(themes.map((t) => t.id)), [themes]);
+
+  const dynamicLineageGroups = useMemo(() => {
+    const bucket = new Map<string, LineageWithHierarchy[]>();
+    const sorted = [...fullLineages].sort(
+      (a, b) => (a.display_order ?? 0) - (b.display_order ?? 0) || a.name.localeCompare(b.name)
+    );
+    for (const l of sorted) {
+      if (!availableLineageIds.has(l.id)) continue;
+      const label = resolveLineageGroupLabel(l);
+      if (!bucket.has(label)) bucket.set(label, []);
+      bucket.get(label)!.push(l);
+    }
+    const labels = Array.from(bucket.keys()).sort((a, b) => {
+      const ai = LINEAGE_GROUP_ORDER.indexOf(a);
+      const bi = LINEAGE_GROUP_ORDER.indexOf(b);
+      if (ai === -1 && bi === -1) return a.localeCompare(b);
+      if (ai === -1) return 1;
+      if (bi === -1) return -1;
+      return ai - bi;
+    });
+    return labels.map((label) => ({ label, items: bucket.get(label)! }));
+  }, [fullLineages, availableLineageIds]);
+
+  const dynamicRegionGroups = useMemo(() => {
+    const roots = fullRegions
+      .filter((r) => r.level === 0)
+      .sort((a, b) => (a.display_order ?? 0) - (b.display_order ?? 0) || a.name.localeCompare(b.name));
+    const childrenByParent = new Map<string, RegionWithHierarchy[]>();
+    for (const r of fullRegions) {
+      if (r.level >= 1 && r.parent_region_id) {
+        if (!childrenByParent.has(r.parent_region_id)) childrenByParent.set(r.parent_region_id, []);
+        childrenByParent.get(r.parent_region_id)!.push(r);
+      }
+    }
+    for (const arr of childrenByParent.values()) {
+      arr.sort((a, b) => (a.display_order ?? 0) - (b.display_order ?? 0) || a.name.localeCompare(b.name));
+    }
+
+    const groups: { label: string; items: RegionWithHierarchy[] }[] = [];
+    for (const root of roots) {
+      const kids = (childrenByParent.get(root.id) || []).filter((c) => availableRegionIds.has(c.id));
+      const rootVisible = availableRegionIds.has(root.id) || kids.length > 0;
+      if (!rootVisible) continue;
+      const items: RegionWithHierarchy[] = [];
+      if (availableRegionIds.has(root.id)) items.push(root);
+      items.push(...kids);
+      if (items.length > 0) {
+        groups.push({ label: root.name, items });
+      }
+    }
+    return groups;
+  }, [fullRegions, availableRegionIds]);
+
+  const dynamicThemeClusters = useMemo(() => {
+    const matchedIds = new Set<string>();
+    const clusters = THEME_CLUSTERS.map((cluster) => {
+      const [min, max] = cluster.range;
+      const items = fullThemes.filter((t) => {
+        if (!availableThemeIds.has(t.id)) return false;
+        const order = t.display_order ?? 0;
+        const inRange = order >= min && order <= max;
+        const inCat = !order && t.category === cluster.category;
+        if (inRange || inCat) {
+          matchedIds.add(t.id);
+          return true;
+        }
+        return false;
+      });
+      return { label: cluster.label, items };
+    }).filter((c) => c.items.length > 0);
+
+    const uncategorized = fullThemes.filter(
+      (t) => availableThemeIds.has(t.id) && !matchedIds.has(t.id)
+    );
+    if (uncategorized.length > 0) {
+      clusters.push({ label: 'Interdisciplinary Themes', items: uncategorized });
+    }
+    return clusters;
+  }, [fullThemes, availableThemeIds]);
 
   const selectedLineageName = selectedLineage
-    ? (allLineages || lineages).find((l) => l.id === selectedLineage)?.name
+    ? fullLineages.find((l) => l.id === selectedLineage)?.name
     : null;
   const selectedRegionName = selectedRegion
-    ? (allRegions || regions).find((r) => r.id === selectedRegion)?.name
+    ? fullRegions.find((r) => r.id === selectedRegion)?.name
     : null;
   const selectedEraName = selectedEra
     ? eras.find((e) => e.id === selectedEra)?.name
     : null;
   const selectedThemeName = selectedTheme
-    ? (allThemes || themes).find((t) => t.id === selectedTheme)?.name
+    ? fullThemes.find((t) => t.id === selectedTheme)?.name
     : null;
 
   return (
@@ -196,17 +248,18 @@ export function SaintFilters({
         {searchQuery && (
           <button
             onClick={() => onSearchChange('')}
-            className="absolute right-4 top-1/2 -translate-y-1/2 text-[#AAB0D6] hover:text-[#F5F3EE] transition-colors"
+            aria-label="Clear search"
+            className="absolute right-2 top-1/2 -translate-y-1/2 min-w-[44px] min-h-[44px] flex items-center justify-center text-[#AAB0D6] hover:text-[#F5F3EE] transition-colors"
           >
             <X className="h-4 w-4" />
           </button>
         )}
       </div>
 
-      <div className="flex flex-wrap gap-3">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:flex xl:flex-wrap gap-3">
         {/* Lineage Filter */}
         <Select value={selectedLineage || 'all'} onValueChange={(v) => onLineageChange(v === 'all' ? null : v)}>
-          <SelectTrigger className="w-[200px] glass-panel border-[rgba(255,255,255,0.08)] text-[#F5F3EE] h-11 hover:border-[#C8A75E]/50 transition-colors">
+          <SelectTrigger className="w-full xl:w-[clamp(12.5rem,14vw,16.5rem)] glass-panel border-[rgba(255,255,255,0.08)] text-[#F5F3EE] h-11 hover:border-[#C8A75E]/50 transition-colors">
             <GitBranch className="h-4 w-4 mr-2 opacity-60 shrink-0" />
             <SelectValue placeholder="Lineage">
               {selectedLineage ? (
@@ -218,35 +271,29 @@ export function SaintFilters({
           </SelectTrigger>
           <SelectContent className="max-h-[420px]">
             <SelectItem value="all">All Lineages</SelectItem>
-            {LINEAGE_GROUPS.map((group) => {
-              const items = group.slugs
-                .map((slug) => lineageMap.get(slug))
-                .filter((l): l is LineageWithHierarchy => !!l && availableLineageIds.has(l.id));
-              if (items.length === 0) return null;
-              return (
-                <SelectGroup key={group.label}>
-                  <SelectLabel className="text-[#C8A75E]/70 text-xs font-semibold uppercase tracking-widest py-1">
-                    {group.label}
-                  </SelectLabel>
-                  {items.map((lineage) => (
-                    <SelectItem
-                      key={lineage.id}
-                      value={lineage.id}
-                      className={lineage.level === 1 ? 'pl-6 text-[#AAB0D6] text-sm' : 'text-sm'}
-                    >
-                      {lineage.level === 1 && <span className="mr-1 opacity-50">└</span>}
-                      {lineage.name}
-                    </SelectItem>
-                  ))}
-                </SelectGroup>
-              );
-            })}
+            {dynamicLineageGroups.map((group) => (
+              <SelectGroup key={group.label}>
+                <SelectLabel className="text-[#C8A75E]/70 text-xs font-semibold uppercase tracking-widest py-1">
+                  {group.label}
+                </SelectLabel>
+                {group.items.map((lineage) => (
+                  <SelectItem
+                    key={lineage.id}
+                    value={lineage.id}
+                    className={(lineage.level ?? 0) >= 1 ? 'pl-6 text-[#AAB0D6] text-sm' : 'text-sm'}
+                  >
+                    {(lineage.level ?? 0) >= 1 && <span className="mr-1 opacity-50">└</span>}
+                    {lineage.name}
+                  </SelectItem>
+                ))}
+              </SelectGroup>
+            ))}
           </SelectContent>
         </Select>
 
         {/* Region Filter */}
         <Select value={selectedRegion || 'all'} onValueChange={(v) => onRegionChange(v === 'all' ? null : v)}>
-          <SelectTrigger className="w-[210px] glass-panel border-[rgba(255,255,255,0.08)] text-[#F5F3EE] h-11 hover:border-[#C8A75E]/50 transition-colors">
+          <SelectTrigger className="w-full xl:w-[clamp(13rem,14.5vw,17rem)] glass-panel border-[rgba(255,255,255,0.08)] text-[#F5F3EE] h-11 hover:border-[#C8A75E]/50 transition-colors">
             <Globe className="h-4 w-4 mr-2 opacity-60 shrink-0" />
             <SelectValue placeholder="Region">
               {selectedRegion ? (
@@ -258,35 +305,29 @@ export function SaintFilters({
           </SelectTrigger>
           <SelectContent className="max-h-[420px]">
             <SelectItem value="all">All Regions</SelectItem>
-            {REGION_GROUPS.map((group) => {
-              const items = group.slugs
-                .map((slug) => regionMap.get(slug))
-                .filter((r): r is RegionWithHierarchy => !!r && availableRegionIds.has(r.id));
-              if (items.length === 0) return null;
-              return (
-                <SelectGroup key={group.label}>
-                  <SelectLabel className="text-[#C8A75E]/70 text-xs font-semibold uppercase tracking-widest py-1">
-                    {group.label}
-                  </SelectLabel>
-                  {items.map((region) => (
-                    <SelectItem
-                      key={region.id}
-                      value={region.id}
-                      className={region.level === 1 ? 'pl-6 text-[#AAB0D6] text-sm' : 'text-sm'}
-                    >
-                      {region.level === 1 && <span className="mr-1 opacity-50">└</span>}
-                      {region.name}
-                    </SelectItem>
-                  ))}
-                </SelectGroup>
-              );
-            })}
+            {dynamicRegionGroups.map((group) => (
+              <SelectGroup key={group.label}>
+                <SelectLabel className="text-[#C8A75E]/70 text-xs font-semibold uppercase tracking-widest py-1">
+                  {group.label}
+                </SelectLabel>
+                {group.items.map((region) => (
+                  <SelectItem
+                    key={region.id}
+                    value={region.id}
+                    className={region.level >= 1 ? 'pl-6 text-[#AAB0D6] text-sm' : 'text-sm'}
+                  >
+                    {region.level >= 1 && <span className="mr-1 opacity-50">└</span>}
+                    {region.name}
+                  </SelectItem>
+                ))}
+              </SelectGroup>
+            ))}
           </SelectContent>
         </Select>
 
         {/* Era Filter */}
         <Select value={selectedEra || 'all'} onValueChange={(v) => onEraChange(v === 'all' ? null : v)}>
-          <SelectTrigger className="w-[210px] glass-panel border-[rgba(255,255,255,0.08)] text-[#F5F3EE] h-11 hover:border-[#C8A75E]/50 transition-colors">
+          <SelectTrigger className="w-full xl:w-[clamp(13rem,14.5vw,17rem)] glass-panel border-[rgba(255,255,255,0.08)] text-[#F5F3EE] h-11 hover:border-[#C8A75E]/50 transition-colors">
             <Clock className="h-4 w-4 mr-2 opacity-60 shrink-0" />
             <SelectValue placeholder="Era">
               {selectedEra ? (
@@ -318,7 +359,7 @@ export function SaintFilters({
 
         {/* Theme Filter */}
         <Select value={selectedTheme || 'all'} onValueChange={(v) => onThemeChange(v === 'all' ? null : v)}>
-          <SelectTrigger className="w-[230px] glass-panel border-[rgba(255,255,255,0.08)] text-[#F5F3EE] h-11 hover:border-[#C8A75E]/50 transition-colors">
+          <SelectTrigger className="w-full xl:w-[clamp(14rem,15.5vw,18rem)] glass-panel border-[rgba(255,255,255,0.08)] text-[#F5F3EE] h-11 hover:border-[#C8A75E]/50 transition-colors">
             <Sparkles className="h-4 w-4 mr-2 opacity-60 shrink-0" />
             <SelectValue placeholder="Theme">
               {selectedTheme ? (
@@ -330,28 +371,18 @@ export function SaintFilters({
           </SelectTrigger>
           <SelectContent className="max-h-[460px]">
             <SelectItem value="all">All Themes</SelectItem>
-            {THEME_CLUSTERS.map((cluster) => {
-              const [min, max] = cluster.range;
-              const clusterThemes = (allThemes || themes).filter(
-                (t) =>
-                  (t.display_order ?? 0) >= min &&
-                  (t.display_order ?? 0) <= max &&
-                  availableThemeIds.has(t.id)
-              );
-              if (clusterThemes.length === 0) return null;
-              return (
-                <SelectGroup key={cluster.label}>
-                  <SelectLabel className="text-[#C8A75E]/70 text-xs font-semibold uppercase tracking-widest py-1 leading-tight">
-                    {cluster.label}
-                  </SelectLabel>
-                  {clusterThemes.map((theme) => (
-                    <SelectItem key={theme.id} value={theme.id} className="text-sm">
-                      {theme.name}
-                    </SelectItem>
-                  ))}
-                </SelectGroup>
-              );
-            })}
+            {dynamicThemeClusters.map((cluster) => (
+              <SelectGroup key={cluster.label}>
+                <SelectLabel className="text-[#C8A75E]/70 text-xs font-semibold uppercase tracking-widest py-1 leading-tight">
+                  {cluster.label}
+                </SelectLabel>
+                {cluster.items.map((theme) => (
+                  <SelectItem key={theme.id} value={theme.id} className="text-sm">
+                    {theme.name}
+                  </SelectItem>
+                ))}
+              </SelectGroup>
+            ))}
           </SelectContent>
         </Select>
 

@@ -1,0 +1,221 @@
+[
+  {
+    "alternateNames": [
+      "Khwaja Banda Nawaz",
+      "Sayyid Muhammad al-Husayni Gisudaraz",
+      "Abu al-Fath Sadr al-Din Muhammad Husayni"
+    ],
+    "archiveId": "SSC-MPA-0327",
+    "biography": "Initiated in Delhi by Nasir al-Din Chiragh-i Dihli, Gesu Daraz settled in Bahmani Gulbarga around 1400, establishing the Deccan's premier Chishti center and scholarly corpus.",
+    "birthPlace": "Delhi, Delhi Sultanate (present-day India)",
+    "birthYear": 1321,
+    "birthYearApprox": false,
+    "burialLocation": "Dargah of Khwaja Banda Nawaz, Gulbarga (Kalaburagi), Karnataka, India",
+    "chronologyNote": "721–825 AH / 1321–1422 CE; departed Delhi in 1398 prior to Timur's invasion and settled in Bahmani Gulbarga around 1400 CE.",
+    "civilizationalImpacts": [
+      "Established Gulbarga as the preeminent Chishti spiritual center of the Bahmani Deccan.",
+      "Authored foundational Persian commentaries on classical Arabic Sufi manuals including Adab al-muridin.",
+      "Contributed to early Deccani vernacular Islamicate pedagogy alongside Persian and Arabic mystical prose."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1422,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Critique of Akbarian wahdat al-wujud",
+      "Primacy of experiential witness (shuhud)",
+      "Integration of sharia jurisprudence and tariqa",
+      "Regulated audition (sama') under strict adab"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Sufi Manual Commentary",
+          "note": "Comprehensive Persian supplement and commentary expanding on Abu al-Najib al-Suhrawardi's Adab al-muridin.",
+          "originalTitle": "خاتمہ آداب المریدین",
+          "title": "Khatima"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Mystical Exegesis",
+          "note": "Persian treatise structured into 114 nocturnal discourses offering esoteric commentary on Qur'anic verses and Prophetic traditions.",
+          "originalTitle": "اسمار الاسرار",
+          "title": "Asmar al-asrar"
+        },
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Epistolary Collection",
+          "note": "Collection of Persian letters addressing Sufi metaphysics, juristic observance, spiritual psychology, and critiques of Ibn 'Arabi.",
+          "originalTitle": "مکتوبات بندہ نواز",
+          "title": "Maktubat-i Banda Nawaz"
+        }
+      ],
+      "civilizationalInfluence": "Gesu Daraz transformed Gulbarga into the foremost Chishti ceremonial, pedagogical, and literary hub in southern India. By accepting royal land grants (inam) under the Bahmanis and establishing hereditary custodianship (sajjada-nashini) at his dargah, he reshaped Chishti institutional organization in the Deccan while leaving one of medieval South Asia's largest Persian and Arabic Sufi textual corpora.",
+      "contemporaryRelevance": "His dargah in Kalaburagi (Gulbarga) remains one of South India's most active pilgrimage and educational centers, housing an extensive manuscript library while his writings serve historians studying pre-Sirhindi critiques of Ibn 'Arabi, Deccani Sufism, and Bahmani state-Sufi relations.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Authored Malfuzat and Biographical Record",
+          "name": "Sayyid Muhammad Akbar Husayni",
+          "relationship": "Eldest son (d. 1409), senior scholar-disciple, and compiler of the malfuzat Jawami' al-kalim",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary Hagiographical Testimony",
+          "name": "Muhammad 'Ali Samani",
+          "relationship": "Disciple and author of the early Persian biography Siyar-i Muhammadi (completed 1427)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Institutional and Biographical Record",
+          "name": "Sayyid Asghar Husayni",
+          "relationship": "Son and hereditary successor (sajjada-nashin) who consolidated the Gulbarga khanaqah",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Two major historical questions surround his legacy: first, Delhi Chishti accounts (such as Akhbar al-akhyar) state that Nasir al-Din Chiragh-i Dihli ordered his inherited regalia buried with him rather than passing sole paramount succession to any single khalifa, whereas Gulbarga sources present Gesu Daraz as principal heir; second, philological scholarship (Mahmud Sherani, Richard Eaton, Carl Ernst) has demonstrated that Dakhni prose works traditionally ascribed to him, notably Mi'raj al-'ashiqin, reflect later sixteenth- or seventeenth-century linguistic strata.",
+        "historicalEvidence": "Firmly attested through contemporary malfuzat (Jawami' al-kalim, compiled 1399–1400), Muhammad 'Ali Samani's Siyar-i Muhammadi (1427), Bahmani chronicle accounts by Firishta and Tabataba, surviving architectural inscriptions in Gulbarga, and scores of extant Persian and Arabic manuscripts.",
+        "philosophicalCommentary": "Two centuries before Ahmad Sirhindi, Gesu Daraz articulated an influential Hanafi-maturing Chishti critique of Ibn 'Arabi's Fusus al-hikam, arguing that ontological monism risked blurring the distinction between Creator and creation and favoring experiential witnessing (shuhud) anchored in juristic compliance.",
+        "traditionalNarrative": "Deccani hagiography venerates him as Sultan al-Mashayikh's spiritual heir whose epithet 'Gesu Daraz' ('Long-Locked') originated when his long hair caught in the palanquin ropes of his master Nasir al-Din Chiragh-i Dihli, which he endured silently out of reverent etiquette (adab)."
+      },
+      "extendedBiography": "Born in Delhi in 1321 to a Husayni Sayyid family, Sayyid Muhammad Husayni spent his youth in Daulatabad before returning to Delhi as a disciple of Nasir al-Din Mahmud Chiragh-i Dihli (d. 1356). After his master's death, he taught jurisprudence, hadith, and classical Sufi texts in Delhi for four decades. Leaving Delhi before Timur's 1398 invasion, he traveled through Gujarat and settled around 1400 in Gulbarga, capital of the Bahmani Sultanate.\n\nIn Gulbarga, Sultan Firuz Shah Bahmani initially patronized him before courtly friction shifted royal favor prior to Ahmad Shah I's accession. Gesu Daraz authored Persian and Arabic commentaries, critiqued Ibn 'Arabi's ontology, and institutionalized hereditary Chishti succession before dying in 1422.",
+      "historicalControversies": "Gesu Daraz engaged in sharp doctrinal polemics against uncritical adherents of Ibn 'Arabi's Fusus al-hikam, opposing ontological formulations that appeared to compromise strict prophetic law, while defending Chishti musical audition (sama') against literalist jurists at the Bahmani court. Politically, his strained relations with Sultan Firuz Shah Bahmani culminated in his relocation outside the Gulbarga fort and his endorsement of Firuz's brother Ahmad Shah I, departing from early Delhi Chishti aloofness from royal succession politics.",
+      "majorTeachings": [
+        "Strict harmonization of Hanafi jurisprudence (sharia), inner ethical discipline (tariqa), and contemplative realization (haqiqa).",
+        "Rejection of radical monistic interpretations of Ibn 'Arabi in favor of witnessing divine unity while preserving Creator-creature distinction.",
+        "Defense of spiritual audition (sama') and prostration of reverence under rigorous conditions of ritual purity, qualified participants, and adab."
+      ],
+      "manuscriptsTextualHeritage": "Gesu Daraz was among the most prolific writers in Chishti history, credited in Siyar-i Muhammadi with over a hundred treatises and commentaries in Persian and Arabic, including glosses on al-Qushayri's Risala, al-Suhrawardi's Adab al-muridin, 'Ayn al-Qudat Hamadani's Tamhidat, and Ibn al-Farid's poetry, many preserved at the Banda Nawaz library and Hyderabad archives. Although long celebrated as the earliest prose author in Dakhni Urdu via tracts such as Mi'raj al-'ashiqin, modern linguistic historians generally date extant Dakhni texts attributed to him to later Deccani Chishti circles.",
+      "philosophicalContributions": [
+        "Formulated an early South Asian Sufi critique of Akbarian wahdat al-wujud that anticipated later Mujaddidi debates on wahdat al-shuhud.",
+        "Synthesized Khurasani love-mysticism ('Ayn al-Qudat Hamadani and Ahmad Ghazali) with Baghdad-Delhi sober legalism through systematic Persian commentary."
+      ],
+      "primarySources": [
+        {
+          "citation": "Sayyid Muhammad Akbar Husayni, Jawami' al-kalim (recorded 802–803/1399–1400)",
+          "note": "Primary Persian malfuzat documenting Gesu Daraz's teachings during his journey from Delhi to Gulbarga.",
+          "sourceType": "Malfuzat (Recorded Discourses)"
+        },
+        {
+          "citation": "Muhammad 'Ali Samani, Siyar-i Muhammadi (completed 830/1427)",
+          "note": "Earliest comprehensive biography composed in Gulbarga five years after the master's death.",
+          "sourceType": "Contemporary Sufi Biography"
+        },
+        {
+          "citation": "'Abd al-Haqq Muhaddith Dihlavi, Akhbar al-akhyar fi asrar al-abrar",
+          "note": "Authoritative sixteenth-century Mughal biographical compendium preserving Delhi Chishti traditions regarding his succession.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Syed Shah Khusro Hussaini",
+          "publication": "Kitab Bhavan",
+          "title": "Sayyid Muhammad al-Husayni-i Gisudaraz: On Sufism",
+          "year": "1983"
+        },
+        {
+          "author": "Richard M. Eaton",
+          "publication": "Princeton University Press",
+          "title": "Sufis of Bijapur, 1300–1700: Social Roles of Sufis in Medieval India",
+          "year": "1978"
+        },
+        {
+          "author": "Carl W. Ernst",
+          "publication": "State University of New York Press",
+          "title": "Eternal Garden: Mysticism, History, and Politics at a South Asian Sufi Center",
+          "year": "1992"
+        }
+      ],
+      "spiritualPractices": [
+        "Regulated Chishti audition (sama') restricted to spiritually prepared initiates observing strict rules of comportment.",
+        "Graduated recollection (dhikr), breath control (pas-i anfas), and forty-day seclusion (chilla) modeled on the Nizami-Chishti curriculum."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Malfuzat and Biographical Consensus",
+          "name": "Nasir al-Din Mahmud Chiragh-i Dihli",
+          "relationship": "Initiating Chishti-Nizami shaykh in Delhi under whom Gesu Daraz trained and received khilafa",
+          "slug": "nasiruddin-chiragh-dehlavi"
+        },
+        {
+          "evidenceType": "Biographical Record",
+          "name": "Sayyid Yusuf Husayni (Raju Qattal)",
+          "relationship": "Father (d. 1331) and disciple of Nizam al-Din Awliya who shaped his early Chishti upbringing",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Nizam al-Din Awliya -> Nasir al-Din Mahmud Chiragh-i Dihli -> Sayyid Muhammad Husayni Gesu Daraz -> Sayyid Muhammad Akbar Husayni & Gulbarga Chishti successors",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya (Deccan Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Khwaja Banda Nawaz Gesu Daraz",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Transplanted institutional Chishti authority from Delhi to Gulbarga, anchoring the order across the Bahmani Deccan.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Senior khalifa of Nasir al-Din Mahmud Chiragh-i Dihli; scope of his claim to paramount regalia succession was debated in Delhi sources.",
+        "isDisputed": false,
+        "role": "Senior Khalifa",
+        "slug": "nizamiyya"
+      }
+    ],
+    "name": "Sayyid Muhammad Husayni (Banda Nawaz Gesu Daraz)",
+    "originalScriptName": "سید محمد حسینی بندہ نواز گیسودراز",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Jawami' al-kalim (Malfuzat compiled by Sayyid Muhammad Akbar Husayni)",
+      "Khatima (Persian supplement and commentary on Adab al-muridin)",
+      "Maktubat-i Banda Nawaz (Collected Persian epistles)",
+      "Siyar-i Muhammadi (Biography by Muhammad 'Ali Samani)"
+    ],
+    "regionSlug": "deccan-gulbarga",
+    "residenceCenters": [
+      "Delhi",
+      "Daulatabad",
+      "Gulbarga"
+    ],
+    "shortSummary": "Principal Chishti-Nizami master of the Deccan, prolific multilingual author, and critic of Ibn 'Arabi's ontology in Gulbarga.",
+    "slug": "banda-nawaz-gesu-daraz",
+    "teachingCenters": [
+      "Delhi",
+      "Gulbarga"
+    ],
+    "themes": [
+      "wahdat-al-shuhud",
+      "silsila-lineage-transmission",
+      "sama-sacred-music",
+      "jurisprudence-fiqh",
+      "vernacular-mystical-literature"
+    ],
+    "transmissionNotes": [
+      "Received Chishti-Nizami khilafa from Nasir al-Din Chiragh-i Dihli in Delhi.",
+      "Transmitted Chishti authority to the Bahmani Deccan via hereditary sajjada succession."
+    ],
+    "transmissionRoleLabel": "Principal Chishti-Nizami Custodian of the Deccan",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

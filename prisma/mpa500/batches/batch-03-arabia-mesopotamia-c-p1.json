@@ -1,0 +1,1160 @@
+[
+  {
+    "alternateNames": [
+      "Diya al-Din Abd al-Qahir ibn Abd Allah al-Suhrawardi",
+      "Abd al-Qahir al-Suhrawardi"
+    ],
+    "archiveId": "SSC-MPA-0159",
+    "biography": "Diya al-Din Abu al-Najib al-Suhrawardi (1097–1168) taught Shafi'i law at the Baghdad Nizamiyya while directing a major Tigris ribat, laying the institutional and ethical foundations of the Suhrawardiyya.",
+    "birthPlace": "Suhraward, Jibal (Persia)",
+    "birthYear": 1097,
+    "birthYearApprox": false,
+    "burialLocation": "Ribat of Abu al-Najib, West Bank of the Tigris, Baghdad",
+    "chronologyNote": "490–563 AH",
+    "civilizationalImpacts": [
+      "Authored Kitab Adab al-Muridin, the foundational rulebook for medieval ribat and khanaqah novices.",
+      "Institutionalized lay affiliation (mutashabbihun) linking urban guilds and scholars to Sufi lodges."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1168,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Adab of communal Sufi discipleship",
+      "Harmonization of Shafi'i fiqh and tasawwuf",
+      "Rukhsa (dispensation) for lay affiliates",
+      "Disciplined spiritual audition (sama')"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Unanimously Attested",
+          "genre": "Sufi Rulebook & Manual of Etiquette",
+          "note": "Critically edited by Menahem Milson (1978) and translated as A Sufi Rule for Novices (1975).",
+          "originalTitle": "كتاب آداب المريدين",
+          "title": "Kitab Adab al-Muridin"
+        },
+        {
+          "attributionStatus": "Attested in Classical Bibliographies",
+          "genre": "Theological Commentary",
+          "note": "Concise mystical-theological exposition on the ninety-nine Divine Names.",
+          "originalTitle": "شرح الأسماء الحسنى",
+          "title": "Sharh al-Asma al-Husna"
+        }
+      ],
+      "civilizationalInfluence": "By codifying the daily conduct, travel norms, companionship rules, and legal dispensations (rukhas) of lodge life, Abu al-Najib bridged academic Shafi'i jurisprudence and organized tariqa life. His disciples carried his pedagogy eastward into Persia and Khwarazm—forming the nucleus of the Kubrawiyya—and through his nephew Umar al-Suhrawardi across Iraq, Anatolia, and South Asia.",
+      "contemporaryRelevance": "Kitab Adab al-Muridin remains a primary text in modern academic studies of Sufi institutionalization, practical ethics, and the sociology of lay participation in medieval Islamic spiritual associations.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested & Genealogical Consensus",
+          "name": "Shihab al-Din Umar al-Suhrawardi",
+          "relationship": "Nephew, student in jurisprudence and tasawwuf, and institutional consolidator of the Suhrawardiyya",
+          "slug": "shihab-al-din-umar-al-suhrawardi"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Ammar ibn Yasir al-Bidlisi",
+          "relationship": "Direct Sufi disciple and principal master of Najm al-Din Kubra",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Ismail al-Qasri",
+          "relationship": "Initiated khirqa transmitter in Khuzistan who invested Najm al-Din Kubra",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the extent to which Abu al-Najib consciously intended to found a distinct named brotherhood versus providing a universal Shafi'i-Sufi rule later consolidated into the Suhrawardiyya by his nephew Umar.",
+        "historicalEvidence": "Well documented in twelfth- and thirteenth-century Baghdad chronicles and Shafi'i biographical dictionaries (Ibn al-Najjar, Ibn Khallikan, al-Subki, al-Dhahabi), confirming his Nizamiyya lectureship (1150–1152), his ribat sanctuary on the Tigris, and his pilgrimage journey arrested at Damascus in 1162 due to Crusader hostilities.",
+        "philosophicalCommentary": "His systematic treatment of rukhsa (dispensation) legitimized a tiered spiritual community where non-celibate urban earners could participate in Sufi ethics without abandoning family or trade.",
+        "traditionalNarrative": "Sufi hagiographies celebrate his ribat as an inviolable sanctuary where even individuals fleeing caliphal or sultanic wrath underwent moral repentance under his protection."
+      },
+      "extendedBiography": "Born in Suhraward in western Persia, Diya al-Din Abd al-Qahir Abu al-Najib al-Suhrawardi migrated to Baghdad to study Shafi'i jurisprudence and hadith at the Nizamiyya college. Drawn toward contemplative withdrawal, he abandoned academic ambition for spiritual training under Ahmad al-Ghazali and Hammad al-Dabbas before establishing a renowned ribat on the west bank of the Tigris that served both ascetic residents and refuge-seekers.\n\nLater recalled to lecture at the Nizamiyya in 1150, Abu al-Najib exemplified the synthesis of Sunni legal scholarship and organized khanaqah discipline. Through his manual Adab al-Muridin and his formation of disciples such as his nephew Shihab al-Din Umar al-Suhrawardi, Ammar al-Bidlisi, and Abu al-Fadl al-Baghdadi, he anchored both the Suhrawardiyya and the nascent Kubrawiyya lineages.",
+      "historicalControversies": "Abu al-Najib occasionally faced political friction when offering sanctuary in his ribat to officials out of favor with Seljuk or Abbasid authorities, and his carefully bounded permission for spiritual audition (sama') under strict ethical conditions drew scrutiny from stricter Baghdad Hanbali jurists.",
+      "majorTeachings": [
+        "Outward comportment (adab) mirrors and stabilizes inward spiritual states (ahwal) within communal lodge life.",
+        "Spiritual seekers must ground every supererogatory austerity in rigorous observance of Sunni prophetic law.",
+        "Lay affiliates (mutashabbihun) who support and imitate the Sufis share legitimately in the spiritual baraka of the path through calibrated dispensations (rukhas)."
+      ],
+      "manuscriptsTextualHeritage": "Kitab Adab al-Muridin survives in numerous manuscripts across Istanbul, Cairo, Berlin, and Jerusalem, and attracted major Persian translations and commentaries in South Asia, including works by Chishti and Suhrawardi masters such as Gisudaraz of Gulbarga.",
+      "philosophicalContributions": [
+        "Formulated a legal-ethical theory of spiritual dispensations (rukhas) integrating householders into Sufi communal discipline.",
+        "Systematized the correspondence between external social etiquette, juristic norms, and interior purification of the ego-soul."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu al-Najib al-Suhrawardi, Kitab Adab al-Muridin, ed. Menahem Milson (Jerusalem: Institute of Asian and African Studies, 1978).",
+          "note": "Critical Arabic edition of his primary Sufi manual.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Ibn Khallikan, Wafayat al-A'yan wa-Anba Abna al-Zaman, ed. Ihsan Abbas (Beirut: Dar Sadir, 1968–1972).",
+          "note": "Early biographical entry documenting his Baghdad career, ribat, and chronology.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        },
+        {
+          "citation": "Taj al-Din al-Subki, Tabaqat al-Shafi'iyya al-Kubra, ed. Mahmud Muhammad al-Tanahi and Abd al-Fattah al-Hulw (Cairo, 1964–1976).",
+          "note": "Records his Shafi'i hadith transmission and Nizamiyya teaching appointment.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Menahem Milson",
+          "publication": "Harvard University Press",
+          "title": "A Sufi Rule for Novices: Kitab Adab al-Muridin of Abu al-Najib al-Suhrawardi",
+          "year": "1975"
+        },
+        {
+          "author": "Erik S. Ohlander",
+          "publication": "Routledge",
+          "title": "Sufism in an Age of Transition: Umar al-Suhrawardi and the Rise of the Islamic Mystical Brotherhoods",
+          "year": "2008"
+        },
+        {
+          "author": "Ian Richard Netton",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "al-Suhrawardi, Abu 'l-Nadjib",
+          "year": "1997"
+        }
+      ],
+      "spiritualPractices": [
+        "Regulated communal companionship (suhba) and service (khidma) within the ribat under explicit ethical rules.",
+        "Conditioned spiritual audition (sama') governed by right time, place, and brethren (zaman, makan, ikhwan)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Ahmad al-Ghazali",
+          "relationship": "Initiating Sufi master in Baghdad who directed his turn from academic careerism to contemplative retreat",
+          "slug": "ahmad-al-ghazali"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Wajih al-Din Umar ibn Muhammad al-Suhrawardi",
+          "relationship": "Paternal uncle, early mentor, and ribat master in Baghdad",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Hammad al-Dabbas",
+          "relationship": "Baghdad spiritual master consulted during his formative ascetic period",
+          "slug": "hammad-al-dabbas"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Junayd al-Baghdadi -> Mumshad al-Dinawari -> Muhammad ibn Ammuwayh al-Bakri -> Wajih al-Din Umar al-Suhrawardi & Ahmad al-Ghazali -> Abu al-Najib al-Suhrawardi -> Shihab al-Din Umar al-Suhrawardi",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Suhrawardiyya"
+        },
+        {
+          "chainSummary": "Abu al-Najib al-Suhrawardi -> Ammar al-Bidlisi & Ismail al-Qasri -> Najm al-Din Kubra",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Kubrawiyya Precursor Chain"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Diya al-Din",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous twelfth-century founder whose Baghdad ribat and rulebook anchored the Suhrawardi order later expanded by his nephew Shihab al-Din Umar.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "Abu al-Najib al-Suhrawardi",
+    "originalScriptName": "أبو النجيب السهروردي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Kitab Adab al-Muridin (ed. Menahem Milson)",
+      "Taj al-Din al-Subki, Tabaqat al-Shafi'iyya al-Kubra",
+      "Ibn Khallikan, Wafayat al-A'yan"
+    ],
+    "regionSlug": "baghdad-eiw",
+    "residenceCenters": [
+      "Suhraward",
+      "Baghdad",
+      "Isfahan"
+    ],
+    "shortSummary": "Twelfth-century Shafi'i jurist and Baghdad ribat master who founded the Suhrawardi lineage and codified Sufi communal etiquette.",
+    "slug": "abu-al-najib-al-suhrawardi",
+    "teachingCenters": [
+      "Baghdad"
+    ],
+    "themes": [
+      "adab-spiritual-etiquette",
+      "khanaqah-ribat-institutions",
+      "institutional-orders",
+      "jurisprudence-fiqh",
+      "sama-sacred-music"
+    ],
+    "transmissionNotes": [
+      "Initiated by Ahmad al-Ghazali and trained his nephew Shihab al-Din Umar al-Suhrawardi.",
+      "Trained Ammar al-Bidlisi and Ismail al-Qasri, direct masters of Najm al-Din Kubra."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Suhrawardiyya & Author of Adab al-Muridin",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu Abd Allah al-Husayn ibn Isa al-Hasani al-Mawsili",
+      "al-Husayn ibn Isa Qadib al-Ban"
+    ],
+    "archiveId": "SSC-MPA-0160",
+    "biography": "Abu Abd Allah al-Husayn ibn Isa, called Qadib al-Ban (1079–1177), was a Mosul Hasani contemplative famed for ecstatic states (ahwal) and spiritual fellowship with Abd al-Qadir al-Jilani.",
+    "birthPlace": "Mosul, Jazira (Iraq)",
+    "birthYear": 1079,
+    "birthYearApprox": false,
+    "burialLocation": "Outside Bab Sinjar, Mosul, Iraq",
+    "chronologyNote": "471–573 AH",
+    "civilizationalImpacts": [
+      "Became an enduring archetype of ecstatic sanctity (jadhb) across Iraqi and Mamluk Sufi literature.",
+      "His Mosul shrine outside Bab Sinjar anchored local devotional topography in the Jazira for centuries."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1177,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Majdhub-salik ecstatic absorption",
+      "Malamati concealment through unconventional states",
+      "Inward witnessing of Prophetic presence"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Qadib al-Ban came to embody the northern Iraqi pole of charismatic, ecstatic sainthood alongside Abd al-Qadir al-Jilani and Adi ibn Musafir. Through Ibn Arabi's discussions in al-Futuhat al-Makkiyya, he entered philosophical Sufism as an exemplar of saints possessing spiritual mastery over imagined and sensory forms (tasarruf).",
+      "contemporaryRelevance": "Studied in contemporary historiography of Iraqi Sufism and shrine culture, particularly following the 2014 destruction and subsequent heritage documentation of Mosul's medieval saintly mausolea.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Oral Report Attested in Ibn Arabi's Futuhat",
+          "name": "Ahmad ibn Iqbal al-Mawsili",
+          "relationship": "Mosul companion and eye-witness transmitter of his states to Ibn Arabi",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later hagiographical compilations attribute extravagant antinomian testing miracles to Qadib al-Ban to illustrate inward purity behind outward irregularity; critical historians distinguish these Mamluk-Ottoman tropes from earlier twelfth-century Iraqi memories.",
+        "historicalEvidence": "Ibn Arabi visited Mosul in 601 AH / 1204–1205 CE—less than three decades after Qadib al-Ban's death—and recorded first-hand accounts from contemporaries who knew him personally, establishing his historicity in twelfth-century Mosul.",
+        "philosophicalCommentary": "In Akbarian hagiology, Qadib al-Ban represents the saint invested with the science of imaginalization (tamaththul), capable of manifesting in multiple forms according to the spiritual preparedness of observers.",
+        "traditionalNarrative": "Qadiri and Egyptian tabaqat (al-Shattanawfi, al-Sha'rani) depict him as a devoted Hasani sharif invested by Abd al-Qadir al-Jilani, ranking among the four spiritual poles (awtad) or substitutes (abdal) of his age."
+      },
+      "extendedBiography": "Abu Abd Allah al-Husayn ibn Isa al-Hasani, nicknamed Qadib al-Ban ('Slender Willow Branch') for his gaunt ascetic physique, belonged to the twelfth-century circle of Iraqi contemplatives linking Baghdad and the Jazira. Born in Mosul to a Sharifian family, he received spiritual investiture from Abd al-Qadir al-Jilani and associated closely with Adi ibn Musafir and Abu al-Su'ud ibn al-Shibli.\n\nRemembered in classical Sufi memory as an enraptured contemplative (majdhub) whose inward sobriety remained veiled beneath ecstatic states, Qadib al-Ban left no written treatises. His spiritual stature was preserved shortly after his death by Ibn Arabi—who received direct testimonies about his marvels and inward rank during his 1204 stay in Mosul—and later canonized in the hagiographical collections of al-Shattanawfi and al-Sha'rani.",
+      "historicalControversies": "Exoteric jurists such as Ibn Taymiyya criticized popular stories surrounding ecstatic figures like Qadib al-Ban—specifically tales claiming apparent neglect of outward ritual stood for hidden sanctity—while Sufi apologists like al-Sha'rani defended him by interpreting such reports through spiritual veilings or hagiographical interpolation.",
+      "majorTeachings": [
+        "True sanctity may conceal itself beneath apparent eccentricity or social marginality to repel worldly praise.",
+        "Ecstatic attraction (jadhba) draws the heart directly into divine presence while inward allegiance to the Prophet remains intact.",
+        "Spiritual perception penetrates beyond outward appearances to recognize the hidden hierarchy of God's friends (awliya)."
+      ],
+      "manuscriptsTextualHeritage": "Qadib al-Ban left no authored writings; his sayings, biographical episodes, and spiritual rank survive exclusively through oral transmissions recorded in Ibn Arabi's al-Futuhat al-Makkiyya, al-Shattanawfi's Bahjat al-Asrar, and later Mamluk-Ottoman manaqib manuscripts.",
+      "philosophicalContributions": [
+        "Provided a foundational case study for Ibn Arabi's metaphysics of imaginal manifestation (tamaththul) in human saints.",
+        "Exemplified the medieval Iraqi typology of the enraptured saint (majdhub) integrated within orthodox Qadiri memory."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhyi al-Din Ibn Arabi, al-Futuhat al-Makkiyya (Cairo: Dar al-Kutub al-Arabiyya al-Kubra, 1911).",
+          "note": "Earliest literary testimony to Qadib al-Ban based on informants interviewed by Ibn Arabi in Mosul in 1204 CE.",
+          "sourceType": "Primary Sufi Compendium"
+        },
+        {
+          "citation": "Ali ibn Yusuf al-Shattanawfi, Bahjat al-Asrar wa-Ma'din al-Anwar fi Manaqib Abd al-Qadir al-Jilani (Cairo, 1887).",
+          "note": "Preserves Iraqi Qadiri traditions linking Qadib al-Ban with Abd al-Qadir al-Jilani and Adi ibn Musafir.",
+          "sourceType": "Hagiographical Biography (Manaqib)"
+        },
+        {
+          "citation": "Abd al-Wahhab al-Sha'rani, al-Tabaqat al-Kubra (Lawaqih al-Anwar fi Tabaqat al-Akhyar) (Cairo, 1954).",
+          "note": "Canonical Mamluk-early Ottoman biographical entry defending his sanctity and ecstatic states.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Claude Addas",
+          "publication": "Islamic Texts Society",
+          "title": "Quest for the Red Sulphur: The Life of Ibn Arabi",
+          "year": "1993"
+        },
+        {
+          "author": "Michael Winter",
+          "publication": "E.J. Brill",
+          "title": "Society and Religion in Early Ottoman Egypt: Studies in the Writings of Abd al-Wahhab al-Sha'rani",
+          "year": "1982"
+        },
+        {
+          "author": "Jacqueline Chabbi",
+          "publication": "Studia Islamica",
+          "title": "Abd al-Kadir al-Djilani, personnage historique: quelques éléments de biographie",
+          "year": "1973"
+        }
+      ],
+      "spiritualPractices": [
+        "Prolonged solitary wandering in desert and riverine outskirts of Mosul in perpetual absorption (istighraq).",
+        "Malamati self-concealment designed to deflect public veneration and worldly patronage."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Hagiographical Consensus",
+          "name": "Abd al-Qadir al-Jilani",
+          "relationship": "Baghdad Hanbali-Sufi master credited with investing him with the khirqa and spiritual companionship",
+          "slug": "abd-al-qadir-al-jilani"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu al-Naja Salim al-Mawsili",
+          "relationship": "Early Iraqi ascetic mentor mentioned in Mosul Sufi traditions",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Sa'id al-Mubarak al-Makhzumi -> Abd al-Qadir al-Jilani -> Qadib al-Ban al-Mawsili",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Qadiriyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Abu Abd Allah",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Remembered in Iraqi and Egyptian Qadiri sources as an intimate spiritual associate and khirqa recipient of Abd al-Qadir al-Jilani in Mosul.",
+        "isDisputed": true,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Qadib al-Ban al-Mawsili",
+    "originalScriptName": "قضيب البان الموصلي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Ibn Arabi, al-Futuhat al-Makkiyya (Mosul reports)",
+      "al-Shattanawfi, Bahjat al-Asrar",
+      "Abd al-Wahhab al-Sha'rani, al-Tabaqat al-Kubra"
+    ],
+    "regionSlug": "mosul-jazira",
+    "residenceCenters": [
+      "Mosul",
+      "Baghdad"
+    ],
+    "shortSummary": "Twelfth-century Hasani ascetic and ecstatic contemplative of Mosul closely linked in Iraqi hagiography to Abd al-Qadir al-Jilani.",
+    "slug": "qadib-al-ban-al-mawsili",
+    "teachingCenters": [
+      "Mosul"
+    ],
+    "themes": [
+      "fana-baqa",
+      "maqamat-ahwal",
+      "malamati-self-effacement",
+      "wilayah-sainthood"
+    ],
+    "transmissionNotes": [
+      "Invested with the Sufi khirqa by Abd al-Qadir al-Jilani and Adi ibn Musafir in Iraq.",
+      "Venerated by Ibn Arabi through accounts received from Mosul companion Ahmad ibn Iqbal."
+    ],
+    "transmissionRoleLabel": "Ecstatic Contemplative Saint of Mosul & Qadiri Associate",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Arslan ibn Ya'qub ibn Abd al-Rahman al-Ja'bari",
+      "Shaykh Raslan al-Dimashqi"
+    ],
+    "archiveId": "SSC-MPA-0161",
+    "biography": "Arslan ibn Ya'qub al-Ja'bari al-Dimashqi (d. ca. 1160) worked as a sawyer in Zengid Damascus while leading an ascetic circle and composing his influential treatise on experiential divine unity (tawhid).",
+    "birthPlace": "Qal'at Ja'bar, Euphrates Valley (Syria)",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Khalidiyya Cemetery near Bab Tuma, Damascus",
+    "chronologyNote": "d. ca. 555 AH / 1160 CE (biographical sources variously cite 541, 555, or shortly after 560 AH)",
+    "civilizationalImpacts": [
+      "Established a lasting Damascene tradition of commentary on experiential tawhid and self-annihilation.",
+      "Venerated under Zengid and Ayyubid rule as spiritual protector (hami al-Sham) of Damascus."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1160,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Experiential tawhid and effacement of self-agency",
+      "Hidden polytheism (shirk khafi) of ego-reliance",
+      "Artisan manual labor paired with perpetual dhikr",
+      "Correlation of shari'a discipline and haqiqa"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Unanimously Attested",
+          "genre": "Mystical Aphoristic Epistle",
+          "note": "Concise masterpiece on experiential divine unity and hidden shirk, commented upon across eight centuries.",
+          "originalTitle": "رسالة في التوحيد (الرسالة الأرسلانية)",
+          "title": "Risala fi al-Tawhid"
+        }
+      ],
+      "civilizationalInfluence": "Shaykh Arslan anchored urban Syrian Sufism during the Crusader-era renewal under Nur al-Din Zengid, uniting artisan humility, frontier vigilance, and spare metaphysical clarity. His Risala fi al-Tawhid became a curricular bridge between early Junaydian sobriety and later Akbarian and Shadhili commentaries in the Levant and Egypt.",
+      "contemporaryRelevance": "Still invoked in Damascene devotional hymns and taught across traditional Levantine and Azhari circles through the commentaries of Zakariyya al-Ansari and Abd al-Ghani al-Nabulusi.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu al-Bayan Naba ibn Muhammad al-Qurashi (Ibn al-Hawrani)",
+          "relationship": "Contemporary Damascene Sufi associate and close spiritual interlocutor",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Commentators interpreted the Risala through two complementary lenses: jurist-Sufis like Zakariyya al-Ansari and Ibn Raslan al-Ramli read it through Junaydian ethical annihilation of ego-agency, whereas Abd al-Ghani al-Nabulusi expounded it through Akbarian unity of being (wahdat al-wujud).",
+        "historicalEvidence": "Attested in Syrian topographical and biographical histories (Ibn Kathir, al-Nu'aymi, Ibn Tulun), locating his sawyer's workshop, his small mosque near Bab Tuma, and his career during the reign of Nur al-Din Mahmud ibn Zangi.",
+        "philosophicalCommentary": "His famous opening maxim—'All of you is polytheism (kulluka shirk); you only realize tawhid when you pass away from yourself'—crystallized Sufi critiques of subtle egoic causality.",
+        "traditionalNarrative": "Popular Damascene memory hails him as Hami al-Sham ('Protector of Damascus'), crediting his nocturnal vigils and spiritual guardianship with defending the city against Frankish invasion."
+      },
+      "extendedBiography": "Originating from Qal'at Ja'bar on the Euphrates, Arslan ibn Ya'qub migrated to Damascus during the Zengid era and earned a modest livelihood as a wood-sawyer, dividing his wages among charity, personal sustenance, and pious upkeep. Seeking anonymity behind manual craft, he trained under the Damascene master Abu Amir al-Mu'addib and established a small masjid and ribat near Bab Tuma during the reign of Nur al-Din Mahmud.\n\nAlthough reticent in public, Shaykh Arslan composed a terse, crystalline epistle, Risala fi al-Tawhid, diagnosing reliance on secondary causes and egoic agency as subtle polytheism (shirk khafi). Revered by Damascenes as the city's spiritual guardian, his epistle became a staple of Levantine and Egyptian Sufi pedagogy, attracting authoritative commentaries from Zakariyya al-Ansari, Alwan al-Hamawi, and Abd al-Ghani al-Nabulusi.",
+      "historicalControversies": "While Shaykh Arslan's personal asceticism and adherence to Sunni law commanded broad respect in Damascus, certain elliptical formulations in Risala fi al-Tawhid regarding total effacement of human agency required careful theological glossing by Ash'ari and Shafi'i commentators to prevent quietist or monist misreadings.",
+      "majorTeachings": [
+        "So long as the seeker attributes autonomous existence or causal efficacy to the ego-self, subtle polytheism (shirk khafi) persists.",
+        "The sacred law (shari'a) disciplines the lower soul toward sincerity, while spiritual reality (haqiqa) reveals God alone as the sole true Agent.",
+        "Earning one's bread through honest manual labor safeguards spiritual independence and humility."
+      ],
+      "manuscriptsTextualHeritage": "Manuscripts of Risala fi al-Tawhid and over a dozen classical commentaries—including Fath al-Rahman by Zakariyya al-Ansari, Sharh Risalat Arslan by Alwan al-Hamawi, and Khamrat al-Han by Abd al-Ghani al-Nabulusi—are preserved in the Zahiriyya collection (Damascus), Cairo, Berlin, and Princeton.",
+      "philosophicalContributions": [
+        "Articulated an aphoristic phenomenology of secondary causation, distinguishing outward ethical responsibility from inward ontological dependence on God.",
+        "Synthesized early Baghdadi fana doctrine into a portable aphoristic text adaptable to both Ash'ari kalam and Akbarian metaphysics."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shaykh Arslan al-Dimashqi, Risala fi al-Tawhid, edited with commentaries by Izza Hasan (Damascus: Matba'at al-Taraqqi, 1969).",
+          "note": "Critical Damascus edition assembling the epistle alongside classical Syrian and Egyptian commentaries.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Alwan ibn Atiyya al-Hamawi, Sharh Risalat al-Shaykh Arslan fi al-Tawhid, ed. Izza Hasan (Damascus, 1969).",
+          "note": "Major sixteenth-century Syrian Sufi commentary preserving biographical traditions on Shaykh Arslan.",
+          "sourceType": "Primary Sufi Commentary & Biography"
+        },
+        {
+          "citation": "Abd al-Ghani al-Nabulusi, Khamrat al-Han wa-Rannat al-Alhan fi Sharh Risalat al-Shaykh Arslan (Damascus).",
+          "note": "Influential Ottoman-era Damascene metaphysical exposition of Shaykh Arslan's treatise.",
+          "sourceType": "Primary Sufi Commentary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Eric Geoffroy",
+          "publication": "Institut Français de Damas",
+          "title": "Le soufisme en Égypte et en Syrie sous les derniers Mamelouks et les premiers Ottomans",
+          "year": "1995"
+        },
+        {
+          "author": "Daniella Talmon-Heller",
+          "publication": "Brill",
+          "title": "Islamic Piety in Medieval Syria: Mosques, Cemeteries and Sermons under the Zangids and Ayyubids (1146–1260)",
+          "year": "2007"
+        },
+        {
+          "author": "Louis Pouzet",
+          "publication": "Dar el-Machreq",
+          "title": "Damas au VIIe/XIIIe siècle: vie et structures religieuses d'une métropole islamique",
+          "year": "1988"
+        }
+      ],
+      "spiritualPractices": [
+        "Rhythmic coordination of silent and vocal invocation (dhikr) with the physical strokes of wood-sawing.",
+        "Threefold division of daily artisan wages into alms for the poor, modest sustenance, and mosque maintenance."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu Amir al-Mu'addib al-Dimashqi",
+          "relationship": "Primary spiritual guide in Damascus who initiated him into ascetic self-effacement and dhikr",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Levantine Ascetic Circle -> Abu Amir al-Mu'addib -> Shaykh Arslan al-Dimashqi -> Damascene Commentary Tradition (Ibn Raslan, Zakariyya al-Ansari, al-Hamawi, al-Nabulusi)",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Formative Levantine Sufi Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Imam al-Salikin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Operated as an independent Zengid-era Damascene master just as named orders were emerging; later claimed retrospectively in Rifa'i and Qadiri Levantine chains.",
+        "isDisputed": false,
+        "role": "Independent Urban Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Shaykh Arslan al-Dimashqi",
+    "originalScriptName": "الشيخ أرسلان الدمشقي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Shaykh Arslan al-Dimashqi, Risala fi al-Tawhid",
+      "Alwan al-Hamawi, Sharh Risalat al-Shaykh Arslan",
+      "Abd al-Ghani al-Nabulusi, Khamrat al-Han wa-Rannat al-Alhan"
+    ],
+    "regionSlug": "damascus-jerusalem-aleppo",
+    "residenceCenters": [
+      "Qal'at Ja'bar",
+      "Damascus"
+    ],
+    "shortSummary": "Twelfth-century Syrian artisan-ascetic, revered patron saint of Damascus, and author of the concise classic Risala fi al-Tawhid.",
+    "slug": "shaykh-arslan-al-dimashqi",
+    "teachingCenters": [
+      "Damascus"
+    ],
+    "themes": [
+      "tawhid-divine-unity",
+      "fana-baqa",
+      "asceticism-renunciation",
+      "tazkiyah-purification"
+    ],
+    "transmissionNotes": [
+      "Trained in Syria under Abu Amir al-Mu'addib within the Rifa'i-affiliated Levantine milieu.",
+      "His Risala fi al-Tawhid inspired commentaries by Ibn Raslan, al-Hamawi, and al-Nabulusi."
+    ],
+    "transmissionRoleLabel": "Patron Saint of Damascus & Author of Risala fi al-Tawhid",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Abu Muhammad Abd al-Aziz ibn Abd al-Salam al-Sulami",
+      "Sultan al-Ulama"
+    ],
+    "archiveId": "SSC-MPA-0162",
+    "biography": "Izz al-Din ibn Abd al-Salam (1181–1262) was a leading Shafi'i jurist in Damascus and Cairo who took the Suhrawardi khirqa, associated with Abu al-Hasan al-Shadhili, and authored Shajarat al-Ma'arif.",
+    "birthPlace": "Damascus, Syria",
+    "birthYear": 1181,
+    "birthYearApprox": false,
+    "burialLocation": "Qarafa Cemetery at the foot of Muqattam, Cairo",
+    "chronologyNote": "577–660 AH",
+    "civilizationalImpacts": [
+      "Synthesized Shafi'i purposive jurisprudence (maslaha) with classical Sufi psychology of inner states.",
+      "Validated sober Shadhili spirituality within the Sunni scholarly establishment of Ayyubid-Mamluk Egypt."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      }
+    ],
+    "deathYear": 1262,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Maqasid al-shari'a and moral-spiritual welfare",
+      "Cultivation of ahwal from divine attribute gnosis",
+      "Moral courage and juridical accountability",
+      "Conformity of ecstatic practice to prophetic law"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Unanimously Attested",
+          "genre": "Sufi-Ethical Treatise",
+          "note": "Maps inward spiritual states (ahwal) and virtuous deeds as branches growing from experiential knowledge of God's attributes.",
+          "originalTitle": "شجرة المعارف والأحوال وصالح الأقوال والأعمال",
+          "title": "Shajarat al-Ma'arif wa-al-Ahwal wa-Salih al-Aqwal wa-al-A'mal"
+        },
+        {
+          "attributionStatus": "Autograph / Unanimously Attested",
+          "genre": "Legal Theory & Spiritual Ethics",
+          "note": "Masterwork on the ethical objectives of Islamic law (masalih), explicitly recognizing Sufi saints as realizers of the highest spiritual benefits.",
+          "originalTitle": "قواعد الأحكام في مصالح الأنام",
+          "title": "Qawa'id al-Ahkam fi Masalih al-Anam"
+        }
+      ],
+      "civilizationalInfluence": "Standing at the summit of Ayyubid and early Mamluk legal scholarship, Ibn Abd al-Salam bridged juristic rigor and Sufi interiority. His endorsement of Abu al-Hasan al-Shadhili helped secure the Shadhiliyya's prestige among Cairo's Sunni ulama, while his purposive legal ethics shaped subsequent generations from Ibn Daqiq al-Id to al-Shatibi.",
+      "contemporaryRelevance": "Widely studied today in Islamic legal ethics (maqasid al-shari'a), political ethics of speaking truth to rulers, and constructive models for integrating jurisprudence with inner spiritual formation.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Ibn Daqiq al-Id",
+          "relationship": "Premier student in Shafi'i-Maliki jurisprudence and spiritual ethics who coined his title Sultan al-Ulama",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Shihab al-Din al-Qarafi",
+          "relationship": "Leading Egyptian Maliki legal theorist deeply influenced by his purposive jurisprudence and piety",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historiography debates his exact stance toward Ibn Arabi: conflicting anecdotal reports in later polemical and apologetic sources variously portray him criticizing or secretly acknowledging Ibn Arabi's sanctity, while the short mystical work Hall al-Rumuz is attributed by several bibliographers instead to his contemporary namesake Izz al-Din al-Maqdisi (d. 1279).",
+        "historicalEvidence": "Extensively documented by his student Ibn Daqiq al-Id, his son Abd al-Latif, Taj al-Din al-Subki, and Mamluk chroniclers (al-Maqrizi, Ibn Taghribirdi), confirming his investiture by Umar al-Suhrawardi, his 1240–1241 Damascus stance against al-Salih Isma'il, and his Cairene judgeship.",
+        "philosophicalCommentary": "In Qawa'id al-Ahkam and Shajarat al-Ma'arif, he demonstrates that jurisprudence governs outward welfare while Sufism perfects the highest tier of human welfare—direct experiential gnosis and love of God.",
+        "traditionalNarrative": "Shadhili hagiographies (Ibn Ata Allah's Lata'if al-Minan) recount Ibn Abd al-Salam sitting humbly in the assemblies of Abu al-Hasan al-Shadhili and Abu al-Abbas al-Mursi, declaring their discourse vivid proof of living Prophetic inheritance."
+      },
+      "extendedBiography": "Born in Damascus in 1181, Abd al-Aziz ibn Abd al-Salam al-Sulami mastered Shafi'i jurisprudence under Fakhr al-Din ibn Asakir and Sayf al-Din al-Amidi and preached at the Umayyad Mosque. Having received the Sufi khirqa from Shihab al-Din Umar al-Suhrawardi, he rebuked Damascene Ayyubid rulers over concessions to Crusader forces and relocated in 1241 to Cairo, serving as chief judge and strengthening civic resolve before Ayn Jalut.\n\nIn Egypt, the 'Sultan of Scholars' joined the assemblies of Abu al-Hasan al-Shadhili and Abu al-Abbas al-Mursi, endorsing their sober mystical pedagogy. While opposing antinomian innovations, his Shajarat al-Ma'arif wa-al-Ahwal mapped how inward spiritual states (ahwal) and ethical acts branch directly from experiential knowledge of the Divine Names.",
+      "historicalControversies": "Ibn Abd al-Salam engaged in public theological controversy in Damascus against strict Hanbali literalists regarding the uncreated speech of God, openly challenged Ayyubid rulers over illicit arms sales to Crusaders and uncanonical war taxes without first liquidating royal luxuries, and condemned ecstatic dancing and hand-clapping in sama' while affirming sober heart audition.",
+      "majorTeachings": [
+        "Every authentic spiritual state (hal)—awe, hope, trust, love, and annihilation of ego—arises as the direct fruit of contemplating a specific Divine Attribute.",
+        "The entire sacred law is instituted to realize human spiritual and worldly welfare (jalb al-masalih) and repel corruption (dar' al-mafasid).",
+        "Authentic Sufis dwell upon the pillars of the shari'a while realizing inner sincerity (ihsan) beyond mere formal compliance."
+      ],
+      "manuscriptsTextualHeritage": "Shajarat al-Ma'arif wa-al-Ahwal and Qawa'id al-Ahkam survive in early Mamluk manuscripts in Cairo (Dar al-Kutub), Damascus, and Istanbul, and have appeared in multiple critical editions. Care must be taken in manuscript catalogs not to conflate his works with those of Izz al-Din Abd al-Salam ibn Ahmad al-Maqdisi (d. 678/1279).",
+      "philosophicalContributions": [
+        "Unified Ash'ari divine-attribute theology, Shafi'i teleological legal theory (maslaha), and Sufi moral psychology into a single hierarchy of spiritual goods.",
+        "Established rigorous methodological criteria distinguishing Sunna-compliant spiritual states from antinomian claims."
+      ],
+      "primarySources": [
+        {
+          "citation": "Izz al-Din ibn Abd al-Salam, Shajarat al-Ma'arif wa-al-Ahwal wa-Salih al-Aqwal wa-al-A'mal, ed. Iyad Khalid al-Tabba (Damascus: Dar al-Fikr, 1989).",
+          "note": "His principal treatise linking divine attributes to inward spiritual states and ethical conduct.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Ibn Ata Allah al-Iskandari, Lata'if al-Minan fi Manaqib Abi al-Abbas al-Mursi wa-Shaykhihi Abi al-Hasan (Cairo).",
+          "note": "Primary Shadhili testimony documenting Ibn Abd al-Salam's fellowship with al-Shadhili and al-Mursi in Cairo.",
+          "sourceType": "Hagiographical Biography (Manaqib)"
+        },
+        {
+          "citation": "Taj al-Din al-Subki, Tabaqat al-Shafi'iyya al-Kubra, vol. 8 (Cairo, 1964–1976).",
+          "note": "Comprehensive biographical notice preserving his Suhrawardi khirqa, Shadhili ties, and public stances.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Alexander D. Knysh",
+          "publication": "State University of New York Press",
+          "title": "Ibn Arabi in the Later Islamic Tradition: The Making of a Polemical Image in Medieval Islam",
+          "year": "1999"
+        },
+        {
+          "author": "Éric Chaumont",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "al-Sulami, Izz al-Din Abd al-Aziz b. Abd al-Salam",
+          "year": "1997"
+        },
+        {
+          "author": "Sherman A. Jackson",
+          "publication": "Brill",
+          "title": "Islamic Law and the State: The Constitutional Jurisprudence of Shihab al-Din al-Qarafi",
+          "year": "1996"
+        }
+      ],
+      "spiritualPractices": [
+        "Methodical meditation on the meanings of the ninety-nine Divine Names to engender corresponding ethical states (takhalluq).",
+        "Participation in sober Shadhili sessions of Qur'anic audition and spiritual discourse (mudhakara)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Shihab al-Din Umar al-Suhrawardi",
+          "relationship": "Invested him with the Sufi khirqa and authorized his transmission of Awarif spirituality",
+          "slug": "shihab-al-din-umar-al-suhrawardi"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu al-Hasan al-Shadhili",
+          "relationship": "Spiritual companion and revered Sufi master whose Cairo circle he attended in later life",
+          "slug": "abu-al-hasan-al-shadhili"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Madyan Shu'ayb -> Abd al-Salam ibn Mashish -> Abu al-Hasan al-Shadhili -> Cairene Scholarly Circle of Izz al-Din ibn Abd al-Salam",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Shadhiliyya"
+        },
+        {
+          "chainSummary": "Abu al-Najib al-Suhrawardi -> Shihab al-Din Umar al-Suhrawardi -> Izz al-Din ibn Abd al-Salam (khirqat al-tabarruk)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Suhrawardiyya Khirqa"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Sultan al-Ulama",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Joined Abu al-Hasan al-Shadhili's assemblies in Cairo after earlier receiving the Suhrawardi khirqa, becoming the premier Shafi'i juristic defender of Shadhili sobriety.",
+        "isDisputed": false,
+        "role": "Scholarly Associate & Defender",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "ʿIzz al-Din ibn ʿAbd al-Salam",
+    "originalScriptName": "عز الدين بن عبد السلام",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Ibn Abd al-Salam, Shajarat al-Ma'arif wa-al-Ahwal",
+      "Ibn Abd al-Salam, Qawa'id al-Ahkam fi Masalih al-Anam",
+      "Taj al-Din al-Subki, Tabaqat al-Shafi'iyya al-Kubra"
+    ],
+    "regionSlug": "damascus-jerusalem-aleppo",
+    "residenceCenters": [
+      "Damascus",
+      "Cairo"
+    ],
+    "shortSummary": "Damascene and Cairene Shafi'i chief jurist ('Sultan al-Ulama') who integrated legal ethics with Suhrawardi and Shadhili Sufism.",
+    "slug": "izz-al-din-ibn-abd-al-salam",
+    "teachingCenters": [
+      "Damascus",
+      "Cairo"
+    ],
+    "themes": [
+      "jurisprudence-fiqh",
+      "maqamat-ahwal",
+      "divine-names-attributes",
+      "social-reform-justice"
+    ],
+    "transmissionNotes": [
+      "Invested with the Sufi khirqa by Shihab al-Din Umar al-Suhrawardi during his Baghdad visit.",
+      "Attended the Cairo assemblies of Abu al-Hasan al-Shadhili in deep mutual esteem."
+    ],
+    "transmissionRoleLabel": "Shafi'i Jurist-Mystic & Integrator of Maqasid Ethics and Sufi States",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Muhammad ibn Ali Ba Alawi",
+      "al-Ustadh al-A'zam"
+    ],
+    "archiveId": "SSC-MPA-0163",
+    "biography": "Muhammad ibn Ali Ba Alawi, called al-Faqih al-Muqaddam (1178–1255), renounced arms in Tarim and fused Hadrami Husayni scholarship with Abu Madyan's Sufi initiation to establish the Ba Alawiyya path.",
+    "birthPlace": "Tarim, Hadramawt (Yemen)",
+    "birthYear": 1178,
+    "birthYearApprox": false,
+    "burialLocation": "Zanbal Cemetery, Tarim, Hadramawt",
+    "chronologyNote": "574–653 AH",
+    "civilizationalImpacts": [
+      "Established the Ba Alawiyya order that shaped Indian Ocean Islam from Yemen to Southeast Asia.",
+      "Institutionalized unarmed sanctity among Hadrami sadah, mediating tribal conflicts across Wadi Hadramawt."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1255,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of Prophetic lineage piety and tasawwuf",
+      "Civic nonviolence and breaking of the sword",
+      "Khulwa, humility, and self-effacement (khumul)",
+      "Fidelity to Sunni fiqh and inner purification"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By welding Shafi'i legal erudition, Ash'ari creed, Ghazalian ethics, and Madyani spiritual initiation onto the social moral authority of the Husayni sadah, al-Faqih al-Muqaddam created a resilient cosmopolitan Sufi culture. Over subsequent centuries, his spiritual descendants carried the Ba Alawiyya peacefully along maritime networks to East Africa, western India, and the Malay-Indonesian archipelago.",
+      "contemporaryRelevance": "Venerated across the global Ba Alawi diaspora from Tarim to Java, East Africa, and Western academies as the foundational exemplar of nonviolent scholarly Sufism and Ghazalian renewal.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Alawi ibn Muhammad al-Faqih al-Muqaddam",
+          "relationship": "Son and primary familial successor in the Ba Alawiyya lineage of Tarim",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abd Allah ibn Muhammad Ba Qushayr",
+          "relationship": "Senior Hadrami jurist-disciple and close spiritual companion in Tarim",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Sa'id ibn Umar Balhaf",
+          "relationship": "Leading non-sayyid Hadrami disciple invested in his spiritual circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians examine how the narrative of breaking the sword functioned both as a concrete thirteenth-century pact keeping the Alawi sayyids neutral amid local tribal warfare, and as a foundational charter differentiating unarmed sacred enclaves (hawtas) from armed Zaydi imamate models in northern Yemen.",
+        "historicalEvidence": "Documented in fifteenth- to seventeenth-century Hadrami chronicles and genealogical tabaqat (al-Khatib's al-Jawhar al-Shaffaf, Ba Makhrama, al-Shilli's al-Mashra al-Rawi), corroborating his Tarim legal career, his correspondence with Yemen's Sufi centers, and his tomb in Zanbal cemetery.",
+        "philosophicalCommentary": "The Ba Alawi dual silsila articulates an integration of inherited Prophetic inwardness (wiratha nabawiyya) with acquired initiatic discipline (tahqiq sufi) derived from Abu Madyan.",
+        "traditionalNarrative": "Ba Alawi tradition recounts that Abu Madyan Shu'ayb dispatched Abd al-Rahman al-Maq'ad from the Maghrib specifically to transmit his spiritual secret to Tarim; when al-Maq'ad died at Mecca, his disciple Abd Allah al-Salih al-Maghribi completed the journey and invested al-Faqih al-Muqaddam."
+      },
+      "extendedBiography": "Born in Tarim among the Husayni descendants of Ahmad al-Muhajir, Muhammad ibn Ali Ba Alawi mastered Shafi'i law and hadith under Hadramawt's leading scholars, earning the title al-Faqih al-Muqaddam ('the Foremost Jurist'). Seeking formal Sufi initiation, he received the khirqa of the Maghribi master Abu Madyan Shu'ayb via his emissaries Abd al-Rahman al-Maq'ad and Abd Allah al-Salih al-Maghribi.\n\nIn a defining civic gesture, al-Faqih al-Muqaddam publicly broke his sword, committing the Alawi sayyids to unarmed arbitration, ascetic self-effacement (khumul), and religious instruction amid tribal conflict. Despite early reservations from local jurists, his synthesis of Shafi'i orthodoxy, Prophetic family transmission, and Madyani contemplation anchored the Ba Alawiyya across the Indian Ocean.",
+      "historicalControversies": "When al-Faqih al-Muqaddam accepted formal Sufi investiture (tahkim and khirqa) from a Maghribi emissary, his respected jurisprudence teacher Ali ibn Ahmad Ba Marwan initially objected, questioning why a ranking Husayni scholar would adopt Sufi dress; reconciliation followed as al-Faqih al-Muqaddam demonstrated unswerving fidelity to Shafi'i law and humility.",
+      "majorTeachings": [
+        "True nobility of Prophetic descent requires inward poverty (faqr), self-effacement (khumul), and service rather than armed dominance.",
+        "Exoteric Shafi'i jurisprudence and Ghazalian purification of the heart form a single indivisible path.",
+        "Spiritual retreat (khalwa) and remembrance must yield social peacebuilding and moral integrity within the community."
+      ],
+      "manuscriptsTextualHeritage": "Al-Faqih al-Muqaddam did not author a systematic book, preferring living formation of disciples; however, several short spiritual epistles, litanies, and testamentary counsels (wasaya) attributed to him are preserved in early Hadrami manuscript anthologies and quoted in al-Jawhar al-Shaffaf and al-Mashra al-Rawi.",
+      "philosophicalContributions": [
+        "Established the Ba Alawi paradigm uniting hereditary Prophetic transmission with formal Maghribi-Iraqi Sufi initiatic method.",
+        "Elevated khumul (deliberate social inconspicuousness) and civic nonviolence into institutional principles for a scholarly spiritual order."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abd al-Rahman ibn Muhammad al-Khatib (d. 1451), al-Jawhar al-Shaffaf fi Karamat al-Sadah al-Ashraf (Tarim manuscripts / printed edition).",
+          "note": "One of the earliest surviving Hadrami hagiographical collections preserving accounts of al-Faqih al-Muqaddam and his disciples.",
+          "sourceType": "Hagiographical Biography (Manaqib)"
+        },
+        {
+          "citation": "Muhammad ibn Abi Bakr al-Shilli (d. 1682), al-Mashra al-Rawi fi Manaqib al-Sadah al-Kiram Al Abi Alawi (Cairo, 1901).",
+          "note": "Canonical Ba Alawi biographical dictionary detailing his teachers, Madyani investiture, and teachings.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        },
+        {
+          "citation": "Ahmad ibn Zayn al-Habashi, Sharh al-Ayniyya (Cairo / Jakarta editions).",
+          "note": "Classic Ba Alawi historical-poetic commentary summarizing his foundational synthesis.",
+          "sourceType": "Primary Lineage Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Engseng Ho",
+          "publication": "University of California Press",
+          "title": "The Graves of Tarim: Genealogy and Mobility across the Indian Ocean",
+          "year": "2006"
+        },
+        {
+          "author": "Anne K. Bang",
+          "publication": "RoutledgeCurzon",
+          "title": "Sufis and Scholars of the Sea: Family Networks in East Africa, 1860–1925",
+          "year": "2003"
+        },
+        {
+          "author": "R. B. Serjeant",
+          "publication": "School of Oriental and African Studies",
+          "title": "The Saiyids of Hadramawt",
+          "year": "1957"
+        }
+      ],
+      "spiritualPractices": [
+        "Periodic contemplative retreat (khalwa) in mountain caves around Tarim such as Nu'ayr combined with Ghazalian self-examination.",
+        "Collective recitation of Qur'anic litanies and sober Prophetic remembrance accompanied by unarmed mediation of communal disputes."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abd Allah al-Salih al-Maghribi & Abd al-Rahman al-Maq'ad",
+          "relationship": "Emissaries who transmitted the initiatic khirqa and tahkim of Abu Madyan Shu'ayb to him in Tarim",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Ali ibn Ahmad Ba Marwan",
+          "relationship": "Principal Hadrami master in Shafi'i jurisprudence and exoteric sciences",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Ali ibn Muhammad Sahib Mirbat",
+          "relationship": "Paternal uncle and transmitter of the hereditary Husayni-Alawi family chain of sacred learning",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Madyan Shu'ayb al-Ghawth -> Abd al-Rahman al-Maq'ad al-Maghribi -> Abd Allah al-Salih al-Maghribi -> Muhammad al-Faqih al-Muqaddam",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Ba Alawiyya (Madyani Initiatic Chain)"
+        },
+        {
+          "chainSummary": "Prophet Muhammad -> Ali & Fatima -> Husayn -> Ali Zayn al-Abidin -> Ja'far al-Sadiq -> Ahmad al-Muhajir -> Muhammad Sahib Mirbat -> Ali -> Muhammad al-Faqih al-Muqaddam",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Ba Alawiyya (Silsilat al-Dhahab Familial Chain)"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "al-Ustadh al-A'zam",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Foundational organizer who joined the Husayni sadah heritage of Tarim with the Maghribi Sufi initiation of Abu Madyan to establish the Tariqa Alawiyya.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "ba-alawiyya"
+      }
+    ],
+    "name": "Muhammad al-Faqih al-Muqaddam",
+    "originalScriptName": "محمد الفقيه المقدم",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Muhammad al-Shilli, al-Mashra al-Rawi fi Manaqib Sadah Bani Alawi",
+      "Abd al-Rahman al-Khatib, al-Jawhar al-Shaffaf",
+      "Ahmad ibn Zayn al-Habashi, Sharh al-Ayniyya"
+    ],
+    "regionSlug": "hadramawt-tarim",
+    "residenceCenters": [
+      "Tarim"
+    ],
+    "shortSummary": "Thirteenth-century Husayni scholar of Tarim who united Alawi sacred learning with Abu Madyan's lineage to found the Ba Alawiyya.",
+    "slug": "muhammad-al-faqih-al-muqaddam",
+    "teachingCenters": [
+      "Tarim"
+    ],
+    "themes": [
+      "institutional-orders",
+      "silsila-lineage-transmission",
+      "khalwah-spiritual-retreat",
+      "jurisprudence-fiqh",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Received Abu Madyan's khirqa via Abd al-Rahman al-Maq'ad and Abd Allah al-Salih al-Maghribi.",
+      "Joined Madyani initiation with hereditary Husayni chain through Muhammad Sahib Mirbat."
+    ],
+    "transmissionRoleLabel": "Founder of the Ba Alawiyya Tariqa in Hadramawt",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Safiyy al-Din Abu al-Abbas Ahmad ibn Alwan",
+      "Ibn Alwan al-Yafuri"
+    ],
+    "archiveId": "SSC-MPA-0164",
+    "biography": "Safiyy al-Din Ahmad ibn Alwan (ca. 1200–1266) moved from a Rasulid scribal upbringing to contemplative mastery at Yafrus, authoring influential Yemeni treatises and mystical verse on tawhid.",
+    "birthPlace": "Dhu al-Jinan (near Jabal Sabir, Taizz), Yemen",
+    "birthYear": 1200,
+    "birthYearApprox": true,
+    "burialLocation": "Mosque-Mausoleum of Ahmad ibn Alwan, Yafrus (near Taizz), Yemen",
+    "chronologyNote": "ca. 596–665 AH / ca. 1200–1266 CE",
+    "civilizationalImpacts": [
+      "Produced one of medieval Yemen's richest extant corpora of mystical poetry and theological prose.",
+      "Advocated sectarian reconciliation between Sunni and Zaydi communities in Rasulid-era Yemen."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1266,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Al-Tawhid al-A'zam (Supreme Divine Unity)",
+      "Experiential unveiling (fath) and heart gnosis",
+      "Ecumenical veneration of Companions and Ahl al-Bayt",
+      "Poetic audition (sama') and rhymed prose pedagogy"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Unanimously Attested",
+          "genre": "Mystical Theology & Metaphysics",
+          "note": "Major treatise on divine unity, divine attributes, prophetic mediation, and spiritual unveiling.",
+          "originalTitle": "كتاب التوحيد الأعظم",
+          "title": "Kitab al-Tawhid al-A'zam"
+        },
+        {
+          "attributionStatus": "Autograph / Unanimously Attested",
+          "genre": "Mystical Poetry, Sermons & Epistles",
+          "note": "Collection of inspired mystical lyrics, rhymed prose discourses, and spiritual counsels.",
+          "originalTitle": "كتاب الفتوح المصونات",
+          "title": "Kitab al-Futuh"
+        },
+        {
+          "attributionStatus": "Autograph / Unanimously Attested",
+          "genre": "Theological & Ethical Treatise",
+          "note": "Addresses Sunni-Zaydi tensions by harmonizing love of the Rightly Guided Caliphs with veneration of Ali and the Prophetic household.",
+          "originalTitle": "كتاب المهرج",
+          "title": "Kitab al-Mahraj"
+        }
+      ],
+      "civilizationalInfluence": "Ibn Alwan stands alongside Abu al-Ghayth ibn Jamil and Ismail al-Jabarti as one of the foundational pillars of Rasulid-era Yemeni Sufism. His lyrical diwan and rhymed-prose meditations shaped Yemeni devotional literature for seven centuries, while his mosque-mausoleum at Yafrus (later rebuilt under Tahirid patronage) became southern Yemen's foremost pilgrimage sanctuary.",
+      "contemporaryRelevance": "Following modern critical editions of his complete works by Abd al-Aziz Sultan al-Mansub, Ahmad ibn Alwan has gained renewed attention in Arabic literary scholarship and studies of non-sectarian coexistence in Yemeni history.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Dawud ibn Umar al-Saqqa",
+          "relationship": "Senior disciple and khalifa at the Yafrus ribat circle",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abd Allah ibn Salih al-Yafuri",
+          "relationship": "Disciple and early transmitter of his poetic and homiletic corpus in southern Yemen",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars have debated whether Ibn Alwan absorbed Ibn Arabi's school directly or developed an indigenous Yemeni metaphysics of divine unity independently prior to the later Zabidi triumph of Akbarian thought under al-Jabarti and al-Jili; textual analysis shows his thought grew primarily out of Qur'anic contemplation, Ghazalian-Hallajian motifs, and Iraqi-Yemeni Qadiri currents.",
+        "historicalEvidence": "Amply attested through his own dated references to early Rasulid sultans (al-Mansur Umar and al-Muzaffar Yusuf) in his epistles, as well as biographical notices in al-Janadi's al-Suluk, al-Khazraji's Rasulid chronicles, and al-Sharji's Tabaqat al-Khawass.",
+        "philosophicalCommentary": "His Kitab al-Tawhid al-A'zam articulates a luminous theology of divine immanence and transcendence mediated through the Primordial Muhammadan Light (al-nur al-muhammadi) without collapsing creator-creature ethical distinction.",
+        "traditionalNarrative": "Yemeni hagiography recounts that after receiving an overwhelming spiritual opening (fath) that transformed his chancery eloquence into ecstatic wisdom, birds and wild beasts gathered peacefully around his retreats near Jabal Sabir and Yafrus."
+      },
+      "extendedBiography": "Born around 1200 near Taizz to a royal chancery scribe, Safiyy al-Din Ahmad ibn Alwan received a thorough literary and religious education before undergoing an intense spiritual awakening. Turning away from Rasulid court service, he trained under the Tihama master Abu al-Ghayth ibn Jamil—linked to Iraqi Qadiri spirituality—and established a flourishing ribat at Yafrus.\n\nUniting virtuoso rhymed Arabic prose (saj') with mystical verse, Ibn Alwan composed Kitab al-Tawhid al-A'zam, al-Futuh, and al-Mahraj. He defended experiential gnosis within prophetic law while urging harmony between Sunni esteem for the Companions and devotion to the Ahl al-Bayt, making Yafrus a premier spiritual center of medieval Yemen.",
+      "historicalControversies": "During his lifetime, certain Rasulid court jurists accused Ibn Alwan of unconventional theological phrasing and ecstatic audition (sama'), prompting him to pen spirited epistles defending Sufi gnosis through Qur'anic proof-texts; centuries later, anti-Sufi movements repeatedly targeted veneration at his Yafrus mausoleum.",
+      "majorTeachings": [
+        "Supreme tawhid requires purifying the heart from attachment to created intermediaries until God's unity is witnessed in every manifestation.",
+        "Reverence for Abu Bakr, Umar, and the Companions is inseparable from ardent devotion to Ali and the Prophetic household (Ahl al-Bayt).",
+        "Poetic beauty and spiritual audition (sama'), when anchored in prophetic law, awaken dormant longing in the human spirit."
+      ],
+      "manuscriptsTextualHeritage": "Yemeni public and private libraries in Sanaa, Zabid, Tarim, and Taizz preserve rich manuscript copies of al-Tawhid al-A'zam, al-Futuh, al-Mahraj, and al-Bahr al-Mushakkil al-Gharib, all critically edited in modern times by the Yemeni scholar Abd al-Aziz Sultan al-Mansub.",
+      "philosophicalContributions": [
+        "Developed a distinctive thirteenth-century Yemeni theology of Muhammadan Light and experiential tawhid expressed in high Arabic saj' and strophic poetry.",
+        "Formulated a principled mystical ecumenism transcending Sunni-Zaydi polemics in medieval South Arabia."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad ibn Alwan, Kitab al-Tawhid al-A'zam and Kitab al-Futuh, ed. Abd al-Aziz Sultan al-Mansub (Beirut: Dar al-Fikr al-Mu'asir, 1990–1995).",
+          "note": "Critical editions of his principal theological and poetic works based on Yemeni manuscripts.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Baha al-Din al-Janadi (d. 1332), al-Suluk fi Tabaqat al-Ulama wa-al-Muluk, ed. Muhammad ibn Ali al-Akwa (Sanaa, 1993–1995).",
+          "note": "Early fourteenth-century Yemeni biographical and historical notice on Ibn Alwan and Rasulid scholars.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        },
+        {
+          "citation": "Ahmad ibn Ahmad al-Sharji al-Zabidi (d. 1488), Tabaqat al-Khawass Ahl al-Sidq wa-al-Ikhlas (Cairo, 1903 / Beirut, 1986).",
+          "note": "Canonical dictionary of Yemeni Sufis documenting Ibn Alwan's life, miracles, and literary legacy.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Muhammad Ali Aziz",
+          "publication": "I.B. Tauris",
+          "title": "Religion and Mysticism in Early Islam: Theology and Sufism in Yemen",
+          "year": "2011"
+        },
+        {
+          "author": "Alexander D. Knysh",
+          "publication": "State University of New York Press",
+          "title": "Ibn Arabi in the Later Islamic Tradition: The Making of a Polemical Image in Medieval Islam",
+          "year": "1999"
+        },
+        {
+          "author": "J. Spencer Trimingham",
+          "publication": "Oxford University Press",
+          "title": "The Sufi Orders in Islam",
+          "year": "1971"
+        }
+      ],
+      "spiritualPractices": [
+        "Devotional audition (sama') featuring recitation of his strophic mystical odes and rhymed homilies in the Yafrus ribat.",
+        "Solitary mountain vigils and rhythmic invocation of the Divine Names aimed at experiential unveiling (fath)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu al-Ghayth ibn Jamil (Shams al-Shumus)",
+          "relationship": "Leading Tihama Sufi master linked to Iraqi Qadiri transmission who initiated and guided him",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Local Taizz & Janad Shafi'i Scholars",
+          "relationship": "Early instructors in Qur'anic exegesis, Arabic philology, and Shafi'i jurisprudence",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abd al-Qadir al-Jilani -> Ali ibn al-Haddad al-Mahjami -> Abu al-Ghayth ibn Jamil -> Ahmad ibn Alwan -> Alwaniyya-Qadiriyya Disciples in Yemen",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Qadiriyya (Yemeni Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Safiyy al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated via Abu al-Ghayth ibn Jamil within the Yemeni Qadiri stream while inspiring a regional Alwaniyya following centered at Yafrus.",
+        "isDisputed": false,
+        "role": "Regional Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Ahmad ibn ʿAlwan",
+    "originalScriptName": "أحمد بن علوان",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Ahmad ibn Alwan, Kitab al-Tawhid al-A'zam",
+      "Ahmad ibn Alwan, Kitab al-Futuh",
+      "al-Sharji al-Zabidi, Tabaqat al-Khawass Ahl al-Sidq wa-al-Ikhlas"
+    ],
+    "regionSlug": "yemen-zabid-sanaa",
+    "residenceCenters": [
+      "Uqd",
+      "Taizz",
+      "Yafrus"
+    ],
+    "shortSummary": "Thirteenth-century Yemeni Sufi master, visionary poet, and theologian of Yafrus whose prose and verse shaped South Arabian mysticism.",
+    "slug": "ahmad-ibn-alwan",
+    "teachingCenters": [
+      "Yafrus"
+    ],
+    "themes": [
+      "tawhid-divine-unity",
+      "poetry-artistic-expression",
+      "marifah-gnosis",
+      "divine-love-devotion"
+    ],
+    "transmissionNotes": [
+      "Initiated by Abu al-Ghayth ibn Jamil, linking Yemeni Sufism to Qadiri and Iraqi currents.",
+      "Gave rise to the regional Alwaniyya branch while integrated into Yemeni Qadiri silsilas."
+    ],
+    "transmissionRoleLabel": "Preeminent Medieval Yemeni Sufi Master, Metaphysician & Poet",
+    "verificationStatus": "verified"
+  }
+]

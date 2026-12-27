@@ -1,0 +1,568 @@
+[
+  {
+    "alternateNames": [
+      "Muhammad ibn Ali ibn Atiyya al-Harithi al-Makki",
+      "Abū Ṭālib al-Makkī"
+    ],
+    "archiveId": "SSC-MPA-0156",
+    "biography": "Muhammad ibn Ali al-Makki (d. 996) was a Meccan-born scholar trained in the Basran Salimiyya circle whose encyclopedia Qut al-Qulub systematically integrated prophetic devotion and Sufi stations.",
+    "birthPlace": "Mecca, Hijaz (traditionally; raised in Mecca)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Malikiyya Cemetery, East Baghdad, Iraq",
+    "chronologyNote": "Exact birth date unrecorded in classical tabaqat; died in Jumada II 386 AH / June 996 CE in Baghdad.",
+    "civilizationalImpacts": [
+      "Provided the structural blueprint and ethical taxonomy for al-Ghazali's monumental Ihya Ulum al-Din.",
+      "Consolidated Sunni traditionist devotion and Basran contemplative psychology into one canonical manual."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 996,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Maqamat al-yaqin (stations of certainty)",
+      "Ilm al-qulub (knowledge of spiritual hearts)",
+      "Salimi ascetic theology and prophetic praxis",
+      "Synthesis of fiqh, hadith, and inner ethics"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Unanimously Attested",
+          "genre": "Encyclopedic Manual of Sufi Ethics and Ritual Piety",
+          "note": "Foundational two-volume synthesis of Sunni devotional life and interior stations; primary source for al-Ghazali's Ihya.",
+          "originalTitle": "قوت القلوب في معاملة المحبوب ووصف طريق المريد إلى مقام التوحيد",
+          "title": "Qut al-Qulub fi Muamalat al-Mahbub"
+        },
+        {
+          "attributionStatus": "Attributed (Authenticity Debated in Modern Scholarship)",
+          "genre": "Mystical Epistemology and Spiritual Psychology",
+          "note": "Edited in modern print under al-Makki's name; Gerhard Böwering and Richard Gramlich note sections likely reflect post-Makki compilation.",
+          "originalTitle": "علم القلوب",
+          "title": "Ilm al-Qulub"
+        }
+      ],
+      "civilizationalInfluence": "Qut al-Qulub became one of the most influential manuals in Sunni Islamic spirituality, bridging early asceticism and high classical Sufism. Abu Hamid al-Ghazali explicitly relied upon it when composing Ihya Ulum al-Din, transmitting al-Makki's architecture of daily litanies, interior vigilance, and stations of certainty across the madrasa and khanaqah networks of the Islamic world from Andalusia to South Asia.",
+      "contemporaryRelevance": "Studied extensively in contemporary academic history of Sufism and Islamic ethics as a key witness to the Basran Salimiyya tradition and pre-Ghazalian synthesis of hadith piety, jurisprudence, and spiritual psychology.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical & Textual Influence",
+          "name": "Baghdadi Traditionist and Ascetic Auditors",
+          "relationship": "Auditors and transmitters of Qut al-Qulub in late tenth-century Baghdad",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern textual scholars including Richard Gramlich and Atif Khalil debate the authenticity of Ilm al-Qulub attributed to al-Makki, viewing Qut al-Qulub as his sole securely authenticated extant work.",
+        "historicalEvidence": "Attested in eleventh-century Baghdad biographical dictionaries, notably al-Khatib al-Baghdadi's Tarikh Baghdad, confirming his Meccan upbringing, Basran affiliation with the Salimiyya, preaching in Baghdad, and burial in the Malikiyya cemetery in 386/996.",
+        "philosophicalCommentary": "Al-Makki frames true knowledge (ilm) not as speculative dialectic (kalam) or dry legal dispute, but as transformative certainty (yaqin) rooted in prophetic sunna and purification of the heart.",
+        "traditionalNarrative": "Classical hagiographies recount his extreme dietary austerity in Basra and Baghdad—subsisting for extended stretches on wild herbs—and note an enigmatic ecstatic remark during his final illness or public preaching that prompted cautious reaction from Baghdad's literalist crowd."
+      },
+      "extendedBiography": "Abu Talib Muhammad ibn Ali al-Harithi al-Makki grew up in Mecca, studying hadith and ascetic discipline under Abu Sa'id ibn al-A'rabi before moving to Basra. There he joined the Salimiyya circle of Abu al-Hasan Ahmad ibn Salim, absorbing the contemplative legacy of Sahl al-Tustari. Later teaching in Baghdad, he lived in strict renunciation until his death in 996 CE, despite occasional friction with literalist preachers over his homiletic expressions.\n\nAl-Makki's magnum opus, Qut al-Qulub, systematically mapped daily Sunni ritual onto the interior stations of certainty, patience, trust, and love. This synthesis provided the direct structural model for Abu Hamid al-Ghazali's Ihya Ulum al-Din and shaped classical Sufi ethics.",
+      "historicalControversies": "Al-Makki's association with the Basran Salimiyya drew polemical scrutiny from Hanbali scholars such as Abu Ya'la ibn al-Farra, who critiqued certain Salimi theological propositions, while al-Khatib al-Baghdadi recorded that Baghdad crowds objected to an ambiguous ecstatic statement uttered during his preaching, leading him to abstain from public sermons.",
+      "majorTeachings": [
+        "Integration of outward prophetic sunna and daily canonical worship with inward mindfulness of the heart.",
+        "Structured progression through the stations of certainty (maqamat al-yaqin): repentance, patience, gratitude, hope, fear, asceticism, trust, contentment, and love.",
+        "Critique of careerist scholasticism and dialectical theology (kalam) divorced from ethical self-purification."
+      ],
+      "manuscriptsTextualHeritage": "Qut al-Qulub survives in numerous medieval Arabic manuscripts across Cairo, Istanbul, Damascus, and European collections, and received full critical German translation and annotation by Richard Gramlich (Die Nahrung der Herzen, 4 vols., 1992–1995).",
+      "philosophicalContributions": [
+        "Articulated an early phenomenology of moral intention (niyya) and involuntary mental impulses (khawatir) within ritual action.",
+        "Systematized the epistemological primacy of experiential certainty (ilm al-yaqin, ayn al-yaqin) over speculative disputation."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu Talib al-Makki, Qut al-Qulub fi Muamalat al-Mahbub, critical German trans. and commentary by Richard Gramlich, Die Nahrung der Herzen, 4 vols. (Stuttgart: Franz Steiner, 1992–1995).",
+          "note": "Definitive scholarly study and annotated translation of al-Makki's principal text.",
+          "sourceType": "Authored Primary Treatise"
+        },
+        {
+          "citation": "Al-Khatib al-Baghdadi, Tarikh Baghdad, ed. Bashshar Awwad Ma'ruf (Beirut: Dar al-Gharb al-Islami, 2001), entry on Muhammad ibn Ali ibn Atiyya Abu Talib al-Makki.",
+          "note": "Earliest major historical-biographical notice documenting his life, Salimi affiliation, and death in 386 AH.",
+          "sourceType": "Classical Biographical Dictionary (Tabaqat/Tarikh)"
+        },
+        {
+          "citation": "Ibn Khallikan, Wafayat al-Ayan wa-Anba Abna al-Zaman, ed. Ihsan Abbas (Beirut: Dar Sadir, 1968–1972).",
+          "note": "Preserves classical biographical tradition on his asceticism, teaching, and burial in east Baghdad.",
+          "sourceType": "Classical Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Saeko Yazaki",
+          "publication": "Routledge",
+          "title": "Islamic Mysticism and Abu Talib al-Makki: The Role of the Heart",
+          "year": "2013"
+        },
+        {
+          "author": "Atif Khalil",
+          "publication": "State University of New York Press",
+          "title": "Repentance and the Return to God: Tawba in Early Sufism",
+          "year": "2018"
+        },
+        {
+          "author": "W. Mohd Azam Mohd Amin & Alexander Knysh",
+          "publication": "Brill (Encyclopaedia of Islam, THREE)",
+          "title": "Abu Talib al-Makki",
+          "year": "2012"
+        }
+      ],
+      "spiritualPractices": [
+        "Hourly division of the day and night into supererogatory prayers, Quranic recitation, and dhikr litanies (awrad).",
+        "Scrupulous dietary renunciation (wara) and continuous self-accounting (muhasabat al-nafs)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat & Textual Citations",
+          "name": "Abu al-Hasan Ahmad ibn Muhammad ibn Salim al-Basri",
+          "relationship": "Principal master in the Basran Salimiyya tradition transmitting Sahl al-Tustari's teachings",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Hadith Transmission",
+          "name": "Abu Sa'id Ahmad ibn Muhammad ibn al-A'rabi",
+          "relationship": "Meccan Sufi master and hadith scholar, disciple of al-Junayd",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sahl al-Tustari -> Muhammad ibn Salim -> Abu al-Hasan Ahmad ibn Salim -> Abu Talib al-Makki -> textual reception by Abu Hamid al-Ghazali.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Basran Salimiyya / Formative Sunni Sufi Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Shaykh al-Islām wa-Qudwat al-ʿĀrifīn",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Key transmitter of the Basran Salimiyya school (heirs of Sahl al-Tustari) and architect of classical Sunni Sufi manual literature.",
+        "isDisputed": false,
+        "role": "Theoretical Systematizer & Transmitter",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu Talib al-Makki",
+    "originalScriptName": "أبو طالب المكي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Abu Talib al-Makki, Qut al-Qulub fi Muamalat al-Mahbub",
+      "Al-Khatib al-Baghdadi, Tarikh Baghdad (biographical notice)",
+      "Ibn Khallikan, Wafayat al-Ayan (scholarly obituary)"
+    ],
+    "regionSlug": "hijaz",
+    "residenceCenters": [
+      "Mecca",
+      "Basra",
+      "Baghdad"
+    ],
+    "shortSummary": "Tenth-century Hijazi-Iraqi traditionist and author of Qut al-Qulub, bridging Sunni piety and classical Sufi ethics.",
+    "slug": "abu-talib-al-makki",
+    "teachingCenters": [
+      "Basra",
+      "Baghdad"
+    ],
+    "themes": [
+      "maqamat-ahwal",
+      "qalb-spiritual-heart",
+      "tazkiyah-purification",
+      "hadith-prophetic-piety",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Transmitted Sahl al-Tustari's spiritual legacy via Abu al-Hasan ibn Salim in Basra.",
+      "Directly shaped Abu Hamid al-Ghazali's architecture of Ihya Ulum al-Din."
+    ],
+    "transmissionRoleLabel": "Salimi Ascetic-Traditionist & Author of Qut al-Qulub",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu Abd Allah Hammad ibn Muslim al-Rahbi al-Dabbas",
+      "Ḥammād al-Dabbās"
+    ],
+    "archiveId": "SSC-MPA-0157",
+    "biography": "Abu Abd Allah Hammad ibn Muslim al-Dabbas (d. 1131) was a charismatic Baghdadi ascetic and date-syrup maker whose intuitive spiritual pedagogy shaped early Qadiri and Iraqi mystical circles.",
+    "birthPlace": "Al-Rahba, Upper Euphrates (Syria-Iraq frontier)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Shuniziyya Cemetery, West Baghdad, Iraq",
+    "chronologyNote": "Birth year unrecorded; died in Ramadan 525 AH / August 1131 CE in Baghdad and buried in the Shuniziyya Sufi cemetery.",
+    "civilizationalImpacts": [
+      "Mentored pivotal twelfth-century founders in Baghdad, notably Abd al-Qadir al-Jilani and Adi ibn Musafir.",
+      "Exemplified artisanal unlettered sanctity within Abbasid Baghdad's emerging institutional Sufi milieu."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1131,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ummi (unlettered) experiential gnosis",
+      "Kashf and firasa (intuitive discernment)",
+      "Riyada (rigorous ego-breaking discipline)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Though leaving no written treatises, Hammad al-Dabbas exerted enduring influence on institutional Sufism through his direct training of twelfth-century Baghdad's most consequential order founders, including Abd al-Qadir al-Jilani and Shaykh Adi ibn Musafir. His ribat modeled an egalitarian, artisan-rooted spiritual authority that balanced Baghdad's madrasa elite with direct experiential realization.",
+      "contemporaryRelevance": "Examined by historians of Abbasid Baghdad and Qadiri formation as a prime example of non-scholastic charismatic authority (walaya) interacting dynamically with Hanbali and Shafi'i legal learning in the era of tariqa crystallization.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat & Hagiographical Consensus",
+          "name": "Abd al-Qadir al-Jilani",
+          "relationship": "Spiritual disciple and companion during al-Jilani's formative ascetic years in Baghdad",
+          "slug": "abd-al-qadir-al-jilani"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Shaykh ʿAdi ibn Musafir",
+          "relationship": "Spiritual associate and disciple during Adi's Baghdad residence",
+          "slug": "adi-ibn-musafir"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Strict Hanbali chroniclers such as Ibn al-Jawzi criticized Hammad al-Dabbas for insufficient formal jurisprudence and ecstatic claims, whereas Ibn Rajab and Qadiri biographers affirm his spiritual rank while noting tensions between literalist scholars and his circle.",
+        "historicalEvidence": "Documented across twelfth- and thirteenth-century Baghdadi chronicles and biographical works—including Ibn al-Jawzi's al-Muntazam, al-Dhahabi's Siyar A'lam al-Nubala, and al-Shattanawfi's Bahjat al-Asrar—confirming his craft, ribat leadership, mentorship of al-Jilani, and burial in Shuniziyya in 525/1131.",
+        "philosophicalCommentary": "Al-Dabbas embodies the classical Sufi distinction between acquired book-learning (ilm al-awraq) and unveiled experiential knowledge bestowed upon purified hearts (ilm ladunni).",
+        "traditionalNarrative": "Qadiri hagiographies famously narrate how al-Dabbas tested the young jurist Abd al-Qadir al-Jilani—including an episode where al-Dabbas pushed him into the winter waters of the Tigris—while foreseeing that al-Jilani's spiritual foot would one day rest upon the necks of the saints."
+      },
+      "extendedBiography": "Abu Abd Allah Hammad ibn Muslim al-Rahbi al-Dabbas hailed from Rahba on the Euphrates and settled in Baghdad, earning his living pressing date syrup (dibs). Though unlettered in scholastic jurisprudence, he gained wide authority across twelfth-century Iraq for acute spiritual discernment (firasa), austere renunciation, and rigorous testing of aspirants at his Baghdad ribat.\n\nAmong his prominent students were Abd al-Qadir al-Jilani and Adi ibn Musafir, who sought his experiential guidance alongside Baghdad's legal academies. While some Hanbali jurists criticized ecstatic utterances attributed to his circle, Iraqi tabaqat sources recognize al-Dabbas as a pivotal mentor of early tariqa founders prior to his death in 1131 CE.",
+      "historicalControversies": "Ibn al-Jawzi critiqued al-Dabbas in al-Muntazam and Talbis Iblis for gathering commoners through charismatic clairvoyance without formal legal scholarship, highlighting twelfth-century debates in Baghdad over the boundaries between madrasa jurisprudence and unveiled mystical authority.",
+      "majorTeachings": [
+        "Primacy of direct heart-unveiling (kashf) and experiential sincerity over pride in textual erudition.",
+        "Humbling the juristic or social ego through rigorous companionship trials and service.",
+        "Vigilant discernment of spiritual states (ahwal) and hidden defects of the lower self (nafs)."
+      ],
+      "manuscriptsTextualHeritage": "As an unlettered (ummi) master, al-Dabbas authored no books; his aphorisms, pedagogical dialogues, and spiritual counsels survive through oral transmission recorded in al-Shattanawfi's Bahjat al-Asrar, al-Yafi'i's Mir'at al-Janan, and al-Sha'rani's al-Tabaqat al-Kubra.",
+      "philosophicalContributions": [
+        "Demonstrated an experiential epistemology in which artisanal humility and inner purification yield intuitive cognition (firasa).",
+        "Modeled productive tension and complementarity between exoteric jurisprudence (fiqh) and esoteric spiritual mentorship (tarbiya)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ali ibn Yusuf al-Shattanawfi, Bahjat al-Asrar wa-Ma'dan al-Anwar fi Manaqib Abd al-Qadir al-Jilani (Cairo, 1330 AH).",
+          "note": "Preserves extensive eye-witness chains on al-Dabbas's teaching sessions and mentorship of Abd al-Qadir al-Jilani.",
+          "sourceType": "Classical Hagiographical & Biographical Compendium"
+        },
+        {
+          "citation": "Shams al-Din al-Dhahabi, Siyar A'lam al-Nubala, ed. Shu'ayb al-Arna'ut (Beirut: Mu'assasat al-Risala, 1985), vol. 19.",
+          "note": "Historical-biographical assessment balancing Sufi testimonies and Baghdadi traditionist critiques.",
+          "sourceType": "Classical Biographical Dictionary"
+        },
+        {
+          "citation": "Abd al-Wahhab al-Sha'rani, al-Tabaqat al-Kubra (Lawaqih al-Anwar fi Tabaqat al-Akhyar) (Cairo, 1954).",
+          "note": "Records al-Dabbas's spiritual maxims and standing among Iraqi masters.",
+          "sourceType": "Classical Sufi Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jacqueline Chabbi",
+          "publication": "Studia Islamica 38",
+          "title": "Abd al-Kadir al-Djilani, personnage historique: quelques éléments de biographie",
+          "year": "1973"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "Brill",
+          "title": "Islamic Mysticism: A Short History",
+          "year": "2000"
+        },
+        {
+          "author": "J. Spencer Trimingham",
+          "publication": "Oxford University Press",
+          "title": "The Sufi Orders in Islam",
+          "year": "1971"
+        }
+      ],
+      "spiritualPractices": [
+        "Intensive testing of disciples' humility (imtihan al-muridin) to dissolve scholarly and social ostentation.",
+        "Sustained vigil, remembrance (dhikr), and spiritual companionship (suhba) within an urban ribat setting."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Iraqi Sufi Biographical Tradition",
+          "name": "Baghdadi Ascetic & Ribat Masters of the Late Eleventh Century",
+          "relationship": "Formative Iraqi circles of experiential zuhd and ma'rifa in Abbasid Baghdad",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Iraqi ribat masters of Baghdad -> Hammad al-Dabbas -> Abd al-Qadir al-Jilani (alongside Abu Sa'id al-Mubarak al-Mukharrimi for the formal khirqa).",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Formative Qadiri Spiritual Mentorship in Baghdad"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shaykh al-ʿĀrifīn Abū ʿAbd Allāh",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Formative spiritual mentor (shaykh al-suhba) to Abd al-Qadir al-Jilani prior to al-Jilani's formal khirqa investiture from al-Mukharrimi.",
+        "isDisputed": false,
+        "role": "Formative Spiritual Mentor",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Hammad al-Dabbas",
+    "originalScriptName": "حماد الدباس",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Al-Shattanawfi, Bahjat al-Asrar wa-Madan al-Anwar",
+      "Al-Dhahabi, Siyar Alam al-Nubala (biographical notice)",
+      "Al-Tadifi, Qalaid al-Jawahir fi Manaqib Abd al-Qadir"
+    ],
+    "regionSlug": "baghdad-eiw",
+    "residenceCenters": [
+      "Al-Rahba",
+      "Baghdad"
+    ],
+    "shortSummary": "Twelfth-century unlettered Sufi master of Baghdad renowned for ecstatic gnosis and mentoring Abd al-Qadir al-Jilani.",
+    "slug": "hammad-al-dabbas",
+    "teachingCenters": [
+      "Baghdad"
+    ],
+    "themes": [
+      "marifah-gnosis",
+      "spiritual-authority-shaykhhood",
+      "suhbah-spiritual-companionship",
+      "nafs-selfhood"
+    ],
+    "transmissionNotes": [
+      "Served as a formative spiritual guide to Abd al-Qadir al-Jilani and Adi ibn Musafir.",
+      "Represented Baghdad's experiential craft-guild asceticism alongside juristic Sufism."
+    ],
+    "transmissionRoleLabel": "Baghdadi Spiritual Master & Mentor of Abd al-Qadir al-Jilani",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Adi ibn Musafir ibn Ismail al-Umawi al-Shami al-Hakkari",
+      "Shaykh ʿAdī ibn Musāfir al-Hakkārī"
+    ],
+    "archiveId": "SSC-MPA-0158",
+    "biography": "Adi ibn Musafir al-Umawi (c. 1075–1162) was a Baalbek-born ascetic trained in Baghdad alongside Abd al-Qadir al-Jilani who established the Adawiyya retreat in Kurdistan's Lalish valley.",
+    "birthPlace": "Bait Far, Bekaa Valley (near Baalbek, Lebanon)",
+    "birthYear": 1075,
+    "birthYearApprox": true,
+    "burialLocation": "Lalish Valley (Shaykhan, northeast of Mosul, Iraq)",
+    "chronologyNote": "Born c. 465–470 AH / 1072–1078 CE near Baalbek; died in Muharram 557 AH / January 1162 CE at his zawiya in Lalish.",
+    "civilizationalImpacts": [
+      "Established the Adawiyya Sufi center at Lalish, transforming the Kurdish Hakkari mountains into an ascetic hub.",
+      "Authored extant Arabic Sunni creedal and Sufi treatises preserved across Mamluk and Hanbali manuscript corpora."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1162,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Orthodox Sunni creed (Itiqad Ahl al-Sunna)",
+      "Zuhd and radical eremitic world-renunciation",
+      "Mujahada (ascetic struggle and vigil)",
+      "Heart purification under divine decree"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Historically Authenticated",
+          "genre": "Sunni Creedal Treatise (Aqida)",
+          "note": "Affirms strict traditionalist Sunni theology regarding divine attributes, revelation, and the rightly guided caliphs; praised by Ibn Taymiyya.",
+          "originalTitle": "اعتقاد أهل السنة والجماعة",
+          "title": "I'tiqad Ahl al-Sunna wa-l-Jama'a"
+        },
+        {
+          "attributionStatus": "Authenticated in Classical Manuscript Corpora",
+          "genre": "Ascetic Counsel and Spiritual Ethics",
+          "note": "Short treatise outlining the cultivation of detachment, sincerity, and remembrance of death.",
+          "originalTitle": "كتاب في كيفية تحسين النفس",
+          "title": "Kitab fi Kayfiyyat Tahsin al-Nafs"
+        },
+        {
+          "attributionStatus": "Authenticated in Classical Manuscript Corpora",
+          "genre": "Sufi Homiletic Testament",
+          "note": "Ethical exhortations addressed to the caliph and spiritual disciples.",
+          "originalTitle": "وصايا الشيخ عدي بن مسافر",
+          "title": "Wasaya al-Shaykh Adi ibn Musafir"
+        }
+      ],
+      "civilizationalInfluence": "Shaykh Adi established the Adawiyya Sufi brotherhood, which spread from the Hakkari mountains of Kurdistan into Syria and Mamluk Egypt during the twelfth and thirteenth centuries. Historically an orthodox Sunni mystic deeply respected by scholars from Abd al-Qadir al-Jilani to Ibn Taymiyya, his shrine at Lalish later became the sacred axis around which local Kurdish non-textual traditions synthesized into the Yazidi religion.",
+      "contemporaryRelevance": "Central to academic scholarship on medieval Iraqi-Kurdish Sufism, Sunni traditionalist mysticism, and the historical differentiation between the twelfth-century Sunni Adawiyya tariqa and subsequent Yazidi sacred history.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Biographical Consensus",
+          "name": "Sakhr Abu al-Barakat ibn Sakhr al-Umawi",
+          "relationship": "Nephew and direct successor (khalifa) as head of the Adawiyya zawiya at Lalish",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians carefully distinguish the historical twelfth-century Sunni ascetic—whose extant Arabic writings uphold strict Ahl al-Sunna orthodoxy—from his post-mortem transfiguration over the thirteenth to fifteenth centuries within oral Kurdish Yazidi cosmology.",
+        "historicalEvidence": "Well attested in medieval Islamic biographical dictionaries (Ibn Khallikan, al-Dhahabi, Ibn Kathir), preserved Arabic manuscripts (Berlin Staatsbibliothek MS Weetzstein II 1813), and Ibn Taymiyya's al-Wasiyya al-Kubra addressed directly to the Adawiyya community.",
+        "philosophicalCommentary": "Shaykh Adi's treatises demonstrate how uncompromising Hanbali-adjacent traditionalist creed functioned seamlessly alongside extreme eremitic asceticism and ecstatic devotional poetry in twelfth-century Mesopotamia.",
+        "traditionalNarrative": "Classical Sufi accounts highlight Abd al-Qadir al-Jilani's declaration that if prophecy could be attained through ascetic striving (mujahada), Adi ibn Musafir would have attained it, while later Yazidi sacred tradition venerates him at Lalish as an earthly manifestation of angelic light."
+      },
+      "extendedBiography": "Shaykh Adi ibn Musafir ibn Isma'il al-Umawi was born in Bait Far in the Bekaa Valley near Baalbek of Umayyad lineage around 1075 CE. Moving to Baghdad in youth, he studied within the city's ascendant Sufi circles alongside Abd al-Qadir al-Jilani, associating with Hammad al-Dabbas, Uqayl al-Manbiji, and Abu al-Wafa al-Hulwani, and undertaking pilgrimage to Mecca in al-Jilani's company.\n\nSeeking solitude in the early twelfth century, Shaykh Adi withdrew to the secluded Lalish valley northeast of Mosul, gathering Kurdish and Arab disciples into the Adawiyya order. His extant Arabic tracts, notably Itiqad Ahl al-Sunna, affirm strict Sunni creed; generations after his death in 1162 CE, local veneration around his Lalish tomb gradually evolved into the distinct Yazidi religious tradition.",
+      "historicalControversies": "During Shaykh Adi's lifetime, no doctrinal controversy attached to his name among Sunni scholars; however, by the late thirteenth and fourteenth centuries, excessive veneration (ghuluww) of his lineage and Umayyad ancestry among certain followers prompted Ibn Taymiyya to write al-Wasiyya al-Kubra urging the Adawiyya to remain faithful to Adi's own orthodox Sunni teachings, before regional political conflicts under Badr al-Din Lu'lu' further separated the Lalish community from mainstream Sunni institutions.",
+      "majorTeachings": [
+        "Strict adherence to the Quran, Prophetic Sunna, and the creed of the early pious generations (salaf) as the foundation of mysticism.",
+        "Radical ascetic withdrawal (uzla), fasting, and continuous vigil to subdue the lower soul (nafs).",
+        "Total reliance upon God (tawakkul) and submission to divine decree in poverty and solitude."
+      ],
+      "manuscriptsTextualHeritage": "Four authentic Arabic prose treatises and several mystical odes (qasa'id) attributed to Shaykh Adi survive, notably in Berlin Staatsbibliothek manuscript collections examined by Rudolf Frank (1911) and Philip Kreyenbroek, confirming his classical Sunni theological vocabulary.",
+      "philosophicalContributions": [
+        "Exemplified the synthesis of traditionalist Sunni theology (ithbat al-sifat without anthropomorphism) and rigorous interior purification.",
+        "Articulated ascetic psychology centered on taming bodily appetites as prerequisites for experiential nearness to God."
+      ],
+      "primarySources": [
+        {
+          "citation": "Adi ibn Musafir, I'tiqad Ahl al-Sunna wa-l-Jama'a and three ascetic tracts, ed. and trans. Rudolf Frank, Scheich 'Adi, der grosse Heilige der Jezidis (Berlin: Mayer & Müller, 1911).",
+          "note": "Critical edition and study of Shaykh Adi's surviving Arabic theological and Sufi texts from the Berlin manuscript.",
+          "sourceType": "Authored Primary Treatises"
+        },
+        {
+          "citation": "Ibn Khallikan, Wafayat al-Ayan wa-Anba Abna al-Zaman, ed. Ihsan Abbas (Beirut: Dar Sadir, 1968–1972), entry on Adi ibn Musafir al-Hakkari.",
+          "note": "Thirteenth-century Iraqi historian from nearby Irbil providing proximate historical details on Shaykh Adi's life and Lalish retreat.",
+          "sourceType": "Classical Biographical Dictionary"
+        },
+        {
+          "citation": "Taqi al-Din Ahmad ibn Taymiyya, al-Risala al-Adawiyya (al-Wasiyya al-Kubra), in Majmu' al-Fatawa, vol. 3.",
+          "note": "Confirms Shaykh Adi's reputation as a righteous Sunni shaykh while critiquing later excesses among some Adawiyya followers.",
+          "sourceType": "Classical Theological Epistle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Philip G. Kreyenbroek",
+          "publication": "RoutledgeCurzon",
+          "title": "Yezidism—Its Background, Observances and Textual Tradition",
+          "year": "1995"
+        },
+        {
+          "author": "Christine Allison",
+          "publication": "Brill (Encyclopaedia of Islam, THREE)",
+          "title": "ʿAdī b. Musāfir",
+          "year": "2009"
+        },
+        {
+          "author": "John S. Guest",
+          "publication": "Routledge",
+          "title": "Survival Among the Kurds: A History of the Yezidis",
+          "year": "1993"
+        }
+      ],
+      "spiritualPractices": [
+        "Prolonged solitary retreats, multi-day fasts, and nocturnal Quranic recitation in mountain seclusion.",
+        "Manual self-sufficiency—cultivating small plots of grain and cotton in the Lalish valley so as never to accept patronage from rulers."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Hammad al-Dabbas",
+          "relationship": "Baghdadi Sufi mentor during Adi's formative study in Iraq",
+          "slug": "hammad-al-dabbas"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Uqayl al-Manbiji",
+          "relationship": "Syrian-Iraqi Sufi master associated with Shaykh Adi's investiture and ascetic training",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu al-Wafa al-Hulwani",
+          "relationship": "Iraqi Sufi master in Baghdad's twelfth-century ascetic network",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hammad al-Dabbas & Uqayl al-Manbiji (Baghdad/Manbij circle, co-discipleship with Abd al-Qadir al-Jilani) -> Shaykh Adi ibn Musafir -> Sakhr Abu al-Barakat (Adawiyya lineage in Lalish, Syria, and Egypt).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Baghdad Qadiri-Adjacent Circle / Adawiyya Tariqa"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shaykh al-Mashāyikh Sharaf al-Dīn Abū al-Faḍāʾil",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Co-disciple and close companion of Abd al-Qadir al-Jilani under Hammad al-Dabbas in Baghdad; founder of the closely allied Sunni Adawiyya Sufi brotherhood at Lalish.",
+        "isDisputed": false,
+        "role": "Allied Baghdad Co-Disciple & Adawiyya Founder",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Shaykh ʿAdi ibn Musafir",
+    "originalScriptName": "الشيخ عدي بن مسافر الأموي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Adi ibn Musafir, Itiqad Ahl al-Sunna wa-l-Jamaa",
+      "Ibn Khallikan, Wafayat al-Ayan (biography of Shaykh Adi)",
+      "Ibn Taymiyya, Al-Wasiyya al-Kubra (epistle to the Adawiyya)"
+    ],
+    "regionSlug": "mosul-jazira",
+    "residenceCenters": [
+      "Baalbek (Bekaa Valley)",
+      "Baghdad",
+      "Lalish (Hakkari Mountains)"
+    ],
+    "shortSummary": "Baghdad-trained Sunni Sufi master who founded the Adawiyya community in Lalish and authored classical creedal treatises.",
+    "slug": "adi-ibn-musafir",
+    "teachingCenters": [
+      "Lalish (Mosul-Hakkari Region)"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "theology-kalam",
+      "khalwah-spiritual-retreat",
+      "institutional-orders",
+      "tazkiyah-purification"
+    ],
+    "transmissionNotes": [
+      "Trained in Baghdad under Hammad al-Dabbas and Uqayl al-Manbiji alongside al-Jilani.",
+      "Founded the Adawiyya Sufi order in Lalish before later post-mortem Yazidi syncretism."
+    ],
+    "transmissionRoleLabel": "Founder of the Adawiyya Order & Sunni Ascetic Master of Lalish",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

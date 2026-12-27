@@ -1,0 +1,976 @@
+[
+  {
+    "alternateNames": [
+      "Wusi Sahib",
+      "Owaisi Sahib",
+      "Mir Sayyid Amin Baihaqi",
+      "Sayyid Amin Mantqi"
+    ],
+    "archiveId": "SSC-MPA-0063",
+    "biography": "Mir Sayyid Amin Mantqi, known in Kashmir as Wusi Sahib, was an aristocratic Baihaqi Sayyid who renounced courtly power for solitary Naqshbandi contemplation and Persian mystical verse in Srinagar.",
+    "birthPlace": "Srinagar, Kashmir (or Baihaqi immigrant household in Kashmir)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Alikadal / Koh-i-Maran precinct, Srinagar, Kashmir",
+    "chronologyNote": "Flourished in mid-to-late fifteenth-century Srinagar; killed c. 1484 CE (889 AH) during anti-Baihaqi political conflict under Sultan Hasan Shah's successors.",
+    "civilizationalImpacts": [
+      "Enriched fifteenth-century Kashmiri Persian poetry with contemplative Naqshbandi themes.",
+      "Modeled aristocratic renunciation amid the courtly factionalism of late Shah Mir Srinagar."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1484,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Khalwat dar anjuman (solitude in society)",
+      "Fana-yi nafs (effacement of courtly ego)",
+      "Silent dhikr of the spiritual heart",
+      "Wahdat-inflected Persian lyrical gnosis"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Mir Sayyid Amin bridged Persianate aristocratic literary culture and early Naqshbandi contemplative austerity in fifteenth-century Kashmir, demonstrating that Naqshbandi spirituality had taken root in Srinagar over a century before its Mughal-era institutional expansion.",
+      "contemporaryRelevance": "His life and surviving verses remain significant for scholars studying pre-Mughal Naqshbandi transmission in South Asia, Persian mystical aesthetics in Sultanate Kashmir, and ethical conscientious withdrawal from dynastic violence.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Popular Kashmiri usage of the epithet 'Wusi' (Uwaysi) led some later writers to classify him solely as an uninitiated Uwaysi solitary, whereas early tazkiras clearly record his formal discipleship under Sayyid Hilal alongside an Uwaysi-like temperament of seclusion.",
+        "historicalEvidence": "Attested in sixteenth- through eighteenth-century Kashmiri chronicles and tazkiras—including Mulla Ali Raina's Tadhkirat al-Arifin, Baba Dawood Mishkati's Asrar al-Abrar, and Dedamari's Waqiat-i-Kashmir—as a member of the Baihaqi Sayyid family, disciple of Sayyid Hilal, and victim of the c. 1484 anti-Baihaqi purge in Srinagar.",
+        "philosophicalCommentary": "His surviving Persian quatrains and ghazal fragments reflect a synthesis of sober Naqshbandi heart-vigilance with Akbari-inflected poetic expressions of divine immanence and radical detachment from worldly rank.",
+        "traditionalNarrative": "Devotional memory portrays Wusi Sahib living sealed within a small chamber in Srinagar, conversing through a lattice window and refusing royal stipends even from his own Baihaqi kinsmen before meeting martyrdom with serene composure."
+      },
+      "extendedBiography": "Mir Sayyid Amin Mantqi, venerated in Kashmir as Wusi Sahib, belonged to the aristocratic Baihaqi Sayyid family linked by marriage to the fifteenth-century Shah Mir court. Renouncing political ambition after Sultan Zain-ul-Abidin's reign, he embraced strict seclusion in Srinagar under the guidance of Sayyid Hilal, the first documented transmitter of the Naqshbandiyya in the Kashmir Valley.\n\nFrom his retreat in Srinagar, Mir Sayyid Amin composed contemplative Persian verse later preserved in Kashmiri tazkiras including Asrar al-Abrar and Waqiat-i-Kashmir. Killed around 1484 amid courtly violence against the Baihaqi clan despite his ascetic withdrawal, he became an enduring emblem of quietist Naqshbandi interiority and mystical poetics in Sultanate Kashmir.",
+      "historicalControversies": "Although Mir Sayyid Amin completely repudiated the political ambitions of his Baihaqi relatives at the Srinagar court, Kashmiri chroniclers note that indigenous nobles embroiled in the 1484 succession struggle killed him solely due to his clan lineage, an act widely condemned in subsequent Sufi historiography.",
+      "majorTeachings": [
+        "Complete renunciation of dynastic privilege and courtly patronage as prerequisites for sincere spiritual realization.",
+        "Cultivation of silent inward remembrance (dhikr-i khafi) and perpetual heart-vigilance within secluded urban life.",
+        "Expression of metaphysical longing and self-naughting (fana) through concise Persian lyrical and gnomic verse."
+      ],
+      "manuscriptsTextualHeritage": "No independent bound diwan survives separately in print, as much of his personal writing was reportedly lost at the time of his death; however, authentic selections of his Persian rubaʿiyat and ghazal verses are preserved as quoted excerpts across manuscript copies of Tadhkirat al-Arifin, Asrar al-Abrar, Waqiat-i-Kashmir, and Tarikh-i-Hasan.",
+      "philosophicalContributions": [
+        "Articulated an early Kashmiri synthesis of Naqshbandi silent interiority and Persian metaphysical poetics prior to the Mujaddidi turn.",
+        "Exemplified the ethical critique of aristocratic power from within an elite immigrant Sayyid stratum in Sultanate Kashmir."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mulla Ali Raina, Tadhkirat al-Arifin (completed 1587 CE), Persian MS.",
+          "note": "Early Kashmiri biographical notice recording Sayyid Hilal's spiritual connection with Mir Sayyid Amin and his ascetic seclusion.",
+          "sourceType": "Tazkira manuscript"
+        },
+        {
+          "citation": "Baba Dawood Mishkati, Asrar al-Abrar (completed 1653 CE), Persian MS.",
+          "note": "Preserves biographical traditions and selected mystical verses attributed to Mir Sayyid Amin Mantqi.",
+          "sourceType": "Hagiographical compendium"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (completed 1747 CE).",
+          "note": "Chronicles his Baihaqi family context, discipleship under Sayyid Hilal, poetic reputation, and death c. 1484 CE.",
+          "sourceType": "Regional historical chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Impex India / Gulshan Books",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "G.M.D. Sufi",
+          "publication": "University of the Punjab",
+          "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+          "year": "1949"
+        }
+      ],
+      "spiritualPractices": [
+        "Prolonged solitary retreat (uzlat) and abstention from elite social intercourse in Srinagar.",
+        "Silent Naqshbandi remembrance of the heart (dhikr-i qalbi) paired with meditative poetic composition."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Kashmiri tabaqat consensus",
+          "name": "Sayyid Hilal Naqshbandi",
+          "relationship": "Initiatic Naqshbandi master in Kashmir",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Khwaja Baha-ud-Din Naqshband / Khwaja Muhammad Parsa circle -> Sayyid Hilal -> Mir Sayyid Amin Mantqi (Wusi Sahib); being devoted to strict solitude and killed c. 1484, he left no formal institutional khalifa.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Early Kashmiri Naqshbandiyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Wusi Sahib",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated by Sayyid Hilal, first transmitter of the Naqshbandiyya in fifteenth-century Kashmir; practiced strict solitary contemplation without founding a hereditary khilafat branch.",
+        "isDisputed": false,
+        "role": "Early Kashmiri Contemplative Poet",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Mir Sayyid Amin Mantqi (Wusi Sahib)",
+    "originalScriptName": "میر سید امین منطقی (ووسی صاحب)",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Mulla Ali Raina, Tadhkirat al-Arifin (1587)",
+      "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar",
+      "Koh-i-Maran"
+    ],
+    "shortSummary": "Fifteenth-century Kashmiri Naqshbandi mystic and Persian poet trained by Sayyid Hilal in Srinagar.",
+    "slug": "mir-sayyid-amin-wusi-sahib",
+    "teachingCenters": [
+      "Srinagar"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "asceticism-renunciation",
+      "poetry-artistic-expression",
+      "khalwah-spiritual-retreat",
+      "nafs-selfhood"
+    ],
+    "transmissionNotes": [
+      "Initiated into the early Kashmiri Naqshbandi line by Sayyid Hilal.",
+      "Preserved early Naqshbandi contemplative practice in Srinagar before Khwaja Khawand Mahmud."
+    ],
+    "transmissionRoleLabel": "Early Kashmiri Naqshbandi Contemplative & Persian Mystical Poet",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Janbaz Wali",
+      "Mir Sayyid Muhammad Isfahani",
+      "Hazrat Janbaz Sahib Baramulla"
+    ],
+    "archiveId": "SSC-MPA-0064",
+    "biography": "Sayyid Muhammad Isfahani, revered as Janbaz Wali, migrated from Persia with Mir Muhammad Hamadani's circle and founded an influential Kubrawi hospice at Khanpora in Baramulla.",
+    "birthPlace": "Isfahan, Persia (Iran)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Khanpora, Baramulla, Kashmir",
+    "chronologyNote": "Arrived in Kashmir during the late fourteenth or early fifteenth century with the Hamadani Kubrawi mission; died c. 1430 CE.",
+    "civilizationalImpacts": [
+      "Anchored Islamic learning and charitable hospitality along the strategic Baramulla corridor.",
+      "Integrated Persian Kubrawi institutional life into northern Kashmir's agrarian society."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1430,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Khidmat-i khalq (charitable service)",
+      "Kubrawi discipline of vocal dhikr",
+      "Suhbah and communal khanqah ethics",
+      "Zuhd (ascetic detachment in mission)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By planting a durable Kubrawi khanqah and charitable kitchen at Khanpora in Baramulla, Sayyid Muhammad Isfahani transformed the western Jhelum gateway of Kashmir into an enduring center of Islamic devotional life, ethical instruction, and traveller welfare.",
+      "contemporaryRelevance": "His shrine and langar tradition at Khanpora remain focal points of communal devotion in northern Kashmir and illustrate how Persian emigré Sufis localized Kubrawi institutions through social service rather than urban court politics alone.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later popular oral accounts occasionally conflate exact arrival dates between the retinues of Mir Sayyid Ali Hamadani and his son Mir Muhammad Hamadani, though critical historiography places Sayyid Muhammad Isfahani's active ministry firmly within Mir Muhammad Hamadani's early fifteenth-century phase.",
+        "historicalEvidence": "Documented across Kashmiri Kubrawi tabaqat and regional histories—including Abd al-Wahhab Nuri's Futuhat-i-Kubrawiyya, Dedamari's Waqiat-i-Kashmir, and Khuihami's Tarikh-i-Hasan—as a Persian companion of Mir Muhammad Hamadani who settled and died at Khanpora, Baramulla.",
+        "philosophicalCommentary": "Embodied the practical social theology of the Hamadaniyya-Kubrawiyya, translating metaphysical commitment to divine unity into frontier hospitality (langar), ethical pedagogy, and communal liturgical rhythm.",
+        "traditionalNarrative": "Regional hagiography attributes the title 'Janbaz Wali' (the saint who stakes his life) to his fearless ascetic self-sacrifice, miraculous charity along the Jhelum river crossing, and tireless devotion to the needy of Baramulla."
+      },
+      "extendedBiography": "Sayyid Muhammad Isfahani, honoured as Janbaz Wali, was a Persian Kubrawi mystic who entered Kashmir with the scholarly circle of Mir Muhammad Hamadani around the turn of the fifteenth century. Extending Kubrawi instruction beyond Srinagar, he settled at Khanpora on the Jhelum bank in Baramulla, a key gateway linking the Valley to the western mountain routes.\n\nAt Khanpora, Sayyid Muhammad founded a khanqah and charitable langar uniting ethical pedagogy, communal Kubrawi dhikr, and service to travellers and local communities. Until his death around 1430, his hospice anchored Persianate Sufi life in north-western Kashmir, and his Baramulla shrine endures in regional chronicles such as Futuhat-i-Kubrawiyya and Waqiat-i-Kashmir.",
+      "historicalControversies": "Modern historians debate the social dynamics of Sultan Sikandar's era during which Mir Muhammad Hamadani's companions settled across Kashmir; available tabaqat notices portray Sayyid Muhammad Isfahani's own work at Baramulla as centered on hospice charity, preaching, and pastoral guidance rather than state coercion.",
+      "majorTeachings": [
+        "Primacy of charitable hospitality (khidmat and langar) as an outward expression of inward spiritual sincerity.",
+        "Steadfast observance of Prophetic sunna and communal ethical solidarity in frontier settlements.",
+        "Regular communal recitation of Kubrawi litanies and vocal remembrance to purify the heart."
+      ],
+      "manuscriptsTextualHeritage": "Sayyid Muhammad Isfahani left no extant authored treatises; knowledge of his mission and Khanpora hospice rests on Persian biographical notices preserved in manuscript copies of Futuhat-i-Kubrawiyya, Waqiat-i-Kashmir, and Tarikh-i-Hasan (Asrar al-Akhyar).",
+      "philosophicalContributions": [
+        "Demonstrated the decentralised provincial model of Kubrawi institutionalization outside the royal capital of Srinagar.",
+        "Linked Persian Kubrawi chivalric ethics (futuwwa/jawanmardi) with public welfare institutions in Sultanate Kashmir."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abd al-Wahhab Nuri, Futuhat-i-Kubrawiyya, Persian MS (18th century).",
+          "note": "Comprehensive Kashmiri Kubrawi tazkira recording Mir Muhammad Hamadani's companions and provincial khanqah founders.",
+          "sourceType": "Sufi biographical compendium"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747 CE).",
+          "note": "Notices Sayyid Muhammad Isfahani's settlement and shrine at Khanpora, Baramulla.",
+          "sourceType": "Regional historical chronicle"
+        },
+        {
+          "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan (vol. 3: Asrar al-Akhyar, late 19th century).",
+          "note": "Summarizes older Persian notices and local shrine traditions regarding Janbaz Wali at Baramulla.",
+          "sourceType": "Biographical history"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Impex India / Gulshan Books",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar Publishers",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+          "year": "1994"
+        }
+      ],
+      "spiritualPractices": [
+        "Maintenance of an open charitable kitchen (langar) and residential hospice discipline at Khanpora.",
+        "Congregational Kubrawi dhikr and daily recitation of Awrad-i-Fathiyya litanies."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Kashmiri tabaqat consensus",
+          "name": "Mir Muhammad Hamadani",
+          "relationship": "Principal Kubrawi leader and spiritual mentor in Kashmir",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mir Sayyid Ali Hamadani -> Mir Muhammad Hamadani -> Sayyid Muhammad Isfahani (Janbaz Wali), establishing the Kubrawi khanqah center at Khanpora, Baramulla.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Hamadaniyya-Kubrawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Janbaz Wali",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Persian Kubrawi missionary master who established the Khanpora hospice in Baramulla.",
+        "isDisputed": false,
+        "role": "Provincial Khanqah Founder",
+        "slug": "kubrawiyya"
+      },
+      {
+        "affiliationNote": "Member of Mir Muhammad Hamadani's early fifteenth-century Kashmiri Kubrawi circle.",
+        "isDisputed": false,
+        "role": "Companion & Regional Transmitter",
+        "slug": "hamadaniyya-kubrawiyya"
+      }
+    ],
+    "name": "Sayyid Muhammad Isfahani (Janbaz Wali)",
+    "originalScriptName": "سید محمد اصفہانی (جانباز ولی)",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Abd al-Wahhab Nuri, Futuhat-i-Kubrawiyya",
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan"
+    ],
+    "regionSlug": "sopore-baramulla",
+    "residenceCenters": [
+      "Isfahan",
+      "Srinagar",
+      "Khanpora (Baramulla)"
+    ],
+    "shortSummary": "Early fifteenth-century Kubrawi master and companion of Mir Muhammad Hamadani at Khanpora, Baramulla.",
+    "slug": "sayyid-muhammad-isfahani-janbaz-wali",
+    "teachingCenters": [
+      "Khanpora (Baramulla)"
+    ],
+    "themes": [
+      "khanaqah-ribat-institutions",
+      "suhbah-spiritual-companionship",
+      "contemplation-dhikr",
+      "asceticism-renunciation",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Accompanied Mir Muhammad Hamadani's Kubrawi mission from Persia into the Kashmir Valley.",
+      "Established the Khanpora Kubrawi hospice guarding the western Jhelum approach at Baramulla."
+    ],
+    "transmissionRoleLabel": "Kubrawi Missionary Master & Founder of the Khanpora Khanqah",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shaikh Ismail Kubrawi",
+      "Mawlana Baba Ismail Kashmiri"
+    ],
+    "archiveId": "SSC-MPA-0065",
+    "biography": "Baba Ismail Kubrawi presided over the prominent Kubrawi khanqah and madrasa below Koh-i-Maran in Srinagar, integrating classical Islamic scholarship with disciplined contemplative training.",
+    "birthPlace": "Kashmir Valley",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Koh-i-Maran precinct, Srinagar, Kashmir",
+    "chronologyNote": "Flourished in late fifteenth- and early sixteenth-century Srinagar; died c. 1510 CE.",
+    "civilizationalImpacts": [
+      "Institutionalized the Koh-i-Maran madrasa-khanqah complex as Srinagar's premier seminary.",
+      "Indigenized Kubrawi leadership among native Kashmiri scholar-mystics by the 1500s."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1510,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Synthesis of madrasa fiqh and tasawwuf",
+      "Adab al-muridin (novice ethical conduct)",
+      "Arbaʿiniyya (forty-day spiritual retreat)",
+      "Tazkiyat al-qalb (purification of heart)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Baba Ismail Kubrawi's seminary and khanqah at Koh-i-Maran served as a vital institutional bridge between emigré Persian Kubrawis and native Kashmiri scholarship, educating the generation of jurists and mystics who defined sixteenth-century Kashmiri Islam.",
+      "contemporaryRelevance": "His career highlights the historical synergy between formal madrasa curricula and Sufi contemplative formation in pre-Mughal South Asia, refuting rigid modern dichotomies between legal scholarship and mysticism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Kashmiri tabaqat consensus",
+          "name": "Baba Fathullah Kubrawi",
+          "relationship": "Son, principal khalifa, and institutional successor at Koh-i-Maran",
+          "slug": "baba-fathullah-kubrawi"
+        },
+        {
+          "evidenceType": "Attested in Suhrawardi-Makhdumi hagiographies (Dastur al-Salikin, Asrar al-Abrar)",
+          "name": "Shaikh Hamza Makhdum",
+          "relationship": "Early student at Baba Ismail's Koh-i-Maran madrasa in Srinagar",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later chronicles occasionally vary on the intermediate links connecting Baba Ismail to Mir Sayyid Ali Hamadani's successors—whether directly or via an intermediate khalifa of Shaikh Baha-ud-Din Ganjbakhsh—though his legitimate Kubrawi authority in Srinagar is undisputed.",
+        "historicalEvidence": "Well attested in sixteenth- through eighteenth-century Kashmiri sources, including Baba Dawood Khaki's Dastur al-Salikin, Mishkati's Asrar al-Abrar, Nuri's Futuhat-i-Kubrawiyya, and Dedamari's Waqiat-i-Kashmir, as founder-director of the Koh-i-Maran madrasa-khanqah and father of Baba Fathullah.",
+        "philosophicalCommentary": "Represented the sober, sharīʿa-anchored wing of the Kashmiri Kubrawiyya, treating rigorous mastery of Qur'anic exegesis, hadith, and jurisprudence as the necessary vessel for contemplative unveiling.",
+        "traditionalNarrative": "Kashmiri hagiographies celebrate his discerning pedagogical eye, recounting how he recognized signs of extraordinary spiritual destiny in the young pupil Hamza Makhdum during his elementary studies at the Koh-i-Maran seminary."
+      },
+      "extendedBiography": "Baba Ismail Kubrawi emerged in late fifteenth-century Srinagar as one of the foremost native Kashmiri custodians of the Hamadani-Kubrawi lineage. Trained within the spiritual succession descending from Shaikh Baha-ud-Din Ganjbakhsh, he established a renowned khanqah and residential madrasa at the foot of Koh-i-Maran, uniting classical Sunni jurisprudence and hadith study with rigorous Kubrawi retreat disciplines.\n\nUnder Baba Ismail's direction, the Koh-i-Maran seminary became a leading educational centre of Sultanate Kashmir, attracting pupils from across the Valley, including the young Shaikh Hamza Makhdum. Before his death around 1510, he consolidated native Kashmiri leadership within the Kubrawi order and passed its institutional stewardship to his son Baba Fathullah.",
+      "historicalControversies": "Operating during the politically fractured decades of Muhammad Shah and Fath Shah's alternating reigns, Baba Ismail navigated shifting court patronage while preserving the autonomy and Sunni-Kubrawi curriculum of his Srinagar seminary against emerging sectarian pressures.",
+      "majorTeachings": [
+        "Inseparability of formal religious scholarship (ʿilm-i zahir) and disciplined spiritual purification (ʿilm-i batin).",
+        "Strict observance of forty-day secluded retreats (chilla/arbaʿiniyya) regulated by prophetic law and shaykh supervision.",
+        "Cultivation of humility, scholarly service, and ethical adab within residential seminary-hospice life."
+      ],
+      "manuscriptsTextualHeritage": "No independent authored books by Baba Ismail Kubrawi are extant; his pedagogical curriculum and institutional legacy are documented in sixteenth- and seventeenth-century Kashmiri Persian texts, especially Dastur al-Salikin, Asrar al-Abrar, and Futuhat-i-Kubrawiyya.",
+      "philosophicalContributions": [
+        "Institutionalized an integrated madrasa-khanqah model in Srinagar that harmonized Sunni legal pedagogy with Kubrawi spiritual psychology.",
+        "Completed the indigenization of senior Kubrawi shaykhhood among native Kashmiri scholars at the turn of the sixteenth century."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1653 CE), Persian MS.",
+          "note": "Details Baba Ismail Kubrawi's Srinagar khanqah-madrasa and his training of early sixteenth-century scholars.",
+          "sourceType": "Hagiographical compendium"
+        },
+        {
+          "citation": "Abd al-Wahhab Nuri, Futuhat-i-Kubrawiyya, Persian MS.",
+          "note": "Records his position in the Kashmiri Kubrawi silsila and institutional stewardship at Koh-i-Maran.",
+          "sourceType": "Order biographical chronicle"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747 CE).",
+          "note": "Summarizes Baba Ismail's scholarly eminence, seminary foundation, and succession by Baba Fathullah.",
+          "sourceType": "Regional historical chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Impex India / Gulshan Books",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Mohammad Ishaq Khan",
+          "publication": "Manohar Publishers",
+          "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+          "year": "1994"
+        }
+      ],
+      "spiritualPractices": [
+        "Supervised forty-day Kubrawi retreats (chilla) combined with daily liturgical recitation of Awrad-i-Fathiyya.",
+        "Integrated residential madrasa teaching with communal dhikr and ethical mentorship of students."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Kashmiri Kubrawi silsila records (Futuhat-i-Kubrawiyya, Waqiat-i-Kashmir)",
+          "name": "Shaikh Baha-ud-Din Ganjbakhsh lineage master",
+          "relationship": "Initiatic lineage master in the Kashmiri Hamadani-Kubrawi succession",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mir Sayyid Ali Hamadani / Khuttalani Kubrawi line -> Shaikh Baha-ud-Din Ganjbakhsh circle -> Baba Ismail Kubrawi -> Baba Fathullah Kubrawi.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Hamadaniyya-Kubrawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Qudwat al-Ulama wa'l-Arifin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Head of the Koh-i-Maran Kubrawi khanqah and madrasa in Srinagar.",
+        "isDisputed": false,
+        "role": "Indigenous Kashmiri Master",
+        "slug": "kubrawiyya"
+      },
+      {
+        "affiliationNote": "Custodian of the Kashmiri Hamadani-Kubrawi scholastic and contemplative tradition.",
+        "isDisputed": false,
+        "role": "Lineage Custodian & Educator",
+        "slug": "hamadaniyya-kubrawiyya"
+      }
+    ],
+    "name": "Baba Ismail Kubrawi",
+    "originalScriptName": "بابا اسماعیل کبروی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+      "Abd al-Wahhab Nuri, Futuhat-i-Kubrawiyya",
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar",
+      "Koh-i-Maran"
+    ],
+    "shortSummary": "Leading Kashmiri Kubrawi master who directed the Koh-i-Maran khanqah and madrasa in Srinagar.",
+    "slug": "baba-ismail-kubrawi",
+    "teachingCenters": [
+      "Koh-i-Maran (Srinagar)"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "education-knowledge-preservation",
+      "khanaqah-ribat-institutions",
+      "jurisprudence-fiqh",
+      "tazkiyah-purification"
+    ],
+    "transmissionNotes": [
+      "Transmitted the Kashmiri Kubrawi silsila descending from Baha-ud-Din Ganjbakhsh.",
+      "Trained prominent Srinagar scholars and mystics at the Koh-i-Maran khanqah-madrasa."
+    ],
+    "transmissionRoleLabel": "Custodian of the Kashmiri Kubrawi Lineage & Koh-i-Maran Seminary Director",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shaikh Fathullah Kubrawi",
+      "Mawlana Fathullah Kashmiri"
+    ],
+    "archiveId": "SSC-MPA-0066",
+    "biography": "Baba Fathullah Kubrawi inherited the leadership of his father Baba Ismail's Srinagar khanqah-madrasa, mentoring a pivotal generation of sixteenth-century Kashmiri scholars and Sufis.",
+    "birthPlace": "Srinagar, Kashmir",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Koh-i-Maran precinct, Srinagar, Kashmir",
+    "chronologyNote": "Succeeded Baba Ismail Kubrawi around 1510 CE and directed the Koh-i-Maran seminary until his death c. 1535 CE.",
+    "civilizationalImpacts": [
+      "Sustained Sunni-Kubrawi educational institutions in Srinagar through early sixteenth-century shifts.",
+      "Educated scholars who later shaped both Kubrawi and Suhrawardi-Makhdumi orders in Kashmir."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1535,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Harmony of sharīʿa learning and tariqa",
+      "Custodianship of Kubrawi litanies",
+      "Muraqabah (meditative heart vigilance)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By sustaining advanced instruction in Qur'an, hadith, jurisprudence, and Kubrawi ethics at Koh-i-Maran during the early sixteenth century, Baba Fathullah formed the intellectual backbone of Srinagar's Sunni scholarly Revival led by alumni such as Shaikh Hamza Makhdum.",
+      "contemporaryRelevance": "His mentorship of disciples across order boundaries illustrates the shared scholastic and contemplative roots linking the Kashmiri Kubrawiyya and the Suhrawardi-Makhdumi tradition.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Attested in Baba Dawood Khaki's Dastur al-Salikin and Mishkati's Asrar al-Abrar",
+          "name": "Shaikh Hamza Makhdum",
+          "relationship": "Advanced madrasa student in Qur'an, fiqh, and hadith at Koh-i-Maran",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While Shaikh Hamza Makhdum studied transmitted sciences for years under Baba Fathullah at the Koh-i-Maran seminary, primary sources clarify that Hamza received his decisive Suhrawardi tariqa initiation from Sayyid Jamal-ud-Din Bukhari rather than serving solely as a Kubrawi successor.",
+        "historicalEvidence": "Explicitly attested by contemporary and near-contemporary Kashmiri witnesses—notably Baba Dawood Khaki (d. 1586) in Dastur al-Salikin and Mishkati (1653) in Asrar al-Abrar—as the son and successor of Baba Ismail Kubrawi and respected teacher of Shaikh Hamza Makhdum in Srinagar.",
+        "philosophicalCommentary": "Exemplified the classical Kubrawi conviction that rigorous textual verification in Prophetic traditions protects mystical experience from antinomian excess during periods of socio-religious upheaval.",
+        "traditionalNarrative": "Devotional biographies remember Baba Fathullah as an erudite and gentle master whose seminary below Hari Parbat remained an island of disciplined learning and continuous remembrance amid dynastic turmoil in Srinagar."
+      },
+      "extendedBiography": "Baba Fathullah Kubrawi succeeded his father Baba Ismail Kubrawi around 1510 as head of the Kubrawi khanqah and madrasa below Koh-i-Maran in Srinagar. Versed in transmitted Islamic sciences and contemplative Kubrawi method, he sustained the seminary's union of advanced scholastic instruction and spiritual training amid late Shah Mir political instability.\n\nKashmiri sources such as Baba Dawood Khaki's Dastur al-Salikin and Dedamari's Waqiat-i-Kashmir highlight Baba Fathullah's role as an early teacher of Shaikh Hamza Makhdum and his scholarly peers. Until his death around 1535, he preserved classical Kubrawi institutional continuity in Srinagar and helped shape the intellectual elite of sixteenth-century Kashmir.",
+      "historicalControversies": "During Baba Fathullah's tenure in the early sixteenth century, the rise of Mir Shams-ud-Din Iraqi's Nurbakhshi movement challenged traditional Sunni-Kubrawi dominance in Srinagar, prompting Koh-i-Maran educators to reinforce classical Sunni jurisprudence and hadith pedagogy.",
+      "majorTeachings": [
+        "Mastery of Qur'anic sciences, hadith, and Sunni fiqh as the indispensable foundation for contemplative progress.",
+        "Fidelity to the transmitted litanies and ethical rules of the Hamadani-Kubrawi lineage.",
+        "Continuous inward watchfulness (muraqabah) paired with disciplined service to students and seekers."
+      ],
+      "manuscriptsTextualHeritage": "Baba Fathullah left no surviving independent treatises; his teaching curriculum in fiqh, tafsir, and Arabic grammar as well as his Kubrawi khilafat are recorded first-hand within the biographical corpus of his student's circle, notably Baba Dawood Khaki's Dastur al-Salikin and Wird al-Muridin commentaries, alongside Futuhat-i-Kubrawiyya.",
+      "philosophicalContributions": [
+        "Preserved classical Kubrawi scholastic methodology in Srinagar through the contested confessional realignments of the early sixteenth century.",
+        "Transmitted rigorous legal-mystical pedagogy to the scholars who subsequently consolidated the Suhrawardi-Makhdumi synthesis in Kashmir."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baba Dawood Khaki, Dastur al-Salikin (16th century).",
+          "note": "Near-contemporary Kashmiri work referencing Shaikh Hamza Makhdum's formal studies at Baba Ismail and Baba Fathullah's madrasa.",
+          "sourceType": "Doctrinal and biographical treatise"
+        },
+        {
+          "citation": "Abd al-Wahhab Nuri, Futuhat-i-Kubrawiyya, Persian MS.",
+          "note": "Chronicles Baba Fathullah's succession to Baba Ismail Kubrawi at Koh-i-Maran.",
+          "sourceType": "Order biographical chronicle"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747 CE).",
+          "note": "Provides biographical notice of Baba Fathullah Kubrawi among sixteenth-century Srinagar masters.",
+          "sourceType": "Regional historical chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Impex India / Gulshan Books",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "G.M.D. Sufi",
+          "publication": "University of the Punjab",
+          "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+          "year": "1949"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily instructional circles in tafsir, hadith, and fiqh integrated with Kubrawi hospice etiquette.",
+        "Congregational recitation of Kubrawi awrad and meditative vigilance (muraqabah)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Unanimous Kashmiri tabaqat attestation",
+          "name": "Baba Ismail Kubrawi",
+          "relationship": "Father, seminary teacher, and initiatic Kubrawi master",
+          "slug": "baba-ismail-kubrawi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaikh Baha-ud-Din Ganjbakhsh circle -> Baba Ismail Kubrawi -> Baba Fathullah Kubrawi at the Koh-i-Maran khanqah-madrasa, Srinagar.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Hamadaniyya-Kubrawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Makhdum al-Ulama",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Sajjada-nishin of the Koh-i-Maran Kubrawi khanqah and madrasa in Srinagar.",
+        "isDisputed": false,
+        "role": "Hereditary & Initiatic Successor",
+        "slug": "kubrawiyya"
+      },
+      {
+        "affiliationNote": "Sustained Hamadani-Kubrawi scholastic and devotional life in early sixteenth-century Srinagar.",
+        "isDisputed": false,
+        "role": "Lineage Custodian & Madrasa Principal",
+        "slug": "hamadaniyya-kubrawiyya"
+      }
+    ],
+    "name": "Baba Fathullah Kubrawi",
+    "originalScriptName": "بابا فتح اللہ کبروی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Baba Dawood Khaki, Dastur al-Salikin",
+      "Abd al-Wahhab Nuri, Futuhat-i-Kubrawiyya",
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar",
+      "Koh-i-Maran"
+    ],
+    "shortSummary": "Sixteenth-century Kashmiri Kubrawi master and educator who succeeded Baba Ismail Kubrawi in Srinagar.",
+    "slug": "baba-fathullah-kubrawi",
+    "teachingCenters": [
+      "Koh-i-Maran (Srinagar)"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "education-knowledge-preservation",
+      "spiritual-authority-shaykhhood",
+      "muraqabah-meditative-vigilance",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Received Kubrawi khilafat directly from his father Baba Ismail Kubrawi in Srinagar.",
+      "Taught formal Islamic sciences to young Shaikh Hamza Makhdum at the Koh-i-Maran madrasa."
+    ],
+    "transmissionRoleLabel": "Sajjada-Nishin & Seminary Master of the Koh-i-Maran Kubrawi Center",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Hazrat Sayyid Haji Murad",
+      "Mir Sayyid Murad Kreeri"
+    ],
+    "archiveId": "SSC-MPA-0067",
+    "biography": "Sayyid Haji Murad Kreeri was a fifteenth-century Kubrawi scholar-ascetic whose settlement at Kreeri anchored Persianate Sufi instruction and ethical piety across northern Kashmir.",
+    "birthPlace": "Central Asia or Persia (settled in Kreeri, Kashmir)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Kreeri, Baramulla district, Kashmir",
+    "chronologyNote": "Active in northern Kashmir during the mid-to-late fifteenth century; died c. 1480 CE.",
+    "civilizationalImpacts": [
+      "Transformed Kreeri into an enduring hub of Islamic scholarship and shrine devotion in north Kashmir.",
+      "Bridged urban Kubrawi learning and rural Kashmiri spiritual life during the Sultanate era."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1480,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Rural transmission of Kubrawi ethics",
+      "Dhikr-i chahar zarb (four-beat dhikr)",
+      "Ihsan and devotional moral pedagogy"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Sayyid Haji Murad's settlement consecrated Kreeri as one of northern Kashmir's most respected religious towns, laying an early institutional and devotional substrate in a locality that remained prominent for Sufi learning and scholarship into the Mughal and Afghan eras.",
+      "contemporaryRelevance": "His shrine at Kreeri continues to anchor regional devotional gatherings in Baramulla district and exemplifies the decentralized rural diffusion of Kubrawi Islam across fifteenth-century Kashmir.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Regional oral traditions vary on whether Sayyid Haji Murad arrived during the later years of Mir Muhammad Hamadani's network or independently during Sultan Zain-ul-Abidin's reign after completing the Meccan pilgrimage (hence the honorific 'Haji').",
+        "historicalEvidence": "Recorded in Kashmiri Persian biographical works and regional topographies—including Futuhat-i-Kubrawiyya, Waqiat-i-Kashmir, and Khuihami's Tarikh-i-Hasan—as a fifteenth-century Sayyid and Kubrawi master buried at Kreeri in northern Kashmir.",
+        "philosophicalCommentary": "Reflected the pastoral orientation of provincial Kubrawi masters who translated classical Persian Sufi ethics into accessible moral and liturgical instruction for agrarian Kashmiri communities.",
+        "traditionalNarrative": "Local memory venerates him as a pilgrim-scholar of austere piety who chose the quiet upland plateaus of Kreeri over royal patronage in Srinagar, blessing the surrounding villages with religious learning and social harmony."
+      },
+      "extendedBiography": "Sayyid Haji Murad Kreeri was a fifteenth-century Kubrawi scholar and spiritual master who settled at Kreeri in the agrarian uplands of northern Kashmir between Pattan and Baramulla. Operating within the broader devotional network inspired by Mir Sayyid Ali Hamadani and Mir Muhammad Hamadani, he established a local centre for Qur'anic teaching, Prophetic ethics, and regular Kubrawi dhikr gatherings.\n\nRather than seeking courtly prominence in Srinagar, Sayyid Haji Murad devoted his ministry to rural pedagogy and pastoral guidance until his death around 1480. Recorded in Kashmiri biographical works including Futuhat-i-Kubrawiyya, Waqiat-i-Kashmir, and Tarikh-i-Hasan, his shrine at Kreeri helped turn the locality into an enduring seat of religious scholarship and devotional culture in north Kashmir.",
+      "historicalControversies": "No doctrinal controversies attach to his career; historiographical discussion focuses solely on reconstructing the precise chronology of emigré Sayyid settlements in rural north Kashmir where local shrine traditions supplement brief chronicle entries.",
+      "majorTeachings": [
+        "Devotion to Prophetic sunna and pilgrimage piety integrated with daily contemplative remembrance.",
+        "Accessible moral and Qur'anic education for rural communities outside royal urban centers.",
+        "Cultivation of spiritual excellence (ihsan) through ascetic simplicity and service to neighbours."
+      ],
+      "manuscriptsTextualHeritage": "No authored writings by Sayyid Haji Murad Kreeri survive; his biography is preserved through regional Persian tabaqat entries in Futuhat-i-Kubrawiyya, Waqiat-i-Kashmir, and Tarikh-i-Hasan along with shrine genealogical records in Kreeri.",
+      "philosophicalContributions": [
+        "Extended Persianate Kubrawi ethical and liturgical norms into the agrarian countryside of north-western Kashmir.",
+        "Fostered a durable local ecology of religious literacy and saintly memory in the Kreeri-Pattan belt."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abd al-Wahhab Nuri, Futuhat-i-Kubrawiyya, Persian MS.",
+          "note": "Includes notices on provincial Kubrawi Sayyids and shrine centers across rural Kashmir.",
+          "sourceType": "Order biographical chronicle"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747 CE).",
+          "note": "Documents prominent Sultanate-era Sayyids and spiritual masters settled in Kreeri and northern parganas.",
+          "sourceType": "Regional historical chronicle"
+        },
+        {
+          "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan (vol. 3: Asrar al-Akhyar).",
+          "note": "Records the shrine notice and traditional biography of Sayyid Haji Murad at Kreeri.",
+          "sourceType": "Biographical history"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Impex India / Gulshan Books",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Chitralekha Zutshi",
+          "publication": "Oxford University Press",
+          "title": "Kashmir's Contested Pasts: Narratives, Sacred Geographies, and the Historical Imagination",
+          "year": "2014"
+        }
+      ],
+      "spiritualPractices": [
+        "Congregational Kubrawi dhikr and liturgical recitation of Awrad-i-Fathiyya in rural assembly.",
+        "Ascetic simplicity, pilgrimage devotion (hajj), and pastoral instruction at Kreeri."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Regional Kashmiri Kubrawi tabaqat tradition",
+          "name": "Kashmiri Hamadani-Kubrawi circle",
+          "relationship": "Fifteenth-century Kubrawi initiatic milieu in Kashmir",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hamadani-Kubrawi missionary network in Sultanate Kashmir -> Sayyid Haji Murad Kreeri, anchoring Kubrawi devotional practice at Kreeri in north Kashmir.",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Kubrawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Qutb-i-Kreeri",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Fifteenth-century Kubrawi scholar-master settled at Kreeri in north Kashmir.",
+        "isDisputed": false,
+        "role": "Regional Spiritual Master",
+        "slug": "kubrawiyya"
+      }
+    ],
+    "name": "Sayyid Haji Murad Kreeri",
+    "originalScriptName": "سید حاجی مراد کریری",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Abd al-Wahhab Nuri, Futuhat-i-Kubrawiyya",
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)",
+      "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan"
+    ],
+    "regionSlug": "sopore-baramulla",
+    "residenceCenters": [
+      "Kreeri (Baramulla)"
+    ],
+    "shortSummary": "Fifteenth-century Kubrawi scholar and spiritual master who established a devotional center at Kreeri.",
+    "slug": "sayyid-haji-murad-kreeri",
+    "teachingCenters": [
+      "Kreeri (Baramulla)"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "ihsan-spiritual-excellence",
+      "hadith-prophetic-piety",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Extended the fifteenth-century Kubrawi missionary network into Kreeri in north Kashmir.",
+      "Remembered in Kashmiri tabaqat as an early rural anchor of Persianate Sufi devotion."
+    ],
+    "transmissionRoleLabel": "Fifteenth-Century Kubrawi Scholar-Master of Kreeri",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Mir Sayyid Niʿmatullah Qadiri",
+      "Shah Niʿmatullah Qadiri Kashmiri"
+    ],
+    "archiveId": "SSC-MPA-0068",
+    "biography": "Sayyid Niʿmatullah Shah Qadiri arrived in Kashmir during the sixteenth-century Chak sultanate, establishing the first documented Qadiri initiatic lineage in Srinagar through local scholarly disciples.",
+    "birthPlace": "Outside Kashmir (migrated from northern India / Iraqi-Persian Qadiri diaspora)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Left Kashmir before death or buried in Srinagar / northern India (c. 1582 CE per regional tazkiras)",
+    "chronologyNote": "Active in Srinagar during the second half of the sixteenth century (Chak period); died c. 1582 CE.",
+    "civilizationalImpacts": [
+      "Inaugurated the Qadiriyya presence in Kashmir, diversifying its classical Sufi landscape.",
+      "Laid the initiatic foundation for the Andrabi Qadiri family network in Srinagar."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1582,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Qadiri dhikr-i jahr (audible remembrance)",
+      "Sober adherence to Prophetic sunna",
+      "Wilayah and initiatic silsila continuity",
+      "Tawakkul and detachment from court patronage"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Sayyid Niʿmatullah Shah Qadiri opened a major new chapter in Kashmiri religious history by introducing the Qadiriyya alongside the older Kubrawi, Rishi, Suhrawardi, and Naqshbandi traditions, planting an indigenous Qadiri silsila through the Andrabi family of Srinagar that flourished across the Mughal era.",
+      "contemporaryRelevance": "His mission remains foundational for historians tracing how pan-Islamic Sufi orders entered Kashmir in the late sixteenth century and indigenized peacefully through local scholarly households rather than imperial decree.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically attested in Asrar al-Abrar, Tuhfat al-Fuqara, and Waqiat-i-Kashmir",
+          "name": "Shaikh Mirak Mir Andrabi",
+          "relationship": "Principal Kashmiri khalifa who propagated the Qadiriyya in Srinagar",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Kashmiri chronicles note that Sayyid Niʿmatullah eventually departed Kashmir for India before his death c. 1582 (while a few later popular accounts confuse him with seventeenth-century namesakes such as Shah Niʿmatullah Wali Qadiri who visited under Mughal rule); critical scholarship led by A.Q. Rafiqi clearly distinguishes the sixteenth-century pioneer.",
+        "historicalEvidence": "Firmly attested in seventeenth- and eighteenth-century Kashmiri primary sources—including Baba Dawood Mishkati's Asrar al-Abrar (1653), Muhammad Murad Tang's Tuhfat al-Fuqara, and Dedamari's Waqiat-i-Kashmir (1747)—as the first master to introduce the Qadiriyya into Kashmir and the initiator of Shaikh Mirak Mir Andrabi (d. 1582).",
+        "philosophicalCommentary": "Championed the classical Baghdadi-Qadiri synthesis of strict legal rectitude, interior detachment from ruling elites, and heart-awakening vocal dhikr during a period of intense sectarian polarization in Chak-era Srinagar.",
+        "traditionalNarrative": "Qadiri memory in Srinagar reveres Sayyid Niʿmatullah as an austere wandering Sayyid carrying the spiritual baraka of Shaikh Abd al-Qadir Jilani who quietly recognized Shaikh Mirak Mir Andrabi at Malaratta as the rightful vessel for Kashmir's first Qadiri khilafat."
+      },
+      "extendedBiography": "Sayyid Niʿmatullah Shah Qadiri is documented in Kashmiri historiography as the first master to introduce the Qadiriyya order into the Valley during the latter half of the sixteenth century. Active in Srinagar during the Chak sultanate, he avoided court patronage and gathered a circle of scholars devoted to sober sunna observance and audible Qadiri dhikr.\n\nHis principal Kashmiri khalifa was Shaikh Mirak Mir Andrabi, through whom the Qadiriyya took lasting root among Srinagar's scholarly families. Passing away around 1582, Sayyid Niʿmatullah is credited by Baba Dawood Mishkati, Muhammad Murad Tang, and Dedamari with inaugurating continuous Qadiri initiatic transmission in early modern Kashmir.",
+      "historicalControversies": "Arriving during the Chak sultanate when Sunni-Shiʿi and Nurbakhshi tensions frequently unsettled Srinagar's religious establishment, Sayyid Niʿmatullah eschewed polemical politics and avoided state endowments, ensuring his Qadiri circle survived dynastic transitions intact.",
+      "majorTeachings": [
+        "Uncompromising fidelity to the Qur'an and Prophetic sunna as the touchstone of authentic sainthood (wilayah).",
+        "Practice of audible Qadiri remembrance (dhikr-i jahr) to polish the spiritual heart and subdue the ego.",
+        "Scrupulous independence from royal stipends and political factions through trust in God (tawakkul)."
+      ],
+      "manuscriptsTextualHeritage": "While no extant independent books by Sayyid Niʿmatullah survive in Kashmiri collections, his initiatic genealogy (shajara) and spiritual counsels were preserved through the Qadiri-Andrabi manuscript tradition, notably Muhammad Murad Tang's Tuhfat al-Fuqara, Mishkati's Asrar al-Abrar, and Dedamari's Waqiat-i-Kashmir.",
+      "philosophicalContributions": [
+        "Introduced the classical Gilani-Qadiri model of sober, law-abiding mysticism into sixteenth-century Kashmir's plural Sufi ecology.",
+        "Established non-courtly, scholar-family transmission as the primary vehicle for early Qadiri expansion in Srinagar."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1653 CE), Persian MS.",
+          "note": "Early Kashmiri tabaqat source recording Sayyid Niʿmatullah's introduction of the Qadiriyya and initiation of Shaikh Mirak Mir Andrabi.",
+          "sourceType": "Hagiographical compendium"
+        },
+        {
+          "citation": "Muhammad Murad Tang, Tuhfat al-Fuqara (early 18th century), Persian MS.",
+          "note": "Dedicated Kashmiri Qadiri biographical work preserving the Andrabi-Qadiri silsila stemming from Sayyid Niʿmatullah.",
+          "sourceType": "Qadiri biographical tazkira"
+        },
+        {
+          "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747 CE).",
+          "note": "Confirms his sixteenth-century arrival during the Chak era and his foundational status in Kashmiri Qadiri history.",
+          "sourceType": "Regional historical chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Qaiyum Rafiqi",
+          "publication": "Impex India / Gulshan Books",
+          "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+          "year": "1972"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. II",
+          "year": "1983"
+        }
+      ],
+      "spiritualPractices": [
+        "Audible Qadiri dhikr circles (dhikr-i jahr) and recitation of Qadiri litanies (hizb/awrad).",
+        "Ascetic withdrawal from courtly patronage combined with personal initiatic mentorship (suhbah)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Preserved in Tuhfat al-Fuqara Qadiri shajara records",
+          "name": "Shaikh Muhammad Darvesh Qadiri lineage",
+          "relationship": "Sixteenth-century Qadiri initiatic predecessor descending from Abd al-Qadir Jilani",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaikh Abd al-Qadir Jilani -> Indian/Iraqi Qadiri masters -> Sayyid Niʿmatullah Shah Qadiri -> Shaikh Mirak Mir Andrabi (Malaratta, Srinagar).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Qudwat al-Salikin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "First master to introduce the Qadiriyya silsila into sixteenth-century Kashmir during the Chak period.",
+        "isDisputed": false,
+        "role": "Pioneer Regional Transmitter",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Sayyid Niʿmatullah Shah Qadiri",
+    "originalScriptName": "سید نعمت اللہ شاہ قادری",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+      "Muhammad Murad Tang, Tuhfat al-Fuqara",
+      "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)"
+    ],
+    "regionSlug": "srinagar",
+    "residenceCenters": [
+      "Srinagar"
+    ],
+    "shortSummary": "Sixteenth-century Sufi master who formally introduced the Qadiriyya order into Chak-era Kashmir.",
+    "slug": "sayyid-nimatullah-shah-qadiri",
+    "teachingCenters": [
+      "Srinagar"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "institutional-orders",
+      "contemplation-dhikr",
+      "hadith-prophetic-piety",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Introduced the first documented Qadiriyya initiatic chain into sixteenth-century Kashmir.",
+      "Initiated Shaikh Mirak Mir Andrabi, anchoring indigenous Qadiri transmission in Srinagar."
+    ],
+    "transmissionRoleLabel": "Pioneer Transmitter of the Qadiriyya Order in Kashmir",
+    "verificationStatus": "verified"
+  }
+]

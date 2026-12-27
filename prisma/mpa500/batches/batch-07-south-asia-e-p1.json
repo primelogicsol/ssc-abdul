@@ -1,0 +1,1182 @@
+[
+  {
+    "alternateNames": [
+      "Shah Abdul Latif Bhittai",
+      "Shah Bhittai",
+      "Latif Ghot",
+      "Shah Abd al-Latif of Bhit"
+    ],
+    "archiveId": "SSC-MPA-0354",
+    "biography": "Shah ʿAbd al-Latif Bhittai (1689–1752) was Sindh's preeminent Sufi poet. At Bhit Shah, his sung compilation Shah Jo Risalo united Islamic metaphysics with Sindhi folk heroines and devotional music.",
+    "birthPlace": "Hala Haveli, Sindh",
+    "birthYear": 1689,
+    "birthYearApprox": false,
+    "burialLocation": "Bhit Shah, Matiari District, Sindh (modern Pakistan)",
+    "chronologyNote": "1101–1165 AH; settled at Bhit Shah c. 1742 CE",
+    "civilizationalImpacts": [
+      "Elevated vernacular Sindhi into a premier literary vehicle for Islamic mystical metaphysics and ethics.",
+      "Institutionalized the Shah Jo Rag musical vigil tradition performed continuously at Bhit Shah to the present.",
+      "Fostered shared devotional aesthetics across Muslim and Hindu communities throughout the lower Indus valley."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1752,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Fanaʾ through desert trial and longing",
+      "Feminine soul-persona (virahini allegory)",
+      "Wahdat al-wujud in vernacular Sindhi verse",
+      "Musical audition (rag) as contemplative dhikr"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Oral-musical corpus compiled by disciples; first critical print edition by Ernest Trumpp (1866)",
+          "genre": "Vernacular Sufi Poetry / Musical Compendium",
+          "note": "Organized into thematic melodic chapters (surs) pairing Sindhi regional modes with folk narratives and Quranic motifs.",
+          "originalTitle": "شاه جو رسالو",
+          "title": "Shah Jo Risalo"
+        }
+      ],
+      "civilizationalInfluence": "Shah Jo Risalo became the foundational classic of Sindhi literature and cultural memory. By casting local heroines—Sassui, Sohni, Marui, and Nuri—as archetypes of the human soul faithful to the primordial covenant (alastu), Bhittai anchored high Akbari metaphysics within the everyday landscape of weavers, pearl-divers, and pastoralists across Sindh, Kachchh, and Rajasthan.",
+      "contemporaryRelevance": "Nightly recitations of Shah Jo Rag by trained faqirs at his Bhit Shah shrine remain a living liturgical heritage, while critical textual studies, translations, and ethnomusicological research place Bhittai alongside Rumi and Bullhe Shah in global comparative mysticism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Shrine custodian and early compiler tradition",
+          "name": "Tamar Faqir",
+          "relationship": "Chief musical disciple and leader of the shrine's rag singers (faqirs)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Regional biographical and musical tradition",
+          "name": "Miyan Hashim ʿAlawi Rehanpoto",
+          "relationship": "Close companion, scribe, and reciter of his verses",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern commentators debate the extent of Bhittai's formal tariqa initiation versus independent Uwaysi orientation, as well as editorial criteria for excluding non-Latifi verses incorporated into nineteenth-century manuscripts (Ganj).",
+        "historicalEvidence": "Contemporary Kalhora-era chronicles, Mir ʿAli Sher Qaniʿ Thattawi's Tuhfat al-Kiram (1767), early manuscript codices (Ganj), and the physical foundation of Bhit Shah securely attest his life, ancestry from Shah ʿAbd al-Karim of Bulri, and death in 1165 AH / 1752 CE.",
+        "philosophicalCommentary": "His poetic theology harmonizes Quranic citations and Rumi's Masnavi with the Indic virahini (longing bride) poetic convention, presenting suffering in separation not as tragedy but as ontological purification.",
+        "traditionalNarrative": "Hagiographical accounts recount miracle narratives from birth, his three-year pilgrimage alongside Nath yogis to Hinglaj, and his ecstatic passing during musical audition after forty days of seclusion."
+      },
+      "extendedBiography": "Born in Hala Haveli into a distinguished Matiari Sayyid family—great-grandson of the celebrated mystic Shah ʿAbd al-Karim of Bulri—Shah ʿAbd al-Latif studied the Qur'an, Rumi's Masnavi, and his ancestor's Sindhi verses under Akhund Nur Muhammad Bhatti. In early adulthood he traveled for three years with wandering Nath yogis across Sindh, Hinglaj, and Jaisalmer, observing ascetic disciplines and regional melodies before founding a contemplative settlement around 1742 on a sand mound called Bhit.\n\nAt Bhit Shah he instituted nocturnal musical vigils centered on a redesigned five-stringed drone lute (danburo). Arranged in melodic chapters (surs), his sung verses recast regional folk heroines—Sassui, Sohni, and Marui—as seekers enduring mortal trials toward annihilation (fanaʾ) in the Divine Beloved, later compiled by disciples as Shah Jo Risalo.",
+      "historicalControversies": "Orthodox jurists in Thatta periodically objected to his reliance on musical instrumentation (samaʿ/rag) and companionship with non-Muslim yogis, while initial political tensions with the Kalhora ruler Miyan Nur Muhammad Kalhoro eventually gave way to royal reverence and endowment of his mausoleum in 1754.",
+      "majorTeachings": [
+        "True love (ʿishq) demands unyielding exertion across the wilderness of the lower self rather than passive comfort.",
+        "Primordial fidelity to the Divine covenant (Sur Marui) obliges the soul to resist worldly seduction and remember its eternal homeland.",
+        "Outward ritual without inward brokenness and self-effacement fails to unveil Divine unity."
+      ],
+      "manuscriptsTextualHeritage": "Transmitted orally and through shrine performance books (Ganj), the earliest dated manuscript codex at Bhit Shah dates to c. 1792 (1207 AH). Subsequent landmarks include Ernest Trumpp's Leipzig edition (1866), Mirza Qalich Beg's lexicon and editions, H. T. Sorley's critical study, and Nabi Bakhsh Khan Baloch's ten-volume critical collation of manuscript witnesses.",
+      "philosophicalContributions": [
+        "Vernacularization of wahdat al-wujud through indigenous Indus ecological symbols—deserts, river currents, spinning wheels, and monsoon clouds.",
+        "Integration of Quranic covenantal theology (7:172) with regional heroic tragedy to articulate a phenomenology of spiritual longing."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mir ʿAli Sher Qaniʿ Thattawi, Tuhfat al-Kiram (completed 1181 AH / 1767–1768 CE), earliest historical notice written fifteen years after Bhittai's death.",
+          "note": "Records his lineage, ascetic stature, and musical gatherings at Bhit.",
+          "sourceType": "Regional Historical Chronicle / Tabaqat"
+        },
+        {
+          "citation": "Ganj-i Shah ʿAbd al-Latif Bhittai, shrine manuscript codex preserved at Bhit Shah (late 18th century).",
+          "note": "Foundational textual witness for the compiled surs of Shah Jo Risalo.",
+          "sourceType": "Manuscript Codex"
+        },
+        {
+          "citation": "Mir ʿAbd al-Husayn Sangi, Lataʾif-i Latifi (1888), Persian compilation of oral biographical traditions gathered from shrine custodians.",
+          "note": "Preserves early oral memory of his travels, disciples, and musical practice.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "E. J. Brill",
+          "title": "Pain and Grace: A Study of Two Mystical Writers of Eighteenth-Century Muslim India",
+          "year": "1976"
+        },
+        {
+          "author": "H. T. Sorley",
+          "publication": "Oxford University Press",
+          "title": "Shah Abdul Latif of Bhit: His Poetry, Life and Times",
+          "year": "1940"
+        },
+        {
+          "author": "Christopher Shackle",
+          "publication": "Harvard University Press (Murty Classical Library of India)",
+          "title": "Risalo by Shah Abdul Latif",
+          "year": "2018"
+        }
+      ],
+      "spiritualPractices": [
+        "All-night choral musical audition (Shah Jo Rag) performed in falsetto voice accompanied by the five-stringed danburo.",
+        "Itinerant desert wandering, fasting, and prolonged contemplative vigils in solitary retreat."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Familial spiritual inheritance and textual study",
+          "name": "Shah Habibullah (Shah Habib)",
+          "relationship": "Father and custodian of the familial Matiari Sayyid mystical heritage",
+          "slug": null
+        },
+        {
+          "evidenceType": "Ancestral textual-spiritual model",
+          "name": "Shah ʿAbd al-Karim of Bulri (1536–1623)",
+          "relationship": "Great-grandfather whose Qadiri-linked Sindhi mystical verses shaped Bhittai's poetic formation",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Inherited Matiari Sayyid spiritual lineage descending through his father Shah Habib from Shah ʿAbd al-Karim of Bulri, historically connected to Qadiri and Suhrawardi circles of Sindh.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Qadiriyya / Sindhi Sayyid Familial Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Shah Bhittai",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Rooted in familial Qadiri devotion and ancestral heritage of Shah ʿAbd al-Karim of Bulri without rigid institutional khanqah hierarchy.",
+        "isDisputed": false,
+        "role": "Vernacular Mystical Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Shah ʿAbd al-Latif Bhittai",
+    "originalScriptName": "شاہ عبداللطیف بھٹائی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Shah Jo Risalo (compiled Sindhi mystical verse corpus)",
+      "Mir ʿAli Sher Qaniʿ Thattawi, Tuhfat al-Kiram (1767–1768)",
+      "Ganj manuscript codex of Bhit Shah (late 18th century)"
+    ],
+    "regionSlug": "sindh",
+    "residenceCenters": [
+      "Hala Haveli",
+      "Kotri Mughal",
+      "Bhit Shah"
+    ],
+    "shortSummary": "Eighteenth-century Sindhi Sufi poet whose musical compendium Shah Jo Risalo recast folk romances as allegories of Divine longing.",
+    "slug": "shah-abdul-latif-bhittai",
+    "teachingCenters": [
+      "Bhit Shah"
+    ],
+    "themes": [
+      "vernacular-mystical-literature",
+      "poetry-artistic-expression",
+      "divine-love-devotion",
+      "fana-baqa",
+      "sama-sacred-music"
+    ],
+    "transmissionNotes": [
+      "Descended from Shah ʿAbd al-Karim of Bulri within Sindh's Qadiri-affiliated Sayyid milieu.",
+      "His disciples preserved Shah Jo Risalo and unbroken nocturnal rag performance at Bhit Shah."
+    ],
+    "transmissionRoleLabel": "Poet-Saint of Sindh and Architect of Shah Jo Rag",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mirza Mazhar Jan-i Janan",
+      "Shams al-Din Habibullah",
+      "Mirza Jan-i-Janan Shahid"
+    ],
+    "archiveId": "SSC-MPA-0355",
+    "biography": "Mirza Mazhar Jan-i-Janan (1699–1781) led the Shamsiyya-Mazhariyya Naqshbandi circle in Mughal Delhi, pioneering classical Urdu poetry and articulating a nuanced theology of Indic monotheism.",
+    "birthPlace": "Kala Bagh, Malwa (raised in Agra)",
+    "birthYear": 1699,
+    "birthYearApprox": false,
+    "burialLocation": "Khanqah-i Mazhariyya, Chitli Qabar, Old Delhi, India",
+    "chronologyNote": "1111–1195 AH; assassinated in Muharram 1195 AH / January 1781 CE",
+    "civilizationalImpacts": [
+      "Established the Shamsiyya-Mazhariyya center in Delhi, which later birthed the global Khalidiyya Naqshbandi network.",
+      "Helped standardize literary Rekhta (classical Urdu) in Delhi by replacing ornate ambiguity with Persianate clarity.",
+      "Formulated an influential Muslim theological assessment recognizing ancient Vedic traditions within prophetic history."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1781,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Shamsiyya-Mazhariyya subtle-center pedagogy",
+      "Strict conformity to the Prophetic Sunna",
+      "Theological evaluation of pre-Islamic Indic scripture",
+      "Synthesis of Mujaddidi sobriety and literary refinement"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic letters compiled in 1791 by disciple Ahmad ʿAli Muradabadi / Naʿimullah Bahraichi",
+          "genre": "Sufi Epistles (Maktubat)",
+          "note": "Includes his celebrated fourteenth letter analyzing Vedic scripture, divine messengers in ancient India, and Hindu ritual symbolism.",
+          "originalTitle": "کلمات طیبات",
+          "title": "Kalimat-i Tayyibat"
+        },
+        {
+          "attributionStatus": "Authentic authored poetic collection selected personally from a larger oeuvre",
+          "genre": "Mystical and Classical Poetry",
+          "note": "Refined Persian divan alongside influential Urdu (Rekhta) verses that shaped the Delhi poetic school.",
+          "originalTitle": "دیوان مظہر",
+          "title": "Diwan-i Mazhar"
+        }
+      ],
+      "civilizationalInfluence": "Through his chief deputy Shah Ghulam ʿAli Dehlawi, Mirza Mazhar's Delhi khanqah became a transregional hub attracting students from Central Asia, Anatolia, Syria, and Kurdistan—most notably Mawlana Khalid al-Baghdadi, who carried this Mujaddidi-Mazhari transmission across the Ottoman Empire. Concurrently, South Asian literary histories honor him among the four pillars of classical eighteenth-century Urdu poetry.",
+      "contemporaryRelevance": "His epistolary analysis of ancient Indian religion remains a central primary text in academic studies of Islamic comparative theology, interreligious hermeneutics, and early modern South Asian intellectual history.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary khilafat record and Khanqah-i Mazhariyya succession",
+          "name": "Shah Ghulam ʿAli Dehlawi (ʿAbdullah Dehlawi, 1743–1824)",
+          "relationship": "Principal spiritual successor at the Delhi khanqah and initiator of Khalid al-Baghdadi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Authored tafsir, biography, and maktubat attestation",
+          "name": "Qadi Thanaʾullah Panipati (d. 1810)",
+          "relationship": "Senior khalifa, jurist, and author of Tafsir-i Mazhari named in his master's honor",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary biographical compilation Maqamat-i Mazhari",
+          "name": "Mawlana Naʿimullah Bahraichi (1740–1803)",
+          "relationship": "Authorized khalifa and principal biographer",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate whether his assassination in 1781 stemmed strictly from sectarian backlash over a remark regarding Muharram processions or involved late Mughal courtly intrigue in Najaf Khan's Delhi.",
+        "historicalEvidence": "Extensively documented in first-hand biographies written by immediate disciples—Shah Ghulam ʿAli's Maqamat-i Mazhari and Naʿimullah Bahraichi's Basharat-i Mazhariyya—alongside his surviving Persian epistles, poetry tazkiras, and tomb inscription in Old Delhi.",
+        "philosophicalCommentary": "Operating within Ahmad Sirhindi's wahdat al-shuhud framework, he tempered polemical exclusivism by applying Quranic principles of universal prophetic mission (35:24) to pre-Islamic India while affirming the abrogation of prior dispensations by Islamic law.",
+        "traditionalNarrative": "Naqshbandi hagiography venerates him as 'Shahid' (the Martyr), recounting his refusal to identify or prosecute his assailants on his deathbed and emphasizing his extreme aesthetic sensitivity and scrupulous Sunna observance."
+      },
+      "extendedBiography": "Born into a Mughal family and named 'Jan-i-Janan' by Emperor Aurangzeb, Mirza Mazhar trained in Delhi under the Naqshbandi-Mujaddidi shaykh Sayyid Nur Muhammad Badayuni and later masters Hafiz Saʿdullah and Muhammad ʿAbid Sunami. Founding the Shamsiyya-Mazhariyya lodge amid eighteenth-century political upheaval, he united strict adherence to the Sunna with refined literary taste, standing as one of the four founding pillars of classical Delhi Urdu poetry.\n\nIn his Persian letters (Kalimat-i Tayyibat), he distinguished ancient Vedic scripture and Indic philosophical monotheism from polytheism, situating pre-Islamic India within Quranic prophetology while upholding Islamic legal finality. Mortally wounded by an assassin in 1781, he passed leadership to Shah Ghulam ʿAli Dehlawi.",
+      "historicalControversies": "His outspoken Sunni adherence to early Companion hierarchy provoked sectarian friction in Shiʿi-administered late eighteenth-century Delhi, culminating in his fatal shooting during Muharram 1195 AH (1781). Within literary circles, he also led the reformist critique against double-entendre (iham) in early Urdu verse.",
+      "majorTeachings": [
+        "Spiritual realization requires rigorous emulation of the Prophetic Sunna paired with inward detachment from worldly patronage.",
+        "Perpetual silent remembrance through the Naqshbandi subtle centers (lataʾif) purifies perception without ostentatious ecstasy.",
+        "Pre-Islamic communities, including ancient India, received divine messengers whose original monotheistic teachings must be assessed equitably."
+      ],
+      "manuscriptsTextualHeritage": "His epistles and sayings survive in Kalimat-i Tayyibat (lithographed Delhi 1891), Naʿimullah Bahraichi's Basharat-i Mazhariyya (British Library and Rampur manuscripts) and Maqamat-i Mazhari, and Shah Ghulam ʿAli Dehlawi's Maqamat-i Mazhari (printed Delhi 1892).",
+      "philosophicalContributions": [
+        "Articulated a systematic Quranic theology of religions differentiating symbolic veneration in ancient Hindu philosophical schools from pre-Islamic Arabian idolatry.",
+        "Synthesized Mujaddidi contemplative psychology (lataʾif-i sitta and muraqaba) with Qadiri, Chishti, and Suhrawardi initiatic transmissions into the unified Shamsiyya-Mazhariyya curriculum."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shah Ghulam ʿAli Dehlawi, Maqamat-i Mazhari (Persian biography and malfuzat of Mirza Mazhar Jan-i-Janan).",
+          "note": "Eye-witness account of his daily regimen, teachings, and final days in Delhi.",
+          "sourceType": "Hagiographical Biography / Malfuzat"
+        },
+        {
+          "citation": "Naʿimullah Bahraichi, Maqamat-i Mazhari and Basharat-i Mazhariyya (late 18th century).",
+          "note": "Comprehensive compendium of his letters, initiatic chains, and Shamsiyya-Mazhariyya method.",
+          "sourceType": "Biographical and Epistolary Compendium"
+        },
+        {
+          "citation": "Mirza Mazhar Jan-i-Janan, Kalimat-i Tayyibat (compiled Persian letters, Delhi).",
+          "note": "Primary doctrinal and theological correspondence.",
+          "sourceType": "Authored Epistles"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Yohanan Friedmann",
+          "publication": "Journal of the American Oriental Society 95/2",
+          "title": "Medieval Muslim Views of Indian Religions",
+          "year": "1975"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "Shah Wali-Allah and His Times: A Study of Eighteenth Century Islam, Politics and Society in India",
+          "year": "1980"
+        },
+        {
+          "author": "Arthur F. Buehler",
+          "publication": "University of South Carolina Press",
+          "title": "Sufi Heirs of the Prophet: The Indian Naqshbandiyya and the Rise of the Mediating Sufi Shaykh",
+          "year": "1998"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent remembrance of the heart (dhikr-i khafi) and concentration across the Mujaddidi subtle centers (lataʾif).",
+        "Meditative vigilance (muraqaba) combined with spiritual bonding to the master (rabita) and Quranic recitation."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary initiatic master documented in Maqamat-i Mazhari",
+          "name": "Sayyid Nur Muhammad Badayuni (d. 1722)",
+          "relationship": "Primary Naqshbandi-Mujaddidi initiator over four years of intensive training",
+          "slug": null
+        },
+        {
+          "evidenceType": "Documented subsequent training in Maqamat-i Mazhari",
+          "name": "Shaykh Muhammad ʿAbid Sunami (d. 1747)",
+          "relationship": "Senior Mujaddidi master who conferred plenary teaching authorization (khilafat)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Documented companionship in Maqamat-i Mazhari",
+          "name": "Hafiz Saʿdullah Gulshanabadi (d. 1740)",
+          "relationship": "Naqshbandi mentor in Delhi for twelve years following Badayuni's passing",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad Sirhindi -> Adam Banuri / Muhammad Maʿsum -> Sayf al-Din Sirhindi -> Sayyid Nur Muhammad Badayuni -> Mirza Mazhar Jan-i-Janan -> Shah Ghulam ʿAli Dehlawi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Mujaddidiyya (Shamsiyya-Mazhariyya)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Shams al-Din Habibullah Shahid",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Headed the premier Naqshbandi khanqah in late eighteenth-century Delhi.",
+        "isDisputed": false,
+        "role": "Principal Master",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Eponym of the Shamsiyya-Mazhariyya branch transmitting Sirhindi's spiritual method.",
+        "isDisputed": false,
+        "role": "Branch Eponym & Reformer",
+        "slug": "mujaddidiyya"
+      }
+    ],
+    "name": "Mirza Mazhar Jan-i-Janan",
+    "originalScriptName": "مرزا مظہر جان جاناں",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Kalimat-i Tayyibat (Persian doctrinal letters)",
+      "Diwan-i Mazhar (Persian and Urdu verse)",
+      "Shah Ghulam ʿAli Dehlawi, Maqamat-i Mazhari"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Agra",
+      "Delhi"
+    ],
+    "shortSummary": "Eighteenth-century Naqshbandi-Mujaddidi master in Delhi, classical Urdu poet, and theological interpreter of Indic monotheism.",
+    "slug": "mirza-mazhar-jan-i-janan",
+    "teachingCenters": [
+      "Delhi"
+    ],
+    "themes": [
+      "wahdat-al-shuhud",
+      "muraqabah-meditative-vigilance",
+      "interfaith-dialogue",
+      "reform-renewal",
+      "poetry-artistic-expression"
+    ],
+    "transmissionNotes": [
+      "Trained under Sayyid Nur Muhammad Badayuni in Ahmad Sirhindi's Mujaddidi lineage.",
+      "Transmitted the Mujaddidi-Mazhari path to Shah Ghulam ʿAli Dehlawi, source of the Khalidiyya."
+    ],
+    "transmissionRoleLabel": "Master of the Shamsiyya-Mazhariyya Naqshbandi Circle",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sayyid Khwaja Mir Dard",
+      "Mir Dard Dehlawi",
+      "ʿAndalib-i Muhammadi"
+    ],
+    "archiveId": "SSC-MPA-0356",
+    "biography": "Khwaja Mir Dard (1721–1785) headed Delhi's Tariqa Muhammadiyya lodge, authoring the metaphysical compendium ʿIlm al-Kitab and elevating the eighteenth-century Urdu ghazal into a vehicle of gnosis.",
+    "birthPlace": "Delhi",
+    "birthYear": 1721,
+    "birthYearApprox": false,
+    "burialLocation": "Takiya Mir Dard, Baradari Nawab Wazir, Delhi, India",
+    "chronologyNote": "1133–1199 AH; remained continuously in Delhi despite mid-century invasions",
+    "civilizationalImpacts": [
+      "Established the Urdu ghazal's classical mystical idiom through compact, crystalline lyrics in Diwan-i Dard.",
+      "Authored ʿIlm al-Kitab, a monumental 111-chapter synthesis of Mujaddidi metaphysics and Tariqa Muhammadiyya theology.",
+      "Preserved classical North Indian raga and disciplined samaʿ practice within an otherwise sober Naqshbandi milieu."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1785,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tariqa Muhammadiyya Khalisa (Pure Muhammadan Path)",
+      "Nazariyya-yi Noor (Metaphysics of Divine Light)",
+      "Hama az Ust ('All is from Him' ontology)",
+      "Disciplined musical audition without ecstatic excess"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic authored Persian metaphysical magnum opus completed c. 1770",
+          "genre": "Metaphysical and Doctrinal Treatise",
+          "note": "Structured into 111 illuminations (waridat) corresponding to his numerological pen-name and theological system.",
+          "originalTitle": "علم الکتاب",
+          "title": "ʿIlm al-Kitab"
+        },
+        {
+          "attributionStatus": "Authentic authored tetralogy of Persian contemplative prose-poetic epistles",
+          "genre": "Contemplative Aphorisms and Meditations",
+          "note": "Comprises Nala-yi Dard, Ah-i Sard, Dard-i Dil, and Shamʿ-i Mahfil (each organized into 341 sections).",
+          "originalTitle": "چہار رسالہ",
+          "title": "Chahar Risala"
+        },
+        {
+          "attributionStatus": "Authentic authored Urdu poetic collection",
+          "genre": "Vernacular Mystical Poetry (Urdu Ghazal)",
+          "note": "Concise divan universally regarded as the pinnacle of pure Sufi lyricism in eighteenth-century Urdu literature.",
+          "originalTitle": "دیوان درد (اردو)",
+          "title": "Diwan-i Dard (Urdu)"
+        }
+      ],
+      "civilizationalInfluence": "Refusing to abandon Delhi during the sackings by Nadir Shah, Ahmad Shah Abdali, and regional militias, Mir Dard maintained his family lodge as a sanctuary of learning, classical music, and contemplative sobriety. His concise Urdu divan permanently shaped Urdu poetic vocabulary, demonstrating how profound metaphysical paradox could be compressed into effortless colloquial couplets.",
+      "contemporaryRelevance": "Studied extensively across South Asian literary studies, Sufi metaphysics, and musicology—notably through Annemarie Schimmel's comparative scholarship—for his distinctive reconciliation of Naqshbandi legal rigor with classical Indian musical aesthetics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Familial initiation and authored masnavi Khwab-o-Khayal attestation",
+          "name": "Khwaja Mir Muhammad Mahfuz 'Athar' (d. 1794)",
+          "relationship": "Younger brother, initiated disciple, and fellow Sufi poet of the Tariqa Muhammadiyya",
+          "slug": null
+        },
+        {
+          "evidenceType": "Eighteenth-century Urdu tazkira consensus",
+          "name": "Shaykh Qiyam al-Din Qaʾim Chandpuri (c. 1722–1793)",
+          "relationship": "Prominent Urdu poet and literary pupil trained under Dard in Delhi",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars distinguish Khwaja Nasir ʿAndalib and Mir Dard's contemplative, esoteric 'Tariqa Muhammadiyya' from the early nineteenth-century militant reformist movement of Sayyid Ahmad Barelwi bearing the same name.",
+        "historicalEvidence": "Autobiographical passages in ʿIlm al-Kitab and Chahar Risala, contemporary literary tazkiras (such as Mir Taqi Mir's Nikat al-Shuʿara and Qaʾim's Makhzan-i Nikat), and Delhi architectural records fully corroborate his life and works.",
+        "philosophicalCommentary": "Dard sought to transcend polemics between wahdat al-wujud ('All is He', hama ust) and wahdat al-shuhud by formulating hama az ust ('All is from Him') grounded in the Quranic ontology of Divine Light (Allah nur al-samawat wa-l-ard).",
+        "traditionalNarrative": "Devotional accounts highlight his prophetic Sayyid lineage descending from Bahaʾ al-Din Naqshband, his father's visionary commissioning by Imam Hasan ibn ʿAli, and emperors such as Shah ʿAlam II sitting humbly in his assembly."
+      },
+      "extendedBiography": "Born in Delhi into a Sayyid family descending from Bahaʾ al-Din Naqshband and linked to the Mujaddidi lineage, Khwaja Mir Dard served briefly in the Mughal cavalry before embracing ascetic seclusion at his father Khwaja Muhammad Nasir ʿAndalib's direction. In 1758 he succeeded his father as head of the Tariqa Muhammadiyya Khalisa, steadfastly remaining in ravaged Delhi while aristocrats and fellow poets migrated to Lucknow and Hyderabad.\n\nIn his Persian magnum opus ʿIlm al-Kitab and tetralogy Chahar Risala, Dard articulated a metaphysics of Divine Light and direct spiritual absorption in his father and the Prophet. Simultaneously, he hosted fortnightly classical musical gatherings (samaʿ) and composed a compact Urdu divan universally acclaimed as the masterpiece of eighteenth-century Urdu mystical verse.",
+      "historicalControversies": "His defense and hosting of classical vocal music assemblies (mahfil-i samaʿ) attended by professional musicians drew criticism from anti-musical Naqshbandi peers and strict jurists, prompting him to pen Hurmat-i Ghina to delineate licit contemplative audition from frivolous entertainment.",
+      "majorTeachings": [
+        "The Pure Muhammadan Path (Tariqa Muhammadiyya) integrates outward Sharia observance with direct inward annihilation in the Prophet's spiritual reality.",
+        "Creation relates to God neither as identical substance nor autonomous being, but as radiance continuously contingent upon Divine Light (hama az ust).",
+        "Authentic affliction of love (dard) dignifies human consciousness above angels and earthly dominion alike."
+      ],
+      "manuscriptsTextualHeritage": "ʿIlm al-Kitab (lithographed Delhi 1890/1891) and Chahar Risala (Bhopal 1892) survive in numerous eighteenth- and nineteenth-century manuscripts across Rampur, Aligarh, Patna (Khuda Bakhsh), and the British Library, alongside critical modern editions of his Persian and Urdu divans.",
+      "philosophicalContributions": [
+        "Developed a philosophy of Divine Light (nur) and contingency (hama az ust) aimed at reconciling Akbari and Mujaddidi ontological disputes.",
+        "Formulated a rigorous theological aesthetics justifying disciplined musical audition (samaʿ) without instrumental prohibition breaches or artificial trance-mongering."
+      ],
+      "primarySources": [
+        {
+          "citation": "Khwaja Mir Dard, ʿIlm al-Kitab (Delhi, c. 1770; lithographed Matbaʿ-i Ansari, Delhi, 1890).",
+          "note": "Primary doctrinal, autobiographical, and metaphysical record of the Tariqa Muhammadiyya.",
+          "sourceType": "Authored Metaphysical Compendium"
+        },
+        {
+          "citation": "Khwaja Muhammad Nasir ʿAndalib, Nala-yi ʿAndalib (2 vols., Bhopal lithograph, 1891–1892).",
+          "note": "Foundational allegorical romance of the Tariqa Muhammadiyya taught and commented upon by Mir Dard.",
+          "sourceType": "Familial Primary Treatise"
+        },
+        {
+          "citation": "Mir Taqi Mir, Nikat al-Shuʿara (1752), contemporary Persian tazkira of Urdu poets.",
+          "note": "Early contemporary notice praising Dard's ascetic integrity and poetic mastery in Delhi.",
+          "sourceType": "Contemporary Biographical Tazkira"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "E. J. Brill",
+          "title": "Pain and Grace: A Study of Two Mystical Writers of Eighteenth-Century Muslim India",
+          "year": "1976"
+        },
+        {
+          "author": "Muhammad Sadiq",
+          "publication": "Oxford University Press",
+          "title": "A History of Urdu Literature",
+          "year": "1984"
+        },
+        {
+          "author": "Homayra Ziad",
+          "publication": "Yale University Doctoral Dissertation / Journal of Islamic Studies",
+          "title": "Quest of the Nightingale: The Religious Thought of Khvajah Mir Dard (1720–1785)",
+          "year": "2008"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative bonding (tasavvur-i shaykh) leading sequentially to annihilation in the master, the Prophet, and God.",
+        "Regulated fortnightly assemblies of classical vocal audition (samaʿ) observed in strict stillness and ritual purity."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical and doctrinal record throughout ʿIlm al-Kitab",
+          "name": "Khwaja Muhammad Nasir ʿAndalib (1697–1758)",
+          "relationship": "Father, sole spiritual master, and founder of the Tariqa Muhammadiyya Khalisa in Delhi",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad Sirhindi -> Muhammad Maʿsum -> Muhammad Zubayr / Saʿdullah Gulshan -> Khwaja Muhammad Nasir ʿAndalib -> Khwaja Mir Dard.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Mujaddidiyya / Tariqa Muhammadiyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Qudwat al-Salikin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Descended genealogically from Bahaʾ al-Din Naqshband and trained in silent remembrance.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Articulated the Tariqa Muhammadiyya sub-lineage synthesized by his father Nasir ʿAndalib from Mujaddidi roots.",
+        "isDisputed": false,
+        "role": "Chief Expositor & Master",
+        "slug": "mujaddidiyya"
+      }
+    ],
+    "name": "Khwaja Mir Dard",
+    "originalScriptName": "خواجہ میر درد",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "ʿIlm al-Kitab (111-chapter Persian metaphysical work)",
+      "Chahar Risala (Persian contemplative tetralogy)",
+      "Diwan-i Dard (Urdu mystical ghazals)"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Delhi"
+    ],
+    "shortSummary": "Naqshbandi master of the Tariqa Muhammadiyya, theorist of regulated samaʿ, and preeminent mystical poet of eighteenth-century Delhi.",
+    "slug": "khwaja-mir-dard",
+    "teachingCenters": [
+      "Delhi"
+    ],
+    "themes": [
+      "vernacular-mystical-literature",
+      "poetry-artistic-expression",
+      "ontology-metaphysics",
+      "sama-sacred-music",
+      "prophecy-revelation"
+    ],
+    "transmissionNotes": [
+      "Initiated solely by his father Khwaja Muhammad Nasir ʿAndalib in the Tariqa Muhammadiyya.",
+      "Synthesized Mujaddidi meditative discipline with regulated musical audition in Delhi."
+    ],
+    "transmissionRoleLabel": "Master of the Tariqa Muhammadiyya and Mystic Poet of Delhi",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mawlana Fakhruddin Dehlawi",
+      "Muhibb al-Nabi Fakhr al-Din",
+      "Fakhr-i Jahan"
+    ],
+    "archiveId": "SSC-MPA-0357",
+    "biography": "Mawlana Fakhr al-Din Dehlawi (1714–1785), son of Nizam al-Din Aurangabadi, combined hadith scholarship with Chishti-Nizami pedagogy in Delhi, training masters who reshaped North Indian Sufism.",
+    "birthPlace": "Aurangabad, Deccan",
+    "birthYear": 1714,
+    "birthYearApprox": false,
+    "burialLocation": "Dargah of Qutb al-Din Bakhtiyar Kaki, Mehrauli, Delhi, India",
+    "chronologyNote": "1126–1199 AH; relocated from Aurangabad to Delhi c. 1752 CE",
+    "civilizationalImpacts": [
+      "Revitalized the late Mughal Chishti-Nizami order from Delhi through rigorous integration of hadith and Sufism.",
+      "Trained deputy masters who planted vibrant Chishti educational networks across Punjab, Rohilkhand, and Rajasthan.",
+      "Defended classical Chishti silsila authenticity and Ibn ʿArabi's metaphysics through learned Arabic-Persian scholarship."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1785,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Hadith-grounded defense of the Chishti silsila",
+      "Harmony of Sharia scholarship and wahdat al-wujud",
+      "Disciplined Chishti samaʿ and suhbah pedagogy",
+      "Ethical service and non-sectarian spiritual guidance"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic authored hadith-historical treatise",
+          "genre": "Hadith Criticism and Silsila Apologetics",
+          "note": "Demonstrates through biographical and hadith chains that Hasan al-Basri heard directly from ʿAli ibn Abi Talib, validating a foundational link of classic Sufi silsilas.",
+          "originalTitle": "فخر الحسن",
+          "title": "Fakhr al-Hasan"
+        },
+        {
+          "attributionStatus": "Authentic authored theological treatise",
+          "genre": "Islamic Creed and Sufi Theology",
+          "note": "Exposition of Sunni creed harmonized with Sufi spiritual principles.",
+          "originalTitle": "نظام العقائد",
+          "title": "Nizam al-ʿAqaʾid"
+        }
+      ],
+      "civilizationalInfluence": "Moving from the Deccan back to his father's ancestral center of Delhi around 1752, Mawlana Fakhr al-Din established a vibrant khanqah-madrasa near Katra Phulail and Ajmeri Gate. Despite imperial collapse, Emperor Shah ʿAlam II, Mughal nobles, and wandering scholars frequented his assemblies, while his khulafa—especially Noor Muhammad Maharvi and Shah Niyaz Ahmad Barelwi—carried the Chishti-Nizami revival from Multan and Bahawalpur to Bareilly and Ajmer.",
+      "contemporaryRelevance": "Recognized by historians of South Asian Islam as the pivotal eighteenth-century institutional bridge linking classical Deccani-Mughal Chishtiyya to modern reformist Chishti seminaries across Pakistan and northern India.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary khilafat record and Manaqib-i Fakhriyya attestation",
+          "name": "Khwaja Noor Muhammad Maharvi (1730–1791)",
+          "relationship": "Principal Punjabi khalifa who spread the Chishti-Nizami revival across the Indus basin",
+          "slug": "noor-muhammad-maharvi"
+        },
+        {
+          "evidenceType": "Documented initiation and Niyaziyya branch silsila",
+          "name": "Shah Niyaz Ahmad Barelwi (1742–1834)",
+          "relationship": "Prominent khalifa and founder of the Chishti-Niyazi branch in Rohilkhand",
+          "slug": null
+        },
+        {
+          "evidenceType": "Authored primary biography Manaqib-i Fakhriyya",
+          "name": "Mir Shihab al-Din Nizam (Ghazi al-Din Khan ʿImad al-Mulk, d. 1800)",
+          "relationship": "Former Mughal wazir who became his devoted disciple and biographer",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historiography debates whether the eighteenth-century Chishti-Nizami upsurge under Fakhr al-Din constituted a 'neo-Sufi' legalist reform or a continuity of classical Chishti adab reinforced by Mughal madrasa learning.",
+        "historicalEvidence": "Richly attested by his contemporary disciple Mir Shihab al-Din's Manaqib-i Fakhriyya, Ghulam Sarwar Lahori's Khazinat al-Asfiyaʾ, extant manuscripts of Fakhr al-Hasan, and his marble tomb enclosure at Mehrauli, Delhi.",
+        "philosophicalCommentary": "He upheld Ibn ʿArabi's wahdat al-wujud alongside rigorous Hanafi jurisprudence and hadith verification, countering literalist dismissals of Sufi genealogy with technical rijal (transmitter) scholarship.",
+        "traditionalNarrative": "Chishti memorials celebrate his radiant presence as 'Fakhr-i Jahan' (Pride of the World), noting how former imperial grandees laid aside courtly pomp to serve water and sweep mats in his Delhi hospice."
+      },
+      "extendedBiography": "Born in Aurangabad to the renowned Chishti-Nizami master Shah Nizam al-Din Aurangabadi—deputy of Shah Kalimullah Jahanabadi—Fakhr al-Din lost his father at sixteen and completed advanced training in hadith, jurisprudence, and rational sciences under Miyan Muhammad Jan and Deccani scholars. Initiated by his father before his passing and nurtured by senior paternal deputies, he taught in Aurangabad before relocating around 1752 to Delhi to revive Shah Kalimullah's metropolitan mission.\n\nIn Delhi he combined seminary teaching of classical hadith and Akbari texts with Chishti contemplative discipline and samaʿ. His treatise Fakhr al-Hasan defended the historical link between Hasan al-Basri and ʿAli ibn Abi Talib, while his deputies—led by Noor Muhammad Maharvi and Shah Niyaz Ahmad—expanded Chishti-Nizami institutions across North India and Punjab.",
+      "historicalControversies": "Engaged in scholarly polemics with hadith scholars who denied direct audition between Hasan al-Basri and ʿAli ibn Abi Talib—an argument used by critics to impugn Sufi lineages—answering them systematically in Fakhr al-Hasan.",
+      "majorTeachings": [
+        "Authentic Sufi authority rests simultaneously upon verified Prophetic learning (hadith and fiqh) and purified heart-companionship (suhbah).",
+        "Genealogical critique of Sufi transmission must be answered with rigorous historical and hadith methodology rather than blind assertion.",
+        "The Chishti master serves all strata of society—from destitute seekers to troubled rulers—without compromising spiritual independence."
+      ],
+      "manuscriptsTextualHeritage": "Fakhr al-Hasan (printed Delhi, 1897, with Urdu translation/annotations) and Nizam al-ʿAqaʾid survive in Indian and Pakistani manuscript collections, complemented by his recorded discourses and biography in Manaqib-i Fakhriyya (printed Delhi, 1897).",
+      "philosophicalContributions": [
+        "Applied technical hadith transmitter criticism (ʿilm al-rijal) to validate classical Sufi silsila historiography in early modern South Asia.",
+        "Harmonized Akbari metaphysical pedagogy (teaching Fusus al-Hikam) with madrasa-based legal and theological instruction in Delhi."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mir Shihab al-Din Nizam, Manaqib-i Fakhriyya (late 18th century; printed Matbaʿ-i Mujtabaʾi, Delhi, 1897).",
+          "note": "Primary first-hand biography and record of Fakhr al-Din Dehlawi's assemblies, teachings, and deputies.",
+          "sourceType": "Contemporary Biography / Malfuzat"
+        },
+        {
+          "citation": "Mawlana Fakhr al-Din Dehlawi, Fakhr al-Hasan (Persian/Arabic hadith treatise on Hasan al-Basri's audition from ʿAli).",
+          "note": "Definitive scholarly defense of the early Chishti transmission chain.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Shah Nizam al-Din Aurangabadi, Nizam al-Qulub (Chishti manual of contemplative practices transmitted by Fakhr al-Din).",
+          "note": "Foundational liturgical and meditative curriculum of his khanqah.",
+          "sourceType": "Lineage Manual"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal (Vol. 2)",
+          "title": "A History of Sufism in India",
+          "year": "1983"
+        },
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Idarah-i Adabiyat-i Delli",
+          "title": "Tarikh-i Mashaʾikh-i Chisht (History of the Chishti Shaykhs, Vol. 5)",
+          "year": "1985"
+        },
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        }
+      ],
+      "spiritualPractices": [
+        "Chishti meditative recollection protocols transmitted from Nizam al-Qulub, including loud and silent dhikr postures.",
+        "Regulated Chishti samaʿ assemblies integrated with seminary instruction in hadith and spiritual ethics."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Familial initiation documented in Manaqib-i Fakhriyya",
+          "name": "Shah Nizam al-Din Aurangabadi (d. 1730)",
+          "relationship": "Father and primary Chishti-Nizami initiator",
+          "slug": null
+        },
+        {
+          "evidenceType": "Documented academic and spiritual mentorship in Manaqib-i Fakhriyya",
+          "name": "Miyan Muhammad Jan",
+          "relationship": "Senior scholar and paternal associate who supervised his advanced education in Aurangabad",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Nizam al-Din Awliya -> Nasir al-Din Chiragh-i Dehli -> Kamal al-Din ʿAllama -> ... -> Shah Kalimullah Jahanabadi -> Shah Nizam al-Din Aurangabadi -> Mawlana Fakhr al-Din Dehlawi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Fakhr-i Jahan",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Central metropolitan master of the eighteenth-century Chishti resurgence in Delhi.",
+        "isDisputed": false,
+        "role": "Principal Master & Scholar",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Custodian of the Kalimullahi-Nizami renewal line descending from Shah Kalimullah Jahanabadi and Nizam al-Din Aurangabadi.",
+        "isDisputed": false,
+        "role": "Lineage Custodian",
+        "slug": "nizamiyya"
+      }
+    ],
+    "name": "Mawlana Fakhr al-Din Dehlawi (Fakhr-i-Jahan)",
+    "originalScriptName": "مولانا فخر الدین دہلوی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Fakhr al-Hasan (treatise defending the early Chishti silsila)",
+      "Nizam al-ʿAqaʾid (authored theological work)",
+      "Mir Shihab al-Din Nizam, Manaqib-i Fakhriyya"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Aurangabad",
+      "Delhi"
+    ],
+    "shortSummary": "Chishti-Nizami master in eighteenth-century Delhi whose seminary and khanqah revitalized the order across North India and Punjab.",
+    "slug": "fakhruddin-dehlawi",
+    "teachingCenters": [
+      "Aurangabad",
+      "Delhi"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "hadith-prophetic-piety",
+      "khanaqah-ribat-institutions",
+      "sama-sacred-music",
+      "unity-of-being"
+    ],
+    "transmissionNotes": [
+      "Succeeded his father Shah Nizam al-Din Aurangabadi and revived the Chishti center in Delhi.",
+      "Initiated Noor Muhammad Maharvi and Shah Niyaz Ahmad, extending the Nizami line nationwide."
+    ],
+    "transmissionRoleLabel": "Architect of the Eighteenth-Century Chishti-Nizami Revival in Delhi",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Khwaja Nur Muhammad Maharvi",
+      "Qibla-yi ʿAlam Maharvi",
+      "Nur Muhammad Chishtiani"
+    ],
+    "archiveId": "SSC-MPA-0358",
+    "biography": "Khwaja Noor Muhammad Maharvi (1730–1791), principal Punjabi deputy of Fakhr al-Din Dehlawi, institutionalized Chishti-Nizami spiritual training and ethical reform across the Indus valley.",
+    "birthPlace": "Chotala (near Mahar), Bahawalpur region, Punjab",
+    "birthYear": 1730,
+    "birthYearApprox": false,
+    "burialLocation": "Chishtian, Bahawalnagar District, Punjab (modern Pakistan)",
+    "chronologyNote": "1143–1205 AH; initiated in Delhi in 1752 CE",
+    "civilizationalImpacts": [
+      "Established dozens of Chishti-Nizami khanqahs and rural madrasas across Punjab, Bahawalpur, Multan, and Sindh.",
+      "Guided pastoral and tribal communities of the Sutlej-Indus plains toward ethical reform and Sharia observance.",
+      "Trained Khwaja Suleman Taunsvi and Hafiz Jamal Multani, anchoring nineteenth-century Punjabi Chishti spirituality."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1791,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Integration of Chishti love with strict Sharia observance",
+      "Rural khanqah pedagogy and communal service (langar)",
+      "Reverence for Baba Farid's Pakpattan spiritual axis",
+      "Fanaʾ fi al-shaykh as gateway to ethical transformation"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Returning from Delhi to Mahar and Chishtian during the political fragmentation of post-Mughal Punjab, Noor Muhammad Maharvi forged a resilient spiritual infrastructure independent of imperial patronage—even declining land grants from the Abbasi Nawabs of Bahawalpur and Ahmad Shah Abdali. Through over forty authorized khulafa stationed at Taunsa, Multan, Kot Mithan, Ahmadpur, and Sindh, he transformed the western Punjabi countryside into the most dynamic stronghold of the modern Chishti-Nizamiyya.",
+      "contemporaryRelevance": "His shrine in Chishtian and the derivative lodges of Taunsa Sharif, Kot Mithan (home of Khwaja Ghulam Farid), and Golra Sharif continue to shape devotional life, vernacular Saraiki-Punjabi poetry, and Islamic education across Pakistan.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary khilafat record and Manaqib-i Mahbubiyya attestation",
+          "name": "Khwaja Muhammad Suleman Taunsvi (1770–1850)",
+          "relationship": "Preeminent khalifa ('Pir Pathan') who established the great Chishti seminary-hospice at Taunsa Sharif",
+          "slug": null
+        },
+        {
+          "evidenceType": "Documented khilafat in Khulasat al-Fawaʾid and Multan chronicles",
+          "name": "Hafiz Muhammad Jamalullah Multani (d. 1811)",
+          "relationship": "Senior Chishti khalifa in Multan known for asceticism and spiritual pedagogy",
+          "slug": null
+        },
+        {
+          "evidenceType": "Documented khilafat and Kot Mithan shrine lineage",
+          "name": "Khwaja Muhammad ʿAqil Kot Mithani (d. 1814)",
+          "relationship": "Senior khalifa and great-grandfather/predecessor of the Saraiki Sufi poet Khwaja Ghulam Farid",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians examine how Maharvi balanced inclusive Chishti practices—such as samaʿ and shrine pilgrimage to Pakpattan—with a heightened eighteenth-century emphasis on Hanafi ritual orthopraxy among newly settled Punjabi pastoral tribes.",
+        "historicalEvidence": "Securely documented in contemporary disciple-compiled malfuzat (Khulasat al-Fawaʾid), Najm al-Din Nagauri's Manaqib-i Mahbubiyya, Bahawalpur state chronicles, and epigraphic records at Chishtian.",
+        "philosophicalCommentary": "Emphasized lived ethical praxis over speculative writing: while affirming wahdat al-wujud in advanced circles, he insisted that spiritual states hold validity only when manifested in humility, lawful livelihood, and Prophetic courtesy.",
+        "traditionalNarrative": "Regional memory celebrates his deep devotion to Baba Farid Ganj-i Shakar at nearby Pakpattan—walking barefoot toward the shrine—and his refusal of royal jagirs so that his kitchen (langar) relied solely on trust in God (tawakkul)."
+      },
+      "extendedBiography": "Born into a Kharal Rajput family at Chotala near Mahar in southern Punjab, Noor Muhammad studied religious sciences in Mahar, Dera Ghazi Khan, and Lahore before traveling to Delhi in 1752, where he received Chishti-Nizami initiation and khilafat from Mawlana Fakhr al-Din Dehlawi. Returning to Punjab with his master's mandate, he taught at Mahar and Pakpattan before establishing his principal hospice at Chishtian near the Sutlej river.\n\nDeclining royal land endowments from Bahawalpur rulers and Afghan sovereigns to preserve spiritual autonomy, Maharvi organized rural madrasas, public kitchens, and contemplative training across the Sutlej and Indus valleys. Although leaving no formal treatises himself, he trained over forty deputies—including Suleman Taunsvi, Muhammad ʿAqil, and Hafiz Jamal Multani—who reshaped Punjabi and Sindhi Sufism.",
+      "historicalControversies": "Navigated recurring military volatility between Sikh misls, Afghan campaigns, and Bahawalpur rulers across late eighteenth-century Punjab while resisting state co-optation of khanqah revenues and reforming customary tribal practices contrary to Islamic law.",
+      "majorTeachings": [
+        "A Sufi lodge must remain financially independent of rulers, sustaining seekers and the poor through uncompromised trust in God (tawakkul).",
+        "Inward illumination requires diligent observance of obligatory worship, lawful sustenance, and selfless service to creation.",
+        "Devoted spiritual companionship (suhbah) and loving reverence for earlier saints awaken the dormant heart faster than solitary disputation."
+      ],
+      "manuscriptsTextualHeritage": "Khwaja Noor Muhammad Maharvi authored no independent books; instead, his oral discourses, pedagogical instructions, and letters were recorded by immediate disciples in Persian malfuzat collections—chiefly Khulasat al-Fawaʾid (compiled by Miyan Muhammad Muhsin) and biographical notices in Manaqib-i Mahbubiyya and Manaqib-i Fakhriyya.",
+      "philosophicalContributions": [
+        "Translated metropolitan Delhi's Chishti-Nizami intellectual renewal into a decentralized rural khanqah-madrasa model tailored to agro-pastoral Indus society.",
+        "Synthesized rigorous Hanafi legal instruction with classical Chishti affective devotion, pilgrimage etiquette, and vocal dhikr."
+      ],
+      "primarySources": [
+        {
+          "citation": "Miyan Muhammad Muhsin, Khulasat al-Fawaʾid (late 18th-century Persian malfuzat of Khwaja Noor Muhammad Maharvi).",
+          "note": "Primary first-hand record of his oral discourses and spiritual directives.",
+          "sourceType": "Malfuzat (Recorded Discourses)"
+        },
+        {
+          "citation": "Mir Shihab al-Din Nizam, Manaqib-i Fakhriyya (Delhi, late 18th century).",
+          "note": "Documents Maharvi's initiation, exceptional rank, and correspondence with his master Fakhr al-Din Dehlawi.",
+          "sourceType": "Contemporary Lineage Biography"
+        },
+        {
+          "citation": "Najm al-Din Nagauri, Manaqib-i Mahbubiyya (19th-century Persian biographical compendium of Maharvi and his khulafa).",
+          "note": "Detailed prosopography of his deputies across Punjab, Bahawalpur, and Sindh.",
+          "sourceType": "Tabaqat / Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Idarah-i Adabiyat-i Delli",
+          "title": "Tarikh-i Mashaʾikh-i Chisht (History of the Chishti Shaykhs, Vol. 5)",
+          "year": "1985"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal (Vol. 2)",
+          "title": "A History of Sufism in India",
+          "year": "1983"
+        },
+        {
+          "author": "David Gilmartin",
+          "publication": "Journal of Asian Studies 39/3",
+          "title": "Religious Leadership and the Pakistan Movement in the Punjab",
+          "year": "1979"
+        }
+      ],
+      "spiritualPractices": [
+        "Communal loud remembrance (dhikr-i jali) and breath-regulated meditation derived from Nizam al-Qulub.",
+        "Pilgrimage vigils at Baba Farid's Pakpattan shrine combined with ascetic fasting and open-kitchen hospitality (langar)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary initiation and khilafat attested in Manaqib-i Fakhriyya",
+          "name": "Mawlana Fakhr al-Din Dehlawi (1714–1785)",
+          "relationship": "Chishti-Nizami initiating master in Delhi who appointed him deputy for Punjab",
+          "slug": "fakhruddin-dehlawi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shah Kalimullah Jahanabadi -> Shah Nizam al-Din Aurangabadi -> Mawlana Fakhr al-Din Dehlawi -> Khwaja Noor Muhammad Maharvi -> Khwaja Suleman Taunsvi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Qibla-yi ʿAlam",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Established the dominant modern Chishti network across western Punjab, Bahawalpur, and Sindh.",
+        "isDisputed": false,
+        "role": "Regional Patriarch & Master",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Chief Punjabi transmitter of the Kalimullahi-Fakhri Chishti-Nizami revival.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "nizamiyya"
+      }
+    ],
+    "name": "Khwaja Noor Muhammad Maharvi",
+    "originalScriptName": "خواجہ نور محمد مہاروی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Miyan Muhammad Muhsin, Khulasat al-Fawaʾid (malfuzat)",
+      "Mir Shihab al-Din Nizam, Manaqib-i Fakhriyya",
+      "Najm al-Din Nagauri, Manaqib-i Mahbubiyya"
+    ],
+    "regionSlug": "punjab",
+    "residenceCenters": [
+      "Mahar",
+      "Lahore",
+      "Delhi",
+      "Pakpattan",
+      "Chishtian"
+    ],
+    "shortSummary": "Chishti-Nizami shaykh of Mahar and Chishtian who established a vast network of spiritual lodges across Punjab, Bahawalpur, and Sindh.",
+    "slug": "noor-muhammad-maharvi",
+    "teachingCenters": [
+      "Mahar",
+      "Bahawalpur",
+      "Chishtian"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "khanaqah-ribat-institutions",
+      "suhbah-spiritual-companionship",
+      "education-knowledge-preservation",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Authorized in Delhi by Fakhr al-Din Dehlawi to lead Chishti-Nizami expansion in Punjab.",
+      "Initiated Suleman Taunsvi, Hafiz Jamal Multani, and Muhammad ʿAqil Kot Mithani."
+    ],
+    "transmissionRoleLabel": "Chishti-Nizami Master of Punjab and Founder of the Chishtian Network",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sayyid Waris Shah",
+      "Pir Waris Shah Jandialvi"
+    ],
+    "archiveId": "SSC-MPA-0359",
+    "biography": "Pir Waris Shah (c. 1722–1798), educated in Kasur within the Chishti-Qadiri milieu, composed Hir Waris Shah in 1766, embedding classical Sufi psychology within Punjab's most celebrated verse epic.",
+    "birthPlace": "Jandiala Sher Khan, Sheikhupura, Punjab",
+    "birthYear": 1722,
+    "birthYearApprox": true,
+    "burialLocation": "Jandiala Sher Khan, Sheikhupura District, Punjab (modern Pakistan)",
+    "chronologyNote": "c. 1135–1213 AH; explicit colophon dates completion of Hir to 1180 AH / 1766 CE at Malka Hans",
+    "civilizationalImpacts": [
+      "Composed Hir Waris Shah (1766), universally acclaimed as the crowning literary monument of classical Punjabi verse.",
+      "Embedded Sufi allegory, Islamic learning, and incisive social critique within shared Punjabi oral and musical culture.",
+      "Preserved an encyclopedic portrait of eighteenth-century Punjabi spiritual orders, customs, flora, and ethical debates."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1798,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Erotic-mystical allegory of soul, body, and Divine Beloved",
+      "Critique of hypocritical clerical formalism (qazi/mullah)",
+      "Veneration of Baba Farid Shakarganj as Punjab's pole",
+      "Love (ʿishq) as the transformative crucible of selfhood"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic authored Punjabi epic explicitly dated 1180 AH / 1766 CE in the poem's internal colophon",
+          "genre": "Vernacular Sufi Allegorical Epic (Qissa)",
+          "note": "Composed in baint meter in the mosque of Malka Hans; concludes with an explicit hermeneutical key decoding each character in Sufi psychological terms.",
+          "originalTitle": "ہیر وارث شاہ",
+          "title": "Hir Waris Shah"
+        }
+      ],
+      "civilizationalInfluence": "Recited melodically across village assemblies, Sufi shrines, and domestic hearths by Muslims, Sikhs, and Hindus alike, Hir Waris Shah gave the Punjabi language its canonical poetic masterpiece. Opening with praise of God, the Prophet, the four Caliphs, and Baba Farid Ganj-i Shakar—and closing with an explicit Sufi decoding of its characters—the poem seamlessly fused Perso-Islamic learning with indigenous Punjabi narrative vigor.",
+      "contemporaryRelevance": "Remains central to Punjabi literary identity, vocal performance traditions (Hir-gayaki), and modern academic scholarship on vernacular Sufism, gender, and early modern social critique in South Asia.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Literary historians debate the relationship between the poem's gritty social realism—satirizing corrupt qazis, patriarchal clan honor, and charlatan ascetics—and its concluding Sufi allegorical key, as well as the filtration of interpolations expanding early 611-stanza manuscripts to over 1,000 stanzas in print.",
+        "historicalEvidence": "Internal textual evidence in Hir Waris Shah firmly establishes his completion of the poem in 1180 AH (1766–1767 CE) at Malka Hans (near Pakpattan), his Sayyid ancestry from Jandiala Sher Khan, his discipleship under Hafiz Ghulam Murtaza of Kasur, and his Chishti devotion to Baba Farid, corroborated by the historic Malka Hans mosque and Jandiala shrine.",
+        "philosophicalCommentary": "In the epilogue, Waris Shah explicitly identifies Hir with the human soul (ruh), Ranjha with the bodily frame or seeker-beloved axis, Balnath with the spiritual guide (pir), the Panj Pir with the five sanctified faculties/senses, and Kaido with Iblis, framing earthly tragedy within Sufi spiritual psychology.",
+        "traditionalNarrative": "Popular legend attributes his poetic fire to an unfulfilled romance with a woman named Bhagbhari in Malka Hans, prompting his teacher Ghulam Murtaza Kasuri to bless his transformation of worldly heartache (ʿishq-i majazi) into immortal divine verse (ʿishq-i haqiqi)."
+      },
+      "extendedBiography": "Born into a Sayyid family in Jandiala Sher Khan in central Punjab, Waris Shah pursued classical Islamic, Persian, and poetic studies in Kasur under Makhdum Hafiz Ghulam Murtaza Kasuri, immersing himself in madrasa learning and the Chishti devotional milieu centered on Baba Farid Ganj-i Shakar. Settling south at Malka Hans near Pakpattan, he completed his Punjabi epic Hir in 1180 AH (1766 CE) amid Afghan invasions and rising Sikh confederacies.\n\nReworking the Punjabi romance of Hir and Ranjha in resonant baint stanzas, Waris Shah united incisive social realism—exposing hypocritical clerics and coercive kinship codes—with an explicit concluding Sufi allegory mapping the lovers, spiritual guide, and adversaries onto the journey of the human soul.",
+      "historicalControversies": "His biting satirical dialogues between Hir and the village qazi—exposing how legalistic piety can be weaponized to enforce unjust patriarchal bargains—provoked recurrent discomfort among literalist moralists, while textual editors have long debated authentic stanzas versus nineteenth-century minstrel additions.",
+      "majorTeachings": [
+        "Authentic divine love (ʿishq) shatters egoic calculation, clan pride, and outward religious hypocrisy.",
+        "Coercive legalism divorced from truth and spiritual sincerity betrays the ethical core of prophetic religion.",
+        "Every station of human longing mirrors the soul's struggle against Satanic whisperings (Kaido) under the guidance of true spiritual masters (Panj Pir)."
+      ],
+      "manuscriptsTextualHeritage": "Early dated Gurmukhi and Shahmukhi manuscripts from the early nineteenth century (including the 1821 Patiala manuscript and Lahore/British Library witnesses) preserve a tighter text of roughly 600–650 stanzas; critical editions by Mohan Singh Diwana, Abdul Aziz, and Sharif Sabir sift Waris Shah's core text from popular oral expansions, while other minor treatises sometimes ascribed to him lack scholarly consensus.",
+      "philosophicalContributions": [
+        "Constructed a layered vernacular hermeneutic uniting gritty sociological critique of eighteenth-century Punjab with an explicit Sufi psychology of the soul (ruh) and lower faculties.",
+        "Synthesized Perso-Arabic Quranic and Sufi terminology, Nath yogic vocabulary, and agrarian Punjabi idioms into a single polyphonic poetic register."
+      ],
+      "primarySources": [
+        {
+          "citation": "Waris Shah, Hir Waris Shah (completed 1180 AH / 1766 CE at Malka Hans; critical Shahmukhi edition by Sharif Sabir, Lahore, 1986).",
+          "note": "Contains internal autobiographical colophon, Chishti invocation of Baba Farid, and concluding Sufi allegorical exposition.",
+          "sourceType": "Authored Vernacular Epic"
+        },
+        {
+          "citation": "Early nineteenth-century Shahmukhi and Gurmukhi manuscript codices of Hir Waris Shah (Patiala 1821 MS; Punjab University Library, Lahore).",
+          "note": "Earliest surviving textual witnesses predating commercial lithograph expansions.",
+          "sourceType": "Manuscript Witnesses"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Christopher Shackle",
+          "publication": "Journal of the Royal Asiatic Society / Encyclopaedia of Islam (Second Edition)",
+          "title": "Transition and Transformation in Varis Shah's Hir / Warith Shah (EI2)",
+          "year": "1992"
+        },
+        {
+          "author": "Farina Mir",
+          "publication": "University of California Press",
+          "title": "The Social Space of Language: Vernacular Culture in British Colonial Punjab",
+          "year": "2010"
+        },
+        {
+          "author": "Jeevan Deol",
+          "publication": "South Asia Research 22/1",
+          "title": "Sex, Social Critique and the Female Figure in Premodern Punjabi Poetry: Varis Shah's 'Hir'",
+          "year": "2002"
+        }
+      ],
+      "spiritualPractices": [
+        "Poetic composition and melodic recitation as contemplative remembrance of Divine love.",
+        "Devotional allegiance and pilgrimage veneration directed toward Baba Farid Ganj-i Shakar's Chishti sanctuary at Pakpattan."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Explicit self-identification by Waris Shah in Hir Waris Shah",
+          "name": "Makhdum Hafiz Ghulam Murtaza Kasuri",
+          "relationship": "Scholarly and spiritual preceptor in Kasur praised directly by Waris Shah as his master",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Chishti devotional and educational affiliation centered on Baba Farid Ganj-i Shakar of Pakpattan, mediated through his Kasur preceptor Hafiz Ghulam Murtaza.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya (Pakpattan-Kasur Scholarly-Devotional Milieu)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Pir Waris Shah",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Explicitly declares himself a spiritual servant of Baba Farid Shakarganj and disciple of Kasur's Chishti-Qadiri scholarly circle in Hir.",
+        "isDisputed": false,
+        "role": "Affiliated Sufi Poet",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Pir Waris Shah",
+    "originalScriptName": "پیر وارث شاہ",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Hir Waris Shah (completed 1180 AH / 1766 CE at Malka Hans)",
+      "Early 19th-century Lahore and Patiala Hir manuscripts"
+    ],
+    "regionSlug": "punjab",
+    "residenceCenters": [
+      "Jandiala Sher Khan",
+      "Kasur",
+      "Malka Hans",
+      "Pakpattan"
+    ],
+    "shortSummary": "Chishti-trained Punjabi poet whose 1766 epic Hir Waris Shah framed tragic folk romance as an allegory of the soul and Divine Beloved.",
+    "slug": "waris-shah",
+    "teachingCenters": [
+      "Malka Hans",
+      "Jandiala Sher Khan"
+    ],
+    "themes": [
+      "vernacular-mystical-literature",
+      "poetry-artistic-expression",
+      "divine-love-devotion",
+      "spiritual-psychology",
+      "social-reform-justice"
+    ],
+    "transmissionNotes": [
+      "Trained in Kasur under Hafiz Ghulam Murtaza with declared Chishti devotion to Baba Farid.",
+      "Completed Hir Waris Shah in 1766 at Malka Hans near Pakpattan with a Sufi allegorical coda."
+    ],
+    "transmissionRoleLabel": "Master Poet of Classical Punjabi Sufi Allegory",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

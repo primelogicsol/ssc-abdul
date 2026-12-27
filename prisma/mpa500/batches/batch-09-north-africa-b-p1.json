@@ -1,0 +1,1182 @@
+[
+  {
+    "alternateNames": [
+      "ʿAli ibn Ahmad al-Khawwas al-Burullusi",
+      "Sidi Ali al-Khawwas"
+    ],
+    "archiveId": "SSC-MPA-0428",
+    "biography": "Sidi ʿAli al-Khawwas was an unlettered Egyptian palm-basket weaver in Cairo whose oral discourses on subtle ethics and metaphysics were compiled by his disciple ʿAbd al-Wahhab al-Shaʿrani.",
+    "birthPlace": "Burullus, Nile Delta, Egypt",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Zawiya of Barakat al-Khayyat, Bab al-Futuh quarter, Cairo, Egypt",
+    "chronologyNote": "Born in the late fifteenth century CE (exact birth year unrecorded); died in Cairo in 939 AH / 1532 CE.",
+    "civilizationalImpacts": [
+      "Demonstrated the authority of artisan and unlettered sanctity within Cairo's learned scholarly circles.",
+      "Shaped al-Shaʿrani's ethical and legal synthesis through preserved oral responsa on law and gnosis."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1532,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Experiential gnosis of the unlettered (ummi)",
+      "Scrupulous purity of livelihood (waraʿ)",
+      "Compassion toward sinners and creation",
+      "Harmony of Divine decree and Prophetic law"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Al-Khawwas embodied artisan Sufism during Egypt's late Mamluk and early Ottoman transition. Through al-Shaʿrani's widely circulated compilations, his aphorisms became standard references across Arabic Sufi literature on ethical scrupulosity, urban charity, and the epistemological validity of unveiled spiritual intuition alongside madrasa learning.",
+      "contemporaryRelevance": "His recorded dialogues remain central to contemporary studies of non-elite spiritual authority and urban craft ethics in early modern Islamic societies, showing how manual labor and contemplative realization reinforced one another in Cairene life.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Compiled primary responsa and biographical notices",
+          "name": "ʿAbd al-Wahhab al-Shaʿrani",
+          "relationship": "Chief disciple and compiler of his oral discourses",
+          "slug": "abd-al-wahhab-al-sharani"
+        },
+        {
+          "evidenceType": "Biographical notice in al-Tabaqat al-Kubra",
+          "name": "Afdal al-Din al-Ahmadi",
+          "relationship": "Close spiritual associate in Cairo",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians examine the degree to which al-Shaʿrani edited or recast al-Khawwas's colloquial Egyptian speech into technical Akbari and juridical vocabulary when compiling Durar al-Ghawwas and al-Jawahir wa-l-Durar.",
+        "historicalEvidence": "Eyewitness testimony from ʿAbd al-Wahhab al-Shaʿrani establishes al-Khawwas's migration from Burullus, craft as an oil-vendor and palm-leaf weaver in Cairo, training under Barakat al-Khayyat, and death in 939 AH / 1532 CE.",
+        "philosophicalCommentary": "His recorded dicta articulate a spiritual phenomenology of Prophetic law wherein divergent Sunni legal rulings address distinct degrees of spiritual capacity, providing the direct seed for al-Shaʿrani's legal pluralism.",
+        "traditionalNarrative": "Hagiographical memory venerates him as an unlettered (ummi) friend of God endowed with unveiling (kashf), knowledge of subtle cosmic correspondences, and tireless secret charity toward Cairo's poor and widowed."
+      },
+      "extendedBiography": "Born in Burullus in the Nile Delta, ʿAli ibn Ahmad al-Khawwas worked in Cairo first as an oil-vendor and later as a weaver of palm-leaf baskets (khawwas). Though unlettered (ummi) and without formal madrasa schooling, he trained under Shaykh Ibrahim al-Matbuli and Shaykh Barakat al-Khayyat, cultivating strict scrupulosity (waraʿ) regarding lawful livelihood and urban charity.\n\nFrom his modest Cairo shop, al-Khawwas counseled jurists, officials, and artisans alike, becoming the principal spiritual master of ʿAbd al-Wahhab al-Shaʿrani. Al-Shaʿrani transcribed his teacher's oral responses on Quranic mysteries, metaphysics, and ethics in Durar al-Ghawwas and al-Jawahir wa-l-Durar, preserving a rare record of early modern artisan sanctity.",
+      "historicalControversies": "Some formalist Cairene scholars questioned how an unlettered weaver could address intricate questions of Quranic exegesis, theology, and comparative jurisprudence. Al-Shaʿrani defended his master by showing that al-Khawwas's inspired answers consistently conformed to Scripture, Sunna, and Sunni juristic principles.",
+      "majorTeachings": [
+        "Authentic spiritual realization manifests in scrupulous honesty in manual trade, humility, and secret service to the destitute.",
+        "Inspired gnosis (ʿilm ladunni) arises from heart purification and Prophetic etiquette rather than academic disputation.",
+        "Differences among Sunni legal schools form a merciful gradation uniting rigorous resolve (ʿazima) and compassionate concession (rukhsa)."
+      ],
+      "manuscriptsTextualHeritage": "Being unlettered, Sidi ʿAli al-Khawwas authored no written works himself. His teachings survive through oral question-and-answer sessions and aphorisms transcribed by his disciple ʿAbd al-Wahhab al-Shaʿrani in Durar al-Ghawwas ʿala Fatawa Sayyidi ʿAli al-Khawwas and al-Jawahir wa-l-Durar, preserved in Cairo and Istanbul manuscripts and modern printed editions.",
+      "philosophicalContributions": [
+        "Provided the experiential basis for al-Shaʿrani's theory of the legal scale (al-mizan), framing juristic diversity as stratified spiritual guidance.",
+        "Articulated an accessible metaphysics of continuous Divine self-disclosure grounded in practical ethical accountability."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Wahhab al-Shaʿrani, Durar al-Ghawwas ʿala Fatawa Sayyidi ʿAli al-Khawwas",
+          "note": "Compiled oral responsa on exegetical, metaphysical, and juridical questions.",
+          "sourceType": "Compiled Oral Discourses"
+        },
+        {
+          "citation": "ʿAbd al-Wahhab al-Shaʿrani, al-Jawahir wa-l-Durar min Kalam Sayyidi ʿAli al-Khawwas",
+          "note": "Extended collection of theological and ethical teachings recorded in Cairo.",
+          "sourceType": "Compiled Oral Discourses"
+        },
+        {
+          "citation": "ʿAbd al-Wahhab al-Shaʿrani, al-Tabaqat al-Kubra",
+          "note": "First-hand biographical account by his closest disciple.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Michael Winter",
+          "publication": "Transaction Books",
+          "title": "Society and Religion in Early Ottoman Egypt: Studies in the Writings of ʿAbd al-Wahhab al-Shaʿrani",
+          "year": "1982"
+        },
+        {
+          "author": "Éric Geoffroy",
+          "publication": "Institut Français de Damas",
+          "title": "Le Soufisme en Égypte et en Syrie sous les derniers Mamlouks et les premiers Ottomans",
+          "year": "1995"
+        },
+        {
+          "author": "Adam Sabra",
+          "publication": "Le Développement du soufisme en Égypte à l'époque mamelouke (IFAO)",
+          "title": "Illiterate Sufis and Learned Artisans: The Circle of ʿAbd al-Wahhab al-Shaʿrani",
+          "year": "2006"
+        }
+      ],
+      "spiritualPractices": [
+        "Manual craft labor weaving palm-leaf baskets combined with perpetual silent dhikr and strict audit of lawful earnings.",
+        "Nocturnal vigils, fasting, and discreet daily distribution of food and alms to Cairo's blind and destitute residents."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical notice in al-Shaʿrani's Tabaqat",
+          "name": "Ibrahim al-Matbuli",
+          "relationship": "Early spiritual mentor in Egyptian asceticism",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical notice in al-Shaʿrani's Tabaqat",
+          "name": "Barakat al-Khayyat",
+          "relationship": "Cairene artisan-shaykh and intimate spiritual guide",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Egyptian Shadhili and Matbuli artisan spirituality transmitted in Cairo via Ibrahim al-Matbuli and Barakat al-Khayyat to ʿAli al-Khawwas and onward to ʿAbd al-Wahhab al-Shaʿrani.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-Khawassiyya Circle"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Sidi",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Transmitted practical Egyptian Shadhili and Matbuli-Khawassi spiritual discipline to al-Shaʿrani in Cairo.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "Sidi ʿAli al-Khawwas",
+    "originalScriptName": "سيدي علي الخواص البرلسي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "al-Shaʿrani, Durar al-Ghawwas ʿala Fatawa Sayyidi ʿAli al-Khawwas",
+      "al-Shaʿrani, al-Jawahir wa-l-Durar",
+      "al-Shaʿrani, al-Tabaqat al-Kubra"
+    ],
+    "regionSlug": "cairo",
+    "residenceCenters": [
+      "Burullus",
+      "Cairo"
+    ],
+    "shortSummary": "Unlettered sixteenth-century Egyptian Sufi artisan whose oral aphorisms on subtle ethics guided al-Shaʿrani.",
+    "slug": "ali-al-khawwas",
+    "teachingCenters": [
+      "Cairo"
+    ],
+    "themes": [
+      "marifah-gnosis",
+      "adab-spiritual-etiquette",
+      "asceticism-renunciation",
+      "sufi-epistemology"
+    ],
+    "transmissionNotes": [
+      "Trained under Ibrahim al-Matbuli and Barakat al-Khayyat in Mamluk Cairo.",
+      "Served as the decisive spiritual master of ʿAbd al-Wahhab al-Shaʿrani."
+    ],
+    "transmissionRoleLabel": "Unlettered Artisan Master & Guide of al-Shaʿrani",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu al-Mawahib ʿAbd al-Wahhab ibn Ahmad al-Shaʿrani",
+      "Imam al-Shaʿrawi"
+    ],
+    "archiveId": "SSC-MPA-0429",
+    "biography": "ʿAbd al-Wahhab al-Shaʿrani was a major Egyptian jurist, Shadhili master, and biographer in Cairo who harmonized Akbari metaphysics with Sunni theology and pioneered madhhab legal pluralism.",
+    "birthPlace": "Qalqashanda, Nile Delta, Egypt",
+    "birthYear": 1493,
+    "birthYearApprox": false,
+    "burialLocation": "Mosque and Zawiya of al-Shaʿrani, Bab al-Shaʿriyya, Cairo, Egypt",
+    "chronologyNote": "Born 898 AH / 1493 CE in Qalqashanda; died in Cairo in Jumada al-Ula 973 AH / December 1565 CE.",
+    "civilizationalImpacts": [
+      "Pioneered comparative Sunni legal pluralism through his treatise al-Mizan al-Kubra.",
+      "Preserved foundational prosopographical records of Islamic sainthood in al-Tabaqat al-Kubra.",
+      "Mainstreamed Ibn ʿArabi's metaphysics among early modern Sunni theologians and jurists."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      }
+    ],
+    "deathYear": 1565,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Balance of Sunni legal schools (mizan al-shariʿa)",
+      "Theological defense of Akbari metaphysics",
+      "Ethical covenants of Sufi brotherhood (ʿuhud)",
+      "Gratitude through recounting Divine graces"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Biographical Compendium (Tabaqat)",
+          "note": "Prosopography of Sufi masters from the Companions to sixteenth-century Egypt.",
+          "originalTitle": "لواقح الأنوار في طبقات الأخيار (الطبقات الكبرى)",
+          "title": "al-Tabaqat al-Kubra (Lawaqih al-Anwar fi Tabaqat al-Akhyar)"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Comparative Jurisprudence & Sufi Legal Theory",
+          "note": "Harmonizes the four Sunni legal schools along an axis of concession and rigor.",
+          "originalTitle": "الميزان الكبرى الشعرانية",
+          "title": "al-Mizan al-Kubra"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Sufi Metaphysics & Kalam Apologetics",
+          "note": "Reconciles Ibn ʿArabi's Futuhat al-Makkiyya with Sunni Ashʿari creed.",
+          "originalTitle": "اليواقيت والجواهر في بيان عقائد الأكابر",
+          "title": "al-Yawaqit wa-l-Jawahir fi Bayan ʿAqaʾid al-Akabir"
+        }
+      ],
+      "civilizationalInfluence": "Al-Shaʿrani became one of the most widely copied and printed authors in the early modern Arabic world. His Cairo zawiya sheltered hundreds of students and indigent residents, while his writings shaped Ottoman, North African, and modern debates over madhhab pluralism, Akbari orthodoxy, and Sufi social ethics.",
+      "contemporaryRelevance": "Modern Islamic legal theorists study al-Mizan al-Kubra as a landmark precedent for constructive legal pluralism, while social historians rely on his autobiography Lataʾif al-Minan for its vivid portrait of early Ottoman Cairo.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Zawiya waqf and biographical records",
+          "name": "ʿAbd al-Rahman ibn ʿAbd al-Wahhab al-Shaʿrani",
+          "relationship": "Son and institutional successor at the Shaʿraniyya zawiya in Cairo",
+          "slug": null
+        },
+        {
+          "evidenceType": "Scholarly ijazas and tabaqat transmission",
+          "name": "ʿAbd al-Raʾuf al-Munawi",
+          "relationship": "Disciple and continuator of his Sufi biographical tradition",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate al-Shaʿrani's argument that controversial passages in Ibn ʿArabi's books were hostile interpolations (dass), weighing whether he genuinely suspected manuscript tampering or used the claim tactically to shield Akbari teachings from juristic attack.",
+        "historicalEvidence": "Autograph manuscripts, waqf endowment deeds for his Bab al-Shaʿriyya zawiya, and detailed autobiographical records firmly establish his chronology, teachers, institutional patronage, and literary corpus.",
+        "philosophicalCommentary": "His theory of the Scale (al-Mizan) argues that revelation intentionally provides two tiers of normative duty—concession (rukhsa) for the weak and strict resolve (ʿazima) for the spiritually strong—eliminating sectarian partisanship among Sunni schools.",
+        "traditionalNarrative": "Revered in Egypt as Qutb al-Rabbani and patron saint of Bab al-Shaʿriyya, he is celebrated for uniting encyclopedic command of the outward sciences with humble obedience to his unlettered master ʿAli al-Khawwas."
+      },
+      "extendedBiography": "Born in Qalqashanda and educated in Cairo, ʿAbd al-Wahhab al-Shaʿrani mastered Shafiʿi jurisprudence and hadith under Zakariyya al-Ansari. His decisive mystical formation came through the unlettered artisan master Sidi ʿAli al-Khawwas and the Egyptian Shadhili milieu, culminating in a flourishing Cairo zawiya endowed during early Ottoman rule.\n\nAcross more than seventy works, al-Shaʿrani bridged scholastic law and Sufi realization. In al-Yawaqit wa-l-Jawahir he defended Ibn ʿArabi's metaphysics within Sunni theology; in al-Mizan al-Kubra he formulated a constructive pluralism uniting the four Sunni legal schools; and in al-Tabaqat al-Kubra and Lataʾif al-Minan he left indispensable prosopographical records of Islamic sainthood.",
+      "historicalControversies": "Al-Shaʿrani faced periodic hostility from rival Azhari scholars envious of his zawiya's popularity as well as polemics over his defense of Ibn ʿArabi. In Lataʾif al-Minan he recounted how detractors circulated falsified pages under his name, prompting him to obtain signed attestations from leading jurists on his original manuscripts.",
+      "majorTeachings": [
+        "All four Sunni legal schools flow from the single spring of Prophetic revelation, arranged between merciful concession (rukhsa) and spiritual rigor (ʿazima).",
+        "Authentic Sufi companionship requires binding ethical covenants (ʿuhud) of sincerity, humility, and independence from corrupt worldly patronage.",
+        "Ibn ʿArabi's metaphysical teachings, read within their proper technical vocabulary, conform fully to Sunni creed and shariʿa."
+      ],
+      "manuscriptsTextualHeritage": "Hundreds of manuscripts of al-Shaʿrani's corpus survive in Dar al-Kutub (Cairo), Istanbul, and European libraries, including copies bearing contemporary scholarly attestations instituted by the author. Nineteenth-century Bulaq and Cairo printings disseminated his works across the Muslim world.",
+      "philosophicalContributions": [
+        "Formulated an epistemological model of juristic pluralism grounded in spiritual anthropology rather than relativism.",
+        "Translated Akbari ontological terminology into Ashʿari kalam categories, broadening Sunni reception of Ibn ʿArabi."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Wahhab al-Shaʿrani, Lataʾif al-Minan wa-l-Akhlaq",
+          "note": "Spiritual autobiography and witness to sixteenth-century Cairene religious life.",
+          "sourceType": "Autobiographical Treatise"
+        },
+        {
+          "citation": "ʿAbd al-Wahhab al-Shaʿrani, al-Tabaqat al-Kubra",
+          "note": "Major biographical dictionary of classical and Egyptian Sufis completed in 952 AH / 1545 CE.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "ʿAbd al-Wahhab al-Shaʿrani, al-Bahr al-Mawrud fi al-Mawaqith wa-l-ʿUhud",
+          "note": "Compendium of ethical pledges binding Sufi initiates and scholars.",
+          "sourceType": "Ethical Manual"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Michael Winter",
+          "publication": "Transaction Books",
+          "title": "Society and Religion in Early Ottoman Egypt: Studies in the Writings of ʿAbd al-Wahhab al-Shaʿrani",
+          "year": "1982"
+        },
+        {
+          "author": "Michael Winter",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "al-Shaʿrani",
+          "year": "1997"
+        },
+        {
+          "author": "Ahmed Fekry Ibrahim",
+          "publication": "Islamic Law and Society",
+          "title": "Al-Shaʿrani's Response to Legal Purism: A Theory of Legal Pluralism",
+          "year": "2013"
+        }
+      ],
+      "spiritualPractices": [
+        "Initiatic ethical covenants (al-ʿuhud al-muhammadiyya) pairing continuous dhikr and nocturnal Quran recitation with strict moral self-audit.",
+        "Institutionalized zawiya hospitality, communal litanies, and daily charitable feeding of students and Cairo's poor."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical account in Lataʾif al-Minan",
+          "name": "Sidi ʿAli al-Khawwas",
+          "relationship": "Primary spiritual master in experiential gnosis and ethical discipline",
+          "slug": "ali-al-khawwas"
+        },
+        {
+          "evidenceType": "Documented ijazas in Lataʾif al-Minan",
+          "name": "Zakariyya al-Ansari",
+          "relationship": "Master in Shafiʿi jurisprudence, hadith, and classical Sufi treatises",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical notice in al-Tabaqat al-Kubra",
+          "name": "Muhammad al-Shinnawi",
+          "relationship": "Initiatic teacher in the Ahmadiyya-Shinnawiyya lineage",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Egyptian Shadhili and Khawassi transmission via ʿAli al-Khawwas and Zakariyya al-Ansari to ʿAbd al-Wahhab al-Shaʿrani and his Shaʿraniyya zawiya successors.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-Shaʿraniyya"
+        },
+        {
+          "chainSummary": "Textual and initiatic transmission of Ibn ʿArabi's corpus through Zakariyya al-Ansari and Mamluk Akbari chains into al-Shaʿrani's doctrinal syntheses.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Qutb al-Rabbani",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Affiliated with Egyptian Shadhili, Wafaʾi, and Khawassi lines and headed the Shaʿraniyya zawiya in Cairo.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Leading early modern Sunni interpreter and apologist of Ibn ʿArabi's metaphysical school via al-Yawaqit wa-l-Jawahir.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "ʿAbd al-Wahhab al-Shaʿrani",
+    "originalScriptName": "عبد الوهاب بن أحمد الشعراني",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "al-Tabaqat al-Kubra (Lawaqih al-Anwar)",
+      "al-Mizan al-Kubra al-Shaʿraniyya",
+      "al-Yawaqit wa-l-Jawahir fi Bayan ʿAqaʾid al-Akabir",
+      "Lataʾif al-Minan wa-l-Akhlaq"
+    ],
+    "regionSlug": "cairo",
+    "residenceCenters": [
+      "Qalqashanda",
+      "Cairo"
+    ],
+    "shortSummary": "Sixteenth-century Egyptian Shadhili-Akbari jurist, legal pluralist, and encyclopedic biographer of Ottoman Cairo.",
+    "slug": "abd-al-wahhab-al-sharani",
+    "teachingCenters": [
+      "Cairo"
+    ],
+    "themes": [
+      "jurisprudence-fiqh",
+      "unity-of-being",
+      "theology-kalam",
+      "adab-spiritual-etiquette",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Initiated into Egyptian Shadhili-Khawassi spirituality by Sidi ʿAli al-Khawwas.",
+      "Endowed the Shaʿraniyya zawiya in Cairo, transmitting his corpus across Ottoman lands."
+    ],
+    "transmissionRoleLabel": "Shadhili-Akbari Jurist, Biographer & Zawiya Master",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Yusuf ibn Muhammad ibn ʿAli al-Fasi al-Fihri",
+      "Sidi Abu al-Mahasin al-Fasi"
+    ],
+    "archiveId": "SSC-MPA-0430",
+    "biography": "Abu al-Mahasin Yusuf al-Fasi was a Moroccan Jazuli-Shadhili master from Ksar el-Kebir who established the Fasiyya zawiya in Fez, uniting Maliki scholarship with sober contemplative training.",
+    "birthPlace": "Ksar el-Kebir (al-Qasr al-Kabir), Morocco",
+    "birthYear": 1530,
+    "birthYearApprox": false,
+    "burialLocation": "Mausoleum outside Bab al-Futuh (Qubbat al-Suq), associated with the Fasiyya Zawiya in al-Makhfiyya, Fez, Morocco",
+    "chronologyNote": "Born 937 AH / 1530 CE in Ksar el-Kebir; settled in Fez in 988 AH / 1580 CE; died in Fez in Rabiʿ al-Awwal 1013 AH / August 1604 CE.",
+    "civilizationalImpacts": [
+      "Established the Fasiyya zawiya in Fez as a premier center uniting Maliki scholarship and Sufism.",
+      "Founded a multi-generational scholarly family that shaped Moroccan religious life for centuries."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1604,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Equilibrium of spiritual attraction and sobriety",
+      "Union of Maliki law and Jazuli-Shadhili devotion",
+      "Vigilance of the heart in urban civic life"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By anchoring rural Jazuli spiritual fervor within the urban scholarly fabric of Fez after the Battle of Wadi al-Makhazin (1578), Abu al-Mahasin inaugurated the Fasiyya zawiya—an institution that produced leading Moroccan jurists, hadith masters, and Sufi biographers from the seventeenth through nineteenth centuries.",
+      "contemporaryRelevance": "Historians of Morocco study Abu al-Mahasin and the Banu al-Fasi as an exemplar of how Andalusi-Maghribi scholarly families integrated Sufi sanctity, civic cohesion, and Qarawiyyin academic learning.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Family chronicles (Mirʾat al-Mahasin and Mumtiʿ al-Asmaʿ)",
+          "name": "ʿAbd al-Rahman al-ʿArif al-Fasi",
+          "relationship": "Younger brother and principal spiritual successor in the Fasiyya lineage",
+          "slug": null
+        },
+        {
+          "evidenceType": "First-hand biography Mirʾat al-Mahasin",
+          "name": "Muhammad al-ʿArabi ibn Yusuf al-Fasi",
+          "relationship": "Son, scholar, and author of his authoritative biography",
+          "slug": null
+        },
+        {
+          "evidenceType": "Moroccan tabaqat consensus (Mumtiʿ al-Asmaʿ)",
+          "name": "Ahmad ibn ʿAbd Allah Maʿn al-Andalusi",
+          "relationship": "Prominent Fasi spiritual heir linked to the Makhfiyya zawiya tradition",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians analyze the delicate political relationship during Saʿdian Sultan Ahmad al-Mansur's reign between royal oversight of Fez's religious elites and the growing social authority of Abu al-Mahasin's Makhfiyya zawiya.",
+        "historicalEvidence": "Completed by his son Muhammad al-ʿArabi al-Fasi in 1046 AH / 1636 CE, Mirʾat al-Mahasin preserves detailed eyewitness chronology, correspondence, and genealogical data on Abu al-Mahasin's career in Ksar el-Kebir and Fez.",
+        "philosophicalCommentary": "His pedagogical method harmonized the intense spiritual attraction (jadhb) transmitted from ʿAbd al-Rahman al-Majdhub with lucid sobriety (sahw), insisting that authentic mystical unveiling reinforces strict fidelity to Maliki law.",
+        "traditionalNarrative": "Moroccan hagiography honors him as Qutb al-Zaman whose move from Ksar el-Kebir to Fez in 1580 spiritually stabilized the capital after the upheaval of the Battle of the Three Kings."
+      },
+      "extendedBiography": "Born in Ksar el-Kebir to a scholarly family of Andalusi origin, Abu al-Mahasin Yusuf ibn Muhammad al-Fasi received his decisive spiritual initiation from ʿAbd al-Rahman al-Majdhub of the Jazuli-Shadhili tradition. Uniting deep absorption in Divine remembrance with strict observance of the Sunna, he relocated to Fez in 1580 and established a prominent zawiya in the Makhfiyya quarter.\n\nIn Saʿdian Fez, Abu al-Mahasin mentored a distinguished scholarly dynasty—including his brother ʿAbd al-Rahman al-ʿArif al-Fasi and son Muhammad al-ʿArabi al-Fasi—that shaped Moroccan Maliki learning and Sufism for centuries. His epistles, litanies, and oral guidance were preserved by family chroniclers in Mirʾat al-Mahasin and Mumtiʿ al-Asmaʿ.",
+      "historicalControversies": "His rapid prominence in Fez drew cautious scrutiny from Sultan Ahmad al-Mansur's court and certain Qarawiyyin jurists wary of charismatic Jazuli masters, yet his sober Sunna observance, scholarly alliances, and avoidance of political agitation secured lasting institutional autonomy.",
+      "majorTeachings": [
+        "Spiritual attraction (jadhb) remains incomplete unless stabilized by prophetic sobriety (sahw) and juridical rectitude.",
+        "Continuous presence of heart with God must permeate ordinary family, academic, and civic duties rather than ostentatious austerity.",
+        "Reverent companionship (suhba) with a realized master purifies subtle egoic illusions more surely than solitary exertion."
+      ],
+      "manuscriptsTextualHeritage": "Abu al-Mahasin authored no standalone books; rather, his spiritual letters (rasaʾil), litanies (notably Hizb Abi al-Mahasin), and oral instructions were compiled by his son Muhammad al-ʿArabi al-Fasi in Mirʾat al-Mahasin and further documented in Muhammad al-Mahdi al-Fasi's Mumtiʿ al-Asmaʿ, preserved in Rabat and Fez manuscripts and Fez lithographs.",
+      "philosophicalContributions": [
+        "Synthesized ecstatic Jazuli devotion with sober Zarruqi-Shadhili legal and ethical discipline in the Fasiyya school.",
+        "Modeled the institutional fusion of lineage-based Sufi tarbiya with Qarawiyyin textual scholarship."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad al-ʿArabi al-Fasi, Mirʾat al-Mahasin min Akhbar al-Shaykh Abi al-Mahasin",
+          "note": "Authoritative biography and collection of sayings and letters compiled by his son.",
+          "sourceType": "Hagiographical & Epistolary Biography"
+        },
+        {
+          "citation": "Muhammad al-Mahdi al-Fasi, Mumtiʿ al-Asmaʿ fi Dhikr al-Jazuli wa-l-Tabbaʿ wa-Ma Lahuma min al-Atbaʿ",
+          "note": "Chronicle of the Jazuli-Shadhili masters culminating in the Fasiyya branch.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Muhammad ibn Jaʿfar al-Kattani, Salwat al-Anfas wa-Muhadathat al-Akyas",
+          "note": "Prosopographical record of Abu al-Mahasin and the Banu al-Fasi shrines in Fez.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Ruggero Vimercati Sanseverino",
+          "publication": "Centre Jacques-Berque",
+          "title": "Fès et sainteté, de la fondation à l'avènement du Protectorat (808–1912)",
+          "year": "2014"
+        },
+        {
+          "author": "Vincent J. Cornell",
+          "publication": "University of Texas Press",
+          "title": "Realm of the Saint: Power and Authority in Moroccan Sufism",
+          "year": "1998"
+        },
+        {
+          "author": "Évariste Lévi-Provençal",
+          "publication": "Émile Larose",
+          "title": "Les historiens des Chorfa: Essai sur la littérature historique et biographique au Maroc du XVIe au XXe siècle",
+          "year": "1922"
+        }
+      ],
+      "spiritualPractices": [
+        "Regulated communal recitation of Shadhili-Jazuli litanies, Dalaʾil al-Khayrat, and Hizb Abi al-Mahasin.",
+        "Sober spiritual companionship (suhba) and meditative vigilance (muraqaba) integrated into urban scholarly life."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "First-hand family chronicle in Mirʾat al-Mahasin",
+          "name": "ʿAbd al-Rahman al-Majdhub",
+          "relationship": "Primary initiating master in the Jazuli-Shadhili lineage",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical notice in Mirʾat al-Mahasin",
+          "name": "Muhammad al-Talib",
+          "relationship": "Early spiritual mentor in Ksar el-Kebir",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Jazuli-Shadhili chain passing from al-Jazuli and al-Tabbaʿ through ʿAbd al-Rahman al-Majdhub to Abu al-Mahasin Yusuf al-Fasi and the Fasiyya masters of Fez.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Shadhiliyya-Jazuliyya-Fasiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Abu al-Mahasin",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the Fasiyya branch of the Jazuli-Shadhili tradition centered at the Makhfiyya zawiya in Fez.",
+        "isDisputed": false,
+        "role": "Branch Founder & Lineage Custodian",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "Abu al-Mahasin Yusuf al-Fasi",
+    "originalScriptName": "أبو المحاسن يوسف بن محمد الفاسي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Muhammad al-ʿArabi al-Fasi, Mirʾat al-Mahasin",
+      "Muhammad al-Mahdi al-Fasi, Mumtiʿ al-Asmaʿ",
+      "Muhammad ibn Jaʿfar al-Kattani, Salwat al-Anfas"
+    ],
+    "regionSlug": "fez",
+    "residenceCenters": [
+      "Ksar el-Kebir",
+      "Fez"
+    ],
+    "shortSummary": "Sixteenth-century Moroccan Jazuli-Shadhili master who founded the scholarly Fasiyya zawiya in Saʿdian Fez.",
+    "slug": "abu-al-mahasin-yusuf-al-fasi",
+    "teachingCenters": [
+      "Ksar el-Kebir",
+      "Fez"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "khanaqah-ribat-institutions",
+      "suhbah-spiritual-companionship",
+      "contemplation-dhikr",
+      "jurisprudence-fiqh"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Jazuli-Shadhili path by ʿAbd al-Rahman al-Majdhub.",
+      "Founded the Fasiyya-Shadhiliyya scholarly zawiya and lineage in Fez."
+    ],
+    "transmissionRoleLabel": "Founder of the Fasiyya-Shadhiliyya Zawiya in Fez",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "ʿAbd al-ʿAziz ibn Masʿud al-Dabbagh al-Idrisi al-Hasani",
+      "Sayyidi ʿAbd al-ʿAziz al-Dabbagh"
+    ],
+    "archiveId": "SSC-MPA-0431",
+    "biography": "Sidi ʿAbd al-ʿAziz al-Dabbagh was a Moroccan Sufi master in Fez whose oral teachings on spiritual opening (fath) and Quranic hermeneutics were recorded by Ahmad ibn al-Mubarak al-Lamati in al-Ibriz.",
+    "birthPlace": "Fez, Morocco",
+    "birthYear": 1684,
+    "birthYearApprox": true,
+    "burialLocation": "Mausoleum outside Bab al-Futuh cemetery, Fez, Morocco",
+    "chronologyNote": "Born in Fez c. 1095 AH / 1684 CE; experienced spiritual illumination in 1125 AH / 1713 CE; died in Fez in 1132 AH / 1719 CE.",
+    "civilizationalImpacts": [
+      "Generated via al-Ibriz one of early modern Islam's most influential works on spiritual illumination.",
+      "Shaped Tariqa Muhammadiyya renewal lineages including the Idrisiyya, Sanusiyya, and Khatmiyya."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      }
+    ],
+    "deathYear": 1719,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Great spiritual illumination (al-fath al-kabir)",
+      "Wakeful vision of the Prophet (ruʾyat al-nabi)",
+      "Cosmology of the Muhammadan Reality",
+      "Council of the Saints (diwan al-awliyaʾ)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Through al-Lamati's al-Ibriz, al-Dabbagh's teachings spread from Morocco across Egypt, the Hijaz, Syria, Sudan, and Southeast Asia. His doctrine of direct Prophetic attachment (al-tariqa al-muhammadiyya) and wakeful witnessing of the Prophet directly informed Ahmad ibn Idris and nineteenth-century Idrisid and Sanusi spirituality.",
+      "contemporaryRelevance": "Al-Ibriz remains widely studied in traditional Sufi circles from North Africa to the Levant and Indonesia, while modern historians treat it as a pivotal source for understanding eighteenth-century Sufi epistemology and renewal.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary compiler of al-Ibriz",
+          "name": "Ahmad ibn al-Mubarak al-Lamati",
+          "relationship": "Qarawiyyin scholar, chief disciple, and compiler of al-Ibriz",
+          "slug": null
+        },
+        {
+          "evidenceType": "Documented Fasi-Idrisid silsila",
+          "name": "ʿAbd al-Wahhab al-Tazi",
+          "relationship": "Spiritual successor in Fez who initiated Ahmad ibn Idris",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars such as Bernd Radtke and Rex O'Fahey used al-Ibriz to dismantle older 'Neo-Sufism' theories, showing that al-Dabbagh's Tariqa Muhammadiyya retained rich saintly cosmology and visionary metaphysics rather than puritanical rationalism.",
+        "historicalEvidence": "Compiled during al-Dabbagh's lifetime around 1129 AH / 1717 CE by the Qarawiyyin scholar Ahmad ibn al-Mubarak al-Lamati, al-Ibriz preserves dated eyewitness dialogues in Fez, corroborated by later Fasi biographical dictionaries.",
+        "philosophicalCommentary": "His discourses elaborate an ontology of created lights radiating from the primordial Muhammadan Reality alongside a theory of the primordial 'Syriac' (Suryaniyya) sacred language spoken in the celestial council of saints (Diwan al-Salihin).",
+        "traditionalNarrative": "Venerated as an unlettered Idrisid sharif initiated by al-Khidr at the tomb of Sidi ʿAli ibn Hirzihim and guided by ʿUmar al-Hawwari, he is portrayed as attaining wakeful vision of the Prophet and unlocking esoteric cruxes of Quran and hadith."
+      },
+      "extendedBiography": "Born in Fez into an Idrisid sharifian family, ʿAbd al-ʿAziz ibn Masʿud al-Dabbagh lacked formal madrasa training yet spent years seeking spiritual guidance and keeping vigils at the shrine of Sidi ʿAli ibn Hirzihim. After training under ʿUmar ibn Muhammad al-Hawwari and receiving counsel from ʿAbd Allah al-Barnawi, he experienced what he termed the great illumination (al-fath al-kabir) in 1713.\n\nLeading Qarawiyyin scholars—above all the jurist and theologian Ahmad ibn al-Mubarak al-Lamati—subsequently questioned him on intricate problems of Quranic hermeneutics, sacred cosmology, and Prophetic vision. Al-Lamati compiled these verbatim dialogues in al-Ibriz, a work whose Tariqa Muhammadiyya teachings profoundly influenced Ahmad ibn Idris and modern Sufi renewal.",
+      "historicalControversies": "Some Qarawiyyin scholars initially doubted how an unlettered man could resolve subtle problems in Ashʿari theology and Quranic variant readings, while later Salafi polemicists attacked his descriptions of the Diwan al-Awliyaʾ and wakeful Prophetic vision. Al-Lamati defended his master's orthodoxy against classical Sunni authorities.",
+      "majorTeachings": [
+        "Full spiritual opening (al-fath al-kabir) culminates in constant wakeful witnessing of the Prophet Muhammad as the seeker's interior educator.",
+        "All created lights, angelic orders, and saintly graces derive from the primordial light of the Muhammadan Reality.",
+        "Devoted love for the living master serves as the ladder toward absorption in the Prophet and direct experiential realization of Divine Unity."
+      ],
+      "manuscriptsTextualHeritage": "Al-Dabbagh left no personally written works; his oral discourses and litanies were recorded in Fez by his scholar-disciple Ahmad ibn al-Mubarak al-Lamati (d. 1743) in al-Ibriz min Kalam Sayyidi ʿAbd al-ʿAziz al-Dabbagh, preserved in numerous Maghribi and Mashriqi manuscripts, early Bulaq printings, and the critical translation by John O'Kane and Bernd Radtke.",
+      "philosophicalContributions": [
+        "Developed a rigorous phenomenology of spiritual opening (fath), distinguishing luminous truth-unveilings from psychic or satanic deception.",
+        "Formulated an influential early modern doctrine of the Tariqa Muhammadiyya centered on wakeful Prophetic presence."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad ibn al-Mubarak al-Lamati, al-Ibriz min Kalam Sayyidi ʿAbd al-ʿAziz al-Dabbagh",
+          "note": "Eyewitness compilation of al-Dabbagh's oral teachings, exegetical responsa, and spiritual life.",
+          "sourceType": "Compiled Oral Discourses & Hagiography"
+        },
+        {
+          "citation": "Muhammad ibn Jaʿfar al-Kattani, Salwat al-Anfas wa-Muhadathat al-Akyas",
+          "note": "Fasi prosopographical notice recording his Idrisid lineage, disciples, and Bab al-Futuh tomb.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "John O'Kane and Bernd Radtke",
+          "publication": "Brill",
+          "title": "Pure Gold from the Words of Sayyidi ʿAbd al-ʿAziz al-Dabbagh (Al-Ibriz)",
+          "year": "2007"
+        },
+        {
+          "author": "Bernd Radtke",
+          "publication": "Sudanic Africa",
+          "title": "Ibrisiana: Themes and Sources of a Seminal Sufi Work",
+          "year": "1996"
+        },
+        {
+          "author": "Rex S. O'Fahey and Bernd Radtke",
+          "publication": "Der Islam",
+          "title": "Neo-Sufism Reconsidered",
+          "year": "1993"
+        }
+      ],
+      "spiritualPractices": [
+        "Intensive invocation of blessings upon the Prophet (salawat) and Khidriyya-Muhammadiyya litanies oriented toward wakeful Prophetic presence.",
+        "Nocturnal shrine vigils, radical sincerity of intention, and continuous concentration of the heart upon the spiritual guide."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Recorded oral account in al-Ibriz",
+          "name": "ʿUmar ibn Muhammad al-Hawwari",
+          "relationship": "Living spiritual guide prior to al-Dabbagh's illumination in 1713",
+          "slug": null
+        },
+        {
+          "evidenceType": "Recorded biographical account in al-Ibriz",
+          "name": "ʿAbd Allah al-Barnawi",
+          "relationship": "West African master who counseled and confirmed him after al-Hawwari's passing",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Khidriyya-Dabbaghiyya transmission in Fez passing from ʿAbd al-ʿAziz al-Dabbagh through ʿAbd al-Wahhab al-Tazi to Ahmad ibn Idris and the Idrisiyya lineage.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khidriyya-Dabbaghiyya / Idrisiyya Precursor"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Sidi",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Formed within the Fasi Shadhili-Jazuli spiritual milieu and shrine devotion around Sidi ʿAli ibn Hirzihim.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Direct spiritual precursor of the Idrisiyya through his successor ʿAbd al-Wahhab al-Tazi, primary master of Ahmad ibn Idris.",
+        "isDisputed": false,
+        "role": "Precursor Master",
+        "slug": "idrisiyya"
+      }
+    ],
+    "name": "Sidi ʿAbd al-ʿAziz al-Dabbagh",
+    "originalScriptName": "سيدي عبد العزيز بن مسعود الدباغ",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Ahmad ibn al-Mubarak al-Lamati, al-Ibriz min Kalam Sayyidi al-Dabbagh",
+      "Muhammad ibn Jaʿfar al-Kattani, Salwat al-Anfas"
+    ],
+    "regionSlug": "fez",
+    "residenceCenters": [
+      "Fez"
+    ],
+    "shortSummary": "Eighteenth-century Moroccan Sufi master of Fez whose oral teachings on illumination were preserved in al-Ibriz.",
+    "slug": "abd-al-aziz-al-dabbagh",
+    "teachingCenters": [
+      "Fez"
+    ],
+    "themes": [
+      "marifah-gnosis",
+      "hadith-prophetic-piety",
+      "quranic-esoteric-exegesis",
+      "dreams-visions",
+      "cosmology"
+    ],
+    "transmissionNotes": [
+      "Guided in Fez by ʿUmar al-Hawwari and recorded by Ahmad ibn al-Mubarak al-Lamati.",
+      "Transmitted the Khidriyya-Muhammadiyya line via ʿAbd al-Wahhab al-Tazi to Ahmad ibn Idris."
+    ],
+    "transmissionRoleLabel": "Master of Illumination & Khidriyya-Muhammadiyya Transmitter",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu al-Barakat Ahmad ibn Muhammad al-ʿAdawi al-Dardir",
+      "Malik al-Saghir"
+    ],
+    "archiveId": "SSC-MPA-0432",
+    "biography": "Shaykh Ahmad al-Dardir was the chief Maliki jurist of Al-Azhar in Cairo, an Ashʿari theologian, and founder of the Dardiriyya Khalwati line who authored Tuhfat al-Ikhwan and Aqrab al-Masalik.",
+    "birthPlace": "Beni ʿAdi, Asyut, Upper Egypt",
+    "birthYear": 1715,
+    "birthYearApprox": false,
+    "burialLocation": "Mosque and Zawiya of Shaykh al-Dardir, al-Kaʿkiyyin quarter near Al-Azhar, Cairo, Egypt",
+    "chronologyNote": "Born in Beni ʿAdi in 1127 AH / 1715 CE; named Shaykh of the Malikis at Al-Azhar in 1186 AH / 1772 CE; died in Cairo on 6 Rabiʿ al-Awwal 1201 AH / 27 December 1786 CE.",
+    "civilizationalImpacts": [
+      "Authored Aqrab al-Masalik and al-Kharida al-Bahiyya, standard Azhari manuals in law and creed.",
+      "Institutionalized the Dardiriyya Khalwati network across Al-Azhar and Upper Egypt.",
+      "Defended Cairene artisans and commoners against arbitrary Mamluk taxation and plunder."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      }
+    ],
+    "deathYear": 1786,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of Ashʿari creed and Khalwati suluk",
+      "Purification via the Seven Divine Names",
+      "Civic advocacy and moral hisba of the scholar"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Sufi Etiquette & Khalwati Manual",
+          "note": "Manual on Sufi companionship, etiquette, and invocation of the Seven Names in the Khalwati path.",
+          "originalTitle": "تحفة الإخوان في آداب أهل العرفان",
+          "title": "Tuhfat al-Ikhwan fi Adab Ahl al-ʿIrfan"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Ashʿari Creed & Self-Commentary",
+          "note": "Didactic theological poem with prose commentary concluding with an exposition of Sufi purification.",
+          "originalTitle": "الخريدة البهية في علم التوحيد",
+          "title": "al-Kharida al-Bahiyya fi ʿIlm al-Tawhid"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Maliki Jurisprudence",
+          "note": "Authoritative Maliki compendium alongside al-Sharh al-Kabir on Mukhtasar Khalil.",
+          "originalTitle": "أقرب المسالك لمذهب الإمام مالك",
+          "title": "Aqrab al-Masalik li-Madhhab al-Imam Malik"
+        }
+      ],
+      "civilizationalInfluence": "Al-Dardir exemplified the eighteenth-century Azhari synthesis of juristic authority, Ashʿari rational theology, Khalwati spiritual training, and fearless civic leadership. His textbooks remain core curriculum from Al-Azhar to West Africa, while his Dardiriyya-Sawiyya-Sibaʿiyya branches spread Khalwati Sufism throughout Egypt.",
+      "contemporaryRelevance": "His legal works anchor modern Maliki fatwa instruction across Africa, al-Kharida al-Bahiyya remains a standard primer of Ashʿari creed, and his confrontations with Mamluk amirs are studied as a classic model of scholarly social justice.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Legal glosses (Hashiyat al-Sawi) and al-Jabarti's chronicle",
+          "name": "Ahmad ibn Muhammad al-Sawi",
+          "relationship": "Chief juristic commentator, Khalwati khalifa, and founder of the Sawiyya branch",
+          "slug": null
+        },
+        {
+          "evidenceType": "Eyewitness chronicle in al-Jabarti's ʿAjaʾib al-Athar",
+          "name": "Salih al-Sibaʿi",
+          "relationship": "Principal successor leading the Sibaʿiyya-Dardiriyya Khalwati branch in Cairo",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians examine how the Bakri-Hifni-Dardir Khalwati revival reorganized Egyptian Sufism into a disciplined, Azhar-centered socio-political network decades prior to nineteenth-century state centralization.",
+        "historicalEvidence": "His contemporary ʿAbd al-Rahman al-Jabarti recorded an extensive eyewitness biography in ʿAjaʾib al-Athar documenting his Azhari posts, confrontations with Ibrahim Bey and Murad Bey, zawiya construction, and funeral in December 1786.",
+        "philosophicalCommentary": "In Sharh al-Kharida al-Bahiyya and Tuhfat al-Ikhwan, al-Dardir treats rational demonstration of Divine Unity as the indispensable foundation upon which experiential Khalwati purification of the seven stages of the soul is built.",
+        "traditionalNarrative": "Honored across Egypt as 'Malik al-Saghir' (the Young Malik) and protector of the weak, popular accounts celebrate his answered prayers during droughts and refusal to accept gifts tainted by Mamluk extortion."
+      },
+      "extendedBiography": "Born in Beni ʿAdi in Upper Egypt, Ahmad ibn Muhammad al-Dardir studied at Al-Azhar under ʿAli al-Saʿidi and received Khalwati initiation from Shaykh al-Azhar Muhammad al-Hifni. Appointed chief of the Maliki jurists at Al-Azhar in 1772, he earned enduring civic authority in Cairo by defending artisans, merchants, and commoners against arbitrary Mamluk taxation and plunder.\n\nAl-Dardir united Maliki jurisprudence, Ashʿari theology, and Khalwati contemplative discipline in foundational manuals: Aqrab al-Masalik in law, al-Kharida al-Bahiyya in creed, and Tuhfat al-Ikhwan on Sufi etiquette and the Seven Names. Through his successors Ahmad al-Sawi and Salih al-Sibaʿi, his Dardiriyya branch anchored Azhari Khalwati Sufism across Egypt.",
+      "historicalControversies": "Al-Dardir repeatedly challenged Mamluk beys over unlawful market levies and raids—most famously in 1786 when he rallied Al-Azhar scholars and Cairo's residents to shut the markets until property looted in Husayniyya was returned. Within Sufism, he condemned antinomian dervishes who violated shariʿa norms.",
+      "majorTeachings": [
+        "Authentic spiritual wayfaring (suluk) unites sound Ashʿari creed and legal obedience with methodical purification through the seven stations of the soul.",
+        "The religious scholar holds a binding duty to intercede for the oppressed and admonish unjust rulers while shunning illicit patronage.",
+        "Dignified communal dhikr and invocation of blessings upon the Prophet soften hardened hearts and sustain brotherly solidarity."
+      ],
+      "manuscriptsTextualHeritage": "Early manuscripts of al-Dardir's legal, creedal, and liturgical works—including Tuhfat al-Ikhwan, Mawlid al-Nabi, and Sharh Wird al-Sahar—survive in the Azhar Library and Dar al-Kutub in Cairo and were among the most frequently printed texts at Bulaq in the nineteenth century.",
+      "philosophicalContributions": [
+        "Embedded a structured Khalwati psychology of the soul's seven stages (al-atwar al-sabʿa) directly within the standard Azhari theological curriculum.",
+        "Codified authoritative Maliki rulings (al-muʿtamad) into a lucid pedagogical framework used across Egypt and North and West Africa."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad al-Dardir, Tuhfat al-Ikhwan fi Adab Ahl al-ʿIrfan",
+          "note": "Authoritative manual of Dardiriyya-Khalwati etiquette, companionship, and dhikr.",
+          "sourceType": "Authored Sufi Manual"
+        },
+        {
+          "citation": "Ahmad al-Dardir, Sharh al-Kharida al-Bahiyya",
+          "note": "Ashʿari theological commentary concluding with a treatise on Sufi tazkiya.",
+          "sourceType": "Authored Theological Commentary"
+        },
+        {
+          "citation": "ʿAbd al-Rahman al-Jabarti, ʿAjaʾib al-Athar fi al-Tarajim wa-l-Akhbar",
+          "note": "Eyewitness historical chronicle and obituary of al-Dardir in Cairo.",
+          "sourceType": "Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Rachida Chih",
+          "publication": "Routledge",
+          "title": "Sufism in Ottoman Egypt: Circulation, Renewal and Authority in the Seventeenth and Eighteenth Centuries",
+          "year": "2019"
+        },
+        {
+          "author": "Frederick De Jong",
+          "publication": "Brill",
+          "title": "Turuq and Turuq-Linked Institutions in Nineteenth Century Egypt",
+          "year": "1978"
+        },
+        {
+          "author": "Knut S. Vikør",
+          "publication": "Encyclopaedia of Islam, THREE (Brill)",
+          "title": "al-Dardir, Ahmad",
+          "year": "2012"
+        }
+      ],
+      "spiritualPractices": [
+        "Methodical invocation of the Seven Divine Names (al-asmaʾ al-sabʿa) paired with retreat (khalwa) to purify the seven levels of the nafs.",
+        "Pre-dawn recitation of Mustafa al-Bakri's Wird al-Sahar alongside al-Dardir's Salawat and communal Khalwati hadra."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Al-Jabarti's chronicle and Khalwati silsilas",
+          "name": "Shams al-Din Muhammad al-Hifni",
+          "relationship": "Shaykh al-Azhar and primary initiating master in the Bakriyya-Khalwatiyya line",
+          "slug": null
+        },
+        {
+          "evidenceType": "Azhari ijazas and al-Jabarti's notice",
+          "name": "ʿAli ibn Ahmad al-Saʿidi al-ʿAdawi",
+          "relationship": "Principal teacher in Maliki jurisprudence and rational sciences at Al-Azhar",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Egyptian Khalwati revival line passing from Mustafa al-Bakri to Muhammad al-Hifni, transmitted to Ahmad al-Dardir and his successors Ahmad al-Sawi and Salih al-Sibaʿi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khalwatiyya-Bakriyya-Dardiriyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Shaykh al-Islam wa-Malik al-Saghir",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the Dardiriyya branch of the Bakriyya-Hifniyya Khalwatiyya centered near Al-Azhar in Cairo.",
+        "isDisputed": false,
+        "role": "Branch Founder & Master",
+        "slug": "khalwatiyya"
+      }
+    ],
+    "name": "Shaykh Ahmad al-Dardir",
+    "originalScriptName": "الشيخ أحمد بن محمد الدردير العدوي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Ahmad al-Dardir, Tuhfat al-Ikhwan fi Adab Ahl al-ʿIrfan",
+      "Ahmad al-Dardir, al-Kharida al-Bahiyya fi ʿIlm al-Tawhid",
+      "Ahmad al-Dardir, Aqrab al-Masalik li-Madhhab al-Imam Malik",
+      "al-Jabarti, ʿAjaʾib al-Athar fi al-Tarajim wa-l-Akhbar"
+    ],
+    "regionSlug": "cairo",
+    "residenceCenters": [
+      "Beni Adi",
+      "Cairo"
+    ],
+    "shortSummary": "Eighteenth-century Azhari Maliki jurist, Ashʿari theologian, and founder of the Dardiriyya Khalwati branch in Cairo.",
+    "slug": "ahmad-al-dardir",
+    "teachingCenters": [
+      "Cairo"
+    ],
+    "themes": [
+      "jurisprudence-fiqh",
+      "theology-kalam",
+      "khalwah-spiritual-retreat",
+      "adab-spiritual-etiquette",
+      "social-reform-justice"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Bakriyya-Khalwatiyya by Shaykh al-Azhar Muhammad al-Hifni.",
+      "Founded the Dardiriyya Khalwati branch transmitted via Ahmad al-Sawi and Salih al-Sibaʿi."
+    ],
+    "transmissionRoleLabel": "Azhari Maliki Mufti & Founder of the Dardiriyya Khalwatiyya",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu al-ʿAbbas Ahmad ibn Muhammad ibn ʿAjiba al-Hasani",
+      "Sidi Ahmad ibn ʿAjiba"
+    ],
+    "archiveId": "SSC-MPA-0433",
+    "biography": "Ahmad ibn ʿAjiba was a Moroccan Maliki scholar from Anjra and Tetouan who embraced the Darqawi-Shadhili path and authored the esoteric Quran commentary al-Bahr al-Madid and Iqaz al-Himam.",
+    "birthPlace": "Anjra (near Tangier and Tetouan), Morocco",
+    "birthYear": 1747,
+    "birthYearApprox": false,
+    "burialLocation": "Zawiya and Mausoleum of Sidi Ahmad ibn ʿAjiba, Zammij (Anjra), northern Morocco",
+    "chronologyNote": "Born in Anjra in 1160 AH / 1747 CE; entered the Darqawi path in 1208 AH / 1793–1794 CE; died of plague in Anjra on 7 Shawwal 1224 AH / 15 November 1809 CE.",
+    "civilizationalImpacts": [
+      "Authored al-Bahr al-Madid, pairing classical philological exegesis with Sufi allusion (ishara).",
+      "Composed Iqaz al-Himam, one of the premier commentaries on Ibn ʿAtaʾ Allah's Hikam.",
+      "Documented northern Moroccan scholarly and Darqawi life in his autobiography al-Fahrasa."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      }
+    ],
+    "deathYear": 1809,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Dual exoteric and allusionist Quranic exegesis",
+      "Breaking egoic prestige through khumul and service",
+      "Annihilation of sensory illusion in Divine Witnessing",
+      "Lexical systematization of Shadhili technical terms"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Exoteric & Esoteric Quranic Exegesis",
+          "note": "Complete Quran commentary systematically pairing outward philological tafsir with inward spiritual allusion (ishara).",
+          "originalTitle": "البحر المديد في تفسير القرآن المجيد",
+          "title": "al-Bahr al-Madid fi Tafsir al-Qurʾan al-Majid"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Shadhili Aphoristic Commentary",
+          "note": "Classic commentary on the Hikam of Ibn ʿAtaʾ Allah al-Iskandari synthesized through Darqawi pedagogy.",
+          "originalTitle": "إيقاظ الهمم في شرح الحكم",
+          "title": "Iqaz al-Himam fi Sharh al-Hikam"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Sufi Technical Lexicon",
+          "note": "Concise dictionary defining core doctrinal and experiential terms of classical Sufism.",
+          "originalTitle": "معراج التشوف إلى حقائق التصوف",
+          "title": "Miʿraj al-Tashawwuf ila Haqaʾiq al-Tasawwuf"
+        }
+      ],
+      "civilizationalInfluence": "Ibn ʿAjiba gave enduring literary and exegetical expression to the late eighteenth-century Darqawi revival in Morocco. By uniting rigorous Maliki-Ashʿari scholarship with radical Darqawi ego-effacement, his commentaries became foundational teaching texts across Shadhili-Darqawi-ʿAlawi circles in North Africa, the Levant, and modern global Sufi communities.",
+      "contemporaryRelevance": "Al-Bahr al-Madid is widely studied today as a rare post-classical tafsir seamlessly integrating grammatical rigor and mystical hermeneutics, while Jean-Louis Michon's pioneering translation of his Fahrasa made him a touchstone in modern academic studies of Moroccan Sufism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Northern Moroccan Darqawi biographical sources",
+          "name": "ʿAbd al-Qadir ibn ʿAjiba",
+          "relationship": "Son and custodian of his manuscripts and zawiya in Anjra",
+          "slug": null
+        },
+        {
+          "evidenceType": "Tetouan and Jebala Darqawi transmission records",
+          "name": "Ahmad ibn ʿAbd al-Muʾmin al-Ghumari al-Hasani",
+          "relationship": "Northern Moroccan disciple in the Buzidi-Ajibi Darqawi circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars analyze how Ibn ʿAjiba harmonized the bold experiential monism of Ibn ʿArabi and al-Shushtari with strict Ashʿari theology and Maliki legal observance, demonstrating intellectual continuity between classical Andalusi metaphysics and nineteenth-century Maghribi orders.",
+        "historicalEvidence": "Ibn ʿAjiba's detailed autobiography (al-Fahrasa), completed shortly before his death, provides exact dates for his studies in Tetouan and Fez, his initiation under Muhammad al-Buzidi in 1793–1794, his brief detention by authorities in Tetouan, and his literary output.",
+        "philosophicalCommentary": "His hermeneutic in al-Bahr al-Madid maintains that esoteric allusion (ishara) never abrogates the literal legal sense (ʿibara) of Scripture; rather, the purified heart perceives subtle spiritual correspondences latent within the outward text.",
+        "traditionalNarrative": "Celebrated in Moroccan memory as the 'Scholar-Mendicant' of Tetouan, he is remembered for wearing the patched muraqqaʿa, sweeping markets, and carrying water to shatter academic pride at Shaykh al-Buzidi's command before pouring forth inspired commentaries."
+      },
+      "extendedBiography": "Born in the Anjra tribe near Tangier and educated in Tetouan and Fez, Ahmad ibn Muhammad ibn ʿAjiba established himself as an accomplished Maliki jurist, grammarian, and exegete. Around 1793, encountering Shaykh Muhammad al-Buzidi and his master Mawlay al-ʿArabi al-Darqawi transformed his career: he renounced academic prestige, practiced public mendicancy to break the ego, and endured brief imprisonment for his Sufi commitment.\n\nReturning to scholarly composition with contemplative depth, Ibn ʿAjiba produced classic syntheses of outward law and inward gnosis, notably his commentary Iqaz al-Himam on Ibn ʿAtaʾ Allah's Hikam, the lexicon Miʿraj al-Tashawwuf, and the esoteric-exoteric Quran commentary al-Bahr al-Madid, before dying of plague in Anjra in 1809.",
+      "historicalControversies": "When Ibn ʿAjiba and fellow Tetouani scholars donned patched cloaks, wore large prayer beads, and begged in public markets to mortify the ego under Darqawi discipline, conventional jurists and local governors accused them of disrupting social decorum and briefly imprisoned them until they pledged outward conformity to shariʿa norms.",
+      "majorTeachings": [
+        "Outward sacred law (shariʿa) without inward reality (haqiqa) remains dry formalism, whereas claims to inward reality unbound by sacred law constitute heresy.",
+        "The subtle idolatry of scholarly pride and social rank must be shattered through deliberate self-abasement, service, and acceptance of blame.",
+        "Every Quranic verse possesses a binding exoteric meaning (ʿibara) for legal and creedal obedience alongside a luminous allusion (ishara) unveiled to purified hearts."
+      ],
+      "manuscriptsTextualHeritage": "Numerous Maghribi manuscripts of Ibn ʿAjiba's more than forty treatises—including al-Bahr al-Madid, Iqaz al-Himam, al-Futuhat al-Ilahiyya fi Sharh al-Mabahith al-Asliyya, and his Fahrasa—are preserved in the Royal Library and National Library in Rabat and in Tetouan collections, with critical modern editions published in Cairo and Beirut.",
+      "philosophicalContributions": [
+        "Systematized a balanced bipartite Quranic hermeneutic placing exoteric commentary and Sufi allusion side by side across the entire Quran.",
+        "Integrated Andalusi-Maghribi mystical poetry (al-Shushtari, Ibn al-Farid) and Akbari ontology into sober Shadhili-Darqawi pedagogy."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad ibn ʿAjiba, al-Fahrasa",
+          "note": "Autobiography detailing his education, Darqawi initiation, trials, and authored works.",
+          "sourceType": "Autobiographical Chronicle"
+        },
+        {
+          "citation": "Ahmad ibn ʿAjiba, al-Bahr al-Madid fi Tafsir al-Qurʾan al-Majid",
+          "note": "Multi-volume Quranic commentary combining classical tafsir with esoteric ishara.",
+          "sourceType": "Authored Quranic Exegesis"
+        },
+        {
+          "citation": "Ahmad ibn ʿAjiba, Iqaz al-Himam fi Sharh al-Hikam",
+          "note": "Major Shadhili-Darqawi commentary on the Hikam of Ibn ʿAtaʾ Allah.",
+          "sourceType": "Authored Sufi Commentary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jean-Louis Michon",
+          "publication": "Archè / Fons Vitae",
+          "title": "Le Soufi marocain Ahmad ibn Ajiba (1746–1809) et son Miʿraj: Glossaire de la mystique musulmane",
+          "year": "1973"
+        },
+        {
+          "author": "Kristin Zahra Sands",
+          "publication": "Encyclopaedia of Islam, THREE (Brill)",
+          "title": "Ibn ʿAjiba, Ahmad",
+          "year": "2017"
+        },
+        {
+          "author": "Jean-Louis Michon and David Streight",
+          "publication": "Fons Vitae",
+          "title": "The Autobiography (Fahrasa) of a Moroccan Sufi: Ahmad ibn ʿAjiba",
+          "year": "1999"
+        }
+      ],
+      "spiritualPractices": [
+        "Ego-breaking ascetic exercises (tajrid) including wearing the patched cloak, humble manual service, and renunciation of academic status.",
+        "Continuous invocation of the Supreme Name (Allah), communal Darqawi hadra, and itinerant spiritual retreats across northern Morocco."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical account in al-Fahrasa",
+          "name": "Muhammad al-Buzidi al-Ghumari",
+          "relationship": "Direct initiating master and intimate spiritual educator in Tetouan and Ghumara",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical account and correspondence in al-Fahrasa",
+          "name": "Mawlay al-ʿArabi al-Darqawi",
+          "relationship": "Grandshaykh of the Darqawi order and overarching spiritual authority",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Moroccan Shadhili-Darqawi chain passing from ʿAli al-Jamal to Mawlay al-ʿArabi al-Darqawi and Muhammad al-Buzidi, transmitted to Ahmad ibn ʿAjiba in Tetouan and Anjra.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-Darqawiyya-Buzidiyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Sidi",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Commentator on classic Shadhili texts including Ibn ʿAtaʾ Allah's Hikam and Ibn al-Bannaʾ's Mabahith al-Asliyya.",
+        "isDisputed": false,
+        "role": "Principal Transmitter & Exegete",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Initiated into the Darqawiyya via Muhammad al-Buzidi and Mawlay al-ʿArabi al-Darqawi in northern Morocco.",
+        "isDisputed": false,
+        "role": "Initiated Master & Exegete",
+        "slug": "darqawiyya"
+      }
+    ],
+    "name": "Ahmad ibn ʿAjiba",
+    "originalScriptName": "أحمد بن محمد بن عجيبة الحسني",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Ahmad ibn ʿAjiba, al-Bahr al-Madid fi Tafsir al-Qurʾan al-Majid",
+      "Ahmad ibn ʿAjiba, Iqaz al-Himam fi Sharh al-Hikam",
+      "Ahmad ibn ʿAjiba, Miʿraj al-Tashawwuf ila Haqaʾiq al-Tasawwuf",
+      "Ahmad ibn ʿAjiba, al-Fahrasa"
+    ],
+    "regionSlug": "morocco",
+    "residenceCenters": [
+      "Anjra",
+      "Tetouan",
+      "Fez"
+    ],
+    "shortSummary": "Moroccan Maliki scholar and Darqawi-Shadhili master renowned for his esoteric Quranic commentary al-Bahr al-Madid.",
+    "slug": "ahmad-ibn-ajiba",
+    "teachingCenters": [
+      "Tetouan",
+      "Anjra"
+    ],
+    "themes": [
+      "quranic-esoteric-exegesis",
+      "malamati-self-effacement",
+      "tazkiyah-purification",
+      "fana-baqa",
+      "jurisprudence-fiqh"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Darqawi-Shadhili path by Muhammad al-Buzidi under Mawlay al-ʿArabi al-Darqawi.",
+      "Codified Darqawi-Shadhili hermeneutics and technical lexicon across northern Morocco."
+    ],
+    "transmissionRoleLabel": "Darqawi-Shadhili Master, Exegete & Commentator on the Hikam",
+    "verificationStatus": "verified"
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "alternateNames": [
+      "Lalon Fakir",
+      "Lalon Sai",
+      "Mahatma Lalon"
+    ],
+    "archiveId": "SSC-MPA-0366",
+    "biography": "Fakir Lalon Shah (c. 1774–1890) was a Bengali Baul-Sufi songwriter at Cheuriya, Kushtia, whose esoteric lyrics critique caste hierarchy and locate divine reality within the human body-microcosm.",
+    "birthPlace": "Nadia-Kushtia borderland, Bengal",
+    "birthYear": 1774,
+    "birthYearApprox": true,
+    "burialLocation": "Cheuriya, Kushtia, Bangladesh",
+    "chronologyNote": "Dates c. 1774–1890 CE reflect nineteenth-century Kushtia obituary and oral-historical consensus",
+    "civilizationalImpacts": [
+      "Shaped Bengali vernacular mysticism and inspired Rabindranath Tagore's collection and study of Baul songs.",
+      "Established the Cheuriya akhra in Kushtia as a major center of non-sectarian Baul-Fakiri musical devotion.",
+      "Articulated an enduring subaltern critique of Brahmanical caste hierarchy and rigid communal boundaries."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1890,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Maner Manush (Indwelling Beloved of the Heart)",
+      "Deha-tattva (Esoteric Body-Microcosm Contemplation)",
+      "Achin Pakhi (Unknowable Bird of the Spirit)",
+      "Anti-caste and non-sectarian spiritual humanism"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Oral Corpus Transcribed by Disciples",
+          "genre": "Vernacular Mystical Songs (Baul-Fakiri Kalam)",
+          "note": "Composed orally and recorded in late nineteenth-century Cheuriya akhra manuscript notebooks (khatas), later edited in critical compilations including Lalan-Gitika (1958).",
+          "originalTitle": "লালন গীতিকা",
+          "title": "Lalon Gitika (Songs of Lalon Sai)"
+        }
+      ],
+      "civilizationalInfluence": "Lalon's lyrics reshaped modern Bengali literary and philosophical culture, directly influencing Rabindranath Tagore, Kazi Nazrul Islam, and modern South Asian humanist movements. His Cheuriya shrine in Kushtia remains a major center of Fakiri musical gathering, and UNESCO recognized Bengali Baul songs as Intangible Cultural Heritage of Humanity in 2005.",
+      "contemporaryRelevance": "Lalon's egalitarian poetics continue to animate pluralist discourse, subaltern ethics, and contemplative musical devotion across Bangladesh, West Bengal, and the global Bengali diaspora.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Manuscript & Archival Record",
+          "name": "Bholai Shah",
+          "relationship": "Principal disciple and scribe of the Cheuriya akhra song notebooks",
+          "slug": null
+        },
+        {
+          "evidenceType": "Manuscript & Archival Record",
+          "name": "Moniruddin Shah",
+          "relationship": "Senior disciple and early compiler of Lalon's song texts at Cheuriya",
+          "slug": null
+        },
+        {
+          "evidenceType": "Hagiographical & Literary Record",
+          "name": "Duddu Shah",
+          "relationship": "Direct disciple, Fakiri songwriter, and author of an early verse biography of Lalon",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Lalon's natal religious community (whether born into a Hindu Kayastha family or a Muslim family) and exact birth year remain historically unresolved, reflecting his intentional erasure of caste and sectarian origins.",
+        "historicalEvidence": "Firm late nineteenth-century attestation includes the 31 October 1890 obituary in the Kushtia periodical Hitakari, estate records linking Cheuriya to the Tagore zamindari, an 1889 life portrait sketched by Jyotirindranath Tagore on a houseboat on the Padma River, and early disciple manuscript notebooks.",
+        "philosophicalCommentary": "Scholars situate Lalon at the confluence of Bengali Fakiri Sufism (marifat versus shariat, prophetic light cosmology) and Sahajiya deha-tattva, showing how vernacular mysticism forged a rigorous critique of colonial-era communalism.",
+        "traditionalNarrative": "Popular hagiography—elaborated in Duddu Shah's verse account and oral memory—recounts that Lalon contracted smallpox on pilgrimage, was abandoned by companions, rescued at Cheuriya by Malam Shah and Matijan Bibi, and initiated into esoteric contemplation by Siraj Sain."
+      },
+      "extendedBiography": "Fakir Lalon Shah established a contemplative hermitage (akhra) at Cheuriya in Kushtia during the nineteenth century, adjacent to the Tagore estates of Shelaidaha. As recorded in the 31 October 1890 obituary in the Kushtia periodical Hitakari, Lalon refused to disclose his natal caste or religious community, rejecting external ritualism and sectarian division.\n\nGuided by his preceptor Siraj Sain, Lalon composed hundreds of Bengali songs transmitted orally and in disciple notebooks. Synthesizing Fakiri Sufi terminology of prophetic light (Nur-i Muhammad) and spiritual stations (maqamat) with Sahajiya microcosmic body-discipline (deha-tattva), his lyrics seek the indwelling Beloved (Maner Manush) within living human consciousness.",
+      "historicalControversies": "Since the late nineteenth century, competing communal polemics have attempted either to reclaim Lalon exclusively as a born Hindu or to assimilate him into orthodox Islamic reformism, while conservative ulama periodically issued fatwas against Baul-Fakiri heteropraxy (beshara). Modern scholarship emphasizes his deliberate refusal of communal categorization.",
+      "majorTeachings": [
+        "Direct realization of the indwelling Beloved (Maner Manush) within the human heart rather than in external shrines or formal ritualism.",
+        "Rejection of caste untouchability, clerical hierarchy, and dogmatic communal boundaries separating Hindus and Muslims.",
+        "Contemplation of the human body as a sacred microcosm (bhanda-brahmanda) housing prophetic light and divine mysteries."
+      ],
+      "manuscriptsTextualHeritage": "Lalon Shah left no prose treatises; his compositions circulated orally at the Cheuriya akhra and were recorded in late nineteenth-century Bengali manuscript notebooks (khatas) maintained by disciples Moniruddin Shah and Bholai Shah. Twenty songs transcribed from Cheuriya by Rabindranath Tagore appeared in Prabasi (1915–1916), followed by Muhammad Mansuruddin's Haramani collections and Calcutta University's Lalan-Gitika (1958).",
+      "philosophicalContributions": [
+        "Vernacular synthesis of Islamic mystical concepts—including Nur-i Muhammad, barzakh, and murshid-mediation—with Bengali deha-tattva poetics.",
+        "Epistemological prioritization of embodied self-knowledge (atma-tattva) over scholastic disputation and inherited social identity."
+      ],
+      "primarySources": [
+        {
+          "citation": "Hitakari (Kushtia fortnightly periodical), 'Mahatma Lalon Fakir', 31 October 1890.",
+          "note": "Earliest printed historical obituary notice, published fourteen days after Lalon's death at Cheuriya.",
+          "sourceType": "Contemporary Periodical Obituary"
+        },
+        {
+          "citation": "Cheuriya Akhra Song Notebooks (Khatas of Moniruddin Shah and Bholai Shah), transcripts preserved at Rabindra-Bhavana, Visva-Bharati, Santiniketan.",
+          "note": "Earliest handwritten manuscript transcriptions of Lalon's oral song corpus.",
+          "sourceType": "Archival Manuscript Notebooks"
+        },
+        {
+          "citation": "Matilal Das and Pijushkanti Mahapatra (eds.), Lalan-Gitika (Calcutta: University of Calcutta, 1958).",
+          "note": "Foundational critical edition of Lalon Shah's Bengali songs.",
+          "sourceType": "Critical Textual Edition"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Carol Salomon",
+          "publication": "Oxford University Press (ed. Keith E. Cantú and Saymon Zakaria)",
+          "title": "City of Mirrors: Songs of Lalan Sai",
+          "year": "2017"
+        },
+        {
+          "author": "Jeanne Openshaw",
+          "publication": "Cambridge University Press",
+          "title": "Seeking Bauls of Bengal",
+          "year": "2002"
+        },
+        {
+          "author": "Hugh B. Urban",
+          "publication": "Oxford University Press",
+          "title": "Songs of Ecstasy: Tantric and Devotional Songs from Colonial Bengal",
+          "year": "2001"
+        }
+      ],
+      "spiritualPractices": [
+        "Antiphonal singing of esoteric metaphysical lyrics with ektara and percussion in contemplative sadhu-sanga gatherings.",
+        "Breath discipline, sensory restraint, and inward meditative vigilance under the guidance of an initiated Fakiri murshid."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Textual Signature & Oral Tradition",
+          "name": "Siraj Sain",
+          "relationship": "Initiating Baul-Fakiri preceptor venerated across Lalon's lyrical signature lines (bhanita)",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Siraj Sain -> Fakir Lalon Shah -> Bholai Shah, Moniruddin Shah, and Duddu Shah at the Cheuriya Akhra in Kushtia.",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Cheuriya Baul-Fakiri Lineage"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Saiji",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Operated outside formal institutional tariqa chains through Bengali Baul-Fakiri oral initiation under Siraj Sain, often grouped retrospectively with non-institutional Uwaysi-Fakiri currents.",
+        "isDisputed": true,
+        "role": "Vernacular Fakiri Master",
+        "slug": "uwaysi-tradition"
+      }
+    ],
+    "name": "Fakir Lalon Shah",
+    "originalScriptName": "ফকির লালন শাহ",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Lalon Gitika (Oral corpus of Baul-Fakiri esoteric songs)",
+      "Hitakari (31 October 1890 Kushtia obituary notice)",
+      "Cheuriya Akhra manuscript notebooks (Bholai Shah khata)"
+    ],
+    "regionSlug": "bengal",
+    "residenceCenters": [
+      "Cheuriya, Kushtia"
+    ],
+    "shortSummary": "Nineteenth-century Bengali Baul-Fakiri mystic poet who taught inner realization beyond caste and sectarian orthodoxy.",
+    "slug": "lalon-fakir",
+    "teachingCenters": [
+      "Cheuriya Akhra, Kushtia"
+    ],
+    "themes": [
+      "vernacular-mystical-literature",
+      "poetry-artistic-expression",
+      "social-reform-justice",
+      "sama-sacred-music",
+      "qalb-spiritual-heart"
+    ],
+    "transmissionNotes": [
+      "Initiated into esoteric Fakiri practice by Siraj Sain in the Nadia-Kushtia region.",
+      "Oral song corpus preserved by Cheuriya akhra disciples including Bholai Shah."
+    ],
+    "transmissionRoleLabel": "Baul-Fakiri Mystic Poet & Master",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

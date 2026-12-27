@@ -1,0 +1,1079 @@
+[
+  {
+    "archiveId": "SSC-MPA-0046",
+    "slug": "dhu-al-nun-al-misri",
+    "name": "Dhu al-Nun al-Misri",
+    "originalScriptName": "ذو النون المصري",
+    "alternateNames": [
+      "Abu al-Fayd Thawban ibn Ibrahim al-Misri",
+      "Thawban ibn Ibrahim al-Ikhmimi",
+      "Dhū al-Nūn al-Miṣrī"
+    ],
+    "honorificTitle": "Raʾīs al-ʿĀrifīn (Foremost of the Gnostics)",
+    "historicalClassification": "early_ascetic",
+    "transmissionRoleLabel": "Early Ascetic & Theorist of Maʿrifah",
+    "birthYear": 796,
+    "deathYear": 859,
+    "birthYearApprox": true,
+    "deathYearApprox": false,
+    "chronologyNote": "Born c. 180 AH / 796 CE in Akhmim (Upper Egypt); died in Giza/Fustat in 245 AH / 859 CE (some tabaqat record 246 AH / 861 CE).",
+    "regionSlug": "cairo",
+    "periodSlug": "classical-theoretical-consolidation",
+    "birthPlace": "Akhmim, Upper Egypt",
+    "residenceCenters": [
+      "Akhmim",
+      "Fustat (Old Cairo)",
+      "Baghdad"
+    ],
+    "teachingCenters": [
+      "Fustat (Old Cairo)",
+      "Jerusalem"
+    ],
+    "burialLocation": "Qarafa al-Sughra Cemetery, Cairo, Egypt",
+    "isFounder": false,
+    "shortSummary": "Ninth-century Egyptian sage who articulated experiential gnosis (maʿrifah) and sequential spiritual stations.",
+    "biography": "Born in Akhmim of Nubian heritage, Dhu al-Nun al-Misri formulated the classical distinction between discursive learning (ʿilm) and direct experiential gnosis (maʿrifah) across Egyptian and Iraqi Sufi circles.",
+    "doctrinalConcepts": [
+      "Maʿrifah (experiential gnosis)",
+      "Sequential taxonomy of maqāmāt wa-aḥwāl",
+      "Intimacy (uns) and reverent awe (haybah)",
+      "Contemplative reading of creation's signs"
+    ],
+    "transmissionNotes": [
+      "Formative Egyptian pillar cited across Sulamī, Qushayrī, and Baghdādī silsilas",
+      "Transmitted early hadith from Mālik's circle alongside ascetic pedagogy"
+    ],
+    "civilizationalImpacts": [
+      "Established Egypt's foundational vocabulary for contemplative epistemology and divine love",
+      "Influenced Sahl al-Tustarī and the Baghdad school through preserved prayers and aphorisms"
+    ],
+    "primarySourcesBrief": [
+      "Aphorisms and prayers in Sulamī's Ṭabaqāt al-Ṣūfiyya",
+      "Abū Nuʿaym al-Iṣfahānī, Ḥilyat al-Awliyāʾ (Vol. IX)",
+      "Al-Qushayrī, al-Risāla al-Qushayriyya"
+    ],
+    "connectedModules": [
+      {
+        "label": "Epistemology & Method",
+        "href": "/knowledge-systems/epistemology"
+      },
+      {
+        "label": "Stations of the Path",
+        "href": "/knowledge-systems/stations"
+      },
+      {
+        "label": "Historical Periods",
+        "href": "/foundations/periods"
+      }
+    ],
+    "lineages": [
+      {
+        "slug": "formative-sufi-era",
+        "role": "Formative Egyptian Master",
+        "affiliationNote": "Pre-ṭarīqa Egyptian master revered across classical chains.",
+        "isDisputed": false
+      }
+    ],
+    "themes": [
+      "marifah-gnosis",
+      "maqamat-ahwal",
+      "sufi-epistemology",
+      "divine-love-devotion"
+    ],
+    "verificationStatus": "verified",
+    "dossier": {
+      "extendedBiography": "Abū al-Fayḍ Thawbān ibn Ibrāhīm, universally known as Dhū al-Nūn al-Miṣrī, was born around 180 AH / 796 CE in Akhmīm in Upper Egypt to a family of Nubian freedmen. He studied prophetic tradition (ḥadīth)—transmitting from students of Mālik ibn Anas—and traveled through Syria, Mecca, and Antioch, where he engaged early ascetics including Shaqīq al-Balkhī's and Isrāfīl al-Maghribī's circles. Summoned briefly to Baghdad during the Abbasid miḥna under Caliph al-Mutawakkil after disputes with literalist jurists in Egypt, he vindicated the orthodoxy of his ethical preaching and returned honored to Fustat, dying in 245 AH / 859 CE.\n\nIn the intellectual history of Sufism, classical biographers from al-Sarrāj and al-Sulamī to al-Qushayrī credit Dhū al-Nūn with giving precise conceptual expression to maʿrifah—unveiled, gift-bestowed recognition of God—as distinct from purely legal or speculative knowledge, and with organizing the inner journey into ordered stations (maqāmāt) and states (aḥwāl).",
+      "spiritualTeachers": [
+        {
+          "name": "Shaqīq al-Balkhī (or Syrian ascetic circle of Isrāfīl al-Maghribī)",
+          "slug": "shaqiq-al-balkhi",
+          "relationship": "Formative ascetic mentor cited in classical tabaqat accounts",
+          "evidenceType": "Classical Tabaqat"
+        },
+        {
+          "name": "Fāṭima of Nishapur",
+          "slug": "fatima-of-nishapur",
+          "relationship": "Revered spiritual interlocutor in Mecca whom Dhū al-Nūn called his teacher",
+          "evidenceType": "Classical Tabaqat"
+        }
+      ],
+      "documentedDisciples": [
+        {
+          "name": "Sahl al-Tustarī",
+          "slug": "sahl-al-tustari",
+          "relationship": "Encountered Dhū al-Nūn during youth and refrained from public teaching until after Dhū al-Nūn's death",
+          "evidenceType": "Classical Tabaqat"
+        },
+        {
+          "name": "Abū Bakr al-Zaqqāq al-Miṣrī",
+          "slug": null,
+          "relationship": "Egyptian transmitter of Dhū al-Nūn's ethical sayings",
+          "evidenceType": "Classical Tabaqat"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "lineage": "Formative Egyptian-Baghdad Transmission",
+          "chainSummary": "Isrāfīl al-Maghribī → Dhū al-Nūn al-Miṣrī → Sahl al-Tustarī → Baghdad & Basran contemplative circles",
+          "evidenceStatus": "Classical Tabaqat Consensus"
+        }
+      ],
+      "majorTeachings": [
+        "Threefold typology of knowledge: common creedal faith, demonstrative proof of scholars, and experiential gnosis (maʿrifah) of saints",
+        "Pairing of reverent awe (haybah) with loving intimacy (uns) to prevent spiritual presumption",
+        "Repentance of the elect as repentance from heedlessness (ghaflah) rather than outward sin alone"
+      ],
+      "philosophicalContributions": [
+        "Early epistemic differentiation between discursive reason and contemplative verification",
+        "Correlation of transient phenomenological states (aḥwāl) with enduring moral stations (maqāmāt)"
+      ],
+      "spiritualPractices": [
+        "Liturgical supplications (munājāt) uniting Quranic contemplation with nature reflection",
+        "Solitary pilgrimage and scrupulous examination of sustenance (warāʿ)"
+      ],
+      "authoredWorks": [
+        {
+          "title": "Preserved Aphorisms, Litanies, and Poems (transmitted in Sulamī and Abū Nuʿaym)",
+          "originalTitle": "أقوال وأدعية ذي النون المصري",
+          "genre": "Oral-transmitted aphorisms and devotional verse",
+          "attributionStatus": "Authenticated in 10th–11th c. compilations",
+          "note": "Later alchemical treatises attributed to Dhū al-Nūn are regarded by modern philologists as pseudepigraphic."
+        }
+      ],
+      "manuscriptsTextualHeritage": "No independent autograph treatise survives; his authentic sayings are preserved in al-Sarrāj's Kitāb al-Lumaʿ, al-Sulamī's Ṭabaqāt al-Ṣūfiyya, and Abū Nuʿaym's Ḥilyat al-Awliyāʾ, while late medieval alchemical manuscripts bearing his name reflect retrospective Hermetic attribution.",
+      "civilizationalInfluence": "Anchored Egypt's contemplative heritage prior to the Fatimid and Ayyubid eras and supplied the core epistemic lexicon adopted by Baghdad and Khurasan manual writers.",
+      "historicalControversies": "Modern scholarship (Massignon, Böwering, Ebstein) separates the historical ninth-century hadith-trained ascetic mystic of Fustat from later legendary portrayals of Dhū al-Nūn as a decipherer of pharaonic hieroglyphs and alchemist.",
+      "contemporaryRelevance": "Offers a foundational primary-source case study in early Islamic philosophy of consciousness, distinguishing non-discursive experiential cognition from doctrinal proposition.",
+      "primarySources": [
+        {
+          "citation": "Abū ʿAbd al-Raḥmān al-Sulamī, Ṭabaqāt al-Ṣūfiyya, ed. Nūr al-Dīn Shurayba (Cairo, 1953), pp. 15–26",
+          "sourceType": "Classical Biographical Compendium",
+          "note": "Earliest systematic notice of his sayings"
+        },
+        {
+          "citation": "Abū Nuʿaym al-Iṣfahānī, Ḥilyat al-Awliyāʾ wa-Ṭabaqāt al-Aṣfiyāʾ, Vol. IX, pp. 331–395",
+          "sourceType": "Hadith & Biographical Collection",
+          "note": "Extensive chains transmitting Dhū al-Nūn's discourses"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Alexander Knysh",
+          "title": "Islamic Mysticism: A Short History",
+          "publication": "Brill",
+          "year": "2000"
+        },
+        {
+          "author": "Michael Ebstein",
+          "title": "Dhu l-Nun al-Misri, in Encyclopaedia of Islam, THREE",
+          "publication": "Brill",
+          "year": "2014"
+        }
+      ],
+      "evidenceBreakdown": {
+        "historicalEvidence": "Ninth-century Egyptian residency, hadith transmission from Mālik's circle, summons under al-Mutawakkil, and burial in Cairo's Qarāfa are solidly attested in early Arabic historiography (Ibn ʿAbd al-Ḥakam, al-Kindī, al-Sulamī).",
+        "traditionalNarrative": "Hagiographical accounts recount miraculous journeys and spiritual conversations across deserts and Nile temples.",
+        "disputedInterpretations": "Attribution of the Corpus Hermeticum/alchemical tracts to Dhū al-Nūn is rejected or treated with caution in critical philology.",
+        "philosophicalCommentary": "His concept of maʿrifah represents an epistemic mode of moral-spiritual presence rather than esoteric occultism."
+      }
+    }
+  },
+  {
+    "archiveId": "SSC-MPA-0047",
+    "slug": "abu-madyan",
+    "name": "Abu Madyan Shuʿayb al-Ghawth",
+    "originalScriptName": "أبو مدين شعيب الغوث",
+    "alternateNames": [
+      "Shuʿayb ibn al-Ḥusayn al-Anṣārī al-Andalusī",
+      "Sīdī Boumediene",
+      "Shaykh al-Mashāyikh"
+    ],
+    "honorificTitle": "Shaykh al-Mashāyikh (Master of the Masters of the Maghreb)",
+    "historicalClassification": "spiritual_master",
+    "transmissionRoleLabel": "Foundational Maghribi-Andalusi Spiritual Master",
+    "birthYear": 1126,
+    "deathYear": 1198,
+    "birthYearApprox": true,
+    "deathYearApprox": false,
+    "chronologyNote": "Born c. 520 AH / 1126 CE at Cantillana near Seville; died in 594 AH / 1198 CE at ʿUbbād outside Tlemcen.",
+    "regionSlug": "algeria",
+    "periodSlug": "institutional-tariqa-formation",
+    "birthPlace": "Cantillana (Qanṭilyāna), near Seville, Al-Andalus",
+    "residenceCenters": [
+      "Seville",
+      "Fez",
+      "Béjaïa (Bijāya)"
+    ],
+    "teachingCenters": [
+      "Béjaïa (Bijāya)",
+      "Fez"
+    ],
+    "burialLocation": "El Eubbad (al-ʿUbbād), Tlemcen, Algeria",
+    "isFounder": false,
+    "shortSummary": "Andalusi-born patron master of Maghribi Sufism uniting juridical learning, chivalric ethics, and accessible devotion.",
+    "biography": "Born near Seville and trained in Fez under Ibn Ḥirzihim and Abū Yaʿzā, Abū Madyan taught in Béjaïa and became the central spiritual fountainhead of North African Madyani and Shādhilī Sufism.",
+    "doctrinalConcepts": [
+      "Harmonization of Mālikī jurisprudence and interior tawakkul",
+      "Futuwwa (chivalric generosity and humility)",
+      "Accessible liturgical poetry and communal dhikr",
+      "Servitude (ʿubūdiyya) as crown of spiritual realization"
+    ],
+    "transmissionNotes": [
+      "Fountainhead of the Madyaniyya stream feeding both Shādhiliyya and Bā ʿAlawiyya",
+      "Most frequently cited living authority in Ibn ʿArabī's Futūḥāt al-Makkiyya"
+    ],
+    "civilizationalImpacts": [
+      "Unified urban Andalusi-Fez scholarship with rural Amazigh saintly spirituality across the Maghreb",
+      "Transmitted initiatic lineage to Hadramawt (via Bā ʿAlawī envoys) and Egypt-Syria"
+    ],
+    "primarySourcesBrief": [
+      "Bidāyat al-Murīd (Beginning of the Seeker)",
+      "Uns al-Waḥīd wa-Nuzhat al-Murīd (aphorisms)",
+      "Ibn al-Zayyāt al-Tādilī, al-Tashawwuf ilā Rijāl al-Taṣawwuf"
+    ],
+    "connectedModules": [
+      {
+        "label": "Lineages & Orders",
+        "href": "/foundations/lineages"
+      },
+      {
+        "label": "Civilizational Regions",
+        "href": "/foundations/regions"
+      },
+      {
+        "label": "Contemplative Practices",
+        "href": "/knowledge-systems/practices"
+      }
+    ],
+    "lineages": [
+      {
+        "slug": "shadhiliyya",
+        "role": "Precursor & Grand-Master of the Maghribi Chain",
+        "affiliationNote": "His Madyanī lineage passed through Ibn Mashīsh and cognate masters into the Shādhiliyya.",
+        "isDisputed": false
+      },
+      {
+        "slug": "ba-alawiyya",
+        "role": "Initiatic Source via ʿAbd al-Raḥmān al-Maqʿad",
+        "affiliationNote": "Sent initiatic investiture that reached Muḥammad al-Faqīh al-Muqaddam in Tarīm.",
+        "isDisputed": false
+      }
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "adab-spiritual-etiquette",
+      "jurisprudence-fiqh",
+      "asceticism-renunciation"
+    ],
+    "verificationStatus": "verified",
+    "dossier": {
+      "extendedBiography": "Abū Madyan Shuʿayb ibn al-Ḥusayn al-Anṣārī was born around 520 AH / 1126 CE in Cantillana near Seville. Working initially as a weaver, he crossed the Strait of Gibraltar to Morocco in search of Quranic and legal education. In Fez he studied Mālikī jurisprudence, Ghazālī's Iḥyāʾ ʿUlūm al-Dīn under ʿAlī ibn Ḥirzihim, and the teachings of al-Muḥāsibī and al-Qushayrī under Abū al-Ḥasan ibn Ghālib, before receiving transformative interior training from the illiterate Amazigh sage Abū Yaʿzā Yalannūr in the Middle Atlas.\n\nSettling in Béjaïa (Bijāya) in present-day Algeria, Abū Madyan attracted jurists, artisans, and seekers from across Iberia, North Africa, and the Middle East. Summoned toward Marrakesh in old age by the Almohad court, he died en route in 594 AH / 1198 CE at al-ʿUbbād outside Tlemcen, where his shrine complex became one of the architectural and spiritual jewels of the Maghreb.",
+      "spiritualTeachers": [
+        {
+          "name": "Abū Yaʿzā Yalannūr",
+          "slug": "abu-yaaza-yalannur",
+          "relationship": "Principal contemplative initiator in the Moroccan Atlas",
+          "evidenceType": "Historically Attested"
+        },
+        {
+          "name": "ʿAlī ibn Ḥirzihim",
+          "slug": null,
+          "relationship": "Teacher of Ghazālī's Iḥyāʾ ʿUlūm al-Dīn in Fez",
+          "evidenceType": "Historically Attested"
+        }
+      ],
+      "documentedDisciples": [
+        {
+          "name": "ʿAbd al-Razzāq al-Jazūlī & Abū Muḥammad ʿAbd Allāh al-Mawrūrī",
+          "slug": null,
+          "relationship": "Direct disciples who transmitted Abū Madyan's teachings to Ibn ʿArabī",
+          "evidenceType": "Historically Attested"
+        },
+        {
+          "name": "ʿAbd al-Salām ibn Mashīsh (via Madyanī milieu)",
+          "slug": "abd-al-salam-ibn-mashish",
+          "relationship": "Heir to the Moroccan Madyanī spiritual synthesis",
+          "evidenceType": "Classical Tabaqat"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "lineage": "Madyaniyya–Shādhiliyya–Bā ʿAlawiyya Axis",
+          "chainSummary": "Ibn Ḥirzihim & Abū Yaʿzā → Abū Madyan → Maghribi & Hadrami deputies (leading to Ibn Mashīsh/Shādhilī and Muḥammad al-Faqīh al-Muqaddam)",
+          "evidenceStatus": "Historically Attested"
+        }
+      ],
+      "majorTeachings": [
+        "Integration of sober Ghazālian legal-moral discipline with heartfelt North African experiential devotion",
+        "Spiritual poverty (faqr) understood as inner independence from creatures through reliance on God",
+        "Companionship (ṣuḥbah) and service to peers as primary engines of ego refinement"
+      ],
+      "philosophicalContributions": [
+        "Aphoristic synthesis of tawḥīd, ethical psychology, and social responsibility in Uns al-Waḥīd",
+        "Deep formative influence on Ibn ʿArabī's doctrine of sainthood and servitude"
+      ],
+      "spiritualPractices": [
+        "Communal recitation of his Istighfār ode and Andalusi-Maghribi devotional qaṣīdas",
+        "Balanced regimen of manual livelihood, canonical prayer, and supererogatory dhikr"
+      ],
+      "authoredWorks": [
+        {
+          "title": "Bidāyat al-Murīd",
+          "originalTitle": "بداية المريد",
+          "genre": "Rule of Sufi etiquette and novice training",
+          "attributionStatus": "Authenticated",
+          "note": "Edited and translated by Vincent J. Cornell"
+        },
+        {
+          "title": "Uns al-Waḥīd wa-Nuzhat al-Murīd",
+          "originalTitle": "أنس الوحيد ونزهة المريد",
+          "genre": "Doctrinal aphorisms paving the way for Ibn ʿAṭāʾ Allāh's Ḥikam",
+          "attributionStatus": "Authenticated",
+          "note": "Core aphoristic text of Western Islamic Sufism"
+        }
+      ],
+      "manuscriptsTextualHeritage": "Manuscripts of Bidāyat al-Murīd, Uns al-Waḥīd, and his Dīwān survive across Rabat, Tunis, Damascus, and Escorial collections and were critically edited by Vincent J. Cornell (1996).",
+      "civilizationalInfluence": "Created the enduring Maghribi Sufi synthesis uniting urban jurists and rural communities, directly shaping Algerian, Moroccan, Tunisian, Egyptian, and Hadrami spiritual culture.",
+      "historicalControversies": "Later Qādirī hagiographies claimed Abū Madyan met ʿAbd al-Qādir al-Jīlānī in Mecca and received his khirqa; critical historians (Cornell, Marçais) note that earliest thirteenth-century Maghribi sources (al-Tādilī) do not record an eastern pilgrimage, treating the Jīlānī meeting as a later harmonizing tradition.",
+      "contemporaryRelevance": "Models an accessible, socially embedded contemplative ethic linking artisanal labor, legal learning, and spiritual hospitality.",
+      "primarySources": [
+        {
+          "citation": "Ibn al-Zayyāt al-Tādilī, al-Tashawwuf ilā Rijāl al-Taṣawwuf (completed 1220 CE), ed. Aḥmad Tawfīq (Rabat, 1984)",
+          "sourceType": "Near-Contemporary Maghribi Biographical Dictionary",
+          "note": "Written within twenty-five years of Abū Madyan's death"
+        },
+        {
+          "citation": "Muḥyī al-Dīn Ibn ʿArabī, Rūḥ al-Quds & al-Futūḥāt al-Makkiyya",
+          "sourceType": "Firsthand Accounts from Abū Madyan's Immediate Disciples",
+          "note": "Frequent citations of Abū Madyan as 'our shaykh'"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Vincent J. Cornell",
+          "title": "The Way of Abu Madyan: Doctrinal and Poetic Works of Abu Madyan Shu'ayb ibn al-Husayn al-Ansari",
+          "publication": "Islamic Texts Society",
+          "year": "1996"
+        },
+        {
+          "author": "Georges Marçais",
+          "title": "Abu Madyan, in Encyclopaedia of Islam, Second Edition",
+          "publication": "Brill",
+          "year": "1960"
+        }
+      ],
+      "evidenceBreakdown": {
+        "historicalEvidence": "Andalusi birth, Fez studies, Béjaïa teaching circle, Almohad summons, death at al-ʿUbbād in 594/1198, and core aphorisms/poems are firmly attested in thirteenth-century sources.",
+        "traditionalNarrative": "Popular North African narratives attribute dramatic karāmāt during Mediterranean voyages and encounters in Mecca.",
+        "disputedInterpretations": "Direct physical investiture by ʿAbd al-Qādir al-Jīlānī in Mecca is unattested in earliest Maghribi chronicles and debated in modern scholarship.",
+        "philosophicalCommentary": "His aphorisms bridge Ghazālian moral psychology and the later Shādhilī Hikam genre."
+      }
+    }
+  },
+  {
+    "archiveId": "SSC-MPA-0048",
+    "slug": "abu-al-hasan-al-shadhili",
+    "name": "Abu al-Hasan al-Shadhili",
+    "originalScriptName": "أبو الحسن الشاذلي",
+    "alternateNames": [
+      "ʿAlī ibn ʿAbd Allāh ibn ʿAbd al-Jabbār al-Shādhilī",
+      "Imām al-Shādhilī"
+    ],
+    "honorificTitle": "Quṭb al-Shādhiliyya",
+    "historicalClassification": "order_founder",
+    "transmissionRoleLabel": "Founder of the Shādhiliyya Order",
+    "birthYear": 1196,
+    "deathYear": 1258,
+    "birthYearApprox": true,
+    "deathYearApprox": false,
+    "chronologyNote": "Born c. 593 AH / 1196 CE in Ghumāra (northern Morocco); died in 656 AH / 1258 CE at Ḥumaythirā in Egypt's Eastern Desert en route to Mecca.",
+    "regionSlug": "egypt",
+    "periodSlug": "institutional-tariqa-formation",
+    "birthPlace": "Ghumāra, Rif Mountains, Morocco",
+    "residenceCenters": [
+      "Tunis",
+      "Alexandria",
+      "Cairo"
+    ],
+    "teachingCenters": [
+      "Tunis (Shādhila & Zaghouan)",
+      "Alexandria"
+    ],
+    "burialLocation": "Ḥumaythirā (Sheikh Shazly), Red Sea Governorate, Egypt",
+    "isFounder": true,
+    "shortSummary": "Moroccan-born founder of the Shādhiliyya order emphasizing gratitude, gnosis, and spiritual presence within daily vocations.",
+    "biography": "Initiated in Morocco by ʿAbd al-Salām ibn Mashīsh, Abū al-Ḥasan al-Shādhilī taught in Tunis and Alexandria, founding a sober contemplative path rejecting mendicancy in favor of ordinary livelihood and continuous gratitude.",
+    "doctrinalConcepts": [
+      "Shukr (gratitude) and ridā (contentment) as direct doors to gnosis",
+      "Integration of contemplative presence with ordinary civic professions",
+      "Rejection of distinctive mendicant garb in favor of inward poverty",
+      "Liturgical protective invocations (Aḥzāb)"
+    ],
+    "transmissionNotes": [
+      "Eponymous founder of the Shādhiliyya order linking Maghreb and Mamluk Egypt",
+      "Transmitted leadership directly to Abū al-ʿAbbās al-Mursī in Alexandria"
+    ],
+    "civilizationalImpacts": [
+      "Shaped urban scholarly and mercantile Sufism across Egypt, the Maghreb, Syria, and the Indian Ocean",
+      "Inspired classic wisdom literature through al-Mursī and Ibn ʿAṭāʾ Allāh al-Iskandarī"
+    ],
+    "primarySourcesBrief": [
+      "Ḥizb al-Baḥr & Ḥizb al-Barr (authenticated litanies)",
+      "Ibn ʿAṭāʾ Allāh al-Iskandarī, Laṭāʾif al-Minan",
+      "Ibn al-Ṣabbāgh, Durrat al-Asrār wa-Tuḥfat al-Abrār"
+    ],
+    "connectedModules": [
+      {
+        "label": "Lineages & Orders",
+        "href": "/foundations/lineages"
+      },
+      {
+        "label": "Contemplative Practices",
+        "href": "/knowledge-systems/practices"
+      },
+      {
+        "label": "Spiritual Heritage",
+        "href": "/foundations/spiritual-heritage"
+      }
+    ],
+    "lineages": [
+      {
+        "slug": "shadhiliyya",
+        "role": "Eponymous Founder",
+        "affiliationNote": null,
+        "isDisputed": false
+      }
+    ],
+    "themes": [
+      "institutional-orders",
+      "contemplation-dhikr",
+      "marifah-gnosis",
+      "tazkiyah-purification",
+      "adab-spiritual-etiquette"
+    ],
+    "verificationStatus": "verified",
+    "dossier": {
+      "extendedBiography": "ʿAlī ibn ʿAbd Allāh Abu al-Ḥasan al-Shādhilī was born around 593 AH / 1196 CE among the Ghumāra tribe in northern Morocco. After mastering legal and religious sciences in Fez and traveling east to Iraq in search of the spiritual pole of his era, he was directed back to Jabal ʿAlam in the Moroccan Rif, where he became the foremost disciple of Mawlay ʿAbd al-Salām ibn Mashīsh. Following a contemplative retreat near Shādhila in Tunisia, he taught a rapidly growing circle in Tunis before relocating around 1244 CE to Alexandria under Ayyubid and early Mamluk rule.\n\nIn Alexandria his assemblies drew leading jurists and scholars—including ʿIzz al-Dīn ibn ʿAbd al-Salām and Ibn Daqīq al-ʿĪd—alongside merchants and craftsmen. Rejecting monastic withdrawal and patched mendicant dress, he declared that his books were his disciples, transmitting oral teachings and Quranic litanies (aḥzāb) until his death at Ḥumaythirā in Egypt's Red Sea desert while traveling on pilgrimage in 656 AH / 1258 CE.",
+      "spiritualTeachers": [
+        {
+          "name": "Mawlay ʿAbd al-Salām ibn Mashīsh",
+          "slug": "abd-al-salam-ibn-mashish",
+          "relationship": "Primary initiating master on Jabal ʿAlam in Morocco",
+          "evidenceType": "Historically Attested"
+        }
+      ],
+      "documentedDisciples": [
+        {
+          "name": "Abū al-ʿAbbās al-Mursī",
+          "slug": "abu-al-abbas-al-mursi",
+          "relationship": "Designated successor and second grand master of the Shādhiliyya in Alexandria",
+          "evidenceType": "Historically Attested"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "lineage": "Shādhiliyya Primary Silsila",
+          "chainSummary": "Abū Madyan milieu → ʿAbd al-Salām ibn Mashīsh → Abū al-Ḥasan al-Shādhilī → Abū al-ʿAbbās al-Mursī → Ibn ʿAṭāʾ Allāh al-Iskandarī",
+          "evidenceStatus": "Historically Attested"
+        }
+      ],
+      "majorTeachings": [
+        "Gratitude (shukr) for divine blessings as a swifter vehicle of ego-effacement than ostentatious austerity",
+        "Practicing inward detachment while earning an honorable livelihood in society",
+        "Direct perception of divine agency behind secondary causes without neglecting ethical duties"
+      ],
+      "philosophicalContributions": [
+        "Epistemology of luminous certainty (yaqīn) grounded in Quranic names and attributes",
+        "Psychological critique of subtle spiritual pride hidden inside conspicuous asceticism"
+      ],
+      "spiritualPractices": [
+        "Recitation of Ḥizb al-Baḥr, Ḥizb al-Kabīr, and Ḥizb al-Barr",
+        "Methodical invocation of the Divine Name paired with sober legal observance"
+      ],
+      "authoredWorks": [
+        {
+          "title": "Al-Aḥzāb al-Shādhiliyya (Ḥizb al-Baḥr, Ḥizb al-Barr, Ḥizb al-Kabīr)",
+          "originalTitle": "الأحزاب الشاذلية",
+          "genre": "Quranic-prophetic contemplative litanies",
+          "attributionStatus": "Authenticated via al-Mursī and Ibn ʿAṭāʾ Allāh",
+          "note": "Al-Shādhilī intentionally wrote no formal treatise, saying 'My books are my companions.'"
+        }
+      ],
+      "manuscriptsTextualHeritage": "His oral counsels, letters, and litanies were recorded within fifty years of his death by Ibn ʿAṭāʾ Allāh in Laṭāʾif al-Minan (Cairo, before 1309) and by Tunisian chronicler Ibn al-Ṣabbāgh in Durrat al-Asrār (c. 1320).",
+      "civilizationalInfluence": "Gave birth to one of the largest intellectual-contemplative Sufi orders, spawning the Zarruqiyya, Jazuliyya, Darqawiyya, and ʿAlawiyya branches across Africa, the Levant, and the modern West.",
+      "historicalControversies": "Historians compare the Egyptian legal-scholarly portrait in Ibn ʿAṭāʾ Allāh's Laṭāʾif al-Minan with the Tunisian charismatic narratives in Ibn al-Ṣabbāgh's Durrat al-Asrār, noting both confirm his friction with Tunis's chief qadi Ibn al-Barāʾ and peaceful triumph in Alexandria.",
+      "contemporaryRelevance": "Exemplifies contemplative integration for modern professionals seeking rigorous inner discipline without withdrawing from civic or academic vocations.",
+      "primarySources": [
+        {
+          "citation": "Ibn ʿAṭāʾ Allāh al-Iskandarī, Laṭāʾif al-Minan fī Manāqib Abī al-ʿAbbās al-Mursī wa-Shaykhihi Abī al-Ḥasan",
+          "sourceType": "Early Institutional Biography",
+          "note": "Primary Egyptian doctrinal witness"
+        },
+        {
+          "citation": "Muḥammad ibn Abi al-Qāsim Ibn al-Ṣabbāgh, Durrat al-Asrār wa-Tuḥfat al-Abrār",
+          "sourceType": "Early Tunisian Biographical Compilation",
+          "note": "Preserves Tunisian letters and episodes"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Elmer H. Douglas",
+          "title": "The Mystical Teachings of al-Shadhili",
+          "publication": "SUNY Press",
+          "year": "1993"
+        },
+        {
+          "author": "Denis Gril",
+          "title": "al-Shadhili, in Encyclopaedia of Islam, Second Edition",
+          "publication": "Brill",
+          "year": "1997"
+        }
+      ],
+      "evidenceBreakdown": {
+        "historicalEvidence": "Tunisian teaching period, relocation to Alexandria, relationships with Mamluk jurists, and death at Ḥumaythirā in 656/1258 are verified by near-contemporary Egyptian and Hafsid sources.",
+        "traditionalNarrative": "Shādhilī tradition preserves accounts of his presence alongside scholars at the Battle of al-Manṣūra (1250) despite failing eyesight.",
+        "disputedInterpretations": "Genealogical charts tracing his Sharifian Hasanid pedigree vary slightly across Maghribi and Egyptian registers.",
+        "philosophicalCommentary": "Represents a decisive shift toward interiorizing asceticism into cognitive and affective gratitude."
+      }
+    }
+  },
+  {
+    "archiveId": "SSC-MPA-0049",
+    "slug": "ibn-ata-allah-al-iskandari",
+    "name": "Ibn ʿAtaʾ Allah al-Iskandari",
+    "originalScriptName": "ابن عطاء الله السكندري",
+    "alternateNames": [
+      "Tāj al-Dīn Aḥmad ibn Muḥammad ibn ʿAbd al-Karīm Ibn ʿAṭāʾ Allāh",
+      "Ibn Ata Allah of Alexandria"
+    ],
+    "honorificTitle": "Tāj al-Dīn (Crown of Religion)",
+    "historicalClassification": "lineage_custodian",
+    "transmissionRoleLabel": "Third Master & Literary Codifier of the Shādhiliyya",
+    "birthYear": 1259,
+    "deathYear": 1309,
+    "birthYearApprox": true,
+    "deathYearApprox": false,
+    "chronologyNote": "Born c. 658 AH / 1259 CE in Alexandria; died at Madrasa al-Manṣūriyya in Cairo in 709 AH / 1309 CE.",
+    "regionSlug": "cairo",
+    "periodSlug": "institutional-tariqa-formation",
+    "birthPlace": "Alexandria, Egypt",
+    "residenceCenters": [
+      "Alexandria",
+      "Cairo"
+    ],
+    "teachingCenters": [
+      "Al-Azhar Mosque, Cairo",
+      "Madrasa al-Manṣūriyya, Cairo"
+    ],
+    "burialLocation": "Qarāfa Cemetery (foot of Muqaṭṭam), Cairo, Egypt",
+    "isFounder": false,
+    "shortSummary": "Third Shādhilī master and Mālikī jurist whose Kitāb al-Ḥikam crystallized Sufi aphoristic psychology.",
+    "biography": "Trained in Mālikī law in Alexandria before becoming disciple of Abū al-ʿAbbās al-Mursī, Ibn ʿAṭāʾ Allāh codified Shādhilī doctrine in Cairo through al-Ḥikam, Miftāḥ al-Falāḥ, and Laṭāʾif al-Minan.",
+    "doctrinalConcepts": [
+      "Relinquishing anxious self-management (al-tanwīr fī isqāṭ al-tadbīr)",
+      "Aphoristic diagnosis of subtle egoic reliance on deeds",
+      "Methodical invocation of the Supreme Name (Miftāḥ al-Falāḥ)",
+      "Harmony of Mālikī jurisprudence and contemplative gnosis"
+    ],
+    "transmissionNotes": [
+      "First literary codifier of the hitherto oral Shādhilī tradition",
+      "Taught public jurisprudence and Sufi ethics simultaneously at Al-Azhar"
+    ],
+    "civilizationalImpacts": [
+      "Produced Kitāb al-Ḥikam, commented upon from Andalusia and Fez to India and Southeast Asia",
+      "Authored one of Islam's earliest systematic manuals exclusively devoted to dhikr psychology"
+    ],
+    "primarySourcesBrief": [
+      "Kitāb al-Ḥikam (The Book of Wisdoms)",
+      "Laṭāʾif al-Minan (Subtle Blessings)",
+      "Miftāḥ al-Falāḥ (The Key to Salvation)",
+      "Al-Tanwīr fī Isqāṭ al-Tadbīr"
+    ],
+    "connectedModules": [
+      {
+        "label": "Sufi Psychology",
+        "href": "/knowledge-systems/psychology"
+      },
+      {
+        "label": "Contemplative Practices",
+        "href": "/knowledge-systems/practices"
+      },
+      {
+        "label": "Lineages & Orders",
+        "href": "/foundations/lineages"
+      }
+    ],
+    "lineages": [
+      {
+        "slug": "shadhiliyya",
+        "role": "Third Grand Master & Literary Systematizer",
+        "affiliationNote": null,
+        "isDisputed": false
+      }
+    ],
+    "themes": [
+      "spiritual-psychology",
+      "contemplation-dhikr",
+      "nafs-selfhood",
+      "jurisprudence-fiqh",
+      "silsila-lineage-transmission"
+    ],
+    "verificationStatus": "verified",
+    "dossier": {
+      "extendedBiography": "Tāj al-Dīn Aḥmad ibn Muḥammad Ibn ʿAṭāʾ Allāh al-Iskandarī was born around 658 AH / 1259 CE into a distinguished family of Mālikī jurists in Alexandria. Initially skeptical of Sufism out of strict legalism, he attended a discourse of Abū al-ʿAbbās al-Mursī in 1276 CE and found his unspoken theological objections answered with luminous precision. For twelve years he combined mastery of Mālikī jurisprudence, Arabic grammar, and Ashʿarī theology with intensive discipleship under al-Mursī.\n\nMoving to Mamluk Cairo before al-Mursī's death in 1287 CE, Ibn ʿAṭāʾ Allāh preached to packed assemblies at Al-Azhar and taught at the Manṣūriyya Madrasa until his death in 709 AH / 1309 CE. Breaking with his predecessors' purely oral policy, he composed al-Ḥikam, Laṭāʾif al-Minan, Miftāḥ al-Falāḥ, and al-Tanwīr fī Isqāṭ al-Tadbīr, securing the doctrinal longevity of the Shādhiliyya across the Islamic world.",
+      "spiritualTeachers": [
+        {
+          "name": "Abū al-ʿAbbās al-Mursī",
+          "slug": "abu-al-abbas-al-mursi",
+          "relationship": "Initiating Shādhilī master for twelve years in Alexandria",
+          "evidenceType": "Historically Attested"
+        }
+      ],
+      "documentedDisciples": [
+        {
+          "name": "Taqī al-Dīn al-Subkī & Dāwūd ibn Bākhilā",
+          "slug": null,
+          "relationship": "Leading Cairo jurist-student and Shādhilī doctrinal successor",
+          "evidenceType": "Historically Attested"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "lineage": "Shādhiliyya Literary Transmission",
+          "chainSummary": "Abū al-Ḥasan al-Shādhilī → Abū al-ʿAbbās al-Mursī → Ibn ʿAṭāʾ Allāh al-Iskandarī → Dāwūd ibn Bākhilā → Ibn ʿAbbād of Ronda & Aḥmad Zarrūq",
+          "evidenceStatus": "Historically Attested"
+        }
+      ],
+      "majorTeachings": [
+        "Relying upon one's own spiritual actions rather than divine grace is a symptom of hidden egoism—revealed when a slip diminishes hope",
+        "Dropping anxious self-direction (isqāṭ al-tadbīr) coexists with diligent fulfillment of ethical obligations",
+        "Progressive internalization of dhikr from tongue to soul, heart, spirit, and innermost consciousness"
+      ],
+      "philosophicalContributions": [
+        "Mastery of concise Arabic dialectical aphorism exposing cognitive self-deception on the spiritual path",
+        "Phenomenological classification of illumination (ishrāq) versus ongoing moral purification"
+      ],
+      "spiritualPractices": [
+        "Graduated invocation of the singular Name (Allāh) analyzed physiologically and psychologically in Miftāḥ al-Falāḥ",
+        "Intimate supplicatory discourse (al-Munājāt al-Ilāhiyya)"
+      ],
+      "authoredWorks": [
+        {
+          "title": "Kitāb al-Ḥikam",
+          "originalTitle": "الحكم العطائية",
+          "genre": "264 spiritual aphorisms, four epistles, and munājāt",
+          "attributionStatus": "Authenticated",
+          "note": "Subject of dozens of commentaries by Ibn ʿAbbād, Zarrūq, Ibn ʿAjība, and Gangōhī/Bantanī circles"
+        },
+        {
+          "title": "Miftāḥ al-Falāḥ wa-Miṣbāḥ al-Arwāḥ",
+          "originalTitle": "مفتاح الفلاح ومصباح الأرواح",
+          "genre": "Systematic manual on the psychology and methodology of dhikr",
+          "attributionStatus": "Authenticated",
+          "note": "Earliest dedicated monograph on dhikr invocation"
+        },
+        {
+          "title": "Laṭāʾif al-Minan",
+          "originalTitle": "لطائف المنن",
+          "genre": "Doctrinal biography of al-Mursī and al-Shādhilī",
+          "attributionStatus": "Authenticated",
+          "note": "Primary source for early Shādhilī history"
+        }
+      ],
+      "manuscriptsTextualHeritage": "Hundreds of early Mamluk and Maghribi manuscripts of al-Ḥikam survive worldwide; Paul Nwyia established the landmark critical edition and study in Ibn ʿAṭāʾ Allāh et la naissance de la confrérie šāḏilite (1972).",
+      "civilizationalInfluence": "Al-Ḥikam became a universal curriculum text from Morocco's Qarawiyyīn and Cairo's Al-Azhar to Ottoman tekkes and Malay-Indonesian pesantrens.",
+      "historicalControversies": "Mamluk chronicles (Ibn Kathīr, Ibn Ḥajar al-ʿAsqalānī) document his public 1307 Cairo theological debate against Ibn Taymiyya defending lawful prophetic intercession (tawassul) and orthodox Ashʿarī-Sufi doctrine while equally rejecting antinomian excesses.",
+      "contemporaryRelevance": "His aphorisms remain one of the sharpest premodern analyses of spiritual narcissism, burnout from compulsive control, and cognitive humility.",
+      "primarySources": [
+        {
+          "citation": "Tāj al-Dīn al-Subkī, Ṭabaqāt al-Shāfiʿiyya al-Kubrā & Ibn Farḥūn, al-Dībāj al-Mudhahhab",
+          "sourceType": "14th-Century Mamluk Biographical Notices",
+          "note": "Written by contemporaries and immediate students"
+        },
+        {
+          "citation": "Ibn ʿAṭāʾ Allāh al-Iskandarī, Kitāb al-Ḥikam, critical ed. Paul Nwyia (Beirut, 1972)",
+          "sourceType": "Critical Edition of Primary Text",
+          "note": "Standard scholarly text"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Victor Danner",
+          "title": "The Book of Wisdom (Ibn 'Ata' Illah) / The Key to Salvation",
+          "publication": "Paulist Press / Islamic Texts Society",
+          "year": "1978"
+        },
+        {
+          "author": "Paul Nwyia",
+          "title": "Ibn 'Ata' Allah (m. 709/1309) et la naissance de la confrérie sadilite",
+          "publication": "Dar el-Machreq",
+          "year": "1972"
+        }
+      ],
+      "evidenceBreakdown": {
+        "historicalEvidence": "His Cairo teaching chairs, authorship corpus, 1307 debate, and 709/1309 burial at Qarāfa are thoroughly documented in fourteenth-century Mamluk chronicles.",
+        "traditionalNarrative": "Shādhilī accounts highlight al-Mursī's prediction that young Ibn ʿAṭāʾ Allāh would unite the sciences of outward law and inward reality.",
+        "disputedInterpretations": "A few short tracts on alchemy or late litanies attributed in minor manuscripts are separated by Nwyia and Danner from his core authenticated canon.",
+        "philosophicalCommentary": "Bridges classical Ashʿarī occasionalism with lived contemplative serenity."
+      }
+    }
+  },
+  {
+    "archiveId": "SSC-MPA-0050",
+    "slug": "sidi-ahmad-al-tijani",
+    "name": "Sidi Ahmad al-Tijani",
+    "originalScriptName": "سيدي أحمد التجاني",
+    "alternateNames": [
+      "Abū al-ʿAbbās Aḥmad ibn Muḥammad al-Mukhtār al-Tijānī",
+      "Cheikh Ahmed Tidiane"
+    ],
+    "honorificTitle": "Khatm al-Awliyāʾ al-Muḥammadiyyīn (in Tijānī doctrine)",
+    "historicalClassification": "order_founder",
+    "transmissionRoleLabel": "Founder of the Tijāniyya Order",
+    "birthYear": 1737,
+    "deathYear": 1815,
+    "birthYearApprox": false,
+    "deathYearApprox": false,
+    "chronologyNote": "Born 1150 AH / 1737 CE in ʿAyn Māḍī (Algeria); died 17 Shawwāl 1230 AH / 22 September 1815 CE in Fez.",
+    "regionSlug": "fez",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "birthPlace": "ʿAyn Māḍī, Laghouat Province, Algeria",
+    "residenceCenters": [
+      "ʿAyn Māḍī",
+      "Tlemcen",
+      "Mecca & Medina",
+      "Abū Samghūn",
+      "Fez"
+    ],
+    "teachingCenters": [
+      "Abū Samghūn",
+      "Fez"
+    ],
+    "burialLocation": "Zāwiya of Sīdī Aḥmad al-Tijānī, Fez, Morocco",
+    "isFounder": true,
+    "shortSummary": "Algerian-born founder of the Tijāniyya order in Fez, uniting Mālikī scholarship with Prophetic litanies across Africa.",
+    "biography": "Trained in Mālikī jurisprudence, hadith, and Khalwatī-Qādirī-Shādhilī circles across Algeria, Cairo, and the Haramayn, Aḥmad al-Tijānī established the Tijāniyya in 1781–1782 and centered it in Fez from 1798.",
+    "doctrinalConcepts": [
+      "Ṭarīqa Muḥammadiyya centered on salutations upon the Prophet (Ṣalāt al-Fātiḥ)",
+      "Gratitude and sober adherence to sharīʿa without extreme bodily mortification",
+      "Exclusive single-lineage focus to prevent pedagogical confusion",
+      "Daily individual wird and communal waẓīfa remembrance"
+    ],
+    "transmissionNotes": [
+      "Initiated earlier in Khalwatiyya (under Maḥmūd al-Kurdī and al-Sammān) before founding the autonomous Tijāniyya",
+      "Transmitted across Mauritania, Senegal, Mali, Sudan, and Nigeria"
+    ],
+    "civilizationalImpacts": [
+      "Established one of Africa's largest transnational Sufi orders and Arabic literary networks",
+      "Made Fez a permanent spiritual pilgrimage and educational hub for West and North African scholars"
+    ],
+    "primarySourcesBrief": [
+      "ʿAlī Ḥarāzim Barrāda, Jawāhir al-Maʿānī (dictated/approved in Fez, 1798–1800)",
+      "Muḥammad ibn al-Mishrī, al-Jāmiʿ li-mā Iftaraqa min al-ʿUlūm",
+      "Aḥmad Sukayrij, Kashf al-Ḥijāb"
+    ],
+    "connectedModules": [
+      {
+        "label": "Lineages & Orders",
+        "href": "/foundations/lineages"
+      },
+      {
+        "label": "Civilizational Regions",
+        "href": "/foundations/regions"
+      },
+      {
+        "label": "Contemplative Practices",
+        "href": "/knowledge-systems/practices"
+      }
+    ],
+    "lineages": [
+      {
+        "slug": "tijaniyya",
+        "role": "Eponymous Founder",
+        "affiliationNote": null,
+        "isDisputed": false
+      },
+      {
+        "slug": "khalwatiyya",
+        "role": "Earlier Initiatic Training",
+        "affiliationNote": "Received Khalwatī authorization in Cairo from Maḥmūd al-Kurdī and in Medina from Muḥammad al-Sammān prior to 1782.",
+        "isDisputed": false
+      }
+    ],
+    "themes": [
+      "institutional-orders",
+      "silsila-lineage-transmission",
+      "ritual-practice",
+      "hadith-prophetic-piety",
+      "education-knowledge-preservation"
+    ],
+    "verificationStatus": "verified",
+    "dossier": {
+      "extendedBiography": "Abū al-ʿAbbās Aḥmad ibn Muḥammad al-Tijānī was born in 1150 AH / 1737 CE into a scholarly family in the Saharan oasis town of ʿAyn Māḍī in present-day Algeria. Memorizing the Quran by age seven, he studied Mālikī law and hadith in Fez and Tlemcen before setting out on pilgrimage in 1772. Along his journey through Tunis, Cairo, Mecca, and Medina, he received Sufi authorizations from leading Khalwatī and Sammānī masters, notably Shaykh Maḥmūd al-Kurdī in Cairo and Shaykh Muḥammad ibn ʿAbd al-Karīm al-Sammān in Medina.\n\nReturning to the Algerian oasis of Abū Samghūn in 1196 AH / 1781–1782 CE, he announced a direct waking spiritual authorization (yaqaẓatan) from the Prophet inaugurating the independent Tijānī path. Welcomed to Fez in 1798 by Moroccan Sultan Mawlay Sulaymān—a reformist scholar-ruler who attended his lessons—al-Tijānī taught hadith, Quranic commentary, and spiritual ethics in Fez until his death in 1815, dispatching deputies who transformed the religious landscape of Mauritania and West Africa.",
+      "spiritualTeachers": [
+        {
+          "name": "Maḥmūd al-Kurdī (Cairo) & Muḥammad ibn ʿAbd al-Karīm al-Sammān (Medina)",
+          "slug": "muhammad-ibn-abd-al-karim-al-samman",
+          "relationship": "Khalwatī and Sammānī masters who authorized him during his 1773–1774 eastern journey",
+          "evidenceType": "Historically Attested"
+        }
+      ],
+      "documentedDisciples": [
+        {
+          "name": "ʿAlī Ḥarāzim ibn al-ʿArabī Barrāda & Muḥammad al-Ḥāfiẓ al-Shinqīṭī",
+          "slug": null,
+          "relationship": "Primary Fez amanuensis of Jawāhir al-Maʿānī and Mauritanian propagator to West Africa",
+          "evidenceType": "Historically Attested"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "lineage": "Tijāniyya Foundational Transmission",
+          "chainSummary": "Earlier Khalwatī/Qādirī/Shādhilī training → Prophetic Muhammadiyya authorization at Abū Samghūn (1782) → Sīdī Aḥmad al-Tijānī → Muḥammad al-Ḥāfiẓ al-Shinqīṭī & Muḥammad al-Ghālī → West African Tijānī networks",
+          "evidenceStatus": "Traditional Silsila & Documented Institutional History"
+        }
+      ],
+      "majorTeachings": [
+        "Threefold daily litany combining istighfār (seeking forgiveness), ṣalāt ʿalā al-nabī, and lā ilāha illā Allāh",
+        "Strict subordination of every mystical unveiling to the criterion of Quran and Sunnah",
+        "Engagement with family, trade, and scholarship rather than prolonged celibate isolation"
+      ],
+      "philosophicalContributions": [
+        "Elaboration of Khatm al-Wilāya al-Muḥammadiyya drawing upon and re-interpreting Ibn ʿArabī's doctrine of sainthood",
+        "Pedagogical insistence on undivided loyalty to one spiritual method"
+      ],
+      "spiritualPractices": [
+        "Lāzim (morning and evening individual litany), Waẓīfa (daily communal circle), and Friday afternoon Haylala",
+        "Recitation of Ṣalāt al-Fātiḥ and Jawharat al-Kamāl"
+      ],
+      "authoredWorks": [
+        {
+          "title": "Jawāhir al-Maʿānī wa-Bulūgh al-Amānī (compiled under his supervision by ʿAlī Ḥarāzim Barrāda)",
+          "originalTitle": "جواهر المعاني وبلوغ الأماني",
+          "genre": "Doctrinal letters, oral discourses, and biographical record",
+          "attributionStatus": "Authenticated primary compendium (completed 1800 CE)",
+          "note": "Approved directly by Aḥmad al-Tijānī in Fez"
+        }
+      ],
+      "manuscriptsTextualHeritage": "Autograph letters and early Fez manuscripts of Jawāhir al-Maʿānī and Rimāḥ Ḥizb al-Raḥīm are preserved in Fez, Rabat, Dakar, and Timbuktu archives.",
+      "civilizationalInfluence": "Became the largest Sufi affiliation across Senegal, Mauritania, Mali, Guinea, Ghana, Chad, and northern Nigeria while maintaining strong scholarly centers in Morocco, Algeria, Tunisia, and Sudan.",
+      "historicalControversies": "His doctrinal claims regarding direct waking Prophetic initiation, the merit of Ṣalāt al-Fātiḥ, and prohibitions against combining multiple Sufi affiliations sparked vigorous nineteenth- and twentieth-century polemical exchanges with Qādirī and Salafī scholars, thoroughly analyzed by Jamil Abun-Nasr and Zachary Wright.",
+      "contemporaryRelevance": "Central to understanding transnational African Islamic scholarship, peaceful civic education networks, and modern Muhammadiyya Sufi movements.",
+      "primarySources": [
+        {
+          "citation": "ʿAlī Ḥarāzim ibn al-ʿArabī Barrāda, Jawāhir al-Maʿānī wa-Bulūgh al-Amānī fī Fayḍ Sīdī Abī al-ʿAbbās al-Tijānī (written 1798–1800)",
+          "sourceType": "Authorized Contemporary Compendium",
+          "note": "Primary doctrinal text"
+        },
+        {
+          "citation": "Abū al-Qāsim al-Zayyānī & Sulaymān al-Ḥawwāt, Moroccan court and biographical notices of Mawlay Sulaymān's Fez",
+          "sourceType": "Contemporary Moroccan Chronicles",
+          "note": "Independent historical attestation of his Fez residency"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jamil M. Abun-Nasr",
+          "title": "The Tijaniyya: A Sufi Order in the Modern World",
+          "publication": "Oxford University Press",
+          "year": "1965"
+        },
+        {
+          "author": "Zachary Valentine Wright",
+          "title": "Realizing Islam: The Tijaniyya in North Africa and the Eighteenth-Century Muslim World",
+          "publication": "University of North Carolina Press",
+          "year": "2020"
+        }
+      ],
+      "evidenceBreakdown": {
+        "historicalEvidence": "His 1737 birth at ʿAyn Māḍī, 1772–1778 eastern pilgrimage, Khalwatī initiations, 1798 reception in Fez by Sultan Mawlay Sulaymān, and 1815 burial in Fez are verified in contemporary correspondence and Moroccan state/biographical records.",
+        "traditionalNarrative": "Tijānī doctrine holds his 1782 Abū Samghūn waking vision of the Prophet as direct trans-historical investiture sealing Muhammadan sainthood.",
+        "disputedInterpretations": "Competing orders and reformist critics contested exclusive Tijānī claims regarding the rank of its litanies and founder.",
+        "philosophicalCommentary": "Illustrates the eighteenth-century shift toward hadith-anchored, Prophetic-presence-focused (Ṭarīqa Muḥammadiyya) orders."
+      }
+    }
+  },
+  {
+    "archiveId": "SSC-MPA-0051",
+    "slug": "muhammad-ibn-ali-al-sanusi",
+    "name": "Muhammad ibn ʿAli al-Sanusi",
+    "originalScriptName": "محمد بن علي السنوسي",
+    "alternateNames": [
+      "Al-Sayyid Muḥammad ibn ʿAlī al-Sanūsī al-Khaṭṭābī al-Idrīsī",
+      "Al-Sanūsī al-Kabīr (The Grand Sanusi)"
+    ],
+    "honorificTitle": "Al-Imām al-Sanūsī al-Kabīr",
+    "historicalClassification": "spiritual_reformer",
+    "transmissionRoleLabel": "Spiritual Reformer & Founder of the Sanūsiyya Order",
+    "birthYear": 1787,
+    "deathYear": 1859,
+    "birthYearApprox": false,
+    "deathYearApprox": false,
+    "chronologyNote": "Born 1202 AH / 1787 CE at al-Wasīṭa near Mostaganem (Algeria); died 9 Ṣafar 1276 AH / 7 September 1859 CE at Jaghbūb oasis (Libya).",
+    "regionSlug": "libya-cyrenaica",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "birthPlace": "Al-Wasīṭa, near Mostaganem, Algeria",
+    "residenceCenters": [
+      "Fez",
+      "Cairo",
+      "Mecca",
+      "Al-Bayḍāʾ (Cyrenaica)",
+      "Jaghbūb"
+    ],
+    "teachingCenters": [
+      "Jabal Abū Qubays (Mecca)",
+      "Al-Bayḍāʾ",
+      "Jaghbūb Oasis Academy"
+    ],
+    "burialLocation": "Jaghbūb Oasis, Cyrenaica, Libya",
+    "isFounder": true,
+    "shortSummary": "Nineteenth-century scholar-reformer who founded the Sanūsiyya order and built Saharan zāwiya academies.",
+    "biography": "Educated in Fez, Al-Azhar, and Mecca as senior disciple of Aḥmad ibn Idrīs, Muḥammad ibn ʿAlī al-Sanūsī founded the Sanūsiyya order, harmonizing direct hadith scholarship, ijtihād, and disciplined Sufi dhikr across Libya and the Sahara.",
+    "doctrinalConcepts": [
+      "Integration of direct Quran-Hadith scholarship (ijtihād) with contemplative dhikr",
+      "Ṭarīqa Muḥammadiyya orientation toward prophetic character",
+      "Rejection of ecstatic theatricality in favor of sober education and work",
+      "Self-sustaining desert zāwiya institutions uniting library, school, agriculture, and arbitration"
+    ],
+    "transmissionNotes": [
+      "Foremost disciple of Aḥmad ibn Idrīs al-Fāsī in Mecca and founder of the Sanūsiyya (1837)",
+      "Compiled and synthesized forty Sufi initiatic chains in al-Salsabīl al-Muʿīn"
+    ],
+    "civilizationalImpacts": [
+      "Built a trans-Saharan network of peaceful educational, agricultural, and trade-mediating zāwiyas across Libya, Chad, Egypt, and Sudan",
+      "Established the Jaghbūb oasis college housing an 8,000-manuscript scholarly library in the desert"
+    ],
+    "primarySourcesBrief": [
+      "Al-Salsabīl al-Muʿīn fī al-Ṭarāʾiq al-Arbaʿīn",
+      "Īqāẓ al-Wasnān fī al-ʿAmal bi-al-Ḥadīth wa-al-Qurʾān",
+      "Al-Masāʾil al-ʿAshr (The Ten Juridical-Sufi Questions)"
+    ],
+    "connectedModules": [
+      {
+        "label": "Lineages & Orders",
+        "href": "/foundations/lineages"
+      },
+      {
+        "label": "Epistemology & Method",
+        "href": "/knowledge-systems/epistemology"
+      },
+      {
+        "label": "Civilizational Regions",
+        "href": "/foundations/regions"
+      }
+    ],
+    "lineages": [
+      {
+        "slug": "sanusiyya",
+        "role": "Eponymous Founder",
+        "affiliationNote": null,
+        "isDisputed": false
+      },
+      {
+        "slug": "idrisiyya",
+        "role": "Principal Khalifa of Aḥmad ibn Idrīs in Mecca",
+        "affiliationNote": "Founded the first zāwiya on Jabal Abū Qubays in Mecca following Aḥmad ibn Idrīs's death in 1837.",
+        "isDisputed": false
+      }
+    ],
+    "themes": [
+      "reform-renewal",
+      "education-knowledge-preservation",
+      "hadith-prophetic-piety",
+      "khanaqah-ribat-institutions",
+      "jurisprudence-fiqh"
+    ],
+    "verificationStatus": "verified",
+    "dossier": {
+      "extendedBiography": "Al-Sayyid Muḥammad ibn ʿAlī al-Sanūsī was born in 1202 AH / 1787 CE near Mostaganem in western Algeria. After seven years studying jurisprudence, hadith, and Shādhilī-Darqāwī Sufism at the Qarawiyyīn in Fez, he traveled via Cairo's Al-Azhar to Mecca, where in 1826 he became the closest disciple and deputy of the Moroccan reformist master Aḥmad ibn Idrīs al-Fāsī. Following Ibn Idrīs's death in 1837, al-Sanūsī founded his first zāwiya on Mount Abū Qubays in Mecca before moving in 1841–1843 to Cyrenaica (eastern Libya), establishing al-Zāwiya al-Bayḍāʾ in the Jabal al-Akhḍar and, in 1856, the remote desert academy-town of Jaghbūb.\n\nExplicitly a nineteenth-century spiritual reformer and order founder (previously misclassified by a defective name-matching script in the legacy UI solely due to bearing the given name Muḥammad), al-Sanūsī synthesized forty classical Sufi silsilas in al-Salsabīl al-Muʿīn while defending rigorous hadith-based legal reasoning in Īqāẓ al-Wasnān. His unarmed zāwiyas settled tribal blood-feuds, dug wells, cultivated date gardens, and educated Saharan communities until his death at Jaghbūb in 1859.",
+      "spiritualTeachers": [
+        {
+          "name": "Aḥmad ibn Idrīs al-Fāsī",
+          "slug": "ahmad-ibn-idris-al-fasi",
+          "relationship": "Primary spiritual and hadith master in Mecca (1826–1837)",
+          "evidenceType": "Historically Attested"
+        }
+      ],
+      "documentedDisciples": [
+        {
+          "name": "Sayyid Muḥammad al-Mahdī al-Sanūsī",
+          "slug": null,
+          "relationship": "Son and institutional successor who expanded Sanūsī zāwiyas across the central Sahara",
+          "evidenceType": "Historically Attested"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "lineage": "Idrīsiyya–Sanūsiyya Chain",
+          "chainSummary": "ʿAbd al-ʿAzīz al-Dabbāgh →ʿAbd al-Wahhāb al-Tāzī → Aḥmad ibn Idrīs al-Fāsī → Muḥammad ibn ʿAlī al-Sanūsī",
+          "evidenceStatus": "Historically Attested"
+        }
+      ],
+      "majorTeachings": [
+        "Harmony of disciplined hadith scholarship and sober contemplative remembrance without blind legal partisanship",
+        "Self-reliant communal work, literacy, and tribal peacemaking through rural zāwiya colleges",
+        "Moral emulation of Prophetic character (Ṭarīqa Muḥammadiyya) rejecting ecstatic music or noisy displays"
+      ],
+      "philosophicalContributions": [
+        "Comparative codification of forty Sufi initiatic methodologies in al-Salsabīl al-Muʿīn",
+        "Epistemic defense of ongoing scholarly ijtihād paired with inward purification"
+      ],
+      "spiritualPractices": [
+        "Sober, low-voiced communal litanies and prophetic salutations (al-Ṣalāt al-ʿAẓīmiyya)",
+        "Integration of manuscript study, agricultural labor, and hospitality within desert zāwiyas"
+      ],
+      "authoredWorks": [
+        {
+          "title": "Al-Salsabīl al-Muʿīn fī al-Ṭarāʾiq al-Arbaʿīn",
+          "originalTitle": "السلسبيل المعين في الطرائق الأربعين",
+          "genre": "Compendium of forty Sufi lineages and their dhikr methods",
+          "attributionStatus": "Authenticated (composed 1843)",
+          "note": "Primary source for nineteenth-century comparative tariqa methodology"
+        },
+        {
+          "title": "Īqāẓ al-Wasnān fī al-ʿAmal bi-al-Ḥadīth wa-al-Qurʾān",
+          "originalTitle": "إيقاظ الوسنان في العمل بالحديث والقرآن",
+          "genre": "Treatise on legal methodology, hadith, and ijtihād",
+          "attributionStatus": "Authenticated",
+          "note": "Printed and studied across North Africa and the Hijaz"
+        }
+      ],
+      "manuscriptsTextualHeritage": "Collected works (al-Majmūʿa al-Mukhtāra, ed. Knut S. Vikør and Muḥammad ʿAbduh Ibn Ghalbūn) preserve his nine authenticated treatises and correspondence from Mecca and Jaghbūb.",
+      "civilizationalInfluence": "Transformed Saharan and Cyrenaican society through peaceful literacy and arbitration institutions that only decades after his death were forced into defensive resistance against European colonial invasion.",
+      "historicalControversies": "Colonial-era European intelligence literature misrepresented the nineteenth-century Sanūsiyya as a militant sect; archival scholarship by E. E. Evans-Pritchard and Knut S. Vikør proved that Muḥammad ibn ʿAlī al-Sanūsī built a peaceful scholarly-agricultural Sufi order in deliberately non-confrontational desert oases.",
+      "contemporaryRelevance": "Demonstrates how classical contemplative orders functioned simultaneously as institutions of higher learning, ecological oasis stewardship, and civic conflict resolution.",
+      "primarySources": [
+        {
+          "citation": "Muḥammad ibn ʿAlī al-Sanūsī, al-Salsabīl al-Muʿīn fī al-Ṭarāʾiq al-Arbaʿīn (Cairo/Beirut eds.)",
+          "sourceType": "Authored Primary Treatise",
+          "note": "Documents his direct chains and contemplative methods"
+        },
+        {
+          "citation": "Aḥmad al-Sharīf al-Sanūsī, al-Anwār al-Qudsiyya fī Muqaddimat al-Ṭarīqa al-Sanūsiyya",
+          "sourceType": "Internal Sanūsī Archival Chronicle",
+          "note": "Preserves zāwiya charters and letters"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Knut S. Vikør",
+          "title": "Sufi and Scholar on the Desert Edge: Muhammad b. 'Ali al-Sanusi and his Brotherhood",
+          "publication": "Northwestern University Press / Hurst",
+          "year": "1995"
+        },
+        {
+          "author": "E. E. Evans-Pritchard",
+          "title": "The Sanusi of Cyrenaica",
+          "publication": "Oxford University Press",
+          "year": "1949"
+        }
+      ],
+      "evidenceBreakdown": {
+        "historicalEvidence": "Fez and Mecca studies, leadership of Ibn Idrīs's Mecca circle, founding of al-Bayḍāʾ and Jaghbūb zāwiyas, and all nine authored treatises are documented in contemporary nineteenth-century manuscripts and archives.",
+        "traditionalNarrative": "Sanūsī oral accounts emphasize his ascetic desert travels and spiritual intuition in selecting oasis sites.",
+        "disputedInterpretations": "Earlier French colonial depictions of al-Sanūsī as a political insurgent have been refuted by modern archival historiography (Vikør, 1995).",
+        "philosophicalCommentary": "Exemplifies neo-Sufi institutional synthesis of hadith ijtihād, civic education, and contemplative remembrance."
+      }
+    }
+  }
+]

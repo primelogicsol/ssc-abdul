@@ -12,6 +12,8 @@ interface RegionWithHierarchy {
   slug: string;
   level: number;
   parent_region_id?: string | null;
+  display_order?: number;
+  color_hex?: string | null;
 }
 
 interface SaintsAtlasProps {
@@ -20,33 +22,13 @@ interface SaintsAtlasProps {
   allRegions?: RegionWithHierarchy[];
 }
 
-const REGION_ORDER = [
-  'Early Islamic World',
-  'Arabian Peninsula',
-  'Persia & Greater Iran',
-  'Central Asia',
-  'South Asia',
-  'Kashmir',
-  'Anatolia',
-  'Ottoman World',
-  'North Africa',
-  'Al-Andalus',
-  'Levant',
-  'Sub-Saharan Africa',
-  'Balkans',
-  'Caucasus',
-  'Southeast Asia',
-  'China',
-  'Global Diaspora',
-];
-
-const REGION_COLOR_MAP: Record<string, string> = {
+const DEFAULT_REGION_COLORS: Record<string, string> = {
   'Early Islamic World': '#C8A75E',
   'Arabian Peninsula': '#D4956A',
   'Persia & Greater Iran': '#7B9EA8',
   'Central Asia': '#8FB49A',
+  'Kashmir': '#D4AF37',
   'South Asia': '#C4956A',
-  'Kashmir': '#A8847B',
   'Anatolia': '#9B8AB4',
   'Ottoman World': '#7B8FBA',
   'North Africa': '#B8A47A',
@@ -60,44 +42,53 @@ const REGION_COLOR_MAP: Record<string, string> = {
   'Global Diaspora': '#9090A0',
 };
 
+const FALLBACK_PALETTE = [
+  '#C8A75E', '#7B9EA8', '#8FB49A', '#C4956A', '#9B8AB4',
+  '#B8A47A', '#8AB48A', '#8496B8', '#8AB0A0', '#D4956A',
+];
+
 export function SaintsAtlas({ saints, onSaintClick, allRegions }: SaintsAtlasProps) {
   const [expandedRegion, setExpandedRegion] = useState<string | null>(null);
 
+  const regionById = useMemo(
+    () => new Map((allRegions || []).map((r) => [r.id, r])),
+    [allRegions]
+  );
+
   const regionGroups = useMemo(() => {
-    const groups: Map<string, { regionName: string; saints: SaintWithRelations[] }> = new Map();
+    const groups: Map<
+      string,
+      { regionName: string; displayOrder: number; colorHex: string | null; saints: SaintWithRelations[] }
+    > = new Map();
 
     saints.forEach((saint) => {
       let regionName = 'Unknown Region';
+      let displayOrder = 999;
+      let colorHex: string | null = null;
 
-      if (saint.region_id && allRegions) {
-        const region = allRegions.find((r) => r.id === saint.region_id);
-        if (region) {
-          if (region.level === 1 && region.parent_region_id) {
-            const parent = allRegions.find((r) => r.id === region.parent_region_id);
-            regionName = parent?.name ?? region.name;
-          } else {
-            regionName = region.name;
-          }
-        }
+      if (saint.region_id && regionById.has(saint.region_id)) {
+        const region = regionById.get(saint.region_id)!;
+        const root =
+          region.level >= 1 && region.parent_region_id && regionById.has(region.parent_region_id)
+            ? regionById.get(region.parent_region_id)!
+            : region;
+        regionName = root.name;
+        displayOrder = root.display_order ?? 999;
+        colorHex = root.color_hex ?? null;
       } else if (saint.region) {
         regionName = saint.region;
       }
 
       if (!groups.has(regionName)) {
-        groups.set(regionName, { regionName, saints: [] });
+        groups.set(regionName, { regionName, displayOrder, colorHex, saints: [] });
       }
       groups.get(regionName)!.saints.push(saint);
     });
 
-    return Array.from(groups.values()).sort((a, b) => {
-      const ai = REGION_ORDER.indexOf(a.regionName);
-      const bi = REGION_ORDER.indexOf(b.regionName);
-      if (ai === -1 && bi === -1) return a.regionName.localeCompare(b.regionName);
-      if (ai === -1) return 1;
-      if (bi === -1) return -1;
-      return ai - bi;
-    });
-  }, [saints, allRegions]);
+    return Array.from(groups.values()).sort(
+      (a, b) => a.displayOrder - b.displayOrder || a.regionName.localeCompare(b.regionName)
+    );
+  }, [saints, regionById]);
 
   if (saints.length === 0) {
     return (
@@ -127,8 +118,11 @@ export function SaintsAtlas({ saints, onSaintClick, allRegions }: SaintsAtlasPro
       {/* Visual map representation — proportional bubbles */}
       <Card className="p-6 glass-panel border-[rgba(255,255,255,0.08)] overflow-hidden">
         <div className="flex flex-wrap gap-3 justify-center">
-          {regionGroups.map(({ regionName, saints: regionSaints }) => {
-            const color = REGION_COLOR_MAP[regionName] ?? '#AAB0D6';
+          {regionGroups.map(({ regionName, colorHex, saints: regionSaints }, idx) => {
+            const color =
+              colorHex ||
+              DEFAULT_REGION_COLORS[regionName] ||
+              FALLBACK_PALETTE[idx % FALLBACK_PALETTE.length];
             const maxCount = Math.max(...regionGroups.map((g) => g.saints.length));
             const size = Math.max(80, Math.round((regionSaints.length / maxCount) * 140));
             const isExpanded = expandedRegion === regionName;
@@ -166,9 +160,12 @@ export function SaintsAtlas({ saints, onSaintClick, allRegions }: SaintsAtlasPro
       </Card>
 
       {/* Region list */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        {regionGroups.map(({ regionName, saints: regionSaints }) => {
-          const color = REGION_COLOR_MAP[regionName] ?? '#AAB0D6';
+      <div className="grid grid-cols-1 md:grid-cols-2 2k:grid-cols-3 4k:grid-cols-4 gap-4">
+        {regionGroups.map(({ regionName, colorHex, saints: regionSaints }, idx) => {
+          const color =
+            colorHex ||
+            DEFAULT_REGION_COLORS[regionName] ||
+            FALLBACK_PALETTE[idx % FALLBACK_PALETTE.length];
           const isExpanded = expandedRegion === regionName;
 
           return (
@@ -207,9 +204,14 @@ export function SaintsAtlas({ saints, onSaintClick, allRegions }: SaintsAtlasPro
 
               {isExpanded && (
                 <div className="px-4 pb-4 space-y-2 border-t border-[rgba(255,255,255,0.06)]">
-                  <div className="pt-3 grid grid-cols-1 gap-2">
+                  <div className="pt-3 grid grid-cols-1 gap-2 max-h-96 overflow-y-auto pr-1">
                     {regionSaints
-                      .sort((a, b) => (a.birth_year ?? 9999) - (b.birth_year ?? 9999))
+                      .slice()
+                      .sort(
+                        (a, b) =>
+                          (a.birth_year ?? a.death_year ?? 9999) -
+                          (b.birth_year ?? b.death_year ?? 9999)
+                      )
                       .map((saint) => (
                         <button
                           key={saint.id}
@@ -230,7 +232,14 @@ export function SaintsAtlas({ saints, onSaintClick, allRegions }: SaintsAtlasPro
                             <div className="flex items-center gap-2 mt-0.5">
                               {(saint.birth_year || saint.death_year) && (
                                 <span className="text-xs text-[#AAB0D6]">
-                                  {saint.birth_year ?? '?'}–{saint.death_year ?? '?'} CE
+                                  {saint.birth_year
+                                    ? `${saint.birth_year_approx ? 'c. ' : ''}${saint.birth_year}`
+                                    : '?'}
+                                  –
+                                  {saint.death_year
+                                    ? `${saint.death_year_approx ? 'c. ' : ''}${saint.death_year}`
+                                    : '?'}{' '}
+                                  CE
                                 </span>
                               )}
                               {saint.lineages && saint.lineages.length > 0 && (

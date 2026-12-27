@@ -1,0 +1,408 @@
+[
+  {
+    "alternateNames": [
+      "Ibrahim Wiqayatullah",
+      "Aziz",
+      "Daoye",
+      "Ma Ming-hsin"
+    ],
+    "archiveId": "SSC-MPA-0485",
+    "biography": "Sino-Muslim Sufi master trained in the Mizjaji-Kurani Naqshbandi circle in Yemen and Mecca. Returning to Gansu in 1761, he founded the Jahriyya order, championing vocal dhikr and austere reform.",
+    "birthPlace": "Jiezhou (Wudu), Gansu, Qing China",
+    "birthYear": 1719,
+    "birthYearApprox": false,
+    "burialLocation": "Lanzhou, Gansu, China (Banqiao Daotang memorial shrine)",
+    "chronologyNote": "1719–1781 CE (1131–1195 AH)",
+    "civilizationalImpacts": [
+      "Founded the Jahriyya menhuan, one of the largest and most resilient Sufi networks in Chinese Islamic history.",
+      "Linked northwest China directly to eighteenth-century Red Sea and Haramayn Sufi reformist scholarship.",
+      "Shaped Hui and Salar communal solidarity and martyr memory following the 1781 Qing suppression in Lanzhou."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1781,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Dhikr al-jahr (vocalized communal remembrance)",
+      "Meritocratic spiritual succession over heredity",
+      "Austere ethical reform of menhuan ritual economy",
+      "Synthesis of Yemeni Naqshbandi and Shadhili litanies"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Ma Mingxin transformed Northwest Chinese Islam by establishing the Jahriyya menhuan, connecting Gansu, Qinghai, Ningxia, and Yunnan to the transregional Red Sea and Haramayn Naqshbandi reform network. Even after Qing proscriptions and repeated executions of its leaders, the Jahriyya endured across centuries through disciplined liturgical solidarity, charitable redistribution, and sub-branches such as Banqiao, Shagou, Beishan, and Nanchuan.",
+      "contemporaryRelevance": "Today the Jahriyya remains one of the largest Sufi orders among Hui, Salar, and Dongxiang Muslims across China. Ma Mingxin's biography is also central to modern scholarship demonstrating that eighteenth-century Chinese Islam was deeply integrated into Indian Ocean and Arab intellectual currents rather than isolated on an imperial periphery.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Silsila and Hagiographical Record",
+          "name": "Mu Xianzhang (Pingliang Taiye)",
+          "relationship": "Designated second-generation khalifa of the Jahriyya menhuan",
+          "slug": null
+        },
+        {
+          "evidenceType": "Qing Archival and Hagiographical Record",
+          "name": "Su Sishisan",
+          "relationship": "Salar disciple in Xunhua and leader of the 1781 uprising",
+          "slug": null
+        },
+        {
+          "evidenceType": "Qing Archival and Hagiographical Record",
+          "name": "Tian Wu",
+          "relationship": "Jahriyya disciple and organizer of the 1784 Gansu revolt",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Qing official historiography labeled the Jahriyya an illicit 'New Teaching' (Xinjiao) inherently seditious toward imperial rule, whereas modern historians show that local Qing maladministration in intra-Sufi legal disputes between Khafiyya and Jahriyya communities precipitated the 1781 violence.",
+        "historicalEvidence": "Qing Grand Council memorials (Qinding Lanzhou Jilüe) document Ma Mingxin's return from Arabia around 1761, his preaching in Xunhua and Guanchuan, sectarian lawsuits with the Huasi Khafiyya over vocal dhikr, and his arrest and execution in Lanzhou in 1781; Joseph Fletcher matched Jahriyya Arabic manuscripts to the Yemeni Mizjaji family in Zabid.",
+        "philosophicalCommentary": "Within comparative Naqshbandi studies, Ma Mingxin exemplifies the Kurani-Mizjaji synthesis in which affiliation with multiple tariqas (Naqshbandiyya, Shadhiliyya, Qadiriyya) legitimized vocalized dhikr without abandoning Naqshbandi interiority.",
+        "traditionalNarrative": "Jahriyya hagiographies such as the Rashahat (Kitab al-Jahriyya) recount Ma Mingxin's miraculous preservation during his childhood trek toward Mecca, his recognition as Wiqayatullah ('Protection of God') by his Yemeni master, and his composed acceptance of martyrdom on the walls of Lanzhou."
+      },
+      "extendedBiography": "Born in Gansu, Ma Mingxin set out overland in 1728 toward the Hijaz and studied in Zabid and Mecca within the Naqshbandi circle of 'Abd al-Khaliq al-Mizjaji (d. 1740), heir to Ibrahim al-Kurani's cosmopolitan network. There he received the title Ibrahim Wiqayatullah and initiation into a pluralistic Naqshbandi liturgy that sanctioned vocalized remembrance (dhikr al-jahr).\n\nReturning to northwest China in 1761, he established the Jahriyya menhuan among Salar and Hui communities in Xunhua and Guanchuan, opposing hereditary tomb wealth and extravagant ritual fees among rival Khafiyya lineages. When communal strife erupted into the 1781 Salar revolt led by his disciple Su Sishisan, Qing officials arrested Ma Mingxin and executed him at Lanzhou, enshrining his legacy in Jahriyya martyr memory.",
+      "historicalControversies": "Intense liturgical and social disputes broke out in Xunhua and Hezhou between Ma Mingxin's vocal-dhikr Jahriyya ('New Teaching') and Ma Laichi's silent-dhikr Huasi Khafiyya ('Old Teaching') over ritual vocalization, clerical stipends, and lineage succession. Imperial intervention on the side of Khafiyya plaintiffs triggered the 1781 Salar uprising, Ma Mingxin's summary execution, the exile of his family to Yunnan and Xinjiang, and the subsequent 1784 Tian Wu rebellion.",
+      "majorTeachings": [
+        "Legitimacy of communal vocalized remembrance (dhikr al-jahr) within the Mizjaji-Kurani Naqshbandi tradition",
+        "Spiritual leadership (murshid succession) grounded in piety and realization rather than automatic bloodline inheritance",
+        "Rejection of ostentatious shrine accumulation and commercialized funeral or recitation fees"
+      ],
+      "manuscriptsTextualHeritage": "Ma Mingxin authored no personal scholastic treatises; rather, he brought back and transmitted Yemeni Arabic liturgical manuscripts—most famously the pentastich praise poem Mukhammas and collections of devotional Madaih—which became canonical in Jahriyya worship. His life and silsila were codified in Arabic and Persian-inflected hagiographies compiled by later Jahriyya custodians, notably Guanliye's nineteenth-century Kitab al-Jahriyya (Rashahat) and the Mansura chronicles.",
+      "philosophicalContributions": [
+        "Demonstrated the doctrinal compatibility of vocal and silent remembrance within pluralistic eighteenth-century Haramayn-Yemeni Naqshbandi methodology",
+        "Reoriented Sino-Muslim menhuan ethics around communal egalitarianism and ascetic discipline"
+      ],
+      "primarySources": [
+        {
+          "citation": "Guanliye (Ma Xuezhi), Kitab al-Jahriyya / Rashahat (19th-century Arabic hagiographical chronicle of the Jahriyya masters)",
+          "note": "Preserves the internal Jahriyya account of Ma Mingxin's Yemeni training, teachings, and martyrdom.",
+          "sourceType": "Sufi Hagiographical Manuscript"
+        },
+        {
+          "citation": "Agui et al., comp., Qinding Lanzhou Jilüe (Imperially Commissioned Campaign Record of Lanzhou, 1782)",
+          "note": "Qing state archival memorials detailing the 1781 Xunhua conflict, Ma Mingxin's interrogation, and execution.",
+          "sourceType": "Imperial Archival Compendium"
+        },
+        {
+          "citation": "Mukhammas and Madaih liturgical codices preserved in Jahriyya daotang archives in Gansu and Ningxia",
+          "note": "Arabic devotional litanies introduced by Ma Mingxin from Yemen.",
+          "sourceType": "Liturgical Manuscript"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Joseph F. Fletcher",
+          "publication": "Studies on Chinese and Islamic Inner Asia (Variorum / Aldershot)",
+          "title": "The Naqshbandiyya in Northwest China",
+          "year": "1995"
+        },
+        {
+          "author": "Jonathan N. Lipman",
+          "publication": "University of Washington Press",
+          "title": "Familiar Strangers: A History of Muslims in Northwest China",
+          "year": "1997"
+        },
+        {
+          "author": "Dru C. Gladney",
+          "publication": "Harvard University Council on East Asian Studies",
+          "title": "Muslim Chinese: Ethnic Nationalism in the People's Republic",
+          "year": "1991"
+        }
+      ],
+      "spiritualPractices": [
+        "Communal vocalized dhikr al-jahr accompanied by rhythmic head movements (nafy wa-ithbat)",
+        "Chanted recitation of the Arabic Mukhammas and Madaih litanies in congregation before dawn and on memorial days ('amal)"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Textual and Silsila Attestation",
+          "name": "'Abd al-Khaliq ibn Abi Bakr al-Mizjaji",
+          "relationship": "Initiating Naqshbandi master in Zabid, Yemen (d. 1740)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical Reconstruction",
+          "name": "Muhammad ibn 'Abd al-Khaliq al-Mizjaji",
+          "relationship": "Successor shaykh in the Mizjaji zawiya of Zabid after 1740",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Taj al-Din Zakariyya -> Ibrahim al-Kurani -> 'Abd al-Khaliq al-Mizjaji (Zabid) -> Ma Mingxin (Ibrahim Wiqayatullah) -> Mu Xianzhang (Pingliang Taiye)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Jahriyya Naqshbandiyya (Mizjaji-Kurani Line)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Wiqayatullah (Shaykh of the Jahriyya)",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated in Zabid, Yemen, within the Mizjaji-Kurani branch practicing vocal alongside silent dhikr.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Eponymous founder of the Jahriyya ('New Teaching') Naqshbandi menhuan in northwest China.",
+        "isDisputed": false,
+        "role": "Order Founder",
+        "slug": "naqshbandi-menhuan-china"
+      }
+    ],
+    "name": "Ma Mingxin (Ibrahim Wiqayatullah)",
+    "originalScriptName": "馬明心 / إبراهيم وقاية الله",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Kitab al-Jahriyya (Rashahat, hagiography by Guanliye)",
+      "Mukhammas (Pentastich praise litany brought from Yemen)",
+      "Madaih (Arabic devotional odes in Jahriyya liturgy)"
+    ],
+    "regionSlug": "china",
+    "residenceCenters": [
+      "Zabid",
+      "Mecca",
+      "Xunhua",
+      "Guanchuan",
+      "Lanzhou"
+    ],
+    "shortSummary": "Chinese Naqshbandi reformer trained in Yemen who founded the vocal-dhikr Jahriyya menhuan in northwest China.",
+    "slug": "ma-mingxin-wiqayatullah",
+    "teachingCenters": [
+      "Xunhua (Salar region, Qinghai)",
+      "Guanchuan (Dingxi, Gansu)",
+      "Hezhou (Linxia)"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "reform-renewal",
+      "institutional-orders",
+      "silsila-lineage-transmission",
+      "political-mysticism"
+    ],
+    "transmissionNotes": [
+      "Initiated in Zabid by 'Abd al-Khaliq al-Mizjaji in the Ibrahim al-Kurani Naqshbandi line.",
+      "Transmitted the Jahriyya silsila and Mukhammas litanies across Gansu, Qinghai, and Ningxia."
+    ],
+    "transmissionRoleLabel": "Founder of the Jahriyya Naqshbandi Menhuan",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Ma Fuchu",
+      "Yusuf Ruhani",
+      "Yusuf Ruhari",
+      "Baba Fuchu"
+    ],
+    "archiveId": "SSC-MPA-0486",
+    "biography": "Late Han Kitab master from Dali who traveled across Mecca, Cairo, and Istanbul (1841–1849). Author of Si Dian Yao Hui, he harmonized Akbarian ontology with Confucian ethics amid the Panthay Rebellion.",
+    "birthPlace": "Taihe (Dali), Yunnan, Qing China",
+    "birthYear": 1794,
+    "birthYearApprox": false,
+    "burialLocation": "Kunming, Yunnan, China",
+    "chronologyNote": "1794–1874 CE (1208–1291 AH)",
+    "civilizationalImpacts": [
+      "Culminated the Sino-Islamic Han Kitab philosophical tradition through over thirty Chinese and Arabic works.",
+      "Produced the earliest extant partial Chinese Qur'an translation and modern Sino-Muslim Hajj travelogue.",
+      "Trained Ma Lianyuan, transmitting Yunnanese Arabic-Chinese Sufi scholarship into the twentieth century."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1874,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Zhenyi (True One / Akbarian Divine Unity)",
+      "Threefold cosmos (Xiantian, Zhongtian, Houtian)",
+      "Triad of Licheng, Daocheng, and Zhencheng",
+      "Dialogue of Islamic metaphysics and Neo-Confucianism"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Block-Print Verified",
+          "genre": "Metaphysical and Ethical Compendium",
+          "note": "Four-part synthesis of Islamic theology, Akbarian cosmology, spiritual return, and comparative critique of Confucianism, Buddhism, and Daoism.",
+          "originalTitle": "四典要會",
+          "title": "Si Dian Yao Hui (Essence of the Four Canons)"
+        },
+        {
+          "attributionStatus": "Block-Print Verified",
+          "genre": "Sufi Cosmological Treatise",
+          "note": "Exposition of cosmic emanation from the True One and the contemplative return of the human soul to its origin.",
+          "originalTitle": "大化總歸",
+          "title": "Da Hua Zong Gui (Ultimate Return of the Great Transformation)"
+        },
+        {
+          "attributionStatus": "Verified (Arabic original translated into Chinese by Ma Anli, 1861)",
+          "genre": "Hajj Travelogue",
+          "note": "Firsthand geographical and intellectual record of Ma Dexin's 1841–1849 journey through Arabia, Egypt, the Levant, and Istanbul.",
+          "originalTitle": "朝覲途記",
+          "title": "Chaojin Tuji (Record of the Pilgrimage Journey)"
+        }
+      ],
+      "civilizationalInfluence": "Ma Dexin stands as the last great polymath of the classical Han Kitab tradition and the pivotal bridge to modern Sino-Islamic learning. Unlike earlier eastern Han Kitab authors such as Wang Daiyu and Liu Zhi who wrote exclusively in Classical Chinese, Ma Dexin composed fluently in both Literary Chinese and Arabic, introduced firsthand Middle Eastern astronomical and geographical knowledge to Yunnan, and established a bilingual jingtang academy model carried forward by his disciple Ma Lianyuan into South and Southeast Asia.",
+      "contemporaryRelevance": "In contemporary Islamic philosophy and Sino-Muslim studies, Ma Dexin is studied as a sophisticated comparative metaphysician who maintained robust loyalty to Confucian social ethics while rigorously demarcating Akbarian monotheistic ontology (Zhenyi) from Neo-Confucian identification of ultimate reality with immanent principle (Li) alone.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Textual and Biographical Attestation",
+          "name": "Ma Lianyuan ('Abd al-Hakim)",
+          "relationship": "Principal Yunnanese disciple, bilingual Akbarian author, and jingtang successor",
+          "slug": null
+        },
+        {
+          "evidenceType": "Textual Colophon Attestation",
+          "name": "Ma Anli",
+          "relationship": "Disciple, editor of Ma Dexin's Chinese corpus, and translator of Chaojin Tuji",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Ma Dexin's political role during the Panthay Rebellion (1856–1873)—accepting nominal spiritual authority among Yunnanese rebels before negotiating a peace settlement with Qing officials in 1862—drew condemnation from both uncompromising rebels and Qing hardliners, though modern historians interpret his actions as pragmatic efforts to prevent massacres of Yunnan's Hui population.",
+        "historicalEvidence": "Extant nineteenth-century woodblock editions printed in Yunnan between the 1850s and 1870s, colophons by Ma Anli and Ma Lianyuan, the dated itinerary in Chaojin Tuji (1841–1849), and Qing provincial memorials from Yunnan confirm his travels, scholarly output, mediation during the Panthay conflict, and execution in 1874.",
+        "philosophicalCommentary": "Philosophically, Ma Dexin extends Liu Zhi's harmonization of Ibn 'Arabi, Najm al-Din Razi, and Jami with Song-Ming Neo-Confucianism, yet adopts a sharper critical edge in Si Dian Yao Hui to prevent the assimilation of the transcendent Divine Essence (Zhenzai / al-Haqq) into purely naturalistic Neo-Confucian cosmology.",
+        "traditionalNarrative": "Yunnanese Hui memory reveres him as 'Baba Fuchu,' the venerable sage-pilgrim who walked across oceans to Mecca and Istanbul, brought celestial globes and sacred texts back to Southwest China, and died an innocent octogenarian martyr after striving to save his community."
+      },
+      "extendedBiography": "Born in Dali, Yunnan, Ma Dexin (courtesy name Fuchu) mastered Arabic, Persian, and the Sino-Islamic Han Kitab canon under scholars in Yunnan and Shaanxi. Departing overland via Burma in 1841, he spent eight years across Mecca, Cairo, Jerusalem, and Istanbul, studying at al-Azhar, observing Ottoman astronomical sciences, and writing an Arabic Hajj journal published in Chinese as Chaojin Tuji.\n\nReturning to Yunnan in 1849, he taught in Huilong and authored over thirty Chinese and Arabic works, notably Si Dian Yao Hui, integrating Akbarian metaphysics mediated by Wang Daiyu and Liu Zhi with Neo-Confucian cosmology. Drawn reluctantly into mediating the Panthay Rebellion (1856–1873) to shield Muslim civilians, the octogenarian scholar was nonetheless executed by Qing governor Cen Yuying in Kunming in 1874.",
+      "historicalControversies": "When anti-Hui massacres triggered the Panthay Rebellion in 1856 and Du Wenxiu established the Pingnan Sultanate in Dali, Ma Dexin briefly rallied defensive forces near Kunming before brokering a truce with Qing authorities in 1862 in exchange for official amnesty and scholarly autonomy. Despite his decade of pacification efforts, after Dali fell, Qing governor-general Cen Yuying accused the eighty-year-old scholar of covertly sympathizing with the uprising and ordered his execution in 1874.",
+      "majorTeachings": [
+        "Threefold spiritual realization progressing through Sharia (Licheng), Tariqa (Daocheng), and Haqiqa (Zhencheng)",
+        "Cosmological arc of descent from the Pre-Heavenly Divine Mandate (Xiantian) into materiality and contemplative return (Guizhen)",
+        "Compatibility of Confucian cardinal virtues with Islamic ethics alongside strict ontological transcendence of the Creator (Zhenzhu) over Principle (Li)"
+      ],
+      "manuscriptsTextualHeritage": "Over thirty works by Ma Dexin survive from mid-nineteenth-century Yunnanese woodblock printings and Arabic manuscripts, spanning metaphysics (Si Dian Yao Hui, Da Hua Zong Gui, Xingming Zongzhi), Arabic grammar and rhetoric in Chinese and Arabic, Islamic calendar astronomy (Tianfang Liyuan), a five-juan partial Chinese Qur'an exegesis (Baoming Zhenjing Zhijie), and the Hajj travelogue Chaojin Tuji. Many blocks were preserved and reprinted by his students Ma Anli and Ma Lianyuan despite the devastation of post-1873 Yunnan.",
+      "philosophicalContributions": [
+        "Refined the Han Kitab philosophical vocabulary by pairing Classical Chinese metaphysical categories with direct Arabic Sufi and theological treatises",
+        "Articulated an explicit comparative boundary between Akbarian Divine Unity (Zhenyi) and Buddhist voidness or Neo-Confucian non-theistic li-qi ontology"
+      ],
+      "primarySources": [
+        {
+          "citation": "Ma Dexin, Si Dian Yao Hui (Essence of the Four Canons, Yunnan woodblock edition, 1859)",
+          "note": "His magnum opus on Akbarian-Han Kitab ontology, spiritual return, and Neo-Confucian dialogue.",
+          "sourceType": "Printed Philosophical Treatise"
+        },
+        {
+          "citation": "Ma Dexin (trans. Ma Anli), Chaojin Tuji (Record of the Pilgrimage Journey, woodblock edition, 1861)",
+          "note": "Chinese edition of Ma Dexin's Arabic travelogue from Yunnan to Mecca, Cairo, and Istanbul (1841–1849).",
+          "sourceType": "Autobiographical Travelogue"
+        },
+        {
+          "citation": "Ma Dexin, Da Hua Zong Gui (Ultimate Return of the Great Transformation, woodblock edition, 1865)",
+          "note": "Sufi cosmological treatise mapping the soul's origin and contemplative ascent.",
+          "sourceType": "Printed Mystical Treatise"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Kristian Petersen",
+          "publication": "Oxford University Press",
+          "title": "Interpreting Islam in China: Pilgrimage, Scripture, and Language in the Han Kitab",
+          "year": "2018"
+        },
+        {
+          "author": "David G. Atwill",
+          "publication": "Stanford University Press",
+          "title": "The Chinese Sultanate: Islam, Ethnicity, and the Panthay Rebellion in Southwest China, 1856–1873",
+          "year": "2005"
+        },
+        {
+          "author": "Sachiko Murata",
+          "publication": "State University of New York Press",
+          "title": "Chinese Gleams of Sufi Light: Wang Tai-yü's Great Learning of the Pure and Real and Liu Chih's Displaying the Concealment of the Real Realm",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative self-cultivation along the triad of Sharia observance (Licheng), Sufi path-discipline (Daocheng), and gnostic realization (Zhencheng)",
+        "Bilingual jingtang meditative study of Qur'anic exegesis and Akbarian-Persian mystical classics"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical and Textual Record",
+          "name": "Zhou Liangjun (Shaanxi Baba)",
+          "relationship": "Jingtang master in Weicheng, Shaanxi, in Arabic, Persian, and Han Kitab metaphysics",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ibn 'Arabi / Najm al-Din Razi / 'Abd al-Rahman Jami -> Wang Daiyu & Liu Zhi -> Shaanxi Jingtang masters (Zhou Liangjun) -> Ma Dexin -> Ma Lianyuan",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Han Kitab Akbarian-Kubrawi Intellectual Lineage"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Baba Fuchu (Sage of Yunnanese Islam)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Synthesized and transmitted the Akbarian-Kubrawi metaphysical corpus of Ibn 'Arabi, Razi, and Jami within the late Han Kitab tradition.",
+        "isDisputed": false,
+        "role": "Metaphysical Expositor",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Ma Dexin (Yusuf Ruhari)",
+    "originalScriptName": "馬德新 / يوسف روحاني",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Si Dian Yao Hui (Essence of the Four Canons)",
+      "Da Hua Zong Gui (Ultimate Return of Great Transformation)",
+      "Chaojin Tuji (Record of the Pilgrimage Journey)",
+      "Xingming Zongzhi (Principles of Nature and Mandate)"
+    ],
+    "regionSlug": "china",
+    "residenceCenters": [
+      "Dali",
+      "Mecca",
+      "Cairo",
+      "Istanbul",
+      "Huilong",
+      "Kunming"
+    ],
+    "shortSummary": "Yunnanese Han Kitab polymath who synthesized Akbarian metaphysics with Neo-Confucian philosophy in Chinese and Arabic.",
+    "slug": "ma-dexin-yusuf-ruhari",
+    "teachingCenters": [
+      "Huilong (Xinxing/Yuxi, Yunnan)",
+      "Dali",
+      "Kunming"
+    ],
+    "themes": [
+      "unity-of-being",
+      "ontology-metaphysics",
+      "philosophy-mystical-thought",
+      "interfaith-dialogue",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Trained in Han Kitab Akbarian metaphysics under Zhou Liangjun in Shaanxi and Dali ulama.",
+      "Studied Arabic sciences, astronomy, and Sufism across Mecca, Cairo, and Istanbul (1841–1849)."
+    ],
+    "transmissionRoleLabel": "Late Han Kitab Metaphysician and Akbarian Synthesizer",
+    "verificationStatus": "verified"
+  }
+]
