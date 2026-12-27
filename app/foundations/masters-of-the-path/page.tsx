@@ -64,6 +64,7 @@ function normalizeSearchText(input?: string | null): string {
     .replace(/[يىے]/g, 'ی')
     .replace(/ك/g, 'ک')
     .replace(/ة/g, 'ه')
+    .replace(/(^|[\s(])ابن(?=\s)/g, '$1بن')
     .trim();
 }
 
@@ -185,7 +186,10 @@ export default function MastersOfThePathPage() {
 
   const matchesSearch = (saint: SaintWithRelations, normalizedQ: string) => {
     if (!normalizedQ) return true;
-    return (saintSearchIndex.get(saint.id) || '').includes(normalizedQ);
+    const idx = saintSearchIndex.get(saint.id) || '';
+    if (idx.includes(normalizedQ)) return true;
+    const tokens = normalizedQ.split(/\s+/).filter(Boolean);
+    return tokens.length > 1 && tokens.every((tok) => idx.includes(tok));
   };
 
   const matchesLineage = (saint: SaintWithRelations, lineageId: string | null) => {

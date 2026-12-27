@@ -4,6 +4,8 @@ import Link from 'next/link';
 import {
   Sheet,
   SheetContent,
+  SheetTitle,
+  SheetDescription,
 } from '@/components/ui/sheet';
 import { Badge } from '@/components/ui/badge';
 import { ScrollArea } from '@/components/ui/scroll-area';
@@ -87,9 +89,14 @@ export function SaintDetailDrawer({ saint, open, onOpenChange }: SaintDetailDraw
             <div className="pb-6">
               <div className="flex items-start justify-between gap-4 mb-3">
                 <div>
-                  <h2 className="text-2xl font-bold text-[#F5F3EE] font-serif leading-tight">
-                    {saint.name}
-                  </h2>
+                  <SheetTitle asChild>
+                    <h2 className="text-2xl font-bold text-[#F5F3EE] font-serif leading-tight">
+                      {saint.name}
+                    </h2>
+                  </SheetTitle>
+                  <SheetDescription className="sr-only">
+                    Scholarly biographical summary and archive profile for {saint.name}.
+                  </SheetDescription>
                   {saint.original_script_name && (
                     <p className="text-sm text-[#AAB0D6]/75 mt-1 font-serif leading-snug" dir="auto">
                       {saint.original_script_name}
