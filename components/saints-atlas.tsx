@@ -232,14 +232,11 @@ export function SaintsAtlas({ saints, onSaintClick, allRegions }: SaintsAtlasPro
                             <div className="flex items-center gap-2 mt-0.5">
                               {(saint.birth_year || saint.death_year) && (
                                 <span className="text-xs text-[#AAB0D6]">
-                                  {saint.birth_year
-                                    ? `${saint.birth_year_approx ? 'c. ' : ''}${saint.birth_year}`
-                                    : '?'}
-                                  –
-                                  {saint.death_year
-                                    ? `${saint.death_year_approx ? 'c. ' : ''}${saint.death_year}`
-                                    : '?'}{' '}
-                                  CE
+                                  {saint.birth_year && saint.death_year
+                                    ? `${saint.birth_year_approx ? 'c. ' : ''}${saint.birth_year}–${saint.death_year_approx ? 'c. ' : ''}${saint.death_year} CE`
+                                    : saint.death_year
+                                    ? `d. ${saint.death_year_approx ? 'c. ' : ''}${saint.death_year} CE`
+                                    : `b. ${saint.birth_year_approx ? 'c. ' : ''}${saint.birth_year} CE`}
                                 </span>
                               )}
                               {saint.lineages && saint.lineages.length > 0 && (
