@@ -954,6 +954,12 @@
         "isDisputed": false,
         "role": "Initiated Master",
         "slug": "qadiriyya"
+      },
+      {
+        "slug": "aydarusiyya",
+        "role": "Initiated Aydarusi-Rifai Scholar of Gujarat & Aceh",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Nur al-Din Muhammad al-Raniri",

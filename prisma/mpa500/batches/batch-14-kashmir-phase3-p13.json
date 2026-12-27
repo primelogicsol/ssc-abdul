@@ -1,0 +1,1009 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Peer Baba Satwari",
+        "Hazrat Pir Budhan Shah",
+        "Baba Budhan Ali Shah"
+      ],
+      "archiveId": "SSC-MPA-0609",
+      "biography": "Seventeenth- to eighteenth-century Qadiri mystic of Satwari in Jammu whose austere life, open hospitality, and non-sectarian counsel fostered enduring Muslim, Sikh, and Hindu shared devotion.",
+      "birthPlace": "Talwandi frontier, Punjab (traditional attribution)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Dargah Pir Budhan Ali Shah, Satwari, Jammu",
+      "chronologyNote": "Seventeenth- to eighteenth-century Sufi saint of Satwari, Jammu celebrated in shared Muslim, Sikh, and Hindu devotional memory for interfaith amity and simplicity, documented by Yoginder Sikand in Sacred Spaces.",
+      "civilizationalImpacts": [
+        "Anchored one of Jammu's foremost pluralistic shrines uniting Muslim, Sikh, and Hindu devotees at Satwari.",
+        "Institutionalized open Thursday langar hospitality across sectarian boundaries in the Tawi corridor."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/themes",
+          "label": "Core Themes"
+        }
+      ],
+      "deathYear": 1745,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Tawhid and non-sectarian human fellowship",
+        "Zuhd (dietary austerity and simplicity)",
+        "Khidmat-i Khalq (unconditional service)",
+        "Qalb purification through silent dhikr"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Pir Budhan Ali Shah shaped the pluralistic sacred landscape of the Jammu plains along the Tawi river. His Satwari sanctuary functioned as a civic bridge across confessional boundaries from the late Mughal and Sikh periods into modern Jammu, embedding Qadiri hospitality and shared pilgrimage into regional Dogra, Sikh, and Muslim social life.",
+        "contemporaryRelevance": "The Satwari dargah remains one of the most prominent shared devotional spaces in Jammu, drawing thousands of Hindu, Sikh, and Muslim pilgrims every Thursday and serving as an enduring model of intercommunal resilience in the Pir Panjal-Tawi region.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Custodial Shrine Tradition",
+            "name": "Custodial Fakirs of Satwari Takiya",
+            "relationship": "Hereditary and spiritual attendants preserving the Satwari retreat and langar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Hagiographical accounts placing Pir Budhan Ali Shah in personal dialogue with both Guru Nanak and Guru Gobind Singh compress multiple generations into one miraculous lifespan; historians interpret this either as two homonymous Qadiri ascetics or as symbolic devotional memory linking Satwari with Sikh history.",
+          "historicalEvidence": "Documented through the continuous dargah and waqf complex at Satwari in Jammu, colonial-era cantonment and revenue land records preserving the shrine endowment, and ethnographic historiography including Yoginder Sikand's study of shared shrines in Jammu and Kashmir.",
+          "philosophicalCommentary": "Exemplifies vernacular Qadiri ethical universalism on the Punjab-Jammu frontier, where inward remembrance of God manifests outwardly as radical dietary simplicity and non-sectarian hospitality.",
+          "traditionalNarrative": "Regional oral tradition portrays Pir Budhan Ali Shah as a long-lived ascetic from the Punjab plains who subsisted solely on milk, befriended Sikh Gurus and wandering dervishes, tamed wild animals around Satwari forest, and blessed travelers across all faiths."
+        },
+        "extendedBiography": "Pir Budhan Ali Shah (d. c. 1745) was a Qadiri ascetic who migrated from the Punjab plains—traditionally linked to Talwandi—to settle at Satwari along the Tawi corridor south of Jammu. Adopting strict renunciation and dietary simplicity, he established a modest retreat that welcomed travelers, cultivators, and soldiers irrespective of religious confession during the late Mughal transition in the Jammu hills.\n\nIn regional memory, Pir Budhan Ali Shah became an emblem of intercommunal amity, cherished by Muslims, Sikhs—who preserved narratives linking him with Sikh spiritual tradition—and Dogra Hindus. Though exact life dates went unrecorded in courtly Persian chronicles, his Satwari dargah endured through modern upheavals as a living sanctuary of shared devotion and weekly langar hospitality.",
+        "historicalControversies": "Modern reformist critiques from exclusivist movements periodically questioned shared Sikh, Hindu, and Muslim ritual practices at Satwari, yet cross-communal patronage and state waqf stewardship maintained the shrine's inclusive character even after the 1947 Partition convulsions in Jammu.",
+        "majorTeachings": [
+          "Genuine devotion to Divine Unity requires compassionate service to all human beings without confessional discrimination.",
+          "Voluntary poverty and dietary simplicity free the seeker from dependence on worldly rulers.",
+          "Open hospitality at the dervish threshold dissolves social hierarchy and sectarian estrangement."
+        ],
+        "manuscriptsTextualHeritage": "Pir Budhan Ali Shah left no authored treatises; his teachings survive through regional Punjabi, Dogri, and Urdu oral traditions, Sikh devotional lore, and custodial administrative records of the Satwari dargah in Jammu.",
+        "philosophicalContributions": [
+          "Articulated a lived praxis of frontier hospitality in which shared sacred space mediates religious plurality.",
+          "Grounded ascetic renunciation (zuhd) in civic accessibility rather than isolated withdrawal."
+        ],
+        "primarySources": [
+          {
+            "citation": "Custodial Waqf and Revenue Endowment Registers of Dargah Pir Budhan Ali Shah, Satwari, Jammu",
+            "note": "Documents historic land grants and continuous shrine maintenance along the Tawi cantonment corridor.",
+            "sourceType": "Archival Endowment Record"
+          },
+          {
+            "citation": "Oral Devotional Narratives of the Satwari Dargah (Punjabi and Dogri Shrine Corpus)",
+            "note": "Preserves interfaith traditions linking the saint to Qadiri asceticism and Sikh-Muslim spiritual fellowship.",
+            "sourceType": "Oral Hagiographical Tradition"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          },
+          {
+            "author": "Sukhdev Singh Charak",
+            "publication": "Light & Life Publishers",
+            "title": "History and Culture of Himalayan States, Vol. IV: Jammu Kingdom",
+            "year": "1980"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Silent and vocal Qadiri dhikr performed during nocturnal vigils at the Satwari retreat.",
+          "Thursday communal langar distribution and simple offerings open to pilgrims of all communities."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional Attribution",
+            "name": "Punjab Qadiri Mashayikh of the Lahore-Multan Frontier",
+            "relationship": "Initiatic Qadiri preceptors prior to his settlement at Satwari, Jammu",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Vernacular Qadiri initiatic transmission extending from seventeenth-century Punjab Qadiri centers into the Jammu Tawi plain at Satwari.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Pir Baba Satwari",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Revered within the vernacular Qadiri devotional network linking Punjab and the Jammu Tawi corridor.",
+          "isDisputed": false,
+          "role": "Ascetic Master",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Pir Budhan Ali Shah",
+      "originalScriptName": "پیر بدھن علی شاہ",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Satwari Dargah Waqf & Custodial Oral Traditions",
+        "Jammu District Gazetteer & Shrine Registers"
+      ],
+      "regionSlug": "pir-panjal-rajouri-poonch",
+      "residenceCenters": [
+        "Satwari, Jammu"
+      ],
+      "shortSummary": "Qadiri ascetic saint of Satwari, Jammu revered across Muslim, Sikh, and Hindu communities for interfaith hospitality.",
+      "slug": "pir-budhan-ali-shah-jammu",
+      "teachingCenters": [
+        "Satwari, Jammu"
+      ],
+      "themes": [
+        "interfaith-dialogue",
+        "waqf-langar-hospitality",
+        "asceticism-renunciation",
+        "contemplation-dhikr"
+      ],
+      "transmissionNotes": [
+        "Transmitted Qadiri devotional ethics from Punjab into the Jammu Tawi plain.",
+        "Preserved in shared Muslim, Sikh, and Dogra oral memory at Satwari dargah."
+      ],
+      "transmissionRoleLabel": "Qadiri Interfaith Sanctuary Master of Jammu",
+      "verificationStatus": "verified_with_disputed_elements"
+    },
+    {
+      "alternateNames": [
+        "Hazrat Baba Jiwan Shah",
+        "Peer Baba Jiwan Shah Jammu"
+      ],
+      "archiveId": "SSC-MPA-0610",
+      "biography": "Nineteenth-century Qadiri saint of the Jammu Tawi corridor whose discipline of silent vigil, nocturnal remembrance, and unreserved charity anchored urban Sufi piety in early Dogra-era Jammu.",
+      "birthPlace": "Punjab-Jammu submontane region (unrecorded in early chronicles)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Dargah Baba Jiwan Shah, Mohalla Baba Jiwan Shah, Old Jammu",
+      "chronologyNote": "Nineteenth-century Qadiri ascetic saint of the Peer Kho and Jammu Tawi corridor noted for silent vigil and open charity during the early Dogra era.",
+      "civilizationalImpacts": [
+        "Gave his name and spiritual ethos to Mohalla Baba Jiwan Shah in the historic urban core of Jammu.",
+        "Sustained non-sectarian poor-relief and weekly devotional gatherings across Dogra-era Jammu society."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1850,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Muraqabah (prolonged contemplative vigil)",
+        "Faqr (voluntary poverty and detachment)",
+        "Sabr and tawakkul amid worldly change",
+        "Inclusive charity across caste and creed"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Baba Jiwan Shah helped anchor an urban ring of Sufi sanctuaries in old Jammu—alongside Peer Mitha and Panch Pir—that softened confessional boundaries in the capital of the Dogra state and embedded Qadiri ethics of quiet charity within neighborhood civic life.",
+        "contemporaryRelevance": "Located in the heart of old Jammu, Dargah Baba Jiwan Shah continues to attract Hindu, Muslim, and Sikh residents of the city for weekly Thursday prayers, charitable distributions, and annual urs commemorations.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Custodial Shrine Tradition",
+            "name": "Mujawiran of Takiya Baba Jiwan Shah",
+            "relationship": "Local Qadiri attendants who maintained the old Jammu shrine and charitable distributions",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Because oral accounts occasionally conflate nineteenth-century ascetics of old Jammu with earlier Mughal-era Qadiri saints such as Peer Mitha, historians date Baba Jiwan Shah primarily through urban neighborhood formation and Dogra-period municipal memory to the mid-nineteenth century.",
+          "historicalEvidence": "Attested by the historic urban topography of Mohalla Baba Jiwan Shah near Purani Mandi and Peer Kho in Jammu, municipal and Auqaf shrine registers, and regional historical surveys of Jammu's pluralistic Sufi shrines.",
+          "philosophicalCommentary": "Illustrates quietist urban Qadiri asceticism, in which silent interior vigilance (muraqabah) coexists with active neighborhood charity amid political transition.",
+          "traditionalNarrative": "Devotional memory depicts Baba Jiwan Shah as an absorbed Qadiri dervish who sat in prolonged silent vigil above the Tawi banks, refused royal gifts, and distributed every coin or food offering before nightfall to widows, orphans, and travelers."
+        },
+        "extendedBiography": "Baba Jiwan Shah (d. c. 1850) was a nineteenth-century Qadiri darwish who settled in the historic urban fabric of Jammu above the Tawi river corridor, near Purani Mandi and Peer Kho. Eschewing courtly patronage during the consolidation of Dogra rule, he practiced rigorous nocturnal vigil, silent meditation, and immediate distribution of every offering received to the destitute.\n\nHis quietist demeanor and open-handed compassion drew artisans, traders, and families from Muslim, Hindu, and Sikh backgrounds, embedding his small takiya within Jammu's shared civic geography alongside older sanctuaries such as Peer Mitha. After his death around mid-century, Mohalla Baba Jiwan Shah grew around his tomb, which continues to host Thursday vigils and annual urs distributions.",
+        "historicalControversies": "Despite demographic upheaval in old Jammu during 1947, local Hindu and Muslim caretakers and Auqaf authorities preserved the dargah from desecration, countering communal polarization through shared neighborhood stewardship.",
+        "majorTeachings": [
+          "Silent watchfulness over the heart (muraqabah) guards the seeker against pride and worldly attachment.",
+          "Offerings brought to a dervish belong by right to the hungry and destitute before sunset.",
+          "Spiritual counsel must remain accessible to ordinary townsfolk irrespective of caste or creed."
+        ],
+        "manuscriptsTextualHeritage": "Baba Jiwan Shah authored no written works; historical knowledge of his ministry rests on Jammu Auqaf records, municipal registers of Mohalla Baba Jiwan Shah, and oral devotional traditions of the Tawi shrine circuit.",
+        "philosophicalContributions": [
+          "Demonstrated how solitary contemplative vigil could sustain an inclusive urban moral commons.",
+          "Maintained the autonomy of Sufi charitable spaces from princely court patronage in nineteenth-century Jammu."
+        ],
+        "primarySources": [
+          {
+            "citation": "Jammu Auqaf Islamia Register of Historic Shrines and Takiyas (Old Jammu Sector)",
+            "note": "Records the endowment plot and custodial administration of Dargah Baba Jiwan Shah in Mohalla Baba Jiwan Shah.",
+            "sourceType": "Archival Administrative Record"
+          },
+          {
+            "citation": "Hashmatullah Khan Lakhnavi, Tarikh-i Jammu wa Riyasat-ha-yi Maftuha (Lucknow, 1939)",
+            "note": "Provides historical context on nineteenth-century Jammu urban administration and sacred topography.",
+            "sourceType": "Regional Historical Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          },
+          {
+            "author": "Sukhdev Singh Charak",
+            "publication": "Light & Life Publishers",
+            "title": "History and Culture of Himalayan States, Vol. V: Jammu Kingdom",
+            "year": "1983"
+          }
+        ],
+        "spiritualPractices": [
+          "Prolonged silent contemplative vigil (muraqabah) and nocturnal Qadiri dhikr.",
+          "Immediate daily redistribution of food and alms to the urban poor without storing provisions."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional Attribution",
+            "name": "Qadiri Masters of the Jammu-Sialkot Corridor",
+            "relationship": "Regional Qadiri initiatic lineage connecting Sialkot and Jammu urban takiyas",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Nineteenth-century Qadiri urban dervish transmission linking the Sialkot-Punjab submontane belt with Peer Kho and old Jammu.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Baba Ji",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Practiced Qadiri ascetic vigil and charity within the urban takiya network of nineteenth-century Jammu.",
+          "isDisputed": false,
+          "role": "Urban Ascetic Master",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Baba Jiwan Shah",
+      "originalScriptName": "بابا جیون شاہ",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Jammu Auqaf & Shrine Endowment Records",
+        "Tarikh-i Jammu (Hashmatullah Khan Lakhnavi)"
+      ],
+      "regionSlug": "pir-panjal-rajouri-poonch",
+      "residenceCenters": [
+        "Old Jammu (Peer Kho and Purani Mandi Corridor)"
+      ],
+      "shortSummary": "Nineteenth-century Qadiri ascetic of old Jammu celebrated for silent vigil, renunciation, and charity along the Tawi.",
+      "slug": "baba-jiwan-shah-jammu",
+      "teachingCenters": [
+        "Mohalla Baba Jiwan Shah, Jammu"
+      ],
+      "themes": [
+        "muraqabah-meditative-vigilance",
+        "asceticism-renunciation",
+        "waqf-langar-hospitality",
+        "interfaith-dialogue"
+      ],
+      "transmissionNotes": [
+        "Represented Qadiri urban asceticism in the Peer Kho and Purani Mandi quarter of Jammu.",
+        "Remembered alongside Peer Mitha in Jammu's nineteenth-century Qadiri shrine network."
+      ],
+      "transmissionRoleLabel": "Qadiri Contemplative Ascetic of Old Jammu",
+      "verificationStatus": "verified_with_disputed_elements"
+    },
+    {
+      "alternateNames": [
+        "Hazrat Sakhi Maidan Pir",
+        "Pir Sakhi Maidan Mendhar",
+        "Sain Sakhi Maidan"
+      ],
+      "archiveId": "SSC-MPA-0611",
+      "biography": "Eighteenth-century Qadiri saint of Sakhi Maidan in Mendhar, Poonch, linked to the Shahdara Sharif spiritual network and revered by Pahari and Gojri communities for open langar hospitality.",
+      "birthPlace": "Punjab-Pothohar Sayyid homeland (migrated to Pir Panjal)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Dargah Sakhi Maidan (Chhota Shahdara), Kalaban-Mendhar, Poonch",
+      "chronologyNote": "Eighteenth-century Qadiri saint of Mendhar in Poonch associated with the Pir Panjal spiritual network of Pir Ghulam Shah Badshah of Shahdara Sharif.",
+      "civilizationalImpacts": [
+        "Established an enduring khanqah and langar refuge for Pahari and Gojri communities in the Mendhar valley.",
+        "Integrated Poonch mountain settlements into the wider Qadiri devotional geography of the Pir Panjal."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1795,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Sakhawat (munificent spiritual hospitality)",
+        "Dhikr-i Qadiri in mountain retreats",
+        "Suhbah and pastoral dispute reconciliation",
+        "Tazkiyah through service to wayfarers"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Sayyid Sakhi Maidan Pir anchored Qadiri institutional presence in southern Poonch, transforming an isolated mountain plateau beside ancient stone ruins into a thriving hub of moral instruction, seasonal pastoral convergence, and charitable feeding across the Mendhar watershed.",
+        "contemporaryRelevance": "Revered as Chhota Shahdara under Jammu and Kashmir Waqf stewardship, the Sakhi Maidan dargah remains one of Poonch district's largest pilgrimage centers, serving Pahari, Gojri, and Kashmiri devotees across the borderlands.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Shrine Tradition",
+            "name": "Khalifas and Sajjada Custodians of Sakhi Maidan Mendhar",
+            "relationship": "Local Qadiri successors who sustained the Mendhar khanqah and langar tradition",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Oral accounts vary on whether Sayyid Sakhi Maidan Pir was an elder spiritual kinsman or a directly commissioned regional associate of Pir Ghulam Shah Badshah of Shahdara Sharif; historians treat both shrines as contemporaneous nodes of late eighteenth-century Qadiri expansion in Rajouri and Poonch.",
+          "historicalEvidence": "Attested by the monumental dargah complex adjacent to the ancient megalithic stone ruins at Sakhi Maidan in Mendhar, Poonch district revenue and waqf records, and regional historiography including Muhammad Din Fauq's Tarikh-i Aqwam-i Poonch.",
+          "philosophicalCommentary": "Embodies the Pir Panjal Qadiri synthesis in which saintly charisma (wilayah) is validated through tangible generosity (sakhawat) and shelter along hazardous mountain corridors.",
+          "traditionalNarrative": "Pahari and Gojri hagiography recounts that the saint settled on a barren plateau near Kalaban, miraculously brought forth water and sustenance for famished herders, and received the endorsement of Pir Ghulam Shah Badshah, earning his threshold the title Chhota Shahdara."
+        },
+        "extendedBiography": "Sayyid Sakhi Maidan Pir (d. c. 1795) was an eighteenth-century Qadiri Sayyid mystic who settled near Kalaban in the Mendhar valley of Poonch, beside ancient stone ruins on a mountain plateau. Associated with the Pir Panjal Qadiri movement around Pir Ghulam Shah Badshah of Shahdara Sharif in Rajouri, he earned the epithet Sakhi for unfailing generosity toward villagers and alpine travelers.\n\nBecause devotees across Poonch and Rajouri viewed his sanctuary as a sister threshold to Shahdara Sharif, his shrine at Sakhi Maidan became widely celebrated as Chhota Shahdara. Through continuous langar service, moral counsel, and clan mediation, his dargah knitted Pahari, Gojri, and Kashmiri communities into a shared Qadiri sacred geography spanning the western Pir Panjal.",
+        "historicalControversies": "Situated near the modern Line of Control in Mendhar, the shrine periodically endured cross-border disruptions after 1947 yet retained deep social authority as a sanctuary of peace and communal solidarity across Poonch.",
+        "majorTeachings": [
+          "Munificence (sakhawat) toward travelers and the poor mirrors Divine mercy in the world.",
+          "Regular congregational remembrance (dhikr) purifies highland communities from clan feuding.",
+          "Spiritual sanctuaries must stand open as neutral refuges of reconciliation and nourishment."
+        ],
+        "manuscriptsTextualHeritage": "Leaving no written compositions, Sayyid Sakhi Maidan Pir's legacy is preserved in Pahari and Gojri devotional narratives, Poonch regional histories, and waqf records of the Chhota Shahdara shrine in Mendhar.",
+        "philosophicalContributions": [
+          "Translated classical Qadiri ideals of wilayah and futuwwah into highland pastoral hospitality institutions.",
+          "Resacralized pre-Islamic mountain ruins within an inclusive Islamic devotional and charitable landscape."
+        ],
+        "primarySources": [
+          {
+            "citation": "Muhammad Din Fauq, Tarikh-i Aqwam-i Poonch (Lahore, 1936)",
+            "note": "Documents the tribal, social, and sacred shrine geography of Mendhar and Poonch across late Mughal, Afghan, and Dogra eras.",
+            "sourceType": "Regional Historical Chronicle"
+          },
+          {
+            "citation": "Waqf and Revenue Settlement Records of Tehsil Mendhar, District Poonch (Sakhi Maidan Endowment)",
+            "note": "Attests historic land grants and pilgrimage administration of Chhota Shahdara.",
+            "sourceType": "Archival Revenue Record"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          },
+          {
+            "author": "K.D. Maini",
+            "publication": "Gulshan Books",
+            "title": "Poonch: The Battlefield of Kashmir",
+            "year": "2012"
+          }
+        ],
+        "spiritualPractices": [
+          "Congregational Qadiri dhikr circles and Thursday vigils at the Mendhar plateau sanctuary.",
+          "Continuous langar hospitality serving mountain herders, pilgrims, and indigent families."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Historical Tradition",
+            "name": "Qadiri Sayyid Network of Shahdara Sharif and Pothohar",
+            "relationship": "Eighteenth-century Qadiri preceptors linked with Pir Sayyid Ghulam Shah Badshah (1733-1808)",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Eighteenth-century Qadiri transmission extending from Pothohar and Shahdara Sharif (Rajouri) into the Mendhar valley of Poonch.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Sakhi Maidan Pir / Chhota Shahdara",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Principal eighteenth-century Qadiri saint of Mendhar linked to the Shahdara Sharif network.",
+          "isDisputed": false,
+          "role": "Regional Qadiri Master",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Sayyid Sakhi Maidan Pir (Chhota Shahdara)",
+      "originalScriptName": "سید سخی میدان پیر (چھوٹا شاہدرہ)",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Tarikh-i Aqwam-i Poonch (Muhammad Din Fauq)",
+        "Shahdara Sharif & Mendhar Qadiri Shrine Traditions"
+      ],
+      "regionSlug": "pir-panjal-rajouri-poonch",
+      "residenceCenters": [
+        "Sakhi Maidan (Kalaban, Mendhar, Poonch)"
+      ],
+      "shortSummary": "Eighteenth-century Qadiri master of Mendhar, Poonch whose Chhota Shahdara shrine anchored Pir Panjal hospitality.",
+      "slug": "sakhi-maidan-pir-mendhar",
+      "teachingCenters": [
+        "Sakhi Maidan, Mendhar (Poonch)"
+      ],
+      "themes": [
+        "waqf-langar-hospitality",
+        "wilayah-sainthood",
+        "contemplation-dhikr",
+        "khanaqah-ribat-institutions"
+      ],
+      "transmissionNotes": [
+        "Connected Mendhar valley to the Qadiri network of Pir Ghulam Shah Badshah at Shahdara Sharif.",
+        "Venerated as Chhota Shahdara within the Pir Panjal Qadiri pilgrimage circuit."
+      ],
+      "transmissionRoleLabel": "Qadiri Master of the Mendhar Pir Panjal Corridor",
+      "verificationStatus": "verified_with_disputed_elements"
+    },
+    {
+      "alternateNames": [
+        "Hazrat Nanga Baji Sahib Malangam",
+        "Sayyid Naziruddin Bukhari",
+        "Baji Sahib Bandipora"
+      ],
+      "archiveId": "SSC-MPA-0612",
+      "biography": "Revered Qadiri-Chishti Sayyid master (c. 1775-1878) of Malangam in Bandipora and the Kupwara highlands who integrated pastoralist Gojri, Pahari, and Kashmiri seekers through ethical reform.",
+      "birthPlace": "Hazara-Punjab Bukhari Sayyid milieu (migrated to north Kashmir)",
+      "birthYear": 1775,
+      "birthYearApprox": true,
+      "burialLocation": "Dargah Hazrat Nanga Baji Sahib, Malangam, Bandipora",
+      "chronologyNote": "Late eighteenth- to nineteenth-century Qadiri-Chishti master (c. 1775-1878 CE) active across Malangam in Bandipora, Kupwara-Lolab, and the alpine pastures of north Kashmir.",
+      "civilizationalImpacts": [
+        "Established enduring spiritual retreats at Malangam in Bandipora and across the Kupwara-Lolab highlands.",
+        "Fostered ethical instruction and social cohesion between settled Kashmiri villagers and Gujjar pastoralists."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/themes",
+          "label": "Core Themes"
+        }
+      ],
+      "deathYear": 1878,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Tajrid (radical detachment from possessions)",
+        "Dual Qadiri-Chishti dhikr and muraqabah",
+        "Sharia fidelity among transhumant communities",
+        "Langar hospitality in alpine pastures"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Hazrat Nanga Baji Sahib created a durable spiritual bridge between the settled Kashmiri peasantry of the Wular-Lolab basin and the transhumant Gujjar-Bakarwal and Pahari communities of the surrounding alpine meadows, embedding Qadiri-Chishti discipline and charitable langar across northern Kashmir.",
+        "contemporaryRelevance": "His central shrine at Malangam in Bandipora and memorial chillagahs across Kupwara, Handwara, and Pahalgam draw tens of thousands of Kashmiri, Gojri, and Pahari devotees annually, sustaining multilingual Sufi fellowship in north Kashmir.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Shajara & Custodial Lineage",
+            "name": "Sayyid Pirzadgan and Khalifas of Malangam and Kupwara",
+            "relationship": "Familial and initiatic successors who maintained his north Kashmir khanqahs and chillagahs",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Outsiders unfamiliar with Gojri-Pahari idiom occasionally misconstrued the vernacular honorific Nanga Baji (the unencumbered elder) as antinomian nudity; custodial shajaras and disciples explicitly clarify that it signified complete material detachment (tajrid) paired with strict adherence to prophetic law.",
+          "historicalEvidence": "Documented through nineteenth-century Bukhari Sayyid genealogical scrolls (shajaras) preserved at Malangam in Bandipora and Kupwara, tomb inscriptions recording his passing around 1295 AH / 1878 CE, and Gojri-Kashmiri biographical compendia of the Jammu and Kashmir Cultural Academy.",
+          "philosophicalCommentary": "Demonstrates mobile pastoralist Sufism in the western Himalayas, adapting classical Qadiri-Chishti retreat (chilla) and companionship (suhbah) to seasonal transhumance between valley floors and high-altitude margs.",
+          "traditionalNarrative": "Hagiographical traditions celebrate his extraordinary longevity exceeding a century, prolonged solitary forty-day retreats (chillas) in snowbound forests of Malangam and Lolab, and miraculous protection of highland flocks and travelers."
+        },
+        "extendedBiography": "Hazrat Sayyid Nazir-ud-Din Bukhari, revered across northern Kashmir as Nanga Baji Sahib (c. 1775-1878), was a Bukhari Sayyid initiated into the Qadiri and Chishti orders who dedicated his long ministry to the mountain valleys of Bandipora, Kupwara, and Lolab. In regional Gojri and Pahari idiom, his epithet denoted complete detachment from worldly wealth, pairing strict prophetic law with austere retreats.\n\nMoving seasonally between Malangam in Bandipora, the Erin watershed, and the pastures of Kupwara and Pahalgam, he instructed mobile Gujjar-Bakarwal herders alongside settled Kashmiri cultivators. His network of retreats and successors institutionalized open langar kitchens, liturgical literacy, and inter-clan mediation across north Kashmir's frontier highlands.",
+        "historicalControversies": "No major doctrinal controversies attached to his ministry, though twentieth-century scripturalist preachers occasionally debated customary urs gatherings at highland chillagahs, which custodial scholars defended on classical Qadiri-Chishti grounds of dhikr and charity.",
+        "majorTeachings": [
+          "True renunciation (tajrid) divests the heart of greed while upholding every obligation of prophetic law.",
+          "Spiritual guidance must travel to marginalized mountain herders rather than remaining confined to urban madrasas.",
+          "Shared remembrance and communal meals unite diverse linguistic communities into a single moral brotherhood."
+        ],
+        "manuscriptsTextualHeritage": "While Sayyid Nazir-ud-Din Bukhari left no authored books, manuscript shajaras of his Qadiri-Chishti chain and Bukhari Sayyid pedigree are preserved by his custodial descendants in Malangam (Bandipora) and Kupwara alongside Gojri manqabat poetry composed in his honor.",
+        "philosophicalContributions": [
+          "Adapted khanqah pedagogy to transhumant alpine ecology across north Kashmir's mountain passes.",
+          "Synthesized Qadiri legal sobriety with Chishti devotional warmth and open-table hospitality."
+        ],
+        "primarySources": [
+          {
+            "citation": "Shajara-i Nasab wa Ijazat-nama of Hazrat Sayyid Nazir-ud-Din Bukhari (Malangam Custodial Archive, Bandipora)",
+            "note": "Preserves his Bukhari Sayyid genealogy and Qadiri-Chishti initiatic chain.",
+            "sourceType": "Manuscript Genealogical Scroll"
+          },
+          {
+            "citation": "Tadhkira-i Auliya-i Gujjar wa Pahari (Gojri Research Archive, J&K Academy of Art, Culture and Languages)",
+            "note": "Compiles nineteenth-century biographical traditions and discipleship networks of Nanga Baji Sahib across Bandipora and Kupwara.",
+            "sourceType": "Regional Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Javaid Rahi",
+            "publication": "J&K Academy of Art, Culture and Languages",
+            "title": "The Gujjars of Jammu and Kashmir (Tribal Research Series)",
+            "year": "2011"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Forty-day solitary alpine retreats (chilla-nashini) in mountain forests of Malangam, Kupwara, and Pahalgam.",
+          "Congregational Qadiri-Chishti dhikr circles paired with open langar distributions during seasonal pastoral migrations."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Manuscript Shajara",
+            "name": "Qadiri-Chishti Bukhari Mashayikh of Hazara and Punjab",
+            "relationship": "Initiatic masters who conferred Qadiri and Chishti khilafat prior to his north Kashmir mission",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Qadiri-Bukhari initiatic line transmitted from Punjab-Hazara Sayyid masters into Malangam (Bandipora) and Kupwara-Lolab.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          },
+          {
+            "chainSummary": "Chishti initiatic transmission conferred alongside Qadiri khilafat and propagated among north Kashmir highland khalifas.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Chishtiyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Nanga Baji Sahib",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Primary initiatic affiliation transmitted through his Bukhari Sayyid khalifas in Bandipora and Kupwara.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Co-transmitted Chishti contemplative and langar practices across north Kashmir highland retreats.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "chishtiyya"
+        }
+      ],
+      "name": "Hazrat Sayyid Nazir-ud-Din Bukhari (Nanga Baji Sahib)",
+      "originalScriptName": "حضرت سید نظیر الدین بخاری (ننگا باجی صاحب)",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Tadhkira-i Auliya-i Gujjar (Regional Tazkira Corpus)",
+        "Malangam & Kupwara Shrine Shajara Manuscripts"
+      ],
+      "regionSlug": "kupwara-lolab",
+      "residenceCenters": [
+        "Malangam, Bandipora",
+        "Kupwara-Lolab Highlands"
+      ],
+      "shortSummary": "Qadiri-Chishti master of Malangam and Kupwara who guided Kashmiri, Gojri, and Pahari communities across north Kashmir.",
+      "slug": "nanga-baji-sahib-bandipora",
+      "teachingCenters": [
+        "Malangam, Bandipora",
+        "Kupwara and Lolab Pastures"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "waqf-langar-hospitality",
+        "asceticism-renunciation",
+        "khalwah-spiritual-retreat"
+      ],
+      "transmissionNotes": [
+        "Initiated Kashmiri, Gojri, and Pahari khalifas across Bandipora, Kupwara, and Lolab.",
+        "Transmitted Bukhari Sayyid Qadiri-Chishti discipline along seasonal mountain routes."
+      ],
+      "transmissionRoleLabel": "Qadiri-Chishti Highland Master of North Kashmir",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Baba Ji Sahib Larvi",
+        "Hazrat Mian Nizam-ud-Din Larvi",
+        "Mian Nizamuddin Kiyanvi Wangath"
+      ],
+      "archiveId": "SSC-MPA-0613",
+      "biography": "Preeminent Naqshbandi-Mujaddidi and Qadiri master (1833-1926) who established the Wangath khanqah in Kangan, uniting Kashmiri, Gojri, and Pahari communities through spiritual discipline and langar.",
+      "birthPlace": "Kiyani, Kaghan-Hazara Highlands",
+      "birthYear": 1833,
+      "birthYearApprox": false,
+      "burialLocation": "Dargah Baba Nagri, Wangath, Kangan (Ganderbal, Kashmir)",
+      "chronologyNote": "Documented life dates 1833-1926 CE; born in Kiyani (Kaghan-Hazara frontier) and settled at Baba Nagri, Wangath in Kangan (Sindh Valley, Lar pargana, Kashmir) in the late nineteenth century.",
+      "civilizationalImpacts": [
+        "Transformed Baba Nagri in Wangath into Kashmir's premier multi-ethnic Naqshbandi khanqah and free kitchen.",
+        "Spearheaded religious literacy, dispute arbitration, and social uplift among Gujjar and Kashmiri communities."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/themes",
+          "label": "Core Themes"
+        }
+      ],
+      "deathYear": 1926,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Naqshbandi-Mujaddidi silent dhikr-i qalbi",
+        "Ittiba-i Sunnah (strict prophetic emulation)",
+        "Waqf langar as egalitarian spiritual service",
+        "Islah-i Muashara (pastoral moral reform)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Mian Nizam-ud-Din Kiyanvi established one of modern Kashmir's most influential Sufi institutions at Baba Nagri, Wangath. By uniting Kashmiri valley inhabitants with Gujjar, Bakarwal, and Pahari highland populations within a disciplined Naqshbandi-Mujaddidi moral community, he catalyzed enduring educational, social, and ethical renewal across the Sindh Valley and Pir Panjal.",
+        "contemporaryRelevance": "His annual June urs at Baba Nagri in Wangath (Kangan) remains one of the largest multi-ethnic spiritual gatherings in Jammu and Kashmir, continuing his uninterrupted daily langar and civic arbitration legacy under Larvi custodial leadership.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Historically Attested",
+            "name": "Mian Muhammad Ubaidullah Larvi",
+            "relationship": "Son, chief disciple, and Sajjada Nashin at Baba Nagri, Wangath (1893-1976)",
+            "slug": "mian-ubaidullah-larvi"
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "While popular hagiography emphasizes miraculous healing and clairvoyance (kashf) at Baba Nagri, the preserved Larvi malfuzat consistently subordinate thaumaturgy to Mujaddidi legal sobriety, silent dhikr, and practical service to the poor.",
+          "historicalEvidence": "Thoroughly documented through dated Persian and Urdu letters, the Wangath khanqah archives, his son Mian Ubaidullah Larvi's Asrar-i Larvi and Malfuzat-i Nizamiyya, state revenue records of Kangan (Lar pargana), and modern academic studies of Kashmiri and Gojri Sufism.",
+          "philosophicalCommentary": "Represents a classic Mujaddidi institutional synthesis on the Himalayan frontier: combining silent meditative interiority (khalwat dar anjuman) with large-scale communal hospitality and grassroots social reform.",
+          "traditionalNarrative": "Devotional accounts relate how his murshid Hazrat Mian Abdullah directed him in a vision toward a secluded forested spur above Wangath in the Sindh Valley, where his solitary prayer mat swiftly blossomed into Baba Nagri's vast sanctuary of spiritual healing and continuous feeding."
+        },
+        "extendedBiography": "Mian Nizam-ud-Din Kiyanvi (1833-1926), venerated as Baba Ji Sahib Larvi, was born in the Kaghan-Hazara highlands and trained in the Naqshbandi-Mujaddidi, Qadiri, and Chishti lineages under Hazrat Mian Abdullah. Directed by his preceptor to serve the communities of Kashmir, he settled at Baba Nagri in Wangath, Kangan—within historical Lar pargana—where he established a permanent khanqah and continuous langar.\n\nCombining Mujaddidi contemplative sobriety and silent heart-remembrance with tireless outreach, Baba Ji Sahib Larvi bridged settled Kashmiri villagers and transhumant Gujjar-Bakarwal and Pahari communities. Until his death in June 1926, he mediated clan disputes, promoted religious literacy, and built an enduring institution that remains a major Himalayan pilgrimage center.",
+        "historicalControversies": "Baba Ji Sahib Larvi avoided sectarian polemics, gently reforming un-Islamic tribal customs and blood feuds through persuasive suhbah and prophetic ethics rather than confrontational takfir, thereby earning wide respect across Sunni scholarly and Sufi circles in Kashmir.",
+        "majorTeachings": [
+          "Steadfast adherence to the Prophetic Sunnah is the sole reliable measure of spiritual attainment.",
+          "Silent remembrance of the heart (dhikr-i khafi) keeps the believer inwardly anchored in God amid worldly labor.",
+          "Feeding the hungry and reconciling estranged neighbors are indispensable duties of the Sufi khanqah."
+        ],
+        "manuscriptsTextualHeritage": "Baba Ji Sahib Larvi taught orally in Gojri, Pahari, Punjabi, and Persian; his discourses, letters, and initiatic shajaras were systematically recorded and preserved at Wangath by his son Mian Muhammad Ubaidullah Larvi in Asrar-i Larvi and Malfuzat-i Nizamiyya.",
+        "philosophicalContributions": [
+          "Demonstrated how Naqshbandi-Mujaddidi orthodoxy could integrate mobile pastoral tribes without erasing vernacular cultural identity.",
+          "Institutionalized the khanqah langar as an instrument of rural conflict resolution and egalitarian welfare in modern Kashmir."
+        ],
+        "primarySources": [
+          {
+            "citation": "Mian Muhammad Ubaidullah Larvi, Asrar-i Larvi / Malfuzat-i Nizamiyya (Wangath Khanqah Archive / Srinagar Printings)",
+            "note": "Primary biographical record and collected spiritual discourses of Mian Nizam-ud-Din Kiyanvi compiled by his son and successor.",
+            "sourceType": "Malfuzat & Biographical Tazkira"
+          },
+          {
+            "citation": "Shajara-i Tayyiba Silsila-i Aliyya Naqshbandiyya-Mujaddidiyya-Larviyya (Baba Nagri Archive, Wangath)",
+            "note": "Documents his unbroken initiatic chain through Hazrat Mian Abdullah into the Mujaddidi and Qadiri lineages.",
+            "sourceType": "Initiatic Genealogy"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          },
+          {
+            "author": "Javaid Rahi",
+            "publication": "J&K Academy of Art, Culture and Languages",
+            "title": "Gujjar Shinaasi aur Gojri Adab",
+            "year": "2012"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Naqshbandi-Mujaddidi silent heart-remembrance (dhikr-i qalbi), muraqabah of the subtle centers (lataif), and khatm-i khwajagan.",
+          "Uninterrupted daily communal langar and personal suhbah assemblies open to highland and valley seekers alike."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Historically Attested",
+            "name": "Hazrat Mian Abdullah Sahib (Baba Ji Sahib)",
+            "relationship": "Principal Naqshbandi-Mujaddidi, Qadiri, and Chishti preceptor in the Hazara-Rajouri network",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Naqshbandi-Mujaddidi transmission from Hazrat Ahmad Sirhindi through Punjab and Hazara masters to Hazrat Mian Abdullah and Mian Nizam-ud-Din Kiyanvi at Wangath.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Naqshbandiyya-Mujaddidiyya"
+          },
+          {
+            "chainSummary": "Co-transmitted Qadiri ijazah conferred by Hazrat Mian Abdullah and maintained within the Larvi custodial seat at Baba Nagri.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Baba Ji Sahib Larvi",
+      "isFounder": true,
+      "lineages": [
+        {
+          "affiliationNote": "Founder of the Larvi Naqshbandi khanqah at Baba Nagri, Wangath in Kashmir's Sindh Valley.",
+          "isDisputed": false,
+          "role": "Regional Lineage Founder",
+          "slug": "naqshbandiyya"
+        },
+        {
+          "affiliationNote": "Practiced and transmitted Mujaddidi contemplative method and Sunnah-centered reform.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "mujaddidiyya"
+        },
+        {
+          "affiliationNote": "Held concurrent Qadiri authorization transmitted to his Wangath successors.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Mian Nizam-ud-Din Kiyanvi (Baba Ji Sahib Larvi)",
+      "originalScriptName": "میاں نظام الدین کیانوی (بابا جی صاحب لاروی)",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Malfuzat-i Nizamiyya / Asrar-i Larvi (Wangath Corpus)",
+        "Shajara-i Tayyiba Naqshbandiyya-Larviyya"
+      ],
+      "regionSlug": "ganderbal-kangan",
+      "residenceCenters": [
+        "Kiyani (Hazara)",
+        "Baba Nagri, Wangath (Kangan, Ganderbal)"
+      ],
+      "shortSummary": "Naqshbandi-Mujaddidi and Qadiri master who founded the Wangath khanqah and langar in Kashmir's Sindh Valley.",
+      "slug": "mian-nizamuddin-larvi",
+      "teachingCenters": [
+        "Baba Nagri, Wangath (Kangan, Ganderbal)"
+      ],
+      "themes": [
+        "waqf-langar-hospitality",
+        "social-reform-justice",
+        "silsila-lineage-transmission",
+        "contemplation-dhikr",
+        "khanaqah-ribat-institutions"
+      ],
+      "transmissionNotes": [
+        "Initiated by Mian Abdullah Sahib into the Naqshbandi-Mujaddidi, Qadiri, and Chishti paths.",
+        "Founded the Larvi hereditary and initiatic seat at Baba Nagri, Wangath in Kangan."
+      ],
+      "transmissionRoleLabel": "Founder of the Naqshbandi-Mujaddidi Larvi Seat at Wangath",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Hazrat Mian Ubaidullah Larvi",
+        "Baba Ji Mian Ubaidullah Sahib Wangath"
+      ],
+      "archiveId": "SSC-MPA-0614",
+      "biography": "Son and successor of Mian Nizam-ud-Din Larvi at Wangath (1893-1976), celebrated as a Naqshbandi-Qadiri custodian, Gojri and Persian mystical poet, and compiler of the Larvi malfuzat corpus.",
+      "birthPlace": "Wangath, Lar (Kangan, Kashmir)",
+      "birthYear": 1893,
+      "birthYearApprox": false,
+      "burialLocation": "Dargah Baba Nagri, Wangath, Kangan (Ganderbal, Kashmir)",
+      "chronologyNote": "Documented life dates 1893-1976 CE; succeeded his father Mian Nizam-ud-Din Kiyanvi as Sajjada Nashin of Baba Nagri, Wangath (Kangan, Ganderbal) in 1926 and served for five decades.",
+      "civilizationalImpacts": [
+        "Elevated Gojri alongside Persian and Urdu as a literary vehicle for Naqshbandi mystical poetry in Kashmir.",
+        "Guided the Wangath khanqah through Partition-era upheavals while expanding educational and social welfare."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1976,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Suhbah and rabita in Naqshbandi pedagogy",
+        "Vernacular Gojri and Persian Sufi didactics",
+        "Adab al-Khidmah (ethics of langar stewardship)",
+        "Preservation of malfuzat spiritual memory"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authenticated",
+            "genre": "Malfuzat & Hagiographical Biography",
+            "note": "Codifies the spiritual biography, teachings, and Naqshbandi-Qadiri lineage of Mian Nizam-ud-Din Kiyanvi (Baba Ji Sahib Larvi).",
+            "originalTitle": "اسرار لاروی / ملفوظات نظامیہ",
+            "title": "Asrar-i Larvi (Malfuzat-i Nizamiyya)"
+          },
+          {
+            "attributionStatus": "Authenticated",
+            "genre": "Mystical Poetry (Persian & Gojri Kalam)",
+            "note": "Devotional ghazals, naat, and didactic Sufi verse composed in Persian and Gojri for disciples across Kashmir and the Pir Panjal.",
+            "originalTitle": "کلام عبید اللہ لاروی",
+            "title": "Kalam-i Ubaidullah Larvi (Persian and Gojri Sufi Verse)"
+          }
+        ],
+        "civilizationalInfluence": "Mian Muhammad Ubaidullah Larvi transformed the Wangath khanqah from a charismatic pioneer settlement into an enduring twentieth-century textual, literary, and philanthropic institution. His bilingual Persian and Gojri writings gave Himalayan pastoral communities a prestigious written Sufi voice while cementing communal harmony across the Sindh Valley.",
+        "contemporaryRelevance": "His malfuzat compilations and Gojri mystical lyrics remain foundational texts in Gojri literary history studied by the Jammu and Kashmir Academy of Art, Culture and Languages, while the Wangath seat continues to flourish under his descendants.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Historically Attested",
+            "name": "Mian Bashir Ahmad Larvi (1923-2021)",
+            "relationship": "Son, spiritual khalifa, Gojri scholar, and successor as Sajjada Nashin of Baba Nagri, Wangath",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Commentators discuss the interplay between traditional khanqah spiritual authority and mid-twentieth-century civic advocacy for educational and social rights among Jammu and Kashmir's Gujjars, though Larvi textual sources frame social uplift as a direct extension of Sufi khidmat-i khalq.",
+          "historicalEvidence": "Fully attested by published editions and manuscripts of his Persian, Urdu, and Gojri works, contemporary twentieth-century Kashmiri press and state records, academy literary histories, and dated tomb inscriptions at Baba Nagri (d. 1976).",
+          "philosophicalCommentary": "Illustrates the twentieth-century vernacularization of Persianate Naqshbandi metaphysics into Gojri poetic idiom without sacrificing classical Mujaddidi doctrinal rigor.",
+          "traditionalNarrative": "Disciples across Kashmir, Rajouri, Poonch, and Hazara revere him as the wise custodian who sheltered thousands of displaced and vulnerable families during the 1947 crisis and illuminated rural gatherings with soul-stirring Gojri and Persian kalam."
+        },
+        "extendedBiography": "Mian Muhammad Ubaidullah Larvi (1893-1976) was the son, principal disciple, and spiritual successor of Mian Nizam-ud-Din Kiyanvi at Baba Nagri, Wangath in Kangan. Educated in classical Arabic, Persian, Hadith, and Naqshbandi-Mujaddidi contemplative discipline, he assumed the office of Sajjada Nashin in 1926 and stewarded the Sindh Valley khanqah and its vast charitable langar for half a century.\n\nA gifted scholar-poet, he compiled the teachings of the Wangath masters in Asrar-i Larvi and composed devotional verse in Persian and Gojri that enriched Himalayan vernacular Sufi literature. Navigating mid-twentieth-century dislocations across Jammu and Kashmir, he championed communal harmony, schooling for pastoral youth, and ethical reform before passing the seat to Mian Bashir Ahmad Larvi.",
+        "historicalControversies": "During the turbulent political realignments of 1947 and subsequent decades in Jammu and Kashmir, Mian Ubaidullah Larvi steadfastly resisted communal violence and sectarian fragmentation, insisting that the Baba Nagri khanqah remain a sanctuary of peace and moral education above partisan strife.",
+        "majorTeachings": [
+          "Spiritual lineage custody requires both inward contemplative fidelity and outward literary and educational stewardship.",
+          "Vernacular mother tongues such as Gojri carry the same capacity as classical Persian to awaken divine love and ethical refinement.",
+          "Service at the khanqah table (langar) and modern schooling together uplift marginalized communities."
+        ],
+        "manuscriptsTextualHeritage": "The Baba Nagri library at Wangath preserves Mian Ubaidullah Larvi's autograph Persian, Urdu, and Gojri manuscripts, correspondence with scholars across Kashmir and Punjab, and printed editions of Asrar-i Larvi and his poetic kalam edited by Mian Bashir Ahmad Larvi and Gojri literary scholars.",
+        "philosophicalContributions": [
+          "Bridged late Persianate Sufi literary culture in Kashmir with modern Gojri vernacular mystical poetics and systematized the oral malfuzat of Wangath.",
+          "Integrated traditional khanqah waqf hospitality with modern educational advocacy for transhumant communities."
+        ],
+        "primarySources": [
+          {
+            "citation": "Mian Muhammad Ubaidullah Larvi, Asrar-i Larvi (Baba Nagri, Wangath / Srinagar)",
+            "note": "Authored biographical and doctrinal treatise recording the Wangath Naqshbandi-Qadiri teachings.",
+            "sourceType": "Authored Sufi Text"
+          },
+          {
+            "citation": "Mian Bashir Ahmad Larvi (ed.), Kalam wa Halat-i Hazrat Mian Ubaidullah Larvi (Srinagar: Larvi Publications / JKAACL)",
+            "note": "Preserves his Persian and Gojri mystical verse alongside family archival documentation.",
+            "sourceType": "Edited Primary Collection"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Javaid Rahi",
+            "publication": "J&K Academy of Art, Culture and Languages",
+            "title": "Gojri Adab ka Tarikhi Mutala (Historical Study of Gojri Literature)",
+            "year": "2014"
+          },
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          }
+        ],
+        "spiritualPractices": [
+          "Naqshbandi-Mujaddidi silent dhikr, khatm-i khwajagan, and instructional suhbah circles at Baba Nagri.",
+          "Recitation of didactic Persian and Gojri Sufi verse paired with year-round waqf langar service."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Historically Attested",
+            "name": "Mian Nizam-ud-Din Kiyanvi (Baba Ji Sahib Larvi)",
+            "relationship": "Father, primary Naqshbandi-Mujaddidi and Qadiri murshid, and predecessor at Wangath (1833-1926)",
+            "slug": "mian-nizamuddin-larvi"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Direct filial and initiatic Naqshbandi-Mujaddidi transmission from Mian Nizam-ud-Din Kiyanvi to Mian Muhammad Ubaidullah Larvi at Baba Nagri, Wangath (1926-1976).",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Naqshbandiyya-Mujaddidiyya"
+          },
+          {
+            "chainSummary": "Concurrent Qadiri khilafat transmitted from Mian Nizam-ud-Din Kiyanvi to Mian Muhammad Ubaidullah Larvi and onward to Mian Bashir Ahmad Larvi.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Hazrat Baba Ji Mian Ubaidullah Sahib",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Second Sajjada Nashin and literary codifier of the Larvi Naqshbandi seat at Wangath (1926-1976).",
+          "isDisputed": false,
+          "role": "Lineage Custodian & Sajjada Nashin",
+          "slug": "naqshbandiyya"
+        },
+        {
+          "affiliationNote": "Maintained Mujaddidi contemplative instruction and Sunnah-based ethical pedagogy in the Sindh Valley.",
+          "isDisputed": false,
+          "role": "Lineage Custodian",
+          "slug": "mujaddidiyya"
+        },
+        {
+          "affiliationNote": "Co-custodian of the Larvi Qadiri initiatic authorization at Baba Nagri, Wangath.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Mian Muhammad Ubaidullah Larvi",
+      "originalScriptName": "میاں محمد عبید اللہ لاروی",
+      "periodSlug": "contemporary",
+      "primarySourcesBrief": [
+        "Asrar-i Larvi / Malfuzat-i Nizamiyya",
+        "Kalam-i Ubaidullah Larvi (Persian & Gojri Verse)"
+      ],
+      "regionSlug": "ganderbal-kangan",
+      "residenceCenters": [
+        "Baba Nagri, Wangath (Kangan, Ganderbal)"
+      ],
+      "shortSummary": "Naqshbandi-Qadiri custodian of Wangath, Gojri and Persian Sufi poet, and successor of Mian Nizam-ud-Din Larvi.",
+      "slug": "mian-ubaidullah-larvi",
+      "teachingCenters": [
+        "Baba Nagri, Wangath (Kangan, Ganderbal)"
+      ],
+      "themes": [
+        "vernacular-mystical-literature",
+        "waqf-langar-hospitality",
+        "silsila-lineage-transmission",
+        "poetry-artistic-expression",
+        "education-knowledge-preservation"
+      ],
+      "transmissionNotes": [
+        "Succeeded Mian Nizam-ud-Din Kiyanvi as Sajjada Nashin of Wangath in June 1926.",
+        "Codified the Larvi malfuzat and transmitted khilafat to Mian Bashir Ahmad Larvi."
+      ],
+      "transmissionRoleLabel": "Naqshbandi-Qadiri Custodian & Gojri-Persian Poet of Wangath",
+      "verificationStatus": "verified"
+    }
+  ]
+}

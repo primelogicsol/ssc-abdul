@@ -1,0 +1,964 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Baba Dawood Batamaloo",
+        "Hazrat Batamaloo Sahib",
+        "Shaykh Dawood Sahib Batamaloo"
+      ],
+      "archiveId": "SSC-MPA-0597",
+      "biography": "Baba Dawood Sahib Batamaloo (d. c. 1692) was a revered Kashmiri Sufi saint in Mughal-era Srinagar, celebrated for sustaining communal kitchens and embodying Suhrawardi-Rishi humility.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Batamaloo, Srinagar, Kashmir",
+      "chronologyNote": "Beloved seventeenth-century Kashmiri Sufi saint of Srinagar after whom the historic Batamaloo quarter is named, renowned for public feeding (amal/batta) and humility, documented in Waqiat-i Kashmir and Tarikh-i Hasan",
+      "civilizationalImpacts": [
+        "Gave his title Batamaloo (the rice-feeding ascetic) to a major historic urban quarter of Srinagar",
+        "Institutionalized non-sectarian public feeding (langar) during recurrent seventeenth-century famines",
+        "Bridged urban Suhrawardi etiquette with indigenous Kashmiri Rishi ascetic service to the destitute"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1692,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Sacred hospitality and communal feeding (batta)",
+        "Self-effacing service to creation (khidmat-i khalq)",
+        "Suhrawardi-Rishi synthesis of urban adab",
+        "Contentment and voluntary poverty (faqr)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "His shrine and charitable kitchen permanently shaped the urban geography of western Srinagar, lending the name Batamaloo (from Kashmiri batta, cooked rice, and mal, affectionate ascetic father) to one of the city's primary quarters and embedding famine-relief hospitality into Kashmiri civic culture.",
+        "contemporaryRelevance": "Remains a living focal point of Srinagar's sacred topography and annual urs observances, exemplifying Sufi ethics of food security, civic compassion, and humble service across social divisions.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Persianate biographical and shrine custodian records",
+            "name": "Local attendants of the Batamaloo langar sanctuary",
+            "relationship": "Hospice disciples and kitchen stewards",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Some popular accounts affiliate him primarily with indigenous Rishi circles, whereas Persianate tadhkiras link his formal training to Srinagar's Suhrawardi milieu under the Makhdumi network.",
+          "historicalEvidence": "Documented by Khwaja Muhammad Azam Dedamari in Waqiat-i Kashmir and Pir Ghulam Hasan Khuihami in Tarikh-i Hasan (Vol. III, Asrar al-Akhyar) as a seventeenth-century Srinagar saint whose shrine in Batamaloo became an enduring urban landmark.",
+          "philosophicalCommentary": "Represents the practical translation of Kashmiri Sufi metaphysics into everyday alimentary charity, treating feeding the hungry as an act of direct spiritual remembrance.",
+          "traditionalNarrative": "Oral Kashmiri memory celebrates miraculous distributions of cooked rice (batta) from an inexhaustible earthen pot to starving townspeople and travelers regardless of creed."
+        },
+        "extendedBiography": "Baba Dawood Sahib Batamaloo (d. c. 1692 CE) flourished in seventeenth-century Mughal Srinagar, where he harmonized classical Suhrawardi discipline with the egalitarian ethos of the Kashmiri Rishi movement. Trained within the spiritual orbit of Srinagar's Makhdumi-Suhrawardi tradition, he eschewed elite courtly patronage to establish a humble sanctuary on the western marshy outskirts of the capital, dedicating his daily routine to feeding the indigent, wayfarers, and famine-stricken laborers.\n\nBecause of his tireless distribution of cooked rice—known in Kashmiri as batta—townspeople affectionately called him Batamaloo ('Father of Rice'), an epithet that permanently named the surrounding Srinagar neighborhood. Recorded in Dedamari's Waqiat-i Kashmir and Khuihami's Tarikh-i Hasan, his legacy exemplifies civic Sufism grounded in adab, humility, and public welfare.",
+        "historicalControversies": "No doctrinal controversies surround his life; minor historiographical variation exists only regarding the exact date of his death in the late reign of Aurangzeb and the relative weight of his formal Suhrawardi versus informal Rishi initiations.",
+        "majorTeachings": [
+          "Feeding the hungry surpasses ostentatious supererogatory asceticism in drawing the heart near to God",
+          "True spiritual etiquette (adab) requires concealing one's own hunger while relieving the distress of neighbors",
+          "Manual labor and stewardship of a public kitchen purify the lower self (nafs) from pride"
+        ],
+        "manuscriptsTextualHeritage": "Baba Dawood Sahib left no authored treatises; his biographical notices, sayings, and funerary chronograms survive in eighteenth- and nineteenth-century Persianate Kashmiri compendia, notably Dedamari's Waqiat-i Kashmir, Khuihami's Asrar al-Akhyar, and Miskin's Tarikh-i Kabir-i Kashmir.",
+        "philosophicalContributions": [
+          "Articulated an embodied ethics of alimentary hospitality uniting Suhrawardi communal rule with Kashmiri Rishi compassion",
+          "Reframed urban saintly authority around civic relief rather than scholastic polemic or courtly proximity"
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (1747 CE), notices on seventeenth-century Srinagar saints",
+            "note": "Early eighteenth-century Persian chronicle recording Srinagar's Mughal-era spiritual figures",
+            "sourceType": "Persian historical chronicle and tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (late 19th c.)",
+            "note": "Comprehensive biographical entry detailing his Batamaloo sanctuary and public feeding tradition",
+            "sourceType": "Persian hagiographical compendium"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (1902 CE)",
+            "note": "Corroborates shrine topography and popular Kashmiri etymology of Batamaloo",
+            "sourceType": "Persian biographical history"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Vidya Bhavan / Goodword Books",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Continuous operation of a free communal rice kitchen (langar/batta) as contemplative service",
+          "Nocturnal dhikr vigils paired with daytime humility and silent manual stewardship"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional Kashmiri tadhkira attribution",
+            "name": "Seventeenth-century Makhdumi-Suhrawardi masters of Koh-i Maran, Srinagar",
+            "relationship": "Formative Suhrawardi spiritual training",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Makhdumi-Suhrawardi urban transmission of Srinagar converging with Kashmiri Rishi service ethics in seventeenth-century Batamaloo",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Suhrawardiyya and Rishi-Kashmiriyya synthesis"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Batamaloo Sahib",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Trained within Srinagar's seventeenth-century Suhrawardi khanaqah milieu",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "suhrawardiyya"
+        },
+        {
+          "affiliationNote": "Adopted indigenous Kashmiri Rishi ethos of ascetic hospitality and non-harm",
+          "isDisputed": false,
+          "role": "Ascetic Exemplar",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Dawood Sahib Batamaloo",
+      "originalScriptName": "بابا داؤد صاحب بٹہ ملو",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Batamaloo, Srinagar"
+      ],
+      "shortSummary": "Seventeenth-century Srinagar Sufi master of public hospitality after whom the historic Batamaloo quarter is named.",
+      "slug": "baba-dawood-batamaloo",
+      "teachingCenters": [
+        "Batamaloo, Srinagar"
+      ],
+      "themes": [
+        "waqf-langar-hospitality",
+        "adab-spiritual-etiquette",
+        "tazkiyah-purification",
+        "rishi-ecological-asceticism"
+      ],
+      "transmissionNotes": [
+        "Linked Srinagar's Makhdumi-Suhrawardi urban discipline with Kashmiri Rishi public service",
+        "Established the enduring Batamaloo sanctuary and charitable kitchen tradition in Srinagar"
+      ],
+      "transmissionRoleLabel": "Suhrawardi-Rishi Master of Sacred Hospitality",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mir Jan Qadiri Srinagari",
+        "Hazrat Sayyid Mir Jan Qadiri"
+      ],
+      "archiveId": "SSC-MPA-0598",
+      "biography": "Sayyid Mir Jan Qadiri (d. c. 1720) was an influential Qadiri lineage custodian in Srinagar who consolidated the spiritual heritage of Sayyid Nimatullah Shah Qadiri during late Mughal rule.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Qadiri master in Srinagar continuing Sayyid Nimatullah Shah Qadiri transmission in late Mughal Kashmir, recorded in Waqiat-i Kashmir and Tarikh-i Hasan",
+      "civilizationalImpacts": [
+        "Sustained the Nimatullahi-Qadiri initiatic network in Srinagar across the late Mughal transition",
+        "Stabilized urban Qadiri dhikr assemblies and ethical mentorship during early eighteenth-century unrest",
+        "Bridged seventeenth-century migrant Sayyid Qadiri masters with native Kashmiri scholarly families"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/periods",
+          "label": "Historical Periods"
+        }
+      ],
+      "deathYear": 1720,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Qadiri fidelity to Prophetic sunna and sharia",
+        "Audible communal remembrance (dhikr-i jahr)",
+        "Custodianship of initiatic lineage (amanat-i silsila)",
+        "Purification of intention (ikhlas) in companionship"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Anchored the institutional continuity of the Qadiriyya in Srinagar between its late sixteenth- and seventeenth-century introduction and its major eighteenth-century expansion across Khanyar and downtown Srinagar neighborhoods.",
+        "contemporaryRelevance": "Illustrates how local Sayyid lineage custodians domesticated transnational Qadiri chains within Kashmir's Persianate urban scholarly culture.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Tadhkira attestation in Waqiat-i Kashmir and Tarikh-i Hasan",
+            "name": "Eighteenth-century Srinagar Qadiri initiates and khanaqah successors",
+            "relationship": "Initiatic disciples in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Later family genealogies occasionally conflate several eighteenth-century Mir Jan figures in Srinagar and Peshawar, requiring careful cross-checking with Dedamari's mid-eighteenth-century notice.",
+          "historicalEvidence": "Attested in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir (composed 1747 CE, within living memory of his passing) and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan as an upright Qadiri transmitter in late Mughal Srinagar.",
+          "philosophicalCommentary": "Exemplifies the sober juristic-mystical equilibrium characteristic of Kashmiri Qadiri circles during the post-Aurangzeb Mughal provincial era.",
+          "traditionalNarrative": "Venerated in Srinagar's shrine memory for unfailing nocturnal litanies, quiet arbitration of neighborhood disputes, and steadfast preservation of ancestral Qadiri relics and ijazas."
+        },
+        "extendedBiography": "Sayyid Mir Jan Qadiri (d. c. 1720 CE) served as a key lineage custodian of the Qadiriyya order in Srinagar during the closing decades of Mughal administration in Kashmir. Standing in the spiritual succession deriving from Sayyid Nimatullah Shah Qadiri—one of the foundational transmitters who established the Qadiri path in the Kashmir Valley—Mir Jan maintained rigorous circles of communal dhikr, ethical instruction, and Prophetic piety in urban Srinagar.\n\nWriting fewer than three decades after his death, Khwaja Muhammad Azam Dedamari recorded his upright character and custodial authority in Waqiat-i Kashmir, a notice subsequently preserved by Pir Ghulam Hasan Khuihami in Tarikh-i Hasan. Amid intensifying fiscal strain and political instability under the later Mughal governors, Sayyid Mir Jan ensured the uninterrupted handover of Qadiri initiatic licenses to eighteenth-century Kashmiri successors.",
+        "historicalControversies": "No theological controversies are recorded; historiographical care is needed solely to distinguish him from nineteenth-century Naqshbandi and Qadiri figures bearing the name Mir Jan in northwestern India.",
+        "majorTeachings": [
+          "Steadfast adherence to the Prophetic sunna is the touchstone of authentic Qadiri wilayah",
+          "Regular participation in halqa-yi dhikr polishes the spiritual heart against worldly anxiety",
+          "Custodianship of a Sufi lineage demands moral rectitude rather than reliance on Sayyid pedigree alone"
+        ],
+        "manuscriptsTextualHeritage": "Did not leave independent published treatises; his silsila certificates (ijaza-namas) and biographical notices were preserved through Srinagar Qadiri family archives and summarized in Dedamari's Waqiat-i Kashmir and Khuihami's Asrar al-Akhyar.",
+        "philosophicalContributions": [
+          "Consolidated a sober, sharia-aligned Qadiri pedagogy suited to Srinagar's Persianate ulama and artisan classes",
+          "Preserved historical memory and silsila documentation linking Kashmiri Qadiris to Baghdad and Punjab branches"
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (1747 CE)",
+            "note": "Near-contemporary Persian biographical record of late Mughal Srinagar Qadiri figures",
+            "sourceType": "Persian historical chronicle and tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Biographical entry tracing his link to the Sayyid Nimatullah Shah Qadiri stream",
+            "sourceType": "Persian hagiographical compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Saiyid Athar Abbas Rizvi",
+            "publication": "Munshiram Manoharlal",
+            "title": "A History of Sufism in India, Vol. II",
+            "year": "1983"
+          }
+        ],
+        "spiritualPractices": [
+          "Recitation of Qadiri awrad and audible dhikr-i jahr in congregation",
+          "Suhbah (spiritual companionship) focused on ethical accountability and sunna observance"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Kashmiri Qadiri silsila attestation in Tarikh-i Hasan",
+            "name": "Successors of Sayyid Nimatullah Shah Qadiri in Srinagar",
+            "relationship": "Qadiri initiatic lineage masters",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Baghdad Qadiri transmission entering Kashmir via Sayyid Nimatullah Shah Qadiri and sustained in late Mughal Srinagar by Sayyid Mir Jan Qadiri",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Qadiriyya (Kashmir Nimatullahi branch)"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Qudwat al-Salikin Sayyid Mir Jan Qadiri",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Custodian of the Sayyid Nimatullah Shah Qadiri stream in late Mughal Srinagar",
+          "isDisputed": false,
+          "role": "Lineage Custodian",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Sayyid Mir Jan Qadiri",
+      "originalScriptName": "سید میر جان قادری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Late Mughal Srinagar Qadiri custodian who preserved and transmitted the lineage of Sayyid Nimatullah Shah Qadiri.",
+      "slug": "sayyid-mir-jan-qadiri-srinagari",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "contemplation-dhikr",
+        "suhbah-spiritual-companionship",
+        "hadith-prophetic-piety"
+      ],
+      "transmissionNotes": [
+        "Continued the Srinagar Qadiri line descending from Sayyid Nimatullah Shah Qadiri",
+        "Documented in Dedamari's Waqiat-i Kashmir as an authoritative late Mughal custodian"
+      ],
+      "transmissionRoleLabel": "Qadiri Lineage Custodian of Srinagar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Hazrat Sayyid Mansur Sahib Zaldagar",
+        "Mir Sayyid Mansur Srinagari"
+      ],
+      "archiveId": "SSC-MPA-0599",
+      "biography": "Sayyid Mansur Sahib (d. c. 1740) was an eighteenth-century Kashmiri Sufi master based in Zaldagar, Srinagar, combining Qadiri devotional litanies with Kubrawi contemplative discipline.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Zaldagar, Srinagar, Kashmir",
+      "chronologyNote": "Eighteenth-century Srinagar Qadiri-Kubrawi saint of Zaldagar venerated for ethical counsel and contemplative vigils, documented in Tarikh-i Hasan Asrar al-Akhyar",
+      "civilizationalImpacts": [
+        "Established Zaldagar in Srinagar as an enduring neighborhood sanctuary of moral counsel and prayer",
+        "Synthesized Qadiri devotional warmth with older Hamadani-Kubrawi retreat practices in Srinagar",
+        "Offered spiritual solace to urban artisans during the turbulent twilight of Mughal governance in Kashmir"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1740,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Dual Qadiri-Kubrawi contemplative method",
+        "Nocturnal vigil and meditative vigilance (muraqabah)",
+        "Ethical counsel (nasihat) for urban householders",
+        "Purification of the spiritual heart (tasfiyat al-qalb)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Anchored Sufi pastoral presence in western-central Srinagar's Zaldagar locality, demonstrating how dual initiations in the Qadiri and Kubrawi orders allowed eighteenth-century Kashmiri masters to unite older Hamadani litanies with rising Qadiri devotion.",
+        "contemporaryRelevance": "His astana in Zaldagar remains a respected local shrine in Srinagar, symbolizing neighborhood moral cohesion and contemplative stillness amid urban life.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical attestation in Tarikh-i Hasan",
+            "name": "Zaldagar contemplative circle and Srinagar urban murids",
+            "relationship": "Disciples in Qadiri-Kubrawi practice",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "While local devotees remember him primarily through oral miracle tales, tadhkira historiography emphasizes his disciplined contemplative vigils and ethical sobriety.",
+          "historicalEvidence": "Recorded in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Vol. III, Asrar al-Akhyar) and corroborated by Mohi-ud-Din Miskin's Tarikh-i Kabir-i Kashmir with explicit reference to his Zaldagar burial site in Srinagar.",
+          "philosophicalCommentary": "Reflects the eighteenth-century Kashmiri pattern of multiple tariqa affiliations, integrating Kubrawi visionary psychology with Qadiri ethical devotion.",
+          "traditionalNarrative": "Local Zaldagar tradition recounts his unbroken forty-day winter retreats (chilla) and compassionate intercession for impoverished craftsmen facing heavy provincial taxation."
+        },
+        "extendedBiography": "Sayyid Mansur Sahib (d. c. 1740 CE) was an eighteenth-century Sufi guide of Srinagar whose sanctuary in the Zaldagar quarter became renowned for nocturnal prayer vigils and accessible ethical counsel. Active during the declining years of Mughal rule in Kashmir—marked by political factionalism, Nadir Shah's regional upheaval, and severe economic hardship—he provided steady moral guidance to Srinagar's artisans, boatmen, and scholars.\n\nBiographical notices in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Asrar al-Akhyar) situate him at the confluence of the Qadiri and Kubrawi traditions, two lineages deeply woven into Srinagar's spiritual fabric. Combining Kubrawi meditative retreats (khalwah) and post-fajr litanies with Qadiri supplicatory devotion, Sayyid Mansur cultivated an inward sobriety that earned lasting veneration around his Zaldagar shrine.",
+        "historicalControversies": "No doctrinal disputes are associated with his career; exact birth dates are unrecorded in eighteenth-century manuscripts, leaving his chronology anchored around his mid-eighteenth-century passing.",
+        "majorTeachings": [
+          "Night vigils illuminate the heart when paired with honest livelihood and gentleness by day",
+          "Combining Qadiri and Kubrawi disciplines strengthens both outward ethical rectitude and inward concentration",
+          "Spiritual counsel must comfort and reform ordinary householders without isolating them from civic duties"
+        ],
+        "manuscriptsTextualHeritage": "Left no surviving authored books; his spiritual genealogy and biographical memory are preserved in nineteenth- and early twentieth-century Persian tadhkiras of Kashmir, principally Khuihami's Asrar al-Akhyar and Miskin's Tarikh-i Kabir-i Kashmir.",
+        "philosophicalContributions": [
+          "Harmonized Kubrawi khalwah methodology with Qadiri communal devotion in eighteenth-century Srinagar",
+          "Modeled accessible urban pastoral mysticism during late Mughal administrative decline"
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Primary Persian biographical notice recording his Zaldagar shrine and Qadiri-Kubrawi piety",
+            "sourceType": "Persian hagiographical compendium"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (1902 CE)",
+            "note": "Confirms his Zaldagar burial location and eighteenth-century Srinagar following",
+            "sourceType": "Persian biographical history"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          }
+        ],
+        "spiritualPractices": [
+          "Extended nocturnal prayer vigils (tahajjud) and silent meditative vigilance (muraqabah)",
+          "Periodic forty-day contemplative retreats (chilla/khalwah) alongside daily public counsel"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Tadhkira silsila notice in Tarikh-i Hasan",
+            "name": "Early eighteenth-century Qadiri and Kubrawi shaykhs of Srinagar",
+            "relationship": "Initiating masters in Qadiriyya and Kubrawiyya",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Dual Srinagar urban transmission uniting Qadiri initiatic authorization with Hamadani-Kubrawi contemplative litanies in Zaldagar",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya and Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Sayyid Mansur Sahib Zaldagar",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Practiced and transmitted Qadiri devotional litanies in Zaldagar, Srinagar",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Maintained Hamadani-Kubrawi contemplative retreat and vigil disciplines",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Sayyid Mansur Sahib",
+      "originalScriptName": "سید منصور صاحب زالڈگر",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Zaldagar, Srinagar"
+      ],
+      "shortSummary": "Eighteenth-century Qadiri-Kubrawi master of Zaldagar, Srinagar, venerated for night vigils and ethical guidance.",
+      "slug": "sayyid-mansur-sahib-srinagari",
+      "teachingCenters": [
+        "Zaldagar, Srinagar"
+      ],
+      "themes": [
+        "muraqabah-meditative-vigilance",
+        "khalwah-spiritual-retreat",
+        "qalb-spiritual-heart",
+        "adab-spiritual-etiquette"
+      ],
+      "transmissionNotes": [
+        "Integrated Qadiri and Kubrawi contemplative transmissions in eighteenth-century Srinagar",
+        "Documented in Khuihami's Tarikh-i Hasan as the revered saint of Zaldagar, Srinagar"
+      ],
+      "transmissionRoleLabel": "Qadiri-Kubrawi Contemplative Master of Zaldagar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Hazrat Sayyid Buzurg Shah Khanyari",
+        "Mir Sayyid Buzurg Shah Qadiri"
+      ],
+      "archiveId": "SSC-MPA-0600",
+      "biography": "Sayyid Buzurg Shah Qadiri (d. c. 1785) was a prominent Qadiri Sayyid custodian in Srinagar associated with establishing the Khanyar Dastgir Sahib sanctuary around 1767 CE during Afghan rule.",
+      "birthPlace": "Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Khanyar, Srinagar, Kashmir",
+      "chronologyNote": "Eighteenth-century Kashmiri Qadiri Sayyid custodian associated with the establishment of the Khanyar Dastgir Sahib Qadiri spiritual center in 1767 CE in Srinagar, documented in Tarikh-i Hasan and Chitralekha Zutshi",
+      "civilizationalImpacts": [
+        "Helped establish the Khanyar Dastgir Sahib shrine in 1767 CE as Kashmir's premier Qadiri center",
+        "Institutionalized sacred relic veneration of Shaykh Abd al-Qadir Jilani within Srinagar's civic life",
+        "Created a durable Qadiri khanaqah institution that shaped Khanyar's religious and social leadership"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1785,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Veneration of Shaykh Abd al-Qadir Jilani (Ghaus al-Azam)",
+        "Khanaqah stewardship and sacred relic custodianship",
+        "Congregational Qadiri khatm and panegyric recitation",
+        "Genealogical and initiatic Sayyid-Qadiri authority"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Transformed Khanyar in Srinagar into the preeminent hub of Qadiri devotion in the Kashmir Valley, anchoring a shrine institution whose architectural, liturgical, and socio-political prominence persisted through Afghan, Sikh, Dogra, and modern eras.",
+        "contemporaryRelevance": "The Khanyar Dastgir Sahib sanctuary remains one of Kashmir's most revered spiritual centers—rebuilt with traditional khatamband and pinjrakari craftsmanship after the 2012 fire—continuing the Qadiri custodial heritage established in 1767 CE.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Historical shrine waqf and tadhkira records",
+            "name": "Hereditary Sayyid Qadiri sajjada-nishins of Khanyar",
+            "relationship": "Custodial successors and Qadiri initiates",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Modern historians such as Chitralekha Zutshi analyze how Khanyar's Qadiri custodians later intersected with nineteenth-century urban politics and competing shrine networks in Srinagar.",
+          "historicalEvidence": "Documented in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan and nineteenth-century Kashmiri administrative and shrine records relating to the 1767 CE installation of the Moi-e-Muqaddas relic of Abd al-Qadir Jilani at Khanyar during Governor Sardar Nur-ud-Din Khan Bamzai's tenure.",
+          "philosophicalCommentary": "Demonstrates how relic localization translated Baghdad's universal Qadiri charisma directly into Kashmir's vernacular sacred geography without requiring the physical visit of the eponymous founder.",
+          "traditionalNarrative": "Kashmiri sacred history recounts that an Afghan merchant brought the blessed hair relic (Moi-e-Muqaddas) of Ghaus al-Azam Abd al-Qadir Jilani and an ancient Quran manuscript to Kashmir in 1767 CE, leading to their ceremonial enshrinement at Khanyar under Qadiri Sayyid custodianship."
+        },
+        "extendedBiography": "Sayyid Buzurg Shah Qadiri (d. c. 1785 CE) was a pivotal eighteenth-century Qadiri Sayyid dignitary and lineage custodian in Srinagar during the period of Durrani Afghan rule in Kashmir. His career is intimately bound up with the institutional foundation of the Dastgir Sahib sanctuary in Khanyar around 1767 CE (1180 AH), following the arrival in Srinagar of the sacred relic (Moi-e-Muqaddas) attributed to Shaykh Abd al-Qadir Jilani during the governorship of Sardar Nur-ud-Din Khan Bamzai.\n\nServing as an anchoring spiritual custodian of the newly consecrated Khanyar center, Sayyid Buzurg Shah organized regular Qadiri khatmat, annual urs gatherings on the eleventh of Rabi al-Thani, and charitable hospitality. Documented in Khuihami's Tarikh-i Hasan and analyzed in modern historiography by Chitralekha Zutshi, his stewardship elevated Khanyar into Kashmir's foremost Qadiri stronghold.",
+        "historicalControversies": "Later nineteenth-century jurisdictional rivalries emerged between Srinagar's older Naqshbandi/Kubrawi shrines and the expanding Khanyar Qadiri establishment over urban ceremonial precedence, as examined in modern social histories of Kashmir.",
+        "majorTeachings": [
+          "Devotion to Ghaus al-Azam Abd al-Qadir Jilani awakens spiritual resolve when grounded in sharia observance",
+          "Sacred sanctuaries must function simultaneously as houses of dhikr, moral arbitration, and public refuge",
+          "Custodianship of sacred trusts requires disciplined liturgical order and humility before the community"
+        ],
+        "manuscriptsTextualHeritage": "While he authored no formal treatises, Khanyar shrine endowments, Persian chronograms of 1180 AH / 1767 CE, and biographical entries in Khuihami's Tarikh-i Hasan and Miskin's Tarikh-i Kabir-i Kashmir preserve the textual record of his custodianship.",
+        "philosophicalContributions": [
+          "Localized Baghdad-centered Qadiri sanctity within Kashmiri sacred space through structured liturgical and relic custodianship",
+          "Institutionalized congregational Qadiri ritual aesthetics within Srinagar's wooden khanaqah architecture"
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vols. I & III (Asrar al-Akhyar)",
+            "note": "Details the 1767 CE enshrinement of the Qadiri relic in Khanyar and its Sayyid Qadiri custodians",
+            "sourceType": "Persian historical chronicle and tadhkira"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (1902 CE)",
+            "note": "Records the genealogy and shrine history of Khanyar's Qadiri Sayyid family",
+            "sourceType": "Persian biographical history"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Chitralekha Zutshi",
+            "publication": "Permanent Black / Hurst & Company",
+            "title": "Languages of Belonging: Islam, Regional Identity, and the Making of Kashmir",
+            "year": "2004"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Congregational Qadiri khatm-i sharif and recitation of panegyrics honoring Shaykh Abd al-Qadir Jilani",
+          "Custodial service, public supplication, and seasonal urs hospitality at the Khanyar khanaqah"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Kashmiri Qadiri Sayyid family silsila in Tarikh-i Hasan",
+            "name": "Eighteenth-century Kashmiri Qadiri Sayyid elders of Srinagar",
+            "relationship": "Familial and initiatic Qadiri masters",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Qadiri Sayyid hereditary and initiatic transmission anchoring the Khanyar Dastgir Sahib center in Srinagar from 1767 CE onward",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Qadiriyya (Khanyar custodial line)"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Hazrat Sayyid Buzurg Shah Qadiri Khanyari",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Foundational Sayyid custodian of the Khanyar Dastgir Sahib Qadiri center established in 1767 CE",
+          "isDisputed": false,
+          "role": "Lineage Custodian",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Sayyid Buzurg Shah Qadiri",
+      "originalScriptName": "سید بزرگ شاہ قادری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Khanyar, Srinagar"
+      ],
+      "shortSummary": "Eighteenth-century Kashmiri Qadiri custodian central to founding the Khanyar Dastgir Sahib shrine in Srinagar.",
+      "slug": "sayyid-buzurg-shah-qadiri",
+      "teachingCenters": [
+        "Khanyar, Srinagar"
+      ],
+      "themes": [
+        "khanaqah-ribat-institutions",
+        "silsila-lineage-transmission",
+        "institutional-orders",
+        "ritual-practice",
+        "wilayah-sainthood"
+      ],
+      "transmissionNotes": [
+        "Associated with establishing Srinagar's Khanyar Dastgir Sahib Qadiri center in 1767 CE",
+        "Anchored hereditary Qadiri Sayyid custodianship documented in Tarikh-i Hasan and Zutshi"
+      ],
+      "transmissionRoleLabel": "Custodian of the Khanyar Qadiri Sanctuary",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Hazrat Baba Usman Sahib Qadiri",
+        "Shaykh Usman Qadiri Ganderbali"
+      ],
+      "archiveId": "SSC-MPA-0601",
+      "biography": "Baba Usman Qadiri (d. c. 1775) was an eighteenth-century Qadiri Sufi teacher of the Ganderbal-Sindh valley, noted in Kashmiri tadhkiras for rural instruction, dhikr circles, and pastoral care.",
+      "birthPlace": "Ganderbal-Sindh Valley, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Ganderbal district, Kashmir",
+      "chronologyNote": "Eighteenth-century Kashmiri Qadiri teacher of the Ganderbal-Sindh valley documented in Khuihami Tarikh-i Hasan Asrar al-Akhyar",
+      "civilizationalImpacts": [
+        "Extended organized Qadiri contemplative pedagogy from Srinagar into the Ganderbal-Sindh valley",
+        "Cultivated rural ethical literacy and communal harmony among agrarian and pastoral communities",
+        "Established a respected local astana along the Sindh river corridor connecting Kashmir to Ladakh"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1775,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Rural Qadiri pedagogy and vernacular moral instruction",
+        "Steadfast trust in God (tawakkul) amid hardship",
+        "Purification of the self through disciplined dhikr",
+        "Pastoral companionship (suhbah) with agrarian folk"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Played a formative role in diffusing Qadiri Sufi practice beyond Srinagar's urban elite into the villages of Ganderbal and the lower Sindh valley, linking mountain trade-route settlements to mainstream Persianate Qadiri devotion.",
+        "contemporaryRelevance": "His shrine in the Ganderbal-Sindh corridor remains a cherished local center of devotion and ethical memory for agrarian and Gujjar-Bakarwal pastoralist visitors alike.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Tadhkira notice in Khuihami's Asrar al-Akhyar",
+            "name": "Rural Qadiri circles of the Ganderbal-Sindh valley",
+            "relationship": "Local initiates and hospice attendants",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "No major historiographical disputes exist, though oral accounts embellish his ascetic feats in the Sindh forests beyond the sober biographical summary given by Khuihami.",
+          "historicalEvidence": "Recorded by Pir Ghulam Hasan Khuihami—himself deeply familiar with northern and central Kashmir's rural shrines—in Tarikh-i Hasan, Vol. III (Asrar al-Akhyar), as an eighteenth-century Qadiri guide of the Ganderbal-Sindh region.",
+          "philosophicalCommentary": "Illustrates the decentralization of Qadiri spirituality in eighteenth-century Kashmir from urban khanaqahs to rural agrarian and river-valley communities.",
+          "traditionalNarrative": "Local Sindh valley oral memory recalls his simple dwelling near the mountain streams, austere diet, and welcoming counsel to caravan porters, cultivators, and Alpine herders."
+        },
+        "extendedBiography": "Baba Usman Qadiri (d. c. 1775 CE) was an eighteenth-century Kashmiri Sufi master who implanted Qadiri contemplative teaching across the Ganderbal and lower Sindh valley northeast of Srinagar. Living during the early decades of Afghan rule, when heavy revenue extraction burdened Kashmir's peasantry, he chose a life of rural simplicity along the Sindh valley corridor rather than seeking urban prominence in the capital.\n\nPir Ghulam Hasan Khuihami—whose regional familiarity with northern and central Kashmiri shrines lends high reliability to his notices—documents Baba Usman Qadiri in Tarikh-i Hasan (Asrar al-Akhyar) as a devout Qadiri teacher of austere habits and compassionate bearing. Through accessible vernacular preaching, audible dhikr gatherings, and patient moral arbitration, he anchored Qadiri piety within Ganderbal's village landscape.",
+        "historicalControversies": "Free of doctrinal controversy; like many rural Kashmiri saints of the eighteenth century, his exact birth year was not recorded in written chronicles, leaving his death date approximated to c. 1775 CE.",
+        "majorTeachings": [
+          "Sincere remembrance of God transforms ordinary agricultural toil into continuous worship",
+          "Patience (sabr) and mutual aid shield village communities against tyranny and material scarcity",
+          "Spiritual guidance belongs among humble rural laborers as much as in urban scholarly assemblies"
+        ],
+        "manuscriptsTextualHeritage": "Left no written works; his historical attestation rests upon Persianate biographical historiography, chiefly Pir Ghulam Hasan Khuihami's Asrar al-Akhyar (Vol. III of Tarikh-i Hasan) and regional shrine registers.",
+        "philosophicalContributions": [
+          "Adapted urban Persianate Qadiri adab to the vernacular social world of Kashmir's Sindh valley peasantry",
+          "Demonstrated the integrative social role of rural Sufi hospices along Himalayan riverine corridors"
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Authoritative nineteenth-century Persian biographical record of Ganderbal and Sindh valley saints",
+            "sourceType": "Persian hagiographical compendium"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (1902 CE)",
+            "note": "Supplementary biographical listing of eighteenth-century Kashmiri Qadiri teachers",
+            "sourceType": "Persian biographical history"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Chitralekha Zutshi",
+            "publication": "Permanent Black / Hurst & Company",
+            "title": "Languages of Belonging: Islam, Regional Identity, and the Making of Kashmir",
+            "year": "2004"
+          }
+        ],
+        "spiritualPractices": [
+          "Congregational Qadiri dhikr circles and vernacular ethical exhortation in rural mosques and hospices",
+          "Solitary retreats in the wooded foothills of the Sindh valley paired with hospitality to travelers"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Qadiri silsila attribution in Tarikh-i Hasan",
+            "name": "Eighteenth-century Srinagar Qadiri masters",
+            "relationship": "Qadiri initiatic teachers",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Eighteenth-century Srinagar Qadiri transmission extended northeastward into the Ganderbal-Sindh valley by Baba Usman Qadiri",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Baba Usman Sahib Qadiri",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Regional Qadiri spiritual teacher active in the Ganderbal-Sindh valley",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Baba Usman Qadiri",
+      "originalScriptName": "بابا عثمان قادری گاندربلی",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "ganderbal-kangan",
+      "residenceCenters": [
+        "Ganderbal",
+        "Sindh Valley"
+      ],
+      "shortSummary": "Eighteenth-century Kashmiri Qadiri master who anchored contemplative pedagogy across the Ganderbal-Sindh valley.",
+      "slug": "baba-usman-qadiri-ganderbal",
+      "teachingCenters": [
+        "Ganderbal",
+        "Sindh Valley"
+      ],
+      "themes": [
+        "contemplation-dhikr",
+        "sabr-rida-tawakkul",
+        "suhbah-spiritual-companionship",
+        "tazkiyah-purification"
+      ],
+      "transmissionNotes": [
+        "Transmitted Srinagar's eighteenth-century Qadiri discipline into the Ganderbal-Sindh valley",
+        "Attested in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Asrar al-Akhyar)"
+      ],
+      "transmissionRoleLabel": "Qadiri Teacher of the Ganderbal-Sindh Valley",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Baba Daud Qalandar Kashmiri",
+        "Hazrat Baba Dawood Qalandar"
+      ],
+      "archiveId": "SSC-MPA-0602",
+      "biography": "Baba Dawood Qalandar (d. c. 1730) was a Kashmiri Qalandari dervish active in central Kashmir's Budgam highlands, remembered in Persianate biographical compendia for radical detachment and solitude.",
+      "birthPlace": "Central Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Budgam-Beerwah region, Central Kashmir",
+      "chronologyNote": "Kashmiri Qalandari ascetic of central Kashmir recorded in Tarikh-i Hasan Asrar al-Akhyar for radical non-possession and solitude",
+      "civilizationalImpacts": [
+        "Exemplified the Qalandari path of radical non-possession within central Kashmir's rural landscape",
+        "Critiqued worldly ostentation and status-seeking piety through uncompromising personal poverty",
+        "Preserved an austere contemplative witness in the Beerwah-Dreygam-Budgam uplands during late Mughal rule"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/themes",
+          "label": "Core Themes"
+        },
+        {
+          "href": "/knowledge-systems/psychology",
+          "label": "Sufi Psychology"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1730,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Qalandari radical non-possession (tajrid)",
+        "Solitary absorption and detachment (tafrid)",
+        "Malamati concealment of spiritual states",
+        "Annihilation of egoic pretension (fana-yi nafs)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Represented the antinomian-leaning yet ethically austere Qalandari current in central Kashmir, reminding settled khanaqah elites of Sufism's foundational demand for total detachment from property, patronage, and social prestige.",
+        "contemporaryRelevance": "His shrine memory in central Kashmir's Budgam-Beerwah belt endures as an emblem of radical simplicity, inward freedom, and rejection of materialistic hypocrisy.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Tadhkira observation in Tarikh-i Hasan",
+            "name": "Informal devotees and shrine caretakers of central Kashmir",
+            "relationship": "Venerators rather than institutional khalifas",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Unlike some antinomian wandering Qalandars of North India, Kashmiri tadhkira writers portray Baba Dawood Qalandar primarily through quiet solitary renunciation harmonizing closely with native Rishi austerity.",
+          "historicalEvidence": "Documented in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan, Vol. III (Asrar al-Akhyar), which catalogues Kashmir's majdhubs, qalandars, and solitary ascetics alongside institutional tariqa masters.",
+          "philosophicalCommentary": "Embodies tajrid (stripping away of attachments) and malamati self-effacement, functioning as a counter-institutional conscience within Kashmir's eighteenth-century Sufi ecosystem.",
+          "traditionalNarrative": "Oral traditions in the Beerwah-Budgam countryside describe him passing severe winters in open retreats without hoarding food or garments, speaking rarely and rebuking hypocrisy with terse Kashmiri aphorisms."
+        },
+        "extendedBiography": "Baba Dawood Qalandar (d. c. 1730 CE) was an eighteenth-century Kashmiri Qalandari ascetic active across the Beerwah, Dreygam, and Budgam uplands of central Kashmir during the late Mughal period. Eschewing institutional khanaqah administration, land endowments (madad-i maash), and formal courtly ties, he embraced the Qalandari discipline of radical non-possession (tajrid) and prolonged solitary wandering through central Kashmir's foothills and villages.\n\nRecorded in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Asrar al-Akhyar) within its dedicated notices on Kashmir's qalandars and absorbed contemplatives, Baba Dawood refused accumulated alms and shunned outward displays of religious rank. In a landscape long shaped by Rishi asceticism, his uncompromising solitude and detachment earned deep reverence among central Kashmir's rural population.",
+        "historicalControversies": "Conventional jurists occasionally viewed wandering Qalandari dervishes with caution regarding outward social conventions, yet Khuihami's biographical notice treats Baba Dawood Qalandar with full hagiographical respect as a genuine renunciant free of moral laxity.",
+        "majorTeachings": [
+          "Possessing nothing frees the heart from fear of worldly rulers and attachment to transient status",
+          "Solitude in nature exposes and dissolves the subtle pretensions of the lower self (nafs)",
+          "Outward badges of saintly rank veil the seeker unless burned away by sincere poverty (faqr)"
+        ],
+        "manuscriptsTextualHeritage": "Consistent with Qalandari oral renunciation, he composed no written texts; his life and ascetic profile are preserved in Pir Ghulam Hasan Khuihami's Asrar al-Akhyar and Miskin's Tarikh-i Kabir-i Kashmir.",
+        "philosophicalContributions": [
+          "Articulated through lived praxis the Qalandari ideal of tajrid within Kashmir's agrarian highlands",
+          "Bridged Persianate Qalandari self-effacement with central Kashmir's indigenous Rishi reverence for solitary austerity"
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Primary Persian biographical record documenting his Qalandari renunciation in central Kashmir",
+            "sourceType": "Persian hagiographical compendium"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (1902 CE)",
+            "note": "Includes him among Kashmir's documented majdhub and qalandar ascetics",
+            "sourceType": "Persian biographical history"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Vidya Bhavan / Goodword Books",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          }
+        ],
+        "spiritualPractices": [
+          "Radical non-possession (tajrid), refusal of endowments, and solitary rural retreats",
+          "Silent contemplative absorption and voluntary exposure to austerity in central Kashmir's uplands"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Tadhkira classification in Asrar al-Akhyar",
+            "name": "Itinerant Qalandari dervishes of Mughal-era Kashmir",
+            "relationship": "Qalandari ascetic induction",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Non-institutional Qalandari ascetic transmission in central Kashmir characterized by solitary renunciation rather than hereditary khilafat",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qalandariyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Baba Dawood Qalandar",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Practiced solitary Qalandari renunciation and radical non-possession in central Kashmir",
+          "isDisputed": false,
+          "role": "Qalandari Ascetic Master",
+          "slug": "qalandariyya"
+        }
+      ],
+      "name": "Baba Dawood Qalandar",
+      "originalScriptName": "بابا داؤد قلندر کشمیری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "beerwah-dreygam-budgam",
+      "residenceCenters": [
+        "Budgam",
+        "Beerwah"
+      ],
+      "shortSummary": "Eighteenth-century Qalandari ascetic of central Kashmir documented for radical non-possession and solitary vigils.",
+      "slug": "baba-daud-qalandar-kashmiri",
+      "teachingCenters": [
+        "Budgam",
+        "Beerwah"
+      ],
+      "themes": [
+        "qalandari-renunciation",
+        "asceticism-renunciation",
+        "malamati-self-effacement",
+        "fana-baqa"
+      ],
+      "transmissionNotes": [
+        "Embodied non-institutional Qalandari renunciation in central Kashmir's Budgam-Beerwah belt",
+        "Recorded in Khuihami's Tarikh-i Hasan (Asrar al-Akhyar) for radical non-possession and solitude"
+      ],
+      "transmissionRoleLabel": "Qalandari Ascetic of Central Kashmir",
+      "verificationStatus": "verified"
+    }
+  ]
+}

@@ -1,0 +1,1012 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Sayyid Jamal-ud-Din Atai",
+        "Mir Sayyid Jamal al-Din Muhaddith",
+        "Sayyid Jamal-ud-Din Bukhari Atai"
+      ],
+      "archiveId": "SSC-MPA-0537",
+      "biography": "A fourteenth-century Kubrawi hadith scholar who accompanied Mir Sayyid Ali Hamadani to Kashmir, remaining in Srinagar under Sultan Qutb-ud-Din to establish scriptural and legal instruction.",
+      "birthPlace": "Central Asia / Khorasan (exact locality unrecorded)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Fourteenth-century Kubrawi hadith scholar who accompanied Mir Sayyid Ali Hamadani mission to Kashmir during Sultan Qutb-ud-Din reign, recorded in Tarikh-i Hasan and Rafiqi.",
+      "civilizationalImpacts": [
+        "Institutionalized formal hadith transmission and legal instruction in early Shah Mirid Srinagar.",
+        "Bridged Kubrawi contemplative discipline with scriptural learning in Kashmir urban khanqah culture.",
+        "Founded the scholarly Atai Sayyid family line documented across Persian tadhkiras of Kashmir."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        }
+      ],
+      "deathYear": 1405,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Hadith-grounded spiritual discipline",
+        "Conformity of tariqa with prophetic sunna",
+        "Kubrawi vocal dhikr and ethical scrupulosity",
+        "Scholarly counsel (nasiha) to Muslim rulers"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Sayyid Jamal-ud-Din Muhaddith played a formative role in anchoring urban Kashmir's Islamization in textual scholarship. Pairing Kubrawi Sufi initiation with hadith pedagogy, he ensured that Srinagar's nascent khanqah culture integrated prophetic jurisprudence alongside contemplation, leaving an enduring lineage of Atai Sayyid scholars.",
+        "contemporaryRelevance": "His career illustrates the historical synthesis of hadith scholarship and Sufi ethics in Himalayan and Persianate Islam, countering modern claims of an inherent dichotomy between scriptural learning and mystical orders in Kashmir.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Tadhkira & Chronicle Attestation",
+            "name": "Early Shah Mirid Ulama of Srinagar",
+            "relationship": "Students in hadith transmission and sacred law under Sultan Qutb-ud-Din's patronage",
+            "slug": null
+          },
+          {
+            "evidenceType": "Genealogical & Tadhkira Record",
+            "name": "Atai Sayyid Scholarly Descendants",
+            "relationship": "Familial transmitters of his scriptural and Kubrawi heritage in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Later tadhkiras differ slightly on whether he arrived with preliminary envoys or the main 1379-1380 mission of Mir Sayyid Ali Hamadani, and on the institutional form of Sultan Qutb-ud-Din's early educational patronage.",
+          "historicalEvidence": "Attested in Abd al-Wahhab Nuri's Futuhat-i Kubrawiyya, Dedamari's Waqiat-i Kashmir, and Khuihami's Tarikh-i Hasan, and critically analyzed by A. Q. Rafiqi as a leading hadith scholar whom Sultan Qutb-ud-Din persuaded to remain in Srinagar.",
+          "philosophicalCommentary": "Represents the Hamadaniyya-Kubrawiyya ideal wherein esoteric purification (tazkiya) presupposes rigorous mastery of prophetic tradition (ilm al-hadith) and communal legal ethics.",
+          "traditionalNarrative": "Kashmiri hagiography honors him as the preeminent muhaddith of Amir-i Kabir's caravan, credited with reforming courtly religious observance in Srinagar and blessing the Atai Sayyid lineage."
+        },
+        "extendedBiography": "Sayyid Jamal-ud-Din Muhaddith, remembered in Kashmiri genealogical and hagiographical sources with the nisba Atai, was a senior specialist in prophetic tradition (hadith) within the Khorasanian circle of Mir Sayyid Ali Hamadani. Arriving in the Kashmir Valley during the reign of Sultan Qutb-ud-Din (r. 1373-1389), he belonged to the learned vanguard of Kubrawi Sayyids who introduced Persianate Islamic scholarship and Sufi institutional life to Srinagar. Impressed by his command of scriptural sciences, Sultan Qutb-ud-Din requested that Sayyid Jamal-ud-Din remain permanently in Kashmir as a resident teacher.\\n\\nSettling in Srinagar, he taught hadith, jurisprudence, and Kubrawi devotional discipline while advising the court on religious observance. Though no standalone treatise in his hand survives, Futuhat-i Kubrawiyya, Waqiat-i Kashmir, and Tarikh-i Hasan preserve his stature as progenitor of the Atai Sayyid scholarly line.",
+        "historicalControversies": "Modern historians including A. Q. Rafiqi and Mohammad Ishaq Khan note that later tadhkiras stylized the motif of seven hundred Sayyids accompanying Mir Sayyid Ali Hamadani, while confirming the historicity of named leading scholars such as Sayyid Jamal-ud-Din Muhaddith.",
+        "majorTeachings": [
+          "Primacy of verified prophetic sunna as the foundation for authentic mystical states.",
+          "Integration of formal hadith study with inward purification of the spiritual heart.",
+          "Moral accountability of rulers and scholars in cultivating just communal institutions."
+        ],
+        "manuscriptsTextualHeritage": "No surviving authored manuscripts are securely attributed to Sayyid Jamal-ud-Din Muhaddith; his teaching legacy was transmitted orally through Srinagar hadith circles and recorded biographically in Futuhat-i Kubrawiyya, Waqiat-i Kashmir, and Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Articulated a sharia-anchored Kubrawi pedagogy suited to fourteenth-century Kashmir.",
+          "Linked Khorasanian hadith transmission standards directly to Kashmiri khanqah education."
+        ],
+        "primarySources": [
+          {
+            "citation": "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya (18th-century Persian MS, Srinagar)",
+            "note": "Records Sayyid Jamal-ud-Din Muhaddith among the eminent scholarly companions of Mir Sayyid Ali Hamadani retained in Srinagar.",
+            "sourceType": "Persian Sufi Tadhkira"
+          },
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (comp. 1747)",
+            "note": "Documents his standing as a hadith master in Kashmir during Sultan Qutb-ud-Din's reign.",
+            "sourceType": "Regional Historical Chronicle"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (19th century)",
+            "note": "Provides biographical and genealogical notice on Sayyid Jamal-ud-Din Muhaddith (Atai) in Srinagar.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Sundeep Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "G. M. D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1948"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          }
+        ],
+        "spiritualPractices": [
+          "Congregational recitation of Awrad-i Fathiyya and regulated Kubrawi dhikr after canonical prayers.",
+          "Oral transmission and audition (sama al-hadith) of prophetic traditions paired with ethical self-accounting."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Classical Tadhkira Consensus",
+            "name": "Mir Sayyid Ali Hamadani",
+            "relationship": "Kubrawi spiritual master and mission leader whom he accompanied to Kashmir",
+            "slug": "mir-sayyid-ali-hamadani"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Kubrawiyya-Hamadaniyya initiation and scholarly deputation through Mir Sayyid Ali Hamadani (d. 1385) into early Shah Mirid Srinagar.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Hamadaniyya-Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Muhaddith-i Kashmir",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Senior Kubrawi scholar-companion settled in Srinagar under Sultan Qutb-ud-Din.",
+          "isDisputed": false,
+          "role": "Scholar-Transmitter",
+          "slug": "kubrawiyya"
+        },
+        {
+          "affiliationNote": "Direct scholarly associate of Mir Sayyid Ali Hamadani's Kashmiri mission.",
+          "isDisputed": false,
+          "role": "Mission Companion & Hadith Master",
+          "slug": "hamadaniyya-kubrawiyya"
+        }
+      ],
+      "name": "Sayyid Jamal-ud-Din Muhaddith (Atai)",
+      "originalScriptName": "سید جمال الدین محدث عطائی",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya",
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Fourteenth-century Kubrawi hadith master of the Hamadani mission who anchored prophetic learning in Srinagar.",
+      "slug": "sayyid-jamaluddin-atai",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "hadith-prophetic-piety",
+        "education-knowledge-preservation",
+        "jurisprudence-fiqh",
+        "silsila-lineage-transmission"
+      ],
+      "transmissionNotes": [
+        "Deputed within Mir Sayyid Ali Hamadani's circle to anchor hadith instruction in Srinagar.",
+        "Progenitor of the Atai Sayyid scholarly family recorded in Kashmiri Persian tadhkiras."
+      ],
+      "transmissionRoleLabel": "Kubrawi Hadith Scholar & Mission Companion",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mir Sayyid Kamal-ud-Din Sani",
+        "Sayyid Kamal Srinagari",
+        "Shah Kamal-ud-Din Naid Kadal"
+      ],
+      "archiveId": "SSC-MPA-0538",
+      "biography": "A Kubrawi Sayyid companion of the Hamadani mission who settled near Naid Kadal in Srinagar, cultivating neighbourhood khanqah devotion, liturgical dhikr, and moral guidance in old Srinagar.",
+      "birthPlace": "Persia / Khorasan (exact locality unrecorded)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Naid Kadal, Srinagar, Kashmir",
+      "chronologyNote": "Kubrawi Sayyid companion of the Hamadani mission who settled near Naid Kadal in Srinagar, chronicled in Waqiat-i Kashmir and Tarikh-i Hasan.",
+      "civilizationalImpacts": [
+        "Established a durable Kubrawi devotional center near Naid Kadal in Srinagar's artisan riverfront quarter.",
+        "Embedded Persianate Sufi etiquette (adab) and choral litanies within urban Kashmiri craft neighborhoods."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1412,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Purification of the heart through constant dhikr",
+        "Suhbah (companionship) in urban artisanal life",
+        "Service to creation as disciplined Sufi adab"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "By anchoring his residence near Naid Kadal along Srinagar's densely populated Jhelum corridor, Sayyid Kamal-ud-Din Sani translated Khorasanian Kubrawi mysticism into the daily devotional rhythm of Kashmiri artisans and townspeople, leaving a lasting sacred landmark in downtown Srinagar.",
+        "contemporaryRelevance": "His urban ministry demonstrates how modest neighbourhood shrines along Srinagar's historic bridges mediated cultural acculturation, artisan solidarity, and peaceful communal prayer across centuries.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Tadhkira Record",
+            "name": "Devotional Circle of Naid Kadal (Shahr-i Khas Srinagar)",
+            "relationship": "Local urban initiates and artisans guided in Kubrawi litanies and ethical discipline",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Kashmiri chroniclers applied the epithet Sani ('the Second') to distinguish him from an earlier namesake in Hamadani-era Sayyid prosopography, occasionally generating minor conflation in late oral accounts.",
+          "historicalEvidence": "Documented in Dedamari's Waqiat-i Kashmir, Khuihami's Tarikh-i Hasan (Asrar al-Akhyar), and Miskin's Tarikh-i Kabir-i Kashmir, corroborated by his historic burial precinct near Naid Kadal in Srinagar.",
+          "philosophicalCommentary": "Exemplifies the Kubrawi emphasis on embedding contemplative presence (hudur al-qalb) and chivalric craft ethics (futuwwa) directly inside urban artisanal neighbourhoods.",
+          "traditionalNarrative": "Revered in old Srinagar's sacred memory as an ascetic Sayyid of the Hamadani caravan whose prayers blessed the Naid Kadal riverfront quarters and gathered artisans for dawn invocation."
+        },
+        "extendedBiography": "Sayyid Kamal-ud-Din Sani was an immigrant Kubrawi mystic associated with the late fourteenth-century Hamadani mission that transformed the religious landscape of Kashmir under the early Shah Mirid sultans. Identified in Kashmiri Persian tadhkiras by the epithet Sani ('the Second') to distinguish him from a namesake among the immigrant Sayyids, he settled permanently in Shahr-i Khas, Srinagar, near the seventh-bridge river quarter of Naid Kadal. Avoiding courtly ambition, he devoted himself to ascetic simplicity, pastoral counsel, and daily congregational invocation.\\n\\nWorking within the liturgical ethos established by Mir Sayyid Ali Hamadani and Mir Muhammad Hamadani, he drew urban artisans and householders into Kubrawi moral discipline and choral remembrance. Following his death around 1412 CE, his shrine at Naid Kadal remained venerated in Waqiat-i Kashmir and Tarikh-i Hasan.",
+        "historicalControversies": "Because primary chronicles preserve limited pre-migration biographical data on companion-saints of the Hamadani circle, historians carefully separate documented shrine topography in Srinagar from later standardized miracle motifs.",
+        "majorTeachings": [
+          "Steadfast remembrance of God amidst honest urban craft labour and household duty.",
+          "Cultivation of humility, hospitality, and spiritual courtesy (adab) toward neighbours.",
+          "Fidelity to congregational worship and transmitted Kubrawi choral litanies."
+        ],
+        "manuscriptsTextualHeritage": "Sayyid Kamal-ud-Din Sani left no authored treatises; his historical record is preserved through shrine topography at Naid Kadal and prosopographical entries in Waqiat-i Kashmir, Tarikh-i Hasan, and Tarikh-i Kabir-i Kashmir.",
+        "philosophicalContributions": [
+          "Localized Kubrawi practical ethics and futuwwa ideals within Srinagar's artisan quarters.",
+          "Reinforced the neighbourhood ziyarat and chillah network connected to Khanqah-i Mualla."
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (comp. 1747)",
+            "note": "Lists Sayyid Kamal-ud-Din Sani among the saintly Kubrawi Sayyids interred in inner-city Srinagar.",
+            "sourceType": "Regional Historical Chronicle"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (19th century)",
+            "note": "Records his affiliation with the Hamadani mission and burial near Naid Kadal, Srinagar.",
+            "sourceType": "Biographical Compendium"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (pub. 1904)",
+            "note": "Corroborates the Naid Kadal shrine notice and chronology among early Srinagar Sayyids.",
+            "sourceType": "Regional Tadhkira-Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Sundeep Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "G. M. D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1948"
+          }
+        ],
+        "spiritualPractices": [
+          "Daily congregational recitation of Kubrawi awrad and rhythmic vocal dhikr.",
+          "Periodic solitary retreats (khalwa) combined with accessible neighbourhood spiritual guidance."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional Silsila & Tadhkira Record",
+            "name": "Mir Sayyid Ali Hamadani",
+            "relationship": "Principal Kubrawi master of the Khorasanian mission circle in Kashmir",
+            "slug": "mir-sayyid-ali-hamadani"
+          },
+          {
+            "evidenceType": "Contextual Historical Association",
+            "name": "Mir Muhammad Hamadani",
+            "relationship": "Kubrawi leader consolidating Srinagar's khanqah network during Sultan Sikandar's reign",
+            "slug": "mir-muhammad-hamadani"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Kubrawiyya-Hamadaniyya devotional transmission from Mir Sayyid Ali Hamadani's mission circle into Srinagar's Naid Kadal quarter.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Hamadaniyya-Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Mir Sayyid",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Early immigrant Kubrawi master active in Srinagar's inner-city quarters.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "kubrawiyya"
+        },
+        {
+          "affiliationNote": "Companion of the Hamadani mission remembered at Naid Kadal in Srinagar.",
+          "isDisputed": false,
+          "role": "Mission Companion",
+          "slug": "hamadaniyya-kubrawiyya"
+        }
+      ],
+      "name": "Sayyid Kamal-ud-Din Sani",
+      "originalScriptName": "سید کمال الدین ثانی",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Kubrawi Sayyid companion of the Hamadani mission who settled near Naid Kadal in Srinagar as an urban spiritual guide.",
+      "slug": "sayyid-kamal-srinagari",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "contemplation-dhikr",
+        "adab-spiritual-etiquette",
+        "suhbah-spiritual-companionship",
+        "khanaqah-ribat-institutions"
+      ],
+      "transmissionNotes": [
+        "Transmitted Hamadani-Kubrawi devotional practice within old Srinagar's Naid Kadal quarter.",
+        "Distinguished as 'Sani' in Kashmiri Persian tadhkiras to prevent prosopographical confusion."
+      ],
+      "transmissionRoleLabel": "Urban Kubrawi Spiritual Guide",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mir Sayyid Rukn-ud-Din Kashmiri",
+        "Sayyid Rukn al-Din Kubrawi",
+        "Shah Rukn-ud-Din Srinagar"
+      ],
+      "archiveId": "SSC-MPA-0539",
+      "biography": "A late fourteenth-century Kubrawi scholar-teacher in Srinagar who consolidated the early Hamadani khanqah network through disciplined initiatory pedagogy, ethical instruction, and liturgical custody.",
+      "birthPlace": "Persia / Central Asia (settled in Srinagar, Kashmir)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Late fourteenth-century Kubrawi scholar-teacher of Srinagar in the early Hamadani khanqah network documented by Khuihami and Rafiqi.",
+      "civilizationalImpacts": [
+        "Sustained institutional continuity across Srinagar's Kubrawi hospices between the two Hamadani missions.",
+        "Trained Kashmiri initiates in Persianate mystical ethics, Qur'anic morals, and khanqah discipline."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        },
+        {
+          "href": "/knowledge-systems/stations",
+          "label": "Stations of the Path"
+        }
+      ],
+      "deathYear": 1410,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Custodianship of Kubrawi khanqah rule and adab",
+        "Graduated purification of the lower self (nafs)",
+        "Synthesis of scriptural study and forty-day khalwa"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Sayyid Rukn-ud-Din Kubrawi strengthened the institutional durability of Sufism in Srinagar during the generational transition from visiting Khorasanian envoys to resident Kashmiri khanqah communities, helping standardize Kubrawi liturgical discipline across the capital.",
+        "contemporaryRelevance": "His work highlights the indispensable role of lineage custodians and resident teacher-scholars in stabilizing contemplative pedagogy and ethical norms beyond the lifetime of charismatic founders.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Tadhkira Attestation",
+            "name": "Early Srinagar Kubrawi Murids",
+            "relationship": "Initiates instructed in Kubrawi retreat discipline, Qur'anic ethics, and daily litanies in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Because several medieval Persianate Sayyids carried the title Rukn-ud-Din, Kashmiri chroniclers localize him specifically through his Srinagar hospice teaching and Hamadani-Kubrawi affiliation.",
+          "historicalEvidence": "Recorded in regional Persian compendia including Futuhat-i Kubrawiyya and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Vol. III), and examined in A. Q. Rafiqi's prosopography of Kubrawi teachers in Srinagar.",
+          "philosophicalCommentary": "Reflects classical Kubrawi retreat psychology wherein structured supervision by an experienced shaykh protects novices during forty-day seclusion and contemplative unveiling.",
+          "traditionalNarrative": "Remembered in Kashmiri Sufi historiography as one of the steadfast pillars of the early Srinagar khanqah circle who upheld Amir-i Kabir's spiritual rule until his death around 1410 CE."
+        },
+        "extendedBiography": "Sayyid Rukn-ud-Din Kubrawi was a late fourteenth- and early fifteenth-century scholar-mystic belonging to the immigrant Sayyid circle that anchored the Hamadaniyya-Kubrawiyya order in Srinagar. Active across the reigns of Sultan Qutb-ud-Din and Sultan Sikandar, he served as a resident preceptor and lineage custodian within the urban khanqah network radiating through the Shah Mirid capital. Working alongside fellow Khorasanian teachers and during Mir Muhammad Hamadani's subsequent consolidation, he helped standardize novice training.\\n\\nIn his Srinagar circle, Sayyid Rukn-ud-Din united instruction in foundational Islamic duties with the classical Kubrawi discipline of forty-day retreat (chillah), moral watchfulness, and choral recitation of Awrad-i Fathiyya, as recorded by Khuihami and analyzed by Rafiqi prior to his passing around 1410 CE.",
+        "historicalControversies": "Scholarship notes that while later hagiographies depict the early Srinagar khanqah network as monolithic, resident masters like Sayyid Rukn-ud-Din actually operated across distinct neighbourhood hospices that gradually integrated under waqf patronage.",
+        "majorTeachings": [
+          "Observance of the ten foundational Kubrawi principles of spiritual travel (usul al-ashara).",
+          "Equilibrium between outward scriptural literacy and inward contemplative watchfulness.",
+          "Fraternal service and disciplined etiquette within the residential khanqah community."
+        ],
+        "manuscriptsTextualHeritage": "No authored manuscripts by Sayyid Rukn-ud-Din Kubrawi survive; his historical memory rests on prosopographical notices in Futuhat-i Kubrawiyya, Tarikh-i Hasan (Asrar al-Akhyar), and Tarikh-i Kabir-i Kashmir.",
+        "philosophicalContributions": [
+          "Transmitted classical Kubrawi spiritual psychology and retreat methodology to early Kashmiri disciples.",
+          "Consolidated Persianate khanqah pedagogy as an enduring educational model in Srinagar."
+        ],
+        "primarySources": [
+          {
+            "citation": "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya (18th-century Persian MS)",
+            "note": "Includes Sayyid Rukn-ud-Din among the Kubrawi Sayyid teachers established in Srinagar.",
+            "sourceType": "Persian Sufi Tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (19th century)",
+            "note": "Preserves his biographical notice, Kubrawi affiliation, and Srinagar tomb record.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Sundeep Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          }
+        ],
+        "spiritualPractices": [
+          "Supervised forty-day spiritual retreats (chillah) observing Kubrawi rules of fasting, silence, and dhikr.",
+          "Congregational dawn recitation of Awrad-i Fathiyya followed by ethical and doctrinal instruction."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Classical Tadhkira Consensus",
+            "name": "Mir Sayyid Ali Hamadani",
+            "relationship": "Foundational Kubrawi master of the Kashmiri mission lineage",
+            "slug": "mir-sayyid-ali-hamadani"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Hamadaniyya-Kubrawiyya pedagogical transmission from Mir Sayyid Ali Hamadani's circle into Srinagar's early khanqah institutions.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Hamadaniyya-Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Mir Sayyid",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Resident Kubrawi teacher and khanqah custodian in early Shah Mirid Srinagar.",
+          "isDisputed": false,
+          "role": "Lineage Custodian",
+          "slug": "kubrawiyya"
+        },
+        {
+          "affiliationNote": "Custodian of the early Srinagar khanqah network inaugurated by Mir Sayyid Ali Hamadani.",
+          "isDisputed": false,
+          "role": "Khanqah Teacher & Transmitter",
+          "slug": "hamadaniyya-kubrawiyya"
+        }
+      ],
+      "name": "Sayyid Rukn-ud-Din Kubrawi",
+      "originalScriptName": "سید رکن الدین کبروی",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Late fourteenth-century Kubrawi scholar-teacher of Srinagar who helped consolidate the early Hamadani khanqah network.",
+      "slug": "sayyid-ruknuddin-kashmiri",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "khanaqah-ribat-institutions",
+        "silsila-lineage-transmission",
+        "khalwah-spiritual-retreat",
+        "tazkiyah-purification"
+      ],
+      "transmissionNotes": [
+        "Maintained Kubrawi initiatory and liturgical instruction in Srinagar's early khanqah network."
+      ],
+      "transmissionRoleLabel": "Kubrawi Khanqah Custodian & Teacher",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mir Sayyid Feroz Simnani",
+        "Sayyid Firuz Simnani Kulgami",
+        "Shah Feroz Simnani"
+      ],
+      "archiveId": "SSC-MPA-0540",
+      "biography": "A fourteenth-century Kubrawi mystic from Simnan associated with Sayyid Husayn Simnani in Kulgam, fostering rural khanqah hospitality and contemplative devotion across the Vishaw basin.",
+      "birthPlace": "Simnan, northern Persia",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Kulgam (Vishaw valley), south Kashmir",
+      "chronologyNote": "Kubrawi companion associated with Sayyid Husayn Simnani south Kashmir mission in Kulgam during the early Shah Mirid period, recorded in Tarikh-i Hasan and Rafiqi.",
+      "civilizationalImpacts": [
+        "Extended the Simnani-Kubrawi missionary and hospice network across rural south Kashmir's Vishaw basin.",
+        "Facilitated spiritual contact between immigrant Persianate Sayyids and emerging Kashmiri rural ascetics."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1402,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Kubrawi contemplative vigilance in rural missions",
+        "Charitable hospitality (langar) as moral outreach",
+        "Ascetic detachment (zuhd) and vocal dhikr"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Active within the south Kashmir zone pioneered by Mir Sayyid Husayn Simnani at Kulgam, Sayyid Feroz Simnani helped root Kubrawi Sufism in agrarian villages overlooking the Vishaw river—the very spiritual milieu touching the early formative world of Shaykh Nur-ud-Din Noorani.",
+        "contemporaryRelevance": "His legacy underscores the decentralized, agrarian dimension of Kashmir's spiritual history, showing how rural hospices grounded in shared charity and ascetic integrity built durable social cohesion.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Tadhkira & Shrine Tradition",
+            "name": "Rural Devotees of the Kulgam-Vishaw Circle",
+            "relationship": "South Kashmiri villagers and initiates guided in Kubrawi worship, dhikr, and communal ethics",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Regional chronicles vary slightly on whether Sayyid Feroz arrived directly with Mir Sayyid Husayn Simnani under Sultan Shihab-ud-Din or joined his Simnani kinsmen during the subsequent Hamadani arrivals under Sultan Qutb-ud-Din.",
+          "historicalEvidence": "Attested in Khuihami's Tarikh-i Hasan (Vol. III, Asrar al-Akhyar) and Miskin's Tarikh-i Kabir-i Kashmir, and assessed in A. Q. Rafiqi's historical study of the Simnani Sayyid settlement in Kulgam.",
+          "philosophicalCommentary": "Reflects the sober Simnani-Kubrawi spiritual heritage descended from Ala al-Dawla Simnani and Ali Hamadani, uniting strict prophetic sunna observance with open-handed rural service.",
+          "traditionalNarrative": "Venerated in Kulgam's sacred geography as a devoted Simnani kinsman and companion of Hazrat Sayyid Husayn Simnani who left Persian urban life to serve agrarian communities near the Pir Panjal foothills."
+        },
+        "extendedBiography": "Sayyid Feroz Simnani was a fourteenth-century Persian Kubrawi mystic from Simnan who migrated to Kashmir during the early Shah Mirid sultanate and worked closely with the south Kashmir mission of Mir Sayyid Husayn Simnani in Kulgam. While Srinagar served as the royal center of immigrant scholarship, the Simnani Sayyid circle established a vibrant rural base above the Vishaw river, introducing Islamic prayer, charitable langar hospitality, and moral counsel to agrarian villages.\\n\\nOperating within this Kulgam khanqah milieu—famed in Kashmiri history as a spiritual zone connected with the early environment of Shaykh Nur-ud-Din Rishi—Sayyid Feroz Simnani guided local seekers in ascetic simplicity and Kubrawi remembrance until his death around 1402 CE, as recorded in Tarikh-i Hasan and Rafiqi.",
+        "historicalControversies": "Historians such as A. Q. Rafiqi and Mohammad Ishaq Khan distinguish the documented settlement of the Simnani Sayyid cluster in Kulgam from later hagiographical accounts that telescope gradual decades-long rural acculturation into single miraculous episodes.",
+        "majorTeachings": [
+          "Sincere devotion to God expressed through generous hospitality to the poor and traveller.",
+          "Sober adherence to prophetic ethics paired with continual remembrance of the Divine Name.",
+          "Simplicity of livelihood and compassionate service within agrarian village society."
+        ],
+        "manuscriptsTextualHeritage": "No written treatises by Sayyid Feroz Simnani survive; his career is preserved through Persian tadhkira entries on the Simnani Sayyids of Kulgam in Tarikh-i Hasan and Tarikh-i Kabir-i Kashmir alongside local shrine memory.",
+        "philosophicalContributions": [
+          "Projected the Simnani branch of Kubrawi contemplative piety into south Kashmir's agrarian heartland.",
+          "Contributed to the shared Persianate-Kashmiri ascetic ethos of the Kulgam-Vishaw spiritual zone."
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (19th century)",
+            "note": "Records Sayyid Feroz Simnani within the Kulgam mission circle associated with Mir Sayyid Husayn Simnani.",
+            "sourceType": "Biographical Compendium"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (pub. 1904)",
+            "note": "Notes his Simnani origin, Kubrawi lineage, and veneration in south Kashmir.",
+            "sourceType": "Regional Tadhkira-Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Sundeep Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          }
+        ],
+        "spiritualPractices": [
+          "Congregational Kubrawi vocal dhikr and litanies within the rural Kulgam hospice setting.",
+          "Charitable food distribution (langar) paired with ascetic vigils in the Vishaw valley foothills."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Tadhkira Consensus",
+            "name": "Mir Sayyid Husayn Simnani",
+            "relationship": "Senior Simnani kinsman and leader of the Kulgam Kubrawi mission in south Kashmir",
+            "slug": "sayyid-husayn-simnani"
+          },
+          {
+            "evidenceType": "Traditional Silsila Association",
+            "name": "Mir Sayyid Ali Hamadani",
+            "relationship": "Overarching Kubrawi master of the Khorasanian-Simnani movement into Kashmir",
+            "slug": "mir-sayyid-ali-hamadani"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Kubrawiyya transmission via the Simnani Sayyid circle of Mir Sayyid Ali Hamadani and Sayyid Husayn Simnani into Kulgam.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Hamadaniyya-Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Mir Sayyid",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Member of the Simnani Kubrawi Sayyid mission settled in Kulgam, south Kashmir.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "kubrawiyya"
+        },
+        {
+          "affiliationNote": "Associated with the Hamadani-Simnani missionary expansion in early Shah Mirid Kashmir.",
+          "isDisputed": false,
+          "role": "Regional Mission Companion",
+          "slug": "hamadaniyya-kubrawiyya"
+        }
+      ],
+      "name": "Sayyid Feroz Simnani",
+      "originalScriptName": "سید فیروز سمنانی",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "kulgam-vishaw",
+      "residenceCenters": [
+        "Kulgam"
+      ],
+      "shortSummary": "Kubrawi companion of the Simnani mission in Kulgam who fostered rural khanqah devotion in early Shah Mirid south Kashmir.",
+      "slug": "sayyid-feroz-simnani-kashmir",
+      "teachingCenters": [
+        "Kulgam"
+      ],
+      "themes": [
+        "asceticism-renunciation",
+        "waqf-langar-hospitality",
+        "contemplation-dhikr",
+        "khanaqah-ribat-institutions"
+      ],
+      "transmissionNotes": [
+        "Operated alongside Sayyid Husayn Simnani's Kubrawi mission center in Kulgam, south Kashmir."
+      ],
+      "transmissionRoleLabel": "South Kashmir Kubrawi Mission Master",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mir Sayyid Fakhr-ud-Din Avantipori",
+        "Sayyid Fakhr al-Din Kubrawi",
+        "Shah Fakhr-ud-Din Pulwama"
+      ],
+      "archiveId": "SSC-MPA-0541",
+      "biography": "An early fifteenth-century Kubrawi scholar-saint who established contemplative teaching and hospice life along the Jhelum corridor near Avantipora and Pulwama during Kubrawi provincial expansion.",
+      "birthPlace": "Persia / Khorasan (exact locality unrecorded)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Avantipora-Pulwama corridor, south Kashmir",
+      "chronologyNote": "Early Kubrawi scholar-saint who established contemplative teaching along the Jhelum corridor near Avantipora/Pulwama, recorded in Tarikh-i Hasan.",
+      "civilizationalImpacts": [
+        "Linked Srinagar and south Kashmir by establishing a Kubrawi teaching station near historic Avantipora.",
+        "Introduced Persianate devotional literacy and ethical guidance along the upper Jhelum river corridor."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1420,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Muraqaba (meditative vigilance) and heart purity",
+        "Integration of sacred law with solitary retreat",
+        "Pastoral instruction along riverine trade routes"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "By settling near Avantipora—historically a major temple town and river-port on the Jhelum between Srinagar and Bijbehara—Sayyid Fakhr-ud-Din Kubrawi anchored Sufi devotional life in a culturally layered tract of Pulwama, linking riverine villages into the valley-wide Kubrawi network.",
+        "contemporaryRelevance": "His ministry along the Avantipora-Pulwama axis illustrates how Sufi hospices grew along river and trade arteries, turning ancient regional crossroads into accessible centers of prayer and ethical counsel.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Tadhkira Attestation",
+            "name": "Contemplative Circle of Avantipora and Pulwama",
+            "relationship": "Local disciples instructed in Kubrawi invocation, canonical prayer, and moral discipline",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Local traditions along the Avantipora-Pulwama belt vary slightly on whether his station began during the late Hamadani envoy phase or under Mir Muhammad Hamadani's systematic provincial expansion during Sultan Sikandar's reign.",
+          "historicalEvidence": "Recorded in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Vol. III, Asrar al-Akhyar) and corroborated in Miskin's Tarikh-i Kabir-i Kashmir among early Kubrawi Sayyids settled along the Jhelum south of Pampore.",
+          "philosophicalCommentary": "Illustrates the spatial pedagogy of the Hamadaniyya-Kubrawiyya in Kashmir, placing learned Sayyid preceptors at major Jhelum river nodes such as Pampore, Avantipora, and Bijbehara.",
+          "traditionalNarrative": "Honored in Avantipora and Pulwama oral tradition as an ascetic scholar-saint whose nocturnal vigils along the Jhelum and gentle counsel drew riverine villagers to Kubrawi litanies."
+        },
+        "extendedBiography": "Sayyid Fakhr-ud-Din Kubrawi was an early scholar-saint of the Hamadaniyya-Kubrawiyya order active in Kashmir during the late fourteenth and early fifteenth centuries across the reigns of Sultan Sikandar (r. 1389-1413) and Ali Shah. As Mir Muhammad Hamadani and senior Kubrawi Sayyids extended hospice institutions beyond Srinagar into strategic provincial towns, Sayyid Fakhr-ud-Din established a contemplative center along the Jhelum corridor near Avantipora and Pulwama, an ancient thoroughfare connecting Srinagar with south Kashmir.\\n\\nCombining scriptural teaching with Kubrawi meditative watchfulness (muraqaba), he instructed riverine farming and boatmen communities in canonical worship, moral discipline, and Awrad-i Fathiyya recitation before passing away around 1420 CE, as recorded in Tarikh-i Hasan.",
+        "historicalControversies": "In examining early fifteenth-century Islamization around historic sites like Avantipora, scholars such as Rafiqi, Mohammad Ishaq Khan, and Chitralekha Zutshi distinguish state policies narrated in court chronicles from the gradual pastoral instruction of resident rural Sufis.",
+        "majorTeachings": [
+          "Steadfastness in canonical prayer and daily remembrance as the anchor of spiritual transformation.",
+          "Purification of inward intention (ikhlas) as prerequisite to public religious teaching.",
+          "Ethical rectitude and compassionate accessibility toward riverine and agrarian communities."
+        ],
+        "manuscriptsTextualHeritage": "No surviving authored texts are attributed to Sayyid Fakhr-ud-Din Kubrawi; documentation of his Avantipora teaching seat is preserved in Persian regional tadhkiras, notably Tarikh-i Hasan (Vol. III) and Tarikh-i Kabir-i Kashmir.",
+        "philosophicalContributions": [
+          "Extended Hamadani-Kubrawi contemplative pedagogy along the central-south Jhelum riverine axis.",
+          "Mediated Persianate Sufi ethics to rural communities across the Avantipora-Pulwama corridor."
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (19th century)",
+            "note": "Documents Sayyid Fakhr-ud-Din's Kubrawi affiliation and contemplative seat near Avantipora.",
+            "sourceType": "Biographical Compendium"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (pub. 1904)",
+            "note": "Confirms prosopographical notice and shrine veneration in the Avantipora-Pulwama region.",
+            "sourceType": "Regional Tadhkira-Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Sundeep Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          }
+        ],
+        "spiritualPractices": [
+          "Nocturnal prayer vigils (tahajjud) and meditative watchfulness (muraqaba) in riverside retreat.",
+          "Congregational vocal dhikr paired with catechetical instruction in foundational Islamic ethics."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional Silsila & Historical Context",
+            "name": "Mir Muhammad Hamadani",
+            "relationship": "Kubrawi leader directing provincial khanqah deputations in early fifteenth-century Kashmir",
+            "slug": "mir-muhammad-hamadani"
+          },
+          {
+            "evidenceType": "Lineage Foundation",
+            "name": "Mir Sayyid Ali Hamadani",
+            "relationship": "Foundational master of the Kashmiri Hamadaniyya-Kubrawiyya tradition",
+            "slug": "mir-sayyid-ali-hamadani"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Hamadaniyya-Kubrawiyya provincial deputation connecting Srinagar's central khanqah network to the Avantipora-Pulwama Jhelum corridor.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Hamadaniyya-Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Mir Sayyid",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Kubrawi scholar-saint active along the Avantipora-Pulwama Jhelum corridor.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "kubrawiyya"
+        },
+        {
+          "affiliationNote": "Part of the provincial expansion of the Hamadani khanqah network south of Srinagar.",
+          "isDisputed": false,
+          "role": "Provincial Preceptor",
+          "slug": "hamadaniyya-kubrawiyya"
+        }
+      ],
+      "name": "Sayyid Fakhr-ud-Din Kubrawi",
+      "originalScriptName": "سید فخر الدین کبروی",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "tral-pulwama-shopian",
+      "residenceCenters": [
+        "Avantipora",
+        "Pulwama"
+      ],
+      "shortSummary": "Early fifteenth-century Kubrawi scholar-saint who established contemplative teaching near Avantipora along the Jhelum.",
+      "slug": "sayyid-fakhruddin-avantipora",
+      "teachingCenters": [
+        "Avantipora"
+      ],
+      "themes": [
+        "muraqabah-meditative-vigilance",
+        "contemplation-dhikr",
+        "tazkiyah-purification",
+        "khanaqah-ribat-institutions"
+      ],
+      "transmissionNotes": [
+        "Anchored Kubrawi contemplative instruction along the Jhelum corridor near Avantipora."
+      ],
+      "transmissionRoleLabel": "Provincial Kubrawi Preceptor",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mir Sayyid Muhammad Baihaqi",
+        "Sayyid Muhammad Sabzwari Baihaqi",
+        "Mir Muhammad Baihaqi Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0542",
+      "biography": "A fifteenth-century Khorasanian Baihaqi Sayyid scholar and Kubrawi Sufi patronized in Srinagar under Sultan Zain-ul-Abidin and his heirs, uniting Timurid learning with spiritual authority.",
+      "birthPlace": "Baihaq (Sabzwar), Khorasan",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Fifteenth-century Khorasanian Baihaqi Sayyid scholar and Sufi patronized in Srinagar during Sultan Zain-ul-Abidin and Haider Shah era, documented in Baharistan-i Shahi and Rafiqi.",
+      "civilizationalImpacts": [
+        "Transmitted Timurid Khorasanian religious scholarship, Persian letters, and Sufi learning to Srinagar.",
+        "Shaped the influential Baihaqi Sayyid scholarly-courtly nexus in late fifteenth-century Shah Mirid Kashmir."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/foundations/periods",
+          "label": "Historical Periods"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1484,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Harmony of sharia scholarship and Sufi ethics",
+        "Persianate adab and moral counsel to sultans",
+        "Khorasanian theological and Kubrawi synthesis"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Representing the fifteenth-century wave of Khorasanian Sayyid immigration from Sabzwar, Sayyid Muhammad Baihaqi and his kinsmen elevated Srinagar's madrasa curriculum, Persian literary culture, and Kubrawi khanqah patronage, even as dynastic marriage ties drew the Baihaqi clan into intense courtly conflict by 1484.",
+        "contemporaryRelevance": "His trajectory offers a classic historical study in the tension between Sufi scholarly authority and courtly entanglement when revered religious lineages enter dynastic politics.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Chronicle & Tadhkira Record",
+            "name": "Baihaqi Sayyid Kinsmen and Srinagar Madrasa Circle",
+            "relationship": "Students and scholars trained in Khorasanian jurisprudence, theology, and Sufi ethics in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Persian chronicles such as Baharistan-i Shahi praise the Baihaqi Sayyids' piety, learning, and martyrdom, whereas Srivara's Sanskrit Jaina-Rajatarangini criticizes their political ascendancy over indigenous Kashmiri nobles at court.",
+          "historicalEvidence": "Documented in the early seventeenth-century Persian chronicle Baharistan-i Shahi, Srivara's Sanskrit chronicle, Dedamari's Waqiat-i Kashmir, and Khuihami's Tarikh-i Hasan, and analyzed by A. Q. Rafiqi regarding the Baihaqi Sayyids and the Srinagar conflict of 1484.",
+          "philosophicalCommentary": "Illustrates the late Timurid and Kashmiri convergence of Alid genealogical prestige (siyadat), madrasa jurisprudence, and Kubrawi mystical authority within Islamic political ethics.",
+          "traditionalNarrative": "Remembered in Kashmiri Persian historiography as an erudite Khorasanian Sayyid welcomed with royal honours under Sultan Zain-ul-Abidin (Budshah), upholding religious learning and charitable patronage in Srinagar until the factional crisis of 1484."
+        },
+        "extendedBiography": "Sayyid Muhammad Baihaqi was a prominent fifteenth-century scholar and Kubrawi-affiliated Sufi from Baihaq (Sabzwar) in Khorasan who migrated to Kashmir with the distinguished Baihaqi Sayyid clan during the reign of Sultan Zain-ul-Abidin (r. 1420-1470). Welcomed with high honour by the sultan, who actively patronized Timurid-Khorasanian scholarship, Sayyid Muhammad Baihaqi and his kinsmen established an influential center of jurisprudence, theology, Persian literature, and Sufi devotion in Srinagar.\\n\\nUnder Haider Shah, Hasan Shah, and the young Muhammad Shah, royal marital alliances gave the Baihaqi Sayyids major courtly stature. While Baharistan-i Shahi extols Sayyid Muhammad Baihaqi's learning and ascetic dignity, rivalry with indigenous Kashmiri nobles culminated in the 1484 Srinagar conflict in which he perished.",
+        "historicalControversies": "The 1484 confrontation in Srinagar between the Baihaqi Sayyids and Kashmiri nobles led by Jahangir Magrey remains a central historiographical debate: Persian tadhkiras emphasize the Sayyids' scholarly rectitude, while Srivara underscores noble resistance to immigrant political monopoly.",
+        "majorTeachings": [
+          "Upholding rigorous legal and theological scholarship alongside Sufi moral refinement.",
+          "Patronage of sacred knowledge, charitable endowments, and Persianate ethical culture (adab).",
+          "Stewardship of Prophetic lineage (siyadat) through personal piety and public justice."
+        ],
+        "manuscriptsTextualHeritage": "Although chronicles praise the high theological and literary culture of Sayyid Muhammad Baihaqi's Srinagar circle, no standalone manuscript survives under his sole name; his record is preserved in Baharistan-i Shahi, Waqiat-i Kashmir, and Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Integrated Sabzwari-Timurid theological and literary learning into fifteenth-century Kashmiri Sufi culture.",
+          "Embodied the Persianate scholar-Sayyid model uniting madrasa jurisprudence, khanqah piety, and court counsel."
+        ],
+        "primarySources": [
+          {
+            "citation": "Anonymous, Baharistan-i Shahi (comp. 1614 CE)",
+            "note": "Primary Persian political and religious chronicle detailing the arrival, patronage, and 1484 crisis of the Baihaqi Sayyids in Srinagar.",
+            "sourceType": "Persian Historical Chronicle"
+          },
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (comp. 1747)",
+            "note": "Records the scholarly and Sufi standing of the Baihaqi Sayyids in fifteenth-century Srinagar.",
+            "sourceType": "Regional Historical Chronicle"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (19th century)",
+            "note": "Provides biographical notice on Sayyid Muhammad Baihaqi and his Srinagar burial.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Sundeep Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "G. M. D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1948"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          }
+        ],
+        "spiritualPractices": [
+          "Kubrawi liturgical awrad paired with formal madrasa instruction in theology and sacred law.",
+          "Endowment of scholarly gatherings and charitable hospitality within Srinagar's Baihaqi circle."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Genealogical & Khorasanian Lineage Context",
+            "name": "Khorasanian Kubrawi-Baihaqi Masters of Sabzwar",
+            "relationship": "Preceptors in Sabzwar (Baihaq) where Kubrawi and Timurid scholarly lineages converged prior to migration to Kashmir",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Fifteenth-century Khorasanian Kubrawi and Sabzwari Sayyid scholarly transmission from Baihaq into Shah Mirid Srinagar.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Kubrawiyya (Khorasanian-Baihaqi Circle)"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Mir Sayyid",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Khorasanian Baihaqi Sayyid scholar-Sufi aligned with Srinagar's fifteenth-century Kubrawi milieu.",
+          "isDisputed": false,
+          "role": "Scholar-Sufi & Patron",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Sayyid Muhammad Baihaqi",
+      "originalScriptName": "سید محمد بیہقی",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Anonymous, Baharistan-i Shahi (1614)",
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Baihaq (Sabzwar)",
+        "Srinagar"
+      ],
+      "shortSummary": "Fifteenth-century Khorasanian Baihaqi Sayyid scholar and Sufi patronized in Srinagar under Sultan Zain-ul-Abidin's dynasty.",
+      "slug": "sayyid-muhammad-baihaqi-kashmir",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "education-knowledge-preservation",
+        "jurisprudence-fiqh",
+        "political-mysticism",
+        "adab-spiritual-etiquette"
+      ],
+      "transmissionNotes": [
+        "Brought Sabzwari-Khorasanian religious scholarship and Sufi patronage to fifteenth-century Srinagar."
+      ],
+      "transmissionRoleLabel": "Khorasanian Scholar-Sufi of Srinagar",
+      "verificationStatus": "verified_with_disputed_elements"
+    }
+  ]
+}

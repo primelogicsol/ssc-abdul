@@ -1,0 +1,739 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Maulawi Siddiqullah Hajini",
+        "Maulvi Siddiq Allah Hajini",
+        "Siddiqullah of Hajin"
+      ],
+      "archiveId": "SSC-MPA-0633",
+      "biography": "Maulvi Siddiqullah Hajini (1836–1907) was an Arabic-Persian scholar and reformist educator of Hajin who rendered classical Persian ethical-mystical texts into accessible Kashmiri verse.",
+      "birthPlace": "Hajin, Sonawari (Bandipora), Kashmir",
+      "birthYear": 1836,
+      "birthYearApprox": false,
+      "burialLocation": "Hajin, Bandipora, Jammu and Kashmir",
+      "chronologyNote": "Born in Hajin in northern Kashmir in 1836 CE and died in 1907 CE during the late Dogra period; documented in modern Kashmiri literary histories by Naji Munawar, Shafi Shauq, and Triloki Nath Raina.",
+      "civilizationalImpacts": [
+        "Pioneered traditional Arabic-Persian and vernacular ethical instruction in the Sonawari-Bandipora basin.",
+        "Bridged classical Persian didactic mysticism and spoken Kashmiri through widely recited verse translations."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1907,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Vernacular transmission of adab ethics",
+        "Prophetic devotion (na't) in Kashmiri verse",
+        "Harmonization of madrasa scholarship and tasawwuf",
+        "Moral self-rectification (islah al-akhlaq)"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Historically Attested",
+            "genre": "Didactic Ethical Verse Translation",
+            "note": "Kashmiri versified rendering of Sa'di Shirazi's Persian moral primer Karima (Pandnama) alongside didactic selections from the Bustan for vernacular instruction.",
+            "originalTitle": "کریما منظوم کشمیری",
+            "title": "Kashmiri Versified Translation of Sa'di's Karima"
+          },
+          {
+            "attributionStatus": "Historically Attested",
+            "genre": "Devotional and Didactic Poetry",
+            "note": "Kashmiri devotional na't lyrics and moral-educational poems preserved in northern Kashmiri manuscript notebooks and early lithographed anthologies.",
+            "originalTitle": "نعتیہ و اخلاقی کلامِ صدیق اللہ حاجنی",
+            "title": "Na'tiyya and Ethical Kashmiri Verse"
+          }
+        ],
+        "civilizationalInfluence": "Maulvi Siddiqullah Hajini anchored an enduring scholarly and literary pedigree in Hajin (Sonawari), transforming a rural Jhelum riverside settlement into one of northern Kashmir's leading centers of Arabic-Persian pedagogy and Kashmiri literary cultivation, whose intellectual legacy continued through twentieth-century scholars such as Prof. Mohi-ud-Din Hajini.",
+        "contemporaryRelevance": "His pedagogical synthesis of classical Persianate adab literature with accessible Kashmiri verse offers a model of vernacular cultural preservation and community-rooted ethical education during periods of political marginalization.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Literary-Historical Record",
+            "name": "Hajin Madrasa and Sonawari Literary Circle",
+            "relationship": "Students in Arabic-Persian sciences and Kashmiri ethical poetics in Hajin",
+            "slug": null
+          },
+          {
+            "evidenceType": "Regional Literary Tradition",
+            "name": "Wahab Parey Hajini (younger contemporary interlocutor)",
+            "relationship": "Fellow Hajin poet participating in the local Persianate-Kashmiri literary milieu shaped by Maulvi Siddiqullah",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Minor variations exist in regional biographical notices regarding his exact birth year between 1833 and 1836 CE, though 1836–1907 CE serves as the standard literary-historical benchmark.",
+          "historicalEvidence": "Attested in nineteenth- and twentieth-century Kashmiri literary historiography, family scholarly manuscripts in Hajin, and surveys of Dogra-era vernacular translations by Naji Munawar, Shafi Shauq, and Triloki Nath Raina.",
+          "philosophicalCommentary": "His translation project treated Persian Sufi ethics (akhlaq and adab) not as elite courtly ornament, but as practical spiritual cultivation accessible to agrarian Kashmiri communities.",
+          "traditionalNarrative": "Remembered across the Sonawari-Bandipora belt as a saintly teacher whose personal austerity, charitable teaching, and devotional recitations elevated the moral and literary life of Hajin."
+        },
+        "extendedBiography": "Maulvi Siddiqullah Hajini (1836–1907 CE) was a prominent religious scholar, pedagogue, and didactic poet from Hajin on the Jhelum in northern Kashmir. After early Arabic and Persian study in the Valley, he pursued advanced scholarship in Punjab, mastering jurisprudence, rhetoric, and classical Persian literature. Returning to Hajin under Dogra rule, he established an influential madrasa circle that fostered literacy across the Sonawari-Bandipora region.\n\nCommitted to making Persianate Sufi ethics accessible to ordinary Kashmiri speakers, he composed fluid Kashmiri verse adaptations of classical moral texts—notably Sa'di's *Karima* (*Pandnama*) and selections from the *Bustan*—alongside devotional *na't* poetry. Literary historians Naji Munawar, Shafi Shauq, and Triloki Nath Raina credit him with anchoring northern Kashmir's modern vernacular educational and poetic revival.",
+        "historicalControversies": "Operating during an era when Dogra state administration shifted official patronage toward Urdu and reorganized traditional endowments, Maulvi Siddiqullah maintained independent community-supported Arabic-Persian and Kashmiri instruction without partisan sectarian polemics.",
+        "majorTeachings": [
+          "Cultivation of Prophetic moral character (akhlaq-i Muhammadi) as the foundation of both religious learning and everyday social conduct.",
+          "Vernacularization of classical Persian ethical wisdom so non-elite Kashmiri households could internalize Sufi adab.",
+          "Integration of disciplined madrasa philology with inward spiritual humility and remembrance of God."
+        ],
+        "manuscriptsTextualHeritage": "His Kashmiri versified translations and devotional poems circulated through north Kashmiri manuscript bayaz notebooks in Hajin and Sopore and later entered printed Kashmiri literary anthologies and historical surveys compiled by the Jammu and Kashmir Academy of Art, Culture and Languages.",
+        "philosophicalContributions": [
+          "Demonstrated the capacity of nineteenth-century Kashmiri prosody to carry classical Persianate ethical-mystical terminology with clarity and rhythmic memorability.",
+          "Articulated a community-centered pedagogy linking scriptural literacy directly to Sufi moral self-discipline."
+        ],
+        "primarySources": [
+          {
+            "citation": "Maulvi Siddiqullah Hajini, Kashmiri Versified Rendering of Sa'di's Karima (Pandnama) and Na'tiyya Verse (Hajin manuscript and lithograph tradition).",
+            "note": "Primary vernacular didactic and devotional compositions.",
+            "sourceType": "Authored Vernacular Text"
+          },
+          {
+            "citation": "Regional Persian-Kashmiri Bayaz Notebooks of Sonawari and Sopore (late 19th–early 20th century).",
+            "note": "Preserves recitations and pedagogical verses from the Hajin circle.",
+            "sourceType": "Manuscript Anthology"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir / Kashmiri Department, Srinagar",
+            "title": "Kashur Adabuk Tarikh (History of Kashmiri Literature)",
+            "year": "1978"
+          },
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi, New Delhi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab, Lahore",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Pedagogical recitation of versified Persian-Kashmiri ethical maxims and Prophetic na't in study circles.",
+          "Regular litanies (awrad) and sober Qadiri-Naqshbandi ethical vigilance alongside daily madrasa teaching."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Biographical Record",
+            "name": "Ulama and Sufi Scholars of Punjab and Lahore",
+            "relationship": "Instructors in advanced Arabic sciences, jurisprudence, and Persianate ethical-mystical texts",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "North Kashmiri Qadiri-Naqshbandi scholarly-devotional milieu linking nineteenth-century Punjabi and Srinagar madrasa masters to the Hajin educational lineage.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Qadiriyya and Naqshbandiyya Scholarly-Devotional Milieu"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Makhdum al-Ulama-i Sonawari",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Participated in north Kashmir's Qadiri devotional and na't recitation culture alongside madrasa instruction.",
+          "isDisputed": false,
+          "role": "Scholarly Transmitter",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Aligned with sober Naqshbandi-informed scriptural ethics and educational reform in nineteenth-century Kashmir and Punjab.",
+          "isDisputed": false,
+          "role": "Scholarly Affiliate",
+          "slug": "naqshbandiyya"
+        }
+      ],
+      "name": "Maulvi Siddiqullah Hajini",
+      "originalScriptName": "مولوی صدیق اللہ حاجنی",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Kashmiri Versified Translation of Sa'di's Karima",
+        "Naji Munawar and Shafi Shauq, Kashur Adabuk Tarikh",
+        "Triloki Nath Raina, A History of Kashmiri Literature"
+      ],
+      "regionSlug": "sopore-baramulla",
+      "residenceCenters": [
+        "Hajin",
+        "Lahore"
+      ],
+      "shortSummary": "Nineteenth-century north Kashmiri scholar, educator, and translator of Persian ethical verse into Kashmiri.",
+      "slug": "maulvi-siddiqullah-hajini",
+      "teachingCenters": [
+        "Hajin",
+        "Sonawari-Bandipora"
+      ],
+      "themes": [
+        "education-knowledge-preservation",
+        "vernacular-mystical-literature",
+        "adab-spiritual-etiquette",
+        "hadith-prophetic-piety"
+      ],
+      "transmissionNotes": [
+        "Trained in Arabic and Persian sciences in Kashmir and Punjab before teaching in Hajin.",
+        "Transmitted Qadiri-Naqshbandi ethical piety and mentored north Kashmir's literary circle."
+      ],
+      "transmissionRoleLabel": "North Kashmiri Scholar-Educator & Vernacular Ethical Translator",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Khwaja Hasan Malik Chrar",
+        "Hasan Malik of Chadura",
+        "Hasan bin Ali Kashmiri (associated chronicler tradition)"
+      ],
+      "archiveId": "SSC-MPA-0634",
+      "biography": "Khwaja Hasan Malik Chadura (c. 1555–1625) was a Kashmiri nobleman of the Chadura-Charar region associated with early seventeenth-century Persian historiography on the Valley's Sufi saints.",
+      "birthPlace": "Chadura (near Charar-e-Sharif), Kashmir",
+      "birthYear": 1555,
+      "birthYearApprox": true,
+      "burialLocation": "Chadura / Charar-e-Sharif District, Kashmir",
+      "chronologyNote": "Late sixteenth- and early seventeenth-century Kashmiri nobleman-historian of Chadura/Charar-e-Sharif descended from Malik Jogi Raina; completed Persian Tarikh-i Kashmir c. 1618-1620 preserving primary notices on Kubrawi Sayyids and Kashmiri Rishis, cited by Rafiqi and Ishaq Khan.",
+      "civilizationalImpacts": [
+        "Recorded early Persian historical notices on Sayyid Ali Hamadani's mission and Sultanate patronage.",
+        "Safeguarded regional traditions concerning Shaikh Nur-ud-Din Rishi and the Chadura-Charar landscape."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/periods",
+          "label": "Historical Periods"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        }
+      ],
+      "deathYear": 1625,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Sacred historiography of Kashmiri saints",
+        "Kubrawi spiritual transformation of Kashmir",
+        "Veneration of indigenous Rishi asceticism"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Attributed within Chadura Historiographical Corpus",
+            "genre": "Persian Regional and Sacred Chronicle",
+            "note": "Early seventeenth-century Persian Tarikh-i Kashmir tradition associated with Hasan b. Ali Kashmiri (c. 1616) and the Chadura Malik family chronicle completed by his son Haidar Malik Chadura (c. 1620–1621).",
+            "originalTitle": "تاریخِ کشمیر",
+            "title": "Tarikh-i Kashmir"
+          }
+        ],
+        "civilizationalInfluence": "By recording the genealogical and spiritual memories of the Chadura-Charar nobility across the Sultanate-to-Mughal transition, the Chadura historical corpus helped canonize the dual foundational narrative of Kashmiri Islam: transregional Kubrawi Sayyid guidance harmonized with indigenous Rishi sanctity.",
+        "contemporaryRelevance": "Remains an indispensable early seventeenth-century Persian evidentiary bridge for historians reconstructing pre-Mughal Kashmiri Sufi shrines, aristocratic conversions, and the social geography of central Kashmir.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Historical Chronicle",
+            "name": "Rais al-Mulk Haidar Malik Chadura",
+            "relationship": "Son, architectural patron, and continuator of the Chadura Persian Tarikh-i Kashmir chronicle under Emperor Jahangir",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Modern historians distinguish closely between the short Persian Tarikh-i Kashmir of Hasan bin Ali Kashmiri (c. 1616, Bodleian MS) and the fuller Tarikh-i Kashmir completed c. 1620–1621 by Rais al-Mulk Haidar Malik Chadura, son of Khwaja Hasan Malik Chadura; regional citations occasionally conflate the two figures under the name Khwaja Hasan Malik.",
+          "historicalEvidence": "Attested in the Chadura genealogical notices within Haidar Malik Chadura's Tarikh-i Kashmir, Mughal administrative references to the Chadura Maliks, and critical historiographical analyses by Abdul Qaiyum Rafiqi and Mohammad Ishaq Khan.",
+          "philosophicalCommentary": "Illustrates how Kashmiri Persianate historiography framed political legitimacy through service to awliya shrines and fidelity to the ethical legacy of Kubrawi and Rishi masters.",
+          "traditionalNarrative": "Venerated in local Chadura and Charar-e-Sharif memory as a pious nobleman whose household protected shrine endowments and preserved ancestral accounts of Kashmir's conversion to Islam."
+        },
+        "extendedBiography": "Khwaja Hasan Malik Chadura (c. 1555–1625 CE) belonged to the Kashmiri landed nobility of Chadura near Charar-e-Sharif, claiming descent from the early convert Malik Jogi Raina. Living through the transition from Chak rule to Mughal administration under Akbar and Jahangir, he preserved aristocratic and devotional memory centered on Shaikh Nur-ud-Din Noorani's shrine precinct.\n\nIn modern scholarship by Abdul Qaiyum Rafiqi and Mohammad Ishaq Khan, the early seventeenth-century Persian *Tarikh-i Kashmir* corpus—encompassing Hasan b. Ali Kashmiri's c. 1616 chronicle and the Chadura family history completed by Hasan Malik's son Haidar Malik Chadura (c. 1620–1621)—supplies crucial notices on Kubrawi Sayyid missionaries and Kashmiri Rishi ascetics.",
+        "historicalControversies": "Because the Chadura Maliks served Chak rulers before entering Mughal imperial service under Jahangir, their historical notices balance regional Kashmiri pride and shrine devotion with courtly accommodation to Mughal sovereignty.",
+        "majorTeachings": [
+          "Preservation of historical memory regarding the arrival of Sayyid Ali Hamadani, Sayyid Muhammad Hamadani, and early Kubrawi hospices.",
+          "Recognition of Shaikh Nur-ud-Din Noorani and the Kashmiri Rishis as the moral and spiritual axis of the rural Valley.",
+          "Stewardship of sacred spaces and charitable infrastructure as a religious duty of Kashmiri Muslim nobility."
+        ],
+        "manuscriptsTextualHeritage": "Manuscripts of the early seventeenth-century Persian Tarikh-i Kashmir tradition survive in the Bodleian Library (Oxford), the British Library, and the Research and Publication Department in Srinagar, serving as foundational sources for Dedamari and modern historians.",
+        "philosophicalContributions": [
+          "Integrated hagiographical shrine memory into Persian dynastic historiography, treating Sufi saints as civilizational architects of Kashmir.",
+          "Documented the indigenous synthesis between Persianate Kubrawi orthodoxy and vernacular Rishi asceticism in central Kashmir."
+        ],
+        "primarySources": [
+          {
+            "citation": "Tarikh-i Kashmir (early seventeenth-century Persian manuscript corpus of Hasan b. Ali Kashmiri, Bodleian MS, and Haidar Malik Chadura, c. 1616–1621).",
+            "note": "Primary early Mughal-era Kashmiri historical notices on Kubrawi Sayyids, Sultans, and Rishis.",
+            "sourceType": "Persian Historical Chronicle"
+          },
+          {
+            "citation": "Baharistan-i Shahi (anonymous Persian chronicle completed 1614 CE).",
+            "note": "Contemporary chronicle corroborating the political and spiritual role of the Chadura Malik lineage.",
+            "sourceType": "Contemporary Persian Chronicle"
+          },
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (1747 CE).",
+            "note": "Later synthesis drawing on early seventeenth-century Kashmiri histories and Sufi tadhkiras.",
+            "sourceType": "Biographical History"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Publishing House / Kitab Bhavan, New Delhi",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar, New Delhi",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab, Lahore",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Devotional visitation (ziyarat) and patronage of the Charar-e-Sharif shrine and central Kashmiri Kubrawi sanctuaries.",
+          "Commemorative historical transmission of saintly exempla (manaqib) within aristocratic household assemblies."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Devotional Affiliation",
+            "name": "Custodians of the Charar-e-Sharif Rishi Shrine and Kubrawi Khanqahs",
+            "relationship": "Spiritual mentors of the Chadura Malik household in central Kashmir",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Chadura family devotional and historiographical transmission preserving early Rishi accounts around Charar-e-Sharif and Kubrawi memory from the Shah Mir Sultanate into Jahangir's reign.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Rishi and Kubrawi Historiographical Custodianship"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Mu'arrikh-i Khitta-i Kashmir",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Devotional patron and chronicler of the Charar-e-Sharif Rishi tradition in central Kashmir.",
+          "isDisputed": false,
+          "role": "Historiographical Custodian",
+          "slug": "rishi-order-kashmiriyya"
+        },
+        {
+          "affiliationNote": "Recorded and transmitted early Kashmiri historical traditions regarding Mir Sayyid Ali Hamadani and his Kubrawi successors.",
+          "isDisputed": false,
+          "role": "Chronicler & Devotional Affiliate",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Khwaja Hasan Malik Chadura",
+      "originalScriptName": "خواجہ حسن ملک چاڈورہ",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Tarikh-i Kashmir (early 17th-century Persian chronicle)",
+        "Haidar Malik Chadura, Tarikh-i Kashmir (family chronicle)",
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir"
+      ],
+      "regionSlug": "charar-e-sharif",
+      "residenceCenters": [
+        "Chadura",
+        "Srinagar"
+      ],
+      "shortSummary": "Early seventeenth-century Kashmiri nobleman-chronicler preserving primary accounts of Kubrawis and Rishis.",
+      "slug": "khwaja-hasan-malik-chrar",
+      "teachingCenters": [
+        "Chadura",
+        "Charar-e-Sharif"
+      ],
+      "themes": [
+        "tadhkira-sacred-historiography",
+        "silsila-lineage-transmission",
+        "rishi-ecological-asceticism",
+        "wilayah-sainthood"
+      ],
+      "transmissionNotes": [
+        "Preserved Chadura aristocratic memory linking Raina converts to early Kubrawi masters.",
+        "Documented shrine traditions around Charar-e-Sharif during early Mughal governance."
+      ],
+      "transmissionRoleLabel": "Early Mughal-Era Kashmiri Nobleman & Sacred Historiographer",
+      "verificationStatus": "verified_with_disputed_elements"
+    },
+    {
+      "alternateNames": [
+        "Mulla Mazhari of Srinagar",
+        "Mazhari Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0635",
+      "biography": "Mulla Mazhari Kashmiri (c. 1545–1609) was a premier Persian mystical poet of Srinagar who engaged Safavid masters in Iran before serving in Mughal Kashmir until his death in 1018 AH.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": 1545,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Renowned sixteenth-century Kashmiri Persian mystical poet of Srinagar who traveled to Iran (meeting Muhtasham Kashani) before returning to Mughal Kashmir where he died 1018 AH / 1609 CE, documented in Ain-i Akbari, Waqiat-i Kashmir, and G.M.D. Sufi Kashir.",
+      "civilizationalImpacts": [
+        "Established Kashmir's stature within transregional Indo-Iranian Persian poetry during Akbar's reign.",
+        "Paved the stylistic path in Srinagar for seventeenth-century Kashmiri masters of the sabk-i Hindi."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/periods",
+          "label": "Historical Periods"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1609,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Metaphysical yearning in Persian ghazal poetics",
+        "Divine beauty manifested in cosmic multiplicity",
+        "Detachment amid worldly service (khalwat dar anjuman)"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Historically Attested",
+            "genre": "Persian Mystical Lyric Poetry (Diwan)",
+            "note": "Collection of Persian ghazals, qasidas, and ruba'iyyat (reported at roughly six thousand couplets in classical tadhkiras) celebrated by Abu'l-Fazl and Indo-Persian anthologists.",
+            "originalTitle": "دیوانِ مظہری کشمیری",
+            "title": "Diwan-i Mazhari Kashmiri"
+          }
+        ],
+        "civilizationalInfluence": "Mulla Mazhari served as a foundational bridge linking late Sultanate Kashmiri Kubrawi-Persianate culture to the cosmopolitan literary circuits of Safavid Iran and Mughal Hindustan, inspiring generations of Srinagar Persian poets culminating in Salim, Kalim, Ghani, and Juya.",
+        "contemporaryRelevance": "His career exemplifies Kashmir's sixteenth-century intellectual mobility across the Persianate cosmopolis and demonstrates how mystical inwardness animated classical Indo-Iranian lyric aesthetics.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Literary-Biographical Tadhkira",
+            "name": "Early Mughal-Era Srinagar Persian Poetic Circle",
+            "relationship": "Younger Kashmiri poets in Srinagar influenced by Mazhari's Indo-Iranian ghazal style",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Later biographical notices occasionally report sharp personal disagreements with his father in youth and debate whether his religious leanings shifted during his Iranian sojourn, which tadhkira writers interpret through sectarian politics of the Chak-Mughal transition.",
+          "historicalEvidence": "Directly attested as a living contemporary in Abu'l-Fazl's Ain-i Akbari and Abd al-Qadir Badauni's Muntakhab al-Tawarikh, with his death in Srinagar in 1018 AH / 1609 CE recorded in Dedamari's Waqiat-i Kashmir and Indo-Persian tadhkiras.",
+          "philosophicalCommentary": "Mazhari's surviving ghazal couplets fuse fresh sensory observation with Sufi motifs of longing, bewilderment (hayrat), and divine epiphany (mazhariyyat—echoed in his pen-name Mazhari).",
+          "traditionalNarrative": "Celebrated in Kashmiri literary memory as the trailblazing poet of Srinagar whose verse earned admiration directly from Iran's reigning masters Muhtasham Kashani and Wahshi Bafqi."
+        },
+        "extendedBiography": "Mulla Mazhari Kashmiri (c. 1545–1609 CE) was among the first Kashmiri-born Persian mystical poets to win acclaim across the wider Persianate world. Raised in Srinagar during the late Sultanate era, he journeyed to Safavid Iran, visiting Kashan and Yazd, where he associated with Muhtasham Kashani and Wahshi Bafqi and honed a refined metaphysical lyricism.\n\nReturning after Akbar's annexation of Kashmir, Mazhari entered Mughal patronage and served as *Mir Bahri* (superintendent of waterways) in his native Valley. Praised by Abu'l-Fazl in the *Ain-i Akbari* and by Dedamari in *Waqiat-i Kashmir*, he left an acclaimed Persian *Diwan* uniting Sufi interiority with subtle imagery before dying in Srinagar in 1018 AH / 1609 CE.",
+        "historicalControversies": "Orthodox chroniclers such as Badauni noted tensions around Mazhari's religious shifts following his travels in Safavid Iran and his association with Akbar's ecumenical court circle, whereas Kashmiri biographers highlighted his poetic brilliance and mystical sensibility.",
+        "majorTeachings": [
+          "Perception of the phenomenal world as a locus of divine manifestation (mazhar) requiring contemplative discernment.",
+          "Cultivation of inner detachment and sincerity while fulfilling civic responsibilities within imperial administration.",
+          "Refinement of poetic speech (sukhan) as a vehicle for spiritual yearning and ethical self-awareness."
+        ],
+        "manuscriptsTextualHeritage": "Selections and manuscript copies of Diwan-i Mazhari Kashmiri survive in Indo-Persian tadhkira anthologies—including Arafat al-Ashiqin, Majma al-Nafa'is, and Makhzan al-Ghara'ib—as well as archival collections in India and Iran.",
+        "philosophicalContributions": [
+          "Introduced early fresh-style (taza-gu'i) metaphorical precision from sixteenth-century Iranian salons into Kashmiri mystical poetics.",
+          "Explored the interplay between divine self-disclosure (tajalli) and human aesthetic perception through his pen-name concept of mazhariyyat."
+        ],
+        "primarySources": [
+          {
+            "citation": "Abu'l-Fazl Allami, Ain-i Akbari (completed c. 1595 CE), imperial notice of poets of Akbar's reign.",
+            "note": "Contemporaneous Mughal record confirming Mazhari's poetic standing and service.",
+            "sourceType": "Imperial Chronicle"
+          },
+          {
+            "citation": "Abd al-Qadir Badauni, Muntakhab al-Tawarikh, Vol. III (c. 1595–1596 CE).",
+            "note": "Contemporaneous biographical entry recording his Iranian travels and Srinagar career.",
+            "sourceType": "Contemporary Biographical History"
+          },
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (1747 CE).",
+            "note": "Records his Srinagar biography and death in 1018 AH / 1609 CE.",
+            "sourceType": "Regional Sufi-Literary History"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab, Lahore",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Girdhari Lal Tikku",
+            "publication": "University of California Press, Berkeley",
+            "title": "Persian Poetry in Kashmir, 1339–1846: An Introduction",
+            "year": "1971"
+          },
+          {
+            "author": "Sunil Sharma",
+            "publication": "Harvard University Press, Cambridge, MA",
+            "title": "Mughal Arcadia: Persian Literature in an Indian Court",
+            "year": "2017"
+          }
+        ],
+        "spiritualPractices": [
+          "Contemplative composition and audition of mystical Persian ghazals in scholarly majalis.",
+          "Inward remembrance and ethical self-accounting practiced amid administrative service in Srinagar."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Spiritual Milieu",
+            "name": "Kubrawi-Era Srinagar Scholarly and Sufi Masters",
+            "relationship": "Formative Persianate mystical-literary teachers in sixteenth-century Srinagar",
+            "slug": null
+          },
+          {
+            "evidenceType": "Literary-Biographical Record",
+            "name": "Muhtasham Kashani (poetic interlocutor in Kashan)",
+            "relationship": "Senior Iranian master who received and praised Mazhari during his sojourn in Iran",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Late Sultanate Srinagar Kubrawi-Persianate literary culture integrated with sixteenth-century Iranian poetic salons and transmitted into Mughal Kashmir.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Kashmiri Kubrawi-Era Persianate Mystical Poetics"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Malik al-Shu'ara-i Khitta-i Kashmir",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Formed within sixteenth-century Srinagar's Kubrawi-infused Persianate devotional and literary culture prior to Mughal annexation.",
+          "isDisputed": false,
+          "role": "Literary-Mystical Affiliate",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Mulla Mazhari Kashmiri",
+      "originalScriptName": "ملا مظہری کشمیری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Diwan-i Mazhari Kashmiri (Persian lyric collection)",
+        "Abu'l-Fazl Allami, Ain-i Akbari",
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar",
+        "Kashan",
+        "Agra"
+      ],
+      "shortSummary": "Sixteenth-century Kashmiri Persian mystical poet of Srinagar celebrated across Safavid Iran and Mughal India.",
+      "slug": "mulla-mazhari-kashmiri",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "poetry-artistic-expression",
+        "divine-love-devotion",
+        "contemplation-dhikr",
+        "philosophy-mystical-thought"
+      ],
+      "transmissionNotes": [
+        "Conversed with Muhtasham Kashani and Wahshi Bafqi during travels in Safavid Iran.",
+        "Transmitted Persianate Kubrawi-era mystical aesthetics into early Mughal Srinagar."
+      ],
+      "transmissionRoleLabel": "Pioneer Indo-Iranian Kashmiri Persian Mystical Poet",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mirza Darab Beg Juya",
+        "Juya Tabrizi Kashmiri",
+        "Juya Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0636",
+      "biography": "Mirza Darab Beg Juya Kashmiri (c. 1645–1707) was a celebrated Persian mystical-metaphysical poet of Mughal Srinagar and intimate literary companion of Ghani Kashmiri, leaving the Diwan-i Juya.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": 1645,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Celebrated Kashmiri Persian metaphysical-mystical poet of Srinagar and close literary peer of Mulla Tahir Ghani Kashmiri; died 1118 AH / 1706-1707 CE leaving Diwan-i Juya, documented in Dedamari Waqiat-i Kashmir and G.M.D. Sufi Kashir.",
+      "civilizationalImpacts": [
+        "Elevated Mughal Srinagar as a premier center of philosophical sabk-i Hindi Persian poetry.",
+        "Synthesized Sufi ontological reflection and refined lyric craftsmanship in the Diwan-i Juya."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/knowledge-systems/epistemology",
+          "label": "Epistemology & Method"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1707,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Illuminationist metaphysics of light and shadow",
+        "Paradoxical epistemology of sabk-i Hindi poetics",
+        "Self-annihilation (fana) in contemplative love",
+        "Unity of witness behind phenomenal multiplicity"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Historically Attested",
+            "genre": "Persian Metaphysical Poetry (Diwan)",
+            "note": "Comprehensive Persian Diwan comprising mystical-philosophical ghazals, devotional qasidas, tarkib-bands, and short masnawis edited in modern critical editions in Tehran and Kashmir.",
+            "originalTitle": "دیوانِ میرزا داراب بیگ جویا کشمیری",
+            "title": "Diwan-i Juya Kashmiri"
+          }
+        ],
+        "civilizationalInfluence": "Alongside Mulla Tahir Ghani Kashmiri, Juya defined the golden age of seventeenth-century Srinagar Persian poetics, proving that Mughal Kashmir was not merely a scenic motif for imperial visitors but an autonomous generator of high metaphysical verse admired from Delhi to Isfahan.",
+        "contemporaryRelevance": "Studied today in comparative Persianate aesthetics and Sufi philosophy for his crystalline sabk-i Hindi couplets exploring consciousness, mirror-imagery, ontological poverty (faqr), and non-egoic awareness.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Primary Tadhkira Attestation",
+            "name": "Abd al-Ghani Beg Qabul Kashmiri",
+            "relationship": "Principal poetic disciple in Srinagar who acknowledged Juya as his revered master (ustad)",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Because his ancestors hailed from Tabriz/Khorasan before settling in Kashmir, Iranian anthologies occasionally style him Juya Tabrizi Kashmiri, whereas Indo-Persian tadhkiras and Dedamari emphasize his lifelong birth, formation, residence, and burial in Srinagar.",
+          "historicalEvidence": "Extensively documented in contemporaneous and near-contemporaneous Persian tadhkiras—Sarkhush's Kalimat al-Shu'ara, Arzu's Majma al-Nafa'is, and Dedamari's Waqiat-i Kashmir—recording his death in Srinagar in 1118 AH / 1706–1707 CE and preserving manuscripts of Diwan-i Juya.",
+          "philosophicalCommentary": "Juya's poetics turn every couplet into a compressed epistemological meditation (khayal-bandi), utilizing mirrors, dewdrops, lamps, and sparks to illustrate how contingent existence subsists solely through the Eternal Real.",
+          "traditionalNarrative": "Remembered in Srinagar's literary lore as the gracious host and philosophical confidant of the ascetic genius Ghani Kashmiri, uniting courtly refinement with dervish humility."
+        },
+        "extendedBiography": "Mirza Darab Beg Juya Kashmiri (c. 1645–1707 CE), born in Srinagar to a cultured family of Khorasanian ancestry settled in Mughal Kashmir, ranked among the foremost Persian metaphysical poets of his era. Alongside his brother Mirza Kamran Beg Goya, he anchored Srinagar's literary circle with Mulla Tahir Ghani Kashmiri and conversed with Nasir Ali Sirhindi.\n\nPraised in Sarkhush's *Kalimat al-Shu'ara* and Dedamari's *Waqiat-i Kashmir*, Juya mastered the *sabk-i Hindi* (Indian Style), distilling Sufi insights on Being, illumination, and self-effacement into crystalline verse. He mentored younger Srinagar poets including Abd al-Ghani Beg Qabul and compiled his *Diwan-i Juya* prior to his death in 1118 AH / 1706–1707 CE.",
+        "historicalControversies": "Free of sectarian polemics, Juya navigated Srinagar's vibrant Sunni-Shi'i and Sufi-philosophical literary networks with inclusive adab, earning praise across confessional lines in Mughal biographical dictionaries.",
+        "majorTeachings": [
+          "Contingent beings resemble fleeting reflections or dewdrops whose true reality lies only in vanishing into the Divine Sun.",
+          "Poetic subtlety (nazuk-khayali) serves contemplative awakening by disrupting habitual egoic perception.",
+          "Spiritual nobility resides in inward poverty (faqr), gracious companionship (suhbah), and freedom from worldly ostentation."
+        ],
+        "manuscriptsTextualHeritage": "Manuscripts of Diwan-i Juya Kashmiri are preserved in Srinagar (Oriental Research Library), Patna (Khuda Bakhsh Library), London (British Library), and Tehran, and a critical Persian edition by Muhammad Baqir was published by Tehran University Press (1958).",
+        "philosophicalContributions": [
+          "Synthesized Illuminationist (Ishraqi) light-metaphysics and Sufi ontology within the compressed bipartite structure of the sabk-i Hindi couplet.",
+          "Advanced Kashmiri Persian philosophical poetics through sustained dialogue with Ghani Kashmiri and mentoring of Qabul Kashmiri."
+        ],
+        "primarySources": [
+          {
+            "citation": "Mirza Darab Beg Juya Kashmiri, Diwan-i Juya, ed. Muhammad Baqir (Tehran: University of Tehran Press, 1958; based on 18th-century MSS).",
+            "note": "Critical edition of Juya's complete surviving Persian mystical and philosophical poetry.",
+            "sourceType": "Authored Primary Text"
+          },
+          {
+            "citation": "Muhammad Afzal Sarkhush, Kalimat al-Shu'ara (completed c. 1682–1707 CE).",
+            "note": "Contemporaneous Mughal Persian tadhkira praising Juya's poetic mastery in Kashmir.",
+            "sourceType": "Contemporary Tadhkira"
+          },
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (1747 CE).",
+            "note": "Srinagar historical notice recording Juya's circle, character, and death in 1118 AH.",
+            "sourceType": "Regional Biographical History"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Girdhari Lal Tikku",
+            "publication": "University of California Press, Berkeley",
+            "title": "Persian Poetry in Kashmir, 1339–1846: An Introduction",
+            "year": "1971"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab, Lahore",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Abdul Ahad Azad",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar",
+            "title": "Kashmiri Zaban aur Shairi",
+            "year": "1959"
+          }
+        ],
+        "spiritualPractices": [
+          "Contemplative poetic meditation (fikr va khayal) and mystical musha'ira assemblies in Srinagar.",
+          "Cultivation of spiritual companionship (suhbah) and humility within seventeenth-century Srinagar's dervish-literati salons."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Literary-Spiritual Companionship",
+            "name": "Mulla Muhammad Tahir Ghani Kashmiri (senior peer and confidant)",
+            "relationship": "Senior Srinagar mystical-poetic companion and intellectual interlocutor",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Seventeenth-century Srinagar Persian metaphysical-poetic transmission linking Ghani Kashmiri, Goya Kashmiri, and Juya Kashmiri to Abd al-Ghani Beg Qabul Kashmiri.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Srinagar Sabk-i Hindi Metaphysical-Sufi Salon"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Ustad-i Nazuk-Khayalan-i Kashmir",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Participated in seventeenth-century Mughal Srinagar's Qadiri-infused devotional and literary milieu documented by Dedamari.",
+          "isDisputed": false,
+          "role": "Mystical-Literary Affiliate",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Infused Persian hikmat and Illuminationist (Ishraqi) metaphysics of light, mirror, and Being throughout Diwan-i Juya.",
+          "isDisputed": false,
+          "role": "Metaphysical Poet-Exponent",
+          "slug": "ishraqiyya-hikmat"
+        }
+      ],
+      "name": "Mirza Darab Beg Juya Kashmiri",
+      "originalScriptName": "میرزا داراب بیگ جویا کشمیری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Diwan-i Mirza Darab Beg Juya Kashmiri",
+        "Muhammad Afzal Sarkhush, Kalimat al-Shu'ara",
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Seventeenth-century Persian metaphysical poet of Srinagar and acclaimed peer of Mulla Tahir Ghani Kashmiri.",
+      "slug": "mirza-darab-beg-juya-kashmiri",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "poetry-artistic-expression",
+        "ontology-metaphysics",
+        "ishraqi-illuminationism",
+        "fana-baqa"
+      ],
+      "transmissionNotes": [
+        "Participated in Srinagar's circle alongside Ghani Kashmiri and Mirza Kamran Beg Goya.",
+        "Mentored Kashmiri Persian poets including Abd al-Ghani Beg Qabul Kashmiri."
+      ],
+      "transmissionRoleLabel": "Master of Kashmiri Sabk-i Hindi Metaphysical Poetics",
+      "verificationStatus": "verified"
+    }
+  ]
+}

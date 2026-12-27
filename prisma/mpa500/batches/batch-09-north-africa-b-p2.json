@@ -765,6 +765,12 @@
         "isDisputed": false,
         "role": "Lineage Custodian & Shaykha",
         "slug": "khalwatiyya"
+      },
+      {
+        "slug": "rahmaniyya",
+        "role": "Head of the El Hamel Rahmaniyya Zawiya",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Lalla Zaynab bint Muhammad al-Qasimiyya",

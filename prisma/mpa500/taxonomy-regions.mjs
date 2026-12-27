@@ -170,6 +170,17 @@ export const REGIONS = [
     description: 'Modern and contemporary centers across Western Europe, North America, and transnational academia.',
     significance: 'Translation of primary texts, Perennialist and academic scholarship, and Western Sufi communities.',
   },
+  {
+    slug: 'east-africa-swahili',
+    name: 'East Africa & Horn of Africa',
+    level: 0,
+    parentSlug: null,
+    displayOrder: 18,
+    colorHex: '#B88A64',
+    groupLabel: 'Africa & Western Worlds',
+    description: 'The Horn of Africa and Swahili Coast — Harar, Brava, Lamu, Zanzibar, and the Comoros.',
+    significance: 'Indian Ocean Ba Alawi, Aydarusi, and Qadiri-Uwaysi scholarly networks and vernacular devotional verse.',
+  },
 
   // ================= LEVEL 1: 63 VERIFIED SUB-REGIONS & HISTORICAL CENTERS =================
   // Early Islamic World (11–16)
@@ -214,6 +225,10 @@ export const REGIONS = [
   { slug: 'tral-pulwama-shopian', name: 'Pulwama, Tral & Shopian', level: 1, parentSlug: 'kashmir', displayOrder: 506, description: 'Southern plateau towns associated with Mir Sayyid Ali Hamadani khanqahs, Soch Kral, and Wahab Khar.' },
   { slug: 'ganderbal-kangan', name: 'Ganderbal & Sindh Valley', level: 1, parentSlug: 'kashmir', displayOrder: 507, description: 'Sindh river valley of central-north Kashmir associated with Qadiri, Naqshbandi, and Rishi retreats.' },
   { slug: 'kupwara-lolab', name: 'Kupwara & Lolab Valley', level: 1, parentSlug: 'kashmir', displayOrder: 508, description: 'Northwestern frontier valleys of Kashmiri Rishi ascetics and Qadiri-Naqshbandi teachers.' },
+  { slug: 'kishtwar-chenab', name: 'Kishtwar & Chenab Valley', level: 1, parentSlug: 'kashmir', displayOrder: 509, description: 'Southeastern mountain valley of Shah Muhammad Fariduddin Baghdadi, Shah Asrar-ud-Din Wali, and Qadiri khanqahs.' },
+  { slug: 'kulgam-vishaw', name: 'Kulgam & Vishaw Valley', level: 1, parentSlug: 'kashmir', displayOrder: 510, description: 'Southwestern Kashmir corridor of Kaimoh (Nund Rishi birthplace), Sayyid Husayn Simnani, and Rishi-poetic circles.' },
+  { slug: 'pir-panjal-rajouri-poonch', name: 'Pir Panjal, Rajouri & Poonch', level: 1, parentSlug: 'kashmir', displayOrder: 511, description: 'Western Himalayan mountain-pass shrines including Shahdara Sharif (Baba Ghulam Shah Badshah) and Poonch lodges.' },
+  { slug: 'beerwah-dreygam-budgam', name: 'Beerwah, Dreygam & Central Hills', level: 1, parentSlug: 'kashmir', displayOrder: 512, description: 'Central Kashmir foothill cave-retreats (chilla) and rural Rishi-Kubrawi contemplative centers.' },
 
   // South Asia (51–58, 62–64)
   { slug: 'north-india', name: 'North India (Awadh & Rohilkhand)', level: 1, parentSlug: 'south-asia', displayOrder: 51, description: 'Gangetic heartland — Kaliyar, Manikpur, Jaunpur, Lucknow, Kakori, and Dewa Sharif.' },
@@ -252,7 +267,8 @@ export const REGIONS = [
   { slug: 'damascus-jerusalem-aleppo', name: 'Damascus, Jerusalem & Aleppo', level: 1, parentSlug: 'levant', displayOrder: 103, description: 'Salihiyya (Ibn Arabi tomb), Abd al-Ghani al-Nabulusi, Aisha al-Bauniyya, and Khalid al-Baghdadi.' },
   { slug: 'senegal-mauritania', name: 'Senegal & Mauritania', level: 1, parentSlug: 'sub-saharan-africa', displayOrder: 104, description: 'Touba (Ahmadou Bamba), Kaolack (Ibrahim Niasse), Tivaouane (Malick Sy), and Shinqit Qadiris.' },
   { slug: 'nigeria-mali-hausaland', name: 'Sokoto, Timbuktu & Mali', level: 1, parentSlug: 'sub-saharan-africa', displayOrder: 105, description: 'Timbuktu scholarship, Sokoto Qadiri renewal (Usman dan Fodio & Nana Asmau), and Umar Tall.' },
-  { slug: 'sudan-east-africa', name: 'Sudan & Swahili Coast', level: 1, parentSlug: 'sub-saharan-africa', displayOrder: 106, description: 'Nile Valley Sammani, Khatmi, and Burhani networks and Lamu/Comoros Ba Alawi scholars.' },
+  { slug: 'sudan-east-africa', name: 'Nilotic Sudan', level: 1, parentSlug: 'sub-saharan-africa', displayOrder: 106, description: 'Nile Valley Sammani, Khatmi, Qadiri, and Burhani scholarly and contemplative centers.' },
+  { slug: 'swahili-coast-horn', name: 'Swahili Coast & Horn (Lamu, Zanzibar, Brava & Harar)', level: 1, parentSlug: 'east-africa-swahili', displayOrder: 110, description: 'Indian Ocean coastal and Horn centers of Ba Alawi, Aydarusi, and Qadiri-Uwaysi transmission.' },
   { slug: 'aceh-sumatra', name: 'Aceh & Sumatra', level: 1, parentSlug: 'southeast-asia', displayOrder: 107, description: 'Sultanate of Aceh and Palembang — Hamzah Fansuri, Singkili, Raniri, and Abd al-Samad al-Palimbani.' },
   { slug: 'java-malay-archipelago', name: 'Java, Sulawesi & Malay Peninsula', level: 1, parentSlug: 'southeast-asia', displayOrder: 108, description: 'Wali Songo heritage, Yusuf al-Makassari, Sambas, and Patani Jawi scholarship.' },
   { slug: 'western-europe-diaspora', name: 'Western Europe & North America', level: 1, parentSlug: 'global-diaspora', displayOrder: 109, description: 'Modern European and American academic and initiatic centers engaging classical Sufi heritage.' },

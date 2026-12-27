@@ -1,0 +1,984 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Lassa Sahib Sopori",
+        "Hazrat Lassa Baba",
+        "Lassa Bab of Sopore"
+      ],
+      "archiveId": "SSC-MPA-0603",
+      "biography": "North Kashmiri Qadiri-Qalandari ascetic of Sopore whose silent contemplation, self-effacing piety, and open hospitality drew devotees across the Jhelum and Wular basin until his passing in 1938.",
+      "birthPlace": "Sopore region, North Kashmir",
+      "birthYear": 1860,
+      "birthYearApprox": true,
+      "burialLocation": "Sopore, Baramulla District, Kashmir",
+      "chronologyNote": "Late nineteenth- and early twentieth-century north Kashmiri Qadiri-Qalandari ascetic of Sopore revered for silent presence and charity",
+      "civilizationalImpacts": [
+        "Sustained open-door charitable hospitality and intercommunal pastoral care in early twentieth-century Sopore",
+        "Preserved Qalandari-Malamati modes of non-ostentatious asceticism in north Kashmir's urban trading center",
+        "Established an enduring devotional shrine in Sopore linking local townsfolk and rural Wular communities"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1938,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Malamati concealment of spiritual states",
+        "Qalandari detachment from worldly status",
+        "Silent heart-remembrance (dhikr-i khafi)",
+        "Unconditional service to the destitute"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "In Sopore, a major commercial town along the Jhelum river exit of Wular Lake, Lassa Baba provided a moral counterweight to colonial-era mercantile stratification. His khanqah and subsequent shrine functioned as a space of egalitarian refuge, reinforcing Kashmiri vernacular norms of shared reverence across sectarian and social boundaries in north Kashmir.",
+        "contemporaryRelevance": "His dargah in Sopore remains an active center of north Kashmiri devotional life, annual urs observance, and charitable food distribution, representing the living continuity of non-scholastic contemplative piety in modern Kashmir.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional oral and shrine attestation",
+            "name": "Sopore Shrine Custodians and Devotional Circle",
+            "relationship": "Attendants and local transmitters of his charitable hospice tradition in Sopore",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Popular oral narratives differ on whether he underwent formal institutional khilafat in a single khanqah or functioned primarily as an ecstatic majdhub-salik affiliating loosely with Qadiri guides.",
+          "historicalEvidence": "Local municipal and shrine records in Sopore, tomb epigraphy dating his death to 1938 CE (1357 AH), and twentieth-century regional biographical notices confirm his residence, ascetic routine, and burial in Sopore.",
+          "philosophicalCommentary": "His life exemplifies how Kashmiri Malamati-Qalandari praxis translated metaphysical detachment into quiet urban charity without producing formal scholastic treatises.",
+          "traditionalNarrative": "North Kashmiri devotional memory celebrates numerous episodes of clairvoyant insight (kashf), healing prayers, and miraculous provision of food to impoverished visitors during years of agrarian hardship."
+        },
+        "extendedBiography": "Lassa Baba Sopori (c. 1860-1938) was a prominent north Kashmiri mystic and ascetic centered in the town of Sopore in Baramulla district during the late Dogra period. Combining Qadiri devotional discipline with a Qalandari and Malamati ethos of radical simplicity, he eschewed clerical prestige, institutional politics, and public self-promotion. Contemporary accounts and local shrine traditions remember him for prolonged stretches of silence, austere personal habits, and immediate distribution of any offerings received to the poor and travelers passing through the Wular-Jhelum corridor.\n\nOperating outside elite Persianate madrasa networks, Lassa Baba transmitted ethical instruction primarily through personal presence (suhbah), brief vernacular counsel in Kashmiri, and charitable hospitality. Following his death in 1938, his burial site in Sopore became one of north Kashmir's respected devotional sanctuaries, preserving the memory of unadorned contemplative service.",
+        "historicalControversies": "Reformist critics in twentieth-century Kashmir periodically questioned shrine-centered veneration around Qalandari ascetics, whereas local Qadiri and traditional Sunni communities defended his legacy on the basis of his personal austerity and charitable service.",
+        "majorTeachings": [
+          "True spiritual proximity requires concealing inward grace behind outward humility and ordinary conduct",
+          "Detachment from property and social rank frees the heart for uninterrupted remembrance of God",
+          "Feeding the hungry and consoling the distressed take precedence over ostentatious display of piety"
+        ],
+        "manuscriptsTextualHeritage": "Lassa Baba left no authored treatises or compiled diwan; his sayings, biographical memory, and death chronogram were preserved through Kashmiri oral transmission, shrine registers in Sopore, and twentieth-century regional hagiographical compendia.",
+        "philosophicalContributions": [
+          "Embodied synthesis of Qadiri ethical sobriety with Qalandari-Malamati self-effacement in colonial-era Kashmir",
+          "Practical articulation of silent presence (sukut) as an instrument of moral transformation in everyday town life"
+        ],
+        "primarySources": [
+          {
+            "citation": "Shrine epigraphy and urs register at Astan-i Lassa Baba, Sopore (recording passing in 1938 CE / 1357 AH)",
+            "note": "Primary monumental and custodial documentation in Baramulla-Sopore",
+            "sourceType": "Epigraphic and Shrine Archive"
+          },
+          {
+            "citation": "Twentieth-century Kashmiri regional tadhkira notices and Sopore local histories",
+            "note": "Preserves vernacular anecdotes of his ascetic routine and public charity",
+            "sourceType": "Regional Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          }
+        ],
+        "spiritualPractices": [
+          "Prolonged contemplative silence (sukut) paired with inward Qadiri dhikr",
+          "Immediate redistribution of offerings through open communal charity and feeding of visitors"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional regional silsila memory",
+            "name": "North Kashmiri Qadiri-Qalandari Mashayikh",
+            "relationship": "Formative initiatic mentors in the Baramulla-Sopore Qadiri and Qalandari circles",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Regional north Kashmiri Qadiri-Qalandari initiatic transmission cultivated in the Sopore-Baramulla devotional milieu during the late nineteenth and early twentieth centuries.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya-Qalandariyya (North Kashmir)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Lassa Baba Sopori",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Practiced inward Qadiri remembrance and devotional ethics within north Kashmir's town-based khanqah culture",
+          "isDisputed": false,
+          "role": "Regional Ascetic Master",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Embodied Qalandari world-renunciation and Malamati concealment of spiritual rank",
+          "isDisputed": false,
+          "role": "Qalandari-Malamati Ascetic",
+          "slug": "qalandariyya"
+        }
+      ],
+      "name": "Lassa Baba Sopori",
+      "originalScriptName": "لسہ بابا سوپوری",
+      "periodSlug": "contemporary",
+      "primarySourcesBrief": [
+        "Astan-i Lassa Baba Sopore tomb epigraphy and shrine records",
+        "Twentieth-century north Kashmiri vernacular tadhkira notices"
+      ],
+      "regionSlug": "sopore-baramulla",
+      "residenceCenters": [
+        "Sopore"
+      ],
+      "shortSummary": "North Kashmiri Qadiri-Qalandari ascetic of Sopore revered for silent vigil, Malamati humility, and open charity.",
+      "slug": "lassa-baba-sopori",
+      "teachingCenters": [
+        "Sopore"
+      ],
+      "themes": [
+        "malamati-self-effacement",
+        "qalandari-renunciation",
+        "asceticism-renunciation",
+        "waqf-langar-hospitality",
+        "contemplation-dhikr"
+      ],
+      "transmissionNotes": [
+        "Transmitted Qadiri-Qalandari ascetic ethics through silent suhbah in Sopore until 1938.",
+        "Remembered across the Wular-Baramulla corridor for Malamati humility and daily public charity."
+      ],
+      "transmissionRoleLabel": "North Kashmiri Qadiri-Qalandari Ascetic Guide",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Pir Azizullah Haqqani",
+        "Maulvi Azizullah Haqqani Srinagari",
+        "Azizullah Haqqani Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0604",
+      "biography": "Srinagar-born Qadiri-Kubrawi scholar and bilingual Persian-Kashmiri mystical poet (1854-1927) celebrated for devotional ghazals, prophetic verse, and lyrics sung in Kashmiri Sufiyana Musiqi.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": 1854,
+      "birthYearApprox": false,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Documented Srinagar scholar-poet (1854-1927 CE) recorded in Abdul Ahad Azad and Naji Munawar and Shafi Shauq's histories of Kashmiri literature",
+      "civilizationalImpacts": [
+        "Enriched late nineteenth- and early twentieth-century Kashmiri Sufi lyricism with classical Persianate meters",
+        "Contributed mystical ghazals and devotional poems integrated into Srinagar's Sufiyana Musiqi maqam repertoire",
+        "Bridged madrasa erudition and vernacular Kashmiri mystical poetics during the modern Dogra-era transition"
+      ],
+      "connectedModules": [
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1927,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Ishq-i haqiqi (transcendent divine love)",
+        "Prophetic devotion and na'tiyya mediation",
+        "Kubrawi metaphysics of divine manifestation",
+        "Aesthetic audition through Sufiyana maqam"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Historically Attested",
+            "genre": "Bilingual Mystical Poetry (Diwan / Kalam)",
+            "note": "Comprises Kashmiri and Persian ghazals, na'ts, and Sufi devotional lyrics preserved in manuscripts and printed Kashmiri literary anthologies.",
+            "originalTitle": "کلامِ عزیز اللہ حقانی",
+            "title": "Kalam-i Azizullah Haqqani (Persian and Kashmiri Ghazals and Na'ts)"
+          }
+        ],
+        "civilizationalInfluence": "Haqqani helped carry forward Srinagar's classical bilingual literary culture into the twentieth century. By wedding Persianate rhetorical elegance with native Kashmiri spiritual idiom, his lyrics entered urban mehfils of Sufiyana Kalam, sustaining contemplative aesthetics among artisans, scholars, and musicians alike.",
+        "contemporaryRelevance": "His verses remain studied in histories of Kashmiri literature and performed in traditional Sufiyana Musiqi gatherings in Srinagar as exemplars of refined Persian-inflected Kashmiri mystical poetry.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Literary historiography attestation",
+            "name": "Early Twentieth-Century Srinagar Sufi Poets and Sufiyana Vocalists",
+            "relationship": "Literary pupils and musical transmitters of his Persian and Kashmiri kalam in Srinagar mehfils",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Literary historians debate the exact chronological ordering and complete extent of his uncollected Persian ghazals versus his better-known Kashmiri lyrics published in later anthologies.",
+          "historicalEvidence": "His lifespan (1854-1927), Srinagar family lineage, scholarly training, and poetic corpus are documented in Abdul Ahad Azad's Kashmiri Zaban aur Shairi and Naji Munawar and Shafi Shauq's Kashur Adabuk Tarikh.",
+          "philosophicalCommentary": "Critics note that Haqqani's poetry avoids raw folk colloquialism in favor of classical Persianate symbolism, harmonizing Kubrawi-Qadiri metaphysical sobriety with ardent longing.",
+          "traditionalNarrative": "Srinagar literary and Sufi circles recount his deep veneration for Shaykh Abd al-Qadir Jilani and Mir Sayyid Ali Hamadani, whose praise poems opened his contemplative assemblies."
+        },
+        "extendedBiography": "Peer Azizullah Haqqani (1854-1927) was an accomplished religious scholar, Qadiri-Kubrawi Sufi affiliate, and bilingual poet of Srinagar whose career spanned the late nineteenth and early twentieth centuries. Educated in Arabic religious sciences and classical Persian belles-lettres within a learned pirzada family of Srinagar, he adopted the pen-name Haqqani and cultivated close ties with the city's Qadiri and Hamadani-Kubrawi devotional circles. His literary output bridged elite Persianate prosody and the vernacular Kashmiri mystical lyric at a pivotal moment in modern Kashmiri cultural history.\n\nDocumented by Abdul Ahad Azad and in Naji Munawar and Shafi Shauq's Kashur Adabuk Tarikh, Haqqani composed refined Persian and Kashmiri ghazals, prophetic panegyrics, and manqabat poems praising the Sufi masters. Many of his lyrics entered the maqam performance canon of Kashmiri Sufiyana Musiqi in Srinagar.",
+        "historicalControversies": "No sectarian controversies surround his career; critical discussion in Kashmiri literary historiography focuses primarily on evaluating his Persianized diction relative to indigenous vakh and shruk styles.",
+        "majorTeachings": [
+          "Poetic beauty and regulated musical audition awaken the heart's latent remembrance of divine unity",
+          "Devotion to the Prophet Muhammad and the awliya forms the indispensable gateway to gnosis (ma'rifah)",
+          "Moral refinement of the self (tazkiyah) must accompany intellectual mastery of sacred texts"
+        ],
+        "manuscriptsTextualHeritage": "Selections of Haqqani's Kashmiri and Persian verse survive in private Srinagar bayaz notebooks used by Sufiyana musicians as well as critical surveys compiled by twentieth-century Kashmiri literary historians.",
+        "philosophicalContributions": [
+          "Vernacularization of Persianate Sufi ontology and love-metaphysics into metered Kashmiri ghazal form",
+          "Integration of liturgical poetic structure with the modal progression of Kashmiri Sufiyana Musiqi maqams"
+        ],
+        "primarySources": [
+          {
+            "citation": "Srinagar Sufiyana Kalam bayaz manuscripts containing Persian and Kashmiri lyrics of Azizullah Haqqani",
+            "note": "Primary textual and performance witnesses in Srinagar collections",
+            "sourceType": "Poetic Manuscript Anthology (Bayaz)"
+          },
+          {
+            "citation": "Abdul Ahad Azad, Kashmiri Zaban aur Shairi (Jammu and Kashmir Academy of Art, Culture and Languages)",
+            "note": "Foundational Kashmiri literary history preserving biographical data and verse specimens",
+            "sourceType": "Literary-Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          },
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          },
+          {
+            "author": "Moti Lal Saqi",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages",
+            "title": "Kashur Sufi Shairi",
+            "year": "1985"
+          }
+        ],
+        "spiritualPractices": [
+          "Composition and contemplative recitation of Persian and Kashmiri na't, manqabat, and mystical ghazals",
+          "Participation in regulated Srinagar assemblies of dhikr and Sufiyana Musiqi audition"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Biographical and literary attestation",
+            "name": "Srinagar Qadiri and Kubrawi Pirzada Scholars",
+            "relationship": "Instructors in Persianate Sufi literature, jurisprudence, and Qadiri-Kubrawi litanies in nineteenth-century Srinagar",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Initiatic and devotional affiliation with Srinagar's Qadiri and Hamadani-Kubrawi scholarly families active in late nineteenth-century Kashmir.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Qadiriyya and Kubrawiyya (Srinagar Scholarly Line)"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Peer Azizullah Haqqani Srinagari",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Composed panegyrics and maintained devotional allegiance within Srinagar's Qadiri pirzada milieu",
+          "isDisputed": false,
+          "role": "Affiliated Scholar-Poet",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Inherited Srinagar's Hamadani-Kubrawi liturgical and Persianate literary tradition",
+          "isDisputed": false,
+          "role": "Literary and Liturgical Transmitter",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Peer Azizullah Haqqani",
+      "originalScriptName": "پیر عزیز اللہ حقانی سرینگری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Srinagar Sufiyana Kalam bayaz manuscript anthologies",
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Srinagar Qadiri-Kubrawi scholar and bilingual Persian-Kashmiri Sufi poet celebrated in Sufiyana Musiqi repertoire.",
+      "slug": "peer-azizullah-haqqani-srinagari",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "poetry-artistic-expression",
+        "sufiyana-musiqi-maqam",
+        "vernacular-mystical-literature",
+        "divine-love-devotion",
+        "hadith-prophetic-piety"
+      ],
+      "transmissionNotes": [
+        "Documented in Abdul Ahad Azad and Shafi Shauq's Kashur Adabuk Tarikh as a major Srinagar Sufi poet.",
+        "His Persian and Kashmiri ghazals entered Srinagar's classical Sufiyana Musiqi performance canon."
+      ],
+      "transmissionRoleLabel": "Bilingual Qadiri-Kubrawi Mystical Poet of Srinagar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Sayyid Jafar Bukhari",
+        "Mir Sayyid Ja'far Pampori",
+        "Shah Ja'far Bukhari of Pampore"
+      ],
+      "archiveId": "SSC-MPA-0605",
+      "biography": "Early nineteenth-century Qadiri-Kubrawi scholar-saint and lineage custodian of Pampore in south Kashmir (d. c. 1835), documented in Tarikh-i Hasan for sustaining Qadiri and Kubrawi pedagogy.",
+      "birthPlace": "Pampore, South Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Pampore, Pulwama District, South Kashmir",
+      "chronologyNote": "Qadiri-Kubrawi scholar-saint of Pampore in south Kashmir documented in Tarikh-i Hasan",
+      "civilizationalImpacts": [
+        "Anchored Qadiri and Kubrawi textual and devotional transmission in the saffron-growing town of Pampore",
+        "Maintained scholarly continuity and communal stability in south Kashmir during turbulent Afghan-Sikh transitions",
+        "Preserved Bukhari Sayyid custodial networks connecting Pampore with Bijbehara and Srinagar khanqahs"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1835,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Synthesis of Sharia scholarship and tariqa discipline",
+        "Kubrawi-Hamadani liturgical regularity (awrad)",
+        "Qadiri ethical stewardship and spiritual counsel",
+        "Custodial fidelity to Prophetic household adab"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Situated along the strategic Jhelum bend at Pampore, Sayyid Jaʿfar Bukhari's khanqah reinforced the integration of rural agriculturalists, saffron cultivators, and town artisans into literate Sunni-Sufi normative practice during a period of severe fiscal strain in early nineteenth-century Kashmir.",
+        "contemporaryRelevance": "His shrine in Pampore endures as a respected south Kashmiri locus of Bukhari Sayyid heritage, liturgical recitation, and regional historical memory linking Pampore to Bijbehara and Srinagar.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Nineteenth-century Kashmiri tadhkira attestation",
+            "name": "Pampore Bukhari Pirzada Successors and Local Murids",
+            "relationship": "Familial and regional custodians continuing Qadiri-Kubrawi instruction in Pampore",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Regional notices vary slightly on the exact year of his death around the mid-1830s CE, reflecting approximate dating conventions in nineteenth-century rural shrine registers.",
+          "historicalEvidence": "Pir Ghulam Hasan Khuihami records his standing among the respected Sayyid mashayikh of Pampore in Tarikh-i Hasan (Vol. III, Asrar al-Akhyar), corroborated by tomb conservation and family genealogical scrolls (shajara) in Pampore.",
+          "philosophicalCommentary": "His career illustrates the stabilizing institutional role played by Bukhari Sayyid scholar-custodians who maintained multi-tariqa Qadiri-Kubrawi pedagogy across south Kashmiri market towns.",
+          "traditionalNarrative": "Local Pampore tradition highlights his moral courage in interceding for overburdened cultivators and attributes protective barakah to his sanctuary overlooking the Jhelum plains."
+        },
+        "extendedBiography": "Sayyid Jaʿfar Bukhari Pampori (d. c. 1835) was an influential south Kashmiri religious scholar and Qadiri-Kubrawi lineage custodian centered in the historic town of Pampore along the Jhelum corridor between Srinagar and Bijbehara. Descending from a Bukhari Sayyid scholarly family long settled in Kashmir, he combined formal training in Islamic jurisprudence and hadith with dual initiatic authorization in the Qadiriyya and Hamadani-Kubrawiyya orders during the late Afghan and Sikh administrative eras.\n\nRecorded in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Asrar al-Akhyar), Sayyid Jaʿfar sustained congregational litanies, ethical instruction, and pastoral mediation at Pampore when state patronage of Islamic institutions was curtailed under Sikh rule (1819-1846). His shrine in Pampore remained an enduring anchor of south Kashmiri Sayyid scholarship and devotional continuity.",
+        "historicalControversies": "No doctrinal controversies are recorded against him; his teaching upheld mainstream Sunni legal conformity alongside classical Kubrawi and Qadiri contemplative practice during the Sikh period.",
+        "majorTeachings": [
+          "Steadfast observance of prophetic law provides the unshakeable vessel for mystical illumination",
+          "Custodianship of a spiritual lineage demands service to vulnerable townsfolk during political hardship",
+          "Regular congregational litanies bind community solidarity to inward remembrance of God"
+        ],
+        "manuscriptsTextualHeritage": "While no independent authored book is attested under his name, familial shajara documents in Pampore and biographical notices in nineteenth-century Persian tadhkiras of Kashmir preserve his lineage and scholarly reputation.",
+        "philosophicalContributions": [
+          "Harmonization of Qadiri initiatic guidance with Hamadani-Kubrawi communal liturgy in nineteenth-century south Kashmir",
+          "Model of non-state khanqah resilience during the post-Mughal contraction of official patronage in Kashmir"
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (Tadhkira-i Awliya-i Kashmir)",
+            "note": "Principal nineteenth-century Kashmiri biographical notice for Pampore's Sufi saints",
+            "sourceType": "Persian Biographical Compendium (Tadhkira)"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (Amritsar, 1904)",
+            "note": "Corroborating late nineteenth and early twentieth-century Kashmiri hagiographical compendium",
+            "sourceType": "Persian Historical-Biographical Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Chitralekha Zutshi",
+            "publication": "Permanent Black",
+            "title": "Languages of Belonging: Islam, Regional Identity, and the Making of Kashmir",
+            "year": "2004"
+          }
+        ],
+        "spiritualPractices": [
+          "Recitation of Kubrawi-Hamadani morning liturgical litanies (Awrad-i Fathiyya) and Qadiri khatm assemblies",
+          "Spiritual direction (irshad) and legal-ethical mediation for devotees in the Pampore-Bijbehara corridor"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Familial shajara and Tarikh-i Hasan attestation",
+            "name": "Bukhari Sayyid Qadiri-Kubrawi Elders of Pampore and Srinagar",
+            "relationship": "Paternal and regional initiatic masters transmitting Qadiri and Kubrawi khilafat",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Bukhari Sayyid familial and regional transmission linking Srinagar's Qadiri and Hamadani-Kubrawi centers with Pampore in south Kashmir.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Qadiriyya and Hamadaniyya-Kubrawiyya (South Kashmir)"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Hazrat Sayyid Jaʿfar Bukhari Pampori",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Served as south Kashmiri Qadiri initiator and shrine-khanqah custodian in Pampore",
+          "isDisputed": false,
+          "role": "Lineage Custodian",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Sustained Hamadani-Kubrawi liturgical recitation and spiritual pedagogy in Pampore",
+          "isDisputed": false,
+          "role": "Regional Transmitter",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Sayyid Jaʿfar Bukhari Pampori",
+      "originalScriptName": "سید جعفر بخاری پامپوری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III, Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "bijbehara-pampore",
+      "residenceCenters": [
+        "Pampore"
+      ],
+      "shortSummary": "Qadiri-Kubrawi scholar-saint of Pampore documented in Tarikh-i Hasan for sustaining south Kashmiri Sufi pedagogy.",
+      "slug": "sayyid-jafar-bukhari-pampori",
+      "teachingCenters": [
+        "Pampore"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "jurisprudence-fiqh",
+        "adab-spiritual-etiquette",
+        "contemplation-dhikr",
+        "khanaqah-ribat-institutions"
+      ],
+      "transmissionNotes": [
+        "Documented in Khuihami's Tarikh-i Hasan as an anchor of Pampore's Bukhari Sayyid lineage.",
+        "Maintained dual Qadiri and Kubrawi instruction across the Pampore-Bijbehara Jhelum belt."
+      ],
+      "transmissionRoleLabel": "South Kashmiri Qadiri-Kubrawi Lineage Custodian",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Shah Anwaruddin Baghdadi",
+        "Sayyid Shah Anwar-ud-Din Kishtwari",
+        "Hazrat Shah Anwar-ud-Din Baghdadi"
+      ],
+      "archiveId": "SSC-MPA-0606",
+      "biography": "Eighteenth-century Qadiri lineage custodian in Kishtwar (d. c. 1760) who consolidated the Chenab Valley shrine institution and spiritual transmission of Shah Muhammad Farid-ud-Din Baghdadi.",
+      "birthPlace": "Kishtwar, Chenab Valley",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Kishtwar, Chenab Valley (Jammu and Kashmir)",
+      "chronologyNote": "Eighteenth-century Qadiri custodian in the Kishtwar shrine lineage of Shah Muhammad Fariduddin Baghdadi in the Chenab Valley",
+      "civilizationalImpacts": [
+        "Institutionalized Qadiri shrine custodianship and charitable endowments in eighteenth-century Kishtwar",
+        "Consolidated the spiritual legacy of Shah Farid-ud-Din Baghdadi and Shah Asrar-ud-Din across the Chenab basin",
+        "Fostered peaceful devotional ties between Muslim and Hindu mountain populations of Kishtwar principality"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1760,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Qadiri genealogical and initiatic stewardship",
+        "Tawhid-centered ethical sobriety in mountain society",
+        "Hospitable service across confessional boundaries",
+        "Veneration of the Baghdadi Gilani saintly house"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "By organizing continuous custodial governance, liturgical assemblies, and pilgrim hospitality in Kishtwar, Shah Anwar-ud-Din helped transform a seventeenth-century missionary breakthrough into a permanent regional civilization center bridging the Kashmir Valley, Doda-Bhaderwah, and Paddar.",
+        "contemporaryRelevance": "The Baghdadi Qadiri shrines of Kishtwar remain the premier spiritual landmarks of the Chenab Valley, drawing tens of thousands of devotees of diverse backgrounds to their annual urs commemorations.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Shrine genealogical and custodial records",
+            "name": "Subsequent Sajjada-Nashins of Darbar-i Baghdadi Kishtwar",
+            "relationship": "Hereditary and initiatic Qadiri successors in Kishtwar and Doda",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Local genealogical accounts occasionally compress generational intervals among eighteenth-century descendants of Shah Farid-ud-Din Baghdadi, making his death date around 1760 CE approximate.",
+          "historicalEvidence": "Kishtwar shrine archives, Persian sanads of the Kishtwar rajas granting revenue-free maintenance to the Baghdadi khanqah, and regional Chenab Valley chronicles attest to the eighteenth-century custodial line of Shah Farid-ud-Din's house.",
+          "philosophicalCommentary": "His custodianship demonstrates how Qadiri Sayyid lineages in Himalayan hill states institutionalized charismatic sainthood into durable waqf and khanqah governance supported by local rulers.",
+          "traditionalNarrative": "Kishtwar oral memory honors him as a pious ascetic heir to Shah Farid-ud-Din and Shah Asrar-ud-Din whose prayers shielded the plateau town during seasonal droughts and political strife."
+        },
+        "extendedBiography": "Shah Anwar-ud-Din Baghdadi (d. c. 1760) was an eighteenth-century Qadiri Sufi master and lineage custodian in the Himalayan hill principality of Kishtwar along the upper Chenab Valley. Belonging to the revered Husayni-Gilani house founded in Kishtwar during the seventeenth century by Shah Muhammad Farid-ud-Din Baghdadi (d. 1692) and his son Shah Asrar-ud-Din (d. 1685), he oversaw the consolidation of the family's khanqah and dargah institutions under the Muslim rajas of Kishtwar.\n\nThrough disciplined Qadiri dhikr, pastoral arbitration, and open langar hospitality, Shah Anwar-ud-Din stabilized the transmission of the Baghdadi Qadiri silsila across mountain valleys linking Kishtwar, Doda, Marwah, and southern Kashmir. Regional shrine genealogies credit his generation of custodians with anchoring Kishtwar's identity as the premier Qadiri center of the Chenab corridor.",
+        "historicalControversies": "No theological controversies mark his career; eighteenth-century custodial records mainly reflect administrative negotiations over shrine land grants during shifting political pressures between Mughal, Afghan, and hill-state rulers.",
+        "majorTeachings": [
+          "Fidelity to the Qadiri covenant requires humility, strict moral rectitude, and generous service to guests",
+          "The saintly sanctuary serves as a moral refuge uniting mountain communities in shared reverence for God",
+          "Continuity of inward dhikr sustains the spiritual vitality originally planted by the founding awliya"
+        ],
+        "manuscriptsTextualHeritage": "Textual heritage surrounding Shah Anwar-ud-Din consists of Persian genealogical scrolls (shajara-namas), land-grant sanads preserved in Kishtwar custodial archives, and regional Urdu-Persian accounts of the Baghdadi saints of Kishtwar.",
+        "philosophicalContributions": [
+          "Institutional stabilization of Gilani-Qadiri saintly authority within an autonomous Western Himalayan hill state",
+          "Integration of shrine-based waqf hospitality with Qadiri ethical pedagogy across multi-ethnic mountain terrain"
+        ],
+        "primarySources": [
+          {
+            "citation": "Shajara-nama and Persian custodial sanads of Astan-i Alia Shah Farid-ud-Din Baghdadi, Kishtwar",
+            "note": "Primary genealogical and endowment records of the Baghdadi Qadiri house in Kishtwar",
+            "sourceType": "Shrine Archive and Genealogical Scroll"
+          },
+          {
+            "citation": "Regional Kishtwar Persian-Urdu tadhkira chronicles of Hazrat Shah Farid-ud-Din Baghdadi and successors",
+            "note": "Documents the eighteenth-century custodial succession in Kishtwar",
+            "sourceType": "Regional Hagiographical Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          }
+        ],
+        "spiritualPractices": [
+          "Congregational Qadiri halqa-i dhikr and recitation of Gilani litanies at the Kishtwar khanqah",
+          "Stewardship of pilgrim langar hospitality and annual urs commemorations of the Baghdadi elders"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Familial Qadiri shajara attestation",
+            "name": "Elders of the House of Shah Muhammad Farid-ud-Din Baghdadi (Kishtwar)",
+            "relationship": "Ancestral initiatic masters in the Kishtwar Gilani-Qadiri custodial succession",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Direct Gilani-Qadiri familial and initiatic succession descending from Shah Muhammad Farid-ud-Din Baghdadi in Kishtwar.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya (Baghdadi House of Kishtwar)"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Hazrat Shah Anwar-ud-Din Baghdadi Kishtwari",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Eighteenth-century custodian of the Shah Farid-ud-Din Baghdadi Qadiri lineage in Kishtwar",
+          "isDisputed": false,
+          "role": "Lineage Custodian",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Shah Anwar-ud-Din Baghdadi (Kishtwar)",
+      "originalScriptName": "شاہ انور الدین بغدادی کشتواڑی",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Shajara-nama and Persian sanads of Darbar-i Baghdadi, Kishtwar",
+        "Regional Persian-Urdu chronicles of the Baghdadi saints of Kishtwar"
+      ],
+      "regionSlug": "kishtwar-chenab",
+      "residenceCenters": [
+        "Kishtwar"
+      ],
+      "shortSummary": "Eighteenth-century Qadiri custodian of the Shah Farid-ud-Din Baghdadi shrine lineage in Kishtwar, Chenab Valley.",
+      "slug": "shah-anwaruddin-kishtwari",
+      "teachingCenters": [
+        "Kishtwar"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "spiritual-authority-shaykhhood",
+        "khanaqah-ribat-institutions",
+        "waqf-langar-hospitality",
+        "contemplation-dhikr"
+      ],
+      "transmissionNotes": [
+        "Consolidated eighteenth-century Qadiri custodianship of Shah Farid-ud-Din Baghdadi's Kishtwar shrine.",
+        "Extended Baghdadi Qadiri devotional networks across Kishtwar, Doda, and upper Chenab valleys."
+      ],
+      "transmissionRoleLabel": "Qadiri Shrine and Lineage Custodian of Kishtwar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Sayyid Karam Shah Bhaderwahi",
+        "Hazrat Karam Shah Wali",
+        "Pir Sayyid Karam Shah of Bhaderwah"
+      ],
+      "archiveId": "SSC-MPA-0607",
+      "biography": "Qadiri spiritual master of Bhaderwah in the Chenab Valley corridor (d. c. 1830) revered for establishing devotional teaching, ethical mediation, and communal hospitality across hill communities.",
+      "birthPlace": "Western Himalayan / Punjab Qadiri circuit (settled in Bhaderwah)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Bhaderwah, Doda District, Chenab Valley (Jammu and Kashmir)",
+      "chronologyNote": "Qadiri saint of Bhaderwah in the Chenab Valley corridor who established devotional teaching and communal hospitality across mountain communities",
+      "civilizationalImpacts": [
+        "Established a durable Qadiri devotional center and open langar sanctuary in the Bhaderwah valley",
+        "Integrated Kashmiri diaspora settlers and indigenous Bhaderwahi mountain communities through shared piety",
+        "Promoted peaceful coexistence and pastoral charity across the Chamba-Bhaderwah-Doda mountain passes"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1830,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Qadiri remembrance and reliance upon God (tawakkul)",
+        "Waqf-langar hospitality as sacred social duty",
+        "Compassionate pastoral care across mountain clans",
+        "Purification of character through humble service"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Bhaderwah served as a vital cultural hinge where Kashmiri migrants escaping Afghan and Sikh fiscal pressures mingled with Western Pahari mountain communities. Sayyid Karam Shah Wali's khanqah and langar supplied a shared spiritual anchor that harmonized Kashmiri and Bhaderwahi Islamic devotional customs while winning respect from neighboring Hindu residents.",
+        "contemporaryRelevance": "His dargah in Bhaderwah continues to host annual congregational urs gatherings and charitable meals, symbolizing the inclusive Qadiri spiritual heritage of the Doda-Bhaderwah belt.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional shrine and oral attestation",
+            "name": "Bhaderwah Qadiri Khulafa and Shrine Mujawirs",
+            "relationship": "Local disciples and custodians maintaining his khanqah and langar in Bhaderwah",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Oral traditions in Bhaderwah preserve differing accounts of his precise itinerary before settling in the valley, linking him either via Kishtwar's Qadiri network or via Sialkot-Punjab Qadiri centers, while agreeing on his early nineteenth-century ministry.",
+          "historicalEvidence": "The historic dargah structure in Bhaderwah, local endowment memory from the late Chamba and early Dogra transition, and Chenab Valley regional histories confirm his role as a formative Qadiri saint of early nineteenth-century Bhaderwah.",
+          "philosophicalCommentary": "His ministry underscores the role of hospitable mountain khanqahs along trade and migration passes in weaving diverse linguistic communities (Kashmiri, Bhaderwahi, Gujari) into a common moral order.",
+          "traditionalNarrative": "Devotional accounts in Bhaderwah celebrate his ascetic arrival in the forested valley, miraculous healing prayers for mountain pastoralists, and unfailing provision of food to travelers crossing winter passes."
+        },
+        "extendedBiography": "Sayyid Karam Shah Wali (d. c. 1830) was a revered Qadiri Sufi master who settled in the mountain valley of Bhaderwah in the Chenab region during the late eighteenth and early nineteenth centuries. Arriving when Bhaderwah was absorbing waves of Kashmiri artisan and agrarian settlers alongside indigenous Pahari and Gujjar communities, he established a contemplative center dedicated to Qadiri dhikr, moral instruction, and open-door hospitality.\n\nAvoiding entanglement in hill-state courtly rivalries between Chamba, Jammu, and Sikh governors, Sayyid Karam Shah cultivated spiritual fellowship through shared meals (langar), accessible vernacular preaching, and arbitration of local disputes. After his passing around 1830, his shrine in Bhaderwah became a focal sanctuary of the upper Chenab corridor uniting townspeople and pastoralists in shared reverence.",
+        "historicalControversies": "No sectarian disputes were provoked by his ministry; twentieth-century reformist debates over shrine visitation occasionally surfaced in the wider Chenab region, yet his dargah retained broad cross-community esteem.",
+        "majorTeachings": [
+          "Generous hospitality to travelers and the poor mirrors divine mercy in harsh mountain environments",
+          "Inward remembrance of God must manifest outwardly as truthfulness, patience, and social reconciliation",
+          "Spiritual brotherhood transcends ethnic and linguistic divisions between valley settlers and hill folk"
+        ],
+        "manuscriptsTextualHeritage": "Sayyid Karam Shah Wali left no written treatises; his biographical memory survives through shrine custodial records in Bhaderwah, local Urdu regional histories of Bhaderwah and Doda, and oral devotional traditions of the Chenab Valley.",
+        "philosophicalContributions": [
+          "Practical embodiment of Qadiri waqf-langar ethics adapted to Western Himalayan migration and pastoral corridors",
+          "Cultivation of pluralistic communal harmony across multi-lingual Bhaderwahi, Kashmiri, and Gujjar populations"
+        ],
+        "primarySources": [
+          {
+            "citation": "Custodial records and tomb inscription notices at Ziyarat Sayyid Karam Shah Wali, Bhaderwah",
+            "note": "Primary local monumental witness in Bhaderwah, Doda district",
+            "sourceType": "Shrine Archive and Epigraphy"
+          },
+          {
+            "citation": "Regional Urdu tarikh and tadhkira accounts of Bhaderwah and Kishtwar-Doda awliya",
+            "note": "Preserves early nineteenth-century biographical traditions of Bhaderwah's Qadiri saints",
+            "sourceType": "Regional Historical Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Congregational Qadiri dhikr circles paired with accessible ethical counsel in local vernaculars",
+          "Continuous operation of communal langar hospitality for impoverished residents and mountain travelers"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional regional silsila memory",
+            "name": "Qadiri Mashayikh of the Punjab-Chenab Hill Circuit",
+            "relationship": "Initiatic preceptors authorizing his Qadiri mission in the Bhaderwah valley",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Regional Qadiri initiatic line connecting Punjab and Kishtwar-Chenab centers with early nineteenth-century Bhaderwah.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya (Chenab-Bhaderwah Branch)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Sayyid Karam Shah Wali Bhaderwahi",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Established Qadiri contemplative teaching and shrine-langar hospitality in Bhaderwah",
+          "isDisputed": false,
+          "role": "Regional Spiritual Master",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Sayyid Karam Shah Wali (Bhaderwah)",
+      "originalScriptName": "سید کرم شاہ ولی بھدرواہی",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Ziyarat Sayyid Karam Shah Wali shrine records, Bhaderwah",
+        "Regional Urdu tadhkira chronicles of Bhaderwah and Doda awliya"
+      ],
+      "regionSlug": "kishtwar-chenab",
+      "residenceCenters": [
+        "Bhaderwah"
+      ],
+      "shortSummary": "Early nineteenth-century Qadiri saint of Bhaderwah renowned for mountain langar hospitality and devotional guidance.",
+      "slug": "sayyid-karam-shah-bhaderwah",
+      "teachingCenters": [
+        "Bhaderwah"
+      ],
+      "themes": [
+        "waqf-langar-hospitality",
+        "contemplation-dhikr",
+        "sabr-rida-tawakkul",
+        "suhbah-spiritual-companionship",
+        "adab-spiritual-etiquette"
+      ],
+      "transmissionNotes": [
+        "Established early nineteenth-century Qadiri devotional life and langar hospitality in Bhaderwah.",
+        "Linked Kashmiri migrant settlers and Pahari mountain communities within the Chenab Sufi network."
+      ],
+      "transmissionRoleLabel": "Qadiri Spiritual Master of Bhaderwah",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Hazrat Pir Roshan Ali Shah",
+        "Baba Roshan Shah Wali",
+        "Nau Gaza Pir Roshan Ali Shah Gummat"
+      ],
+      "archiveId": "SSC-MPA-0608",
+      "biography": "Eighteenth-century Qadiri-Suhrawardi saint of Gummat in Jammu (d. c. 1790) venerated across Himalayan foothill communities as an ascetic healer, moral reconciler, and exemplar of shared piety.",
+      "birthPlace": "West Asian / Punjabi Sayyid migrant tradition (settled in Jammu)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Gummat (Nauabad), Jammu, Himalayan Foothills",
+      "chronologyNote": "Eighteenth-century Qadiri-Suhrawardi saint of Gummat/Nauabad in Jammu venerated across Himalayan foothill communities, documented in regional Jammu shrine historiography and Yoginder Sikand",
+      "civilizationalImpacts": [
+        "Established Gummat dargah in Jammu as one of the premier intercommunal sacred sanctuaries of the Tawi foothills",
+        "Fostered durable Hindu-Muslim-Sikh shared devotion and peaceful coexistence under eighteenth-century Jammu rule",
+        "Anchored Qadiri-Suhrawardi ascetic ethics and charitable langar along the Jammu-Kashmir mountain gateway"
+      ],
+      "connectedModules": [
+        {
+          "href": "/dialogues",
+          "label": "Scholarly Dialogues"
+        },
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1790,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Universal divine compassion toward all creatures",
+        "Qadiri-Suhrawardi ascetic vigil and world-detachment",
+        "Open intercommunal sanctuary and moral reconciliation",
+        "Humble service along the Himalayan foothill corridor"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Positioned at Gummat Gate along the historic ascent from the Tawi river toward old Jammu and the Kashmir mountain road, Pir Roshan Ali Shah's sanctuary helped shape Jammu's pluralistic shrine culture, where hill rulers and ordinary townspeople of multiple faiths patronized Sufi awliya as guardians of civic peace.",
+        "contemporaryRelevance": "Analyzed in modern scholarship by Yoginder Sikand, the dargah of Pir Roshan Ali Shah at Gummat remains one of Jammu's busiest multi-faith shrines, attracting Muslim, Hindu, and Sikh pilgrims weekly.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional shrine historiography and custodial records",
+            "name": "Custodians and Fakir Attendants of Dargah Pir Roshan Ali Shah (Gummat)",
+            "relationship": "Successive shrine caretakers preserving langar and Thursday congregational vigils in Jammu",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Popular hagiography sometimes assigns him semi-legendary antiquity or conflates his elongated Nau Gaza Pir cenotaph with earlier warrior-ascetic motifs, whereas regional historical scholarship places his historical ministry in eighteenth-century Jammu around Raja Ranjit Dev's era.",
+          "historicalEvidence": "Jammu municipal and Auqaf shrine records, architectural patronage under late eighteenth- and nineteenth-century Jammu rulers, and field historiography by Yoginder Sikand document his historical shrine at Gummat and its continuous intercommunal veneration.",
+          "philosophicalCommentary": "Sikand highlights Pir Roshan Ali Shah alongside Peer Budhan Ali Shah and Peer Mitha as key nodes in a Himalayan foothill moral geography that bridged confessional boundaries without erasing distinct religious identities.",
+          "traditionalNarrative": "Foothill oral tradition portrays him as a towering ascetic of radiant countenance (Roshan) who spent nights in solitary prayer near the Tawi ridge and welcomed distressed petitioners regardless of caste or creed."
+        },
+        "extendedBiography": "Pir Roshan Ali Shah (d. c. 1790), popularly revered as Baba Roshan Shah Wali, was an eighteenth-century Qadiri-Suhrawardi Sufi ascetic who settled at Gummat (Nauabad) in Jammu at the southern Himalayan gateway connecting the Punjab plains to the Chenab Valley and Kashmir. Flourishing during the eighteenth-century era when Jammu under Raja Ranjit Dev offered relative stability and refuge to scholars, merchants, and mystics displaced by turmoil in northern India, he lived a life of strict renunciation, night vigil, and compassionate counsel.\n\nDocumented in Jammu regional shrine historiography and studied by Yoginder Sikand, Pir Roshan Ali Shah drew devotees across Muslim, Hindu, and Sikh communities through non-sectarian charity and spiritual healing. His imposing tomb near Gummat Gate became one of the most celebrated shared sacred spaces of the Jammu-Chenab foothill region.",
+        "historicalControversies": "While strict scripturalist movements in modern South Asia critique multi-faith shrine rituals and elongated Nau Gaza cenotaph traditions, local civic consensus and Waqf stewardship in Jammu have consistently protected the shrine's inclusive heritage.",
+        "majorTeachings": [
+          "The light of divine remembrance shines solely in a heart cleansed of arrogance and sectarian malice",
+          "A saint's threshold must remain open to every afflicted human being seeking solace and prayer",
+          "Worldly power is transient, whereas austere contentment and service endure before God"
+        ],
+        "manuscriptsTextualHeritage": "Pir Roshan Ali Shah left no written books; his legacy is preserved through Jammu shrine endowments, Urdu tadhkiras of the awliya of Jammu, and ethnographic-historical studies of shared shrines in Jammu and Kashmir.",
+        "philosophicalContributions": [
+          "Living articulation of Qadiri-Suhrawardi hospitality as an instrument of interfaith civic peace in Himalayan hill states",
+          "Creation of an enduring vernacular sacred space mediating between Punjab plains and Chenab-Kashmir mountain routes"
+        ],
+        "primarySources": [
+          {
+            "citation": "Waqf and custodial endowment records of Dargah Hazrat Pir Roshan Ali Shah (Baba Roshan Shah Wali), Gummat, Jammu",
+            "note": "Primary institutional and monumental witness in Jammu",
+            "sourceType": "Shrine Archive and Endowment Record"
+          },
+          {
+            "citation": "Regional Urdu tadhkiras of the Sufi saints of Jammu (Awliya-i Jammu chronicles)",
+            "note": "Preserves eighteenth-century hagiographical traditions linking Gummat with Peer Mitha and Ranjit Dev-era Jammu",
+            "sourceType": "Regional Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          },
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Journal of the Henry Martyn Institute",
+            "title": "Shared Hindu-Muslim Shrines in Jammu and Kashmir",
+            "year": "2001"
+          }
+        ],
+        "spiritualPractices": [
+          "Nocturnal ascetic vigil, solitary muraqabah, and Qadiri-Suhrawardi dhikr along the Tawi-Gummat ridge",
+          "Open Thursday devotional assemblies and charitable distribution of blessed food (langar) to all visitors"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional regional silsila memory",
+            "name": "Eighteenth-Century Punjab-Jammu Qadiri and Suhrawardi Mashayikh",
+            "relationship": "Initiatic elders transmitting Qadiri-Suhrawardi ascetic discipline in the northern Punjab-Himalayan borderlands",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Qadiri-Suhrawardi ascetic transmission extending from northern Punjab centers into the eighteenth-century Jammu-Chenab foothill corridor.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya and Suhrawardiyya (Himalayan Foothill Circuit)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Baba Pir Roshan Ali Shah Wali",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Venerated within the Qadiri devotional network linking northern Punjab, Jammu, and the Chenab foothills",
+          "isDisputed": false,
+          "role": "Regional Spiritual Master",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Preserved Suhrawardi vigil discipline and foothill khanqah hospitality emerging from Punjab Suhrawardi centers",
+          "isDisputed": false,
+          "role": "Ascetic Master",
+          "slug": "suhrawardiyya"
+        }
+      ],
+      "name": "Pir Roshan Ali Shah",
+      "originalScriptName": "پیر روشن علی شاہ ولی",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Waqf endowment records of Dargah Pir Roshan Ali Shah, Gummat, Jammu",
+        "Regional Urdu tadhkira chronicles of the Awliya of Jammu"
+      ],
+      "regionSlug": "kishtwar-chenab",
+      "residenceCenters": [
+        "Gummat, Jammu"
+      ],
+      "shortSummary": "Eighteenth-century Qadiri-Suhrawardi saint of Gummat in Jammu celebrated across Himalayan foothill communities.",
+      "slug": "pir-roshan-ali-shah-jammu",
+      "teachingCenters": [
+        "Gummat, Jammu"
+      ],
+      "themes": [
+        "interfaith-dialogue",
+        "waqf-langar-hospitality",
+        "asceticism-renunciation",
+        "muraqabah-meditative-vigilance",
+        "contemplation-dhikr"
+      ],
+      "transmissionNotes": [
+        "Documented in Jammu shrine historiography and Yoginder Sikand's studies of shared sacred spaces.",
+        "Anchored eighteenth-century Qadiri-Suhrawardi hospitality at Gummat on the Jammu-Chenab gateway."
+      ],
+      "transmissionRoleLabel": "Qadiri-Suhrawardi Saint of the Himalayan Foothills",
+      "verificationStatus": "verified"
+    }
+  ]
+}

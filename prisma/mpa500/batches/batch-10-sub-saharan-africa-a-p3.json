@@ -147,6 +147,12 @@
         "isDisputed": false,
         "role": "Regional Reformer and Educator",
         "slug": "ba-alawiyya"
+      },
+      {
+        "slug": "aydarusiyya",
+        "role": "Indian Ocean Ba Alawi-Aydarusi Transmitter",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Habib Salih ibn ʿAlawi Jamal al-Layl",
@@ -157,7 +163,7 @@
       "Salih ibn ʿAlawi, Arabic correspondence with Habib ʿAli al-Habashi",
       "ʿAbdallah Salih al-Farsy, Baadhi ya Wanavyuoni wa Kishafi"
     ],
-    "regionSlug": "sudan-east-africa",
+    "regionSlug": "swahili-coast-horn",
     "residenceCenters": [
       "Grande Comore",
       "Lamu"

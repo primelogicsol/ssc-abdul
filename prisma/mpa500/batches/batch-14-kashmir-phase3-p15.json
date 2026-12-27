@@ -1,0 +1,1060 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Pir Maqbool Shah Kralwari",
+        "Mir Maqbool Shah Kralwari",
+        "Maqbul Shah Kralwari"
+      ],
+      "archiveId": "SSC-MPA-0621",
+      "biography": "Pir Maqbool Shah Kralwari (1820–1876) was a Persian-educated Qadiri scholar-poet of central Kashmir whose mathnawi Gulrez and social critique Gristnama reshaped Kashmiri Sufi and ethical literature.",
+      "birthPlace": "Kralwari (Kralpora), Chadoora, Budgam, Kashmir",
+      "birthYear": 1820,
+      "birthYearApprox": true,
+      "burialLocation": "Kralwari (Kralpora), Budgam, Kashmir",
+      "chronologyNote": "Born c. 1820 into a scholarly Pirzada lineage at Kralwari in central Kashmir; died in 1876 CE (some regional notices record 1877 CE) during the Dogra period.",
+      "civilizationalImpacts": [
+        "Elevated the Kashmiri mathnawi through Gulrez into a premier vehicle for refined Persianate Sufi aesthetics.",
+        "Pioneered socially conscious Kashmiri verse in Gristnama, critiquing rural exploitation and moral hypocrisy.",
+        "Enriched Kashmiri devotional culture through widely recited naat and ghazal lyrics across central Kashmir."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1876,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Allegorical romance as mystical pedagogy",
+        "Prophetic devotion through vernacular naat",
+        "Ethical accountability and agrarian justice",
+        "Purification of the ego amidst worldly trial"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Mystical-Romantic Mathnawi",
+            "note": "Celebrated Kashmiri verse adaptation of Ziya al-Din Nakhshabi's Persian narrative of Ajab Malik and Noshlab, completed c. 1850.",
+            "originalTitle": "گلریز",
+            "title": "Gulrez"
+          },
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Ethical-Satirical Mathnawi",
+            "note": "Incisive Kashmiri poem examining agrarian hardship, social hypocrisy, and moral responsibility in nineteenth-century rural Kashmir.",
+            "originalTitle": "گرست نامہ",
+            "title": "Gristnama"
+          },
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Devotional Naat and Ghazal Corpus",
+            "note": "Includes Pirnama, Mansurnama, Prophetic naats, and lyrical Kashmiri ghazals preserved in manuscripts and critical editions.",
+            "originalTitle": "کلام مقبول شاہ کرالہ واری",
+            "title": "Kalam-i Maqbool Shah Kralwari (Naat, Ghazal, and Minor Mathnawis)"
+          }
+        ],
+        "civilizationalInfluence": "Maqbool Shah Kralwari stands among the decisive architects of nineteenth-century Kashmiri literature, bridging classical Persianate Sufi romance and modern social realism. While Gulrez became one of the most widely memorized and printed mathnawis across urban and rural Kashmir, Gristnama inaugurated a critical moral idiom addressing peasant vulnerability and administrative ethics.",
+        "contemporaryRelevance": "Studied in contemporary Kashmiri literary historiography and Sufi ethics as an exemplar of spiritually grounded social critique, demonstrating how Persianate devotional learning engaged concrete questions of justice, labor, and human dignity.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Literary Historiography",
+            "name": "Central Kashmiri Mathnawi and Naat Reciters of Kralwari-Chadoora",
+            "relationship": "Local poetic disciples and oral transmitters of Gulrez and devotional naats",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Modern Marxist and secular literary critics often foreground Gristnama exclusively as anti-feudal class satire, whereas historians of Kashmiri religion emphasize its roots in Islamic moral admonition (nasiha) and Pirzada self-critique; minor divergence also exists between 1876 and 1877 CE for his death date.",
+          "historicalEvidence": "Extensively attested through nineteenth- and early twentieth-century Kashmiri manuscripts of Gulrez and Gristnama, colonial-era lithographs, and comprehensive biographical-critical notices by Abdul Ahad Azad, Moti Lal Saqi, and Triloki Nath Raina.",
+          "philosophicalCommentary": "Kralwari treats romantic affliction (ishq-i majazi) in Gulrez as a purifying crucible that strips away self-regard and awakens perception of divine beauty (jamal), while pairing inward devotion with outward social rectitude.",
+          "traditionalNarrative": "Local memory in the Chadoora-Budgam belt reveres him as an upright alim and inspired Qadiri Pirzada whose prayers and poignant naats carried barakah while his sharp wit chastened grasping intermediaries."
+        },
+        "extendedBiography": "Born into a learned Pirzada family at Kralwari (Kralpora) in central Kashmir, Pir Maqbool Shah Kralwari studied Persian literature, jurisprudence, and Qadiri devotional adab under his father Mir Abdur Rahman Shah. Working amid the administrative and agrarian realities of nineteenth-century Kashmir, he combined traditional religious scholarship with acute observation of rural society and moral conduct.\n\nHis celebrated mathnawi Gulrez, adapted from Ziya al-Din Nakhshabi's Persian narrative of Ajab Malik and Noshlab, refined Kashmiri poetic diction into a luminous Sufi allegory of spiritual longing (ishq). Alongside devotional naats and ghazals, his satirical mathnawi Gristnama offered an unprecedented ethical critique of agrarian exploitation and hypocrisy, securing his enduring stature in Kashmiri literary history.",
+        "historicalControversies": "Gristnama provoked discomfort among segments of both rural revenue intermediaries and formalist religious functionaries (pirzadas and village officials) by exposing exploitative social habits, leading later critics to debate the balance between satirical caricature and pious reform in his work.",
+        "majorTeachings": [
+          "True spiritual refinement requires transforming human longing into disciplined devotion toward the Divine Beloved.",
+          "Religious scholarship and saintly lineage carry moral obligations of honesty, humility, and defense of the vulnerable.",
+          "Vernacular poetic beauty serves as an accessible vessel for Prophetic love and ethical self-examination."
+        ],
+        "manuscriptsTextualHeritage": "Numerous nineteenth- and early twentieth-century Perso-Arabic Kashmiri manuscripts of Gulrez and Gristnama survive in the Jammu and Kashmir Academy of Art, Culture and Languages and the University of Kashmir Oriental Research Library; critical editions of Gulrez and his collected verse were subsequently edited by Kashmiri scholars including Muhammad Yusuf Taing and Moti Lal Saqi.",
+        "philosophicalContributions": [
+          "Synthesized Persianate Sufi aesthetics of beauty and longing (husn-o-ishq) with idiomatic central Kashmiri lyricism.",
+          "Articulated an indigenous Kashmiri Muslim moral realism linking personal tazkiyah with agrarian and communal justice."
+        ],
+        "primarySources": [
+          {
+            "citation": "Maqbool Shah Kralwari, Gulrez (critical Kashmiri text preserved in nineteenth-century Srinagar and Budgam manuscripts; edited J&K Cultural Academy edition).",
+            "note": "Primary mystical-romantic mathnawi establishing his poetic mastery.",
+            "sourceType": "Authored Mystical Poem / Manuscript Corpus"
+          },
+          {
+            "citation": "Maqbool Shah Kralwari, Gristnama (Kashmiri ethical-satirical mathnawi).",
+            "note": "Primary text documenting nineteenth-century rural social ethics in Kashmir.",
+            "sourceType": "Authored Ethical Poem"
+          },
+          {
+            "citation": "Abdul Ahad Azad, Kashmiri Zaban aur Shairi, Vol. II (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1962).",
+            "note": "Foundational Urdu literary-historical account preserving biographical traditions and textual excerpts.",
+            "sourceType": "Regional Literary Tabaqat / Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi, New Delhi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          },
+          {
+            "author": "Chitralekha Zutshi",
+            "publication": "Permanent Black / Hurst",
+            "title": "Languages of Belonging: Islam, Regional Identity, and the Making of Kashmir",
+            "year": "2004"
+          }
+        ],
+        "spiritualPractices": [
+          "Composition and communal recitation of Prophetic naat and contemplative mathnawi verse.",
+          "Qadiri devotional litanies paired with ethical self-scrutiny (muhasabah) in public and judicial conduct."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Biographical Consensus",
+            "name": "Mir Abdur Rahman Shah Kralwari",
+            "relationship": "Father and primary instructor in Persianate religious sciences and Qadiri family piety",
+            "slug": null
+          },
+          {
+            "evidenceType": "Literary Precedent and Influence",
+            "name": "Mahmud Gami",
+            "relationship": "Elder Kashmiri mathnawi master whose vernacular revival shaped Kralwari's poetic craft",
+            "slug": "mahmud-gami"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Hereditary Pirzada scholarly and Qadiri devotional transmission in central Kashmir (Kralwari, Budgam) integrated with the nineteenth-century Persianate Kashmiri mathnawi tradition.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Qadiriyya Scholarly-Devotional Milieu of Central Kashmir"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Pir-i Sukhan (Master of Eloquence of Kralwari)",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Hereditary Pirzada scholar-poet of Kralwari grounded in Qadiri devotional piety and Persianate adab.",
+          "isDisputed": false,
+          "role": "Scholarly Qadiri Poet",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Maqbool Shah Kralwari",
+      "originalScriptName": "مقبول شاہ کرالہ واری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Maqbool Shah Kralwari, Gulrez (Kashmiri Mathnawi)",
+        "Maqbool Shah Kralwari, Gristnama",
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi"
+      ],
+      "regionSlug": "beerwah-dreygam-budgam",
+      "residenceCenters": [
+        "Kralwari (Kralpora, Budgam)",
+        "Srinagar"
+      ],
+      "shortSummary": "Nineteenth-century Kashmiri Qadiri scholar-poet renowned for the mystical mathnawi Gulrez and ethical satire Gristnama.",
+      "slug": "maqbool-shah-kralwari",
+      "teachingCenters": [
+        "Kralwari (Kralpora, Budgam)"
+      ],
+      "themes": [
+        "vernacular-mystical-literature",
+        "social-reform-justice",
+        "poetry-artistic-expression",
+        "divine-love-devotion",
+        "hadith-prophetic-piety"
+      ],
+      "transmissionNotes": [
+        "Educated in Persianate fiqh and Qadiri devotion within his Pirzada family at Kralwari.",
+        "Transmitted Nakhshabi's Persian romance motif into classic nineteenth-century Kashmiri verse."
+      ],
+      "transmissionRoleLabel": "Qadiri Scholar-Poet & Ethical Mathnawi Master",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Lachhmanju Raina Bulbul",
+        "Lachhman Raina Brin",
+        "Bulbul Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0622",
+      "biography": "Lachhman Raina 'Bulbul' (1812–1884) of Brin, Srinagar was a bilingual Persian-Kashmiri poet who harmonized Kashmiri Pandit contemplative sensibilities with Persianate Sufi mathnawi and ghazal traditions.",
+      "birthPlace": "Brin (Brein, Nishat), Srinagar, Kashmir",
+      "birthYear": 1812,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar (Cremated according to Kashmiri Pandit rites at Srinagar)",
+      "chronologyNote": "Born c. 1812 at Brin near Nishat, Srinagar and died c. 1884 CE; active across the Sikh-to-Dogra transition as a contemporary respondent to the nineteenth-century Kashmiri mathnawi movement.",
+      "civilizationalImpacts": [
+        "Exemplified Kashmir's composite Persianate literary culture uniting Pandit scholarship and Sufi metaphysics.",
+        "Adapted Indo-Persian narrative romances such as Nal-o-Daman into accomplished nineteenth-century Kashmiri verse."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/dialogues",
+          "label": "Scholarly Dialogues"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        }
+      ],
+      "deathYear": 1884,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Unity of being in composite Kashmiri poetics",
+        "Transcendent love across confessional bounds",
+        "Metaphysical allegory in mathnawi narrative",
+        "Interior detachment and contemplative gnosis"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Mystical-Romantic Mathnawi",
+            "note": "Kashmiri verse mathnawi inspired by Abu al-Fayd Faizi's Indo-Persian Nal-Daman, infusing Sanskritic romance with Persianate Sufi allegory.",
+            "originalTitle": "نل و دمن",
+            "title": "Nal-o-Daman"
+          },
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Mystical Mathnawi / Lyric Poem",
+            "note": "Contemplative Kashmiri-Persianate Saqinama employing the cupbearer and wine motifs of classical Sufi gnosis.",
+            "originalTitle": "ساقی نامہ",
+            "title": "Saqinama"
+          },
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Bilingual Mystical Lyrics",
+            "note": "Persian and Kashmiri ghazals composed under the pen-name Bulbul, documented in nineteenth-century Srinagar bayad notebooks and Azad's history.",
+            "originalTitle": "غزلیات بلبل",
+            "title": "Ghazaliyyat-i Bulbul (Persian and Kashmiri Ghazals)"
+          }
+        ],
+        "civilizationalInfluence": "Lachhman Raina 'Bulbul' demonstrates the deep permeability of nineteenth-century Kashmiri spiritual and literary life, wherein Kashmiri Pandit literati wrote proficiently inside the symbolic universe of Persianate tasawwuf. By rendering Indo-Persian mathnawi themes into Kashmiri alongside Muslim peers, he reinforced a shared cosmopolitan aesthetic in Srinagar.",
+        "contemporaryRelevance": "Frequently cited in studies of Kashmiri composite culture, comparative mysticism, and Indo-Persian literary history as concrete historical evidence of cross-confessional fluency in Sufi metaphysics and vernacular poetics.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Literary Historiography",
+            "name": "Srinagar Persianate Munshi and Kashmiri Ghazal Circles",
+            "relationship": "Younger bilingual poets and scribes in Srinagar who preserved his bayad notebooks",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Some older anthology notices conflated verses by Lachhman Raina 'Bulbul' of Brin with other nineteenth-century poets bearing the pen-name Bulbul (such as Bulbul Nagami); modern Kashmiri textual scholarship distinguishes their corpus and provenance carefully.",
+          "historicalEvidence": "Documented through extant nineteenth-century Perso-Arabic manuscripts of Nal-o-Daman and Saqinama in Srinagar collections and analyzed in the literary histories of Abdul Ahad Azad, Triloki Nath Raina, and Naji Munawar & Shafi Shauq.",
+          "philosophicalCommentary": "Bulbul's poetry seamlessly maps Advaita-Shaiva intuitions of unitary consciousness onto the Persianate Sufi lexicon of wahdat al-wujud, fana, and the tavern of divine gnosis (maykhana-yi marifat).",
+          "traditionalNarrative": "Remembered in Srinagar literary lore as a gentle, spiritually absorbed munshi-poet of Dal Lake's Brin hillside who frequented bilingual mushairas and conversed effortlessly in the idioms of both Hafiz and indigenous Kashmiri bhakti-Sufi song."
+        },
+        "extendedBiography": "Born at Brin on the eastern shore of Dal Lake near Srinagar, Lachhman Raina—writing under the takhallus 'Bulbul'—mastered Persian epistolography, classical rhetoric, and mystical poetry within the nineteenth-century Kashmiri Pandit munshi tradition. Deeply read in Attar, Rumi, Hafiz, and Faizi, he participated actively in the bilingual literary culture that flourished across Kashmir alongside the vernacular revival inaugurated by Mahmud Gami.\n\nComposing fluently in both Persian and Kashmiri, Bulbul authored narrative mathnawis including Nal-o-Daman and Saqinama alongside contemplative ghazals infused with wahdat al-wujud and spiritual yearning. His oeuvre illustrates how Persianate Sufi vocabulary and non-dual Kashmiri mysticism converged across confessional lines in nineteenth-century Srinagar.",
+        "historicalControversies": "No sectarian polemics surround his career; scholarly discussion focuses primarily on manuscript attribution boundaries between Lachhman Raina Bulbul of Brin and namesake Kashmiri lyricists, as well as the interpretive framing of Pandit engagement with Islamicate Sufi terminology.",
+        "majorTeachings": [
+          "Divine reality transcends outward sectarian labels and discloses itself to the purified, loving heart.",
+          "Symbolic wine and spiritual intoxication (masti) signify awakening from egoic illusion to unitary awareness.",
+          "Narrative fidelity and faithful suffering in love mirror the soul's ordeal on the path of realization."
+        ],
+        "manuscriptsTextualHeritage": "Manuscripts of his Kashmiri mathnawis (written in Nastaliq Perso-Arabic script, the standard medium of nineteenth-century Pandit munshis) and scattered ghazal bayads survive in Srinagar archival repositories and were surveyed by Abdul Ahad Azad and the Jammu and Kashmir Cultural Academy.",
+        "philosophicalContributions": [
+          "Synthesized Indo-Persian Sufi symbolism (saqi, may, ishq, wahdat) with Indic narrative heritage in Kashmiri mathnawi form.",
+          "Demonstrated non-initiatic philosophical participation in Persianate Sufi ontology within Srinagar's Pandit intelligentsia."
+        ],
+        "primarySources": [
+          {
+            "citation": "Lachhman Raina 'Bulbul', Nal-o-Daman and Saqinama (nineteenth-century Srinagar Nastaliq Kashmiri manuscripts).",
+            "note": "Primary narrative and contemplative mathnawi texts.",
+            "sourceType": "Authored Mystical Poem / Manuscript"
+          },
+          {
+            "citation": "Abdul Ahad Azad, Kashmiri Zaban aur Shairi, Vol. II (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1962).",
+            "note": "Critical biographical and textual record of Lachhman Raina Bulbul.",
+            "sourceType": "Regional Literary Historiography"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi, New Delhi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab, Lahore",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Contemplative composition and recitation (mushaira and mahfil) of bilingual Persian-Kashmiri mystical lyrics.",
+          "Interior meditation on non-dual divine presence informed by both Sufi diwan reading and Kashmiri Pandit contemplative ethos."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Textual and Literary Inspiration",
+            "name": "Mahmud Gami",
+            "relationship": "Pioneering Kashmiri mathnawi master whose vernacular adaptations inspired Bulbul's Kashmiri narratives",
+            "slug": "mahmud-gami"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Non-initiatic literary and contemplative reception of classical Persianate Sufi diwans (Rumi, Hafiz, Faizi) and nineteenth-century Kashmiri wujudi poetics within Srinagar's Pandit munshi tradition.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Persianate Kashmiri Composite Mystical Poetics (Uwaysi / Literary Reception)"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Bulbul-i Kashmir (Nightingale of Srinagar's Bilingual Poetics)",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Non-initiatic Kashmiri Pandit exponent of Persianate Sufi poetics and wujudi metaphysics.",
+          "isDisputed": true,
+          "role": "Persianate Kashmiri Mystical Poet",
+          "slug": "uwaysi-tradition"
+        }
+      ],
+      "name": "Lachhman Raina (Bulbul)",
+      "originalScriptName": "لچھمن رینہ بلبل",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Lachhman Raina Bulbul, Nal-o-Daman (Kashmiri Mathnawi)",
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi",
+        "Naji Munawar and Shafi Shauq, Kashur Adabuk Tarikh"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Brin (Srinagar)",
+        "Srinagar"
+      ],
+      "shortSummary": "Nineteenth-century Kashmiri Pandit bilingual mystical poet of Srinagar renowned for Persianate Sufi ghazals and mathnawis.",
+      "slug": "lachhman-raina-bulbul",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "interfaith-dialogue",
+        "poetry-artistic-expression",
+        "vernacular-mystical-literature",
+        "unity-of-being",
+        "divine-love-devotion"
+      ],
+      "transmissionNotes": [
+        "Trained in the Persianate munshi curriculum of Srinagar and steeped in classical Sufi diwans.",
+        "Engaged creatively with Mahmud Gami's nineteenth-century Kashmiri mathnawi and ghazal revival."
+      ],
+      "transmissionRoleLabel": "Bilingual Persian-Kashmiri Mystical Poet",
+      "verificationStatus": "verified_with_disputed_elements"
+    },
+    {
+      "alternateNames": [
+        "Shaban Bhat Dooru",
+        "Sha'ban Bhat Doru"
+      ],
+      "archiveId": "SSC-MPA-0623",
+      "biography": "Shaban Bhat (c. 1810–1875) was a nineteenth-century Kashmiri Sufi poet of Dooru Shahabad whose devotional vatsuns and ghazals carried forward the vernacular mystical aesthetic of Mahmud Gami's circle.",
+      "birthPlace": "Dooru Shahabad, Anantnag, Kashmir",
+      "birthYear": 1810,
+      "birthYearApprox": true,
+      "burialLocation": "Dooru Shahabad, Anantnag, Kashmir",
+      "chronologyNote": "Nineteenth-century south Kashmiri Sufi poet of Dooru Shahabad in Mahmud Gami's literary-spiritual circle, documented in Abdul Ahad Azad; born c. 1810 and died c. 1875 CE.",
+      "civilizationalImpacts": [
+        "Sustained Dooru Shahabad as a vital south Kashmiri hub for vernacular Sufi lyricism after Mahmud Gami.",
+        "Bridged Persianate Sufi imagery and idiomatic rural Kashmiri speech in accessible devotional song."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1875,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Vernacular articulation of mystical longing",
+        "Annihilation of ego in divine remembrance",
+        "Moral humility and transient worldly life"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Kashmiri Sufi Ghazals and Vatsun Lyrics",
+            "note": "Vernacular devotional lyrics and mystical ghazals preserved in south Kashmiri oral-manuscript anthologies and recorded by Abdul Ahad Azad.",
+            "originalTitle": "کلام شعبان بٹ دورو",
+            "title": "Kalam-i Shaban Bhat (Kashmiri Ghazals and Vatsuns)"
+          }
+        ],
+        "civilizationalInfluence": "Operating in Dooru Shahabad—the cradle of nineteenth-century Kashmiri romantic-mystical poetry associated with Mahmud Gami and Rasul Mir—Shaban Bhat helped institutionalize vernacular Sufi lyricism at the township and village level across south Kashmir, ensuring that Persianate mystical concepts permeated everyday oral piety.",
+        "contemporaryRelevance": "Valued by historians of Kashmiri regional literature as testimony to the decentralized rural poetic networks of south Kashmir that sustained spiritual resilience and linguistic creativity during the nineteenth century.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Oral and Regional Literary Transmission",
+            "name": "Dooru Shahabad Devotional Singers and Reciters",
+            "relationship": "Local south Kashmiri mahfil performers who preserved his vatsun and ghazal repertoire",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Because his verses circulated largely through south Kashmiri oral singers and collective bayad notebooks alongside poems of Mahmud Gami's immediate circle, occasional stanza-level overlaps exist in uncritical folk compilations.",
+          "historicalEvidence": "Attested in Abdul Ahad Azad's foundational survey Kashmiri Zaban aur Shairi—compiled from field research in south Kashmir—and corroborated in subsequent histories of Kashmiri Sufi poetry by Moti Lal Saqi and Naji Munawar & Shafi Shauq.",
+          "philosophicalCommentary": "His lyrics emphasize existential poverty (faqr), the fleetingness of worldly attachments, and ardent concentration upon the Beloved within the heart (qalb).",
+          "traditionalNarrative": "Remembered in Dooru Shahabad oral memory as a humble, God-intoxicated local dervish-poet who sat in the company of elders shaped by Mahmud Gami and composed verses spontaneously during nocturnal dhikr and sama gatherings."
+        },
+        "extendedBiography": "Active in the south Kashmiri township of Dooru Shahabad during the mid-nineteenth century, Shaban Bhat emerged within the vibrant literary and devotional environment shaped by Mahmud Gami. Immersed in Qadiri-inflected shrine piety and regional oral performance, he absorbed Persian Sufi motifs of separation, self-effacement, and divine beauty through local scholarly gatherings and contemplative companionship.\n\nHis surviving Kashmiri ghazals and vatsun lyrics, preserved by regional reciters and documented by literary historian Abdul Ahad Azad, combine unadorned south Kashmiri diction with classical metaphors of fana and longing. Together with fellow poets of the Anantnag-Dooru belt, Shaban Bhat consolidated vernacular Sufi song as an enduring medium of popular ethical and spiritual instruction.",
+        "historicalControversies": "No doctrinal controversies are recorded concerning Shaban Bhat; textual scholarship focuses on recovering and stabilizing his surviving corpus from fragmentary nineteenth-century south Kashmiri notebooks.",
+        "majorTeachings": [
+          "Worldly station is ephemeral; enduring peace lies only in sincere remembrance and surrender to God.",
+          "Spiritual love burns away pretension and awakens inward humility before the Divine Beloved.",
+          "Everyday vernacular speech can carry the deepest truths of Sufi gnosis to ordinary believers."
+        ],
+        "manuscriptsTextualHeritage": "Shaban Bhat left no printed monograph during his lifetime; his poems survived through nineteenth-century south Kashmiri bayad notebooks and oral mahfil repertoires around Dooru Shahabad and Verinag before being systematically recorded by Abdul Ahad Azad in the mid-twentieth century.",
+        "philosophicalContributions": [
+          "Naturalized Persianate motifs of fana (self-annihilation) and hijran (separation) within colloquial south Kashmiri vatsun prosody.",
+          "Exemplified communal, non-elitist transmission of Qadiri-wujudi devotional ethics in rural Anantnag."
+        ],
+        "primarySources": [
+          {
+            "citation": "Abdul Ahad Azad, Kashmiri Zaban aur Shairi, Vol. II (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1962).",
+            "note": "Primary printed repository documenting Shaban Bhat's life, Dooru milieu, and surviving Kashmiri verses.",
+            "sourceType": "Regional Literary Compendium / Field Record"
+          },
+          {
+            "citation": "South Kashmiri Bayad Anthologies of Dooru-Anantnag (nineteenth- and early twentieth-century manuscript notebooks surveyed by J&K Cultural Academy).",
+            "note": "Manuscript and oral-textual witness to the Dooru poetic school.",
+            "sourceType": "Regional Manuscript Anthology"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          },
+          {
+            "author": "Moti Lal Saqi",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar",
+            "title": "Kashur Sufi Shairi",
+            "year": "1985"
+          }
+        ],
+        "spiritualPractices": [
+          "Participation in nocturnal dhikr and vernacular mystical song assemblies (mahfil-i sama) in Dooru Shahabad.",
+          "Ascetic simplicity (faqr) and meditative recollection of death and accountability."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Literary-Spiritual Circle",
+            "name": "Mahmud Gami",
+            "relationship": "Senior master of Dooru Shahabad whose literary and devotional circle formed Shaban Bhat's poetic horizon",
+            "slug": "mahmud-gami"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Qadiri-inflected devotional and poetic transmission centered in nineteenth-century Dooru Shahabad around Mahmud Gami and regional south Kashmiri shrine fellowships.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Dooru Shahabad Qadiri-Vernacular Sufi Poetic Circle"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Shair-i Darwish-i Dooru (Dervish Poet of Dooru Shahabad)",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Affiliated with the Qadiri-inflected devotional poetic milieu of Dooru Shahabad around Mahmud Gami.",
+          "isDisputed": false,
+          "role": "Devotional Sufi Poet",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Shaban Bhat",
+      "originalScriptName": "شعبان بٹ دورو",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Kalam-i Shaban Bhat (Anthologized Kashmiri Sufi Lyrics)",
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi",
+        "Naji Munawar and Shafi Shauq, Kashur Adabuk Tarikh"
+      ],
+      "regionSlug": "anantnag-islamabad",
+      "residenceCenters": [
+        "Dooru Shahabad (Anantnag)"
+      ],
+      "shortSummary": "Nineteenth-century south Kashmiri Sufi poet of Dooru Shahabad belonging to Mahmud Gami's vernacular mystical circle.",
+      "slug": "shaban-bhat-doru",
+      "teachingCenters": [
+        "Dooru Shahabad (Anantnag)"
+      ],
+      "themes": [
+        "vernacular-mystical-literature",
+        "poetry-artistic-expression",
+        "divine-love-devotion",
+        "fana-baqa"
+      ],
+      "transmissionNotes": [
+        "Formed spiritually and poetically within the Dooru Shahabad circle inspired by Mahmud Gami.",
+        "Verses circulated through oral mahfil recitation and south Kashmiri manuscript notebooks."
+      ],
+      "transmissionRoleLabel": "South Kashmiri Vernacular Sufi Poet",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Asad Parray",
+        "Asad Parey Hajini"
+      ],
+      "archiveId": "SSC-MPA-0624",
+      "biography": "Asad Parray Hajini (c. 1832–1920) was a prominent Qadiri mystical poet of Hajin in north Kashmir and elder contemporary of Wahab Parray whose Kashmiri vatsuns enriched regional Sufiyana Musiqi gatherings.",
+      "birthPlace": "Hajin, Sonawari (Bandipora), North Kashmir",
+      "birthYear": 1832,
+      "birthYearApprox": true,
+      "burialLocation": "Hajin, Sonawari (Bandipora), North Kashmir",
+      "chronologyNote": "Born c. 1832 at Hajin in the Sonawari riverine basin of north Kashmir and died c. 1920 CE; elder contemporary and townsman of Wahab Parray Hajini (1846–1914).",
+      "civilizationalImpacts": [
+        "Contributed enduring Kashmiri vatsun lyrics performed across classical Sufiyana Musiqi maqam suites.",
+        "Established Hajin alongside Wahab Parray as a major north Kashmiri center of vernacular Sufi poetry."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1920,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Experiential gnosis (marifah) in vernacular song",
+        "Immanence of the Beloved within the heart",
+        "Auditory contemplation in Sufiyana maqamat",
+        "Interior vigilance and ego-effacement"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Kashmiri Mystical Vatsun and Ghazal Corpus",
+            "note": "Collected Kashmiri Sufi lyrics transmitted in north Kashmiri bayad manuscripts, Sufiyana Musiqi songbooks, and critical anthologies.",
+            "originalTitle": "کلام اسد پرے حاجنی",
+            "title": "Kalam-i Asad Parray Hajini"
+          }
+        ],
+        "civilizationalInfluence": "Asad Parray Hajini played a foundational role in transforming Hajin into one of north Kashmir's celebrated cradles of vernacular Sufi literature. Through the adoption of his melodic vatsun verses by ustads of Sufiyana Musiqi and regional devotional singers, his contemplative poetry shaped the auditory and spiritual culture of the Sopore-Sonawari-Bandipora corridor.",
+        "contemporaryRelevance": "Continues to be sung in traditional Kashmiri Sufiyana and Sufi folk mahfils and studied in modern Kashmiri literary scholarship for his lucid vernacular expression of wujudi gnosis and inner self-inquiry.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Literary and Musical Transmission",
+            "name": "North Kashmiri Sufiyana and Mahfil Vocalists of Sonawari-Sopore",
+            "relationship": "Devotional singers and younger Hajin poets who transmitted his kalam in musical gatherings",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Oral transmission in Sonawari mahfils occasionally mingled individual couplets of Asad Parray with those of his famous younger townsman Wahab Parray Hajini; twentieth-century editors such as Moti Lal Saqi and Hajin literary scholars collated local manuscripts to separate their respective corpuses.",
+          "historicalEvidence": "Documented in Abdul Ahad Azad's Kashmiri Zaban aur Shairi, Moti Lal Saqi's Kashur Sufi Shairi, Naji Munawar and Shafi Shauq's Kashur Adabuk Tarikh, and traditional Kashmiri Sufiyana Kalam collections.",
+          "philosophicalCommentary": "Asad Parray frames the human body and spiritual heart as an intimate microcosm where divine theophanies (tajalliyat) become perceptible once sensual distraction yields to contemplative remembrance.",
+          "traditionalNarrative": "Remembered in Hajin tradition as a serene, long-lived dervish of deep inward absorption whose verses flowed naturally during moments of spiritual state (hal) by the Jhelum riverbanks."
+        },
+        "extendedBiography": "Born at Hajin on the Jhelum banks in north Kashmir's Sonawari basin, Asad Parray Hajini matured within a Qadiri devotional culture steeped in shrine vigils, dhikr, and meditative sama. As an elder contemporary and townsman of Wahab Parray Hajini, he helped establish Hajin as a vibrant center of Kashmiri mystical poetry across the late nineteenth and early twentieth centuries.\n\nAsad Parray composed lyrical Kashmiri vatsuns and ghazals distinguished by melodic cadence, wujudi metaphysics, and intimate reflection on the spiritual heart. Adopted by masters of Sufiyana Musiqi and documented by Abdul Ahad Azad, Moti Lal Saqi, and Shafi Shauq, his verses exemplify north Kashmir's enduring synthesis of vernacular Sufi poetics and contemplative audition.",
+        "historicalControversies": "No theological disputes attach to his memory; like other wujudi vernacular poets of rural Kashmir, his ecstatic metaphors of unity were understood within traditional Qadiri devotional hermeneutics rather than antinomian polemic.",
+        "majorTeachings": [
+          "Gnosis begins with turning inward to recognize the Beloved's presence within the purified heart.",
+          "Sacred melody and poetic rhythm awaken dormant spiritual longing when heard with adab and sincerity.",
+          "Attachment to transient status veils the seeker from experiential certainty (yaqin)."
+        ],
+        "manuscriptsTextualHeritage": "Preserved in handwritten Kashmiri bayads of Hajin and Sopore as well as traditional Sufiyana Musiqi text-compendia (Sufiyana Kalam notebooks), with representative selections published by Abdul Ahad Azad, Moti Lal Saqi, and local Hajin cultural bodies (Halqa-i Adab Hajin).",
+        "philosophicalContributions": [
+          "Harmonized indigenous Kashmiri vatsun refrain structures with classical Sufi phenomenology of qalb and marifah.",
+          "Enriched the vernacular Kashmiri corpus of Sufiyana Musiqi maqam performance in north Kashmir."
+        ],
+        "primarySources": [
+          {
+            "citation": "Abdul Ahad Azad, Kashmiri Zaban aur Shairi, Vol. II (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1962).",
+            "note": "Early critical documentation of Asad Parray Hajini's biography and mystical lyrics.",
+            "sourceType": "Regional Literary Compendium"
+          },
+          {
+            "citation": "Moti Lal Saqi (ed.), Kashur Sufi Shairi (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1985).",
+            "note": "Authenticated anthology selections of his Kashmiri Sufi verse.",
+            "sourceType": "Critical Anthology of Primary Verse"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          },
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi, New Delhi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          }
+        ],
+        "spiritualPractices": [
+          "Auditory contemplation (sama) in Kashmiri Sufiyana Musiqi and nocturnal dhikr assemblies.",
+          "Meditative self-examination (muraqabah) within Qadiri devotional fellowship in Hajin."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Devotional Milieu",
+            "name": "Qadiri Mashayikh of Sonawari and Sopore Basin",
+            "relationship": "Local Qadiri spiritual guides under whom he practiced dhikr and contemplative companionship",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "North Kashmiri Qadiri devotional and musical-poetic lineage connecting rural Sonawari shrine circles with classical Kashmiri Sufiyana Musiqi performers.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "North Kashmiri Qadiriyya & Sufiyana Kalam Tradition"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Arif-i Hajin (Gnostic Poet of Hajin)",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Participated in the Qadiri devotional and musical-mystical circles of the Sonawari-Sopore basin.",
+          "isDisputed": false,
+          "role": "Devotional Sufi Poet",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Asad Parray Hajini",
+      "originalScriptName": "اسد پرے حاجنی",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Kalam-i Asad Parray Hajini (Collected Kashmiri Ghazals)",
+        "Moti Lal Saqi, Kashur Sufi Shairi",
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi"
+      ],
+      "regionSlug": "sopore-baramulla",
+      "residenceCenters": [
+        "Hajin (Sonawari, Bandipora)"
+      ],
+      "shortSummary": "North Kashmiri Qadiri Sufi poet of Hajin whose ecstatic vatsun and ghazal lyrics entered the Sufiyana Musiqi repertoire.",
+      "slug": "asad-parray-hajini",
+      "teachingCenters": [
+        "Hajin (Sonawari, Bandipora)"
+      ],
+      "themes": [
+        "sufiyana-musiqi-maqam",
+        "vernacular-mystical-literature",
+        "unity-of-being",
+        "sama-sacred-music",
+        "marifah-gnosis"
+      ],
+      "transmissionNotes": [
+        "Elder mystical poet of Hajin who helped shape the Sonawari Qadiri devotional poetic milieu.",
+        "Lyrics passed directly into north Kashmiri Sufiyana Musiqi and contemplative mahfils."
+      ],
+      "transmissionRoleLabel": "Qadiri Mystical Poet & Sufiyana Lyricist",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mir Amir Shah Kreeri",
+        "Amir Shah Kriri"
+      ],
+      "archiveId": "SSC-MPA-0625",
+      "biography": "Amir Shah Kreeri (1839–1905) was a leading Qadiri Sufi poet of Kreeri in Baramulla whose narrative mathnawis and mystical ghazals enriched late nineteenth-century Kashmiri devotional literature.",
+      "birthPlace": "Kreeri, Baramulla, North Kashmir",
+      "birthYear": 1839,
+      "birthYearApprox": false,
+      "burialLocation": "Kreeri, Baramulla, North Kashmir",
+      "chronologyNote": "Documented lifespan 1839–1905 CE in Kreeri, Baramulla; principal nineteenth-century figure of the Kreeri Qadiri literary school (Dabistan-i Kreeri).",
+      "civilizationalImpacts": [
+        "Anchored the Kreeri literary school (Dabistan-i Kreeri) as a major north Kashmiri center of Sufi poetics.",
+        "Expanded the Kashmiri mathnawi canon through sacred biographies like Khadijanama and epic romances."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        }
+      ],
+      "deathYear": 1905,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Heroic and romantic allegory in Sufi mathnawi",
+        "Veneration of Prophetic household and saints",
+        "Transformative longing (ishq) as spiritual path"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Epic-Mystical Mathnawi",
+            "note": "Expansive Kashmiri verse mathnawi adapted from Persian epic-romantic literature, suffused with Sufi moral and chivalric themes.",
+            "originalTitle": "سام نامہ",
+            "title": "Saamnama"
+          },
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Sacred Biographical Mathnawi",
+            "note": "Devotional Kashmiri mathnawi celebrating the life, sacrifice, and spiritual rank of Umm al-Mu'minin Khadija al-Kubra.",
+            "originalTitle": "خدیجہ نامہ",
+            "title": "Khadijanama"
+          },
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Mystical Mathnawi and Lyric Corpus",
+            "note": "Includes Mansurnama (on Hallajian divine love), Prophetic naats, Qadiri manqabats, and Persianate Kashmiri ghazals.",
+            "originalTitle": "منصور نامہ و غزلیات امیر شاہ کریری",
+            "title": "Mansurnama and Ghazaliyyat-i Amir Shah Kreeri"
+          }
+        ],
+        "civilizationalInfluence": "Amir Shah Kreeri elevated Kreeri—already revered across north Kashmir for the Qadiri shrine of Sayyid Murad Bukhari—into a prolific literary academy (Dabistan-i Kreeri). His combination of sacred Islamic hagiography (Khadijanama), Hallajian mystical narrative (Mansurnama), and Persianate romance nurtured both scholarly erudition and popular communal recitation throughout Baramulla and Sopore.",
+        "contemporaryRelevance": "Recognized in Kashmiri literary historiography as a major late nineteenth-century master of the Kashmiri mathnawi whose sacred narratives shaped gendered devotional memory and Qadiri shrine culture in north Kashmir.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Literary Circle Attestation",
+            "name": "Sanaullah Kreeri",
+            "relationship": "Younger contemporary and fellow devotional poet within the Kreeri Qadiri literary circle",
+            "slug": "sanaullah-kreeri"
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Literary critics differ over whether his large epic adaptations such as Saamnama prioritize narrative storytelling over esoteric allegory, though his lyrical ghazals, Mansurnama, and devotional prologues remain unmistakably rooted in classical Sufi doctrine.",
+          "historicalEvidence": "Firmly documented through dated nineteenth- and early twentieth-century manuscripts and lithographs from Kreeri and Srinagar, alongside detailed notices in Abdul Ahad Azad, Triloki Nath Raina, and Naji Munawar & Shafi Shauq.",
+          "philosophicalCommentary": "Amir Shah synthesizes futuwwah (spiritual chivalry), Prophetic devotion, and Hallajian self-sacrifice, portraying trials of love and fidelity as outer mirrors of the soul's covenant with God.",
+          "traditionalNarrative": "Local tradition in Kreeri recalls him as an eloquent devotee at the threshold of Sayyid Murad Bukhari whose public recitations of Khadijanama and naat moved assemblies to tears during sacred festivals."
+        },
+        "extendedBiography": "Born at Kreeri in Baramulla—a renowned north Kashmiri Qadiri center sanctified by the shrine of Sayyid Murad Bukhari—Amir Shah Kreeri acquired a thorough grounding in Persian literature, sacred biography, and Sufi devotion. Flourishing within a lively fellowship of local ulama and vernacular poets, he became a principal architect of the Kreeri literary circle (Dabistan-i Kreeri) during the late nineteenth century.\n\nA versatile master of narrative and lyric forms, Amir Shah composed expansive Kashmiri mathnawis including Saamnama and the devotional Khadijanama alongside Mansurnama, naats, and mystical ghazals. Documented by Abdul Ahad Azad, T.N. Raina, and Shafi Shauq, his works wedded classical Persian prosodic elegance to Kashmiri devotional idiom, nurturing communal piety across north Kashmir.",
+        "historicalControversies": "No major doctrinal controversies surround Amir Shah Kreeri; critical scholarship focuses primarily on establishing authoritative readings across multiple manuscript witnesses and bazaar print editions of his popular mathnawis.",
+        "majorTeachings": [
+          "Devotion to the Prophet Muhammad and his household anchors every authentic station on the mystical path.",
+          "Spiritual chivalry and steadfast endurance under trial purify the seeker's ego.",
+          "Hallajian ecstasy and legal-ethical fidelity are harmonized through sincere Prophetic imitation."
+        ],
+        "manuscriptsTextualHeritage": "Manuscripts and early Kashmiri lithograph printings of Khadijanama, Saamnama, and his ghazals survive in the University of Kashmir library, the J&K Cultural Academy, and private family collections in Kreeri and Baramulla.",
+        "philosophicalContributions": [
+          "Integrated Persianate epic chivalry (futuwwah) and sacred Prophetic biography into Kashmiri Sufi mathnawi poetics.",
+          "Bridged classical Persian prosodic discipline (arud) with idiomatic north Kashmiri devotional speech."
+        ],
+        "primarySources": [
+          {
+            "citation": "Amir Shah Kreeri, Khadijanama and Saamnama (Kashmiri mathnawi manuscripts and early Srinagar lithographs).",
+            "note": "Core narrative and devotional works of the Kreeri school.",
+            "sourceType": "Authored Mystical & Devotional Mathnawis"
+          },
+          {
+            "citation": "Abdul Ahad Azad, Kashmiri Zaban aur Shairi, Vol. II (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1962).",
+            "note": "Standard biographical and critical notice on Amir Shah Kreeri.",
+            "sourceType": "Regional Literary Historiography"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi, New Delhi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          }
+        ],
+        "spiritualPractices": [
+          "Shrine-based Qadiri dhikr, urs recitation, and liturgical naat performance at Kreeri.",
+          "Didactic communal recitation (dastan and mathnawi reading) for moral and spiritual edification."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Shrine-Scholarly Lineage Attestation",
+            "name": "Qadiri Custodians of the Sayyid Murad Bukhari Shrine, Kreeri",
+            "relationship": "Spiritual mentors and scholarly elders of the Kreeri Qadiri center",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Qadiri spiritual and scholarly milieu established at Kreeri, Baramulla around the lineage and shrine of Sayyid Murad Bukhari, flowering into the nineteenth-century Dabistan-i Kreeri poetic school.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Qadiriyya Shrine-Scholarly Circle of Kreeri"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Ustad-i Dabistan-i Kreeri (Master of the Kreeri Poetic School)",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Leading nineteenth-century master of the Qadiri scholarly and poetic circle at Kreeri.",
+          "isDisputed": false,
+          "role": "Scholarly Qadiri Poet",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Amir Shah Kreeri",
+      "originalScriptName": "امیر شاہ کریری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Amir Shah Kreeri, Saamnama and Khadijanama",
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi",
+        "Triloki Nath Raina, A History of Kashmiri Literature"
+      ],
+      "regionSlug": "sopore-baramulla",
+      "residenceCenters": [
+        "Kreeri (Baramulla)"
+      ],
+      "shortSummary": "Prominent north Kashmiri Qadiri Sufi poet of Kreeri celebrated for Persianate Kashmiri mathnawis and devotional ghazals.",
+      "slug": "amir-shah-kreeri",
+      "teachingCenters": [
+        "Kreeri (Baramulla)"
+      ],
+      "themes": [
+        "vernacular-mystical-literature",
+        "poetry-artistic-expression",
+        "hadith-prophetic-piety",
+        "divine-love-devotion",
+        "futuwwah-spiritual-chivalry"
+      ],
+      "transmissionNotes": [
+        "Anchored in the Qadiri scholarly and shrine network centered at Kreeri in north Kashmir.",
+        "Transmitted Persianate mathnawi models into polished late nineteenth-century Kashmiri verse."
+      ],
+      "transmissionRoleLabel": "Qadiri Mathnawi Master of Kreeri",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Thanaullah Kreeri",
+        "Sana-ullah Kriri"
+      ],
+      "archiveId": "SSC-MPA-0626",
+      "biography": "Sanaullah Kreeri (c. 1845–1915) was a Qadiri devotional poet of Kreeri, Baramulla whose Kashmiri naats, manqabats, and sacred narratives enriched north Kashmir's shrine-centered mystical literature.",
+      "birthPlace": "Kreeri, Baramulla, North Kashmir",
+      "birthYear": 1845,
+      "birthYearApprox": true,
+      "burialLocation": "Kreeri, Baramulla, North Kashmir",
+      "chronologyNote": "Born c. 1845 and died c. 1915 CE at Kreeri, Baramulla; active across the late nineteenth and early twentieth centuries within the Kreeri Qadiri literary school alongside Amir Shah Kreeri.",
+      "civilizationalImpacts": [
+        "Strengthened the Kreeri Qadiri school's contribution to vernacular Prophetic naat and saintly manqabat.",
+        "Popularized sacred Islamic history and Sufi ethics among rural Kashmiri audiences through recited verse."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1915,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Prophetic love and intercessory naat piety",
+        "Qadiri saintly veneration through manqabat",
+        "Moral purification via sacred remembrance"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Prophetic Naat and Qadiri Manqabat Corpus",
+            "note": "Kashmiri devotional odes in praise of the Prophet Muhammad and Shaykh Abd al-Qadir al-Jilani recited in north Kashmiri Qadiri gatherings.",
+            "originalTitle": "نعت و منقبت ثناء اللہ کریری",
+            "title": "Naat-o-Manqabat-i Sanaullah Kreeri"
+          },
+          {
+            "attributionStatus": "Authentically Attributed",
+            "genre": "Devotional Narrative & Didactic Verse",
+            "note": "Sacred historical narratives and mystical ghazals preserved in Kreeri manuscripts and surveyed in Kashmiri literary histories.",
+            "originalTitle": "کلام ثناء اللہ کریری",
+            "title": "Kalam-i Sanaullah Kreeri (Sacred Narratives and Ghazals)"
+          }
+        ],
+        "civilizationalInfluence": "Sanaullah Kreeri helped sustain the institutional vitality of the Kreeri literary school into the early twentieth century, embedding orthodox Prophetic piety, Qadiri saintly devotion, and ethical instruction deep within the vernacular liturgical repertoire of Baramulla, Pattan, and Sopore.",
+        "contemporaryRelevance": "Studied by historians of Kashmiri devotional literature for illustrating how rural Qadiri shrine networks served as engines of vernacular literacy, sacred pedagogy, and communal cohesion in modern Kashmir.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Devotional Transmission",
+            "name": "Kreeri Qadiri Naat-Khwans and Shrine Reciters",
+            "relationship": "Local devotional chanters in Baramulla who preserved his naat and manqabat compositions",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Exact birth and death years remain approximate (c. 1845–1915) due to the absence of civil vital registries in rural nineteenth-century Baramulla, though his generational placement alongside Amir Shah Kreeri is firmly established.",
+          "historicalEvidence": "Recorded in Abdul Ahad Azad's Kashmiri Zaban aur Shairi and Naji Munawar and Shafi Shauq's Kashur Adabuk Tarikh, supported by surviving devotional manuscripts and printed chapbooks from north Kashmir.",
+          "philosophicalCommentary": "His poetry exemplifies sober, Sharia-aligned Qadiri devotion, treating love for the Prophet and spiritual intimacy with the awliya as the surest remedies for heedlessness (ghaflah).",
+          "traditionalNarrative": "Honored in Kreeri local memory as a pious poet-devotee whose reverent naats and Qadiri manqabats graced nocturnal khatm-i sharif and urs assemblies at the shrine of Sayyid Murad Bukhari."
+        },
+        "extendedBiography": "Active in Kreeri, Baramulla during the late nineteenth and early twentieth centuries, Sanaullah Kreeri belonged to the distinguished Qadiri scholarly and poetic milieu centered around the hospice-shrine of Sayyid Murad Bukhari. Working alongside contemporaries such as Amir Shah Kreeri, he cultivated Persianate religious learning and harnessed vernacular Kashmiri verse as an accessible medium of communal spiritual instruction.\n\nHis poetic corpus—documented by Abdul Ahad Azad and in Naji Munawar and Shafi Shauq's Kashur Adabuk Tarikh—centers on fervent Prophetic naat, manqabat praising Shaykh Abd al-Qadir al-Jilani, and didactic sacred narratives. Recited during urs assemblies and devotional vigils across Baramulla and Sopore, his compositions consolidated the Kreeri school's legacy of liturgical and ethical Kashmiri poetry.",
+        "historicalControversies": "None recorded; his devotional oeuvre remained closely aligned with mainstream Sunni-Qadiri shrine piety and ethical exhortation across north Kashmir.",
+        "majorTeachings": [
+          "Sincere love for the Prophet Muhammad illuminates the heart and guides outward moral conduct.",
+          "Reverent remembrance of Shaykh Abd al-Qadir al-Jilani and the righteous awliya nurtures spiritual steadfastness.",
+          "Poetic eloquence finds its highest vocation in praising God, His Messenger, and cultivating communal virtue."
+        ],
+        "manuscriptsTextualHeritage": "Survives in local Kreeri and Baramulla manuscript bayads, early twentieth-century Srinagar devotional chapbooks, and anthologized excerpts documented by Abdul Ahad Azad and the University of Kashmir Kashmiri Department.",
+        "philosophicalContributions": [
+          "Refined the vernacular Kashmiri Qadiri manqabat and Prophetic naat into structured liturgical poetry for communal vigils.",
+          "Translated Persianate sacred historiography and ethical admonition into accessible north Kashmiri verse."
+        ],
+        "primarySources": [
+          {
+            "citation": "Abdul Ahad Azad, Kashmiri Zaban aur Shairi, Vol. II (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1962).",
+            "note": "Biographical and literary notice documenting Sanaullah Kreeri within the Kreeri poetic school.",
+            "sourceType": "Regional Literary Compendium"
+          },
+          {
+            "citation": "Kreeri Devotional Bayad Manuscripts and Kashmiri Naat-Manqabat Chapbooks (Baramulla/Srinagar collections).",
+            "note": "Primary textual witnesses of his liturgical poetry.",
+            "sourceType": "Manuscript & Lithograph Devotional Corpus"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab, Lahore",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Communal recitation of Qadiri khatm, Prophetic naat, and saintly manqabat during shrine vigils in Kreeri.",
+          "Devotional meditation on Prophetic virtues (shamail) and ethical self-discipline."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Literary and Shrine Fellowship",
+            "name": "Amir Shah Kreeri",
+            "relationship": "Elder master and colleague within the Kreeri Qadiri literary and devotional circle",
+            "slug": "amir-shah-kreeri"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Qadiri devotional and poetic transmission centered at the shrine-scholarly complex of Kreeri, Baramulla (Dabistan-i Kreeri) in north Kashmir.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Qadiriyya Devotional School of Kreeri"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Madh-Khwan-i Qadiriyya (Panegyrist of the Kreeri Qadiri Circle)",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Devotional naat and manqabat poet anchored in the Qadiri shrine-scholarly tradition of Kreeri.",
+          "isDisputed": false,
+          "role": "Qadiri Devotional Poet",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Sanaullah Kreeri",
+      "originalScriptName": "ثناء اللہ کریری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Kalam-i Sanaullah Kreeri (Naat, Manqabat, and Mathnawi)",
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi",
+        "Naji Munawar and Shafi Shauq, Kashur Adabuk Tarikh"
+      ],
+      "regionSlug": "sopore-baramulla",
+      "residenceCenters": [
+        "Kreeri (Baramulla)"
+      ],
+      "shortSummary": "Devotional Kashmiri poet of the Kreeri Qadiri literary school renowned for Prophetic naat, manqabat, and sacred verse.",
+      "slug": "sanaullah-kreeri",
+      "teachingCenters": [
+        "Kreeri (Baramulla)"
+      ],
+      "themes": [
+        "hadith-prophetic-piety",
+        "vernacular-mystical-literature",
+        "poetry-artistic-expression",
+        "divine-love-devotion"
+      ],
+      "transmissionNotes": [
+        "Active in the Qadiri devotional fellowship and literary circle of Kreeri in Baramulla.",
+        "Devotional compositions preserved through north Kashmiri shrine recitation and manuscripts."
+      ],
+      "transmissionRoleLabel": "Qadiri Naat & Manqabat Poet of Kreeri",
+      "verificationStatus": "verified"
+    }
+  ]
+}

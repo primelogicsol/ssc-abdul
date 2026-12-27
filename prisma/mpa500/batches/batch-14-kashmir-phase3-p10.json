@@ -1,0 +1,992 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Mulla Abd al-Ghani Qabul Kashmiri",
+        "Qabul Kashmiri",
+        "Mulla Ghani Qabul"
+      ],
+      "archiveId": "SSC-MPA-0591",
+      "biography": "Mulla Abdul-Ghani 'Qabul' Kashmiri (d. 1726) was a distinguished Persian mystical poet of Srinagar whose ghazals bridged late Mughal literary aesthetics and contemplative Sufi metaphysics.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Kashmiri Persian mystical poet of Srinagar trained in late-seventeenth-century literary-Sufi circles; died 1139 AH / 1726 CE, documented in Waqiat-i Kashmir and Kashir",
+      "civilizationalImpacts": [
+        "Enriched late Mughal Kashmiri Persian mystical poetry with refined sabk-i Hindi symbolism and metaphysical depth",
+        "Sustained Srinagar's literary-Sufi salons linking Qadiri devotional piety with Akbari contemplative vocabulary"
+      ],
+      "connectedModules": [
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1726,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Sabk-i Hindi mystical poetics",
+        "Theophanic reflection in creation",
+        "Fana through contemplative longing",
+        "Adab of poetic spiritual expression"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Historically Attested",
+            "genre": "Persian Mystical Poetry (Diwan)",
+            "note": "Collection of Persian ghazals and verses preserved in Kashmiri and Indo-Persian biographical anthologies and manuscript copies.",
+            "originalTitle": "دیوان قبول کشمیری",
+            "title": "Diwan-i Qabul Kashmiri"
+          }
+        ],
+        "civilizationalInfluence": "Qabul Kashmiri belonged to the flourishing generation of late seventeenth- and early eighteenth-century Srinagar scholar-poets who made Kashmir a major center of Indo-Persian mystical letters. His ghazals circulated across Srinagar's madrasa and khanaqah gatherings and were remembered in regional tadhkiras alongside the broader school of Kashmiri Persian poets.",
+        "contemporaryRelevance": "His poetic legacy illustrates how urban Kashmiri intellectual life harmonized classical Persian rhetorical precision with inward Sufi self-examination during the twilight of Mughal provincial administration.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Notice",
+            "name": "Early eighteenth-century Srinagar Persian literary disciples",
+            "relationship": "Poetic and mystical study circle in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Some later anthologists treat Qabul primarily as a courtly sabk-i Hindi stylist, whereas Kashmiri biographical histories foreground his devotional affiliation and ascetic temperament in Srinagar.",
+          "historicalEvidence": "His death in 1139 AH / 1726 CE and standing among Srinagar's Persian poets are recorded in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir and summarized in G.M.D. Sufi's Kashir.",
+          "philosophicalCommentary": "His surviving couplets deploy paradox, mirror imagery, and ontological unity to articulate the passing away of egoic pretension before divine beauty.",
+          "traditionalNarrative": "Local Srinagar literary memory recalls him as a modest scholar-dervish who preferred quiet contemplative company over imperial patronage outside the Valley."
+        },
+        "extendedBiography": "Mulla Abdul-Ghani, known by his poetic pen-name 'Qabul' Kashmiri, matured within the vibrant Persianate scholarly and Sufi milieu of late seventeenth-century Srinagar. Trained in classical Arabic-Persian philology, theological sciences, and the intricate aesthetics of sabk-i Hindi (the Indian style of Persian verse), he participated in urban circles where Qadiri devotional discipline intersected with Akbari metaphysical terminology. Rather than pursuing permanent fortune solely at distant imperial courts, he remained deeply tied to the literary-spiritual networks of the Kashmir Valley during the transitional decades following Aurangzeb's reign.\\n\\nKhwaja Muhammad Azam Dedamari, writing within a generation of Qabul's passing in 1139 AH (1726 CE), commemorated his mastery of subtle mystical conceits and ethical gravity in Waqiat-i Kashmir. Qabul's verses distilled themes of divine self-disclosure, heart-polishing, and detachment from worldly rank, securing his place in the canon of Kashmiri Persian mystical poets later surveyed by G.M.D. Sufi and modern historians of Indo-Persian literature.",
+        "historicalControversies": "No doctrinal controversies attach to his name; critical discussion centers solely on manuscript dispersal of his complete Diwan versus verses preserved in Indo-Persian tadhkiras.",
+        "majorTeachings": [
+          "Poetry serves as a disciplined mirror for contemplative gnosis rather than mere courtly ornament",
+          "True spiritual poverty (faqr) requires relinquishing pride in both worldly status and literary fame",
+          "Divine beauty manifests continuously within the polished heart attentive to subtle inward states"
+        ],
+        "manuscriptsTextualHeritage": "Selections of Qabul Kashmiri's Persian ghazals survive in regional tadhkira compilations, Indo-Persian poetic anthologies, and manuscript holdings cataloged in South Asian oriental libraries, alongside biographical notices in Dedamari's Waqiat-i Kashmir.",
+        "philosophicalContributions": [
+          "Articulation of Akbari theophanic ontology through concise sabk-i Hindi poetic paradoxes",
+          "Integration of ethical self-effacement with aesthetic contemplation in Kashmiri Persian letters"
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (Tarikh-i Azami, completed 1160 AH / 1747 CE), notices of Kashmiri scholars and poets of the early twelfth Hijri century.",
+            "note": "Near-contemporary Srinagar historical-biographical record fixing his death date in 1139 AH / 1726 CE.",
+            "sourceType": "Persian Regional Chronicle & Tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III (Tadhkira-i Shu'ara / literary-biographical notices of Kashmir).",
+            "note": "Nineteenth-century Kashmiri synthesis preserving biographical memory of Srinagar's Persian poets.",
+            "sourceType": "Persian Regional Historiography"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab / Light & Life Publishers",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "G.L. Tikku",
+            "publication": "University of California Press",
+            "title": "Persian Poetry in Kashmir, 1339–1846: An Introduction",
+            "year": "1971"
+          }
+        ],
+        "spiritualPractices": [
+          "Contemplative composition and audition of Persian mystical ghazals in scholarly suhbah",
+          "Interior remembrance (dhikr) paired with ethical self-accounting (muhasabah)"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Contextual Regional Tadhkira Record",
+            "name": "Late seventeenth-century Srinagar Qadiri-scholarly preceptors",
+            "relationship": "Formative religious and mystical mentors in Mughal Srinagar",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Late Mughal Srinagar Qadiri and Persianate literary-mystical circles -> Mulla Abdul-Ghani Qabul Kashmiri (d. 1726 CE) -> Eighteenth-century Srinagar scholar-poets documented by Dedamari.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Kashmiri Persian Mystical Poetic & Qadiri Circle"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Mulla Qabul Kashmiri",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Participated in Srinagar's Qadiri devotional and scholarly milieu during the late Mughal era.",
+          "isDisputed": false,
+          "role": "Devotional Poet-Scholar",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Employed Akbari metaphysical conceptions of divine self-disclosure in his Persian mystical verse.",
+          "isDisputed": false,
+          "role": "Poetic Interpreter",
+          "slug": "akbariyya"
+        }
+      ],
+      "name": "Mulla Abdul-Ghani Qabul Kashmiri",
+      "originalScriptName": "ملا عبدالغنی قبول کشمیری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Diwan-i Qabul Kashmiri (anthologized Persian verse)",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Mughal-era Kashmiri Persian poet of Srinagar who synthesized Qadiri devotion and Akbari metaphysics in sabk-i Hindi verse.",
+      "slug": "mulla-abdul-ghani-qabul-kashmiri",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "poetry-artistic-expression",
+        "unity-of-being",
+        "divine-love-devotion",
+        "qalb-spiritual-heart"
+      ],
+      "transmissionNotes": [
+        "Recorded in Dedamari's Waqiat-i Kashmir with death dated to 1139 AH / 1726 CE in Srinagar.",
+        "Bridged late seventeenth-century Kashmiri Sufi salons and eighteenth-century Persian poetics."
+      ],
+      "transmissionRoleLabel": "Kashmiri Persian Mystical Poet",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Khwaja Abd al-Rahim Naqshbandi",
+        "Khwaja Abdur-Rahim Srinagari"
+      ],
+      "archiveId": "SSC-MPA-0592",
+      "biography": "Khwaja Abdur-Rahim Naqshbandi (d. c. 1748) was a Srinagar contemplative guide who transmitted Mujaddidi silent remembrance and Sunna-centered spiritual discipline during late Mughal rule.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Eighteenth-century Srinagar Naqshbandi-Mujaddidi master and spiritual mentor in Khwaja Muhammad Azam Dedamari circle, documented in Waqiat-i Kashmir",
+      "civilizationalImpacts": [
+        "Consolidated Naqshbandi-Mujaddidi silent dhikr and Sunna-aligned ethics among Srinagar's eighteenth-century ulama",
+        "Nurtured the contemplative-scholarly circle associated with historian Khwaja Muhammad Azam Dedamari"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        }
+      ],
+      "deathYear": 1748,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Dhikr-i khafi (silent heart remembrance)",
+        "Strict adherence to Prophetic Sunna",
+        "Nisbat-i Mujaddidiyya subtle centers",
+        "Suhbah (transformative companionship)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "By embedding Sirhindi's Mujaddidi contemplative method within Srinagar's scholarly households during the fading decades of Mughal governance, Khwaja Abdur-Rahim helped ensure that sober, Sharia-grounded Naqshbandi pedagogy remained an anchor of urban Kashmiri religious culture into the Afghan era.",
+        "contemporaryRelevance": "His career exemplifies the quiet institutional resilience of Srinagar's Naqshbandi-Mujaddidi circles and their close symbiosis with Kashmiri sacred historiography.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Primary Chronicle Attestation",
+            "name": "Srinagar Naqshbandi-Mujaddidi circles of Khwaja Muhammad Azam Dedamari's era",
+            "relationship": "Contemplative associates and disciples in mid-eighteenth-century Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Exact death-year notices cluster around 1160–1161 AH (c. 1747–1748 CE) because Dedamari composed Waqiat-i Kashmir precisely in 1160 AH while commemorating senior contemporary masters.",
+          "historicalEvidence": "Attested in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir and later Kashmiri biographical compendia including Khuihami's Tarikh-i Hasan (Asrar al-Akhyar) and Miskin's Tarikh-i Kabir-i Kashmir.",
+          "philosophicalCommentary": "Emphasized the Mujaddidi synthesis in which inward absorption (jadhba) is regulated by juridical sobriety (sahw) and fidelity to Prophetic normative practice.",
+          "traditionalNarrative": "Remembered in Srinagar hagiographical memory for serene humility, nocturnal vigils, and steady counsel during years of famine and political uncertainty in late Mughal Kashmir."
+        },
+        "extendedBiography": "Khwaja Abdur-Rahim Naqshbandi emerged in early eighteenth-century Srinagar as an authoritative preceptor of the Naqshbandi-Mujaddidi path, which had taken deep root in Kashmir through disciples linked to Shaykh Ahmad Sirhindi's descendants and Kashmiri deputies such as Murad Teng's spiritual milieu. Operating within Srinagar's learned neighborhoods during the turbulent late Mughal decades, he guided jurists, writers, and pious townspeople in silent remembrance of the heart (dhikr-i khafi), meditative vigilance (muraqabah), and scrupulous observance of the Prophetic Sunna.\\n\\nHe stood in close proximity to the scholarly network of Khwaja Muhammad Azam Dedamari (d. 1765), the celebrated Naqshbandi scholar and author of Waqiat-i Kashmir (completed 1747). Passing away around 1748 CE on the eve of Kashmir's transition from Mughal to Durrani rule, Khwaja Abdur-Rahim left no independent treatise, transmitting his spiritual pedagogy orally through intimate companionship (suhbah) and disciplined halqas recorded in Kashmiri tadhkira literature.",
+        "historicalControversies": "No doctrinal disputes are recorded; modern historians note only the characteristic Mujaddidi insistence on normative Sharia observance over ecstatic antinomian practices.",
+        "majorTeachings": [
+          "Silent remembrance anchored in the heart purifies intention without outward ostentation",
+          "Authentic mystical illumination must conform strictly to the ethical boundaries of the Sunna",
+          "Intimate spiritual companionship (suhbah) with a realized guide outweighs solitary speculation"
+        ],
+        "manuscriptsTextualHeritage": "Khwaja Abdur-Rahim left no authored books; his teachings and biographical profile survive through Persian historiographical and tadhkira manuscripts, chiefly Dedamari's Waqiat-i Kashmir and Pir Ghulam Hasan Khuihami's Asrar al-Akhyar.",
+        "philosophicalContributions": [
+          "Domestication of Mujaddidi subtle-psychology (lata'if) within Srinagar's urban scholarly culture",
+          "Harmonization of sober juridical piety with interior contemplative presence in eighteenth-century Kashmir"
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (Tarikh-i Azami, 1160 AH / 1747 CE), notices of eighteenth-century Srinagar Naqshbandi masters.",
+            "note": "Contemporary Srinagar Naqshbandi historical witness from his immediate intellectual circle.",
+            "sourceType": "Persian Regional Chronicle & Tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar.",
+            "note": "Compendium of Kashmiri saints preserving eighteenth-century Srinagar Naqshbandi notices.",
+            "sourceType": "Persian Hagiographical Compendium"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (published Amritsar, 1904).",
+            "note": "Corroborating Kashmiri biographical account of Srinagar's Naqshbandi luminaries.",
+            "sourceType": "Persian Biographical History"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Publishing House / Goodword Books",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century (with comparative notes on later orders)",
+            "year": "1976"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Dhikr-i khafi (silent remembrance directed through the subtle centers of consciousness)",
+          "Muraqabah (meditative watchfulness over thoughts in daily social conduct)"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Silsila Record",
+            "name": "Early eighteenth-century Kashmiri Naqshbandi-Mujaddidi elders of Srinagar",
+            "relationship": "Initiatic masters in the Kashmiri Mujaddidi transmission",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Shaykh Ahmad Sirhindi & Sirhindi Mujaddidi deputies -> Seventeenth/eighteenth-century Srinagar Mujaddidi masters -> Khwaja Abdur-Rahim Naqshbandi (d. c. 1748) -> Mid-eighteenth-century Srinagar Naqshbandi scholars.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Naqshbandiyya-Mujaddidiyya of Srinagar"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Khwaja Abdur-Rahim Naqshbandi",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Guided contemplative disciples in Srinagar in classical Naqshbandi silent remembrance.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "naqshbandiyya"
+        },
+        {
+          "affiliationNote": "Transmitted the Mujaddidi contemplative method within Dedamari's eighteenth-century Srinagar milieu.",
+          "isDisputed": false,
+          "role": "Principal Transmitter",
+          "slug": "mujaddidiyya"
+        }
+      ],
+      "name": "Khwaja Abdur-Rahim Naqshbandi",
+      "originalScriptName": "خواجہ عبدالرحیم نقشبندی سرینگری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Eighteenth-century Naqshbandi-Mujaddidi master in Srinagar associated with the scholarly circle of Muhammad Azam Dedamari.",
+      "slug": "khwaja-abdur-rahim-naqshbandi-srinagari",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "contemplation-dhikr",
+        "muraqabah-meditative-vigilance",
+        "suhbah-spiritual-companionship",
+        "silsila-lineage-transmission"
+      ],
+      "transmissionNotes": [
+        "Documented in Dedamari's Waqiat-i Kashmir within Srinagar's mid-eighteenth-century Mujaddidi network.",
+        "Transmitted silent dhikr and Sunna-centered spiritual pedagogy orally without authored treatises."
+      ],
+      "transmissionRoleLabel": "Naqshbandi-Mujaddidi Spiritual Master",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Hazrat Shaykh Ahmad Tarabali",
+        "Shah Ahmad Tarabali"
+      ],
+      "archiveId": "SSC-MPA-0593",
+      "biography": "Shaykh Ahmad Tarabali (d. c. 1782) was an influential Naqshbandi-Qadiri saint of downtown Srinagar who anchored contemplative discipline and ethical resilience under Afghan-era instability.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Tarabal, Srinagar, Kashmir",
+      "chronologyNote": "Revered eighteenth-century Kashmiri Naqshbandi-Qadiri saint of Tarabal in downtown Srinagar documented in Khuihami Tarikh-i Hasan Vol. III Asrar al-Akhyar",
+      "civilizationalImpacts": [
+        "Established Tarabal in downtown Srinagar as a focal neighborhood center of dual Naqshbandi-Qadiri devotion",
+        "Provided pastoral counsel and moral steadiness to Srinagar artisans and families during harsh Durrani rule"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1782,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Confluence of Naqshbandi and Qadiri dhikr",
+        "Sabr and tawakkul amid civic hardship",
+        "Tazkiyah (purification of the ego-self)",
+        "Khidmat-i khalq (compassionate service)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Shaykh Ahmad Tarabali shaped the sacred geography of downtown Srinagar (Shahr-i Khas), where his burial site in Tarabal near Nawakadal became an enduring neighborhood shrine integrating sober contemplative instruction with accessible urban pastoral support.",
+        "contemporaryRelevance": "His dual affiliation highlights how eighteenth-century Kashmiri masters bridged silsila boundaries to serve urban communities facing acute economic extraction and political volatility.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Tadhkira Attestation",
+            "name": "Late eighteenth-century Tarabal and downtown Srinagar Naqshbandi-Qadiri disciples",
+            "relationship": "Initiated urban disciples and shrine caretakers in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Later oral narratives emphasize miraculous foresight during Afghan governorships, whereas Khuihami's Asrar al-Akhyar foregrounds his ascetic discipline, lineage dualism, and neighborhood veneration.",
+          "historicalEvidence": "Recorded in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan, Vol. III (Asrar al-Akhyar) and corroborated in Mohi-ud-Din Miskin's Tarikh-i Kabir-i Kashmir, with his tomb preserved in Tarabal, Srinagar.",
+          "philosophicalCommentary": "Represented a practical Kashmiri synthesis combining interior Naqshbandi recollection of the heart with Qadiri devotional warmth and ethical solidarity.",
+          "traditionalNarrative": "Local Srinagar memory recounts his unyielding detachment from Afghan administrative elites and tireless solace offered to impoverished weavers and townsfolk of Shahr-i Khas."
+        },
+        "extendedBiography": "Shaykh Ahmad Tarabali flourished in eighteenth-century Srinagar during the difficult decades of Durrani (Afghan) provincial rule (1752–1819), a period marked by heavy taxation, administrative turbulence, and recurrent natural hardships in the Kashmir Valley. Residing in the historic downtown quarter of Tarabal near Nawakadal, he received dual initiatic authorization in both the Naqshbandi and Qadiri Sufi orders, a synthesis increasingly valued in urban Kashmir for uniting silent meditative vigilance with heartfelt devotional remembrance.\\n\\nRenowned for austere self-denial, patience (sabr), and refusal of official patronage, Shaykh Ahmad turned his hospice in Tarabal into a sanctuary of moral counsel for artisans, scholars, and ordinary residents of Shahr-i Khas. Following his death around 1196 AH / 1782 CE, his ziyarat in Tarabal remained an active landmark of Srinagar's sacred topography, documented in Pir Ghulam Hasan Khuihami's Asrar al-Akhyar and Mohi-ud-Din Miskin's Tarikh-i Kabir-i Kashmir.",
+        "historicalControversies": "No theological controversies surround his life; historians simply distinguish verifiable civic-pastoral leadership in Tarabal from posthumous wonder-working anecdotes in popular lore.",
+        "majorTeachings": [
+          "Dual fidelity to silent inward vigilance and sincere devotional love strengthens the seeker's heart",
+          "Patience (sabr) and trust in God (tawakkul) preserve human dignity under tyrannical worldly conditions",
+          "True sanctity manifests in humility, ascetic restraint, and availability to afflicted neighbors"
+        ],
+        "manuscriptsTextualHeritage": "Shaykh Ahmad Tarabali composed no written tracts; his spiritual biography and silsila notices were preserved through Srinagar shrine memory and nineteenth-century Persian tadhkiras, notably Khuihami's Tarikh-i Hasan (Vol. III) and Miskin's Tarikh-i Kabir-i Kashmir.",
+        "philosophicalContributions": [
+          "Practical harmonization of Naqshbandi meditative sobriety and Qadiri devotional spirituality in urban Srinagar",
+          "Articulation of ascetic civic ethics tailored to communities enduring political austerity"
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (completed late nineteenth century), entry on Shaykh Ahmad Tarabali.",
+            "note": "Primary Kashmiri Persian hagiographical-historical record of his life, lineage, and Tarabal shrine.",
+            "sourceType": "Persian Hagiographical Compendium"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (1904), notices on eighteenth-century Srinagar mashayikh.",
+            "note": "Independent turn-of-the-century Persian compilation confirming his Tarabal burial and reputation.",
+            "sourceType": "Persian Biographical History"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Chitralekha Zutshi",
+            "publication": "Oxford University Press",
+            "title": "Languages of Belonging: Islam, Regional Identity, and the Making of Kashmir",
+            "year": "2004"
+          }
+        ],
+        "spiritualPractices": [
+          "Combined silent Naqshbandi dhikr-i khafi and regulated Qadiri litanies (awrad)",
+          "Extended fasting, nocturnal vigil, and pastoral suhbah in downtown Srinagar"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Tadhkira Record",
+            "name": "Eighteenth-century Srinagar Naqshbandi and Qadiri preceptors",
+            "relationship": "Initiatic teachers conferring dual Naqshbandi-Qadiri khilafat",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Eighteenth-century Srinagar Naqshbandi and Qadiri masters -> Shaykh Ahmad Tarabali (d. c. 1782 CE) -> Downtown Srinagar disciples at Tarabal.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Dual Naqshbandi-Qadiri Urban Transmission of Srinagar"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Shaykh Ahmad Tarabali",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Practiced and transmitted silent meditative discipline in downtown Srinagar.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "naqshbandiyya"
+        },
+        {
+          "affiliationNote": "Held concurrent Qadiri authorization, integrating devotional litanies into his Tarabal circle.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Shaykh Ahmad Tarabali",
+      "originalScriptName": "شیخ احمد ترابلی سرینگری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Eighteenth-century Naqshbandi-Qadiri master of Tarabal, Srinagar renowned for ascetic sobriety and urban spiritual care.",
+      "slug": "shaykh-ahmad-tarabali",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "contemplation-dhikr",
+        "sabr-rida-tawakkul",
+        "tazkiyah-purification",
+        "asceticism-renunciation"
+      ],
+      "transmissionNotes": [
+        "Documented in Khuihami's Asrar al-Akhyar as a revered dual-lineage saint buried at Tarabal, Srinagar.",
+        "Maintained oral contemplative guidance in downtown Srinagar during late eighteenth-century Durrani rule."
+      ],
+      "transmissionRoleLabel": "Naqshbandi-Qadiri Saint of Tarabal",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Khwaja Nizam al-Din Naqshbandi Khanyari",
+        "Khwaja Nizam-ud-Din Khanyari"
+      ],
+      "archiveId": "SSC-MPA-0594",
+      "biography": "Khwaja Nizam-ud-Din Naqshbandi (d. c. 1842) served as lineage custodian at Ziyarat Naqshband Sahib in Khanyar, Srinagar, sustaining Hazrat-Ishaniyya contemplative transmissions under Sikh rule.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Khanyar, Srinagar, Kashmir",
+      "chronologyNote": "Nineteenth-century custodian of Ziyarat Naqshband Sahib in Khanyar, Srinagar preserving the Hazrat-Ishaniyya silent dhikr circle during the Sikh period, documented in Tarikh-i Hasan",
+      "civilizationalImpacts": [
+        "Safeguarded the Ziyarat Naqshband Sahib hospice in Khanyar throughout the difficult Sikh-era administration (1819–1846)",
+        "Preserved the distinctive Hazrat-Ishaniyya silent dhikr and annual Khwajagan liturgical observances in Srinagar"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1842,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Hazrat-Ishaniyya lineage stewardship",
+        "Khatm-i Khwajagan collective liturgy",
+        "Hush dar dam (conscious breathing)",
+        "Institutional adab of the khanaqah"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Located at Khanyar's historic Khanaqah-i Naqshbandiyya—originally founded in seventeenth-century Srinagar around the legacy of Khwaja Khawand Mahmud ('Hazrat Ishan', d. 1642) and Khwaja Mu'in-ud-Din Naqshbandi (d. 1674)—Khwaja Nizam-ud-Din's stewardship kept Kashmir's premier Central Asian Naqshbandi sanctuary intact across a major political rupture.",
+        "contemporaryRelevance": "His custodianship demonstrates how hereditary and initiatic shrine stewards preserved classical Bukharan-Kashmiri liturgical continuity when state patronage contracted sharply in early nineteenth-century Kashmir.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Historical Chronicle Attestation",
+            "name": "Mid-nineteenth-century Khanyar Hazrat-Ishaniyya custodians including Khwaja Baha-ud-Din Khanyari's circle",
+            "relationship": "Successors and khanaqah participants at Ziyarat Naqshband Sahib, Khanyar",
+            "slug": "khwaja-bahauddin-khanyari"
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Secondary summaries occasionally conflate successive nineteenth-century Khanyar sajjada-nishins; Khuihami's regional annals clarify the sequence of Sikh-era and Dogra-era custodians.",
+          "historicalEvidence": "Documented in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Vol. III, Asrar al-Akhyar) and Mohi-ud-Din Miskin's Tarikh-i Kabir-i Kashmir in connection with the Khanyar Naqshbandi shrine during Sikh rule.",
+          "philosophicalCommentary": "Upheld classical Khwajagan-Naqshbandi principles—solitude within society (khalwat dar anjuman) and silent heart-vigilance—as disciplines sustaining communal cohesion under non-Muslim dynastic transition.",
+          "traditionalNarrative": "Khanyar shrine tradition remembers his steadfast dignity in keeping the khanaqah's devotional gatherings open during years when several Srinagar mosques and endowments faced fiscal seizure or closure."
+        },
+        "extendedBiography": "Khwaja Nizam-ud-Din Naqshbandi served during the first half of the nineteenth century as custodian (sajjada-nishin) of Ziyarat Naqshband Sahib in Khanyar, Srinagar—the historic center of the Hazrat-Ishaniyya branch established in Kashmir by the family of Khwaja Khawand Mahmud ('Hazrat Ishan', d. 1642) and his son Khwaja Mu'in-ud-Din Naqshbandi (d. 1674). Assuming responsibility as Kashmir passed from Afghan to Sikh rule (1819–1846), he confronted severe reductions in revenue-free waqf grants and acute economic distress across Srinagar's artisan neighborhoods.\\n\\nDespite constrained resources, Khwaja Nizam-ud-Din maintained the khanaqah's disciplined circles of silent remembrance (dhikr-i khafi), the recited Khatm-i Khwajagan, and the traditional Rabi' al-Awwal commemorations (Khoja Digar) at Khanyar. Dying around 1842 CE shortly before the Treaty of Amritsar, he was recorded by Pir Ghulam Hasan Khuihami in Tarikh-i Hasan for preserving unbroken institutional and contemplative continuity for the next generation of Khanyar custodians.",
+        "historicalControversies": "No doctrinal disputes are reported; historical analysis focuses on how Khanyar's waqf endowments weathered nineteenth-century revenue resumption policies.",
+        "majorTeachings": [
+          "Solitude within society (khalwat dar anjuman) enables inward remembrance amid outward civic trials",
+          "Fidelity to the Khatm-i Khwajagan preserves spiritual linkage to the Central Asian masters of Bukhara",
+          "Custodianship of a sacred threshold requires humility, hospitality, and unwavering Sunna observance"
+        ],
+        "manuscriptsTextualHeritage": "No personal treatises are attributed to him; archival evidence rests in Khanyar shrine genealogies (shajaras) and nineteenth-century Kashmiri Persian histories, primarily Khuihami's Tarikh-i Hasan and Miskin's Tarikh-i Kabir-i Kashmir.",
+        "philosophicalContributions": [
+          "Institutional preservation of Bukharan-Kashmiri Hazrat-Ishaniyya contemplative pedagogy in nineteenth-century Srinagar",
+          "Application of khalwat dar anjuman as an ethic of quiet communal resilience under colonial-princely transition"
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar, notices on the Hazrat-Ishaniyya custodians of Khanyar, Srinagar.",
+            "note": "Nineteenth-century Kashmiri historical testimony compiled within living memory of his custodianship.",
+            "sourceType": "Persian Hagiographical & Historical Chronicle"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (1904), account of Khanaqah-i Naqshbandiyya, Khanyar.",
+            "note": "Corroborates the nineteenth-century lineage succession at Ziyarat Naqshband Sahib.",
+            "sourceType": "Persian Biographical History"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Chitralekha Zutshi",
+            "publication": "Oxford University Press",
+            "title": "Languages of Belonging: Islam, Regional Identity, and the Making of Kashmir",
+            "year": "2004"
+          },
+          {
+            "author": "David W. Damrel",
+            "publication": "Duke University (Ph.D. diss.) / studies on Hazrat Ishan lineage",
+            "title": "Forgotten Grace: Khwaja Khawand Mahmud Naqshbandi in Central Asia and Mughal India",
+            "year": "1991"
+          }
+        ],
+        "spiritualPractices": [
+          "Silent Naqshbandi dhikr-i khafi and Khatm-i Khwajagan assemblies at Khanyar",
+          "Custodial supervision of traditional afternoon prayer and contemplative gatherings (Khoja Digar)"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Lineage Custodial Record",
+            "name": "Early nineteenth-century Hazrat-Ishaniyya elders of Khanyar, Srinagar",
+            "relationship": "Predecessor lineage teachers at Ziyarat Naqshband Sahib",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Khwaja Khawand Mahmud 'Hazrat Ishan' (d. 1642) -> Khwaja Mu'in-ud-Din Naqshbandi (d. 1674, buried Khanyar) -> Eighteenth-century Khanyar custodians -> Khwaja Nizam-ud-Din Naqshbandi (d. c. 1842) -> Khwaja Baha-ud-Din Naqshbandi Khanyari (d. c. 1888).",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Naqshbandiyya-Ishaniyya of Khanyar, Srinagar"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Khwaja Nizam-ud-Din Naqshbandi",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Maintained classical Khwajagan-Naqshbandi silent remembrance and liturgical order in Srinagar.",
+          "isDisputed": false,
+          "role": "Shrine & Lineage Custodian",
+          "slug": "naqshbandiyya"
+        },
+        {
+          "affiliationNote": "Sikh-era sajjada-nishin at Ziyarat Naqshband Sahib in Khanyar preserving the Hazrat Ishan lineage.",
+          "isDisputed": false,
+          "role": "Custodial Successor",
+          "slug": "naqshbandiyya-ishaniyya"
+        }
+      ],
+      "name": "Khwaja Nizam-ud-Din Naqshbandi (Khanyar)",
+      "originalScriptName": "خواجہ نظام الدین نقشبندی خانیاری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Nineteenth-century Khanyar shrine custodian who preserved the Hazrat-Ishaniyya silent dhikr circle during Sikh-era rule.",
+      "slug": "khwaja-nizamuddin-naqshbandi-khanyar",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "khanaqah-ribat-institutions",
+        "contemplation-dhikr",
+        "adab-spiritual-etiquette"
+      ],
+      "transmissionNotes": [
+        "Preserved the Hazrat-Ishaniyya silent dhikr circle at Ziyarat Naqshband Sahib, Khanyar until c. 1842 CE.",
+        "Recorded in Khuihami's Tarikh-i Hasan as key Sikh-era link to late nineteenth-century Khanyar custodians."
+      ],
+      "transmissionRoleLabel": "Hazrat-Ishaniyya Custodian of Khanyar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Khwaja Baha al-Din Naqshbandi Khanyari",
+        "Khwaja Baha-ud-Din Khanyari"
+      ],
+      "archiveId": "SSC-MPA-0595",
+      "biography": "Khwaja Baha-ud-Din Naqshbandi Khanyari (d. c. 1888) was a prominent nineteenth-century custodian of the Khanyar Naqshbandi khanaqah in Srinagar during the Dogra princely period.",
+      "birthPlace": "Khanyar, Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Khanyar, Srinagar, Kashmir",
+      "chronologyNote": "Late nineteenth-century Hazrat-Ishaniyya Naqshbandi custodian at Khanyar, Srinagar recorded by contemporary historian Pir Ghulam Hasan Khuihami",
+      "civilizationalImpacts": [
+        "Guided the Khanaqah-i Naqshbandiyya in Khanyar as a premier contemplative and civic sanctuary during Dogra rule",
+        "Sustained scholarly and devotional links between Srinagar's Naqshbandi shrine leadership and nineteenth-century ulama"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        },
+        {
+          "href": "/foundations/periods",
+          "label": "Historical Periods"
+        }
+      ],
+      "deathYear": 1888,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Silsila-i Hazrat-Ishaniyya adab",
+        "Silent heart-dhikr and rabita",
+        "Waqf hospitality and civic ethics",
+        "Sunna-aligned devotional sobriety"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Under Khwaja Baha-ud-Din's long late nineteenth-century stewardship, Ziyarat Naqshband Sahib in Khanyar consolidated its standing alongside Khanqah-i Mu'alla and Hazratbal as one of Srinagar's foremost sacred institutions, mediating spiritual authority, charitable relief, and social respectability under the early Dogra maharajas.",
+        "contemporaryRelevance": "Documented firsthand by his contemporary Pir Ghulam Hasan Khuihami (1832–1898), his career offers direct historical witness to living Naqshbandi khanaqah organization in late nineteenth-century Kashmir.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Contemporary Historical Chronicle",
+            "name": "Turn-of-the-twentieth-century Khanyar Naqshbandi initiates and shrine stewards",
+            "relationship": "Disciples and custodial successors in Khanyar, Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Bearing the honored name of the fourteenth-century Bukharan founder Baha-ud-Din Naqshband (whose commemorative urs/Khoja Digar is celebrated at Khanyar), he is occasionally confused by casual readers with the Bukharan eponym; Kashmiri chronicles clearly distinguish the nineteenth-century Khanyari custodian.",
+          "historicalEvidence": "Directly attested by contemporary Kashmiri historian Pir Ghulam Hasan Khuihami in Tarikh-i Hasan (completed in the 1880s–1890s) and in Mohi-ud-Din Miskin's Tarikh-i Kabir-i Kashmir (1904).",
+          "philosophicalCommentary": "Embodied the late nineteenth-century Kashmiri Naqshbandi emphasis on dignified institutional continuity, ethical moderation, and preservation of Persianate sacred learning amid administrative modernization.",
+          "traditionalNarrative": "Local Khanyar elders recalled his grave demeanor, generosity during Srinagar's devastating late-nineteenth-century famine (1877–1879) and cholera outbreaks, and devotion to the wooden khanaqah's upkeep."
+        },
+        "extendedBiography": "Khwaja Baha-ud-Din Naqshbandi Khanyari presided over the historic Hazrat-Ishaniyya seat at Ziyarat Naqshband Sahib in Khanyar, Srinagar, during the reign of the early Dogra rulers Gulab Singh and Ranbir Singh and the opening years of Pratap Singh's rule. Named in honor of the fourteenth-century Bukharan master Shah Baha-ud-Din Naqshband—whose annual Rabi' al-Awwal Khoja Digar congregation defines Khanyar's liturgical calendar—he inherited the custodial mantle preserved through the Sikh era by elders such as Khwaja Nizam-ud-Din Naqshbandi.\\n\\nOperating during decades tested by heavy shawl-weaver taxation and the catastrophic Kashmir famine of 1877–1879, Khwaja Baha-ud-Din upheld regular Khatm-i Khwajagan assemblies, silent contemplative instruction, and shrine hospitality at Khanyar. Contemporary historian Pir Ghulam Hasan Khuihami (d. 1898) recorded his moral stature and lineage authority in Tarikh-i Hasan shortly around his passing c. 1888 CE.",
+        "historicalControversies": "No theological disputes attach to his ministry; socio-historical scholarship notes the delicate balance Srinagar shrine custodians maintained between communal welfare and princely-state oversight in late nineteenth-century Kashmir.",
+        "majorTeachings": [
+          "Stewardship of the khanaqah unites silent inward remembrance with compassionate service to the distressed",
+          "Reverence for the Khwajagan lineage demands disciplined ethical sobriety rather than performative display",
+          "Regular collective Khatm-i Khwajagan anchors communal spiritual solidarity across generations"
+        ],
+        "manuscriptsTextualHeritage": "Khwaja Baha-ud-Din authored no printed treatises; his life is documented in eyewitness-era Kashmiri Persian historiography (Tarikh-i Hasan and Tarikh-i Kabir-i Kashmir) and Khanyar custodial family records.",
+        "philosophicalContributions": [
+          "Continuity of Hazrat-Ishaniyya Naqshbandi institutional ethics in Dogra-era Srinagar",
+          "Integration of contemplative khanaqah liturgy with urban charitable stewardship during nineteenth-century crises"
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar, contemporary account of Khanyar Naqshbandi custodians.",
+            "note": "Written by a direct Kashmiri contemporary historian active in late nineteenth-century Srinagar and Bandipora.",
+            "sourceType": "Contemporary Persian Regional Chronicle"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (Amritsar, 1904), notices on Khanyar shrine elders.",
+            "note": "Published within sixteen years of Khwaja Baha-ud-Din's passing in Srinagar.",
+            "sourceType": "Persian Biographical History"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Chitralekha Zutshi",
+            "publication": "Oxford University Press",
+            "title": "Languages of Belonging: Islam, Regional Identity, and the Making of Kashmir",
+            "year": "2004"
+          },
+          {
+            "author": "Mridu Rai",
+            "publication": "Hurst & Co. / Permanent Black",
+            "title": "Hindu Rulers, Muslim Subjects: Islam, Rights, and the History of Kashmir",
+            "year": "2004"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Presiding over Khatm-i Khwajagan and annual Rabi' al-Awwal Khoja Digar congregations at Khanyar",
+          "Instruction in silent Naqshbandi heart-dhikr and shrine hospitality (langar/niyaz)"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Custodial Lineage Succession",
+            "name": "Khwaja Nizam-ud-Din Naqshbandi (Khanyar)",
+            "relationship": "Senior predecessor custodian in the nineteenth-century Khanyar Hazrat-Ishaniyya line",
+            "slug": "khwaja-nizamuddin-naqshbandi-khanyar"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Khwaja Khawand Mahmud 'Hazrat Ishan' (d. 1642) -> Khwaja Mu'in-ud-Din Naqshbandi (d. 1674) -> Khwaja Nizam-ud-Din Naqshbandi (d. c. 1842) -> Khwaja Baha-ud-Din Naqshbandi Khanyari (d. c. 1888).",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Naqshbandiyya-Ishaniyya Custodial Line of Khanyar"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Khwaja Baha-ud-Din Khanyari",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Sustained Khwajagan-Naqshbandi liturgy and contemplative discipline in late nineteenth-century Srinagar.",
+          "isDisputed": false,
+          "role": "Shrine & Lineage Custodian",
+          "slug": "naqshbandiyya"
+        },
+        {
+          "affiliationNote": "Late nineteenth-century custodian of the Hazrat-Ishaniyya center at Ziyarat Naqshband Sahib, Khanyar.",
+          "isDisputed": false,
+          "role": "Custodial Master",
+          "slug": "naqshbandiyya-ishaniyya"
+        }
+      ],
+      "name": "Khwaja Baha-ud-Din Naqshbandi Khanyari",
+      "originalScriptName": "خواجہ بہاء الدین نقشبندی خانیاری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Late nineteenth-century Hazrat-Ishaniyya shrine custodian in Khanyar, Srinagar recorded by Pir Ghulam Hasan Khuihami.",
+      "slug": "khwaja-bahauddin-khanyari",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "khanaqah-ribat-institutions",
+        "waqf-langar-hospitality",
+        "contemplation-dhikr"
+      ],
+      "transmissionNotes": [
+        "Recorded firsthand by contemporary historian Pir Ghulam Hasan Khuihami in Tarikh-i Hasan.",
+        "Led the Hazrat-Ishaniyya khanaqah at Khanyar, Srinagar until his death around 1888 CE."
+      ],
+      "transmissionRoleLabel": "Late Nineteenth-Century Custodian of Khanyar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Hafiz Abd Allah Naqshbandi Srinagari",
+        "Mulla Hafiz Abdullah Naqshbandi"
+      ],
+      "archiveId": "SSC-MPA-0596",
+      "biography": "Hafiz Abdullah Naqshbandi (d. c. 1825) was a Kashmiri Quranic scholar and Naqshbandi-Mujaddidi preceptor in Srinagar who integrated tartil recitation with silent contemplative vigilance.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Kashmiri Quran master and Naqshbandi-Mujaddidi meditative guide in early nineteenth-century Srinagar documented in Tarikh-i Hasan",
+      "civilizationalImpacts": [
+        "United rigorous Quranic memorization and tajwid pedagogy with Naqshbandi-Mujaddidi contemplative formation in Srinagar",
+        "Sustained urban Quranic teaching circles across the disruptive transition from late Durrani to early Sikh rule in Kashmir"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        },
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        }
+      ],
+      "deathYear": 1825,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Tartil and contemplative Quranic presence",
+        "Muraqabah (meditative heart-vigilance)",
+        "Mujaddidi alignment of Sharia and Tariqa",
+        "Tazkiyah through scriptural interiorization"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Hafiz Abdullah exemplified the scholar-mystic infrastructure of early nineteenth-century Srinagar, ensuring that foundational Quranic education (hifz and tajwid) remained intimately tied to sober Naqshbandi-Mujaddidi interiority when state patronage of madrasas declined after 1819.",
+        "contemporaryRelevance": "His synthesis of scriptural mastery and meditative silence illustrates how classical Kashmiri religious education treated Quranic recitation not merely as vocal memorization, but as contemplative nourishment of the spiritual heart (qalb).",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Tadhkira Attestation",
+            "name": "Early nineteenth-century Srinagar huffaz and Naqshbandi-Mujaddidi seekers",
+            "relationship": "Students in Quranic recitation and silent muraqabah in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Because several Kashmiri scholars bore the title 'Hafiz Abdullah', historians rely on Khuihami's specific nisba and chronological placement in early nineteenth-century Srinagar Naqshbandi notices to distinguish him.",
+          "historicalEvidence": "Attested in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan, Vol. III (Asrar al-Akhyar) and corroborated in Mohi-ud-Din Miskin's Tarikh-i Kabir-i Kashmir among Srinagar's pious Quran masters and Naqshbandi guides.",
+          "philosophicalCommentary": "Demonstrated the Mujaddidi epistemological principle that unveiled spiritual states (ahwal) gain validity only when anchored in the revealed Quranic word and Prophetic Sunna.",
+          "traditionalNarrative": "Srinagar pious memory recalled the stillness of his teaching halqa, where students learned precise vocal tajwid alongside silent inward attentiveness to the Divine Speaker."
+        },
+        "extendedBiography": "Hafiz Abdullah Naqshbandi trained in late eighteenth-century Srinagar as both a master of complete Quranic memorization (hafiz) and an initiated guide in the Naqshbandi-Mujaddidi order. Working within Srinagar's neighborhood mosque-madrasa and khanaqah networks during the closing decades of Durrani rule and the onset of Sikh administration after 1819, he bridged the disciplines of outward scriptural precision (tajwid) and inward meditative watchfulness (muraqabah).\\n\\nWhen political upheaval disrupted formal educational endowments in early nineteenth-century Srinagar, figures like Hafiz Abdullah preserved both textual transmission and contemplative ethics through modest, self-sustaining study circles. Commemorated in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Asrar al-Akhyar) around his passing c. 1825 CE, he left an enduring reputation for serene austerity, Sunna devotion, and lifelong service to Quranic and Sufi pedagogy.",
+        "historicalControversies": "No doctrinal controversies are associated with him; his career reflects mainstream Sunni-Hanafi and Naqshbandi-Mujaddidi consensus in nineteenth-century urban Kashmir.",
+        "majorTeachings": [
+          "Measured Quranic recitation (tartil) awakens the spiritual heart when paired with silent inward presence",
+          "Meditative vigilance (muraqabah) guards the scholar against intellectual pride and heedlessness",
+          "Steadfastness in teaching scripture and Sunna sustains communal spiritual life amid political change"
+        ],
+        "manuscriptsTextualHeritage": "Hafiz Abdullah transmitted his Quranic and contemplative instruction orally to Srinagar huffaz and disciples; biographical notices survive in nineteenth-century Kashmiri Persian manuscripts, principally Khuihami's Tarikh-i Hasan and Miskin's Tarikh-i Kabir-i Kashmir.",
+        "philosophicalContributions": [
+          "Pedagogical synthesis of vocal Quranic tajwid with silent Naqshbandi-Mujaddidi heart-contemplation",
+          "Reinforcement of scripture-centered Mujaddidi sobriety in early nineteenth-century Srinagar scholarly life"
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar, notices on early nineteenth-century Srinagar ulama and Naqshbandi masters.",
+            "note": "Primary nineteenth-century Kashmiri biographical source documenting his dual vocation as hafiz and Naqshbandi guide.",
+            "sourceType": "Persian Hagiographical & Biographical Compendium"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (1904), biographical entries on Srinagar scholars and saints.",
+            "note": "Confirms nineteenth-century Srinagar memorialization of Hafiz Abdullah Naqshbandi.",
+            "sourceType": "Persian Biographical History"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers (comparative context on Kashmiri ulama-Sufi pedagogy)",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          }
+        ],
+        "spiritualPractices": [
+          "Disciplined Quranic tartil and nocturnal recitation integrated with heart-vigilance",
+          "Naqshbandi-Mujaddidi muraqabah and silent dhikr-i khafi in small teaching halqas"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Tadhkira Record",
+            "name": "Late eighteenth-century Srinagar Quranic and Naqshbandi-Mujaddidi masters",
+            "relationship": "Teachers in hifz, tajwid, and Mujaddidi contemplative method",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Eighteenth-century Srinagar Naqshbandi-Mujaddidi ulama -> Hafiz Abdullah Naqshbandi (d. c. 1825 CE) -> Early nineteenth-century Srinagar huffaz and Mujaddidi practitioners.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Srinagar Scholarly Naqshbandiyya-Mujaddidiyya"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Hafiz Abdullah Naqshbandi",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Guided Srinagar students in silent Naqshbandi heart-remembrance alongside scriptural study.",
+          "isDisputed": false,
+          "role": "Scholar-Preceptor",
+          "slug": "naqshbandiyya"
+        },
+        {
+          "affiliationNote": "Transmitted Sunna-centered Mujaddidi meditative vigilance (muraqabah) in early nineteenth-century Srinagar.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "mujaddidiyya"
+        }
+      ],
+      "name": "Hafiz Abdullah Naqshbandi",
+      "originalScriptName": "حافظ عبداللہ نقشبندی سرینگری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Early nineteenth-century Srinagar Quran master and Naqshbandi-Mujaddidi guide uniting scriptural recitation with muraqabah.",
+      "slug": "hafiz-abdullah-naqshbandi-srinagari",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "education-knowledge-preservation",
+        "muraqabah-meditative-vigilance",
+        "contemplation-dhikr",
+        "qalb-spiritual-heart"
+      ],
+      "transmissionNotes": [
+        "Documented in Khuihami's Tarikh-i Hasan as an early nineteenth-century Srinagar Quran master and Sufi guide.",
+        "Transmitted Quranic hifz and silent Mujaddidi muraqabah orally across the Durrani-Sikh transition."
+      ],
+      "transmissionRoleLabel": "Quran Master & Naqshbandi-Mujaddidi Guide",
+      "verificationStatus": "verified"
+    }
+  ]
+}

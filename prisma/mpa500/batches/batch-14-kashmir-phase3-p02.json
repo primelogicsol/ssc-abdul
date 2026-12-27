@@ -1,0 +1,992 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Sayyid Nasir-ud-Din Baihaqi",
+        "Mir Nasir-ud-Din Khwarazmi"
+      ],
+      "archiveId": "SSC-MPA-0543",
+      "biography": "A Khwarazmian religious scholar and Kubrawi teacher who settled in Srinagar during Sultan Zain-ul-Abidin's reign, advancing Persianate theological and mystical instruction.",
+      "birthPlace": "Khwarazm, Central Asia",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Fifteenth-century Khwarazmian Sufi scholar who taught in Srinagar during Sultan Zain-ul-Abidin's reign (1420–1470 CE), recorded in Waqiat-i Kashmir and G.M.D. Sufi's Kashir.",
+      "civilizationalImpacts": [
+        "Strengthened Central Asian Kubrawi scholarly networks in fifteenth-century Srinagar madrasas.",
+        "Integrated Khwarazmian jurisprudential and ethical pedagogy into Sultanate-era Kashmiri learning."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        }
+      ],
+      "deathYear": 1468,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Adab al-Suluk (ethical comportment on the path)",
+        "Tazkiyat al-Nafs (disciplined soul purification)",
+        "Synthesis of Sunni jurisprudence and Sufi ethics"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Sayyid Nasir-ud-Din Khwarazmi contributed to the institutional consolidation of Central Asian Islamic scholarship in Srinagar during the Shah Mir Sultanate. By linking Khwarazmian seminary standards with Kubrawi hospice life, he helped cultivate an indigenous class of Kashmiri ulama fluent in Persianate religious sciences.",
+        "contemporaryRelevance": "His career illustrates the transregional intellectual mobility connecting Khwarazm, Khorasan, and the Kashmir Valley, offering historians insight into peaceful scholarly pedagogy under Sultan Zain-ul-Abidin.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Notice",
+            "name": "Srinagar Madrasa Circle Scholars",
+            "relationship": "Students in Sunni jurisprudence and Kubrawi ethics in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Later biographical compendia occasionally conflate his nisba between Khwarazmi and Baihaqi migrant families active under the Shah Mir sultans.",
+          "historicalEvidence": "Attested in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir, Pir Ghulam Hasan Khuihami's Tarikh-i Hasan, and G.M.D. Sufi's Kashir among Central Asian scholars patronized during Sultan Zain-ul-Abidin's reign.",
+          "philosophicalCommentary": "Represents the sober, sharia-grounded Kubrawi pedagogical ethos that balanced formal madrasa learning with inner moral discipline.",
+          "traditionalNarrative": "Remembered in local Srinagar tadhkira memory as a pious emigré sayyid who renounced courtly ostentation for teaching and quiet devotion."
+        },
+        "extendedBiography": "Sayyid Nasir-ud-Din Khwarazmi arrived in the Kashmir Valley during the fifteenth-century cultural and scholarly efflorescence fostered by Sultan Zain-ul-Abidin (r. 1420–1470). Trained in the religious seminaries and Kubrawi circles of Khwarazm—the historic homeland of Najm al-Din Kubra—he joined a distinguished cohort of Central Asian and Persian scholars who found refuge and royal patronage in Srinagar following Timurid-era upheavals in Transoxiana and Khorasan.\\n\\nIn Srinagar, Sayyid Nasir-ud-Din devoted himself to teaching Qur'anic exegesis, jurisprudence, and Sufi ethical discipline, bridging formal madrasa instruction and khanqah spirituality. Regional chronicles including Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan preserve his reputation for scrupulous piety, scholarly humility, and formative influence upon Kashmiri religious education.",
+        "historicalControversies": "No major doctrinal controversies surround his career; minor prosopographical ambiguity exists regarding whether he arrived independently from Khwarazm or alongside Baihaqi sayyid kinsmen who entered royal service in Srinagar.",
+        "majorTeachings": [
+          "Harmony between outward legal observance (sharia) and inward spiritual refinement (tariqa)",
+          "Cultivation of scholarly humility and service within urban teaching hospices",
+          "Methodical purification of the lower soul through remembrance and ethical vigilance"
+        ],
+        "manuscriptsTextualHeritage": "No surviving independent treatises bearing his name have been recovered; knowledge of his teaching activity survives through Persian biographical notices in Waqiat-i Kashmir and Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Transmitted Khwarazmian Kubrawi moral psychology into fifteenth-century Kashmiri seminary discourse",
+          "Modeled a non-coercive pedagogical synthesis of Sunni theology and contemplative ethics"
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (18th-century Persian chronicle and biographical compendium)",
+            "note": "Records fifteenth-century immigrant scholars and Kubrawi teachers active under Sultan Zain-ul-Abidin.",
+            "sourceType": "Persian Historical & Biographical Chronicle"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (19th-century Persian tadhkira)",
+            "note": "Summarizes Srinagar burial traditions and scholarly notices of Shah Mir-era sayyids.",
+            "sourceType": "Biographical Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Publishing House",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Regular vocal and silent recollection (dhikr) paired with scriptural study",
+          "Disciplined spiritual companionship (suhbah) within Srinagar study circles"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Lineage Context",
+            "name": "Khwarazmian Kubrawi Masters",
+            "relationship": "Formative Sufi and theological instructors in Khwarazm prior to migration to Kashmir",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Central Asian Kubrawi instructional heritage of Khwarazm transmitted into fifteenth-century Srinagar seminary and hospice circles.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Sayyid al-Ulama",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Educated in Khwarazmian Kubrawi scholarly circles and active in Srinagar teaching networks.",
+          "isDisputed": false,
+          "role": "Scholarly Transmitter",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Sayyid Nasir-ud-Din Khwarazmi",
+      "originalScriptName": "سید نصیر الدین خوارزمی",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Khwarazm",
+        "Srinagar"
+      ],
+      "shortSummary": "Fifteenth-century Khwarazmian Sufi scholar who taught Kubrawi ethics in Srinagar under Zain-ul-Abidin.",
+      "slug": "sayyid-nasiruddin-baihaqi",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "education-knowledge-preservation",
+        "theology-kalam",
+        "adab-spiritual-etiquette",
+        "tazkiyah-purification"
+      ],
+      "transmissionNotes": [
+        "Transmitted Khwarazmian Kubrawi religious learning to Srinagar during Zain-ul-Abidin's reign."
+      ],
+      "transmissionRoleLabel": "Khwarazmian Kubrawi Scholar & Educator",
+      "verificationStatus": "verified_with_disputed_elements"
+    },
+    {
+      "alternateNames": [
+        "Mulla Ahmad Allama Kashmiri",
+        "Maulana Ahmad Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0544",
+      "biography": "Celebrated Kashmiri polymath and poet at Sultan Zain-ul-Abidin's court in Srinagar who translated Sanskrit historical epics into Persian within a Kubrawi intellectual milieu.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Renowned Kashmiri scholar, poet, and translator at Sultan Zain-ul-Abidin's court who bridged Persianate Sufi learning and Sanskrit historical literature; died ca. 1472 CE, documented in Srivara, Waqiat-i Kashmir, and Kashir.",
+      "civilizationalImpacts": [
+        "Pioneered state-sponsored Persian translation of Kalhana's Sanskrit Rajatarangini and Mahabharata.",
+        "Fostered cross-cultural literary dialogue between Persianate Muslim scholars and Kashmiri Pandits.",
+        "Elevated Srinagar's royal translation bureau into a premier center of comparative historiography."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/dialogues",
+          "label": "Scholarly Dialogues"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1472,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Hikmat and cross-traditional pursuit of wisdom",
+        "Comparative sacred and dynastic historiography",
+        "Persianate-Sanskrit philological synthesis"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Attested in Chronicles (Original Text Lost)",
+            "genre": "Persian Historical Translation",
+            "note": "Commissioned by Sultan Zain-ul-Abidin; later reworked and completed under Mughal patronage after surviving fragments circulated in Kashmir.",
+            "originalTitle": "Bahr al-Asmar / Tarikh-i Kashmir (Persian Rajatarangini)",
+            "title": "Persian Translation of Kalhana's Rajatarangini"
+          },
+          {
+            "attributionStatus": "Attested in Chronicles (Original Text Lost)",
+            "genre": "Persian Epic Translation",
+            "note": "Early Persian rendering from Sanskrit undertaken in Sultan Zain-ul-Abidin's Dar-ul-Tarjuma in Srinagar.",
+            "originalTitle": "Tarjuma-yi Mahabharata",
+            "title": "Persian Translation of the Mahabharata"
+          }
+        ],
+        "civilizationalInfluence": "Mulla Ahmad Kashmiri stands at the intellectual apex of Sultan Zain-ul-Abidin's cosmopolitan cultural policy. His translations from Sanskrit into Persian inaugurated an enduring Indo-Persian tradition of engaging Kashmir's pre-Islamic historical memory and philosophical literature, directly anticipating the sixteenth-century translation projects of the Mughal court under Akbar.",
+        "contemporaryRelevance": "His bilingual mastery of Arabic-Persian Islamic sciences and Sanskrit poetics provides an authentic historical precedent for rigorous interreligious scholarship and shared Kashmiri cultural heritage.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Court Literary Continuity",
+            "name": "Srinagar Dar-ul-Tarjuma Translators",
+            "relationship": "Junior Persian and Sanskrit scribes in Sultan Zain-ul-Abidin's translation bureau",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Scholars debate whether the title Bahr al-Asmar applied specifically to Mulla Ahmad's rendering of Rajatarangini or to a Persian rendering of Brihatkathamanjari/Kathasaritsagara later revised by Abd al-Qadir Badauni under Akbar.",
+          "historicalEvidence": "Contemporaneously attested in Srivara's Sanskrit Jaina-Rajatarangini and corroborated in Persian chronicles including Baharistan-i Shahi, Dedamari's Waqiat-i Kashmir, and Mughal historical notices by Abu'l-Fazl and Badauni.",
+          "philosophicalCommentary": "Exemplifies the cosmopolitan humanistic horizon within Persianate Kubrawi-era Kashmir, treating ancient regional history as moral mirror (ibrat) and shared civilizational wisdom.",
+          "traditionalNarrative": "Celebrated in Kashmiri literary memory as Sultan Budshah's court poet-sage whose mastery of Arabic, Persian, and Sanskrit astonished visiting Central Asian scholars."
+        },
+        "extendedBiography": "Mulla Ahmad Kashmiri was the foremost multilingual scholar, poet, and translator at the court of Sultan Zain-ul-Abidin (r. 1420–1470) in Srinagar. Educated in Arabic and Persian religious sciences within Kashmir's Kubrawi-influenced madrasa milieu while mastering classical Sanskrit alongside Pandit scholars such as Jonaraja and Srivara, he played a central role in the Sultan's royal translation bureau (Dar-ul-Tarjuma).\\n\\nAt Zain-ul-Abidin's command, Mulla Ahmad rendered Kalhana's Sanskrit chronicle Rajatarangini and portions of the Mahabharata into elegant Persian, establishing one of South Asia's earliest systematic Persian-Sanskrit translation enterprises more than a century before Mughal emperor Akbar's Maktab Khana. Contemporaneous Sanskrit testimony by Srivara and later Persian chronicles including Waqiat-i Kashmir praise his erudition, poetic grace, and commitment to preserving Kashmir's plural intellectual heritage.",
+        "historicalControversies": "No religious polemics are recorded against him during Zain-ul-Abidin's reign, though later orthodox chroniclers differed over the exact manuscript survival of his Sanskrit-to-Persian translations prior to Mughal recensions.",
+        "majorTeachings": [
+          "Preservation of regional historical memory as an ethical duty of governance and scholarship",
+          "Intellectual openness across Arabic, Persian, and Sanskrit literary traditions",
+          "Integration of poetic eloquence with philosophical reflection and moral counsel"
+        ],
+        "manuscriptsTextualHeritage": "Mulla Ahmad's fifteenth-century Persian translation manuscripts did not survive intact; however, sixteenth-century Mughal historians including Nizam-ud-Din Ahmad, Abd al-Qadir Badauni, and Abu'l-Fazl explicitly cite his Zain-ul-Abidin-era Persian translations as foundational predecessors to Mughal revisions.",
+        "philosophicalContributions": [
+          "Bridged Persianate Islamic historiography and Sanskrit kavya-chronicle traditions in Kashmir",
+          "Demonstrated philological translation as an instrument of civilizational concord under Muslim rule"
+        ],
+        "primarySources": [
+          {
+            "citation": "Srivara, Jaina-Rajatarangini (15th-century Sanskrit royal chronicle of Zain-ul-Abidin's reign)",
+            "note": "Provides contemporary witness to bilingual Sanskrit-Persian literary and translation patronage at Srinagar.",
+            "sourceType": "Contemporary Sanskrit Chronicle"
+          },
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (18th-century Persian chronicle)",
+            "note": "Documents Mulla Ahmad Kashmiri's standing as court scholar, poet, and translator under Sultan Zain-ul-Abidin.",
+            "sourceType": "Persian Historical & Biographical Chronicle"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (19th-century Persian history and tadhkira)",
+            "note": "Records Mulla Ahmad's translations in Sultan Zain-ul-Abidin's Dar-ul-Tarjuma.",
+            "sourceType": "Regional Historical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Chitralekha Zutshi",
+            "publication": "Oxford University Press",
+            "title": "Kashmir's Contested Pasts: Narratives, Sacred Geographies, and the Historical Imagination",
+            "year": "2014"
+          },
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          }
+        ],
+        "spiritualPractices": [
+          "Contemplative literary composition and ethical reflection (fikr)",
+          "Cross-traditional scholarly assembly and respectful disputation (mudhakara)"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Historical Court & Madrasa Milieu",
+            "name": "Maulana Kabir Kashmiri",
+            "relationship": "Senior contemporary theologian and madrasa authority in Zain-ul-Abidin's Srinagar",
+            "slug": "maulana-kabir-kashmiri"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Persianate Kubrawi-era scholarly and literary culture of Srinagar joined with Sanskrit historical learning at Sultan Zain-ul-Abidin's court.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Allama-yi Kashmir",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Flourished within the Kubrawi-affiliated scholarly and literary establishment of Sultan Zain-ul-Abidin's Srinagar.",
+          "isDisputed": false,
+          "role": "Affiliated Court Scholar",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Mulla Ahmad Kashmiri",
+      "originalScriptName": "ملا احمد کشمیری",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Srivara, Jaina-Rajatarangini",
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Fifteenth-century Kashmiri court scholar, poet, and translator of Sanskrit chronicles into Persian.",
+      "slug": "mulla-ahmad-allama-kashmiri",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "interfaith-dialogue",
+        "education-knowledge-preservation",
+        "poetry-artistic-expression",
+        "philosophy-mystical-thought"
+      ],
+      "transmissionNotes": [
+        "Directed Persian translations of Sanskrit epics at Zain-ul-Abidin's court in Srinagar."
+      ],
+      "transmissionRoleLabel": "Cosmopolitan Scholar & Persian-Sanskrit Translator",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Baba Baha-ud-Din Ganjbakhsh",
+        "Shaykh Baha-ud-Din Khatlani Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0545",
+      "biography": "A prominent fifteenth-century Kubrawi spiritual master trained in Khuttalan under Khwaja Ishaq Khuttalani's circle who established an austere contemplative center in Srinagar.",
+      "birthPlace": "Kashmir / Khuttalan lineage milieu",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Malkhah Cemetery, Srinagar, Kashmir",
+      "chronologyNote": "Kubrawi master trained in Khuttalan under Khwaja Ishaq Khuttalani's circle who settled in Srinagar and died in 849 AH / 1445–1446 CE; buried at Malkhah, Srinagar, documented in Waqiat-i Kashmir and A.Q. Rafiqi.",
+      "civilizationalImpacts": [
+        "Anchored Khwaja Ishaq Khuttalani's Hamadani-Kubrawi initiatic line directly within Srinagar.",
+        "Modeled strict Sufi poverty and independence from royal patronage during Zain-ul-Abidin's era.",
+        "Established a venerated spiritual and burial precinct at Malkhah cemetery in Srinagar."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1446,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Faqr-i Ikhtiyari (voluntary spiritual poverty)",
+        "Forty-day Kubrawi spiritual retreat (chilla)",
+        "Tawakkul (radical reliance upon Divine providence)",
+        "Muraqabah and visionary vigilance of the heart"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Shaykh Baha-ud-Din Ganjbakhsh Khatlani played a decisive role in localizing the Hamadaniyya-Kubrawiyya order in Kashmir beyond earlier immigrant sayyid circles. By training indigenous Kashmiri disciples such as Shaykh Sultan Kubrawi in Srinagar, he rooted Central Asian Kubrawi meditative rigor directly in the urban spiritual fabric of the Valley, and his shrine-grave at Malkhah became one of Srinagar's enduring sacred landmarks.",
+        "contemporaryRelevance": "His refusal of state stipends and insistence on earning livelihood without aristocratic dependence remain an influential ethical benchmark in Kashmiri Sufi memory.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Classical Tadhkira Consensus",
+            "name": "Shaykh Sultan Kubrawi",
+            "relationship": "Principal indigenous Kashmiri disciple and spiritual successor in Srinagar",
+            "slug": "shaykh-sultan-kubrawi-srinagari"
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Tadhkiras preserve slight variations on whether his family originated in Kashmir before his journey to Khuttalan or hailed from Khatlan and permanently indigenized in Srinagar.",
+          "historicalEvidence": "Documented across Baba Dawood Mishkati's Asrar al-Abrar, Abd al-Wahhab Nuri's Futuhat-i Kubrawiyya, and Dedamari's Waqiat-i Kashmir, with his death consistently placed in 849 AH (1445–1446 CE) and burial attested at Malkhah, Srinagar.",
+          "philosophicalCommentary": "Embodies the ascetic Khuttalani wing of the Hamadani-Kubrawi tradition prior to the doctrinal split between Nurbakhshi messianism and Sunni Kubrawi sobriety.",
+          "traditionalNarrative": "Hagiographies accord him the epithet Ganjbakhsh ('Bestower of Spiritual Treasure') for dispensing inward gnosis while refusing gifts offered by wealthy nobles and court officials."
+        },
+        "extendedBiography": "Shaykh Baha-ud-Din Ganjbakhsh Khatlani was one of the most revered Kubrawi spiritual masters of fifteenth-century Srinagar. Seeking direct initiation in the central lineage of Mir Sayyid Ali Hamadani, he traveled to Khuttalan in Transoxiana and underwent rigorous contemplative training under Khwaja Ishaq Khuttalani (d. 1423), the senior successor of Amir-i Kabir Hamadani.\\n\\nReturning to Srinagar without political ambitions, Shaykh Baha-ud-Din shunned royal stipends and courtly entanglement, living in austere voluntary poverty (faqr), prolonged forty-day retreats (arba'in), and strict reliance on God. He guided a dedicated circle of local Kashmiri seekers, notably Shaykh Sultan Kubrawi, before passing away in 849 AH (1445–1446 CE). His burial site at Malkhah in Srinagar became an enduring locus of Kubrawi visitation recorded in Asrar al-Abrar and Waqiat-i Kashmir.",
+        "historicalControversies": "Unlike his fellow Khuttalani disciples Sayyid Muhammad Nurbakhsh and Sayyid Abdullah Barzishabadi—whose succession dispute split Khorasanian Kubrawism after 1423—Shaykh Baha-ud-Din maintained an apolitical, orthodox Sunni Kubrawi contemplative path in Srinagar.",
+        "majorTeachings": [
+          "Uncompromising detachment from royal patronage, stipends, and worldly wealth",
+          "Purification of the spiritual heart through sustained solitude (khalwah) and silent vigilance",
+          "Fidelity to the Prophetic sunna as the indispensable foundation of mystical illumination"
+        ],
+        "manuscriptsTextualHeritage": "Shaykh Baha-ud-Din left no written treatises; his oral counsels, ascetic practices, and chronogrammatic death date (849 AH) were preserved in Kashmiri Kubrawi tadhkiras including Asrar al-Abrar, Futuhat-i Kubrawiyya, and Waqiat-i Kashmir.",
+        "philosophicalContributions": [
+          "Maintained the sober Sunni contemplative stream of Khwaja Ishaq Khuttalani's Kubrawi pedagogy in Kashmir",
+          "Bridged Central Asian Kubrawi visionary psychology with indigenous Kashmiri ascetic sensibilities"
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1653 CE Persian tadhkira of Kashmiri saints)",
+            "note": "Provides foundational biographical account of Shaykh Baha-ud-Din Ganjbakhsh and his Srinagar circle.",
+            "sourceType": "Persian Sufi Tadhkira"
+          },
+          {
+            "citation": "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya (18th-century Persian Kubrawi history)",
+            "note": "Details his initiatic link to Khwaja Ishaq Khuttalani and tomb at Malkhah, Srinagar.",
+            "sourceType": "Lineage Tadhkira"
+          },
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (18th-century Persian chronicle)",
+            "note": "Confirms death date of 849 AH / 1445–1446 CE and burial at Malkhah.",
+            "sourceType": "Persian Historical & Biographical Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Publishing House",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Shahzad Bashir",
+            "publication": "University of South Carolina Press",
+            "title": "Messianic Hopes and Mystical Visions: The Nurbakhshiya Between Medieval and Modern Islam",
+            "year": "2003"
+          }
+        ],
+        "spiritualPractices": [
+          "Forty-day secluded spiritual retreats (chilla / khalwah) under Kubrawi rules",
+          "Perpetual silent dhikr and fasting coupled with strict avoidance of court gifts"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Classical Tadhkira Consensus",
+            "name": "Khwaja Ishaq Khuttalani",
+            "relationship": "Initiating Kubrawi master in Khuttalan and successor of Mir Sayyid Ali Hamadani",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Mir Sayyid Ali Hamadani → Khwaja Ishaq Khuttalani → Shaykh Baha-ud-Din Ganjbakhsh Khatlani → Shaykh Sultan Kubrawi.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Hamadaniyya-Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Ganjbakhsh",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Direct khalifa in the Central Asian Kubrawi line of Khwaja Ishaq Khuttalani established in Srinagar.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "kubrawiyya"
+        },
+        {
+          "affiliationNote": "Transmitted Mir Sayyid Ali Hamadani's lineage through Khwaja Ishaq Khuttalani to indigenous Kashmiri disciples.",
+          "isDisputed": false,
+          "role": "Principal Transmitter",
+          "slug": "hamadaniyya-kubrawiyya"
+        }
+      ],
+      "name": "Shaykh Baha-ud-Din Ganjbakhsh Khatlani",
+      "originalScriptName": "شیخ بہاء الدین گنج بخش ختلانی",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Baba Dawood Mishkati, Asrar al-Abrar",
+        "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya",
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Khuttalan",
+        "Srinagar"
+      ],
+      "shortSummary": "Kubrawi spiritual master trained in Khuttalan who established a major ascetic circle in Srinagar.",
+      "slug": "shaykh-bahauddin-ganjbakhsh-kashmiri",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "khalwah-spiritual-retreat",
+        "asceticism-renunciation",
+        "sabr-rida-tawakkul",
+        "tariqah-contemplative-method"
+      ],
+      "transmissionNotes": [
+        "Trained under Khwaja Ishaq Khuttalani and implanted his Kubrawi silsila in Srinagar.",
+        "Initiated indigenous Kashmiri successor Shaykh Sultan Kubrawi before dying in 849 AH."
+      ],
+      "transmissionRoleLabel": "Khuttalani-Kubrawi Master of Srinagar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Baba Sultan Kubrawi",
+        "Shaykh Sultan Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0546",
+      "biography": "A fifteenth-century indigenous Kashmiri Kubrawi ascetic and principal successor of Shaykh Baha-ud-Din Ganjbakhsh in Srinagar, noted for rigorous self-denial and contemplative discipline.",
+      "birthPlace": "Rural Kashmir Valley",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Fifteenth-century indigenous Kashmiri Kubrawi ascetic and principal disciple of Shaykh Baha-ud-Din Ganjbakhsh in Srinagar; died ca. 1482 CE, documented in Asrar al-Abrar and A.Q. Rafiqi.",
+      "civilizationalImpacts": [
+        "Indigenized Hamadani-Kubrawi leadership among native Kashmiri-speaking ascetics in Srinagar.",
+        "Harmonized Kubrawi retreat methodology with local Kashmiri ideals of manual self-reliance."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        },
+        {
+          "href": "/knowledge-systems/stations",
+          "label": "Stations of the Path"
+        }
+      ],
+      "deathYear": 1482,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Riyadat-i Nafs (rigorous ascetic self-mortification)",
+        "Kasb-i Halal (lawful livelihood without begging)",
+        "Dawam al-Hudur (continuous presence of heart with God)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Shaykh Sultan Kubrawi represents a vital sociological transition in Kashmiri Sufism: the passing of formal Kubrawi khilafat from Central Asian emigré masters to native-born Kashmiri ascetics. His life bridged urban Persianate tariqa discipline in Srinagar and the austere ethos of rural Kashmiri piety.",
+        "contemporaryRelevance": "His emphasis on humble labor, moral integrity, and freedom from institutional greed resonates deeply within contemporary studies of vernacularization in South Asian Sufism.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Notice",
+            "name": "Srinagar Kubrawi Ascetic Circle",
+            "relationship": "Local Kashmiri murids trained in solitary dhikr and ascetic self-reliance in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Exact year of death varies slightly across late tadhkiras around the early 1480s CE during the later Shah Mir dynasty, as contemporary court chronicles focused primarily on dynastic politics.",
+          "historicalEvidence": "Substantively documented in Baba Dawood Mishkati's Asrar al-Abrar, Abd al-Wahhab Nuri's Futuhat-i Kubrawiyya, and Dedamari's Waqiat-i Kashmir as the foremost native disciple of Shaykh Baha-ud-Din Ganjbakhsh Khatlani.",
+          "philosophicalCommentary": "Illustrates the convergence between Kubrawi khalwah practices and the broader fifteenth-century Kashmiri ascetic environment shaped simultaneously by Rishi renunciation.",
+          "traditionalNarrative": "Tadhkira narratives recount his arduous years of service and nocturnal vigils under Shaykh Baha-ud-Din Ganjbakhsh, portraying him as an exemplar of humility who declined elite gifts."
+        },
+        "extendedBiography": "Shaykh Sultan Kubrawi was a leading fifteenth-century indigenous Kashmiri Sufi custodian who succeeded Shaykh Baha-ud-Din Ganjbakhsh Khatlani (d. 1445–1446) in Srinagar. Born in the Kashmiri countryside, he moved to Srinagar in youth to pursue religious learning before entering the rigorous spiritual mentorship of Shaykh Baha-ud-Din, under whom he completed repeated forty-day retreats (chilla) and arduous inner purification.\\n\\nFollowing his master's death, Shaykh Sultan upheld the Khuttalani-Kubrawi contemplative tradition in Srinagar throughout the mid-to-late fifteenth century. Recorded in Baba Dawood Mishkati's Asrar al-Abrar and Abd al-Wahhab Nuri's Futuhat-i Kubrawiyya, he rejected state endowments, subsisted through extreme frugality and personal labor, and demonstrated how Central Asian Kubrawi silsilas took enduring root among native Kashmiri masters.",
+        "historicalControversies": "No doctrinal disputes are recorded; he remained aloof from late fifteenth-century court factionalism under Zain-ul-Abidin's successors Haider Shah and Hasan Shah.",
+        "majorTeachings": [
+          "Strict economic self-reliance and refusal to monetize spiritual authority",
+          "Sustained nocturnal vigil and interior watchfulness (muraqabah) over passing thoughts",
+          "Unwavering service (khidmah) to the spiritual guide as the gateway to gnosis"
+        ],
+        "manuscriptsTextualHeritage": "Leaving no written compositions, Shaykh Sultan taught orally in Kashmiri and Persian; his spiritual sayings and biography survive through seventeenth- and eighteenth-century Persian tadhkiras of Kashmir, principally Asrar al-Abrar and Futuhat-i Kubrawiyya.",
+        "philosophicalContributions": [
+          "Demonstrated practical synthesis of Kubrawi heart-vigilance with vernacular Kashmiri asceticism",
+          "Preserved non-sectarian Sunni Kubrawi contemplative transmission in late fifteenth-century Srinagar"
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1653 CE Persian Sufi tadhkira)",
+            "note": "Primary seventeenth-century biographical account of Shaykh Sultan's discipleship under Shaykh Baha-ud-Din Ganjbakhsh.",
+            "sourceType": "Persian Sufi Tadhkira"
+          },
+          {
+            "citation": "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya (18th-century Persian Kubrawi compendium)",
+            "note": "Records his standing as custodian of the Ganjbakhsh Kubrawi circle in Srinagar.",
+            "sourceType": "Lineage Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Publishing House",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          }
+        ],
+        "spiritualPractices": [
+          "Extended solitary retreats (khalwah) and nocturnal prayer vigils",
+          "Silent recollection of the Divine Name (dhikr-i khafi) combined with austere fasting"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Classical Tadhkira Consensus",
+            "name": "Shaykh Baha-ud-Din Ganjbakhsh Khatlani",
+            "relationship": "Initiating Kubrawi shaykh and spiritual mentor in Srinagar",
+            "slug": "shaykh-bahauddin-ganjbakhsh-kashmiri"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Khwaja Ishaq Khuttalani → Shaykh Baha-ud-Din Ganjbakhsh Khatlani → Shaykh Sultan Kubrawi in Srinagar.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Hamadaniyya-Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Qudwat al-Salikin",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Principal Srinagar khalifa of Shaykh Baha-ud-Din Ganjbakhsh Khatlani.",
+          "isDisputed": false,
+          "role": "Lineage Custodian",
+          "slug": "kubrawiyya"
+        },
+        {
+          "affiliationNote": "Native Kashmiri transmitter of the Hamadani-Khuttalani Kubrawi silsila.",
+          "isDisputed": false,
+          "role": "Indigenous Successor",
+          "slug": "hamadaniyya-kubrawiyya"
+        }
+      ],
+      "name": "Shaykh Sultan Kubrawi",
+      "originalScriptName": "شیخ سلطان کبروی",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Baba Dawood Mishkati, Asrar al-Abrar",
+        "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya",
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Indigenous Kashmiri Kubrawi ascetic and principal successor of Shaykh Baha-ud-Din Ganjbakhsh.",
+      "slug": "shaykh-sultan-kubrawi-srinagari",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "asceticism-renunciation",
+        "silsila-lineage-transmission",
+        "muraqabah-meditative-vigilance",
+        "khalwah-spiritual-retreat"
+      ],
+      "transmissionNotes": [
+        "Received full Kubrawi khilafat in Srinagar from Shaykh Baha-ud-Din Ganjbakhsh Khatlani."
+      ],
+      "transmissionRoleLabel": "Indigenous Kubrawi Successor of Srinagar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Maulana Kabir-ud-Din Kashmiri",
+        "Shaykh al-Islam Maulana Kabir"
+      ],
+      "archiveId": "SSC-MPA-0547",
+      "biography": "A distinguished Kashmiri theologian and Sufi ascetic educated in Herat and Samarkand whom Sultan Zain-ul-Abidin recalled to direct the royal Dar-ul-Ulum and hospice at Nauhatta, Srinagar.",
+      "birthPlace": "Kashmir Valley",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Nauhatta, Srinagar, Kashmir",
+      "chronologyNote": "Kashmiri theologian and ascetic who studied in Herat and Samarkand before being recalled by Sultan Zain-ul-Abidin to head the royal Dar-ul-Ulum and hospice at Nauhatta, Srinagar; died ca. 1458 CE, documented in Waqiat-i Kashmir and Kashir.",
+      "civilizationalImpacts": [
+        "Directed Sultan Zain-ul-Abidin's premier royal Dar-ul-Ulum residential university at Nauhatta.",
+        "Transferred Timurid-era Herat and Samarkand curriculum standards directly into Kashmiri madrasas.",
+        "Institutionalized joint madrasa-khanqah endowment governance in fifteenth-century Srinagar."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        }
+      ],
+      "deathYear": 1458,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Integration of rational theology (kalam) and Sufism",
+        "Waqf-supported public religious education",
+        "Zuhd al-Ulama (ascetic detachment among scholars)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Maulana Kabir Kashmiri laid the institutional cornerstone of higher Islamic education in medieval Kashmir. Under his stewardship, the royal Dar-ul-Ulum at Nauhatta became a magnet for students across Kashmir and neighboring mountain regions, embedding Timurid Khorasanian and Transoxianan standards of jurisprudence, logic, theology, and Kubrawi ethics in Srinagar.",
+        "contemporaryRelevance": "His biography highlights how Kashmiri-born scholars participated actively in the premier learning centers of Herat and Samarkand and returned home to build enduring educational institutions.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Historical Chronicle Consensus",
+            "name": "Mulla Ahmad Kashmiri & Dar-ul-Ulum Graduates",
+            "relationship": "Generation of Srinagar ulama and court scholars shaped by the Nauhatta seminary milieu",
+            "slug": "mulla-ahmad-allama-kashmiri"
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Some later accounts vary on whether he concurrently held the formal state title Shaykh al-Islam throughout his tenure or exercised purely academic and spiritual headship over the Nauhatta Dar-ul-Ulum and khanqah.",
+          "historicalEvidence": "Well attested in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir, Pir Ghulam Hasan Khuihami's Tarikh-i Hasan, and Mohi-ud-Din Miskin's Tarikh-i Kabir-i Kashmir regarding his studies in Herat/Samarkand and royal recall by Sultan Zain-ul-Abidin.",
+          "philosophicalCommentary": "Represents the Timurid-Persianate model of the scholar-mystic ('alim-sufi) who united rigorous rational-transmitted sciences (ma'qulat wa manqulat) with ascetic piety.",
+          "traditionalNarrative": "Chroniclers recount that Sultan Zain-ul-Abidin dispatched personal emissaries to persuade Maulana Kabir to return from Central Asia and regularly visited his Nauhatta hospice in deference to his sanctity."
+        },
+        "extendedBiography": "Maulana Kabir Kashmiri was a preeminent fifteenth-century Kashmiri theologian, jurist, and Sufi ascetic who shaped higher Islamic learning under Sultan Zain-ul-Abidin. Driven by a quest for advanced scholarship, he traveled in youth from Kashmir to the vibrant Timurid intellectual capitals of Herat and Samarkand, studying theology, jurisprudence, exegesis, and Kubrawi-affiliated mystical ethics alongside leading Central Asian masters.\\n\\nLearning of his countryman's renown abroad, Sultan Zain-ul-Abidin sent emissaries inviting Maulana Kabir back to Srinagar and constructed a richly endowed Dar-ul-Ulum seminary and residential hospice (khanqah) for him near Nauhatta. Documented in Waqiat-i Kashmir and Tarikh-i Hasan, Maulana Kabir presided over this institution with austere personal simplicity until his death around 1458 CE, training a whole generation of Kashmiri ulama.",
+        "historicalControversies": "No doctrinal controversies attach to his legacy; despite accepting royal waqf endowments for students and hospice guests at Nauhatta, he maintained strict personal asceticism.",
+        "majorTeachings": [
+          "Unification of advanced rational-scriptural sciences with Sufi moral purification",
+          "Stewardship of endowed educational institutions strictly for public benefit and poor students",
+          "Independence of scholarly conscience even when advising royal patrons"
+        ],
+        "manuscriptsTextualHeritage": "While no extant independent codices authored by Maulana Kabir survive, historical notices in Waqiat-i Kashmir and Tarikh-i Hasan record the endowed library attached to his Nauhatta Dar-ul-Ulum stocked with manuscripts brought from Herat, Samarkand, and Mecca.",
+        "philosophicalContributions": [
+          "Introduced Timurid Herat-Samarkand theological and logical curricula into Srinagar's seminary system",
+          "Institutionalized the Kubrawi ideal of the ascetic scholar-educator within Kashmiri urban waqf life"
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (18th-century Persian chronicle)",
+            "note": "Recounts Maulana Kabir's Central Asian education, recall by Sultan Zain-ul-Abidin, and leadership at Nauhatta.",
+            "sourceType": "Persian Historical & Biographical Chronicle"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (19th-century Persian history and tadhkira)",
+            "note": "Describes the Nauhatta Dar-ul-Ulum, royal waqf endowments, and Maulana Kabir's ascetic stature.",
+            "sourceType": "Regional Historical Compendium"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (late 19th-century Persian biographical history)",
+            "note": "Summarizes biographical notices on Zain-ul-Abidin's Shaykh al-Islam and seminary heads.",
+            "sourceType": "Biographical History"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Publishing House",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Ascetic restraint (zuhd) amid institutional leadership and hospitality service",
+          "Daily liturgical teaching circles integrating scriptural exegesis and contemplative dhikr"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Biographical Chronicle Consensus",
+            "name": "Timurid Scholars & Kubrawi Masters of Herat and Samarkand",
+            "relationship": "Teachers in theology, jurisprudence, and Sufi ethics during his Central Asian sojourn",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Timurid Herat and Samarkand seminary-khanqah scholarship transmitted via Maulana Kabir Kashmiri to the royal Dar-ul-Ulum at Nauhatta, Srinagar.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Shaykh al-Ulama",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Trained in Khorasanian and Transoxianan Kubrawi-affiliated scholarly circles and led the Nauhatta seminary-hospice.",
+          "isDisputed": false,
+          "role": "Seminary & Hospice Head",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Maulana Kabir Kashmiri",
+      "originalScriptName": "مولانا کبیر کشمیری",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Herat",
+        "Samarkand",
+        "Srinagar"
+      ],
+      "shortSummary": "Kashmiri theologian trained in Herat and Samarkand who headed Zain-ul-Abidin's Dar-ul-Ulum.",
+      "slug": "maulana-kabir-kashmiri",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "education-knowledge-preservation",
+        "khanaqah-ribat-institutions",
+        "theology-kalam",
+        "jurisprudence-fiqh",
+        "asceticism-renunciation"
+      ],
+      "transmissionNotes": [
+        "Brought Timurid Herat-Samarkand seminary learning to Srinagar's Nauhatta Dar-ul-Ulum."
+      ],
+      "transmissionRoleLabel": "Rector of the Srinagar Dar-ul-Ulum & Ascetic Scholar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Shaykh Ibrahim Kubrawi",
+        "Baba Ibrahim Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0548",
+      "biography": "A sixteenth-century Kashmiri Kubrawi lineage custodian in the Koh-i-Maran khanqah succession of Baba Ismail and Baba Fathullah Kubrawi in Srinagar, sustaining Sunni contemplative pedagogy.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Koh-i-Maran Foothills, Srinagar, Kashmir",
+      "chronologyNote": "Sixteenth-century Kashmiri Kubrawi teacher in the Koh-i-Maran khanqah succession of Baba Ismail and Baba Fathullah Kubrawi in Srinagar; died ca. 1548 CE, documented in Waqiat-i Kashmir and A.Q. Rafiqi.",
+      "civilizationalImpacts": [
+        "Sustained the influential Koh-i-Maran Kubrawi khanqah and madrasa tradition in Srinagar.",
+        "Preserved Sunni Hamadani-Kubrawi pedagogy amid sixteenth-century sectarian upheavals in Kashmir."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1548,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Awrad-i Fathiyya liturgical recitation",
+        "Suhbah and structured khanqah spiritual training",
+        "Steadfast Sunni-Kubrawi doctrinal equilibrium"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Baba Ibrahim Kubrawi helped anchor the continuity of the indigenous Kashmiri Hamadani-Kubrawi order at Srinagar's Koh-i-Maran hospice during a turbulent mid-sixteenth-century era marked by Mirza Haidar Dughlat's rule and Chak-Shah Mir sectarian tensions. Through steady pedagogical leadership, this circle prepared the institutional ground from which later Kashmiri Suhrawardi and Kubrawi luminaries emerged.",
+        "contemporaryRelevance": "His role underscores how local khanqah custodians quietly preserved spiritual continuity, communal hospitality, and manuscript learning through periods of acute political instability.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Notice",
+            "name": "Koh-i-Maran Khanqah Disciples",
+            "relationship": "Sixteenth-century Srinagar Kubrawi initiates trained in retreat and liturgical recitation",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Tadhkiras occasionally compress chronological notices among mid-sixteenth-century teachers of the Baba Ismail Kubrawi family hospice on the slopes of Koh-i-Maran (Hari Parbat).",
+          "historicalEvidence": "Recorded in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir and Abd al-Wahhab Nuri's Futuhat-i Kubrawiyya within the Srinagar Kubrawi succession descending from Baba Ismail Kubrawi and his son Baba Fathullah Kubrawi, analyzed critically by A.Q. Rafiqi.",
+          "philosophicalCommentary": "Reflects the institutional maturation of the Hamadaniyya-Kubrawiyya in Srinagar, centered on collective liturgical recitation, madrasa teaching, and disciplined forty-day retreats.",
+          "traditionalNarrative": "Venerated in Srinagar shrine historiography as a gentle, steadfast teacher at the Koh-i-Maran khanqah who sheltered students and maintained unbroken daily dhikr assemblies."
+        },
+        "extendedBiography": "Baba Ibrahim Kubrawi was a respected sixteenth-century Kashmiri custodian of the Hamadaniyya-Kubrawiyya order based at the renowned Koh-i-Maran (Hari Parbat) khanqah and madrasa complex in Srinagar. Trained within the distinguished spiritual lineage established by Baba Ismail Kubrawi (d. ca. 1510) and carried forward by his son Baba Fathullah Kubrawi, Baba Ibrahim upheld the classical synthesis of Sunni religious scholarship and Kubrawi contemplative discipline.\\n\\nActive during the politically fractious decades of late Shah Mir rule and Mirza Haidar Dughlat's regency in Kashmir (1540–1551), when Nurbakhshi-Sunni-Shi'i tensions unsettled Srinagar, Baba Ibrahim preserved an anchor of sober Sunni Kubrawi devotion, collective recitation of Mir Sayyid Ali Hamadani's Awrad-i Fathiyya, and hospitality until his death around 1548 CE, as recorded in Waqiat-i Kashmir and Futuhat-i Kubrawiyya.",
+        "historicalControversies": "Operating during intense sixteenth-century sectarian polarization following Shams-ud-Din Araqi's mission and Mirza Haidar Dughlat's crackdown, the Koh-i-Maran Kubrawi circle firmly maintained orthodox Sunni Hamadani adherence without becoming mere instruments of court violence.",
+        "majorTeachings": [
+          "Faithfulness to Mir Sayyid Ali Hamadani's Sunni Kubrawi rule of life and collective litanies",
+          "Integration of formal seminary study with supervised spiritual retreat at the khanqah",
+          "Composure, service, and communal steadiness amid political and sectarian turmoil"
+        ],
+        "manuscriptsTextualHeritage": "No independent authored treatises by Baba Ibrahim survive; his lineage placement and hospice stewardship are preserved in Persian biographical works including Futuhat-i Kubrawiyya, Waqiat-i Kashmir, and Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Maintained institutional continuity between fifteenth-century Kashmiri Kubrawi masters and sixteenth-century Srinagar spiritual networks",
+          "Protected the pedagogical balance of sharia scholarship and tariqa interiority at the Koh-i-Maran complex"
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (18th-century Persian chronicle)",
+            "note": "Documents the Koh-i-Maran Kubrawi succession of Baba Ismail, Baba Fathullah, and Baba Ibrahim in Srinagar.",
+            "sourceType": "Persian Historical & Biographical Chronicle"
+          },
+          {
+            "citation": "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya (18th-century Persian Kubrawi history)",
+            "note": "Preserves lineage details of sixteenth-century Kashmiri Kubrawi custodians in Srinagar.",
+            "sourceType": "Lineage Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Publishing House",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Congregational dawn recitation of Awrad-i Fathiyya in the Kashmiri Kubrawi mode",
+          "Supervised khanqah retreats (chilla) and spiritual companionship (suhbah)"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Classical Tadhkira Consensus",
+            "name": "Baba Fathullah Kubrawi",
+            "relationship": "Senior Kubrawi master and head of the Koh-i-Maran khanqah in Srinagar",
+            "slug": null
+          },
+          {
+            "evidenceType": "Lineage Predecessor",
+            "name": "Baba Ismail Kubrawi",
+            "relationship": "Foundational Srinagar master of the Koh-i-Maran Kubrawi khanqah and madrasa",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Mir Sayyid Ali Hamadani → Khuttalani/Barzishabadi Kubrawi line → Baba Ismail Kubrawi → Baba Fathullah Kubrawi → Baba Ibrahim Kubrawi at Koh-i-Maran, Srinagar.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Hamadaniyya-Kubrawiyya"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Qutb-i Halqa-yi Kubrawiyya",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Custodian within the Koh-i-Maran khanqah succession of Srinagar.",
+          "isDisputed": false,
+          "role": "Lineage Custodian",
+          "slug": "kubrawiyya"
+        },
+        {
+          "affiliationNote": "Maintained Mir Sayyid Ali Hamadani's liturgical and contemplative heritage in sixteenth-century Srinagar.",
+          "isDisputed": false,
+          "role": "Khanqah Successor",
+          "slug": "hamadaniyya-kubrawiyya"
+        }
+      ],
+      "name": "Baba Ibrahim Kubrawi",
+      "originalScriptName": "بابا ابراہیم کبروی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Sixteenth-century Kashmiri Kubrawi custodian of the Koh-i-Maran khanqah lineage in Srinagar.",
+      "slug": "baba-ibrahim-kubrawi",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "khanaqah-ribat-institutions",
+        "suhbah-spiritual-companionship",
+        "contemplation-dhikr"
+      ],
+      "transmissionNotes": [
+        "Upheld the Koh-i-Maran Kubrawi khanqah succession of Baba Ismail and Baba Fathullah."
+      ],
+      "transmissionRoleLabel": "Koh-i-Maran Kubrawi Khanqah Custodian",
+      "verificationStatus": "verified"
+    }
+  ]
+}

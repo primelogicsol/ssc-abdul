@@ -787,6 +787,12 @@
         "isDisputed": false,
         "role": "Initiated Disciple & Author",
         "slug": "qadiriyya"
+      },
+      {
+        "slug": "qadiriyya-mian-khel",
+        "role": "Initiated Disciple & Author of Contemplative Manuals",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Muhammad Dara Shikoh",

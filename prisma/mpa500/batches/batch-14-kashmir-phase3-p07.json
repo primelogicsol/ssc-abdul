@@ -1,0 +1,989 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Baba Abd Allah Guzari",
+        "Shaykh Abdullah Guzari Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0573",
+      "biography": "Seventeenth-century Kashmiri spiritual master in Srinagar whose Suhrawardi-Kubrawi discipline emphasized scrupulous ethical conduct (wara) and detachment from imperial patronage.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Mughal-era Srinagar Suhrawardi-Kubrawi ascetic teacher celebrated for strict ethical scrupulousness (wara) in Waqiat-i Kashmir; active through the mid-seventeenth century (d. c. 1672 CE).",
+      "civilizationalImpacts": [
+        "Preserved rigorous Suhrawardi-Kubrawi norms of ethical scrupulousness (wara) in Mughal-era Srinagar.",
+        "Exemplified non-patronage urban asceticism among Kashmiri artisans and contemplative circles."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1672,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Wara (scrupulous ethical abstention)",
+        "Zuhd (urban ascetic detachment)",
+        "Tazkiyat al-nafs (purification of the ego)",
+        "Tawakkul (trust in divine providence)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Baba Abdullah Guzari anchored ethical austerity inside Srinagar's seventeenth-century spiritual landscape, demonstrating how classical Suhrawardi and Kubrawi disciplines sustained moral independence under imperial Mughal administration.",
+        "contemporaryRelevance": "His emphasis on lawful livelihood and ethical scrupulousness remains a touchstone in studies of Kashmiri urban Sufism and moral economy.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Notice",
+            "name": "Srinagar Suhrawardi-Kubrawi Circle of Devotees",
+            "relationship": "Local urban disciples in mid-seventeenth-century Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Exact dates of his birth and early initiation remain unspecified across eighteenth- and nineteenth-century Persian notices.",
+          "historicalEvidence": "Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan record his residence in Srinagar, strict ethical scrupulousness, and death around 1083 AH / 1672 CE.",
+          "philosophicalCommentary": "His career reflects the convergence of Makhdumi Suhrawardi legal rectitude and Kubrawi interior vigilance in Mughal Kashmir.",
+          "traditionalNarrative": "Local Srinagar memory venerates him for acute spiritual discernment regarding doubtful sustenance (shubha) and sustained nocturnal vigils."
+        },
+        "extendedBiography": "Baba Abdullah Guzari flourished in seventeenth-century Srinagar during the reigns of Shah Jahan and Aurangzeb, when Mughal administrative integration reshaped Kashmir's urban religious institutions. Educated within the dual Suhrawardi and Kubrawi milieu descending from Shaykh Hamza Makhdum's successors, he became renowned across Srinagar's market quarters for uncompromising ethical scrupulousness (wara), refusing stipends, land grants, or gifts of uncertain provenance.\n\nKhwaja Muhammad Azam Dedamari's Waqiat-i Kashmir highlights his austere routine of seclusion, nocturnal prayer, and strict adherence to prophetic sunna. Rather than composing speculative treatises, Baba Abdullah taught through moral example and intimate spiritual companionship (suhbah), guiding townspeople and seekers in Srinagar until his death around 1672 CE.",
+        "historicalControversies": "No doctrinal controversies surround his career, though chroniclers note his deliberate refusal to attend the courts of Mughal subahdars in Srinagar.",
+        "majorTeachings": [
+          "Strict abstention from doubtful sustenance (shubhat) as the prerequisite of spiritual illumination.",
+          "Alignment of inward remembrance with outward fidelity to prophetic sunna and legal duty.",
+          "Avoidance of courtly patronage to safeguard spiritual sincerity (ikhlas)."
+        ],
+        "manuscriptsTextualHeritage": "Baba Abdullah Guzari left no independent authored treatises; his ethical maxims and biographical profile survive in eighteenth- and nineteenth-century Persian Kashmiri tadhkiras, chiefly Waqiat-i Kashmir and Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Articulated practical wara as an epistemological filter purifying the heart for contemplative perception.",
+          "Integrated Makhdumi Suhrawardi legal sobriety with Kubrawi self-examination (muhasaba)."
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (compiled 1160 AH / 1747 CE)",
+            "note": "Primary eighteenth-century Persian notice recording his asceticism and death date in Srinagar.",
+            "sourceType": "Persian Historical Tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Nineteenth-century Kashmiri biographical compendium corroborating his Srinagar notice.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Sustained nocturnal tahajjud vigils combined with silent self-accounting (muhasaba).",
+          "Periodic khalwah retreats and strict dietary vigilance regarding lawful earnings."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Tadhkira Context",
+            "name": "Makhdumi Suhrawardi Preceptors of Srinagar",
+            "relationship": "Formative Suhrawardi-Kubrawi initiatic milieu in Srinagar",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Transmitted the Srinagar Suhrawardi-Kubrawi ethical discipline descending from Shaykh Hamza Makhdum and his seventeenth-century khalifas.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Suhrawardiyya-Kubrawiyya of Kashmir"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Qudwat al-Salikin",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Practiced within the Makhdumi Suhrawardi ascetic framework of Srinagar.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "suhrawardiyya"
+        },
+        {
+          "affiliationNote": "Shared in Srinagar's dual Kubrawi contemplative discipline.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Baba Abdullah Guzari",
+      "originalScriptName": "بابا عبد اللہ گزاری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Mughal-era Srinagar Suhrawardi-Kubrawi master celebrated for strict ethical scrupulousness and ascetic retreat.",
+      "slug": "baba-abdullah-guzari",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "asceticism-renunciation",
+        "tazkiyah-purification",
+        "adab-spiritual-etiquette",
+        "sabr-rida-tawakkul"
+      ],
+      "transmissionNotes": [
+        "Documented in Dedamari's Waqiat-i Kashmir among seventeenth-century Srinagar ascetics.",
+        "Carried forward Makhdumi Suhrawardi-Kubrawi ethical discipline in Mughal Srinagar."
+      ],
+      "transmissionRoleLabel": "Suhrawardi-Kubrawi Ascetic Master",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Khwaja Muhammad Amin Sufi Kashmiri",
+        "Muhammad Amin Sofi"
+      ],
+      "archiveId": "SSC-MPA-0574",
+      "biography": "Early Mughal-era Kashmiri jurist and Suhrawardi contemplative in Srinagar who harmonized Hanafi legal scholarship with silent remembrance in the lineage of Baba Dawood Khaki.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Early seventeenth-century Kashmiri contemplative scholar linking Baba Dawood Khaki's Suhrawardi jurisprudence with silent dhikr, documented in Waqiat-i Kashmir (d. c. 1638 CE).",
+      "civilizationalImpacts": [
+        "Bridged Hanafi jurisprudence and Suhrawardi contemplative discipline in early Mughal Srinagar.",
+        "Transmitted Baba Dawood Khaki's legal-mystical pedagogy to seventeenth-century Kashmiri scholars."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1638,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Harmony of Hanafi fiqh and tasawwuf",
+        "Dhikr-i khafi (silent heart remembrance)",
+        "Muraqabah (contemplative vigilance)",
+        "Ittiba-i sunna (prophetic emulation)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Khwaja Muhammad Amin Sofi helped institutionalize the synthesis of Hanafi legal precision and contemplative Sufism that defined Srinagar's scholarly elite in the generation after Baba Dawood Khaki.",
+        "contemporaryRelevance": "His life illustrates how seventeenth-century Kashmiri ulama functioned simultaneously as jurists and Sufi contemplatives rather than competing camps.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Notice",
+            "name": "Seventeenth-Century Srinagar Jurist-Sufi Students",
+            "relationship": "Students in Hanafi fiqh and Suhrawardi contemplative method",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Later compendia occasionally conflate minor details of seventeenth-century Srinagar scholars bearing the title Sofi, though Dedamari preserves his distinct obituary notice.",
+          "historicalEvidence": "Attested in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir and later summarized in Tarikh-i Hasan and G.M.D. Sufi's Kashir with a death date around 1048 AH / 1638 CE.",
+          "philosophicalCommentary": "Represents the post-Khaki Suhrawardi norm wherein outward legal validity governs and protects inward mystical states.",
+          "traditionalNarrative": "Remembered in Srinagar tadhkiras for unbroken composure during silent meditation and generous legal counsel to ordinary townsfolk."
+        },
+        "extendedBiography": "Khwaja Muhammad Amin Sofi emerged in early seventeenth-century Srinagar as a learned representative of the Suhrawardi-Makhdumi synthesis forged by Shaykh Hamza Makhdum and his chief scholar-disciple Baba Dawood Khaki. Trained thoroughly in Hanafi jurisprudence, hadith, and Persian Sufi classics, he taught during the reigns of Jahangir and Shah Jahan, insisting that mystical interiority remained inseparable from juristic fidelity.\n\nAccording to Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir, Khwaja Muhammad Amin combined rigorous textual instruction with prolonged silent remembrance (dhikr-i khafi) and meditative vigilance (muraqabah). Respected across Srinagar for modest bearing and avoidance of polemical display, he nurtured a generation of Kashmiri scholar-mystics before passing away around 1638 CE.",
+        "historicalControversies": "Maintained a sober Sunni juristic posture that avoided both antinomian Qalandari practices and sectarian court disputes in early Mughal Kashmir.",
+        "majorTeachings": [
+          "Inseparability of Hanafi juristic observance (sharia) and experiential purification (tariqa).",
+          "Cultivation of silent remembrance (dhikr-i khafi) to stabilize the spiritual heart.",
+          "Scholarly humility and service to the urban community without worldly ostentation."
+        ],
+        "manuscriptsTextualHeritage": "No surviving independent manuscripts are securely attributed to him; his doctrinal profile and pedagogical legacy are preserved through Dedamari's Waqiat-i Kashmir and nineteenth-century Srinagar tadhkiras.",
+        "philosophicalContributions": [
+          "Reinforced Baba Dawood Khaki's epistemic model subordinating ecstatic claims to scriptural and juristic criteria.",
+          "Harmonized silent heart-centered meditation with the daily pedagogical rhythms of urban madrasa life."
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+            "note": "Principal eighteenth-century source documenting his scholarship, contemplative practice, and death c. 1048 AH / 1638 CE.",
+            "sourceType": "Persian Historical Tadhkira"
+          },
+          {
+            "citation": "Baba Dawood Khaki, Dastur al-Salikin",
+            "note": "Foundational Suhrawardi juristic-mystical manual shaping his Srinagar pedagogical lineage.",
+            "sourceType": "Lineage Doctrinal Manual"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Nineteenth-century biographical entry preserving Srinagar shrine and scholar memory.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Silent heart remembrance (dhikr-i khafi) paired with sustained muraqabah.",
+          "Supererogatory litanies (awrad) transmitted through the Makhdumi-Khaki Suhrawardi circle."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Lineage Continuity in Tadhkira",
+            "name": "Successors of Baba Dawood Khaki",
+            "relationship": "Transmitters of the Makhdumi-Khaki Suhrawardi legal-mystical curriculum in Srinagar",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Received the Kashmiri Suhrawardi-Makhdumi discipline transmitted through the scholarly circle of Baba Dawood Khaki in Srinagar.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Suhrawardiyya of Kashmir"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Qudwat al-Ulama wa'l-Arifin",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Transmitted the legal-contemplative Suhrawardi method of Baba Dawood Khaki's circle.",
+          "isDisputed": false,
+          "role": "Scholar-Transmitter",
+          "slug": "suhrawardiyya"
+        }
+      ],
+      "name": "Khwaja Muhammad Amin Sofi",
+      "originalScriptName": "خواجہ محمد امین صوفی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Seventeenth-century Srinagar scholar integrating Baba Dawood Khaki's Suhrawardi jurisprudence with silent dhikr.",
+      "slug": "khwaja-muhammad-amin-sofi",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "jurisprudence-fiqh",
+        "contemplation-dhikr",
+        "muraqabah-meditative-vigilance",
+        "silsila-lineage-transmission"
+      ],
+      "transmissionNotes": [
+        "Linked Baba Dawood Khaki's Suhrawardi jurisprudence with silent contemplative practice.",
+        "Recorded in Dedamari's Waqiat-i Kashmir among early seventeenth-century Srinagar ulama."
+      ],
+      "transmissionRoleLabel": "Suhrawardi Contemplative Jurist",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mawlana Haidar Kashmiri",
+        "Mulla Haydar Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0575",
+      "biography": "Late sixteenth- and early seventeenth-century Kashmiri religious scholar and Sufi preceptor in Srinagar noted in Waqiat-i Kashmir for uniting madrasa jurisprudence with spiritual ethics.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Kashmiri scholar-mystic and teacher of fiqh and tasawwuf in early Mughal Srinagar documented in Dedamari's Waqiat-i Kashmir and G.M.D. Sufi's Kashir (d. c. 1618 CE).",
+      "civilizationalImpacts": [
+        "Sustained classical Kashmiri madrasa instruction across the Chak-to-Mughal political transition.",
+        "Integrated Hanafi fiqh teaching with Kubrawi-Suhrawardi ethical formation in Srinagar."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/foundations/periods",
+          "label": "Historical Periods"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1618,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Synthesis of fiqh and tasawwuf",
+        "Adab al-muta'allim (ethics of sacred learning)",
+        "Tazkiyah through disciplined study"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Mulla Haidar Kashmiri stabilized Srinagar's indigenous Persianate seminary tradition during the first decades of Mughal rule, ensuring continuity between sixteenth-century Kashmiri masters and seventeenth-century scholars.",
+        "contemporaryRelevance": "His career highlights the resilience of regional Kashmiri educational institutions during periods of imperial incorporation.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Notice",
+            "name": "Early Mughal Srinagar Madrasa Scholars",
+            "relationship": "Students of fiqh, tafsir, and Sufi ethics in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Must be distinguished from other Persianate authors named Haidar, such as Mirza Haidar Dughlat or later Mughal poets; Dedamari clearly identifies him as an early seventeenth-century Srinagar scholar-mystic.",
+          "historicalEvidence": "Documented in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir among the prominent ulama-mashayikh of Jahangir's reign (d. c. 1027 AH / 1618 CE) and cited in G.M.D. Sufi's Kashir.",
+          "philosophicalCommentary": "Exemplified the Persianate Kashmiri ideal of the alim-i ba-amal, the scholar whose legal knowledge is verified through moral self-purification.",
+          "traditionalNarrative": "Praised in Kashmiri biographical lore for tireless teaching, frugal living, and spiritual counsel to students and civic elders alike."
+        },
+        "extendedBiography": "Mulla Haidar Kashmiri matured during the late Chak sultanate and taught in Srinagar through the early Mughal administration under Akbar and Jahangir. Immersed in Kashmir's intertwined Kubrawi and Suhrawardi scholarly networks, he mastered Hanafi jurisprudence, Quranic exegesis, and classical Sufi manuals at a moment when imperial annexation tested local religious institutions.\n\nKhwaja Muhammad Azam Dedamari's Waqiat-i Kashmir and G.M.D. Sufi's Kashir record him among the respected scholar-mystics of Srinagar who refused to separate seminary pedagogy from inward moral refinement. Teaching fiqh alongside spiritual etiquette (adab) and purification of the soul, Mulla Haidar mentored young Kashmiri scholars until his death around 1618 CE.",
+        "historicalControversies": "Navigated the sensitive transition from late Chak sectarian conflicts to Mughal governance by anchoring his teaching circles in non-partisan Sunni jurisprudence and ethical Sufism.",
+        "majorTeachings": [
+          "Sacred scholarship bears fruit only when enacted through moral purification (amal wa ikhlas).",
+          "Mastery of Hanafi jurisprudence safeguards the seeker against spiritual delusion.",
+          "Pedagogical companionship (suhbah) transmits inward adab alongside textual sciences."
+        ],
+        "manuscriptsTextualHeritage": "Mulla Haidar left his primary mark through oral seminary instruction and marginal glosses rather than surviving standalone treatises; his historical record rests on Waqiat-i Kashmir and Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Upheld a unified epistemology linking rational-legal sciences (manqul wa ma'qul) with contemplative self-knowledge.",
+          "Preserved Kashmiri Kubrawi-Suhrawardi ethical pedagogy within early Mughal urban education."
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+            "note": "Records his career as an early Mughal Srinagar scholar of fiqh and tasawwuf (d. c. 1027 AH / 1618 CE).",
+            "sourceType": "Persian Historical Tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Corroborates his standing among Srinagar's seventeenth-century scholar-saints.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          }
+        ],
+        "spiritualPractices": [
+          "Integration of daily madrasa study with structured litanies (awrad) and ethical self-scrutiny.",
+          "Spiritual companionship (suhbah) cultivating humility and service among students."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Scholarly Lineage",
+            "name": "Late Sixteenth-Century Srinagar Kubrawi-Suhrawardi Ulama",
+            "relationship": "Instructors in Hanafi fiqh and Sufi ethics in Srinagar",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Educated and initiated within Srinagar's combined Kubrawi and Suhrawardi scholarly circles spanning the late Chak and early Mughal eras.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Kubrawiyya-Suhrawardiyya Scholarly Network of Srinagar"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Ustad al-Ulama",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Trained in Srinagar's classical Kubrawi madrasa heritage.",
+          "isDisputed": false,
+          "role": "Scholar-Transmitter",
+          "slug": "kubrawiyya"
+        },
+        {
+          "affiliationNote": "Aligned with Srinagar's post-Makhdumi Suhrawardi juristic revival.",
+          "isDisputed": false,
+          "role": "Scholar-Transmitter",
+          "slug": "suhrawardiyya"
+        }
+      ],
+      "name": "Mulla Haidar Kashmiri",
+      "originalScriptName": "ملا حیدر کشمیری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Early Mughal Srinagar scholar-mystic uniting Hanafi jurisprudence and Kubrawi-Suhrawardi ethical instruction.",
+      "slug": "mulla-haidar-kashmiri",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "jurisprudence-fiqh",
+        "education-knowledge-preservation",
+        "adab-spiritual-etiquette",
+        "tazkiyah-purification"
+      ],
+      "transmissionNotes": [
+        "Documented in Dedamari's Waqiat-i Kashmir and G.M.D. Sufi's Kashir as a Srinagar mudarris.",
+        "Transmitted fiqh and Sufi ethics across the late Chak to early Mughal transition."
+      ],
+      "transmissionRoleLabel": "Scholar-Mystic & Mudarris",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mawlana Jamal al-Din Kubrawi Kashmiri",
+        "Maulana Jamaluddin Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0576",
+      "biography": "Prominent sixteenth-century Kashmiri scholar and Kubrawi professor at the Koh-i-Maran seminary in Srinagar who transmitted Baba Fathullah's synthesis of rational sciences and Sufi ethics.",
+      "birthPlace": "Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Sixteenth-century mudarris at the Koh-i-Maran Kubrawi madrasa in Srinagar trained under Baba Fathullah Kubrawi, documented in Waqiat-i Kashmir and Kashir (d. c. 1565 CE).",
+      "civilizationalImpacts": [
+        "Directed higher theological and Sufi instruction at Srinagar's famed Koh-i-Maran Kubrawi madrasa.",
+        "Transmitted Baba Fathullah Kubrawi's Hamadani scholarly curriculum to sixteenth-century Kashmiri ulama."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1565,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Hamadani-Kubrawi union of ilm and irfan",
+        "Khanaqah-madrasa institutional pedagogy",
+        "Suluk (methodical spiritual wayfaring)",
+        "Awrad-i Fathiyya liturgical continuity"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "As mudarris at Koh-i-Maran, Maulana Jamal-ud-Din Kashmiri preserved the institutional alliance between higher Persianate learning and Kubrawi spiritual training originally planted in Kashmir by Mir Sayyid Ali Hamadani's successors.",
+        "contemporaryRelevance": "His career offers critical historical evidence for the curriculum and institutional architecture of pre-Mughal Kashmiri Sufi madrasas.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Historical Chronicle & Tadhkira",
+            "name": "Koh-i-Maran Kubrawi Seminary Graduates",
+            "relationship": "Sixteenth-century students in kalam, fiqh, and Kubrawi ethics in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Distinct from later South Asian scholars named Jamal-ud-Din; his specific affiliation with Baba Fathullah and the Koh-i-Maran madrasa anchors his sixteenth-century Kashmiri identity.",
+          "historicalEvidence": "Recorded in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir and analyzed in G.M.D. Sufi's Kashir as a senior disciple of Baba Fathullah and mudarris at the Koh-i-Maran seminary (d. c. 973 AH / 1565 CE).",
+          "philosophicalCommentary": "Embodied the Hamadani-Kubrawi conviction that rigorous training in rational and revealed sciences protects contemplative vision from error.",
+          "traditionalNarrative": "Celebrated in Kubrawi hagiography such as Futuhat-i Kubrawiyya and Tarikh-i Hasan as an exemplary teacher whose classroom doubled as a circle of spiritual refinement."
+        },
+        "extendedBiography": "Maulana Jamal-ud-Din Kashmiri rose to prominence in sixteenth-century Srinagar as one of the foremost scholarly disciples of the revered Kubrawi master Baba Fathullah. Following completion of advanced studies in Quranic exegesis, jurisprudence, theology, and Kubrawi metaphysics, he was appointed mudarris (head professor) at the prestigious Kubrawi madrasa situated at the foot of Koh-i-Maran (Hari Parbat) in Srinagar.\n\nDocumented in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir and G.M.D. Sufi's history of Kashmiri education in Kashir, Maulana Jamal-ud-Din maintained high standards of textual scholarship alongside Hamadani-Kubrawi contemplative discipline during a turbulent era of Shah Mir and early Chak politics. He educated numerous Kashmiri jurists and mystics before his death around 1565 CE.",
+        "historicalControversies": "Sustained Sunni-Kubrawi educational institutions in Srinagar amid intense mid-sixteenth-century political and sectarian rivalries under Mirza Haidar Dughlat and the rising Chak nobility.",
+        "majorTeachings": [
+          "Integration of madrasa rational-scriptural sciences with Kubrawi contemplative suluk.",
+          "Fidelity to the ethical and liturgical heritage of Mir Sayyid Ali Hamadani in Kashmir.",
+          "Disciplined companionship under a qualified shaykh-scholar as the safeguard of spiritual progress."
+        ],
+        "manuscriptsTextualHeritage": "Known primarily as an institutional mudarris rather than a prolific author; notices of his teaching career at Koh-i-Maran survive in Waqiat-i Kashmir, Futuhat-i Kubrawiyya, and Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Demonstrated the institutional viability of the Kubrawi khanaqah-madrasa synthesis in sixteenth-century Kashmir.",
+          "Bridged scholastic theology (kalam) and experiential gnosis (ma'rifah) within Hamadani pedagogy."
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+            "note": "Documents his training under Baba Fathullah and professorship at the Koh-i-Maran madrasa (d. c. 1565 CE).",
+            "sourceType": "Persian Historical Tadhkira"
+          },
+          {
+            "citation": "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya",
+            "note": "Eighteenth-century Kashmiri Kubrawi compendium preserving Hamadani-Kubrawi institutional lineages.",
+            "sourceType": "Sufi Lineage Compendium"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Corroborates his biographical notice and burial in Srinagar.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Panjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Recitation of Kubrawi-Hamadani litanies alongside structured khanaqah retreats.",
+          "Pedagogical suhbah uniting textual commentary with inward self-observation."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Explicit Tadhkira Attestation",
+            "name": "Baba Fathullah Kubrawi",
+            "relationship": "Principal Kubrawi spiritual master and scholarly mentor in Srinagar",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Initiated and trained by Baba Fathullah within the Kashmiri Hamadaniyya-Kubrawiyya lineage descending from Mir Sayyid Ali Hamadani.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Hamadaniyya-Kubrawiyya of Kashmir"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Mudarris-i Kubrawiyya",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Senior sixteenth-century Srinagar Kubrawi scholar and mudarris at Koh-i-Maran.",
+          "isDisputed": false,
+          "role": "Principal Transmitter",
+          "slug": "kubrawiyya"
+        },
+        {
+          "affiliationNote": "Transmitted the Kashmiri Hamadani-Kubrawi seminary tradition through Baba Fathullah.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "hamadaniyya-kubrawiyya"
+        }
+      ],
+      "name": "Maulana Jamal-ud-Din Kashmiri",
+      "originalScriptName": "مولانا جمال الدین کشمیری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir",
+        "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Asrar al-Akhyar)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Sixteenth-century Srinagar Kubrawi mudarris at Koh-i-Maran trained under Baba Fathullah in classical metaphysics.",
+      "slug": "maulana-jamaluddin-kubrawi-kashmiri",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "education-knowledge-preservation",
+        "khanaqah-ribat-institutions",
+        "silsila-lineage-transmission",
+        "suhbah-spiritual-companionship"
+      ],
+      "transmissionNotes": [
+        "Trained under Baba Fathullah Kubrawi and headed the Koh-i-Maran madrasa in Srinagar.",
+        "Attested in Dedamari's Waqiat-i Kashmir and G.M.D. Sufi's educational survey in Kashir."
+      ],
+      "transmissionRoleLabel": "Kubrawi Mudarris of Koh-i-Maran",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Shaykh Daniyal bin Mir Shams al-Din Iraqi",
+        "Hazrat Shaykh Daniyal Shahid"
+      ],
+      "archiveId": "SSC-MPA-0577",
+      "biography": "Son and spiritual successor of Mir Shams al-Din Muhammad Iraqi at Zadibal, Srinagar, whose execution under Mirza Haidar Dughlat marked a decisive turning point in Kashmiri Nurbakhshi history.",
+      "birthPlace": "Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Zadibal, Srinagar, Kashmir",
+      "chronologyNote": "Son and spiritual successor of Mir Shams al-Din Muhammad Iraqi at Zadibal, Srinagar; executed c. 957 AH / 1550 CE under Mirza Haidar Dughlat, documented in Baharistan-i Shahi and Shahzad Bashir.",
+      "civilizationalImpacts": [
+        "Guided the Zadibal Nurbakhshi khanaqah community in Srinagar after Mir Shams al-Din Iraqi's death in 1526.",
+        "His martyrdom in 1550 galvanized Chak political resistance and shaped Kashmiri Nurbakhshi-Shi'i memory."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/periods",
+          "label": "Historical Periods"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1550,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Nurbakhshi-Kubrawi wilayah and succession",
+        "Fiqh al-Ahwat (Nurbakhshi jurisprudence)",
+        "Devotion to the Ahl al-Bayt",
+        "Khanaqah communal solidarity at Zadibal"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Shaykh Daniyal's stewardship of the Zadibal khanaqah and his execution in 1550 profoundly shaped the confessional and political history of sixteenth-century Kashmir, accelerating the eventual consolidation of Imami Shi'ism among segments of the Kashmiri Nurbakhshi community.",
+        "contemporaryRelevance": "Central to modern historiography on state persecution, messianic Sufism, and confessional transformation in early modern Kashmir and Baltistan.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Historical Chronicle Attestation",
+            "name": "Zadibal Nurbakhshi Khanaqah Community & Chak Nobles",
+            "relationship": "Followers and spiritual affiliates in Kashmir and Baltistan",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Sunni pro-Dughlat notices frame his trial around doctrinal charges against Nurbakhshi texts, whereas Baharistan-i Shahi and Nurbakhshi sources portray the verdict as politically engineered judicial murder.",
+          "historicalEvidence": "Extensively documented in the anonymous Persian chronicle Baharistan-i Shahi (1614), Haidar Malik Chadura's Tarikh-i Kashmir, and analyzed critically by Abdul Qaiyum Rafiqi and Shahzad Bashir.",
+          "philosophicalCommentary": "Illustrates the precarious position of charismatic Kubrawi-offshoot lineages when messianic Nurbakhshi authority collided with Timurid-Mughal Sunni enforcement.",
+          "traditionalNarrative": "Revered as a sinless martyr (shahid) at Zadibal whose unjust execution swiftly brought divine retribution and the overthrow of Mirza Haidar Dughlat within a year."
+        },
+        "extendedBiography": "Shaykh Daniyal Iraqi was the son and designated spiritual successor of Mir Shams al-Din Muhammad Iraqi (d. 1526), the Iranian Nurbakhshi emissary who established the influential Zadibal khanaqah in Srinagar. Following his father's death, Shaykh Daniyal presided over Kashmir's Nurbakhshi community, maintaining devotional observance grounded in Sayyid Muhammad Nurbakhsh's Fiqh al-Ahwat while cultivating followers across the Valley and neighbouring Skardu (Baltistan), where he briefly sought refuge after Mirza Haidar Dughlat seized Kashmir in 1540.\n\nArrested in Skardu and brought back to Srinagar by Mirza Haidar Dughlat's regime during its campaign against Nurbakhshi leadership, Shaykh Daniyal was imprisoned for roughly a year and executed on fabricated testimony around 957 AH / 1550 CE. As recorded in Baharistan-i Shahi, his martyrdom outraged Kashmiri nobles, contributing directly to the uprising that toppled Mirza Haidar in 1551.",
+        "historicalControversies": "Targeted by Mirza Haidar Dughlat's sectarian crackdown following a ruling solicited from Indian Sunni ulama against Sayyid Muhammad Nurbakhsh's Fiqh al-Ahwat; Baharistan-i Shahi emphasizes that his trial relied on coerced false witnesses.",
+        "majorTeachings": [
+          "Custodianship of the Nurbakhshi-Kubrawi initiatic covenant established by Sayyid Muhammad Nurbakhsh and Mir Shams al-Din Iraqi.",
+          "Observance of Fiqh al-Ahwat alongside reverent devotion to the Prophetic Household (Ahl al-Bayt).",
+          "Steadfast patience (sabr) and communal cohesion under political persecution."
+        ],
+        "manuscriptsTextualHeritage": "Shaykh Daniyal left no surviving independent treatises; historical letters, trial accounts, and biographical narratives of his succession are preserved in Baharistan-i Shahi, Tuhfat al-Ahbab, and Tarikh-i Kashmir of Haidar Malik Chadura.",
+        "philosophicalContributions": [
+          "Embodied hereditary-initiatic wilayah linking Kubrawi contemplative discipline with Nurbakhshi devotion to the Ahl al-Bayt.",
+          "Sustained transregional Nurbakhshi institutional networks connecting Srinagar with Baltistan."
+        ],
+        "primarySources": [
+          {
+            "citation": "Baharistan-i Shahi (anonymous Persian chronicle completed 1023 AH / 1614 CE)",
+            "note": "Detailed primary narrative of his Zadibal leadership, arrest in Skardu, trial, and execution in 957 AH / 1550 CE.",
+            "sourceType": "Persian Court & Community Chronicle"
+          },
+          {
+            "citation": "Muhammad Ali Kashmiri, Tuhfat al-Ahbab",
+            "note": "Sixteenth-century Kashmiri Nurbakhshi hagiography documenting Mir Shams al-Din Iraqi's household and Zadibal succession.",
+            "sourceType": "Persian Sufi Hagiography"
+          },
+          {
+            "citation": "Haidar Malik Chadura, Tarikh-i Kashmir",
+            "note": "Early seventeenth-century Kashmiri historical chronicle corroborating his martyrdom and Chak patronage.",
+            "sourceType": "Persian Historical Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Shahzad Bashir",
+            "publication": "University of South Carolina Press",
+            "title": "Messianic Hopes and Mystical Visions: The Nurbakhshiya Between Medieval and Modern Islam",
+            "year": "2003"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Communal Nurbakhshi awrad and Kubrawi contemplative sessions at the Zadibal khanaqah.",
+          "Ascetic withdrawal (khalwah) and devotional commemoration of the Ahl al-Bayt."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Primary Chronicle & Hagiography",
+            "name": "Mir Shams al-Din Muhammad Iraqi",
+            "relationship": "Father, Nurbakhshi master, and founder of the Zadibal khanaqah in Srinagar",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Mir Sayyid Ali Hamadani -> Khwaja Ishaq Khatlani -> Sayyid Muhammad Nurbakhsh -> Shah Qasim Faydbakhsh -> Mir Shams al-Din Muhammad Iraqi -> Shaykh Daniyal Iraqi.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Nurbakhshiyya-Kubrawiyya of Zadibal, Kashmir"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Shaykh-i Shahid",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Headed the Kashmiri Nurbakhshi order at Zadibal as son and khalifa of Mir Shams al-Din Iraqi.",
+          "isDisputed": false,
+          "role": "Lineage Successor & Custodian",
+          "slug": "nurbakhshiyya"
+        },
+        {
+          "affiliationNote": "Inherited the Kubrawi-Hamadani initiatic silsila through Sayyid Muhammad Nurbakhsh.",
+          "isDisputed": false,
+          "role": "Lineage Custodian",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Shaykh Daniyal Iraqi",
+      "originalScriptName": "شیخ دانیال عراقی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Baharistan-i Shahi (1614 Persian chronicle)",
+        "Muhammad Ali Kashmiri, Tuhfat al-Ahbab",
+        "Haidar Malik Chadura, Tarikh-i Kashmir"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Sixteenth-century Nurbakhshi-Kubrawi lineage custodian at Zadibal and martyred successor of Mir Shams al-Din Iraqi.",
+      "slug": "shaykh-daniyal-iraqi-kashmiri",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "political-mysticism",
+        "spiritual-authority-shaykhhood",
+        "khanaqah-ribat-institutions"
+      ],
+      "transmissionNotes": [
+        "Succeeded his father Mir Shams al-Din Muhammad Iraqi at the Zadibal khanaqah in Srinagar.",
+        "Martyrdom c. 957 AH / 1550 CE is documented in Baharistan-i Shahi and Shahzad Bashir."
+      ],
+      "transmissionRoleLabel": "Nurbakhshi Lineage Custodian at Zadibal",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mawlana Muhammad Ali Kashmiri",
+        "Author of Tuhfat al-Ahbab"
+      ],
+      "archiveId": "SSC-MPA-0578",
+      "biography": "Sixteenth-century Kashmiri Nurbakhshi-Kubrawi hagiographer and scholar in Srinagar who compiled Tuhfat al-Ahbab, the foundational Persian biographical record of Mir Shams al-Din Iraqi.",
+      "birthPlace": "Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Sixteenth-century Kashmiri Nurbakhshi-Kubrawi scholar who compiled Tuhfat al-Ahbab preserving the biography and teachings of Mir Shams al-Din Iraqi in Kashmir, analyzed by Rafiqi and Shahzad Bashir (d. c. 1560 CE).",
+      "civilizationalImpacts": [
+        "Authored Tuhfat al-Ahbab, preserving priceless eyewitness traditions on sixteenth-century Kashmiri social and religious life.",
+        "Codified Nurbakhshi-Kubrawi sacred historiography during the pivotal Chak era in Srinagar."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/knowledge-systems/epistemology",
+          "label": "Epistemology & Method"
+        }
+      ],
+      "deathYear": 1560,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Tadhkira sacred historiography",
+        "Karamat and charismatic wilayah",
+        "Nurbakhshi-Kubrawi initiatic memory",
+        "Khanaqah discipline and chilla retreats"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Historically Attested",
+            "genre": "Persian Sufi Biography / Hagiography (Tadhkira)",
+            "note": "Comprehensive sixteenth-century account of Mir Shams al-Din Muhammad Iraqi's voyages, teachings, Chak disciples, and Zadibal khanaqah in Kashmir.",
+            "originalTitle": "تحفۃ الاحباب",
+            "title": "Tuhfat al-Ahbab"
+          }
+        ],
+        "civilizationalInfluence": "Through Tuhfat al-Ahbab, Muhammad Ali Kashmiri created one of the indispensable primary sources for early modern Kashmiri history, illuminating religious conversion, noble patronage, khanaqah architecture, and sectarian dynamics in the sixteenth-century Valley.",
+        "contemporaryRelevance": "Extensively studied by modern historians, including Abdul Qaiyum Rafiqi, Mohammad Ishaq Khan, and Shahzad Bashir, for critical source-analysis of Nurbakhshi history in Kashmir and Baltistan.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Textual Transmission",
+            "name": "Kashmiri Nurbakhshi Scribes and Readers of Tuhfat al-Ahbab",
+            "relationship": "Transmitters and copyists of his biographical corpus in Kashmir and Baltistan",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Modern historians note strong polemical exaggeration in Tuhfat al-Ahbab's accounts of temple destruction and mass conversions, distinguishing hagiographical triumphalism from corroborable administrative realities.",
+          "historicalEvidence": "Surviving Persian manuscripts of Tuhfat al-Ahbab (preserved in Srinagar Research Library and private collections, translated by K.N. Pandit as A Muslim Missionary in Mediaeval Kashmir) confirm its composition in mid-sixteenth-century Kashmir shortly after the restoration of Nurbakhshi-Chak influence.",
+          "philosophicalCommentary": "Demonstrates how Persianate tadhkira writing served as an instrument of communal memory reconstruction after Mirza Haidar Dughlat's persecution of 1540-1551.",
+          "traditionalNarrative": "Revered within Kashmiri Nurbakhshi and Shi'i memory as a devoted scholar-chronicler who rescued the deeds and spiritual counsels of Mir Shams al-Din Iraqi and his family from oblivion."
+        },
+        "extendedBiography": "Muhammad Ali Kashmiri was a sixteenth-century Kashmiri Persian scholar affiliated with the Zadibal Nurbakhshi circle in Srinagar. Writing in the aftermath of Mirza Haidar Dughlat's ten-year persecution (1540-1551) and Shaykh Daniyal Iraqi's execution, he drew directly upon elder disciples and family associates of Mir Shams al-Din Muhammad Iraqi (d. 1526), notably Baba Ali Najjar's circle, to compile Tuhfat al-Ahbab.\n\nRich in topographical, social, and institutional detail, Tuhfat al-Ahbab chronicles Iraqi's missions from Khorasan to Srinagar, the founding of the Zadibal khanaqah, his interactions with Shah Mir sultans, Chak nobles, and Kashmiri ascetics, and his Nurbakhshi spiritual discipline. Critically analyzed by Abdul Qaiyum Rafiqi and Shahzad Bashir, Muhammad Ali's work remains a cornerstone of Kashmiri Persian historiography prior to his death around 1560 CE.",
+        "historicalControversies": "His fiercely partisan Nurbakhshi perspective sharply critiques rival Sunni ulama, indigenous practices, and Mirza Haidar Dughlat's regime, requiring careful historical cross-checking against Sunni tadhkiras such as Tadhkirat al-Arifin and Asrar al-Abrar.",
+        "majorTeachings": [
+          "Preservation of saintly biography (sirat al-awliya) as a vehicle of communal fidelity and spiritual edification.",
+          "Legitimacy of the Nurbakhshi-Kubrawi lineage transmitted from Sayyid Muhammad Nurbakhsh through Mir Shams al-Din Iraqi.",
+          "Centrality of khanaqah discipline, forty-day retreats (chilla), and loyalty to the guiding shaykh."
+        ],
+        "manuscriptsTextualHeritage": "Tuhfat al-Ahbab survives in rare Persian manuscripts in Jammu and Kashmir Oriental Research libraries and private Zadibal and Baltistan collections; an annotated English translation was published by K.N. Pandit (A Muslim Missionary in Mediaeval Kashmir).",
+        "philosophicalContributions": [
+          "Adapted classical Persianate Kubrawi hagiographical conventions to document confessional transformation in sixteenth-century Kashmir.",
+          "Preserved primary accounts of Nurbakhshi contemplative retreats (arba'inat) and khanaqah pedagogy at Zadibal."
+        ],
+        "primarySources": [
+          {
+            "citation": "Muhammad Ali Kashmiri, Tuhfat al-Ahbab (mid-16th century Persian MS, Oriental Research Library, Srinagar)",
+            "note": "Authored primary biography of Mir Shams al-Din Muhammad Iraqi and his Kashmiri Nurbakhshi circle.",
+            "sourceType": "Authored Persian Hagiography"
+          },
+          {
+            "citation": "Baharistan-i Shahi (1614 CE)",
+            "note": "Early seventeenth-century Kashmiri chronicle drawing upon shared Zadibal Nurbakhshi historical traditions.",
+            "sourceType": "Persian Historical Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Shahzad Bashir",
+            "publication": "University of South Carolina Press",
+            "title": "Messianic Hopes and Mystical Visions: The Nurbakhshiya Between Medieval and Modern Islam",
+            "year": "2003"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          }
+        ],
+        "spiritualPractices": [
+          "Compilation and devotional transmission of saintly malfuzat and manaqib within the Zadibal circle.",
+          "Participation in Nurbakhshi-Kubrawi khanaqah litanies and chilla retreats documented in Tuhfat al-Ahbab."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Internal Textual Evidence in Tuhfat al-Ahbab",
+            "name": "Baba Ali Najjar & Senior Zadibal Khalifas of Mir Shams al-Din Iraqi",
+            "relationship": "Primary Nurbakhshi elders and oral transmitters in Srinagar",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Affiliated with the Zadibal Nurbakhshi-Kubrawi circle transmitted from Mir Shams al-Din Muhammad Iraqi through senior Kashmiri khalifas such as Baba Ali Najjar and Shaykh Daniyal Iraqi.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Nurbakhshiyya-Kubrawiyya of Kashmir"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Mu'allif-i Tuhfat al-Ahbab",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Principal sixteenth-century Kashmiri Nurbakhshi hagiographer of the Zadibal community.",
+          "isDisputed": false,
+          "role": "Scholar-Chronicler",
+          "slug": "nurbakhshiyya"
+        },
+        {
+          "affiliationNote": "Documented the Kashmiri branch of the Kubrawi-Nurbakhshi silsila.",
+          "isDisputed": false,
+          "role": "Scholar-Transmitter",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Muhammad Ali Kashmiri (Author of Tuhfat al-Ahbab)",
+      "originalScriptName": "محمد علی کشمیری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Muhammad Ali Kashmiri, Tuhfat al-Ahbab",
+        "Baharistan-i Shahi (1614 Persian chronicle)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Sixteenth-century Kashmiri Nurbakhshi scholar whose Tuhfat al-Ahbab preserved Mir Shams al-Din Iraqi's mission.",
+      "slug": "muhammad-ali-kashmiri-tuhfat",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "tadhkira-sacred-historiography",
+        "education-knowledge-preservation",
+        "silsila-lineage-transmission",
+        "wilayah-sainthood"
+      ],
+      "transmissionNotes": [
+        "Compiled Tuhfat al-Ahbab from eyewitness disciples of Mir Shams al-Din Iraqi in Srinagar.",
+        "Critically analyzed as a foundational Kashmiri source by A.Q. Rafiqi and Shahzad Bashir."
+      ],
+      "transmissionRoleLabel": "Nurbakhshi Scholar & Hagiographer",
+      "verificationStatus": "verified"
+    }
+  ]
+}
