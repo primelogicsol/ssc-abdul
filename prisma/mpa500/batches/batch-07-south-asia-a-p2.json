@@ -156,6 +156,12 @@
         "isDisputed": false,
         "role": "Affiliated Qalandar Master",
         "slug": "suhrawardiyya"
+      },
+      {
+        "slug": "qalandariyya",
+        "role": "Exemplar of the Sindhi-Persian Qalandari Tradition",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Sayyid ʿUthman Marwandi (Lal Shahbaz Qalandar)",
@@ -183,7 +189,8 @@
       "poetry-artistic-expression",
       "sama-sacred-music",
       "asceticism-renunciation",
-      "fana-baqa"
+      "fana-baqa",
+      "qalandari-renunciation"
     ],
     "transmissionNotes": [
       "Closely linked in Multan with Bahaʾ al-Din Zakariya and Shaykh Sadruddin ʿArif",

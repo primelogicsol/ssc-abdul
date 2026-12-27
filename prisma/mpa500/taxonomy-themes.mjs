@@ -27,8 +27,9 @@ export const THEMES = [
   { slug: 'maqamat-ahwal', name: 'Maqamat & Ahwal (Stations & States)', category: 'psychology', displayOrder: 211, description: 'Distinction between transient experiential states (ahwal) and stabilized character stations (maqamat).' },
   { slug: 'khudi-self-realization', name: 'Khudi (Creative Selfhood)', category: 'psychology', displayOrder: 212, description: 'Modern philosophical reconstruction of disciplined, morally creative selfhood articulated prominently by Muhammad Iqbal.' },
   { slug: 'consciousness-phenomenology', name: 'Consciousness & Witnessing (Mushahadah)', category: 'psychology', displayOrder: 213, description: 'First-person analysis of attention, presence (hudur), and contemplative witnessing distinguished from empirical neuroscience.' },
+  { slug: 'sabr-rida-tawakkul', name: 'Sabr, Rida & Tawakkul (Patience, Contentment & Trust)', category: 'psychology', displayOrder: 214, description: 'Foundational psychological-ethical stations stabilizing emotional resilience, non-anxiety, and serene reliance upon the Real.' },
 
-  // ================= CLUSTER 3: DEVOTIONAL & RITUAL LIFE (301–310) =================
+  // ================= CLUSTER 3: DEVOTIONAL & RITUAL LIFE (301–311) =================
   { slug: 'divine-love-devotion', name: 'Divine Love & Devotion', category: 'devotional', displayOrder: 301, description: 'Theology and experiential literature of mahabbah and ishq as transformative forces on the spiritual path.' },
   { slug: 'sama-sacred-music', name: 'Sama & Sacred Music', category: 'devotional', displayOrder: 302, description: 'Disciplined audition of sacred poetry and music governed by conditions of time, place, and companionship.' },
   { slug: 'ritual-practice', name: 'Ritual & Practice', category: 'devotional', displayOrder: 303, description: 'Integration of obligatory worship with supererogatory litanies (awrad), night vigil, and communal remembrance.' },
@@ -38,8 +39,10 @@ export const THEMES = [
   { slug: 'tariqah-contemplative-method', name: 'Tariqah (Methodological Discipline)', category: 'devotional', displayOrder: 307, description: 'Structured pedagogical methods adapting contemplative exercises to the temperament and stage of the seeker.' },
   { slug: 'khalwah-spiritual-retreat', name: 'Khalwah & Chilla (Secluded Retreat)', category: 'devotional', displayOrder: 308, description: 'Supervised forty-day or periodic contemplative seclusion practiced across Suhrawardi, Kubrawi, Khalwati, and Rishi traditions.' },
   { slug: 'muraqabah-meditative-vigilance', name: 'Muraqabah & Muhasabah (Vigilance & Self-Accounting)', category: 'devotional', displayOrder: 309, description: 'Silent meditative watchfulness over thoughts and daily ethical self-examination pioneered in early Baghdad.' },
+  { slug: 'sufiyana-musiqi-maqam', name: 'Sufiyana Musiqi & Maqam Contemplative Music', category: 'devotional', displayOrder: 310, description: 'Classical Kashmiri liturgical-musical repertoire (maqamat, santoor, saz-i-kashmir) uniting Persian and Kashmiri mystical poetry in meditative audition.' },
+  { slug: 'futuwwah-spiritual-chivalry', name: 'Futuwwah & Jawanmardi (Spiritual Chivalry)', category: 'devotional', displayOrder: 311, description: 'Code of altruistic courage, craft integrity, generosity, and placing others before oneself codified by Sulami, Qushayri, and Hamadani.' },
 
-  // ================= CLUSTER 4: TRANSMISSION & AUTHORITY (401–408) =================
+  // ================= CLUSTER 4: TRANSMISSION & AUTHORITY (401–410) =================
   { slug: 'silsila-lineage-transmission', name: 'Silsila & Lineage Transmission', category: 'transmission', displayOrder: 401, description: 'Documented chains of teacher-to-disciple authorization linking historical masters to early Islamic foundations.' },
   { slug: 'spiritual-authority-shaykhhood', name: 'Spiritual Authority & Shaykhhood', category: 'transmission', displayOrder: 402, description: 'Qualifications, ethical responsibilities, and pedagogical limits of spiritual direction (irshad) and mentorship.' },
   { slug: 'initiation-bayah', name: 'Initiation & Bayʿah', category: 'transmission', displayOrder: 403, description: 'Formal covenant of spiritual discipleship, investiture of the cloak (khirqa), and transmission of litanies.' },
@@ -48,6 +51,8 @@ export const THEMES = [
   { slug: 'malamati-self-effacement', name: 'Malamati Concealment of Sanctity', category: 'transmission', displayOrder: 406, description: 'Critique of public display of miracles or robes in favor of inconspicuous civic integrity and inward sincerity.' },
   { slug: 'khanaqah-ribat-institutions', name: 'Khanaqah, Zawiya & Tekke Institutions', category: 'transmission', displayOrder: 407, description: 'Architectural, educational, and hospitable institutions sustaining study, public kitchens (langar), and retreat.' },
   { slug: 'suhbah-spiritual-companionship', name: 'Suhbah (Transformative Companionship)', category: 'transmission', displayOrder: 408, description: 'Pedagogical transmission of character through direct dialogical presence and ethical companionship.' },
+  { slug: 'waqf-langar-hospitality', name: 'Langar, Ribat Hospitality & Waqf Philanthropy', category: 'transmission', displayOrder: 409, description: 'Open communal kitchens (langar), traveler lodges, and charitable endowments translating spiritual realization into civic care.' },
+  { slug: 'qalandari-renunciation', name: 'Qalandari Detachment & Critique of Formalism', category: 'transmission', displayOrder: 410, description: 'Renunciant critique of institutional pomp, hereditary privilege, and outward religiosity devoid of inward sincerity.' },
 
   // ================= CLUSTER 5: INTELLECTUAL & THEOLOGICAL ENGAGEMENT (501–509) =================
   { slug: 'jurisprudence-fiqh', name: 'Jurisprudence & Fiqh', category: 'intellectual', displayOrder: 501, description: 'Synthesis of Islamic legal scholarship (fiqh) with interior intentionality and Sufi ethical discipline.' },
@@ -58,6 +63,7 @@ export const THEMES = [
   { slug: 'quranic-esoteric-exegesis', name: 'Ishari Tafsir (Allusive Quranic Exegesis)', category: 'intellectual', displayOrder: 506, description: 'Contemplative Quranic commentary uncovering moral-spiritual layers (isharat) alongside philological exegesis.' },
   { slug: 'hadith-prophetic-piety', name: 'Hadith Scholarship & Prophetic Piety', category: 'intellectual', displayOrder: 507, description: 'Dual transmission of authenticated Prophetic traditions and Sufi ethical treatises across premodern madrasas.' },
   { slug: 'sufi-epistemology', name: 'Sufi Epistemology (Kashf, Ilm & Tahqiq)', category: 'intellectual', displayOrder: 508, description: 'Epistemic criteria weighing transmitted text, rational demonstration, and unveiled experiential verification.' },
+  { slug: 'tadhkira-sacred-historiography', name: 'Tadhkira & Sacred Biographical Historiography', category: 'intellectual', displayOrder: 509, description: 'Biographical compendia (tabaqat, tadhkiras, rishi-namas) preserving silsilas, oral sayings, and regional intellectual history.' },
 
   // ================= CLUSTER 6: SOCIAL & CIVILIZATIONAL DIMENSIONS (601–607) =================
   { slug: 'social-reform-justice', name: 'Social Reform & Justice', category: 'civilizational', displayOrder: 601, description: 'Defense of the poor, critique of tyrannical power, and egalitarian hospitality across Sufi lodges.' },
@@ -67,4 +73,6 @@ export const THEMES = [
   { slug: 'poetry-artistic-expression', name: 'Poetry & Artistic Expression', category: 'civilizational', displayOrder: 605, description: 'Classical Arabic, Persian, Turkish, and Urdu poetic aesthetics, calligraphy, and sacred musical forms.' },
   { slug: 'vernacular-mystical-literature', name: 'Vernacular Mystical Poetry (Kashmiri, Punjabi, Sindhi, Malay, Hausa)', category: 'civilizational', displayOrder: 606, description: 'Regional mother-tongue verse — including Kashmiri shrukh and vakh, kafi, and syair — democratizing contemplative wisdom.' },
   { slug: 'ecological-ethical-stewardship', name: 'Ecological & Compassionate Stewardship', category: 'civilizational', displayOrder: 607, description: 'Reverence for living ecosystems, forest planting, frugality, and non-harm exemplified in the Kashmiri Rishi ethic.' },
+  { slug: 'shruk-vakh-mystical-poetics', name: 'Shruk & Vakh Mystical Poetics (Kashmiri Aphoristic Verse)', category: 'civilizational', displayOrder: 608, description: 'Concise four-line Kashmiri contemplative aphorisms pioneered by Lal Ded and Sheikh Nooruddin Noorani transmitting metaphysics in living speech.' },
+  { slug: 'rishi-ecological-asceticism', name: 'Rishi Forest Asceticism & Non-Harming', category: 'civilizational', displayOrder: 609, description: 'Distinctive Kashmiri Rishi discipline combining Quranic remembrance, orchard and tree planting, vegetarian austerity, and compassion toward all creatures.' },
 ];

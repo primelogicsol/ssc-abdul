@@ -1,0 +1,980 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Mawlana Shams al-Din Pal",
+        "Maulana Shamsuddin Pal Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0549",
+      "biography": "Maulana Shams-ud-Din Pal was a leading sixteenth-century Kashmiri Shafi'i jurist and Kubrawi scholar in Srinagar who integrated legal pedagogy with Sufi ethical discipline.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": false,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Prominent sixteenth-century Kashmiri Shafi-Kubrawi jurist and contemplative teacher in Srinagar documented in Baharistan-i Shahi and Rafiqi; exact birth year is unrecorded in Sultanate chronicles.",
+      "civilizationalImpacts": [
+        "Sustained Shafi'i legal instruction integrated with Kubrawi ethics in late Sultanate Srinagar.",
+        "Defended indigenous Sunni scholarly institutions amid sixteenth-century Kashmiri sectarian shifts."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1538,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Shafi'i jurisprudence and Sufi adab",
+        "Synthesis of fiqh and tazkiyah",
+        "Kubrawi congregational dhikr ethic"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Maulana Shams-ud-Din Pal anchored the urban ulama-Sufi synthesis in sixteenth-century Srinagar, ensuring the transmission of Shafi'i jurisprudence alongside Hamadani-Kubrawi devotional norms during a volatile era of political and confessional transition in the late Shah Miri Sultanate.",
+        "contemporaryRelevance": "His career illuminates how pre-modern Kashmiri legal scholars functioned simultaneously as custodians of contemplative ethics, offering historical perspective on the integration of sacred law and spiritual pedagogy in South and Central Asian Islam.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Chronicle and tabaqat attestation of sixteenth-century Srinagar Sunni-Sufi scholarly circles",
+            "name": "Sixteenth-century Srinagar Shafi'i-Kubrawi ulama circle",
+            "relationship": "Juridical and contemplative students in Srinagar madrasas",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Sultanate chronicles diverge in tone regarding political alignments between Sunni jurists, Chak nobles, and Nurbakhshi teachers during the 1520s–1530s, requiring careful cross-reading of Baharistan-i Shahi against later Sunni tadhkiras.",
+          "historicalEvidence": "Attested in the anonymous Persian chronicle Baharistan-i Shahi and later Kashmiri historical works analyzed by Abdul Qaiyum Rafiqi as a leading Sunni religious scholar of early sixteenth-century Srinagar active prior to Mirza Haidar Dughlat's regency.",
+          "philosophicalCommentary": "Represents the classical Kubrawi insistence that outward fidelity to Sharia jurisprudence forms the indispensable vessel for inward purification (tazkiyah).",
+          "traditionalNarrative": "Kashmiri Sunni biographical memory honors him as an upright teacher who safeguarded orthodox legal learning and khanaqah devotion during severe courtly turmoil."
+        },
+        "extendedBiography": "Maulana Shams-ud-Din Pal flourished in Srinagar during the turbulent final decades of the Shah Miri Sultanate, where Persianate Kubrawi spirituality and Shafi'i jurisprudence formed the twin pillars of urban Muslim scholarship. Recorded in the anonymous Baharistan-i Shahi and later Kashmiri biographical compendia, he taught fiqh, hadith, and contemplative ethics within Srinagar's madrasa-khanaqah network while upholding Sunni scholarly continuity amid acute sectarian realignments.\n\nModern historians including Abdul Qaiyum Rafiqi situate Maulana Shams-ud-Din Pal among the indigenous Kashmiri ulama who bridged formal legal authority and Hamadani-Kubrawi devotional practice. Remembered for his instructional integrity during political upheavals preceding Mirza Haidar Dughlat's regency, he helped preserve classical Shafi'i-Sufi learning for subsequent Srinagar masters.",
+        "historicalControversies": "Operated during sharp confessional contestation in Srinagar following Mir Shams-ud-Din Iraqi's second mission and Chak ascendancy, when prominent Shafi'i-Kubrawi ulama faced intermittent courtly marginalization.",
+        "majorTeachings": [
+          "Inseparability of Shafi'i legal observance and inward spiritual purification",
+          "Ethical responsibility of religious scholars to guide urban communities without courtly compromise",
+          "Fidelity to the Prophetic Sunnah as the measure of authentic mystical states"
+        ],
+        "manuscriptsTextualHeritage": "No independent authored treatise survives under his name; his juridical standing and historical role are preserved through Persian Sultanate chronicles, notably Baharistan-i Shahi, and later Kashmiri biographical histories.",
+        "philosophicalContributions": [
+          "Articulated a practical juridical-mystical equilibrium suited to Kashmir's plural sixteenth-century urban society",
+          "Reinforced institutional continuity between madrasa legal reasoning and Kubrawi khanaqah pedagogy"
+        ],
+        "primarySources": [
+          {
+            "citation": "Anonymous, Baharistan-i Shahi (1614 CE Persian chronicle of medieval Kashmir)",
+            "note": "Primary sixteenth- and early seventeenth-century historical notice on Srinagar's religious leadership and sectarian politics.",
+            "sourceType": "Persian Court Chronicle"
+          },
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (Tarikh-i Azami, 1747 CE)",
+            "note": "Eighteenth-century biographical and historical register of Srinagar's ulama and Sufi masters.",
+            "sourceType": "Biographical Chronicle"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (late 19th c.)",
+            "note": "Compendium of Kashmiri saints and religious scholars preserving local Srinagar notices.",
+            "sourceType": "Persian Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan / Oriental Books Reprint",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Shahzad Bashir",
+            "publication": "University of South Carolina Press",
+            "title": "Messianic Hopes and Mystical Visions: The Nurbakhshiya Between Medieval and Modern Islam",
+            "year": "2003"
+          }
+        ],
+        "spiritualPractices": [
+          "Congregational recitation of Kubrawi litanies alongside daily canonical jurisprudence study",
+          "Disciplined self-accounting (muhasabah) and ethical restraint in public scholarly leadership"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Institutional continuity within Srinagar's late fifteenth-century Hamadani-Kubrawi madrasa network",
+            "name": "Srinagar Kubrawi-Shafi'i scholarly elders of Khanqah-i Mu'alla circle",
+            "relationship": "Formative teachers in Shafi'i fiqh and Kubrawi devotional practice",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Mir Sayyid Ali Hamadani -> Mir Muhammad Hamadani -> Fifteenth-century Srinagar Kubrawi khanaqah masters -> Maulana Shams-ud-Din Pal",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Kubrawiyya-Hamadaniyya Urban Scholarly Transmission in Srinagar"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Maulana",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Aligned with Srinagar's Shafi'i-Kubrawi scholarly and khanaqah establishment.",
+          "isDisputed": false,
+          "role": "Jurist & Contemplative Scholar",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Maulana Shams-ud-Din Pal",
+      "originalScriptName": "مولانا شمس الدین پال",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Baharistan-i Shahi (1614 Persian chronicle)",
+        "Waqiat-i Kashmir of Muhammad Azam Dedamari",
+        "Tarikh-i Hasan (Asrar al-Akhyar) of Khuihami"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Sixteenth-century Kashmiri Shafi'i jurist and Kubrawi contemplative scholar active in late Sultanate Srinagar.",
+      "slug": "maulana-shamsuddin-pal",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "jurisprudence-fiqh",
+        "education-knowledge-preservation",
+        "tazkiyah-purification",
+        "adab-spiritual-etiquette"
+      ],
+      "transmissionNotes": [
+        "Upheld Shafi'i-Kubrawi legal and devotional continuity in early sixteenth-century Srinagar."
+      ],
+      "transmissionRoleLabel": "Shafi'i-Kubrawi Jurist & Scholar of Srinagar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mir Sayyid Ali Akbar Srinagari",
+        "Sayyid Ali Akbar Hamadani Kubrawi"
+      ],
+      "archiveId": "SSC-MPA-0550",
+      "biography": "Mir Sayyid Ali Akbar Kubrawi was a sixteenth-century Srinagar spiritual guide in the Hamadani-Kubrawi lineage known for preserving litanies, khanaqah etiquette, and disciplined suhbah.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": false,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Sixteenth-century Kubrawi Sayyid guide of Srinagar recorded in Waqiat-i Kashmir and Tarikh-i Hasan Asrar al-Akhyar; birth year is not recorded in extant Persian tadhkiras.",
+      "civilizationalImpacts": [
+        "Maintained Hamadani-Kubrawi khanaqah liturgy and spiritual companionship in sixteenth-century Srinagar.",
+        "Preserved Sayyid family custody of Awrad-i Fathiyya recitation across urban Kashmiri circles."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1562,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Recitation ethic of Awrad-i Fathiyya",
+        "Kubrawi vigilance of the heart (qalb)",
+        "Prophetic adab in khanaqah companionship"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "By anchoring the Hamadani-Kubrawi khanaqah routine in mid-sixteenth-century Srinagar, Mir Sayyid Ali Akbar Kubrawi helped ensure that Mir Sayyid Ali Hamadani's liturgical and ethical legacy remained embedded in Kashmiri urban devotional life through the late Sultanate and Chak eras.",
+        "contemporaryRelevance": "His stewardship exemplifies how liturgical continuity—particularly congregational vocal litanies and structured companionship—sustains spiritual communities across periods of political instability.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Tadhkira notices in Waqiat-i Kashmir and Futuhat-i Kubrawiyya on Srinagar Kubrawi circles",
+            "name": "Mid-sixteenth-century Srinagar Kubrawi murids and khanaqah initiates",
+            "relationship": "Initiated disciples in Hamadani-Kubrawi dhikr and suhbah",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Later nineteenth-century notices occasionally conflate minor sixteenth-century Sayyid custodians in Srinagar; Dedamari and Nuri establish his distinct placement within the mid-sixteenth-century Kubrawi roster.",
+          "historicalEvidence": "Recorded in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir, Abd al-Wahhab Nuri's Futuhat-i Kubrawiyya, and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Asrar al-Akhyar) as a respected sixteenth-century Kubrawi Sayyid master buried in Srinagar.",
+          "philosophicalCommentary": "Embodied the Kubrawi pedagogical principle that daily liturgical rhythm and watchful companionship refine the subtle centers of spiritual perception.",
+          "traditionalNarrative": "Venerated in Srinagar's sacred historiography for his serene piety, lineage nobility, and unwavering fidelity to the spiritual rule of Amir-i Kabir Mir Sayyid Ali Hamadani."
+        },
+        "extendedBiography": "Mir Sayyid Ali Akbar Kubrawi served as an influential sixteenth-century custodian of the Hamadaniyya-Kubrawiyya tradition in Srinagar during a period of intense religious diversification in the Kashmir Valley. Documented in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan, he belonged to the Sayyid scholarly families that maintained the spiritual heritage of Mir Sayyid Ali Hamadani and his son Mir Muhammad Hamadani across urban hospice circles.\n\nCentering his instruction on regular congregational recitation of the Awrad-i Fathiyya, inward remembrance (dhikr), and strict adherence to prophetic adab, Mir Sayyid Ali Akbar guided disciples through structured spiritual companionship. His steady stewardship reinforced Kubrawi institutional continuity in Srinagar alongside the rising Suhrawardi Makhdumi movement.",
+        "historicalControversies": "Maintained non-polemical Sunni Kubrawi hospice discipline during an era marked by courtly rivalries between Chak rulers, Nurbakhshi communities, and resurgent Suhrawardi circles.",
+        "majorTeachings": [
+          "Transformative efficacy of dawn congregational litanies and continual inward dhikr",
+          "Purification of the spiritual heart (qalb) through humility and service within the khanaqah",
+          "Strict alignment of mystical aspiration with Prophetic etiquette (adab) and Sharia observance"
+        ],
+        "manuscriptsTextualHeritage": "Left no separate written treatise; his spiritual biography and silsila placement survive in Persian Kubrawi hagiographies, notably Futuhat-i Kubrawiyya, Waqiat-i Kashmir, and Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Sustained classical Kubrawi heart-centered contemplative psychology within sixteenth-century Kashmiri urban Sufism",
+          "Demonstrated institutional coexistence between hereditary Sayyid khanaqah custody and emerging local Kashmiri Sufi orders"
+        ],
+        "primarySources": [
+          {
+            "citation": "Abd al-Wahhab Nuri, Futuhat-i Kubrawiyya (18th-century Persian Kubrawi tadhkira, Srinagar MS tradition)",
+            "note": "Records Kubrawi masters, Sayyid families, and silsila branches active in Kashmir.",
+            "sourceType": "Sufi Tadhkira Manuscript"
+          },
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (1747 CE)",
+            "note": "Chronological register of Srinagar saints and scholars of the sixteenth century.",
+            "sourceType": "Biographical Chronicle"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (late 19th c.)",
+            "note": "Biographical notice on his Srinagar shrine and Kubrawi spiritual standing.",
+            "sourceType": "Persian Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan / Oriental Books Reprint",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Congregational dawn recitation of Awrad-i Fathiyya in the Srinagar khanaqah tradition",
+          "Silent meditative vigilance (muraqabah) paired with guided spiritual companionship (suhbah)"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Documented Srinagar Hamadani-Kubrawi familial and khanaqah silsila transmission",
+            "name": "Early sixteenth-century Srinagar Hamadani-Kubrawi Sayyid elders",
+            "relationship": "Initiatic masters in the Kashmiri Kubrawi-Hamadani lineage",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Mir Sayyid Ali Hamadani -> Mir Muhammad Hamadani -> Srinagar Kubrawi khanaqah custodians -> Mir Sayyid Ali Akbar Kubrawi",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Hamadaniyya-Kubrawiyya Srinagar Silsila"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Mir Sayyid",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Sixteenth-century Srinagar spiritual master in the Kubrawi order.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "kubrawiyya"
+        },
+        {
+          "affiliationNote": "Custodian of the Kashmiri Hamadani liturgical and khanaqah tradition.",
+          "isDisputed": false,
+          "role": "Lineage Custodian",
+          "slug": "hamadaniyya-kubrawiyya"
+        }
+      ],
+      "name": "Mir Sayyid Ali Akbar Kubrawi",
+      "originalScriptName": "میر سید علی اکبر کبروی سری نگری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Waqiat-i Kashmir of Muhammad Azam Dedamari",
+        "Futuhat-i Kubrawiyya of Abd al-Wahhab Nuri",
+        "Tarikh-i Hasan (Asrar al-Akhyar) of Khuihami"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Sixteenth-century Kubrawi-Hamadani Sayyid spiritual master who sustained khanaqah contemplative life in Srinagar.",
+      "slug": "mir-sayyid-ali-akbar-srinagari",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "contemplation-dhikr",
+        "suhbah-spiritual-companionship",
+        "khanaqah-ribat-institutions",
+        "qalb-spiritual-heart"
+      ],
+      "transmissionNotes": [
+        "Transmitted Hamadani-Kubrawi dhikr and khanaqah adab in mid-sixteenth-century Srinagar."
+      ],
+      "transmissionRoleLabel": "Hamadani-Kubrawi Spiritual Master of Srinagar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Ladar Malik Rishi",
+        "Baba Ladar Rishi Ladarwani"
+      ],
+      "archiveId": "SSC-MPA-0551",
+      "biography": "Baba Ladar Malik Rishi was a fifteenth-century disciple of Sheikh Noor-ud-Din Noorani who established Rishi forest asceticism and ecological stewardship around Ladarwan in north Kashmir.",
+      "birthPlace": "North Kashmir (Kupwara-Lolab region)",
+      "birthYear": null,
+      "birthYearApprox": false,
+      "burialLocation": "Ladarwan, Kupwara, Kashmir",
+      "chronologyNote": "Fifteenth-century Kashmiri Rishi disciple of Sheikh Nooruddin Noorani associated with Ladarwan in north Kashmir, documented in Baba Naseeb-ud-Din Ghazi Nurnama and Mohammad Ishaq Khan; exact birth year unrecorded.",
+      "civilizationalImpacts": [
+        "Anchored the indigenous Kashmiri Rishi movement across the forested Kupwara-Lolab frontier.",
+        "Modeled non-violent ecological stewardship and casteless hospitality among northern hill villages."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1462,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Rishi forest solitude and asceticism",
+        "Strict non-injury and vegetarian diet",
+        "Remembrance of God in natural creation"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Baba Ladar Malik Rishi extended the moral and contemplative footprint of Sheikh Noor-ud-Din Noorani into the northern forest passes of Kupwara and Lolab, fostering gradual vernacular acculturation to Islam through lived ascetic integrity rather than polemical preaching.",
+        "contemporaryRelevance": "His forest sanctuary ethic—combining dietary non-harm, care for mountain springs and trees, and meditative simplicity—resonates strongly in contemporary discussions of Islamic ecological ethics in the Himalayan region.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Local Ladarwan shrine memory and Nurnama accounts of northern Rishi discipleship",
+            "name": "North Kashmiri Rishi ascetics of the Ladarwan-Trehgam circle",
+            "relationship": "Local ascetic followers and shrine custodians in Kupwara-Lolab",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Hagiographical narratives frame his transition from local landed status ('Malik') to severe forest renunciation through miraculous encounters with Sheikh Noor-ud-Din, whereas social historians interpret the title as evidence of indigenous rural notables entering the Rishi fold.",
+          "historicalEvidence": "Documented in Baba Naseeb-ud-Din Ghazi's Nurnama (completed c. 1630/31) and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan, and analyzed by Mohammad Ishaq Khan as an authentic fifteenth-century northern disciple of Sheikh Noor-ud-Din associated with Ladarwan.",
+          "philosophicalCommentary": "Illustrates the Rishi transformation of pre-existing Kashmiri forest-renunciant idioms into an explicitly monotheistic Islamic discipline of self-effacement (faqr) and compassion toward creation.",
+          "traditionalNarrative": "Oral and tadhkira traditions recount that Sheikh Noor-ud-Din initiated him into Rishi poverty, after which he retreated to the high cedar forests of Ladarwan, subsisting on wild herbs while serving wayfarers."
+        },
+        "extendedBiography": "Baba Ladar Malik Rishi belongs to the formative fifteenth-century generation of the Kashmiri Rishi movement trained under Sheikh Noor-ud-Din Noorani. Preserved in Baba Naseeb-ud-Din Ghazi's Nurnama and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan, his biographical memory centers on Ladarwan in the forested uplands of Kupwara and Lolab, where he withdrew for prolonged meditative solitude, fasting, and strict abstention from harming living creatures.\n\nAs analyzed by Mohammad Ishaq Khan in his study of Kashmir's gradual rural Islamization, figures such as Baba Ladar Malik translated Noor-ud-Din's vernacular moral teaching into lived frontier example. By cultivating fruit trees, tending mountain water sources, and welcoming hill communities without caste distinction, his shrine at Ladarwan became an enduring anchor of northern Kashmiri sacred geography.",
+        "historicalControversies": "Like other early celibate and vegetarian Rishis, his severe forest asceticism initially stood apart from urban madrasa norms before sixteenth- and seventeenth-century Suhrawardi hagiographers harmonized Rishi practice within Sunni orthodoxy.",
+        "majorTeachings": [
+          "Subduing the lower self (nafs) through wilderness solitude, hunger, and continual dhikr",
+          "Reverence for all living beings expressed through vegetarian restraint and forest care",
+          "Humility and selfless service to mountain travelers regardless of social rank"
+        ],
+        "manuscriptsTextualHeritage": "Left no written works; his biography and sayings were transmitted orally in Kashmiri and codified in seventeenth-century Persian Rishi hagiographies, chiefly Baba Naseeb-ud-Din Ghazi's Nurnama.",
+        "philosophicalContributions": [
+          "Embodied vernacular Kashmiri ecological asceticism grounded in Quranic tawhid and moral accountability",
+          "Bridged indigenous Himalayan forest-retreat culture and Islamic contemplative sainthood (wilayah)"
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Naseeb-ud-Din Ghazi, Nurnama (Persian hagiography of Sheikh Noor-ud-Din and his Rishi disciples, c. 1630 CE)",
+            "note": "Earliest major Persian tadhkira recording Baba Ladar Malik Rishi within Noor-ud-Din's disciple network.",
+            "sourceType": "Persian Hagiography"
+          },
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1653 CE)",
+            "note": "Seventeenth-century account of early Kashmiri Rishi circles and regional sanctuaries.",
+            "sourceType": "Persian Tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (late 19th c.)",
+            "note": "Records his shrine location and spiritual reputation in north Kashmir.",
+            "sourceType": "Persian Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan / Oriental Books Reprint",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          }
+        ],
+        "spiritualPractices": [
+          "Extended forest retreat (khalwah) and nocturnal remembrance in the Ladarwan uplands",
+          "Strict vegetarian fasting using wild forest greens alongside planting shade and fruit trees"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Primary hagiographical attestation in Baba Naseeb-ud-Din Ghazi's Nurnama",
+            "name": "Sheikh Noor-ud-Din Noorani (Nund Rishi)",
+            "relationship": "Founding Rishi spiritual master and initiator",
+            "slug": "sheikh-nooruddin-noorani"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Sheikh Noor-ud-Din Noorani (Alamdar-i Kashmir) -> Baba Ladar Malik Rishi of Ladarwan",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Rishi Order (Kashmiriyya) Northern Forest Transmission"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Baba",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Direct fifteenth-century northern Kashmiri disciple of Sheikh Noor-ud-Din Noorani.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Ladar Malik Rishi",
+      "originalScriptName": "بابا لدر ملک رشی",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Nurnama of Baba Naseeb-ud-Din Ghazi",
+        "Asrar al-Abrar of Baba Dawood Mishkati",
+        "Tarikh-i Hasan (Asrar al-Akhyar) of Khuihami"
+      ],
+      "regionSlug": "kupwara-lolab",
+      "residenceCenters": [
+        "Ladarwan (Kupwara-Lolab)"
+      ],
+      "shortSummary": "Fifteenth-century Kashmiri Rishi ascetic and disciple of Sheikh Noor-ud-Din Noorani in the north Kashmir forests.",
+      "slug": "baba-ladar-malik-rishi",
+      "teachingCenters": [
+        "Ladarwan (Kupwara-Lolab)"
+      ],
+      "themes": [
+        "rishi-ecological-asceticism",
+        "asceticism-renunciation",
+        "khalwah-spiritual-retreat",
+        "ecological-ethical-stewardship",
+        "tazkiyah-purification"
+      ],
+      "transmissionNotes": [
+        "Direct fifteenth-century Rishi disciple of Sheikh Noor-ud-Din Noorani in Kupwara-Lolab."
+      ],
+      "transmissionRoleLabel": "First-Generation Northern Kashmiri Rishi Master",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Baba Fakhr al-Din Rishi",
+        "Fakhruddin Rishi Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0552",
+      "biography": "Baba Fakhr-ud-Din Rishi was a central Kashmiri Rishi ascetic documented in Persian Rishinama traditions for sustaining contemplative poverty, vegetarian restraint, and rural service.",
+      "birthPlace": "Central Kashmir",
+      "birthYear": null,
+      "birthYearApprox": false,
+      "burialLocation": "Central Kashmir (Charar-e-Sharif region)",
+      "chronologyNote": "Early Kashmiri Rishi ascetic of central Kashmir recorded in Rishinama manuscripts and Tarikh-i Hasan; birth date unrecorded, placed in the turn-of-the-sixteenth-century Rishi generation.",
+      "civilizationalImpacts": [
+        "Sustained second- and third-generation Noorani Rishi ascetic discipline across central Kashmir.",
+        "Reinforced village-level moral instruction and non-sectarian charity outside courtly patronage."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1510,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Voluntary spiritual poverty (faqr)",
+        "Rishi dietary non-harm and simplicity",
+        "Unceasing dhikr and nocturnal vigil"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Operating in the central Kashmiri heartland of the Rishi movement during the late fifteenth and early sixteenth centuries, Baba Fakhr-ud-Din Rishi helped institutionalize Sheikh Noor-ud-Din Noorani's ethos of rural simplicity, non-violence, and contemplative detachment across generation lines.",
+        "contemporaryRelevance": "His rejection of political patronage in favor of quiet agrarian presence offers an enduring model of spiritually grounded civic humility and low-consumption living.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Rishinama manuscript notices of central Kashmiri ascetic circles",
+            "name": "Central Kashmiri Rishi initiates of the Charar-Budgam belt",
+            "relationship": "Ascetic companions and local Rishi successors",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Minor variations exist across late Persian Rishinama copies regarding his exact initiatic link among Noor-ud-Din's senior khalifas, though his placement in early sixteenth-century central Kashmir is consistent.",
+          "historicalEvidence": "Attested in Persian Rishinama manuscript traditions and compiled in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Asrar al-Akhyar) as an authentic early Kashmiri Rishi ascetic of central Kashmir.",
+          "philosophicalCommentary": "Exemplifies how the Rishi path treated bodily austerity not as an end in itself, but as the clearing of egoic appetite (nafs) to awaken constant mindfulness of the Divine.",
+          "traditionalNarrative": "Remembered in Kashmiri sacred biography as a saint of profound silence, nocturnal vigils, and gentle counsel to peasant cultivators around the Charar-e-Sharif uplands."
+        },
+        "extendedBiography": "Baba Fakhr-ud-Din Rishi was an early sixteenth-century exemplar of the indigenous Kashmiri Rishi order operating within the central valley orbit of Charar-e-Sharif. Attested in Persian Rishinama manuscripts and nineteenth-century tadhkira syntheses such as Pir Ghulam Hasan Khuihami's Tarikh-i Hasan, he carried forward the second- and third-generation transmission of Sheikh Noor-ud-Din Noorani's austere contemplative discipline during the late Sultanate era.\n\nEmphasizing voluntary poverty (faqr), nocturnal remembrance, vegetarian diet, and manual self-reliance, Baba Fakhr-ud-Din rejected courtly patronage in favor of quiet service among agrarian villages. His career illustrates how local Rishi custodians stabilized Noorani ethical consciousness across central Kashmir prior to the sixteenth-century rapprochement between Rishi ascetics and urban Suhrawardi scholars.",
+        "historicalControversies": "Participated in the early Rishi commitment to world-renouncing austerity that occasionally drew critique from literalist urban jurists before Baba Dawood Khaki's sixteenth-century defence of pious Rishis.",
+        "majorTeachings": [
+          "Detachment from worldly status and sultanate patronage as prerequisites of sincere faqr",
+          "Purification of the self (nafs) through sparse vegetarian sustenance and vigil",
+          "Compassionate moral presence among rural cultivators and the destitute"
+        ],
+        "manuscriptsTextualHeritage": "Left no authored texts; his memory is preserved in the Persian Rishinama manuscript corpus of Kashmir and summarized in nineteenth-century local tadhkiras including Tarikh-i Hasan and Tarikh-i Kabir-i Kashmir.",
+        "philosophicalContributions": [
+          "Consolidated the lived ethic of non-possessive spiritual poverty within central Kashmir's vernacular Rishi tradition",
+          "Maintained generational continuity between the founding Noorani circle and sixteenth-century Rishi institutionalization"
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Naseeb-ud-Din Ghazi, Nurnama / Persian Rishinama manuscript tradition (17th c.)",
+            "note": "Preserves notices on early generations of central Kashmiri Rishi ascetics following Sheikh Noor-ud-Din.",
+            "sourceType": "Persian Hagiography"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (late 19th c.)",
+            "note": "Records Baba Fakhr-ud-Din Rishi among verified Kashmiri Rishi saints.",
+            "sourceType": "Persian Tadhkira"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (1902 CE)",
+            "note": "Late comprehensive synthesis of Kashmiri saintly notices drawing on older Rishinama manuscripts.",
+            "sourceType": "Biographical History"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan / Oriental Books Reprint",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Prolonged nocturnal dhikr and solitary meditative retreat (khalwah)",
+          "Strict vegetarian austerity paired with manual service to rural neighbors"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Rishinama lineage placement among second-generation central Kashmiri elders following Noor-ud-Din Noorani",
+            "name": "Senior central Kashmiri khalifas of Sheikh Noor-ud-Din Noorani (Baba Nasr-ud-Din Rishi circle)",
+            "relationship": "Initiatic elders in the Charar-e-Sharif Rishi sanctuary tradition",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Sheikh Noor-ud-Din Noorani -> Baba Nasr-ud-Din Rishi & central Kashmiri elders -> Baba Fakhr-ud-Din Rishi",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Rishi Order (Kashmiriyya) Central Valley Silsila"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Baba",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Early sixteenth-century central Kashmiri custodian of the Noorani Rishi way.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Fakhr-ud-Din Rishi",
+      "originalScriptName": "بابا فخر الدین رشی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Nurnama / Persian Rishinama manuscript corpus",
+        "Tarikh-i Hasan (Asrar al-Akhyar) of Khuihami",
+        "Tarikh-i Kabir-i Kashmir of Mohi-ud-Din Miskin"
+      ],
+      "regionSlug": "charar-e-sharif",
+      "residenceCenters": [
+        "Charar-e-Sharif region"
+      ],
+      "shortSummary": "Early sixteenth-century Kashmiri Rishi master of central Kashmir who preserved Noor-ud-Din Noorani's ascetic path.",
+      "slug": "baba-fakhruddin-rishi",
+      "teachingCenters": [
+        "Charar-e-Sharif region"
+      ],
+      "themes": [
+        "rishi-ecological-asceticism",
+        "asceticism-renunciation",
+        "contemplation-dhikr",
+        "nafs-selfhood",
+        "sabr-rida-tawakkul"
+      ],
+      "transmissionNotes": [
+        "Carried Sheikh Noor-ud-Din Noorani's ascetic discipline into early sixteenth-century central Kashmir."
+      ],
+      "transmissionRoleLabel": "Central Kashmiri Rishi Ascetic Master",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Baba Shams al-Din Rishi",
+        "Shamsuddin Rishi Aishmuqami"
+      ],
+      "archiveId": "SSC-MPA-0553",
+      "biography": "Baba Shams-ud-Din Rishi was a south Kashmiri Rishi ascetic in the spiritual lineage of Baba Zain-ud-Din Wali who maintained cave retreat, vegetarian austerity, and rural guidance in Anantnag.",
+      "birthPlace": "South Kashmir (Anantnag-Lidder Valley)",
+      "birthYear": null,
+      "birthYearApprox": false,
+      "burialLocation": "Anantnag district, South Kashmir",
+      "chronologyNote": "South Kashmiri Rishi ascetic in Baba Zainuddin Wali Aishmuqam spiritual transmission, documented in Asrar al-Abrar and Mohammad Ishaq Khan; exact birth year is unrecorded.",
+      "civilizationalImpacts": [
+        "Preserved Baba Zain-ud-Din Wali's Aishmuqam Rishi spiritual transmission across south Kashmir.",
+        "Anchored Islamic devotional ethics and compassionate hospitality in Lidder Valley agrarian villages."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/stations",
+          "label": "Stations of the Path"
+        }
+      ],
+      "deathYear": 1505,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Cave-retreat contemplative seclusion",
+        "Aishmuqam Rishi discipline of self-restraint",
+        "Non-injury and service to creation"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Working within the south Kashmiri spiritual network founded by Baba Zain-ud-Din Wali of Aishmuqam, Baba Shams-ud-Din Rishi consolidated Rishi sacred geography across the Anantnag and Lidder Valley countryside, deepening popular devotion to Islamic ethical monotheism.",
+        "contemporaryRelevance": "His synthesis of contemplative seclusion with accessible moral stewardship among mountain and valley villagers illustrates how decentralized spiritual lineages nurture resilient rural communities.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Asrar al-Abrar and Tarikh-i Hasan notices on sixteenth-century south Kashmiri Rishi discipleship",
+            "name": "South Kashmiri Rishi ascetics of the Anantnag-Aishmuqam branch",
+            "relationship": "Trained ascetics and hospice attendants in south Kashmir",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Care must be taken not to confuse Baba Shams-ud-Din Rishi of the Aishmuqam-Anantnag Rishi branch with urban scholars bearing the laqab Shams-ud-Din; Mishkati and Ishaq Khan clearly identify his south Kashmiri Rishi affiliation.",
+          "historicalEvidence": "Documented in Baba Dawood Mishkati's Asrar al-Abrar (1653 CE) and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan, and studied by Mohammad Ishaq Khan within the documented roster of Baba Zain-ud-Din Wali's south Kashmiri spiritual successors.",
+          "philosophicalCommentary": "Reflects the distinctive Aishmuqam Rishi pedagogy in which intensive physical seclusion (chilla/khalwah) matures into serene availability and charitable Equanimity toward rural society.",
+          "traditionalNarrative": "Local south Kashmiri memory venerates him as an austere faster and cave-contemplative whose prayers and quiet counsel brought social harmony to surrounding Anantnag villages."
+        },
+        "extendedBiography": "Baba Shams-ud-Din Rishi flourished around the turn of the sixteenth century within the south Kashmiri Rishi network radiating from Baba Zain-ud-Din Wali's sanctuary at Aishmuqam in the Lidder Valley. Recorded in Baba Dawood Mishkati's seventeenth-century Asrar al-Abrar and later noticed by Pir Ghulam Hasan Khuihami, he stood among the regional lineage custodians who preserved the contemplative discipline of the four principal khalifas of Sheikh Noor-ud-Din Noorani.\n\nPracticing extended seclusion (khalwah), minimal dietary intake devoid of animal flesh, and unceasing remembrance of God, Baba Shams-ud-Din anchored Rishi moral authority across the villages of Anantnag. Modern scholarship by Mohammad Ishaq Khan highlights how such Lidder Valley ascetics embedded Islamic devotional ethics within south Kashmir's agrarian and pastoral landscape.",
+        "historicalControversies": "Exemplified the older celibate and vegetarian Rishi asceticism of south Kashmir prior to the formal mid-sixteenth-century integration of Rishi circles with Suhrawardi Sharia pedagogy.",
+        "majorTeachings": [
+          "Mastery over egoic impulses through forty-day retreats (chilla) and silent remembrance",
+          "Compassion toward sentient life practiced through vegetarian restraint and simplicity",
+          "Fidelity to the spiritual covenant transmitted from Sheikh Noor-ud-Din and Baba Zain-ud-Din Wali"
+        ],
+        "manuscriptsTextualHeritage": "Transmitted teachings orally rather than in written treatises; his historical record rests on seventeenth-century Persian tadhkiras, principally Baba Dawood Mishkati's Asrar al-Abrar and nineteenth-century Kashmiri shrine histories.",
+        "philosophicalContributions": [
+          "Sustained the south Kashmiri Aishmuqam model of structured ascetic retreat integrated with communal moral guidance",
+          "Contributed to the vernacularization of Sufi stations of patience (sabr) and trust in God (tawakkul) in rural Anantnag"
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1653 CE Persian Sufi tadhkira)",
+            "note": "Key seventeenth-century source for the Aishmuqam and Anantnag branches of the Kashmiri Rishi order.",
+            "sourceType": "Persian Tadhkira"
+          },
+          {
+            "citation": "Baba Naseeb-ud-Din Ghazi, Nurnama (c. 1630 CE)",
+            "note": "Documents Baba Zain-ud-Din Wali's south Kashmiri spiritual circle and successor ascetics.",
+            "sourceType": "Persian Hagiography"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (late 19th c.)",
+            "note": "Preserves shrine topography and biographical notice in Anantnag district.",
+            "sourceType": "Persian Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan / Oriental Books Reprint",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Periodic cave and cell seclusion (khalwah) modeled on Baba Zain-ud-Din Wali's Aishmuqam rule",
+          "Continuous silent dhikr combined with strict vegetarian fasting"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Attested south Kashmiri Aishmuqam Rishi lineage in Asrar al-Abrar and Nurnama traditions",
+            "name": "Baba Zain-ud-Din Wali (Zain Rishi of Aishmuqam) & senior Aishmuqam khalifas",
+            "relationship": "Principal south Kashmiri Rishi lineage source",
+            "slug": "baba-zainuddin-wali"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Sheikh Noor-ud-Din Noorani -> Baba Zain-ud-Din Wali of Aishmuqam -> Senior Aishmuqam elders -> Baba Shams-ud-Din Rishi",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Rishi Order (Kashmiriyya) Aishmuqam-Anantnag Branch"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Baba",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Custodian of Baba Zain-ud-Din Wali's Aishmuqam Rishi lineage in south Kashmir.",
+          "isDisputed": false,
+          "role": "Lineage Custodian",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Shams-ud-Din Rishi",
+      "originalScriptName": "بابا شمس الدین رشی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Asrar al-Abrar of Baba Dawood Mishkati",
+        "Nurnama of Baba Naseeb-ud-Din Ghazi",
+        "Tarikh-i Hasan (Asrar al-Akhyar) of Khuihami"
+      ],
+      "regionSlug": "anantnag-islamabad",
+      "residenceCenters": [
+        "Anantnag-Lidder Valley"
+      ],
+      "shortSummary": "Early sixteenth-century south Kashmiri Rishi custodian in the Aishmuqam spiritual lineage of Baba Zain-ud-Din Wali.",
+      "slug": "baba-shamsuddin-rishi",
+      "teachingCenters": [
+        "Anantnag-Lidder Valley"
+      ],
+      "themes": [
+        "rishi-ecological-asceticism",
+        "khalwah-spiritual-retreat",
+        "silsila-lineage-transmission",
+        "asceticism-renunciation",
+        "sabr-rida-tawakkul"
+      ],
+      "transmissionNotes": [
+        "Transmitted Baba Zain-ud-Din Wali's Aishmuqam Rishi rule in early sixteenth-century Anantnag."
+      ],
+      "transmissionRoleLabel": "Aishmuqam-Anantnag Rishi Lineage Custodian",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Shaban Rishi Anantnagi",
+        "Baba Sha'ban Rishi"
+      ],
+      "archiveId": "SSC-MPA-0554",
+      "biography": "Baba Shaban Rishi was a prominent late sixteenth-century disciple of Baba Hardi Rishi in Anantnag who upheld vegetarian asceticism, communal langar service, and Sharia-attuned Rishi piety.",
+      "birthPlace": "South Kashmir (Anantnag region)",
+      "birthYear": null,
+      "birthYearApprox": false,
+      "burialLocation": "Anantnag (Islamabad), South Kashmir",
+      "chronologyNote": "Senior south Kashmiri Rishi disciple of Baba Hardi Rishi (Reshi Maloo) of Anantnag documented in Mishkati Asrar al-Abrar and Ishaq Khan; exact birth year unrecorded, died in the early Mughal era around 1602 CE.",
+      "civilizationalImpacts": [
+        "Sustained Baba Hardi Rishi's famed vegetarian langar and hospice hospitality in Anantnag.",
+        "Consolidated the Sharia-aligned Rishi-Suhrawardi synthesis across south Kashmir into the Mughal era."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1602,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Vegetarian langar as sacred service",
+        "Harmony of Rishi faqr and Sunni Sharia",
+        "Agrarian self-reliance and non-injury"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "As a senior khalifa of Baba Hardi Rishi (Reshi Maloo), Baba Shaban Rishi ensured the continuity of Anantnag's vibrant Rishi center after 1578, preserving communal vegetarian hospitality and intercommunal goodwill across south Kashmir during the transition from Chak rule to Mughal administration.",
+        "contemporaryRelevance": "His stewardship of an open, strictly vegetarian community kitchen rooted in Islamic contemplative ethics remains a living cultural hallmark of Anantnag's shared sacred heritage around Reshi Maloo's tradition.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Asrar al-Abrar notices on seventeenth-century south Kashmiri Rishi hospice attendants",
+            "name": "Early seventeenth-century Anantnag Rishi murids and langar custodians",
+            "relationship": "Disciples in Baba Hardi Rishi's south Kashmiri branch",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "While popular oral lore emphasizes miraculous abundance in the Anantnag Rishi kitchen, Mishkati and modern historians underscore disciplined collective cultivation and voluntary rural endowments behind this hospitality.",
+          "historicalEvidence": "Explicitly documented in Baba Dawood Mishkati's Asrar al-Abrar (1653 CE)—composed within living memory of Hardi Rishi's disciples—and analyzed by Abdul Qaiyum Rafiqi and Mohammad Ishaq Khan as one of Baba Hardi Rishi's principal south Kashmiri khalifas.",
+          "philosophicalCommentary": "Demonstrates the mature phase of the Kashmiri Rishi order, wherein indigenous ecological asceticism and vegetarianism operated seamlessly alongside regular congregational prayer and Suhrawardi-influenced Sunni orthopraxy.",
+          "traditionalNarrative": "Revered in Anantnag hagiography for his unfailing humility, nocturnal prayers, and devotion to feeding rich and poor alike without ever tasting meat or soliciting state stipends."
+        },
+        "extendedBiography": "Baba Shaban Rishi emerged in late sixteenth-century Anantnag as one of the foremost spiritual successors of the celebrated south Kashmiri saint Baba Hardi Rishi (Reshi Maloo). Documented in Baba Dawood Mishkati's Asrar al-Abrar and examined by Abdul Qaiyum Rafiqi and Mohammad Ishaq Khan, he was trained during the decisive era when Baba Hardi Rishi's circle harmonized indigenous Kashmiri Rishi asceticism with the Sharia-conscious norms championed by Sheikh Hamza Makhdoom.\n\nFollowing his master's passing, Baba Shaban Rishi maintained the ethic of strict vegetarianism, agrarian labor, and open vegetarian kitchen hospitality (langar) for travelers and the indigent across south Kashmir. Living into the early Mughal period, he ensured the institutional survival and moral prestige of the Anantnag Rishi silsila at the dawn of the seventeenth century.",
+        "historicalControversies": "Represented the reconciled wing of the Rishi movement whose conscientious observance of canonical prayers resolved earlier tensions between rural celibate Rishis and urban Suhrawardi ulama.",
+        "majorTeachings": [
+          "Service to hungry guests through pure, self-earned vegetarian hospitality as a high form of worship",
+          "Integration of traditional Rishi dietary non-harm with steadfast observance of canonical Islamic prayer",
+          "Refusal of imperial land grants in order to preserve spiritual independence and moral solidarity with peasants"
+        ],
+        "manuscriptsTextualHeritage": "Left no authored writings; his biography is well preserved in Baba Dawood Mishkati's Asrar al-Abrar, written mid-seventeenth century with rich detail on Baba Hardi Rishi's khalifas, as well as Khuihami's Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Institutionalized Sharia-integrated ecological asceticism in south Kashmir across the Sultanate-to-Mughal transition",
+          "Modeled non-sectarian civic hospitality grounded in Kashmiri Rishi contemplative ethics"
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1653 CE Persian Sufi tadhkira)",
+            "note": "Primary seventeenth-century biographical account of Baba Hardi Rishi and his senior disciples including Baba Shaban Rishi.",
+            "sourceType": "Persian Tadhkira"
+          },
+          {
+            "citation": "Baba Dawood Khaki, Rishinama & Dastur al-Salikin (late 16th c. Suhrawardi-Rishi corpus)",
+            "note": "Contextualizes the late sixteenth-century alliance between Baba Hardi Rishi's circle and Makhdumi Suhrawardi norms.",
+            "sourceType": "Persian Verse & Prose Treatise"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (late 19th c.)",
+            "note": "Records his burial and lineage standing in Anantnag.",
+            "sourceType": "Persian Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan / Oriental Books Reprint",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          }
+        ],
+        "spiritualPractices": [
+          "Daily supervision of communal vegetarian langar paired with agrarian labor and fasting",
+          "Congregational canonical prayers combined with nocturnal Rishi dhikr and meditative vigil"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Direct discipleship attested in Baba Dawood Mishkati's Asrar al-Abrar",
+            "name": "Baba Hardi Rishi (Reshi Maloo of Anantnag)",
+            "relationship": "Primary Rishi spiritual master and initiator",
+            "slug": "baba-hardi-rishi"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Sheikh Noor-ud-Din Noorani -> Baba Lutf-ud-Din / Daryai Rishi transmission -> Baba Hardi Rishi (Reshi Maloo) -> Baba Shaban Rishi",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Rishi Order (Kashmiriyya) Anantnag Hardi Rishi Silsila"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Baba",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Senior khalifa of Baba Hardi Rishi (Reshi Maloo) in Anantnag.",
+          "isDisputed": false,
+          "role": "Principal Transmitter",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Shaban Rishi",
+      "originalScriptName": "بابا شعبان رشی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Asrar al-Abrar of Baba Dawood Mishkati",
+        "Tarikh-i Hasan (Asrar al-Akhyar) of Khuihami"
+      ],
+      "regionSlug": "anantnag-islamabad",
+      "residenceCenters": [
+        "Anantnag (Islamabad)"
+      ],
+      "shortSummary": "Senior south Kashmiri Rishi khalifa of Baba Hardi Rishi who sustained vegetarian langar hospitality in Anantnag.",
+      "slug": "baba-shaban-rishi",
+      "teachingCenters": [
+        "Anantnag (Islamabad)"
+      ],
+      "themes": [
+        "rishi-ecological-asceticism",
+        "waqf-langar-hospitality",
+        "silsila-lineage-transmission",
+        "asceticism-renunciation",
+        "adab-spiritual-etiquette"
+      ],
+      "transmissionNotes": [
+        "Senior Anantnag khalifa of Baba Hardi Rishi attested in Baba Dawood Mishkati's Asrar al-Abrar."
+      ],
+      "transmissionRoleLabel": "Senior Khalifa of Baba Hardi Rishi in Anantnag",
+      "verificationStatus": "verified"
+    }
+  ]
+}

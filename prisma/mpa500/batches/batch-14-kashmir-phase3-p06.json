@@ -1,0 +1,1054 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Baba Firuz Ganai",
+        "Baba Feroz Ganai Kashmiri",
+        "Baba Feroz Makhdumi"
+      ],
+      "archiveId": "SSC-MPA-0567",
+      "biography": "Baba Feroz Ganai (d. c. 1582) was a senior Kashmiri disciple and khalifa of Sheikh Hamza Makhdoom who guided urban Suhrawardi circles in Srinagar during the Chak sultanate.",
+      "birthPlace": "Kashmir Valley (Srinagar environs)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Senior sixteenth-century Kashmiri Suhrawardi disciple of Sheikh Hamza Makhdoom documented in Mulla Ali Raina Tadhkirat al-Arifin and Rafiqi; exact birth date unrecorded, with death placed c. 1582 CE shortly after Makhdum Sahib (d. 1576).",
+      "civilizationalImpacts": [
+        "Anchored indigenous Kashmiri scribal-agrarian participation in the Makhdumi Suhrawardi order",
+        "Sustained sober Sunni liturgical and ethical instruction across Srinagar neighborhood circles"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1582,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Chilla-nashini (forty-day seclusion)",
+        "Sharia-grounded Suhrawardi sobriety",
+        "Suhbah (disciplined companionship)",
+        "Tazkiyat al-nafs (self-purification)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Baba Feroz Ganai helped root Sheikh Hamza Makhdoom's revitalized Suhrawardi discipline within Srinagar's indigenous Ganai and artisan communities during the late sixteenth-century confessional realignment of Kashmir. By translating elite Persianate Sufi norms into accessible urban hospice guidance, he reinforced institutional continuity immediately after Makhdum Sahib's passing in 1576.",
+        "contemporaryRelevance": "Studied in social histories of Kashmiri Sufism as early evidence of non-immigrant indigenous Kashmiri lineages assuming deputized authority within the Suhrawardi-Makhdumi order on Koh-i Maran.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Persian tadhkira attestation of Srinagar Makhdumi hospice circle",
+            "name": "Srinagar Makhdumi khanaqah initiates",
+            "relationship": "Urban Suhrawardi disciples guided in post-1576 Srinagar circles",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Later oral shrine memory occasionally conflates minor early Makhdumi deputies named Feroz, whereas tadhkira notices distinguish Baba Feroz Ganai among Sheikh Hamza's direct sixteenth-century initiates.",
+          "historicalEvidence": "Attested in Mulla Ali Raina's contemporary Persian hagiography Tadhkirat al-Arifin (compiled 1587) and analyzed in Abdul Qaiyum Rafiqi's critical study of Sheikh Hamza Makhdoom's senior disciples.",
+          "philosophicalCommentary": "Embodies the Makhdumi pedagogical priority of ethical action ('amal), juristic fidelity, and disciplined retreat over speculative metaphysical writing.",
+          "traditionalNarrative": "Revered in Makhdumi biographical memory for unwavering personal service to Sheikh Hamza Makhdoom on Koh-i Maran and nocturnal vigils of unbroken remembrance."
+        },
+        "extendedBiography": "Baba Feroz Ganai emerged from the indigenous Ganai scribal and landholding stratum of sixteenth-century Kashmir to become a senior initiated disciple of Sheikh Hamza Makhdoom (d. 1576). Recorded in Mulla Ali Raina's Tadhkirat al-Arifin and later Srinagar tadhkiras, he completed rigorous forty-day retreats (chilla) and ascetic training under Makhdum Sahib on Koh-i Maran during the late Shah Mir and Chak eras.\n\nGranted spiritual deputization (khilafat), Baba Feroz supervised vocal and silent dhikr, nocturnal vigils, and Sunni legal-ethical instruction among Srinagar artisans and townsfolk. Leaving no independent treatises, he preserved the sober Suhrawardi-Makhdumi rule through disciplined companionship (suhbah) and hospice service until his death around 1582.",
+        "historicalControversies": "Active during heightened sectarian polarization under the Chak rulers of Kashmir, when Sheikh Hamza Makhdoom's inner circle promoted strict Sunni adherence while maintaining hospice charity and contemplative restraint.",
+        "majorTeachings": [
+          "Strict conformity of mystical states (ahwal) to prophetic sunnah and Hanafi legal norms",
+          "Purification of the lower soul through regulated fasting, nocturnal vigil, and forty-day khalwah",
+          "Humility and communal service within the urban Suhrawardi khanaqah"
+        ],
+        "manuscriptsTextualHeritage": "Baba Feroz Ganai left no independent authored treatise; knowledge of his spiritual rank and ascetic regimen survives in Persian manuscripts of Mulla Ali Raina's Tadhkirat al-Arifin preserved in Srinagar research collections and later summaries in Waqiat-i Kashmir and Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Practical synthesis of Suhrawardi institutional adab with vernacular Kashmiri communal ethics",
+          "Model of non-speculative, praxis-centered spiritual transmission in sixteenth-century Srinagar"
+        ],
+        "primarySources": [
+          {
+            "citation": "Mulla Ali Raina, Tadhkirat al-Arifin (completed 995 AH / 1587 CE), MS Research Library Srinagar",
+            "note": "Earliest first-hand Persian account of Sheikh Hamza Makhdoom and his direct circle of disciples.",
+            "sourceType": "Hagiographical Tadhkira Manuscript"
+          },
+          {
+            "citation": "Baba Dawood Khaki, Dastur al-Salikin (Srinagar Persian lithograph/MS tradition)",
+            "note": "Defines the Suhrawardi-Makhdumi rule of retreats, litanies, and legal ethics practiced by Makhdum Sahib's deputies.",
+            "sourceType": "Sufi Doctrinal Manual"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (Srinagar, Research & Publication Dept.)",
+            "note": "Nineteenth-century compendium preserving notices of Srinagar Makhdumi disciples.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Publishing House / Aditya Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Forty-day secluded retreat (chilla) and nocturnal tahajjud vigil under Makhdumi discipline",
+          "Regulated Suhrawardi awrad recitations and silent-vocal dhikr supervision"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Contemporary tadhkira attestation in Mulla Ali Raina, Tadhkirat al-Arifin",
+            "name": "Sheikh Hamza Makhdoom",
+            "relationship": "Initiating Suhrawardi murshid who conferred spiritual training and khilafat",
+            "slug": "sheikh-hamza-makhdoom"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Sayyid Jamal-ud-Din Bukhari -> Sheikh Hamza Makhdoom -> Baba Feroz Ganai",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Suhrawardiyya-Makhdumiyya of Kashmir"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Khalifa-yi Makhdum",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Initiated and deputized directly by Sheikh Hamza Makhdoom in Srinagar",
+          "isDisputed": false,
+          "role": "Senior Khalifa & Hospice Custodian",
+          "slug": "suhrawardiyya-makhdumiyya-kashmir"
+        },
+        {
+          "affiliationNote": "Kashmiri branch descending through Sayyid Jamal-ud-Din Bukhari",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "suhrawardiyya"
+        }
+      ],
+      "name": "Baba Feroz Ganai",
+      "originalScriptName": "بابا فیروز گنائی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Mulla Ali Raina, Tadhkirat al-Arifin (1587)",
+        "Baba Dawood Khaki, Dastur al-Salikin",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Sixteenth-century Kashmiri Suhrawardi deputy of Sheikh Hamza Makhdoom who consolidated khanaqah discipline in Srinagar.",
+      "slug": "baba-feroz-ganai-makhdumi",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "khalwah-spiritual-retreat",
+        "adab-spiritual-etiquette",
+        "tazkiyah-purification"
+      ],
+      "transmissionNotes": [
+        "Initiated and deputized directly by Sheikh Hamza Makhdoom on Koh-i Maran in Srinagar",
+        "Transmitted sober Suhrawardi liturgical and ethical practice to indigenous Srinagar circles"
+      ],
+      "transmissionRoleLabel": "Senior Suhrawardi-Makhdumi Khalifa in Srinagar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Baba Bayazid Kashmiri",
+        "Baba Bayazid Makhdumi",
+        "Shaykh Bayazid Suhrawardi"
+      ],
+      "archiveId": "SSC-MPA-0568",
+      "biography": "Baba Bayazid Suhrawardi Kashmiri (d. c. 1588) was a sixteenth-century north Kashmiri khalifa of Sheikh Hamza Makhdoom who propagated sober Suhrawardi discipline across the Sopore-Baramulla region.",
+      "birthPlace": "Kamraz (Northern Kashmir)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Sopore-Baramulla region, Northern Kashmir",
+      "chronologyNote": "Sixteenth-century north Kashmiri Suhrawardi khalifa of Sheikh Hamza Makhdoom recorded in Tadhkirat al-Arifin and Dedamari Waqiat-i Kashmir; birth year unrecorded, died c. 1588 CE around the early Mughal annexation of Kashmir.",
+      "civilizationalImpacts": [
+        "Extended the Koh-i Maran Suhrawardi network across rural towns of northern Kashmir (Kamraz)",
+        "Integrated local mosque instruction with Makhdumi contemplative litanies along the Jhelum basin"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1588,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Istiqamah (steadfastness on prophetic law)",
+        "Khalwah wa uzlat (disciplined retreat)",
+        "Muraqabah (meditative heart-vigilance)",
+        "Khidmah (communal spiritual service)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Baba Bayazid Suhrawardi played a vital regional role in decentralizing the Makhdumi renewal beyond Srinagar into northern Kashmir (Kamraz), linking rural settlements around Sopore and Baramulla to Sheikh Hamza Makhdoom's ancestral and institutional sphere. His ministry reinforced Sunni legal observance and regular Sufi dhikr gatherings during the transition from Chak to Mughal rule in 1586–1588.",
+        "contemporaryRelevance": "Cited in regional historiography of Kashmiri Sufism to map how Sheikh Hamza Makhdoom deployed provincial khalifas across Kamraz to build durable rural-urban spiritual networks.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional tadhkira notices in Dedamari and Khuihami",
+            "name": "Kamraz Suhrawardi devotees and mosque imams",
+            "relationship": "Northern Kashmiri initiates trained in Makhdumi litanies and Hanafi observance",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Must be distinguished from earlier eponymous references to Bayazid Bistami in Kashmiri Rishi-Sufi folklore; Persian tabaqat clearly identify him as a sixteenth-century Kashmiri khalifa of Makhdum Sahib.",
+          "historicalEvidence": "Documented in Mulla Ali Raina's Tadhkirat al-Arifin and Khwaja Muhammad Azam Dedamari's eighteenth-century chronicle Waqiat-i Kashmir (1747).",
+          "philosophicalCommentary": "Illustrates the Suhrawardi emphasis on balanced sobriety (sahw), combining active communal counsel with periodic solitary retreat.",
+          "traditionalNarrative": "Hagiographical accounts praise his austere detachment from court patronage and tireless travels through northern Kashmiri villages to establish regular prayer and dhikr circles."
+        },
+        "extendedBiography": "Baba Bayazid Suhrawardi Kashmiri belonged to the first generation of regional deputies trained directly by Sheikh Hamza Makhdoom (d. 1576) as the Suhrawardi-Makhdumi order expanded into northern Kashmir (Kamraz). Chronicled in Mulla Ali Raina's Tadhkirat al-Arifin and Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir, he underwent prolonged ascetic retreats and juristic-ethical formation under Makhdum Sahib before returning to serve communities along the Jhelum basin around Sopore and Baramulla.\n\nIn northern Kashmir, Baba Bayazid organized regular circles of Suhrawardi dhikr, prophetic sunnah observance, and moral counsel, linking rural mosques to the central Makhdumi hospice network on Koh-i Maran. Remembered in Persian tadhkiras for strict austerity and sharia-grounded piety, he died around 1588.",
+        "historicalControversies": "Operated during the political upheaval of late Chak rule and Akbar's 1586 annexation of Kashmir, preserving non-courtly spiritual autonomy within northern Kashmiri hospices.",
+        "majorTeachings": [
+          "Inseparability of outward sharia observance and inward contemplative awakening",
+          "Constant watchfulness over the heart (muraqabah) amid ordinary village livelihood",
+          "Avoidance of royal patronage and worldly ostentation in spiritual leadership"
+        ],
+        "manuscriptsTextualHeritage": "No authored manuscripts are attributed to Baba Bayazid; his biographical record is transmitted through Persian tadhkira manuscripts, principally Mulla Ali Raina's Tadhkirat al-Arifin, Baba Dawood Mishkati's Asrar al-Abrar, and Dedamari's Waqiat-i Kashmir.",
+        "philosophicalContributions": [
+          "Institutional translation of metropolitan Suhrawardi adab into provincial Kamraz mosque-khanaqah settings",
+          "Articulation of sober, sharia-compliant asceticism tailored to agrarian northern Kashmir"
+        ],
+        "primarySources": [
+          {
+            "citation": "Mulla Ali Raina, Tadhkirat al-Arifin (995 AH / 1587 CE)",
+            "note": "Primary sixteenth-century record of Sheikh Hamza Makhdoom's deputies in Kamraz and Srinagar.",
+            "sourceType": "Hagiographical Tadhkira"
+          },
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (Tarikh-i Azami, 1160 AH / 1747 CE)",
+            "note": "Chronicles sixteenth-century Suhrawardi masters and provincial khalifas of Makhdum Sahib.",
+            "sourceType": "Persian Historical-Biographical Chronicle"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Records burial notices and spiritual affiliations of northern Kashmiri Makhdumi saints.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          }
+        ],
+        "spiritualPractices": [
+          "Collective post-dawn Suhrawardi awrad recitation and silent heart-dhikr",
+          "Periodic solitary retreats (khalwah) paired with rural religious instruction"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Recorded in Mulla Ali Raina, Tadhkirat al-Arifin and Dedamari, Waqiat-i Kashmir",
+            "name": "Sheikh Hamza Makhdoom",
+            "relationship": "Primary Suhrawardi master who granted initiation and regional khilafat",
+            "slug": "sheikh-hamza-makhdoom"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Sayyid Jamal-ud-Din Bukhari -> Sheikh Hamza Makhdoom -> Baba Bayazid Suhrawardi Kashmiri",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Suhrawardiyya-Makhdumiyya (Kamraz Line)"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Qudwat al-Salikin",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Deputized by Sheikh Hamza Makhdoom to guide northern Kashmiri disciples",
+          "isDisputed": false,
+          "role": "Regional Khalifa in Kamraz",
+          "slug": "suhrawardiyya-makhdumiyya-kashmir"
+        },
+        {
+          "affiliationNote": "Suhrawardi initiatic chain transmitted via Sheikh Hamza Makhdoom",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "suhrawardiyya"
+        }
+      ],
+      "name": "Baba Bayazid Suhrawardi Kashmiri",
+      "originalScriptName": "بابا بایزید سہروردی کشمیری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Mulla Ali Raina, Tadhkirat al-Arifin (1587)",
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (1747)",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "sopore-baramulla",
+      "residenceCenters": [
+        "Sopore",
+        "Baramulla"
+      ],
+      "shortSummary": "North Kashmiri Suhrawardi khalifa of Sheikh Hamza Makhdoom who anchored Makhdumi spiritual networks in Kamraz.",
+      "slug": "baba-bayazid-makhdumi",
+      "teachingCenters": [
+        "Sopore",
+        "Baramulla"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "khanaqah-ribat-institutions",
+        "asceticism-renunciation",
+        "muraqabah-meditative-vigilance"
+      ],
+      "transmissionNotes": [
+        "Received Suhrawardi khilafat directly from Sheikh Hamza Makhdoom for northern Kashmir",
+        "Anchored Makhdumi contemplative and Sunni pedagogical circles in the Sopore-Baramulla belt"
+      ],
+      "transmissionRoleLabel": "North Kashmiri Suhrawardi Khalifa of Makhdum Sahib",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Shaykh Abdal Raina Tujjari",
+        "Baba Abdal Raina"
+      ],
+      "archiveId": "SSC-MPA-0569",
+      "biography": "Shaykh Abdal Raina (d. c. 1585) was a kinsman from the Raina clan of Tujjar Sharif and an initiated Suhrawardi disciple of Sheikh Hamza Makhdoom active in northern Kashmir.",
+      "birthPlace": "Tujjar Sharif, Sopore (Kamraz, Kashmir)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Tujjar Sharif / Sopore environs, Kashmir",
+      "chronologyNote": "Kinsman from the Raina clan of Tujjar Sharif and initiated Suhrawardi disciple of Sheikh Hamza Makhdoom documented in Tadhkirat al-Arifin; exact birth date unrecorded, died c. 1585 CE on the eve of Mughal rule.",
+      "civilizationalImpacts": [
+        "Reinforced the transformation of the aristocratic Raina clan of Tujjar into a center of Sunni Sufi learning",
+        "Maintained spiritual and archival links between Sheikh Hamza's ancestral village and Koh-i Maran"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/psychology",
+          "label": "Sufi Psychology"
+        }
+      ],
+      "deathYear": 1585,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Tark-i dunya (renunciation of clan pride)",
+        "Muraqabah (inward spiritual vigilance)",
+        "Khalwah (contemplative seclusion)",
+        "Adab al-murid (etiquette of discipleship)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Shaykh Abdal Raina exemplifies how indigenous Kashmiri landholding lineages—specifically the Raina (Chandra-vamsa Rajput convert) clan of Tujjar Sharif—supplied committed ascetics and custodians to the sixteenth-century Suhrawardi-Makhdumi movement, anchoring rural northern Kashmir firmly within Persianate Sunni mystical culture.",
+        "contemporaryRelevance": "Examined by historians of pre-modern Kashmir as a case study in the intersection of clan kinship, rural sacred geography at Tujjar Sharif, and formal tariqa discipleship.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Clan and hospice notices in Tadhkirat al-Arifin",
+            "name": "Tujjar Sharif Suhrawardi circle",
+            "relationship": "Local initiates and kinsmen instructed in Makhdumi contemplative discipline",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Occasional later genealogical notes blur several Raina kinsmen around Makhdum Sahib, but Mulla Ali Raina—himself a brother/kinsman from the same family—provides direct sixteenth-century testimony to the Raina circle's Sufi commitments.",
+          "historicalEvidence": "Recorded in Mulla Ali Raina's Tadhkirat al-Arifin (1587), composed within the immediate Raina family and discipleship circle of Sheikh Hamza Makhdoom, and noted in modern scholarship by Rafiqi.",
+          "philosophicalCommentary": "Demonstrates how Suhrawardi self-discipline reoriented aristocratic lineage solidarity toward spiritual humility (faqr) and ethical restraint.",
+          "traditionalNarrative": "Remembered at Tujjar Sharif for forsaking landed status to embrace rigorous fasting, silence, and devotion under his kinsman Makhdum Sahib."
+        },
+        "extendedBiography": "Shaykh Abdal Raina hailed from the prominent Raina Rajput-convert lineage of Tujjar Sharif near Sopore in northern Kashmir, the ancestral clan that produced both Sheikh Hamza Makhdoom (d. 1576) and his chief biographer Mulla Ali Raina. Documented in Tadhkirat al-Arifin, he entered the spiritual discipline of his illustrious kinsman Makhdum Sahib, exchanging aristocratic clan prestige for the rigorous ascetic regimen of the Kashmiri Suhrawardiyya.\n\nUnder Sheikh Hamza's guidance, Shaykh Abdal practiced seclusion (khalwah), fasting, and meditative vigilance (muraqabah), bridging spiritual circles between Tujjar Sharif and Srinagar. His career shows how Kamraz kinship networks reinforced Suhrawardi initiatic transmission during sixteenth-century Sunni Sufi consolidation.",
+        "historicalControversies": "None specific to him personally; his Raina circle navigated the political tensions between Chak-era court factions and Sunni Sufi hospices through quietist asceticism and strict legal rectitude.",
+        "majorTeachings": [
+          "Subordination of noble lineage pride to voluntary poverty (faqr) and sincere discipleship",
+          "Sustained heart-remembrance (dhikr-i qalbi) and vigil discipline in seclusion",
+          "Fidelity to prophetic sunnah and ethical integrity in family and village life"
+        ],
+        "manuscriptsTextualHeritage": "Shaykh Abdal Raina authored no surviving treatises; his memory is preserved directly through the Persian manuscript tradition of his kinsman Mulla Ali Raina's Tadhkirat al-Arifin and regional notices in Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Integration of indigenous Kashmiri clan social structures into disciplined tariqa ethics",
+          "Exemplification of sober Suhrawardi inwardness (batin) balanced by strict outward sunnah observance"
+        ],
+        "primarySources": [
+          {
+            "citation": "Mulla Ali Raina, Tadhkirat al-Arifin (995 AH / 1587 CE), MS Research Library Srinagar",
+            "note": "Intimate family and initiatic chronicle of Sheikh Hamza Makhdoom and his Tujjar Sharif kinsmen-disciples.",
+            "sourceType": "Hagiographical Tadhkira Manuscript"
+          },
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1063 AH / 1653 CE)",
+            "note": "Seventeenth-century Kashmiri tadhkira documenting Makhdum Sahib's Tujjar background and disciples.",
+            "sourceType": "Persian Sufi Tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Preserves regional notices on Tujjar Sharif saints of the Raina lineage.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          },
+          {
+            "author": "Chitralekha Zutshi",
+            "publication": "Oxford University Press",
+            "title": "Kashmir's Contested Pasts: Narratives, Sacred Geographies, and the Historical Imagination",
+            "year": "2014"
+          }
+        ],
+        "spiritualPractices": [
+          "Secluded Suhrawardi retreats (khalwah) and continuous fasting regimens",
+          "Silent meditative vigilance (muraqabah) and regulated daily litanies (awrad)"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Direct contemporary testimony of Mulla Ali Raina in Tadhkirat al-Arifin",
+            "name": "Sheikh Hamza Makhdoom",
+            "relationship": "Kinsman and initiating Suhrawardi master",
+            "slug": "sheikh-hamza-makhdoom"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Sayyid Jamal-ud-Din Bukhari -> Sheikh Hamza Makhdoom -> Shaykh Abdal Raina",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Suhrawardiyya-Makhdumiyya (Tujjar Sharif Circle)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Shaykh-i Salih",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Kinsman from Tujjar Sharif initiated directly by Sheikh Hamza Makhdoom",
+          "isDisputed": false,
+          "role": "Initiated Master & Clan Disciple",
+          "slug": "suhrawardiyya-makhdumiyya-kashmir"
+        },
+        {
+          "affiliationNote": "Kashmiri Suhrawardi transmission through Makhdum Sahib",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "suhrawardiyya"
+        }
+      ],
+      "name": "Shaykh Abdal Raina",
+      "originalScriptName": "شیخ ابدال رینہ",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Mulla Ali Raina, Tadhkirat al-Arifin (1587)",
+        "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "sopore-baramulla",
+      "residenceCenters": [
+        "Tujjar Sharif",
+        "Sopore",
+        "Srinagar"
+      ],
+      "shortSummary": "Sixteenth-century Raina clan mystic of Tujjar Sharif and initiated Suhrawardi disciple of Sheikh Hamza Makhdoom.",
+      "slug": "shaykh-abdal-raina",
+      "teachingCenters": [
+        "Tujjar Sharif",
+        "Sopore"
+      ],
+      "themes": [
+        "initiation-bayah",
+        "khalwah-spiritual-retreat",
+        "muraqabah-meditative-vigilance",
+        "asceticism-renunciation"
+      ],
+      "transmissionNotes": [
+        "Initiated into the Suhrawardi path by his Tujjar Sharif kinsman Sheikh Hamza Makhdoom",
+        "Bridged rural Kamraz kinship networks and Srinagar khanaqah spirituality in late 16th-century Kashmir"
+      ],
+      "transmissionRoleLabel": "Tujjar Sharif Suhrawardi Master & Makhdumi Disciple",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Khwaja Masud Pampuri",
+        "Mulla Masud Pampori",
+        "Khwaja Masʿud Suhrawardi"
+      ],
+      "archiveId": "SSC-MPA-0570",
+      "biography": "Khwaja Masʿud Pampori (d. c. 1622) was a Kashmiri religious scholar and Suhrawardi contemplative of Pampore trained in the scholarly-mystical circle of Baba Dawood Khaki and Baba Naseeb-ud-Din Ghazi.",
+      "birthPlace": "Pampore (Padmapura), Southern Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Pampore, Kashmir",
+      "chronologyNote": "Suhrawardi scholar-mystic of Pampore trained in the Baba Dawood Khaki and Baba Naseeb-ud-Din Ghazi circle, documented in Dedamari Waqiat-i Kashmir; birth date unrecorded, died c. 1622 CE during Emperor Jahangir's reign.",
+      "civilizationalImpacts": [
+        "Rooted the Khaki-Ghazi synthesis of Hanafi fiqh and Suhrawardi ethics in the Jhelum town of Pampore",
+        "Connected southern Kashmiri rural madrasa instruction with Srinagar's Makhdumi hospice scholarship"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1622,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Jamʿ bayn al-fiqh wa al-tasawwuf (law-mysticism unity)",
+        "Tazkiyat al-qalb (heart purification)",
+        "Adab al-khidmah (charitable hospitality)",
+        "Ittibaʿ al-sunnah (prophetic conformity)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Khwaja Masʿud Pampori anchored the second- and third-generation Makhdumi scholarly renaissance in Pampore, an important commercial and saffron-cultivating hub between Srinagar and Bijbehara. By uniting formal Hanafi legal pedagogy with Suhrawardi moral psychology learned from the circle of Baba Dawood Khaki and Baba Naseeb-ud-Din Ghazi, he strengthened institutional Sunni-Sufi education across early Mughal southern Kashmir.",
+        "contemporaryRelevance": "Provides historical evidence of how town-based scholar-mystics (ulama-yi sufiya) disseminated Persianate ethical manuals such as Khaki's Dastur al-Salikin outside Srinagar in early seventeenth-century Kashmir.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical notices in Waqiat-i Kashmir and Tarikh-i Hasan",
+            "name": "Pampore madrasa students and Suhrawardi murids",
+            "relationship": "Local scholars and initiates trained in Hanafi jurisprudence and Makhdumi awrad",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "While later local memory emphasizes miracle anecdotes around Pampore shrines, Dedamari's chronicle foregrounds his documented stature as an upright scholar-ascetic ('alim-i 'amil) in the Khaki-Ghazi spiritual circle.",
+          "historicalEvidence": "Attested in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir (1747) under early seventeenth-century Mughal-era ulama and mashayikh, and summarized in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan.",
+          "philosophicalCommentary": "Exemplifies Baba Dawood Khaki's normative doctrine that authentic mystical gnosis (ma'rifah) presupposes mastery of outward religious law and scrupulous ethical conduct.",
+          "traditionalNarrative": "Venerated in Pampore tradition for austere contentment, refusal of Mughal revenue grants (madad-i ma'ash), and generous hospitality toward traveling students and dervishes."
+        },
+        "extendedBiography": "Khwaja Masʿud Pampori flourished in the saffron-growing town of Pampore (Padmapura) along the Jhelum south of Srinagar during the early Mughal integration of Kashmir. Recorded in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir and later biographical notices, he combined Hanafi juristic learning with Suhrawardi contemplative discipline acquired through the spiritual circle of Baba Dawood Khaki (d. 1586) and his foremost successor Baba Naseeb-ud-Din Ghazi (d. 1637).\n\nIn Pampore, Khwaja Masʿud taught Hanafi jurisprudence alongside the ethical manuals and litanies (awrad) of the Makhdumi-Suhrawardi path, linking Srinagar scholarship to southern valley towns. Revered for scrupulous piety, hospitality, and harmony between fiqh and tasawwuf, he died around 1622 and was buried in Pampore.",
+        "historicalControversies": "Maintained scholarly independence from imperial Mughal court patronage during Jahangir's frequent royal visits to Kashmir, upholding the Makhdumi ethos of self-reliant piety.",
+        "majorTeachings": [
+          "Harmony of Hanafi jurisprudence (fiqh) and inward spiritual purification (tasawwuf)",
+          "Ethical scrupulousness (waraʿ) regarding livelihood and avoidance of state stipends",
+          "Regular study of Suhrawardi manuals paired with communal charity and remembrance"
+        ],
+        "manuscriptsTextualHeritage": "No independent authored books by Khwaja Masʿud survive; he taught and transmitted the Persian didactic corpus of Baba Dawood Khaki (Dastur al-Salikin, Wird al-Muridin), while his own biography is preserved in manuscripts and editions of Dedamari's Waqiat-i Kashmir and Khuihami's Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Pedagogical integration of Baba Dawood Khaki's legal-mystical manuals into provincial Kashmiri town education",
+          "Defense of sober, juristically disciplined mysticism within early Mughal Kashmiri society"
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (Tarikh-i Azami, 1160 AH / 1747 CE)",
+            "note": "Primary biographical notice recording his scholarly rank, Pampore residence, and death in the Jahangiri era.",
+            "sourceType": "Persian Historical-Biographical Chronicle"
+          },
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1063 AH / 1653 CE)",
+            "note": "Documents the wider circle of Baba Dawood Khaki and Baba Naseeb-ud-Din Ghazi in southern Kashmir.",
+            "sourceType": "Persian Sufi Tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Records his shrine location in Pampore and Suhrawardi spiritual affiliation.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Aditya Prakashan",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Recitation and commentary on Makhdumi-Suhrawardi litanies (Wird al-Muridin) and daily awrad",
+          "Scrupulous ethical self-accounting (muhasabah) and hospice hospitality for students"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Attested in Waqiat-i Kashmir notices of the Khaki-Ghazi scholarly circle",
+            "name": "Baba Dawood Khaki",
+            "relationship": "Senior Makhdumi scholar-master shaping his early legal-mystical training",
+            "slug": "baba-dawood-khaki"
+          },
+          {
+            "evidenceType": "Documented spiritual fellowship and guidance in early 17th-century southern Kashmir",
+            "name": "Baba Naseeb-ud-Din Ghazi",
+            "relationship": "Principal Suhrawardi mentor and lineage organizer in the Pampore-Bijbehara corridor",
+            "slug": "baba-naseeb-ud-din-ghazi"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Sheikh Hamza Makhdoom -> Baba Dawood Khaki -> Baba Naseeb-ud-Din Ghazi -> Khwaja Masʿud Pampori",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Suhrawardiyya-Makhdumiyya Scholarly Line"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "ʿAlim-i Rabbani",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Trained in the scholarly and contemplative circle of Baba Dawood Khaki and Baba Naseeb-ud-Din Ghazi",
+          "isDisputed": false,
+          "role": "Scholar-Mystic & Regional Teacher",
+          "slug": "suhrawardiyya-makhdumiyya-kashmir"
+        },
+        {
+          "affiliationNote": "Kashmiri Suhrawardi juristic-contemplative tradition",
+          "isDisputed": false,
+          "role": "Initiated Scholar",
+          "slug": "suhrawardiyya"
+        }
+      ],
+      "name": "Khwaja Masʿud Pampori",
+      "originalScriptName": "خواجہ مسعود پامپوری",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (1747)",
+        "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "bijbehara-pampore",
+      "residenceCenters": [
+        "Pampore"
+      ],
+      "shortSummary": "Early seventeenth-century Suhrawardi scholar-mystic of Pampore formed in the Khaki and Ghazi spiritual circle.",
+      "slug": "khwaja-masud-pampori",
+      "teachingCenters": [
+        "Pampore"
+      ],
+      "themes": [
+        "jurisprudence-fiqh",
+        "tazkiyah-purification",
+        "education-knowledge-preservation",
+        "adab-spiritual-etiquette"
+      ],
+      "transmissionNotes": [
+        "Formed in the legal-mystical circle of Baba Dawood Khaki and Baba Naseeb-ud-Din Ghazi",
+        "Transmitted Makhdumi-Suhrawardi ethical texts and Hanafi learning in early Mughal Pampore"
+      ],
+      "transmissionRoleLabel": "Pampore Suhrawardi Scholar-Mystic",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Shaykh Muhammad Muqim Bijbehari",
+        "Baba Muhammad Muqim Suhrawardi",
+        "Mulla Muhammad Muqim Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0571",
+      "biography": "Shaykh Muhammad Muqim Suhrawardi (d. c. 1658) was a seventeenth-century Kashmiri khalifa of Baba Naseeb-ud-Din Ghazi who sustained Suhrawardi khanaqah life across Bijbehara and Srinagar.",
+      "birthPlace": "Southern Kashmir (Bijbehara environs)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Bijbehara / Srinagar, Kashmir",
+      "chronologyNote": "Seventeenth-century Kashmiri Suhrawardi khalifa of Baba Naseeb-ud-Din Ghazi in Bijbehara and Srinagar, chronicled by contemporary fellow-disciple Mishkati (Asrar al-Abrar, 1653) and Dedamari (Waqiat-i Kashmir); birth year unrecorded, died c. 1658 CE at the close of Shah Jahan's reign.",
+      "civilizationalImpacts": [
+        "Preserved Baba Naseeb-ud-Din Ghazi's extensive hospice and langar network in Bijbehara after 1637",
+        "Linked southern Kashmiri Suhrawardi shrine-hospices with mid-17th-century Srinagar scholarly circles"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1658,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Khidmat-i khalq (charitable public service)",
+        "Suhbah wa irshad (spiritual mentorship)",
+        "Dhikr wa awrad (liturgical remembrance)",
+        "Zuhd-i mutawassit (balanced asceticism)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Following the death of Baba Naseeb-ud-Din Ghazi (Abul-Fuqara) in 1637, Shaykh Muhammad Muqim helped sustain the institutional vitality of the Bijbehara Suhrawardi center—one of Kashmir's most active rural-urban hospice complexes—ensuring uninterrupted charitable hospitality (langar), mosque maintenance, and initiatic guidance through the mid-seventeenth century.",
+        "contemporaryRelevance": "Important to historians of Mughal-era Kashmir for tracing the third-generation institutional consolidation of the Makhdumi-Ghazi network documented first-hand by his contemporary fellow-initiate Baba Dawood Mishkati.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Attested in Mishkati's Asrar al-Abrar and Dedamari's Waqiat-i Kashmir",
+            "name": "Bijbehara and Srinagar Suhrawardi initiates",
+            "relationship": "Mid-seventeenth-century disciples guided in the Naseebiyya-Makhdumiyya hospice tradition",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Later compilations occasionally compress the chronology of Baba Naseeb-ud-Din Ghazi's numerous khalifas, but Mishkati's 1653 Asrar al-Abrar provides reliable near-contemporary verification from within the same hospice circle.",
+          "historicalEvidence": "Directly chronicled by his fellow Ghazi-circle scholar Baba Dawood Mishkati in Asrar al-Abrar (compiled 1653) and independently recorded in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir (1747).",
+          "philosophicalCommentary": "Reflects Baba Naseeb-ud-Din Ghazi's distinctive synthesis of sober Suhrawardi lawfulness with Kashmiri Rishi-inspired compassion for the poor (fuqara) and communal charity.",
+          "traditionalNarrative": "Praised in Bijbehara shrine memory for unfailing devotion to his master's tomb-khanaqah, feeding wayfarers during harsh winters, and maintaining nocturnal dhikr assemblies."
+        },
+        "extendedBiography": "Shaykh Muhammad Muqim Suhrawardi was a prominent seventeenth-century custodian of the Kashmiri Suhrawardi-Makhdumi lineage during Mughal rule under Jahangir and Shah Jahan. Chronicled by his contemporary Baba Dawood Mishkati in Asrar al-Abrar and later by Khwaja Muhammad Azam Dedamari in Waqiat-i Kashmir, he received spiritual formation and formal khilafat from Baba Naseeb-ud-Din Ghazi (d. 1637), the great organizer of Suhrawardi hospices and shrine mosques in southern Kashmir.\n\nActive between Baba Naseeb-ud-Din's central hospice center in Bijbehara and Srinagar's scholarly circles, Shaykh Muhammad Muqim directed communal dhikr, moral instruction, and charitable hospitality (langar). Until his death around 1658, he anchored institutional continuity across third-generation Makhdumi networks.",
+        "historicalControversies": "Navigated mid-seventeenth-century Mughal administrative pressures and agrarian famines in Kashmir by mobilizing hospice charity (langar) and moral advocacy for common townspeople and peasants.",
+        "majorTeachings": [
+          "Service to the poor and wayfarers (khidmat-i fuqara) as an essential pillar of the Suhrawardi path",
+          "Fidelity to the liturgical discipline and Sunni ethical rule of Sheikh Hamza and Baba Naseeb-ud-Din",
+          "Spiritual sobriety combining active communal stewardship with inward remembrance"
+        ],
+        "manuscriptsTextualHeritage": "Left no separate authored book; his spiritual biography and role among Baba Naseeb-ud-Din Ghazi's deputies are preserved in Persian manuscripts of Baba Dawood Mishkati's Asrar al-Abrar (1653), Dedamari's Waqiat-i Kashmir (1747), and Khuihami's Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Institutionalization of charitable waqf-langar stewardship as an expression of Suhrawardi spiritual ethics",
+          "Preservation of dialogical harmony between Persianate Suhrawardi orthodoxy and local Kashmiri Rishi ethos"
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1063 AH / 1653 CE), MS Research Library Srinagar",
+            "note": "Contemporary Persian tadhkira written by a fellow disciple of Baba Naseeb-ud-Din Ghazi.",
+            "sourceType": "Contemporary Sufi Tadhkira Manuscript"
+          },
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (1160 AH / 1747 CE)",
+            "note": "Records seventeenth-century khalifas of Baba Naseeb-ud-Din Ghazi in Bijbehara and Srinagar.",
+            "sourceType": "Persian Historical-Biographical Chronicle"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Summarizes the Bijbehara Suhrawardi hospice succession after Baba Naseeb-ud-Din Ghazi.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Mohi-ud-Din Miskin",
+            "publication": "Srinagar (1904; critical scholarly cited edition)",
+            "title": "Tarikh-i Kabir-i Kashmir",
+            "year": "1904"
+          }
+        ],
+        "spiritualPractices": [
+          "Supervision of collective Suhrawardi dhikr halqas and daily khanaqah awrad in Bijbehara",
+          "Charitable langar distribution and forty-day winter retreats (chilla-i kalan)"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Contemporary attestation by fellow disciple Baba Dawood Mishkati in Asrar al-Abrar",
+            "name": "Baba Naseeb-ud-Din Ghazi",
+            "relationship": "Initiating Suhrawardi master who conferred khilafat in Bijbehara",
+            "slug": "baba-naseeb-ud-din-ghazi"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Sheikh Hamza Makhdoom -> Baba Dawood Khaki -> Baba Naseeb-ud-Din Ghazi -> Shaykh Muhammad Muqim Suhrawardi",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Suhrawardiyya-Makhdumiyya (Naseebiyya Branch)"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Khalifa-yi Abul-Fuqara",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Senior seventeenth-century khalifa of Baba Naseeb-ud-Din Ghazi in Bijbehara and Srinagar",
+          "isDisputed": false,
+          "role": "Khalifa & Hospice Custodian",
+          "slug": "suhrawardiyya-makhdumiyya-kashmir"
+        },
+        {
+          "affiliationNote": "Kashmiri Suhrawardi transmission descending from Makhdum Sahib and Khaki",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "suhrawardiyya"
+        }
+      ],
+      "name": "Shaykh Muhammad Muqim Suhrawardi",
+      "originalScriptName": "شیخ محمد مقیم سہروردی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (1747)",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "bijbehara-pampore",
+      "residenceCenters": [
+        "Bijbehara",
+        "Srinagar"
+      ],
+      "shortSummary": "Seventeenth-century Kashmiri Suhrawardi khalifa of Baba Naseeb-ud-Din Ghazi active in Bijbehara and Srinagar.",
+      "slug": "shaykh-muhammad-muqim-bijbehari",
+      "teachingCenters": [
+        "Bijbehara",
+        "Srinagar"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "khanaqah-ribat-institutions",
+        "waqf-langar-hospitality",
+        "contemplation-dhikr"
+      ],
+      "transmissionNotes": [
+        "Deputized directly by Baba Naseeb-ud-Din Ghazi (d. 1637) as a Suhrawardi khalifa",
+        "Sustained the Bijbehara-Srinagar hospice axis documented by Baba Dawood Mishkati"
+      ],
+      "transmissionRoleLabel": "Bijbehara-Srinagar Khalifa of Baba Naseeb-ud-Din Ghazi",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mulla Muhammad Mahdi Kashmiri",
+        "Akhund Mulla Muhammad Mahdi",
+        "Shaykh Muhammad Mahdi Suhrawardi"
+      ],
+      "archiveId": "SSC-MPA-0572",
+      "biography": "Mulla Muhammad Mahdi Suhrawardi (d. c. 1665) was a seventeenth-century Kashmiri Hanafi jurist and Suhrawardi mystic in Srinagar belonging to the spiritual lineage of Baba Naseeb-ud-Din Ghazi.",
+      "birthPlace": "Srinagar, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Seventeenth-century Srinagar jurist and Suhrawardi contemplative in Baba Naseeb-ud-Din Ghazi's spiritual line recorded in Dedamari Waqiat-i Kashmir; birth date unrecorded, died c. 1665 CE in early Aurangzeb-era Srinagar.",
+      "civilizationalImpacts": [
+        "Cemented the alliance between Srinagar's Hanafi madrasa jurists and the Makhdumi-Suhrawardi order",
+        "Preserved classical Persianate ethical and contemplative instruction in mid-17th-century Mughal Srinagar"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/knowledge-systems/epistemology",
+          "label": "Epistemology & Method"
+        }
+      ],
+      "deathYear": 1665,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Tatbiq al-sharia wa al-tariqa (law-path harmony)",
+        "Tazkiyat al-batin (inward moral cleansing)",
+        "Muhasabat al-nafs (conscience examination)",
+        "Adab al-ʿilm (sacred ethics of scholarship)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Mulla Muhammad Mahdi Suhrawardi represented the mature institutional convergence of Srinagar's Sunni juristic establishment and the Suhrawardi-Makhdumi contemplative order during seventeenth-century Mughal rule. Teaching both madrasa students and Sufi initiates, he ensured that urban Islamic jurisprudence in Kashmir remained closely wedded to interior ethical cultivation rather than dry legalism.",
+        "contemporaryRelevance": "Valued in intellectual histories of Mughal Kashmir for illustrating the continuity of Baba Naseeb-ud-Din Ghazi's scholarly Suhrawardi lineage into the early reign of Aurangzeb alongside rising Naqshbandi and Qadiri currents.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Recorded in Dedamari's Waqiat-i Kashmir notices of Srinagar ulama-mashayikh",
+            "name": "Srinagar Hanafi scholars and Suhrawardi disciples",
+            "relationship": "Urban students trained concurrently in fiqh and Makhdumi contemplative practice",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Must not be confused with Shi'i scholars bearing the name Mahdi in Mughal Kashmir; Dedamari explicitly classifies him among orthodox Sunni Hanafi ulama and Suhrawardi affiliates of the Ghazi line.",
+          "historicalEvidence": "Documented in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir (1747), our principal primary source for seventeenth-century Srinagar jurist-mystics, and echoed in Khuihami's Tarikh-i Hasan.",
+          "philosophicalCommentary": "Demonstrates the epistemic stance of the Kashmiri Suhrawardiyya, wherein discursive legal knowledge ('ilm-i zahir) serves as the protective vessel for experiential heart-knowledge ('ilm-i batin).",
+          "traditionalNarrative": "Remembered in Srinagar biographical tradition as an ascetic jurist ('alim-i rabbani) who spent his days resolving legal questions for townspeople and his nights in silent vigil and Quranic meditation."
+        },
+        "extendedBiography": "Mulla Muhammad Mahdi Suhrawardi exemplified the seventeenth-century synthesis of madrasa jurisprudence and sober Suhrawardi mysticism in Mughal Srinagar. Recorded in Khwaja Muhammad Azam Dedamari's eighteenth-century biographical history Waqiat-i Kashmir, he trained in the Islamic legal and theological sciences while taking initiatic affiliation in the Suhrawardi-Makhdumi order descending from Baba Naseeb-ud-Din Ghazi (d. 1637) and his senior Srinagar deputies.\n\nActive in Srinagar during the reigns of Shah Jahan and early Aurangzeb, he taught Hanafi fiqh alongside interior purification (tazkiyah), prophetic adab, and regulated Suhrawardi litanies. His career illustrates the integration of urban Kashmiri ulema into Makhdumi contemplative networks prior to his death around 1665.",
+        "historicalControversies": "Upheld sober, juristically bounded Suhrawardi orthodoxy in mid-seventeenth-century Srinagar amid lively intellectual debates among Qadiri, Naqshbandi, and Akbari mystical circles in Mughal Kashmir.",
+        "majorTeachings": [
+          "Necessity of grounding contemplative states in rigorous Hanafi legal and theological literacy",
+          "Purification of scholarly intention (ikhlas) from careerism, disputation, and courtly ambition",
+          "Daily balance of public teaching, Quranic reflection, and nocturnal Suhrawardi litanies"
+        ],
+        "manuscriptsTextualHeritage": "No standalone authored manuscripts by Mulla Muhammad Mahdi are extant; his scholarly career and initiatic affiliation are preserved in Khwaja Muhammad Azam Dedamari's Waqiat-i Kashmir (1747) and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Vol. III, Asrar al-Akhyar).",
+        "philosophicalContributions": [
+          "Articulation of complementary legal and contemplative epistemology within Mughal Srinagar madrasas",
+          "Sustained transmission of the Khaki-Ghazi normative Suhrawardi curriculum into late 17th-century Kashmir"
+        ],
+        "primarySources": [
+          {
+            "citation": "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (Tarikh-i Azami, 1160 AH / 1747 CE)",
+            "note": "Primary biographical notice of seventeenth-century Srinagar jurists and Suhrawardi contemplatives.",
+            "sourceType": "Persian Historical-Biographical Chronicle"
+          },
+          {
+            "citation": "Baba Naseeb-ud-Din Ghazi, Nurnama (Persian biographical/ethical tradition, Srinagar MSS)",
+            "note": "Foundational spiritual corpus of the Ghazi lineage in which Mulla Muhammad Mahdi was formed.",
+            "sourceType": "Persian Sufi Text"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar",
+            "note": "Compiles notices of Mughal-era Srinagar ulama-sufiya from earlier Persian chronicles.",
+            "sourceType": "Biographical Compendium"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis",
+            "year": "1994"
+          },
+          {
+            "author": "Saiyid Athar Abbas Rizvi",
+            "publication": "Munshiram Manoharlal",
+            "title": "A History of Sufism in India, Vol. II",
+            "year": "1983"
+          }
+        ],
+        "spiritualPractices": [
+          "Regulated Suhrawardi awrad recitations, tahajjud vigils, and meditative Quranic recitation",
+          "Daily conscience examination (muhasabah) combined with ethical teaching in Srinagar madrasas"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Documented lineage affiliation in Dedamari's Waqiat-i Kashmir",
+            "name": "Baba Naseeb-ud-Din Ghazi",
+            "relationship": "Overarching Suhrawardi lineage master of his seventeenth-century initiatic line",
+            "slug": "baba-naseeb-ud-din-ghazi"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Sheikh Hamza Makhdoom -> Baba Dawood Khaki -> Baba Naseeb-ud-Din Ghazi -> Mulla Muhammad Mahdi Suhrawardi",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Suhrawardiyya-Makhdumiyya Urban Jurist-Mystic Line"
+          }
+        ]
+      },
+      "historicalClassification": "religious_scholar",
+      "honorificTitle": "Mulla-yi Arif",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Srinagar jurist-mystic initiated in the spiritual line of Baba Naseeb-ud-Din Ghazi",
+          "isDisputed": false,
+          "role": "Jurist-Mystic & Spiritual Teacher",
+          "slug": "suhrawardiyya-makhdumiyya-kashmir"
+        },
+        {
+          "affiliationNote": "Suhrawardi contemplative chain active among Mughal Srinagar ulema",
+          "isDisputed": false,
+          "role": "Initiated Scholar",
+          "slug": "suhrawardiyya"
+        }
+      ],
+      "name": "Mulla Muhammad Mahdi Suhrawardi",
+      "originalScriptName": "ملا محمد مہدی سہروردی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Khwaja Muhammad Azam Dedamari, Waqiat-i Kashmir (1747)",
+        "Baba Naseeb-ud-Din Ghazi, Nurnama",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Seventeenth-century Srinagar jurist and Suhrawardi contemplative in the spiritual line of Baba Naseeb-ud-Din Ghazi.",
+      "slug": "mulla-muhammad-mahdi-kashmiri",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "jurisprudence-fiqh",
+        "sufi-epistemology",
+        "tazkiyah-purification",
+        "education-knowledge-preservation"
+      ],
+      "transmissionNotes": [
+        "Initiated into the Kashmiri Suhrawardi spiritual line descending from Baba Naseeb-ud-Din Ghazi",
+        "Integrated Hanafi legal scholarship with Makhdumi contemplative ethics in 17th-century Srinagar"
+      ],
+      "transmissionRoleLabel": "Srinagar Hanafi Jurist & Suhrawardi Contemplative",
+      "verificationStatus": "verified"
+    }
+  ]
+}

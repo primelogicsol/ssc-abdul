@@ -912,6 +912,12 @@
         "isDisputed": false,
         "role": "Branch Master & Maritime Patron",
         "slug": "ba-alawiyya"
+      },
+      {
+        "slug": "aydarusiyya",
+        "role": "Eponymous Founder of the Aydarusiyya Branch",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Abu Bakr al-ʿAydarus",

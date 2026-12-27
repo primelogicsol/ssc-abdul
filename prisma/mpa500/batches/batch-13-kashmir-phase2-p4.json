@@ -1,0 +1,960 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Sayyid Ghulam Ali Shah",
+        "Imam Barri's Latifi Successor of Shahdara",
+        "Baba Sahib of Shahdara Sharif"
+      ],
+      "archiveId": "SSC-MPA-0519",
+      "biography": "Eighteenth-century Qadiri-Latifi master who settled at Shahdara Sharif in Rajouri in 1767, establishing the Pir Panjal corridor's premier sanctuary of retreat and open hospitality.",
+      "birthPlace": "Said Kanhaya (Saidpur/Chakwal region, Potohar Plateau)",
+      "birthYear": 1733,
+      "birthYearApprox": false,
+      "burialLocation": "Shahdara Sharif, Thannamandi, Rajouri, Jammu and Kashmir",
+      "chronologyNote": "Born 1733 CE in the Potohar region; migrated across the Pir Panjal foothills to settle at Shahdara Sharif in 1767 CE, where he remained in contemplative retreat until his passing in 1808 CE.",
+      "civilizationalImpacts": [
+        "Established Shahdara Sharif as the principal multi-confessional shrine and waqf-langar center of the Pir Panjal pass",
+        "Integrated Potohar Qadiri-Latifi contemplative discipline into the Pahari, Gojri, and Kashmiri pastoral borderlands",
+        "Fostered peaceful communal coexistence among Muslim, Hindu, and Sikh communities traversing the Mughal road corridor"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1808,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Khalwah (prolonged mountain vigil and solitude)",
+        "Khidmat-i Khalq (universal service to travelers)",
+        "Tawakkul (absolute reliance on Divine providence)",
+        "Dhikr-i Qalbi (inward Qadiri remembrance)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Shahdara Sharif evolved under Baba Ghulam Shah Badshah into a major spiritual and charitable hub along the historic Pir Panjal route linking the Punjab plains with the Kashmir Valley. Its enduring waqf and langar institutions mediated tribal disputes, sheltered mountain travelers, and anchored shared devotional culture across Rajouri and Poonch, later inspiring modern educational endowments in the region.",
+        "contemporaryRelevance": "Remains a living emblem of pluralistic hospitality, ecological mountain retreat, and communal harmony across the Pir Panjal range, drawing diverse pilgrims from Jammu, Kashmir, and northern South Asia.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional shrine waqf records and oral-hagiographical consensus",
+            "name": "Karamatullah Shah and early Shahdara khuddam custodians",
+            "relationship": "Attendant custodians and administrative transmitters of the Shahdara Sharif dargah",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Popular accounts differ slightly on the exact sequence of his stops between Rawalpindi, Saidpur, and Rajouri prior to 1767 CE, as well as the precise nature of his interactions with local Jarral rajas of Rajouri.",
+          "historicalEvidence": "Regional revenue grants, Jarral-era and Dogra-era dargah waqf endowments at Thannamandi-Shahdara, and nineteenth-century Pir Panjal regional histories confirm his settlement around 1767 CE, Qadiri-Latifi affiliation, and death in 1808 CE.",
+          "philosophicalCommentary": "His life exemplifies frontier Qadiri practical mysticism, wherein rigorous ascetic withdrawal (khalwah) directly sustains public ethical hospitality (langar) along an arduous mountain transit corridor.",
+          "traditionalNarrative": "Regional tadhkira and oral traditions recount that Sayyid Abdul Latif Kazimi (Bari Imam) foretold his spiritual station in spiritual vision and directed his family lineage toward the Pir Panjal mountains, where miraculous springs and protection of wayfarers marked his sanctuary."
+        },
+        "extendedBiography": "Sayyid Ghulam Ali Shah, revered across the western Himalayas as Baba Ghulam Shah Badshah, was born in 1733 CE into a devout Sayyid family of Said Kanhaya in the Potohar plateau linked to the Qadiri-Latifi spiritual stream of Shah Abdul Latif Kazimi (Bari Imam). Trained from youth in ascetic vigil, Quranic devotion, and Qadiri remembrance under his father Sayyid Muhammad Idris and regional Latifi elders, he journeyed northward along the sub-Himalayan foothills before settling permanently in 1767 CE at Shahdara near Thannamandi in Rajouri, commanding a key spur of the historic Mughal road over the Pir Panjal pass.\\n\\nFor over four decades until his death in 1808 CE, he maintained prolonged contemplative retreats while organizing an open langar kitchen that fed transhumant Gujjar-Bakarwal pastoralists, Kashmiri merchants, and local villagers regardless of creed. Supported by land endowments recognized by the Jarral rulers of Rajouri and later regional authorities, his khanqah became the spiritual heart of the Pir Panjal borderlands.",
+        "historicalControversies": "No doctrinal controversies attached to his ministry; minor historical discussions concern chronological harmonizing between his lifetime (1733–1808) and the earlier lifetime of Shah Abdul Latif Bari Imam (d. 1705), indicating Uwaysi/familial Latifi transmission rather than direct physical contemporaneity.",
+        "majorTeachings": [
+          "Authentic spiritual retreat bears fruit in unconditional generosity and nourishment for all creatures",
+          "Detachment from worldly power preserves the moral independence of the Sufi sanctuary",
+          "Inward remembrance of God (dhikr) purifies the heart amid austere simplicity"
+        ],
+        "manuscriptsTextualHeritage": "Baba Ghulam Shah Badshah left no authored treatises; his spiritual counsels survive through Persian and Urdu shrine chronicles of Rajouri, waqf sanads (endowment deeds) preserved at Shahdara Sharif, and regional Pahari-Gojri devotional narratives.",
+        "philosophicalContributions": [
+          "Demonstrated an ethic of frontier hospitality uniting rigorous solitary asceticism with civic welfare along mountain trade routes",
+          "Modelled trans-sectarian spiritual authority grounded in service (khidmat) rather than scholastic polemic"
+        ],
+        "primarySources": [
+          {
+            "citation": "Persian and Dogra-period Waqf Sanads and Shrine Registers of Dargah Shahdara Sharif, Rajouri (18th–19th centuries)",
+            "note": "Documenting land grants, custodian succession, and langar administration at Thannamandi-Shahdara.",
+            "sourceType": "Archival Waqf Documents"
+          },
+          {
+            "citation": "Narsingh Das Nargis, Tarikh-i Jadid Jammu wa Kashmir / Rajouri regional Persian-Urdu chronicles",
+            "note": "Preserves regional historical traditions on Jarral-era Rajouri and the establishment of Shahdara Sharif.",
+            "sourceType": "Regional Historical Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Himalayan and Central Asian Studies / Journal of Punjab Studies",
+            "title": "Shared Hindu-Muslim Shrines in Jammu and Kashmir: Baba Ghulam Shah Badshah of Shahdara Sharif",
+            "year": "2004"
+          },
+          {
+            "author": "K. D. Maini",
+            "publication": "Gulshan Books, Srinagar",
+            "title": "Pir Panjal: History, Culture and Spiritual Heritage of Poonch and Rajouri",
+            "year": "2012"
+          }
+        ],
+        "spiritualPractices": [
+          "Extended forty-day and multi-year khalwah retreats in highland forest seclusion",
+          "Continuous Qadiri dhikr paired with daily supervision of open langar hospitality"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Familial Qadiri-Latifi silsila tradition",
+            "name": "Sayyid Muhammad Idris Shah",
+            "relationship": "Father and primary early initiator into the Qadiriyya lineage",
+            "slug": null
+          },
+          {
+            "evidenceType": "Traditional Uwaysi-Latifi lineage attribution",
+            "name": "Shah Abdul Latif Kazimi (Bari Imam)",
+            "relationship": "Eponymous Qadiri-Latifi spiritual exemplar guiding his family's mystical orientation",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Qadiri-Latifi lineage transmitted from Potohar through Sayyid Muhammad Idris to Baba Ghulam Shah Badshah at Shahdara Sharif, continuing via shrine Sajjada Nashins and regional khalifas.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya (Latifiyya-Potohar / Pir Panjal branch)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Badshah-i Pir Panjal (Spiritual Sovereign of the Pir Panjal)",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Qadiri-Latifi branch linking the Potohar plateau with the Rajouri-Poonch Pir Panjal corridor",
+          "isDisputed": false,
+          "role": "Principal Regional Master",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Baba Ghulam Shah Badshah (Sayyid Ghulam Ali Shah)",
+      "originalScriptName": "بابا غلام شاہ بادشاہ (سید غلام علی شاہ)",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Waqf Sanads of Dargah Shahdara Sharif (Rajouri)",
+        "Regional Persian-Urdu Chronicles of Rajouri and Poonch"
+      ],
+      "regionSlug": "pir-panjal-rajouri-poonch",
+      "residenceCenters": [
+        "Said Kanhaya (Potohar)",
+        "Shahdara Sharif (Rajouri)"
+      ],
+      "shortSummary": "Paramount Qadiri-Latifi saint of Shahdara Sharif who anchored spiritual retreat and hospitality in the Pir Panjal hills.",
+      "slug": "baba-ghulam-shah-badshah",
+      "teachingCenters": [
+        "Shahdara Sharif (Thannamandi, Rajouri)"
+      ],
+      "themes": [
+        "waqf-langar-hospitality",
+        "khalwah-spiritual-retreat",
+        "asceticism-renunciation",
+        "sabr-rida-tawakkul"
+      ],
+      "transmissionNotes": [
+        "Transmitted the Potohar Qadiri-Latifi spiritual discipline into the Pir Panjal highlands from 1767 CE.",
+        "Anchored institutional waqf-langar stewardship at Shahdara Sharif on the Kashmir-Punjab mountain pass."
+      ],
+      "transmissionRoleLabel": "Qadiri-Latifi Frontier Sanctuary Master",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Gursai Wali",
+        "Mian Miran Bakhsh of Mendhar",
+        "Sain Miran Bakhsh Qadiri"
+      ],
+      "archiveId": "SSC-MPA-0520",
+      "biography": "Nineteenth-century Qadiri mystic and vernacular poet of Gursai in Mendhar, Poonch, celebrated for composing luminous Pahari-Gojri-Punjabi kafis on divine longing and self-effacement.",
+      "birthPlace": "Gursai (Mendhar Tehsil, Poonch, Pir Panjal region)",
+      "birthYear": 1830,
+      "birthYearApprox": true,
+      "burialLocation": "Gursai Sharif, Mendhar, Poonch, Jammu and Kashmir",
+      "chronologyNote": "Born ca. 1830 CE in the Mendhar valley of Poonch and active throughout the late nineteenth and early twentieth centuries until his death in 1919 CE.",
+      "civilizationalImpacts": [
+        "Elevated Pahari-Pothohari and Gojri-inflected Punjabi kafi verse into a major vehicle of Qadiri Sufi pedagogy in Poonch",
+        "Cultivated shared devotional singing assemblies bridging agrarian and pastoral communities across the Mendhar valley"
+      ],
+      "connectedModules": [
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        }
+      ],
+      "deathYear": 1919,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Ishq-i Haqiqi (transformative love of the Divine)",
+        "Fana-yi Nafs (dissolution of egoic pride)",
+        "Vernacular kafi as contemplative dhikr",
+        "Adab and humility toward the spiritual guide"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authenticated manuscript and printed diwan tradition",
+            "genre": "Vernacular Mystical Poetry (Kafi and Si-Harfi)",
+            "note": "Collection of Pahari-Punjabi-Gojri mystical lyrics, kafis, and acrostic si-harfis preserved by disciples in Poonch and later published in Urdu/Shahmukhi and Gurmukhi editions.",
+            "originalTitle": "کلام سائیں میراں بخش (کافیاں و سی حرفیاں)",
+            "title": "Kalam-i Sain Miran Bakhsh (Kafiyan wa Si-Harfiyan)"
+          }
+        ],
+        "civilizationalInfluence": "Sain Miran Bakhsh shaped the vernacular literary consciousness of the Poonch-Rajouri highlands, showing that profound Qadiri metaphysics could be sung in the everyday Pahari and Gojri idioms of hill cultivators and nomads. His verses remain a foundational pillar of Pir Panjal mystical literature alongside Mian Muhammad Bakhsh of Khari Sharif.",
+        "contemporaryRelevance": "His kafis and si-harfis continue to be recited at urs gatherings, folk-Sufi assemblies, and regional literary forums across Poonch, Rajouri, and the wider Pahari-speaking diaspora.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Manuscript colophons and Gursai shrine succession records",
+            "name": "Regional Qadiri khalifas and kafi reciters of Mendhar and Poonch",
+            "relationship": "Initiated disciples and scribes who compiled and transmitted his vernacular kalam",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Oral recensions of several kafis exhibit dialectal shifts between Pahari, Pothohari, Gojri, and central Punjabi depending on the scribal or oral performance milieu.",
+          "historicalEvidence": "Dated death records (1919 CE), shrine inscriptions at Gursai (Mendhar), and early twentieth-century Shahmukhi manuscript copies of his *Si-Harfi* and *Kafiyan* establish his historical career and literary corpus.",
+          "philosophicalCommentary": "His poetics translate classical Ibn Arabi-inflected Qadiri themes of divine immanence, transient mortality, and love-longing into rural symbols of spinning wheels, mountain torrents, and seasonal separation.",
+          "traditionalNarrative": "Local hagiography in Mendhar celebrates him as 'Gursai Wali,' recounting his lifelong austerity, nocturnal weeping in remembrance of God, and spontaneous composition of ecstatic lyrics during states of spiritual absorption."
+        },
+        "extendedBiography": "Sain Miran Bakhsh, widely venerated as Gursai Wali, was born around 1830 CE in the highland village of Gursai in Mendhar tehsil of Poonch within the Pir Panjal range. Initiated into the Qadiriyya order, which flourished across the Poonch-Rajouri and Mirpur-Potohar hills during the nineteenth century, he combined strict personal asceticism and Sharia-grounded piety with deep immersion in the vernacular Sufi poetic tradition exemplified by Bullhe Shah, Hashim Shah, and his regional contemporary Mian Muhammad Bakhsh.\\n\\nResiding at Gursai until his passing in 1919 CE, Sain Miran Bakhsh composed moving kafis, dohras, and acrostic si-harfi poems in a rich Pahari-Punjabi-Gojri register. Using homely pastoral metaphors of highland travel, weaving, and separation, his verse taught inner purification, remembrance of death, and ardent love (ishq) for the Beloved, anchoring a durable devotional culture across Poonch.",
+        "historicalControversies": "None of doctrinal nature; philological scholarship primarily addresses the standardization of oral Pahari variants in printed Urdu-script editions of his kalam.",
+        "majorTeachings": [
+          "Worldly status is fleeting; only love of God and service to humanity endure beyond the grave",
+          "Purification of the lower self (tazkiyat al-nafs) requires sincere fidelity to a realized murshid",
+          "Sacred truth speaks directly to the heart through humble mother-tongue verse"
+        ],
+        "manuscriptsTextualHeritage": "His poetic corpus survived in early twentieth-century Shahmukhi/Persian-script notebooks copied by disciples in Mendhar and Poonch, subsequently edited and published by regional academies including the Jammu and Kashmir Academy of Art, Culture and Languages.",
+        "philosophicalContributions": [
+          "Articulated Qadiri contemplative psychology and ethics of mortality within the Pahari-Gojri vernacular poetic idiom",
+          "Bridged classical Persianate Sufi imagery with western Himalayan pastoral and agrarian lived experience"
+        ],
+        "primarySources": [
+          {
+            "citation": "Kalam-i Sain Miran Bakhsh Gursai (Shahmukhi/Urdu-script manuscripts and JKAACL regional editions, Poonch/Jammu)",
+            "note": "Primary textual witness to his kafis, si-harfis, and devotional lyrics.",
+            "sourceType": "Authored Poetic Corpus"
+          },
+          {
+            "citation": "Dargah Gursai Sharif Epigraphic and Urs Records, Mendhar, Poonch (early 20th century)",
+            "note": "Attests his death in 1919 CE and Qadiri shrine lineage in Mendhar.",
+            "sourceType": "Epigraphic and Shrine Archive"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Jammu and Kashmir Academy of Art, Culture and Languages (ed. Pahari/Gojri Section)",
+            "publication": "JKAACL, Srinagar / Jammu",
+            "title": "Pahari Adab te Sufi Shairi: Sain Miran Bakhsh Gursai Compilations",
+            "year": "1998"
+          },
+          {
+            "author": "K. D. Maini",
+            "publication": "Gulshan Books, Srinagar",
+            "title": "Poonch: The Battlefield of Kashmir and Its Cultural-Sufi Heritage",
+            "year": "2010"
+          }
+        ],
+        "spiritualPractices": [
+          "Chanted recitation of vernacular kafis and si-harfis in contemplative Qadiri gatherings",
+          "Nocturnal dhikr vigils and austere hospitality at his Gursai takiya"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Qadiri silsila attestation in Poonch tadhkiras",
+            "name": "Qadiri elders of the Poonch-Potohar spiritual network",
+            "relationship": "Initiatic masters in the nineteenth-century Qadiriyya lineage of the Pir Panjal foothills",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Nineteenth-century Qadiri initiatic and poetic transmission across the Poonch-Mendhar hills centered on Sain Miran Bakhsh at Gursai Sharif.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya (Pir Panjal / Poonch branch)"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Gursai Wali (Saint of Gursai)",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Nineteenth-century Pir Panjal Qadiri contemplative and vernacular poetic circle",
+          "isDisputed": false,
+          "role": "Initiated Master and Vernacular Poet",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Sain Miran Bakhsh (Gursai Wali)",
+      "originalScriptName": "سائیں میراں بخش گرسائی والی",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Kalam-i Sain Miran Bakhsh (Kafiyan wa Si-Harfiyan)",
+        "Gursai Sharif Shrine Epigraphic and Urs Records (Mendhar)"
+      ],
+      "regionSlug": "pir-panjal-rajouri-poonch",
+      "residenceCenters": [
+        "Gursai (Mendhar, Poonch)"
+      ],
+      "shortSummary": "Qadiri Sufi saint and Pahari-Gojri-Punjabi kafi poet of Mendhar whose lyrics shaped Pir Panjal devotional culture.",
+      "slug": "sain-miran-bakhsh-gursai",
+      "teachingCenters": [
+        "Gursai Sharif (Mendhar, Poonch)"
+      ],
+      "themes": [
+        "vernacular-mystical-literature",
+        "divine-love-devotion",
+        "poetry-artistic-expression",
+        "tazkiyah-purification"
+      ],
+      "transmissionNotes": [
+        "Composed foundational Pahari-Gojri-Punjabi kafis and si-harfis transmitting Qadiri teachings in Poonch.",
+        "Anchored the Gursai Sharif devotional center in Mendhar until his passing in 1919 CE."
+      ],
+      "transmissionRoleLabel": "Qadiri Vernacular Poet-Saint of Poonch",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Sayyid Qutb-i-Alam",
+        "Pir Mitha Sahib of Jammu"
+      ],
+      "archiveId": "SSC-MPA-0521",
+      "biography": "Fifteenth-century Sufi master of the Tawi-Chenab foothills in Jammu renowned for his gentle speech, egalitarian hospitality, and documented spiritual amity with Nath Yogi Ajaib Dev.",
+      "birthPlace": "Sabzawar / Persianate borderlands (migrated via Punjab to the Tawi-Chenab foothills)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Pir Mitha Mohalla, Old Jammu (overlooking the Tawi valley)",
+      "chronologyNote": "Fifteenth-century Sufi saint of the Tawi-Chenab foothills in Jammu celebrated for egalitarian hospitality, simple sweetness of speech, and interfaith friendship with Yogi Ajaib Dev; died ca. 1476 CE during the reign of Raja Ajaib Dev of Jammu.",
+      "civilizationalImpacts": [
+        "Established one of the earliest enduring Muslim spiritual sanctuaries and open kitchens in the Tawi-Chenab foothills",
+        "Pioneered peaceful Sufi-Nath Yogi dialogue through his celebrated friendship with Raja/Yogi Ajaib Dev and Peer Kho circles"
+      ],
+      "connectedModules": [
+        {
+          "href": "/dialogues",
+          "label": "Scholarly Dialogues"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/periods",
+          "label": "Historical Periods"
+        }
+      ],
+      "deathYear": 1476,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Shirin-Kalami (sweetness and gentleness of speech)",
+        "Sulh wa Muhabbat (amity across religious boundaries)",
+        "Sabr wa Qana'at (contentment with minimal sustenance)",
+        "Khidmat-i Khalq (caste-free hospitality to the poor)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Pir Mitha's sanctuary gave its name to the historic Pir Mitha quarter of Old Jammu and established an enduring model of Hindu-Muslim spiritual convivencia along the Tawi-Chenab foothills. For centuries, both Muslim and Hindu devotees—including Nath Kanphata yogis from nearby Peer Kho—maintained reciprocal ceremonial courtesies between the two shrines.",
+        "contemporaryRelevance": "Stands as a foundational historical symbol of interfaith respect, gentle persuasion without coercion, and shared civic sacred geography in the Jammu and Chenab foothill region.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional tadhkira and dargah custodian genealogy",
+            "name": "Early khuddam and Sufi companions of Pir Mitha Mohalla",
+            "relationship": "Custodians who maintained his takiya and reciprocal shrine customs in Old Jammu",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Later accounts variously link his initiatic background to Suhrawardi circles of Multan/Punjab or early Qadiri-Sayyid networks, reflecting the fluid multi-lineage milieu of fifteenth-century north-west India.",
+          "historicalEvidence": "Jammu dynastic chronicles (*Rajdarshani* by Ganesh Das Badehra) and regional shrine records place Pir Mitha (Sayyid Qutb-i-Alam) in fifteenth-century Jammu contemporaneous with the Dev dynasty ruler Ajaib Dev (r. mid-to-late 15th century, ca. 1476 CE).",
+          "philosophicalCommentary": "His sobriquet 'Mitha' ('the Sweet-Spoken' or one content with a pinch of raw sugar) encapsulates an ethical mysticism in which everyday courtesy (husn-i khulq) serves as the primary testimony to Divine mercy.",
+          "traditionalNarrative": "Local tradition relates that he accepted nothing from wealthy patrons beyond a tiny morsel of sugar (*mitha*), greeted outcastes and rulers alike with sweet benedictions, and engaged in respectful contemplative exchanges with Yogi/Raja Ajaib Dev and the ascetics of Peer Kho cave."
+        },
+        "extendedBiography": "Sayyid Qutb-i-Alam, universally remembered in the Tawi-Chenab sub-Himalayan foothills as Pir Mitha, arrived in Jammu during the fifteenth century after journeying through the Suhrawardi and Qadiri centers of Punjab. Settling on a ridge overlooking the Tawi river during the rule of Raja Ajaib Dev of the Dev dynasty, he lived in extreme material simplicity, refusing royal stipends and welcoming low-caste artisans, wanderers, and townsfolk into his modest retreat.\\n\\nRegional chronicles including Ganesh Das Badehra's *Rajdarshani* record that his gentle demeanor and luminous speech earned him the affectionate title 'Pir Mitha' and inspired a deep spiritual friendship with Ajaib Dev and local Nath yogis associated with the Peer Kho cave sanctuary. Passing away around 1476 CE, he bequeathed a durable heritage of interfaith amity and egalitarian hospitality across the Tawi-Chenab belt.",
+        "historicalControversies": "No theological controversies; historical scholarship distinguishes verified fifteenth-century Dev-dynasty synchronisms recorded in *Rajdarshani* from later folkloric miracle tales linking him with distant saints across centuries.",
+        "majorTeachings": [
+          "Gentleness of tongue and humility of heart unlock doors closed to argument and force",
+          "True poverty (faqr) accepts no patronage that compromises egalitarian care for the marginalized",
+          "Respectful dialogue with ascetics of other traditions honors the universal Creator"
+        ],
+        "manuscriptsTextualHeritage": "Pir Mitha left no written works; his biography is preserved in Persian regional historiography—most notably Ganesh Das Badehra's nineteenth-century Persian chronicle *Rajdarshani*—and dargah traditions of Old Jammu.",
+        "philosophicalContributions": [
+          "Embodied practical Sufi-Yogi dialogical coexistence in the western Himalayan foothills prior to Mughal imperial rule",
+          "Translated Sufi ethics of futuwwah and adab into vernacular social egalitarianism across caste lines"
+        ],
+        "primarySources": [
+          {
+            "citation": "Ganesh Das Badehra, Rajdarshani (Persian chronicle of Jammu rulers, completed 1847 CE)",
+            "note": "Primary Persian historical chronicle documenting Pir Mitha's presence in Jammu during the era of Raja Ajaib Dev.",
+            "sourceType": "Persian Regional Chronicle"
+          },
+          {
+            "citation": "Dargah Pir Mitha Custodial Traditions and Waqf Records, Old Jammu",
+            "note": "Preserves shrine genealogy and customary exchanges with the neighboring Nath Yogi monastery of Peer Kho.",
+            "sourceType": "Shrine Archival Tradition"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Sukhdev Singh Charak (trans. & annot.)",
+            "publication": "Jay Kay Book House, Jammu",
+            "title": "Rajdarshani: A Persian History of North-Western India from Earliest Times to A.D. 1847 by Ganesh Das Badehra",
+            "year": "1991"
+          },
+          {
+            "author": "Jigar Mohammed",
+            "publication": "Proceedings of the Indian History Congress / Regional Studies on Jammu Sufism",
+            "title": "Sufi Shrines and Composite Culture in the Jammu Region",
+            "year": "2007"
+          }
+        ],
+        "spiritualPractices": [
+          "Fasting sustained on minimal water and raw sugar alongside continuous dhikr",
+          "Open suhbah (spiritual companionship) welcoming Muslim seekers, Hindu townsfolk, and Nath yogis"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional hagiographical consensus linking him to Punjab Sufi centers",
+            "name": "Fifteenth-century Suhrawardi-Qadiri masters of Punjab and Multan",
+            "relationship": "Initiatic preceptors prior to his settlement in the Tawi-Chenab foothills",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Fifteenth-century Suhrawardi-Qadiri frontier mission extending from the Punjab river plains into the Tawi-Chenab foothills at Jammu.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Suhrawardiyya and early regional Qadiriyya attribution"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Qutb-i-Alam / Pir Mitha (The Sweet-Spoken Saint)",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Early Punjab-to-Jammu foothill Suhrawardi ascetic milieu",
+          "isDisputed": false,
+          "role": "Frontier Spiritual Master",
+          "slug": "suhrawardiyya"
+        },
+        {
+          "affiliationNote": "Traditional Sayyid-Qadiri attribution preserved in Jammu dargah accounts",
+          "isDisputed": true,
+          "role": "Retrospective Attribution",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Pir Mitha (Sayyid Qutb-i-Alam)",
+      "originalScriptName": "پیر مٹھا (سید قطب عالم)",
+      "periodSlug": "metaphysical-philosophical-expansion",
+      "primarySourcesBrief": [
+        "Ganesh Das Badehra, Rajdarshani (Persian Chronicle)",
+        "Dargah Pir Mitha Shrine Traditions (Old Jammu)"
+      ],
+      "regionSlug": "kishtwar-chenab",
+      "residenceCenters": [
+        "Old Jammu (Tawi-Chenab Foothills)"
+      ],
+      "shortSummary": "Fifteenth-century Sufi saint of the Tawi-Chenab foothills celebrated for gentle speech and Hindu-Muslim spiritual amity.",
+      "slug": "pir-mitha-jammu",
+      "teachingCenters": [
+        "Pir Mitha Takiya (Jammu)"
+      ],
+      "themes": [
+        "interfaith-dialogue",
+        "waqf-langar-hospitality",
+        "adab-spiritual-etiquette",
+        "asceticism-renunciation"
+      ],
+      "transmissionNotes": [
+        "Established an early Sufi center in fifteenth-century Jammu contemporaneous with Raja Ajaib Dev.",
+        "Documented in Ganesh Das Badehra's Persian chronicle Rajdarshani for interfaith amity with Nath yogis."
+      ],
+      "transmissionRoleLabel": "Pioneer Frontier Saint of the Tawi-Chenab Foothills",
+      "verificationStatus": "verified_with_disputed_elements"
+    },
+    {
+      "alternateNames": [
+        "Sayyid Muhammad Akhyar-ud-Din Baghdadi",
+        "Hazrat Shah Akhyar-ud-Din Wali of Kishtwar"
+      ],
+      "archiveId": "SSC-MPA-0522",
+      "biography": "Late seventeenth- and early eighteenth-century Qadiri lineage custodian of Kishtwar who institutionalized his father Shah Farid-ud-Din Baghdadi's khanqah and charitable langar across the Chenab valley.",
+      "birthPlace": "Kishtwar / Baghdadi Sayyid family migrating via Agra and Kashmir to Kishtwar",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Ziyarat Shah Farid-ud-Din Complex, Kishtwar, Chenab Valley, Jammu and Kashmir",
+      "chronologyNote": "Son of Shah Muhammad Fariduddin Baghdadi and brother of Shah Asrar-ud-Din Wali; consolidated the Kishtwar Qadiri khanqah and charitable langar in the Chenab valley until his passing ca. 1715 CE.",
+      "civilizationalImpacts": [
+        "Consolidated the institutional Qadiri khanqah, mosque circles, and public langar in Kishtwar after Shah Farid-ud-Din's passing",
+        "Stabilized Qadiri silsila transmission and Islamic ethical education across the upper Chenab and Marwah-Doda valleys"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1715,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Amanat-i Silsila (faithful custodianship of the Qadiri path)",
+        "Suhbah and Sharia-aligned Qadiri sobriety",
+        "Waqf-langar stewardship for mountain communities",
+        "Dhikr-i Jahr wa Khafi (balanced Qadiri remembrance)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "While his father Shah Farid-ud-Din Baghdadi introduced the Qadiriyya order to Kishtwar and his younger brother Shah Asrar-ud-Din became renowned for early ecstatic sanctity, Shah Akhyar-ud-Din provided the indispensable organizational continuity that turned a charismatic mission into the permanent institutional anchor of Chenab-valley Islam.",
+        "contemporaryRelevance": "Venerated alongside his father within the central Kishtwar shrine mausoleum, his legacy endures through the town's historic Qadiri waqf institutions, annual urs commemorations, and cross-communal reverence in the Chenab valley.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Kishtwar Qadiri silsila charts and Persian shrine chronicles",
+            "name": "Sayyid Anwar-ud-Din and Qadiri khalifas of Kishtwar and Bhaderwah-Doda",
+            "relationship": "Familial and regional Qadiri successors in the Chenab valley",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Minor chronological variations exist in local Persian genealogies regarding whether he was born shortly before or immediately after Shah Farid-ud-Din Baghdadi's arrival in Kishtwar in 1664 CE.",
+          "historicalEvidence": "Persian tadhkiras of Kashmir and Kishtwar—including Pir Ghulam Hasan Khuihami's *Tarikh-i Hasan*, *Tazkira-i Sadat-i Kishtwar*, and shrine inscriptions inside the Kishtwar mausoleum—confirm his role as son and successor of Shah Farid-ud-Din Baghdadi (d. 1692 CE) and brother of Shah Asrar-ud-Din (d. 1685 CE), passing away ca. 1715 CE.",
+          "philosophicalCommentary": "Represents the classic second-generation Sufi custodian (*sajjada-nashin*) who harmonizes charismatic sanctity with durable legal, pedagogical, and charitable institutions in an alpine frontier society.",
+          "traditionalNarrative": "Kishtwar hagiography recounts his patient fortitude after the early passing of his saintly brother Shah Asrar-ud-Din and his aged father, crediting his prayers and prudent stewardship with sustaining Kishtwar's poor through harsh mountain winters."
+        },
+        "extendedBiography": "Sayyid Shah Akhyar-ud-Din Baghdadi was the eldest surviving successor of the illustrious Baghdadi Qadiri master Shah Muhammad Farid-ud-Din Baghdadi (d. 1692 CE), who arrived in Kishtwar in 1664 CE during the reign of Raja Jaya Singh (later Bakhtiyar Khan), and the brother of the beloved youth-saint Shah Asrar-ud-Din Wali (d. 1685 CE). Trained directly by his father in Qadiri spiritual discipline, Quranic sciences, and ethical jurisprudence, he assumed leadership of the Kishtwar khanqah during a pivotal era of social transformation in the Chenab valley.\\n\\nFor more than two decades until his death around 1715 CE, Shah Akhyar-ud-Din consolidated the Qadiri silsila network across Kishtwar, Doda, and Bhaderwah. He formalized the endowment-supported langar kitchen, trained local imams and Qadiri initiates, and preserved cordial relations across Kishtwar's diverse mountain society, resting beside his father in the main Kishtwar ziyarat.",
+        "historicalControversies": "None recorded; regional historical works uniformly emphasize his sober institutional leadership and fidelity to his father's Qadiri rule.",
+        "majorTeachings": [
+          "Enduring spiritual renewal depends on coupling inward dhikr with reliable communal service and education",
+          "Stewardship of a saintly lineage is a moral trust (amanat) requiring humility rather than hereditary pride",
+          "Hospitality in harsh mountain terrain is an essential obligation of the khanqah"
+        ],
+        "manuscriptsTextualHeritage": "Left no independent treatises; his succession certificates, family shajara (genealogical scroll), and biographical notices survive in Kishtwar shrine archives, *Tarikh-i Kishtwar*, and Pir Ghulam Hasan Khuihami's *Tarikh-i Hasan*.",
+        "philosophicalContributions": [
+          "Institutionalized sober Qadiri pedagogy and khanqah governance in the eastern alpine Chenab region",
+          "Integrated Sayyid-Baghdadi Qadiri transmission into indigenous Kishtwari-Kashmiri devotional life"
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III (Tadhkirat al-Awliya-i Kashmir)",
+            "note": "Records the Baghdadi Qadiri family of Kishtwar—Shah Farid-ud-Din, Shah Asrar-ud-Din, and Shah Akhyar-ud-Din.",
+            "sourceType": "Persian Tadhkira and History"
+          },
+          {
+            "citation": "Ishrat Kashmiri / Shiv Ji Dhar, Tarikh-i Kishtwar and Sadat-i Baghdadi Shajara Manuscripts (Kishtwar)",
+            "note": "Local Persian-Urdu historical accounts and shrine genealogical charters of the Kishtwar mausoleum.",
+            "sourceType": "Regional Chronicle and Shajara"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Gulshan Books, Srinagar",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century (with notes on later Qadiri extensions)",
+            "year": "2003"
+          },
+          {
+            "author": "D. C. Sharma",
+            "publication": "Jay Kay Book House, Jammu",
+            "title": "History and Culture of Kishtwar",
+            "year": "1995"
+          }
+        ],
+        "spiritualPractices": [
+          "Congregational and silent Qadiri dhikr circles in the Kishtwar khanqah",
+          "Supervision of daily waqf-langar distribution and spiritual counseling (suhbah)"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Historically attested father-to-son initiation and khilafat in Persian tadhkiras",
+            "name": "Shah Muhammad Farid-ud-Din Baghdadi",
+            "relationship": "Father, primary Qadiri shaykh, and founder of the Kishtwar Qadiri center",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Baghdadi Qadiri silsila transmitted directly from Shaykh Abdul Qadir Jilani's descendants through Shah Farid-ud-Din Baghdadi to Shah Akhyar-ud-Din in Kishtwar.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Qadiriyya (Baghdadi-Kishtwar branch)"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Hazrat Shah Akhyar-ud-Din Wali",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Custodian and second-generation consolidator of the Baghdadi Qadiri center in Kishtwar",
+          "isDisputed": false,
+          "role": "Lineage Custodian and Sajjada-Nashin",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Shah Akhyar-ud-Din Baghdadi",
+      "originalScriptName": "شاہ اخیار الدین بغدادی کشتواڑی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)",
+        "Tarikh-i Kishtwar & Sadat-i Kishtwar Shajara Manuscripts"
+      ],
+      "regionSlug": "kishtwar-chenab",
+      "residenceCenters": [
+        "Kishtwar (Chenab Valley)"
+      ],
+      "shortSummary": "Qadiri lineage custodian of Kishtwar who institutionalized Shah Farid-ud-Din Baghdadi's khanqah and Chenab valley langar.",
+      "slug": "shah-akhyar-ud-din-kishtwar",
+      "teachingCenters": [
+        "Khanqah-i Faridiyya (Kishtwar)"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "waqf-langar-hospitality",
+        "khanaqah-ribat-institutions",
+        "spiritual-authority-shaykhhood"
+      ],
+      "transmissionNotes": [
+        "Succeeded his father Shah Farid-ud-Din Baghdadi (d. 1692) as principal Qadiri custodian in Kishtwar.",
+        "Consolidated Qadiri khilafat networks and waqf-langar charity across the Chenab valley until ca. 1715 CE."
+      ],
+      "transmissionRoleLabel": "Qadiri Khanqah Consolidator of Kishtwar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mir Sayyid Qasim Shah Bukhari",
+        "Hazrat Qasim Shah Kreeri",
+        "Mir Qasim Bukhari of Kreeri Sharif"
+      ],
+      "archiveId": "SSC-MPA-0523",
+      "biography": "North Kashmiri Qadiri-Kubrawi scholar-custodian of Kreeri in Baramulla who nurtured Persian religious scholarship and Kashmiri devotional poetry circles during the Afghan-Sikh transition.",
+      "birthPlace": "Kreeri / North Kashmir Bukhari Sayyid milieu (Baramulla region)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Kreeri Sharif, Baramulla District, Kashmir Valley",
+      "chronologyNote": "Eighteenth- to nineteenth-century north Kashmiri Qadiri-Kubrawi scholar-custodian of Kreeri in Baramulla, associated with Persian and Kashmiri devotional teaching circles; died ca. 1845 CE near the close of Sikh rule in Kashmir.",
+      "civilizationalImpacts": [
+        "Sustained Kreeri in Baramulla as a vital center of Persianate religious learning and Kashmiri na'tiya devotion",
+        "Preserved dual Qadiri and Hamadani-Kubrawi contemplative pedagogy in north Kashmir during political upheaval"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        },
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        }
+      ],
+      "deathYear": 1845,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Prophetic devotion (Hubb-i Rasul and Na't)",
+        "Synthesis of Qadiri and Kubrawi litanies",
+        "Ilm wa Amal (union of sacred scholarship and practice)",
+        "Suhbah as moral refuge during social hardship"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "By anchoring a disciplined teaching circle at Kreeri—already hallowed by local Kubrawi-Qadiri elders and later celebrated for poet-scholars such as Maulvi Siddiqullah—Mir Sayyid Qasim Shah Bukhari helped make Kreeri one of rural north Kashmir's richest hubs of Persianate literacy and Kashmiri devotional verse.",
+        "contemporaryRelevance": "Remembered in Baramulla and Kreeri's scholarly-shrine memory as an exemplar of rural intellectual resilience, combining classical Arabic-Persian learning with vernacular Kashmiri Prophetic devotion.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "North Kashmiri tadhkira and Kreeri family-scholarly chains",
+            "name": "Bukhari Sayyid scholars and Kashmiri na't-reciting circles of Kreeri and Pattan-Baramulla",
+            "relationship": "Students and regional successors in north Kashmir's Qadiri-Kubrawi networks",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Local accounts occasionally conflate several generations of Bukhari Sayyid elders at Kreeri across the late eighteenth and mid-nineteenth centuries; death ca. 1845 CE marks the principal nineteenth-century scholar-custodian of this name.",
+          "historicalEvidence": "North Kashmiri Bukhari genealogical registers (*shajaras* of Kreeri), nineteenth-century Kashmiri tadhkira notices (*Tarikh-i Hasan* regional notices on Kamraz sadat), and Baramulla literary histories attest the Bukhari Sayyid custodianship and teaching circles at Kreeri through the Afghan and Sikh eras.",
+          "philosophicalCommentary": "Illustrates how rural Kashmiri Sayyid scholar-custodians safeguarded Islamic learning and Sufi ethics outside Srinagar's urban elite during periods of heavy taxation and political instability in the late Afghan and Sikh periods (1753–1846).",
+          "traditionalNarrative": "Regional memory portrays Mir Sayyid Qasim Shah Bukhari as a serene scholar-saint whose khanqah-madrasa at Kreeri offered free instruction in Persian classics, Quranic exegesis, and *Awrad-i Fathiyya* chanting while nurturing vernacular Kashmiri eulogies of the Prophet."
+        },
+        "extendedBiography": "Mir Sayyid Qasim Shah Bukhari belonged to a prominent lineage of Bukhari Sayyid scholars settled at Kreeri in the Baramulla-Pattan uplands of north Kashmir, descendants of Central Asian Sayyid families integrated into Kashmir's Kubrawi and Qadiri networks since the Sultanate and Mughal eras. Active across the late eighteenth and early nineteenth centuries during the turbulent transition from Afghan to Sikh administration, he served as both spiritual preceptor and religious educator for surrounding agrarian townships.\\n\\nAt Kreeri, he combined transmission of the Qadiri path with the classic Kashmiri Hamadani-Kubrawi liturgical heritage centered on loud morning recitation of *Awrad-i Fathiyya*. Fostering bilingual instruction in Persian ethical texts and Kashmiri devotional *na't* and *manqabat* poetry until his death around 1845 CE, he laid enduring foundations for Kreeri's reputation as a rural seat of letters and sanctity.",
+        "historicalControversies": "No doctrinal disputes; archival care is required solely to distinguish him from earlier Mughal-era Bukhari Sayyids of Srinagar and Beerwah-Kreeri sharing similar honorifics.",
+        "majorTeachings": [
+          "Sacred scholarship remains barren unless animated by inward dhikr and love for the Prophet Muhammad",
+          "Rural communities deserve rigorous ethical and literary education alongside spiritual consolation",
+          "Harmony among Sufi orders strengthens communal resilience during eras of political distress"
+        ],
+        "manuscriptsTextualHeritage": "Preserved no separate printed treatise under his own name, though Persian teaching glosses, Bukhari *shajara* scrolls, and Kashmiri devotional manuscripts copied within Kreeri's nineteenth-century scholarly milieu survive in private collections of Baramulla.",
+        "philosophicalContributions": [
+          "Harmonized Qadiri initiatic guidance with Hamadani-Kubrawi communal liturgy in north Kashmir",
+          "Bridged classical Persianate madrasa pedagogy with vernacular Kashmiri devotional poetics in rural Baramulla"
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III (notices on Sadat-i Bukhari and Kreeri/Kamraz shrines)",
+            "note": "Documents the Bukhari Sayyid lineages and spiritual centers of Kamraz (north Kashmir).",
+            "sourceType": "Persian Tadhkira"
+          },
+          {
+            "citation": "Shajara-yi Sadat-i Bukhari Kreeri (Persian genealogical and khilafat manuscripts, Kreeri, Baramulla)",
+            "note": "Familial and initiatic charters recording Qadiri-Kubrawi transmission at Kreeri through the nineteenth century.",
+            "sourceType": "Genealogical Manuscript"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar, New Delhi",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (and Kubrawi-Sayyid rural networks)",
+            "year": "1994"
+          },
+          {
+            "author": "Abdul Ahad Azad",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar",
+            "title": "Kashmiri Zaban aur Shairi (sections on nineteenth-century Kreeri and north Kashmiri devotional circles)",
+            "year": "1959"
+          }
+        ],
+        "spiritualPractices": [
+          "Dawn congregational chanting of Kubrawi Awrad-i Fathiyya followed by Qadiri silent meditation",
+          "Bilingual Persian-Kashmiri teaching majalis cultivating Prophetic na't and ethical adab"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Bukhari familial silsila and north Kashmiri Qadiri-Kubrawi charters",
+            "name": "Eighteenth-century Bukhari Sayyid elders of Kreeri and Srinagar Qadiri-Kubrawi masters",
+            "relationship": "Familial and initiatic teachers in the dual Qadiri and Kubrawi lineages",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Dual north Kashmiri Qadiri and Hamadani-Kubrawi transmission preserved among the Bukhari Sayyid scholar-custodians of Kreeri in Kamraz (Baramulla).",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya and Kubrawiyya-Hamadaniyya"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Mir Sayyid / Shah-i Kreeri",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Primary nineteenth-century Qadiri teaching and khilafat line at Kreeri, Baramulla",
+          "isDisputed": false,
+          "role": "Lineage Custodian and Scholar-Master",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Custodian of Hamadani-Kubrawi liturgical practice (Awrad-i Fathiyya) in north Kashmir",
+          "isDisputed": false,
+          "role": "Initiated Custodian",
+          "slug": "kubrawiyya"
+        }
+      ],
+      "name": "Mir Sayyid Qasim Shah Bukhari (Kreeri)",
+      "originalScriptName": "میر سید قاسم شاہ بخاری کریری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)",
+        "Shajara-yi Sadat-i Bukhari Kreeri (Baramulla Manuscripts)"
+      ],
+      "regionSlug": "sopore-baramulla",
+      "residenceCenters": [
+        "Kreeri (Baramulla, North Kashmir)"
+      ],
+      "shortSummary": "North Kashmiri Qadiri-Kubrawi scholar-custodian of Kreeri who sustained Persianate and Kashmiri devotional learning.",
+      "slug": "sayyid-qasim-shah-bukhari-kreeri",
+      "teachingCenters": [
+        "Kreeri Sharif (Baramulla)"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "education-knowledge-preservation",
+        "hadith-prophetic-piety",
+        "vernacular-mystical-literature"
+      ],
+      "transmissionNotes": [
+        "Maintained dual Qadiri and Kubrawi teaching and liturgical circles at Kreeri in Baramulla until ca. 1845 CE.",
+        "Anchored rural Persianate scholarship and Kashmiri Prophetic devotional verse in north Kashmir (Kamraz)."
+      ],
+      "transmissionRoleLabel": "Qadiri-Kubrawi Scholar-Custodian of North Kashmir",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Baba Ziya Rishi",
+        "Hazrat Ziya-ud-Din Rishi of Central Kashmir"
+      ],
+      "archiveId": "SSC-MPA-0524",
+      "biography": "Sixteenth-century Kashmiri Rishi ascetic of central Kashmir's Pir Panjal foothills recorded in Persian tadhkiras for lifelong solitary vigil, vegetarian austerity, and planting orchards for wayfarers.",
+      "birthPlace": "Central Kashmir foothills (Budgam / Beerwah-Dreygam pargana)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Central Kashmir foothills (Budgam / Beerwah-Dreygam region, Kashmir Valley)",
+      "chronologyNote": "Sixteenth-century Kashmiri Rishi ascetic of central Kashmir foothills recorded in Asrar al-Abrar and Tarikh-i Hasan for solitary vigil and orchard stewardship; flourished during the late Chak to early Mughal transition, dying ca. 1590 CE.",
+      "civilizationalImpacts": [
+        "Exemplified the indigenous Kashmiri Rishi ethic of planting shade and fruit trees as perpetual charity (sadaqa jariya)",
+        "Sustained non-violent ascetic spirituality and peasant moral resilience in central Kashmir during late-Chak political turmoil"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1590,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Rishi ecological stewardship and tree-planting",
+        "Ahimsa-aligned Islamic scrupulosity toward living beings",
+        "Sabr, Rida, and Tawakkul in solitary poverty",
+        "Nafs-kushi (subduing egoic appetite through fasting)"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Baba Ziya-ud-Din Rishi helped carry the ecological and ethical legacy of Shaykh Nur-ud-Din Wali (Nund Rishi) across the villages of central Kashmir's Pir Panjal foothills (Budgam-Beerwah-Dreygam), transforming barren slopes into communal orchards and offering moral shelter to cultivators independent of courtly patronage.",
+        "contemporaryRelevance": "Frequently cited in contemporary discussions of Kashmiri Rishi eco-spirituality as a historical witness to contemplative environmental stewardship, frugal living, and reverence for non-human life.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Classical Kashmiri Rishi tadhkira notices",
+            "name": "Local Rishi initiates and shrine-orchard attendants of central Kashmir",
+            "relationship": "Ascetic companions who maintained his grove, vigil cell, and charitable fruit trees",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Minor orthographical variants in Persian manuscripts render his rural toponym slightly differently across pargana lists of central Kashmir (Biru/Beerwah and adjacent Dreygam-Budgam foothills), and exact death dates around ca. 1590 CE remain approximate.",
+          "historicalEvidence": "Recorded in seventeenth-century Kashmiri Persian hagiography—notably Baba Dawood Mishkati's *Asrar al-Abrar* (1653 CE) and later compiled in Khwaja Muhammad Azam Dedamari's *Waqiat-i Kashmir* and Pir Ghulam Hasan Khuihami's *Tarikh-i Hasan*—among the later sixteenth-century Rishi ascetics following the discipline of Shaykh Nur-ud-Din Rishi and Baba Bam-ud-Din/Zain-ud-Din lineages.",
+          "philosophicalCommentary": "Embodies the distinctive Kashmiri Rishi synthesis in which extreme world-renouncing bodily austerity (*uzlat* and wild-herb subsistence) produces tangible ecological benevolence for village society rather than withdrawal from ethical duty.",
+          "traditionalNarrative": "Tadhkira accounts relate that Baba Ziya-ud-Din Rishi spent decades in nocturnal prayer and strict vegetarian abstinence from flesh and green crops that might harm insects, grafting and tending fruit and shade trees exclusively so hungry travelers and birds could eat freely."
+        },
+        "extendedBiography": "Baba Ziya-ud-Din Rishi was a sixteenth-century master of the indigenous Kashmiri Rishi order founded by Shaykh Nur-ud-Din Wali (Nund Rishi of Charar-e-Sharif), flourishing in the Beerwah-Dreygam and Budgam foothills of central Kashmir during the late Sultanate, Chak, and early Mughal transition (d. ca. 1590 CE). Initiated into the austere contemplative discipline preserved by the regional successors of Shaykh Nur-ud-Din's principal disciples, he shunned urban courts, family entanglement, and state land grants.\\n\\nAs recorded in seventeenth-century Persian Rishi tadhkiras such as Baba Dawood Mishkati's *Asrar al-Abrar* and summarized in *Tarikh-i Hasan*, Baba Ziya-ud-Din practiced prolonged solitary retreats (*chilla*), subsisted on wild forest herbs and dry crusts to avoid harming sentient creatures, and devoted his manual labor to planting fruit orchards and shade trees along village paths as enduring charity for wayfarers and wildlife.",
+        "historicalControversies": "Like other orthodox Rishi ascetics, his celibacy and strict vegetarian diet occasionally drew scrutiny from literalist jurists, yet Kashmiri Suhrawardi and Kubrawi ulama-biographers such as Mishkati and Dedamari defended Rishi austerity as sincere prophetic zuhd and compassion for creation.",
+        "majorTeachings": [
+          "Planting a fruit or shade tree for travelers and birds is among the purest forms of worship",
+          "True mastery of the self begins by restraining hunger and refusing harm to any living creature",
+          "Contentment (rida) and trust in God (tawakkul) liberate the seeker from fear of rulers and poverty"
+        ],
+        "manuscriptsTextualHeritage": "Left no written treatises, in keeping with the predominantly oral and practical discipline of rural Kashmiri Rishis; his life is documented in Persian tadhkira manuscripts including *Asrar al-Abrar* (1653), *Waqiat-i Kashmir* (1747), and *Tarikh-i Hasan* (late 19th century).",
+        "philosophicalContributions": [
+          "Demonstrated practical Islamic eco-asceticism linking inward purification with rural agro-ecological stewardship",
+          "Preserved the indigenous Kashmiri Rishi synthesis of strict non-harming austerity and public charity into the early Mughal era"
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (Persian manuscript completed 1063 AH / 1653 CE)",
+            "note": "Seventeenth-century biographical compendium of Kashmiri Sufi and Rishi saints recording sixteenth-century rural Rishis.",
+            "sourceType": "Persian Tadhkira Manuscript"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III (Tadhkirat al-Awliya-i Kashmir)",
+            "note": "Summarizes earlier Persian notices on Baba Ziya-ud-Din Rishi's solitary vigils and orchard charity in central Kashmir.",
+            "sourceType": "Persian Historical Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Gulshan Books, Srinagar",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century (Chapter on the Rishi Order)",
+            "year": "2003"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar, New Delhi",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          }
+        ],
+        "spiritualPractices": [
+          "Strict vegetarianism, wild-herb fasting, and forty-day solitary chilla vigils in central Kashmir foothills",
+          "Manual cultivation of public fruit trees and water-side shade groves as contemplative service (khidmat)"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Classical Kashmiri Persian tadhkira consensus",
+            "name": "Sixteenth-century senior Rishi masters in the lineage of Shaykh Nur-ud-Din Wali",
+            "relationship": "Initiatic elders transmitting the Kashmiri Rishi rule of celibate vigil and ecological service",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Indigenous Kashmiri Rishi transmission descending from Shaykh Nur-ud-Din Wali (Nund Rishi) through central Kashmiri Rishi elders to Baba Ziya-ud-Din Rishi.",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Rishi Order (Silsila-yi Rishiyan-i Kashmir)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Baba / Rishi-yi Kamil",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Sixteenth-century ascetic master of the indigenous Kashmiri Rishi movement in central Kashmir",
+          "isDisputed": false,
+          "role": "Initiated Ascetic Master",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Ziya-ud-Din Rishi",
+      "originalScriptName": "بابا ضیاء الدین رشی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Baba Dawood Mishkati, Asrar al-Abrar (1653 CE)",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "beerwah-dreygam-budgam",
+      "residenceCenters": [
+        "Beerwah-Dreygam / Budgam Foothills (Central Kashmir)"
+      ],
+      "shortSummary": "Sixteenth-century Kashmiri Rishi ascetic of central Kashmir renowned for solitary vigils and charitable orchard planting.",
+      "slug": "baba-ziya-ud-din-rishi",
+      "teachingCenters": [
+        "Beerwah-Dreygam / Budgam Foothills (Central Kashmir)"
+      ],
+      "themes": [
+        "rishi-ecological-asceticism",
+        "sabr-rida-tawakkul",
+        "asceticism-renunciation",
+        "ecological-ethical-stewardship",
+        "khalwah-spiritual-retreat"
+      ],
+      "transmissionNotes": [
+        "Documented in Asrar al-Abrar and Tarikh-i Hasan within the sixteenth-century Kashmiri Rishi order.",
+        "Practiced Nund Rishi's rule of solitary vigil, vegetarian austerity, and public orchard stewardship."
+      ],
+      "transmissionRoleLabel": "Kashmiri Rishi Ascetic and Orchard Steward",
+      "verificationStatus": "verified"
+    }
+  ]
+}

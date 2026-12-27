@@ -155,7 +155,7 @@
       "Khwaja Muhammad Azam Dedamari, Waqiat-i-Kashmir (1747)",
       "Regional Persian Tazkiras and shrine sanads of Kishtwar"
     ],
-    "regionSlug": "anantnag-islamabad",
+    "regionSlug": "kishtwar-chenab",
     "residenceCenters": [
       "Baghdad",
       "Agra",
@@ -303,7 +303,7 @@
       "Pir Ghulam Hasan Khuihami, Tarikh-i-Hasan (Asrar al-Akhyar)",
       "Persian hagiographical traditions and shrine records of Kishtwar"
     ],
-    "regionSlug": "anantnag-islamabad",
+    "regionSlug": "kishtwar-chenab",
     "residenceCenters": [
       "Kishtwar"
     ],
@@ -512,7 +512,8 @@
       "education-knowledge-preservation",
       "silsila-lineage-transmission",
       "wilayah-sainthood",
-      "adab-spiritual-etiquette"
+      "adab-spiritual-etiquette",
+      "tadhkira-sacred-historiography"
     ],
     "transmissionNotes": [
       "Educated in Qadiri and Kubrawi scholarly circles under his father Pir Ghulam Rasul.",

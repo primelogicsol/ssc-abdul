@@ -146,6 +146,12 @@
         "isDisputed": false,
         "role": "Principal Transmitter & Khanqah Founder",
         "slug": "naqshbandiyya"
+      },
+      {
+        "slug": "naqshbandiyya-ishaniyya",
+        "role": "Founder of the Kashmiri Hazrat-Ishaniyya Seat",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Khwaja Khawand Mahmud (Hazrat Ishan)",
@@ -345,6 +351,12 @@
         "isDisputed": false,
         "role": "Lineage Successor & Jurist-Master",
         "slug": "naqshbandiyya"
+      },
+      {
+        "slug": "naqshbandiyya-ishaniyya",
+        "role": "Srinagar Successor & Jurist-Custodian",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Khwaja Muinuddin Naqshbandi",
@@ -548,6 +560,12 @@
         "isDisputed": false,
         "role": "Initiated Master & Royal Mentor",
         "slug": "qadiriyya"
+      },
+      {
+        "slug": "qadiriyya-mian-khel",
+        "role": "Principal Kashmiri Master of the Mian-Khel Qadiri Branch",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Mulla Shah Badakhshi",
@@ -874,6 +892,12 @@
         "isDisputed": false,
         "role": "Uwaysi-Qalandari Ascetic Master",
         "slug": "uwaysi-tradition"
+      },
+      {
+        "slug": "qalandariyya",
+        "role": "Seventeenth-Century Kashmiri Qalandar Ascetic",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Shah Sadiq Qalandar",
@@ -896,7 +920,8 @@
       "asceticism-renunciation",
       "uwaysi-transmission",
       "malamati-self-effacement",
-      "spiritual-transformation"
+      "spiritual-transformation",
+      "qalandari-renunciation"
     ],
     "transmissionNotes": [
       "Recorded in Kashmiri tazkiras as an Uwaysi-Qalandari mystic independent of khanqah office.",

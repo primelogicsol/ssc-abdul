@@ -360,6 +360,12 @@
         "isDisputed": true,
         "role": "Branch Founder & Lineage Custodian",
         "slug": "kubrawiyya"
+      },
+      {
+        "slug": "nurbakhshiyya",
+        "role": "Eponymous Founder of the Nurbakhshiyya Branch",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Sayyid Muhammad Nurbakhsh",

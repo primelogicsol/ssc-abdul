@@ -1,0 +1,951 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Baba Nek Naur Rishi",
+        "Neknaur Rishi"
+      ],
+      "archiveId": "SSC-MPA-0555",
+      "biography": "Baba Neknaur Rishi (d. c. 1555) was a Kashmiri Rishi recluse in the central Pir Panjal foothills of Budgam who practiced forest withdrawal, wild-herb subsistence, and silent dhikr.",
+      "birthPlace": "Budgam District, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Beerwah-Budgam Hills, Kashmir",
+      "chronologyNote": "Sixteenth-century Kashmiri Rishi recluse of the central Pir Panjal hills recorded in Rishinama hagiographies and Tarikh-i Hasan",
+      "civilizationalImpacts": [
+        "Anchored vernacular Rishi piety and non-violent ascetic ethics among mountain communities of central Budgam.",
+        "Modeled ecological restraint and wild-herb subsistence within sixteenth-century Kashmiri village society."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1555,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Rishi forest withdrawal and solitude",
+        "Ahimsa-inflected Islamic non-harm",
+        "Subsistence on wild mountain herbs",
+        "Perpetual silent dhikr of the heart"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Baba Neknaur Rishi reinforced the decentralized rural presence of the Kashmiri Rishi movement across the Pir Panjal foothills of Budgam, embedding Islamic devotional ethics into upland agrarian culture without state coercion or scholastic polemic.",
+        "contemporaryRelevance": "His commitment to forest conservation, minimal material consumption, and non-injury toward living beings offers an indigenous Islamic model of ecological asceticism in the Himalayan region.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Tradition",
+            "name": "Local Rishi custodians of Beerwah-Budgam",
+            "relationship": "Circle of rural shrine attendants and ascetic followers",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Exact dates of his initiation and whether he received formal Kubrawi-affiliated instruction alongside indigenous Rishi training remain unrecorded in surviving manuscripts.",
+          "historicalEvidence": "Attested in regional Persian Rishinama compilations and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Vol. III, Asrar al-Akhyar) as a sixteenth-century Rishi recluse buried in the central Pir Panjal foothills of Budgam.",
+          "philosophicalCommentary": "Represents the quietist wing of the Kashmiri Rishiyya, translating Shaykh Nur-ud-Din's vernacular teachings on mortality and self-restraint into lifelong forest contemplation.",
+          "traditionalNarrative": "Local oral memory credits him with enduring snowbound mountain winters on boiled forest greens (upalhak) and sheltering lost shepherds through prayer and hospitality."
+        },
+        "extendedBiography": "Baba Neknaur Rishi flourished during the mid-sixteenth century in the wooded foothills flanking the Beerwah and Dreygam tracts of central Kashmir. Recorded in regional Rishinama compilations and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan, he belonged to the later Shah Miri and Chak-era generation of rural Rishis who avoided court patronage and urban madrasa disputes.\n\nFollowing the ethical rule linked to Shaykh Nur-ud-Din Noorani, Neknaur Rishi subsisted on uncultivated forest greens (upalhak), abstained from harming sentient creatures, and passed extended winter retreats in hillside caves. Local agrarian communities venerated his modest shrine as a sanctuary of quiet moral counsel, anchoring vernacular Islamic piety in central Kashmir's mountain villages.",
+        "historicalControversies": "Like other rural Kashmiri Rishis who practiced celibacy, strict vegetarianism, and cave seclusion, his ascetic regimen stood in mild tension with immigrant orthodox ulama who favored urban legalism over forest withdrawal.",
+        "majorTeachings": [
+          "Purification of the ego (nafs) requires renouncing worldly status and unnecessary consumption.",
+          "Compassion toward all creatures in mountain habitats is an essential expression of devotion to the Creator.",
+          "Silent remembrance in solitude cultivates moral clarity more reliably than public disputation."
+        ],
+        "manuscriptsTextualHeritage": "Baba Neknaur Rishi left no written treatises or recorded poetic corpus; knowledge of his ascetic career survives through Persian Rishinama notices, nineteenth-century tadhkira summaries in Tarikh-i Hasan, and oral shrine memory in Budgam.",
+        "philosophicalContributions": [
+          "Demonstrated an embodied ecological ethic in which human livelihood minimizes disruption to forest ecosystems.",
+          "Sustained vernacular Kashmiri contemplative interiority independent of courtly Persianate scholasticism."
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Naseeb-ud-Din Ghazi, Nurnama (Persian Rishinama manuscript tradition documenting regional Rishi circles)",
+            "note": "Foundational Persian hagiographical tradition recording provincial Kashmiri Rishi ascetics.",
+            "sourceType": "Hagiographical Compendium"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (Srinagar, 19th century)",
+            "note": "Biographical compendium of Kashmiri saints noting his retreat and burial in the central hills.",
+            "sourceType": "Biographical Tadhkira"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (Amritsar, 1904)",
+            "note": "Late Persian chronicle summarizing earlier tadhkira notices on rural Kashmiri Rishis.",
+            "sourceType": "Historical Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Vidya Bhavan / Goodword",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Extended winter seclusion (khalwah) in upland caves and forest shelters.",
+          "Strict vegetarian fasts broken with wild forest herbs (upalhak) and spring water."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional Silsila Attribution",
+            "name": "Shaykh Nur-ud-Din Noorani (Nund Rishi)",
+            "relationship": "Foundational exemplar of the Kashmiri Rishi Rule",
+            "slug": "nund-rishi"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Shaykh Nur-ud-Din Noorani -> Central Kashmiri Rishi regional masters -> Baba Neknaur Rishi",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Rishi Order (Kashmiriyya)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Baba",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Sixteenth-century Rishi contemplative active in the wooded hills of central Kashmir's Budgam-Beerwah belt.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Neknaur Rishi",
+      "originalScriptName": "بابا نیک ناور رشی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Baba Naseeb-ud-Din Ghazi, Nurnama",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "beerwah-dreygam-budgam",
+      "residenceCenters": [
+        "Beerwah",
+        "Budgam"
+      ],
+      "shortSummary": "Sixteenth-century Kashmiri Rishi recluse of the Budgam hills renowned for forest solitude and vegetarian austerity.",
+      "slug": "baba-neknaur-rishi",
+      "teachingCenters": [
+        "Beerwah-Budgam Foothills"
+      ],
+      "themes": [
+        "rishi-ecological-asceticism",
+        "asceticism-renunciation",
+        "khalwah-spiritual-retreat",
+        "contemplation-dhikr"
+      ],
+      "transmissionNotes": [
+        "Transmitted the vernacular ascetic Rule of Shaykh Nur-ud-Din across central Budgam villages.",
+        "Documented in Tarikh-i Hasan and Rishinama notices as a sixteenth-century forest recluse."
+      ],
+      "transmissionRoleLabel": "Pir Panjal Rishi Recluse & Ascetic Master",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Baba Rahmat-ullah Rishi",
+        "Rahmatullah Rishi"
+      ],
+      "archiveId": "SSC-MPA-0556",
+      "biography": "Baba Rahmatullah Rishi (d. c. 1615) was a central Kashmiri Rishi ascetic near Charar-e-Sharif whose spiritual discipline centered on planting fruit trees and maintaining roadside water shelters.",
+      "birthPlace": "Central Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Charar-e-Sharif Region, Kashmir",
+      "chronologyNote": "Kashmiri Rishi ascetic known for orchard planting and traveler relief in central Kashmir, documented in Asrar al-Abrar and Ishaq Khan",
+      "civilizationalImpacts": [
+        "Institutionalized tree-planting and orchard cultivation as meritorious acts of Kashmiri Rishi worship.",
+        "Provided non-sectarian water stations and shade shelters for rural porters and travelers in central Kashmir."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/themes",
+          "label": "Core Themes"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1615,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Arboriculture as continuous charity (sadaqah)",
+        "Khidmat-i khalq (service to all creation)",
+        "Rishi dietary frugality and non-violence",
+        "Agrarian stewardship as sacred trust"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Baba Rahmatullah Rishi exemplified the socially engaged wing of the Kashmiri Rishi movement around Charar-e-Sharif, transforming barren waysides into shaded orchards and reinforcing communal solidarity among peasants during early Mughal rule.",
+        "contemporaryRelevance": "Frequently cited in modern scholarship on Kashmiri Islam and environmental ethics as historical proof that pre-modern Rishi spirituality treated reforestation and public commons maintenance as devotional duties.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Tradition",
+            "name": "Charar-e-Sharif Rishi hospice attendants",
+            "relationship": "Successors maintaining his planted groves and water stations",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "While later oral accounts merge several orchard-planting Rishis of central Kashmir, Mishkati's Asrar al-Abrar preserves distinct early seventeenth-century attestations of his civic asceticism.",
+          "historicalEvidence": "Recorded in Baba Dawood Mishkati's Asrar al-Abrar (1653) and analyzed by Mohammad Ishaq Khan as an authentic Kashmiri Rishi of the Charar-e-Sharif belt dedicated to planting fruit-bearing and shade trees.",
+          "philosophicalCommentary": "Illustrates how the Kashmiri Rishiyya harmonized world-renouncing personal austerity with world-sustaining agricultural labor for public benefit.",
+          "traditionalNarrative": "Hagiographical lore relates that birds, travelers, and village children freely harvested fruit from his groves while he himself subsisted solely on wild greens and dry crusts."
+        },
+        "extendedBiography": "Baba Rahmatullah Rishi lived during the transition from Chak rule to early Mughal administration in Kashmir, operating within the spiritual orbit of Charar-e-Sharif. Documented in Baba Dawood Mishkati's Asrar al-Abrar and analyzed in Mohammad Ishaq Khan's social history of the Rishi movement, he translated ascetic renunciation into tangible public welfare across central Kashmir.\n\nRather than withdrawing permanently from village paths, Rahmatullah Rishi cultivated fruit orchards, planted shade trees along upland tracks, and provided drinking water to porters and cultivators without sectarian distinction. His career illustrates how seventeenth-century Kashmiri Rishis fused strict personal abstinence and vegetarian simplicity with agrarian stewardship and civic charity.",
+        "historicalControversies": "No doctrinal controversies attach to his name, though seventeenth-century Persianate observers occasionally noted the contrast between the Rishis' manual agricultural labor and the bookish erudition of urban Sufi khanaqahs.",
+        "majorTeachings": [
+          "Planting a fruit or shade tree for wayfarers and birds constitutes enduring worship (ibadah).",
+          "The true ascetic denies luxury to himself while expanding sustenance and comfort for others.",
+          "Spiritual purity is measured through humble manual service rather than verbal claims to gnosis."
+        ],
+        "manuscriptsTextualHeritage": "Rahmatullah Rishi composed no written works; his biography is preserved in seventeenth-century Persian hagiography, notably Baba Dawood Mishkati's Asrar al-Abrar, alongside later compilations such as Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Articulated a practical theology of ecological charity (sadaqah jariyah) rooted in Kashmiri agrarian landscapes.",
+          "Bridged solitary Rishi self-denial and communal hospitality within the Charar-e-Sharif sacred geography."
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (composed 1063 AH / 1653 CE)",
+            "note": "Seventeenth-century Persian tadhkira documenting Kashmiri Rishis devoted to planting trees and serving wayfarers.",
+            "sourceType": "Biographical Tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (Srinagar, 19th century)",
+            "note": "Preserves regional shrine notices of Charar-e-Sharif affiliate Rishis.",
+            "sourceType": "Biographical Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          },
+          {
+            "author": "Yoginder Sikand",
+            "publication": "Penguin Books India",
+            "title": "Sacred Spaces: Exploring Traditions of Shared Faith in India",
+            "year": "2003"
+          }
+        ],
+        "spiritualPractices": [
+          "Planting and tending fruit orchards and roadside shade trees as devotional labor.",
+          "Maintaining wayside water stations combined with personal fasting and vegetarian restraint."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional Silsila Attribution",
+            "name": "Charar-e-Sharif Custodial Masters of Shaykh Nur-ud-Din's Shrine",
+            "relationship": "Initiatic mentors in the central Kashmiri Rishi network",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Shaykh Nur-ud-Din Noorani -> Charar-e-Sharif Rishi succession -> Baba Rahmatullah Rishi",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Rishi Order (Kashmiriyya)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Baba",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Rishi ascetic in the Charar-e-Sharif network remembered for arboriculture and public charity.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Rahmatullah Rishi",
+      "originalScriptName": "بابا رحمت اللہ رشی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "charar-e-sharif",
+      "residenceCenters": [
+        "Charar-e-Sharif"
+      ],
+      "shortSummary": "Kashmiri Rishi ascetic of the Charar-e-Sharif tradition celebrated for planting shade orchards and serving travelers.",
+      "slug": "baba-rahmatullah-rishi",
+      "teachingCenters": [
+        "Charar-e-Sharif Environs"
+      ],
+      "themes": [
+        "rishi-ecological-asceticism",
+        "ecological-ethical-stewardship",
+        "waqf-langar-hospitality",
+        "asceticism-renunciation"
+      ],
+      "transmissionNotes": [
+        "Attested in Baba Dawood Mishkati's Asrar al-Abrar (1653) within the Charar-e-Sharif Rishi circle.",
+        "Exemplified the Nur-ud-Din Rishi tradition of orchard planting as ongoing spiritual service."
+      ],
+      "transmissionRoleLabel": "Ecological Steward & Charar-e-Sharif Rishi Master",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Naurang Rishi",
+        "Baba Nawrang Rishi"
+      ],
+      "archiveId": "SSC-MPA-0557",
+      "biography": "Baba Naurang Rishi (d. c. 1630) was a Mughal-period Kashmiri Rishi ascetic in the Beerwah-Budgam uplands whose life exemplified voluntary poverty, non-harm, and rural moral instruction.",
+      "birthPlace": "Budgam Region, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Beerwah-Budgam District, Kashmir",
+      "chronologyNote": "Mughal-era Kashmiri Rishi contemplative recorded in Pir Ghulam Hasan Khuihami Tarikh-i Hasan Vol. III Asrar al-Akhyar",
+      "civilizationalImpacts": [
+        "Sustained indigenous Kashmiri Rishi ethical discipline in rural Budgam during the peak of Mughal rule.",
+        "Served as a trusted village moral arbiter and exemplar of contented poverty amid agrarian hardship."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/periods",
+          "label": "Historical Periods"
+        },
+        {
+          "href": "/knowledge-systems/stations",
+          "label": "Stations of the Path"
+        }
+      ],
+      "deathYear": 1630,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Faqr (voluntary spiritual poverty)",
+        "Tawakkul (trusting reliance on God)",
+        "Rishi dietary and ethical restraint",
+        "Unceasing remembrance in rural labor"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "During an era when imperial Mughal administration patronized cosmopolitan Persian orders in Srinagar, Baba Naurang Rishi preserved the vernacular spiritual autonomy and egalitarian village ethos of the Kashmiri Rishiyya in central Budgam.",
+        "contemporaryRelevance": "Highlights the historical persistence of local Kashmiri contemplative traditions alongside transregional Sufi orders during the seventeenth century.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Tradition",
+            "name": "Rural Rishi devotees of Dreygam and Beerwah",
+            "relationship": "Local circle preserving his khanqah and burial sanctuary",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Because seventeenth-century Mughal chronicles focused primarily on urban elites, reconstruction of his rural ministry depends chiefly on Kashmiri local tadhkiras and shrine topography.",
+          "historicalEvidence": "Documented in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Vol. III: Asrar al-Akhyar) and Mohi-ud-Din Miskin's Tarikh-i Kabir-i Kashmir among the Mughal-era Rishis of central Kashmir.",
+          "philosophicalCommentary": "Embodies the seventeenth-century survival of indigenous Rishi asceticism, prioritizing sabr (patience) and rida (contentment) over metaphysical speculation.",
+          "traditionalNarrative": "Remembered in local Budgam memory as a gentle elder clad in patched wool (namda) whose prayers protected surrounding orchards and fields from hailstorms."
+        },
+        "extendedBiography": "Baba Naurang Rishi was active in the Beerwah-Budgam uplands during the reigns of the Mughal emperors Jahangir and early Shah Jahan. Preserved in the third volume (Asrar al-Akhyar) of Pir Ghulam Hasan Khuihami's Tarikh-i Hasan and later summarized by Mohi-ud-Din Miskin, his biographical notice reflects the resilience of indigenous Kashmiri Rishi communities under imperial rule.\n\nEven as Persianate Naqshbandi, Suhrawardi, and Qadiri networks expanded in Srinagar, Naurang Rishi maintained the vernacular Rishi discipline of coarse woolen dress, dietary frugality, and perpetual remembrance of God. Villagers across central Budgam remembered him for mediating local disputes and modeling contented reliance (tawakkul) amid heavy seventeenth-century revenue demands.",
+        "historicalControversies": "Mughal-era Naqshbandi and orthodox scholars occasionally criticized rural Kashmiri Rishis for abstaining from meat and marriage, though local peasant communities continued to revere Naurang Rishi's moral integrity.",
+        "majorTeachings": [
+          "Contentment (rida) with minimal sustenance liberates the heart from subservience to worldly rulers.",
+          "Harmlessness in speech, diet, and conduct forms the foundation of sincere spiritual wayfaring.",
+          "Patience (sabr) and mutual aid sustain village dignity during times of material scarcity."
+        ],
+        "manuscriptsTextualHeritage": "No authored manuscripts are attributed to Baba Naurang Rishi; his historical profile rests on Persian biographical notices compiled by Pir Ghulam Hasan Khuihami in Asrar al-Akhyar and Mohi-ud-Din Miskin in Tarikh-i Kabir-i Kashmir.",
+        "philosophicalContributions": [
+          "Demonstrated how vernacular Rishi ethics functioned as a quiet moral counterweight to imperial court hierarchy.",
+          "Integrated classical Sufi stations of patience and trust into Kashmiri peasant ethical life."
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (Srinagar, 19th century)",
+            "note": "Primary tadhkira record documenting Baba Naurang Rishi's life and shrine in central Kashmir.",
+            "sourceType": "Biographical Tadhkira"
+          },
+          {
+            "citation": "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (Amritsar, 1904)",
+            "note": "Corroborating nineteenth/early-twentieth-century hagiographical notice.",
+            "sourceType": "Historical Chronicle"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1948"
+          }
+        ],
+        "spiritualPractices": [
+          "Wearing coarse undyed wool and observing strict vegetarian dietary austerity.",
+          "Silent meditative vigils combined with informal ethical counsel for rural householders."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional Silsila Attribution",
+            "name": "Central Kashmiri Rishi Elders of Budgam-Charar",
+            "relationship": "Regional initiators in the Rishi ascetic Rule",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Shaykh Nur-ud-Din Noorani -> Central Budgam Rishi masters -> Baba Naurang Rishi",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Rishi Order (Kashmiriyya)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Baba",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Mughal-period Kashmiri Rishi ascetic preserving indigenous frugal discipline in rural Budgam.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Naurang Rishi",
+      "originalScriptName": "بابا نورنگ رشی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)",
+        "Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "beerwah-dreygam-budgam",
+      "residenceCenters": [
+        "Beerwah",
+        "Dreygam-Budgam"
+      ],
+      "shortSummary": "Mughal-era Kashmiri Rishi contemplative of central Budgam who preserved austere rural devotion and ethical simplicity.",
+      "slug": "baba-naurang-rishi",
+      "teachingCenters": [
+        "Beerwah-Budgam Uplands"
+      ],
+      "themes": [
+        "rishi-ecological-asceticism",
+        "asceticism-renunciation",
+        "sabr-rida-tawakkul",
+        "contemplation-dhikr"
+      ],
+      "transmissionNotes": [
+        "Recorded in Pir Ghulam Hasan Khuihami's Asrar al-Akhyar as a Mughal-era Budgam Rishi master.",
+        "Maintained traditional Kashmiri Rishi frugality and non-harm during the early seventeenth century."
+      ],
+      "transmissionRoleLabel": "Mughal-Era Kashmiri Rishi Contemplative",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Behram Rishi",
+        "Baba Bahram Rishi"
+      ],
+      "archiveId": "SSC-MPA-0558",
+      "biography": "Baba Behram Rishi (d. c. 1568) was a Kashmiri Rishi contemplative active in the Bijbehara-Anantnag belt, remembered in Persian tadhkiras for rigorous fasting, humility, and nocturnal prayer.",
+      "birthPlace": "South Kashmir (Anantnag-Bijbehara Region)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Bijbehara-Anantnag Region, Kashmir",
+      "chronologyNote": "Sixteenth-century Kashmiri Rishi ascetic in the Bijbehara-Anantnag Rishi circle documented in Asrar al-Abrar and Ishaq Khan",
+      "civilizationalImpacts": [
+        "Sustained the southern Kashmiri Rishi network first planted by Baba Bam-ud-Din around Bijbehara and Mattan.",
+        "Deepened vernacular Islamic ethical formation among Jhelum and Lidder valley farming settlements."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/psychology",
+          "label": "Sufi Psychology"
+        }
+      ],
+      "deathYear": 1568,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Mujahadah (disciplining the lower self)",
+        "Malamati-like humility and self-effacement",
+        "Rishi vegetarianism and fasting",
+        "Nocturnal vigil (tahajjud) and dhikr"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Operating in the historically dense sacred geography of Bijbehara and Anantnag, Baba Behram Rishi consolidated the peaceful agrarian Islamization of southern Kashmir by exemplifying ethical self-restraint and shared sacred reverence across formerly Shaiva and Buddhist rural landscapes.",
+        "contemporaryRelevance": "Offers insight into how regional Rishi hospices in south Kashmir sustained continuous spiritual mentorship for over a century after Baba Bam-ud-Din's passing.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Tradition",
+            "name": "Southern Kashmiri Rishi circles of Bijbehara-Anantnag",
+            "relationship": "Junior ascetics trained in his rural hospice discipline",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Minor chronological variations exist between seventeenth- and nineteenth-century tadhkiras regarding his exact year of death during the Chak sultanate, though his mid-sixteenth-century floruit is secure.",
+          "historicalEvidence": "Attested in Baba Dawood Mishkati's Asrar al-Abrar (1653) and examined in Mohammad Ishaq Khan's study of southern Kashmir's Rishi centers around Bijbehara and Anantnag.",
+          "philosophicalCommentary": "Demonstrates the psychological emphasis of sixteenth-century Rishi masters on breaking pride through voluntary hunger, silence, and menial service.",
+          "traditionalNarrative": "Regional hagiography portrays him keeping years of continuous fasts broken only with wild herbs and river water while refusing gifts offered by local landholders."
+        },
+        "extendedBiography": "Baba Behram Rishi lived in sixteenth-century southern Kashmir within the venerable Rishi cluster linking Bijbehara, Mattan, and Anantnag, first established by Shaykh Nur-ud-Din's foremost disciple Baba Bam-ud-Din. Cited in Baba Dawood Mishkati's Asrar al-Abrar and studied by Mohammad Ishaq Khan, Behram Rishi represented the institutional continuity of southern Kashmir's rural khanaqahs.\n\nMishkati and subsequent tadhkira compilers emphasize Behram Rishi's rigorous control of the lower self (nafs), prolonged fasts broken only with wild herbs or simple gruel, and nocturnal vigils. By remaining embedded in the agricultural settlements along the Jhelum and Lidder valleys, he transmitted ethical Islamic devotion through vernacular counsel rather than scholastic treatises.",
+        "historicalControversies": "During the sectarian tensions of the mid-sixteenth-century Chak era, southern Kashmiri Rishis such as Behram Rishi deliberately avoided court factionalism, preserving non-sectarian devotional spaces in rural Bijbehara and Anantnag.",
+        "majorTeachings": [
+          "Subduing the appetites of the nafs through hunger and night prayer awakens inner spiritual sight.",
+          "Refusal of elite patronage protects the sincerity (ikhlas) of the contemplative life.",
+          "Gentle conduct toward neighbors and living creatures outranks outward display of learning."
+        ],
+        "manuscriptsTextualHeritage": "Behram Rishi left no written compositions; his ascetic career is documented in Baba Dawood Mishkati's seventeenth-century Persian tadhkira Asrar al-Abrar and echoed in Khwaja Muhammad Azam Dedamari's and Khuihami's historical works.",
+        "philosophicalContributions": [
+          "Preserved Baba Bam-ud-Din's synthesis of indigenous Kashmiri ascetic discipline and Quranic moral purification.",
+          "Modeled non-partisan spiritual leadership amid sixteenth-century Kashmiri political and sectarian turbulence."
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1063 AH / 1653 CE)",
+            "note": "Key seventeenth-century biographical notice on Baba Behram Rishi's asceticism in south Kashmir.",
+            "sourceType": "Biographical Tadhkira"
+          },
+          {
+            "citation": "Baba Naseeb-ud-Din Ghazi, Nurnama (Persian Rishinama manuscript corpus)",
+            "note": "Documents the Bijbehara-Bamuddinpora Rishi lineage context in southern Kashmir.",
+            "sourceType": "Hagiographical Compendium"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (Srinagar, 19th century)",
+            "note": "Later Kashmiri tadhkira preserving shrine and regional notices for south Kashmiri Rishis.",
+            "sourceType": "Biographical Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Vidya Bhavan / Goodword",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Prolonged vegetarian fasting and nocturnal prayer vigils (shab-bidari).",
+          "Spiritual companionship (suhbah) and vernacular ethical guidance for rural cultivators."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Classical Tabaqat Consensus",
+            "name": "Successors of Baba Bam-ud-Din Rishi at Bamuddinpora/Bijbehara",
+            "relationship": "Regional lineage mentors in the southern Kashmiri Rishi branch",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Shaykh Nur-ud-Din Noorani -> Baba Bam-ud-Din Rishi -> Bijbehara-Anantnag Rishi masters -> Baba Behram Rishi",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Rishi Order (Kashmiriyya)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Baba",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Disciple-companion in the southern Kashmiri Rishi circle of Baba Bam-ud-Din's successors around Bijbehara and Anantnag.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Behram Rishi",
+      "originalScriptName": "بابا بہرام رشی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+        "Baba Naseeb-ud-Din Ghazi, Nurnama",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "bijbehara-pampore",
+      "residenceCenters": [
+        "Bijbehara",
+        "Anantnag"
+      ],
+      "shortSummary": "Sixteenth-century Kashmiri Rishi ascetic of the Bijbehara-Anantnag circle devoted to self-effacement and inner vigils.",
+      "slug": "baba-behram-rishi",
+      "teachingCenters": [
+        "Bijbehara-Anantnag Belt"
+      ],
+      "themes": [
+        "rishi-ecological-asceticism",
+        "asceticism-renunciation",
+        "tazkiyah-purification",
+        "suhbah-spiritual-companionship"
+      ],
+      "transmissionNotes": [
+        "Documented in Baba Dawood Mishkati's Asrar al-Abrar within the Bijbehara-Anantnag Rishi circle.",
+        "Continued Baba Bam-ud-Din Rishi's southern Kashmiri tradition of fasting and humble service."
+      ],
+      "transmissionRoleLabel": "South Kashmiri Rishi Ascetic Master",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Pirbaz Rishi",
+        "Baba Pir Baz Rishi"
+      ],
+      "archiveId": "SSC-MPA-0559",
+      "biography": "Baba Pirbaz Rishi (d. c. 1550) was a north Kashmiri Rishi ascetic in the Baramulla-Sopore region who sustained the discipline of Baba Shakur-ud-Din and Baba Payam-ud-Din through solitary retreats.",
+      "birthPlace": "North Kashmir (Sopore-Baramulla Region)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Sopore-Baramulla Region, Kashmir",
+      "chronologyNote": "North Kashmiri Rishi ascetic of the Baramulla-Sopore region documented in Rishinama traditions and Tarikh-i Hasan",
+      "civilizationalImpacts": [
+        "Consolidated the northern Kashmiri Rishi sacred network spanning Wular Lake, Sopore, and Baramulla.",
+        "Fostered ethical piety and peaceful coexistence among boatmen and cultivators of the Jhelum basin."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1550,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Khalwah (solitary wilderness retreat)",
+        "Muraqabah (meditative vigilance of heart)",
+        "Rishi ecological non-injury and restraint",
+        "Celibate simplicity and service to wayfarers"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Baba Pirbaz Rishi extended the moral reach of the Rishi order across the riverine and wetland communities of Sopore and Baramulla, linking the older shrines of Watlab (Baba Shakur-ud-Din) and Tangmarg (Baba Payam-ud-Din) to sixteenth-century rural parishes.",
+        "contemporaryRelevance": "Illustrates how northern Kashmir's wetland and forest ecosystems served as contemplative sanctuaries within indigenous Kashmiri Sufi history.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Biographical Tadhkira Tradition",
+            "name": "Northern Kashmiri Rishi attendants of Sopore-Baramulla",
+            "relationship": "Local ascetic custodians of his retreat and shrine",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Oral traditions in Baramulla occasionally conflate minor sixteenth-century Rishi shrines along the Jhelum exit, though tadhkira lists record Baba Pirbaz Rishi as an independent historical figure.",
+          "historicalEvidence": "Recorded in Persian Rishinama compilations and Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Vol. III: Asrar al-Akhyar) as a sixteenth-century Rishi master of the Baramulla-Sopore region.",
+          "philosophicalCommentary": "Reflects the geographic diffusion of the Rishiyya along northern Kashmir's water and forest corridors through silent example rather than textual polemic.",
+          "traditionalNarrative": "Venerated in north Kashmiri folk memory for keeping solitary watches near the Jhelum-Wular ridges and sharing simple herbal infusions with river boatmen and travelers."
+        },
+        "extendedBiography": "Baba Pirbaz Rishi flourished in the first half of the sixteenth century across the Sopore-Baramulla stretch of northern Kashmir, a region shaped by the foundational retreats of Baba Zain-ud-Din, Baba Shakur-ud-Din, and Baba Payam-ud-Din. Recorded in Persian Rishinama traditions and Khuihami's Tarikh-i Hasan, he served as a regional exemplar of austere Rishi piety.\n\nSettling near the marshlands and forested ridges overlooking the Jhelum corridor, Pirbaz Rishi combined solitary meditative retreats (khalwah) with gentle hospitality toward boatmen, peasants, and wayfarers. His strict observance of non-injury, celibate simplicity, and silent contemplation consolidated the Rishi order's moral authority throughout northern Kashmir's rural parishes.",
+        "historicalControversies": "During Mirza Haider Dughlat's mid-sixteenth-century rule in Kashmir, orthodox pressure against heterodox and indigenous mystic groups intensified, yet quietist rural Rishis like Pirbaz Rishi retained deep popular protection in north Kashmir.",
+        "majorTeachings": [
+          "Vigilance over every breath in solitude guards the heart against heedlessness (ghaflah).",
+          "True renunciation harms neither forest wildlife, wetland creatures, nor fellow human beings.",
+          "Humble hospitality along river and mountain trade paths is an extension of inward prayer."
+        ],
+        "manuscriptsTextualHeritage": "No written texts survive from Baba Pirbaz Rishi; his memory was transmitted through regional Persian Rishinama manuscripts and nineteenth-century Kashmiri biographical dictionaries such as Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Integrated meditative watchfulness (muraqabah) with ecological non-injury in northern Kashmir's riverine environment.",
+          "Reinforced decentralized shrine-based moral pedagogy across the Sopore-Baramulla countryside."
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Naseeb-ud-Din Ghazi, Nurnama (Persian Rishinama hagiographical tradition)",
+            "note": "Early seventeenth-century Persian compendium documenting northern Kashmiri Rishi networks.",
+            "sourceType": "Hagiographical Compendium"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (Srinagar, 19th century)",
+            "note": "Records Baba Pirbaz Rishi among the revered Rishi saints of the Kamraz (north Kashmir) division.",
+            "sourceType": "Biographical Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Vidya Bhavan / Goodword",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Solitary forty-day retreats (chilla) along forested ridges above the Jhelum-Wular basin.",
+          "Strict vegetarianism, celibate austerity, and silent meditative watchfulness (muraqabah)."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional Silsila Attribution",
+            "name": "Northern Kashmiri Successors of Baba Shakur-ud-Din and Baba Payam-ud-Din",
+            "relationship": "Regional Rishi lineage elders in Kamraz (Sopore-Baramulla)",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Shaykh Nur-ud-Din Noorani -> Baba Zain-ud-Din / Baba Shakur-ud-Din -> North Kashmiri Rishi elders -> Baba Pirbaz Rishi",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Rishi Order (Kashmiriyya)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Baba",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Sixteenth-century Rishi master active across the northern Wular-Jhelum basin in Sopore and Baramulla.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Pirbaz Rishi",
+      "originalScriptName": "بابا پیر باز رشی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Baba Naseeb-ud-Din Ghazi, Nurnama",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "sopore-baramulla",
+      "residenceCenters": [
+        "Sopore",
+        "Baramulla"
+      ],
+      "shortSummary": "Northern Kashmiri Rishi master of the Sopore-Baramulla basin known for wilderness retreats and strict dietary restraint.",
+      "slug": "baba-pirbaz-rishi",
+      "teachingCenters": [
+        "Sopore-Baramulla Jhelum Basin"
+      ],
+      "themes": [
+        "rishi-ecological-asceticism",
+        "asceticism-renunciation",
+        "khalwah-spiritual-retreat",
+        "muraqabah-meditative-vigilance"
+      ],
+      "transmissionNotes": [
+        "Documented in Tarikh-i Hasan and Rishinama traditions within the Kamraz (Sopore-Baramulla) circle.",
+        "Carried forward the northern Kashmiri Rishi discipline of Baba Shakur-ud-Din and Baba Payam-ud-Din."
+      ],
+      "transmissionRoleLabel": "North Kashmiri Rishi Master of Kamraz",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Baba Laluddin Rishi",
+        "Lal-ud-Din Rishi"
+      ],
+      "archiveId": "SSC-MPA-0560",
+      "biography": "Baba Lal-ud-Din Rishi (d. c. 1520) was a senior disciple of Baba Payam-ud-Din Rishi in the Tangmarg-Baramulla forests, preserving the early Rishi ethos of alpine retreat and communal service.",
+      "birthPlace": "Baramulla-Tangmarg Region, Kashmir",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Reshipora / Tangmarg-Baramulla Hills, Kashmir",
+      "chronologyNote": "Kashmiri Rishi disciple of Baba Payamuddin Rishi in the Tangmarg/Baramulla mountain forest retreats, documented in Ishaq Khan and Tarikh-i Hasan",
+      "civilizationalImpacts": [
+        "Preserved Baba Payam-ud-Din Rishi's alpine forest khanqah tradition at Rambirgarh-Reshipora near Tangmarg.",
+        "Transmitted second- and third-generation Kashmiri Rishi rules of service and ecological restraint in Baramulla."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1520,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Custodial fidelity to the master's Rule",
+        "Alpine forest khalwah and chilla vigils",
+        "Menial service (khidmat) to fellow dervishes",
+        "Rishi ecological non-harm in conifer forests"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "As a direct custodial heir to Baba Payam-ud-Din Rishi—the former Sultanate noble Malik Payam who renounced courtly power for forest asceticism—Baba Lal-ud-Din Rishi ensured the institutional survival of the northern Pir Panjal Rishi sanctuary into the sixteenth century.",
+        "contemporaryRelevance": "Provides a documented historical link showing how early Kashmiri Rishi centers transitioned from charismatic mountain hermitages into enduring lineage custodianships.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Classical Tabaqat Consensus",
+            "name": "Rambirgarh-Reshipora Rishi circle of Tangmarg-Baramulla",
+            "relationship": "Sixteenth-century forest hospice ascetics trained under his custody",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Exact dates of his birth and assumption of hospice leadership after Baba Payam-ud-Din's death (c. 1484) are approximate, reconstructed from generational placement in Persian tadhkiras.",
+          "historicalEvidence": "Attested in Persian Rishinama accounts, Pir Ghulam Hasan Khuihami's Tarikh-i Hasan (Vol. III), and Mohammad Ishaq Khan's historical reconstruction of Baba Payam-ud-Din Rishi's disciples in the Tangmarg-Baramulla mountain forests.",
+          "philosophicalCommentary": "Exemplifies the Rishi pedagogical principle that spiritual succession is earned through humble physical labor—such as hauling spring water for elder ascetics—rather than aristocratic birth or textual credentialing.",
+          "traditionalNarrative": "Hagiographical narratives recount how he faithfully imitated Baba Payam-ud-Din's practice of carrying water jars up steep forest slopes while protecting timber and wildlife around the Reshipora shrine."
+        },
+        "extendedBiography": "Baba Lal-ud-Din Rishi was a prominent late fifteenth- and early sixteenth-century Kashmiri ascetic trained directly under Baba Payam-ud-Din Rishi (d. c. 1484) in the conifer forests of Rambirgarh near Tangmarg and Baramulla. Documented in Pir Ghulam Hasan Khuihami's Tarikh-i Hasan and Mohammad Ishaq Khan's historical studies, he helped sustain Payam-ud-Din's mountain hospice after his master's death.\n\nImitating Baba Payam-ud-Din's renunciation of worldly rank, Lal-ud-Din Rishi hauled spring water for fellow recluses, subsisted on forest produce, and kept forty-day vigils in alpine solitude. As a custodial transmitter of the northern Pir Panjal Rishi circle, he preserved oral teachings on humility, ecological restraint, and sincere remembrance across the Baramulla uplands.",
+        "historicalControversies": "No doctrinal disputes surround his career; his strict adherence to Baba Payam-ud-Din's non-covetous forest rule insulated the Tangmarg-Baramulla hospice from late Shah Miri court intrigues.",
+        "majorTeachings": [
+          "Serving water and basic sustenance to contemplative companions dissolves pride more effectively than solitary boasting.",
+          "The mountain forest is a shared trust of divine creation where neither tree nor creature should be wantonly harmed.",
+          "Fidelity to the spiritual master's ethical example sustains the living barakah of the lineage."
+        ],
+        "manuscriptsTextualHeritage": "Baba Lal-ud-Din Rishi left no authored books; his discipleship under Baba Payam-ud-Din and custodial leadership in the Tangmarg-Baramulla hills are recorded in Nurnama, Asrar al-Abrar, and Tarikh-i Hasan.",
+        "philosophicalContributions": [
+          "Institutionalized service-based discipleship (khidmat) within the third generation of the Kashmiri Rishi movement.",
+          "Maintained sacred forest conservation around the Reshipora-Gulmarg foothills as part of lineage stewardship."
+        ],
+        "primarySources": [
+          {
+            "citation": "Baba Naseeb-ud-Din Ghazi, Nurnama (completed c. 1630-1631 CE)",
+            "note": "Documents Baba Payam-ud-Din Rishi's forest retreat and circle of disciples in the Baramulla-Tangmarg hills.",
+            "sourceType": "Hagiographical Compendium"
+          },
+          {
+            "citation": "Baba Dawood Mishkati, Asrar al-Abrar (1063 AH / 1653 CE)",
+            "note": "Seventeenth-century tadhkira corroborating the Payam-ud-Din Rishi lineage in northern Pir Panjal.",
+            "sourceType": "Biographical Tadhkira"
+          },
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III: Asrar al-Akhyar (Srinagar, 19th century)",
+            "note": "Explicitly records Baba Lal-ud-Din Rishi within the Tangmarg-Baramulla Rishi succession.",
+            "sourceType": "Biographical Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar Publishers",
+            "title": "Kashmir's Transition to Islam: The Role of Muslim Rishis (Fifteenth to Eighteenth Century)",
+            "year": "1994"
+          },
+          {
+            "author": "Abdul Qaiyum Rafiqi",
+            "publication": "Bharatiya Vidya Bhavan / Goodword",
+            "title": "Sufism in Kashmir from the Fourteenth to the Sixteenth Century",
+            "year": "1972"
+          }
+        ],
+        "spiritualPractices": [
+          "Forty-day alpine forest retreats (khalwah) and nocturnal dhikr at Rambirgarh-Reshipora.",
+          "Daily manual service hauling spring water for hospice residents alongside strict vegetarian fasting."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Historically Attested",
+            "name": "Baba Payam-ud-Din Rishi",
+            "relationship": "Initiating master at the Rambirgarh-Reshipora forest retreat near Tangmarg",
+            "slug": "baba-payam-ud-din-rishi"
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Shaykh Nur-ud-Din Noorani -> Baba Zain-ud-Din Wali -> Baba Payam-ud-Din Rishi -> Baba Lal-ud-Din Rishi",
+            "evidenceStatus": "Classical Tabaqat Consensus",
+            "lineage": "Rishi Order (Kashmiriyya)"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Baba",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Direct disciple and forest-retreat custodian of Baba Payam-ud-Din Rishi at Rambirgarh-Reshipora near Tangmarg-Baramulla.",
+          "isDisputed": false,
+          "role": "Principal Transmitter",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Baba Lal-ud-Din Rishi",
+      "originalScriptName": "بابا لعل الدین رشی",
+      "periodSlug": "imperial-global-expansion",
+      "primarySourcesBrief": [
+        "Baba Naseeb-ud-Din Ghazi, Nurnama",
+        "Baba Dawood Mishkati, Asrar al-Abrar (1653)",
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)"
+      ],
+      "regionSlug": "sopore-baramulla",
+      "residenceCenters": [
+        "Reshipora-Tangmarg",
+        "Baramulla"
+      ],
+      "shortSummary": "Early sixteenth-century Kashmiri Rishi custodian and disciple of Baba Payam-ud-Din Rishi in the Tangmarg forest hills.",
+      "slug": "baba-laluddin-rishi",
+      "teachingCenters": [
+        "Rambirgarh-Reshipora (Tangmarg-Baramulla)"
+      ],
+      "themes": [
+        "rishi-ecological-asceticism",
+        "khalwah-spiritual-retreat",
+        "silsila-lineage-transmission",
+        "asceticism-renunciation"
+      ],
+      "transmissionNotes": [
+        "Trained directly under Baba Payam-ud-Din Rishi (d. c. 1484) at the Tangmarg forest hospice.",
+        "Preserved the third-generation northern Pir Panjal Rishi Rule as recorded in Tarikh-i Hasan."
+      ],
+      "transmissionRoleLabel": "Custodian of Baba Payam-ud-Din Rishi's Forest Lineage",
+      "verificationStatus": "verified"
+    }
+  ]
+}

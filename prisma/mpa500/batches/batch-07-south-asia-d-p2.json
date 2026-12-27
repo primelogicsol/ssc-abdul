@@ -167,6 +167,12 @@
         "isDisputed": false,
         "role": "Devotional Affiliate & Hagiographer",
         "slug": "chishtiyya"
+      },
+      {
+        "slug": "qadiriyya-mian-khel",
+        "role": "Initiated Disciple of Mulla Shah Badakhshi",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Jahanara Begum",

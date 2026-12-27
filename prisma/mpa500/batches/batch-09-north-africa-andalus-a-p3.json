@@ -369,6 +369,12 @@
         "isDisputed": false,
         "role": "Branch Founder (Jazuliyya)",
         "slug": "shadhiliyya"
+      },
+      {
+        "slug": "jazuliyya",
+        "role": "Founder of the Moroccan Jazuliyya Branch",
+        "isDisputed": false,
+        "affiliationNote": null
       }
     ],
     "name": "Muhammad ibn Sulayman al-Jazuli",
