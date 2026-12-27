@@ -7,7 +7,7 @@
       "Ahmad"
     ],
     "archiveId": "SSC-MPA-0001",
-    "biography": "Recipient of the Qur'anic revelation and exemplar of inward spiritual realization (ihsan). Classical Sufi orders trace their contemplative methods, ethical discipline, and chains of transmission to him.",
+    "biography": "Final Messenger of God and recipient of the Divine Qur'anic revelation. Exemplar of ihsan to whom all documented Sufi chains of spiritual transmission trace their ethical and contemplative authority.",
     "birthPlace": "Mecca, Hijaz",
     "birthYear": 570,
     "birthYearApprox": true,
@@ -139,7 +139,7 @@
     },
     "historicalClassification": "prophetic_foundation",
     "honorificTitle": "Khatam al-Nabiyyin (Seal of the Prophets)",
-    "isFounder": true,
+    "isFounder": false,
     "lineages": [],
     "name": "Prophet Muhammad ﷺ",
     "originalScriptName": "مُحَمَّد بن عَبْد اللَّه ﷺ",
@@ -154,7 +154,7 @@
       "Mecca",
       "Medina"
     ],
-    "shortSummary": "Seal of the Prophets and foundational source of Qur'anic revelation, spiritual excellence, and Sufi initiatic lineages.",
+    "shortSummary": "Final Messenger of God, recipient of Divine Qur'anic revelation, and foundational prophetic authority of Islamic spiritual transmission.",
     "slug": "prophet-muhammad",
     "teachingCenters": [
       "Mecca",
@@ -171,7 +171,7 @@
       "Foundational fountainhead from whom all Sunni and Shi'i Sufi silsilas derive authority.",
       "Transmitted inward dhikr and contemplative practice to close Companions in Mecca and Medina."
     ],
-    "transmissionRoleLabel": "Prophetic Source of All Sufi Lineages",
+    "transmissionRoleLabel": "Prophetic Foundation of Islamic Spiritual Transmission",
     "verificationStatus": "verified"
   },
   {
@@ -300,7 +300,7 @@
         }
       ]
     },
-    "historicalClassification": "companion_early_transmitter",
+    "historicalClassification": "primary_spiritual_transmitter",
     "honorificTitle": "Al-Siddiq (The Supremely Truthful)",
     "isFounder": false,
     "lineages": [
@@ -311,7 +311,7 @@
         "slug": "formative-sufi-era"
       }
     ],
-    "name": "Abu Bakr al-Siddiq",
+    "name": "Abu Bakr al-Siddiq (RA)",
     "originalScriptName": "أَبُو بَكْر الصِّدِّيق عبد الله بن أبي قحافة",
     "periodSlug": "early-ascetic-ethical-formation",
     "primarySourcesBrief": [
@@ -324,7 +324,7 @@
       "Mecca",
       "Medina"
     ],
-    "shortSummary": "Senior Companion, first Caliph, and primary prophetic link for silent dhikr in the Naqshbandi and Suhrawardi lineages.",
+    "shortSummary": "Senior Companion, first Caliph, and primary spiritual transmitter of the Siddiqi silent-dhikr lineage in the Naqshbandiyya tradition.",
     "slug": "abu-bakr-al-siddiq",
     "teachingCenters": [
       "Mecca",
@@ -340,7 +340,7 @@
       "Primary prophetic link for the Bakri silsila preserved in the Khwajagan-Naqshbandi order.",
       "Cited in Naqshbandi and Suhrawardi chains via Salman al-Farsi for silent dhikr."
     ],
-    "transmissionRoleLabel": "Head of the Bakri Initiatic Stream",
+    "transmissionRoleLabel": "Siddiqi Spiritual Transmission · Primary Spiritual Transmitter in the Naqshbandiyya Tradition",
     "verificationStatus": "verified"
   },
   {
@@ -496,7 +496,7 @@
         }
       ]
     },
-    "historicalClassification": "companion_early_transmitter",
+    "historicalClassification": "primary_spiritual_transmitter",
     "honorificTitle": "Amir al-Mu'minin (Commander of the Faithful)",
     "isFounder": false,
     "lineages": [
@@ -507,7 +507,7 @@
         "slug": "formative-sufi-era"
       }
     ],
-    "name": "Ali ibn Abi Talib",
+    "name": "Imam Ali ibn Abi Talib (RA)",
     "originalScriptName": "عَلِيّ بن أَبِي طَالِب",
     "periodSlug": "early-ascetic-ethical-formation",
     "primarySourcesBrief": [
@@ -521,7 +521,7 @@
       "Medina",
       "Kufa"
     ],
-    "shortSummary": "Cousin and son-in-law of the Prophet, fourth Caliph, and fountainhead of the vast majority of Sufi initiatic lineages.",
+    "shortSummary": "Cousin and son-in-law of the Prophet, fourth Caliph, and primary spiritual transmitter of the Alid Sufi lineages.",
     "slug": "ali-ibn-abi-talib",
     "teachingCenters": [
       "Medina",
@@ -538,7 +538,7 @@
       "Head of the Alawi silsilas linking most Sunni and Shi'i Sufi orders to the Prophet.",
       "Linked in classical tabaqat to Hasan al-Basri, Kumayl ibn Ziyad, and early Kufan ascetics."
     ],
-    "transmissionRoleLabel": "Head of the Alawi Initiatic Stream",
+    "transmissionRoleLabel": "Alid Spiritual Transmission · Primary Spiritual Transmitter in Most Sufi Lineages",
     "verificationStatus": "verified"
   },
   {
@@ -684,7 +684,7 @@
         }
       ]
     },
-    "historicalClassification": "companion_early_transmitter",
+    "historicalClassification": "early_spiritual_transmitter",
     "honorificTitle": "Salman al-Khayr / Minna Ahl al-Bayt (One of the Prophetic Household)",
     "isFounder": false,
     "lineages": [
@@ -695,7 +695,7 @@
         "slug": "formative-sufi-era"
       }
     ],
-    "name": "Salman al-Farsi",
+    "name": "Salman al-Farsi (RA)",
     "originalScriptName": "سَلْمَان الفَارِسِيّ",
     "periodSlug": "early-ascetic-ethical-formation",
     "primarySourcesBrief": [
@@ -726,7 +726,7 @@
       "Connects Abu Bakr al-Siddiq to Qasim ibn Muhammad ibn Abi Bakr in the Naqshbandi silsila.",
       "Venerated in Persianate futuwwa and trade guilds as patron initiate of Ali and the Prophet."
     ],
-    "transmissionRoleLabel": "Bakri-Persian Bridge & Futuwwa Patron",
+    "transmissionRoleLabel": "Companion (Sahabi) · Early Spiritual Transmitter",
     "verificationStatus": "verified_with_disputed_elements"
   },
   {
@@ -861,7 +861,7 @@
         }
       ]
     },
-    "historicalClassification": "companion_early_transmitter",
+    "historicalClassification": "early_spiritual_transmitter",
     "honorificTitle": "Khayr al-Tabi'in (Best of the Successors; mukhadram contemporary)",
     "isFounder": false,
     "lineages": [
@@ -878,7 +878,7 @@
         "slug": "uwaysi-tradition"
       }
     ],
-    "name": "Uways al-Qarani",
+    "name": "Uways al-Qarani (RA)",
     "originalScriptName": "أُوَيْس بن عَامِر القَرَنِيّ",
     "periodSlug": "early-ascetic-ethical-formation",
     "primarySourcesBrief": [
@@ -892,7 +892,7 @@
       "Yemen",
       "Kufa"
     ],
-    "shortSummary": "Yemeni ascetic and mukhadram contemporary of the Prophet whose unseen devotion became the archetype of Uwaysi initiation.",
+    "shortSummary": "Yemeni Tabiʿi (mukhadram, not a Companion) who embraced Islam unseen during the Prophetic era and anchored the Uwaysi spiritual tradition.",
     "slug": "uways-al-qarani",
     "teachingCenters": [
       "Kufa"
@@ -907,7 +907,7 @@
       "Eponymous archetype of Uwaysi initiation without physical contact with a living master.",
       "Reported in early tabaqat to have met Umar ibn al-Khattab and later resided in Kufa."
     ],
-    "transmissionRoleLabel": "Eponymous Archetype of Uwaysi Initiation",
+    "transmissionRoleLabel": "Tabiʿi (Mukhadram, Not a Companion) · Foundation of the Uwaysi Spiritual Tradition",
     "verificationStatus": "verified_with_disputed_elements"
   },
   {
@@ -1115,7 +1115,7 @@
       "Central Tabi'i link in Alawi Sufi chains leading through Habib al-Ajami to Junayd of Baghdad.",
       "Direct initiatic meeting with Ali ibn Abi Talib is affirmed by Sufis but debated by hadith critics."
     ],
-    "transmissionRoleLabel": "Founder of the Basran Ascetic School",
+    "transmissionRoleLabel": "Formative Sufi Spirituality · Basran Ascetic & Downstream Alid Link",
     "verificationStatus": "verified_with_disputed_elements"
   }
 ]

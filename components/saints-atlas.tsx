@@ -2,6 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import { SaintWithRelations } from '@/lib/database.types';
+import { compareBySpiritualGenealogy, resolvePrimaryBadges } from '@/lib/mpa-taxonomy';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { MapPin, Users, ChevronRight } from 'lucide-react';
@@ -207,11 +208,7 @@ export function SaintsAtlas({ saints, onSaintClick, allRegions }: SaintsAtlasPro
                   <div className="pt-3 grid grid-cols-1 gap-2 max-h-96 overflow-y-auto pr-1">
                     {regionSaints
                       .slice()
-                      .sort(
-                        (a, b) =>
-                          (a.birth_year ?? a.death_year ?? 9999) -
-                          (b.birth_year ?? b.death_year ?? 9999)
-                      )
+                      .sort((a, b) => compareBySpiritualGenealogy(a, b))
                       .map((saint) => (
                         <button
                           key={saint.id}
@@ -239,18 +236,22 @@ export function SaintsAtlas({ saints, onSaintClick, allRegions }: SaintsAtlasPro
                                     : `b. ${saint.birth_year_approx ? 'c. ' : ''}${saint.birth_year} CE`}
                                 </span>
                               )}
-                              {saint.lineages && saint.lineages.length > 0 && (
-                                <Badge
-                                  className="text-[10px] h-4 px-1.5"
-                                  style={{
-                                    backgroundColor: `${color}20`,
-                                    color,
-                                    borderColor: `${color}40`,
-                                  }}
-                                >
-                                  {saint.lineages[0].name}
-                                </Badge>
-                              )}
+                              {(() => {
+                                const badgeLabel = resolvePrimaryBadges(saint)[0] || null;
+                                if (!badgeLabel) return null;
+                                return (
+                                  <Badge
+                                    className="text-[10px] h-4 px-1.5"
+                                    style={{
+                                      backgroundColor: `${color}20`,
+                                      color,
+                                      borderColor: `${color}40`,
+                                    }}
+                                  >
+                                    {badgeLabel}
+                                  </Badge>
+                                );
+                              })()}
                             </div>
                           </div>
                           <ChevronRight className="h-3.5 w-3.5 text-[#AAB0D6] shrink-0 mt-1 opacity-0 group-hover/saint:opacity-100 transition-opacity" />

@@ -11,7 +11,7 @@ import { Badge } from '@/components/ui/badge';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { Separator } from '@/components/ui/separator';
 import { SaintWithRelations } from '@/lib/database.types';
-import { getClassificationLabel } from '@/lib/mpa-taxonomy';
+import { getClassificationLabel, resolvePrimaryBadges } from '@/lib/mpa-taxonomy';
 import { Calendar, Globe, BookOpen, Network, ArrowRight, ScrollText } from 'lucide-react';
 
 interface SaintDetailDrawerProps {
@@ -114,11 +114,15 @@ export function SaintDetailDrawer({ saint, open, onOpenChange }: SaintDetailDraw
                     </div>
                   )}
                 </div>
-                {saint.lineages && saint.lineages.length > 0 && (
-                  <Badge className="bg-[#C8A75E]/15 text-[#C8A75E] border border-[#C8A75E]/30 text-xs shrink-0 mt-1">
-                    {saint.lineages[0].name}
-                  </Badge>
-                )}
+                  {(() => {
+                    const topBadge = resolvePrimaryBadges(saint)[0] || null;
+                    if (!topBadge) return null;
+                    return (
+                      <Badge className="bg-[#C8A75E]/15 text-[#C8A75E] border border-[#C8A75E]/30 text-xs shrink-0 mt-1">
+                        {topBadge}
+                      </Badge>
+                    );
+                  })()}
               </div>
 
               {metadataGrid.length > 0 && (

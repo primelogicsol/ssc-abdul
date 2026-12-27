@@ -3,6 +3,7 @@
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { SaintWithRelations } from '@/lib/database.types';
+import { resolvePrimaryBadges } from '@/lib/mpa-taxonomy';
 import { MapPin, Calendar } from 'lucide-react';
 
 interface RegionWithHierarchy {
@@ -78,27 +79,31 @@ export function SaintCard({ saint, onClick, allRegions }: SaintCardProps) {
           </p>
         )}
 
-        {saint.lineages && saint.lineages.length > 0 && (
-          <div className="flex flex-wrap gap-1.5">
-            {saint.lineages.slice(0, 2).map((lineage) => (
-              <Badge
-                key={lineage.id}
-                variant="secondary"
-                className="text-xs bg-[#C8A75E]/15 text-[#C8A75E] border border-[#C8A75E]/25 group-hover:bg-[#C8A75E]/25 transition-colors"
-              >
-                {lineage.name}
-              </Badge>
-            ))}
-            {saint.lineages.length > 2 && (
-              <Badge
-                variant="secondary"
-                className="text-xs bg-[rgba(255,255,255,0.05)] text-[#AAB0D6] border border-[rgba(255,255,255,0.08)]"
-              >
-                +{saint.lineages.length - 2} more
-              </Badge>
-            )}
-          </div>
-        )}
+        {(() => {
+          const badgeLabels = resolvePrimaryBadges(saint);
+          if (badgeLabels.length === 0) return null;
+          return (
+            <div className="flex flex-wrap gap-1.5">
+              {badgeLabels.slice(0, 2).map((label) => (
+                <Badge
+                  key={label}
+                  variant="secondary"
+                  className="text-xs bg-[#C8A75E]/15 text-[#C8A75E] border border-[#C8A75E]/25 group-hover:bg-[#C8A75E]/25 transition-colors"
+                >
+                  {label}
+                </Badge>
+              ))}
+              {badgeLabels.length > 2 && (
+                <Badge
+                  variant="secondary"
+                  className="text-xs bg-[rgba(255,255,255,0.05)] text-[#AAB0D6] border border-[rgba(255,255,255,0.08)]"
+                >
+                  +{badgeLabels.length - 2} more
+                </Badge>
+              )}
+            </div>
+          );
+        })()}
       </div>
 
       <div className="absolute inset-0 border-2 border-transparent group-hover:border-[#C8A75E]/30 rounded-lg transition-colors pointer-events-none" />

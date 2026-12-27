@@ -1,0 +1,1034 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Naba Shah Shopiani",
+        "Ghulam Nabi Shah Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0661",
+      "biography": "Naba Shah (ca. 1835-1905) was a Qadiri Sufi poet of Shopian in south Kashmir. His vernacular Kashmiri ghazals and vatsun lyrics expounded marifah through local mehfil and Sufiyana performance.",
+      "birthPlace": "Shopian, South Kashmir",
+      "birthYear": 1835,
+      "birthYearApprox": true,
+      "burialLocation": "Shopian, Kashmir",
+      "chronologyNote": "Exact vital dates are unrecorded in Dogra-era civil registers; Kashmiri literary histories place his lifespan ca. 1835-1905 CE across the reigns of Ranbir Singh and Pratap Singh.",
+      "civilizationalImpacts": [
+        "Anchored Qadiri gnostic terminology within the vernacular Kashmiri vatsun and ghazal repertoire of Shopian.",
+        "Supplied lyrical texts performed in south Kashmiri Sufi mehfils alongside classical Sufiyana maqam settings."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1905,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Marifah (experiential gnosis of the Divine)",
+        "Ishq-i Haqiqi (transcendent divine love)",
+        "Fana fi al-Shaykh (effacement in the guide)",
+        "Qalb-i Salim (purified contemplative heart)"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authenticated in Anthologies",
+            "genre": "Kashmiri Sufi Poetry (Ghazaliyat and Vatsun)",
+            "note": "Preserved in south Kashmiri mehfil bayaz notebooks and twentieth-century Kashmiri Sufi verse compilations.",
+            "originalTitle": "کلامِ نبأ شاہ",
+            "title": "Kalam-i Naba Shah (Vernacular Ghazals and Vatsun)"
+          }
+        ],
+        "civilizationalInfluence": "Naba Shah strengthened the south Kashmiri vernacular Sufi idiom along the Pir Panjal corridor of Shopian, demonstrating how Persianate Qadiri metaphysics could be sung in idiomatic Kashmiri vatsun measures accessible to artisans, cultivators, and urban Sufiyana ensembles.",
+        "contemporaryRelevance": "His surviving lyrics remain valued in Kashmiri literary historiography and regional mehfil recitation as exemplars of nineteenth-century vernacular gnostic poetics.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Oral and Anthological Attestation",
+            "name": "Shopian Sufi Mehfil Reciters",
+            "relationship": "Regional transmitters of his Kashmiri vatsun and ghazal repertoire",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Oral bayaz copies occasionally conflate refrains of Naba Shah with contemporaneous south Kashmiri poets using the pen-name Nabi; critical anthologists separate them via signature maqta verses.",
+          "historicalEvidence": "Attested in Naji Munawar and Shafi Shauq's Kashur Adabuk Tarikh, Moti Lal Saqi's Kashmiri Sufi poetry compilations, and private bayaz manuscripts from Shopian and Pulwama.",
+          "philosophicalCommentary": "His verse translates Qadiri teachings on self-knowledge (man arafa nafsahu) into intimate seasonal and domestic metaphors drawn from the Pir Panjal foothills.",
+          "traditionalNarrative": "Local Shopian memory portrays him as a retiring dervish who composed ecstatic lyrics during nocturnal dhikr gatherings and declined courtly patronage."
+        },
+        "extendedBiography": "Naba Shah (ca. 1835-1905) flourished in Shopian during the nineteenth-century flowering of vernacular Kashmiri Sufi poetry under Dogra rule. Situated at the Pir Panjal gateway linking the Kashmir Valley to the Punjab plains, Shopian hosted active Qadiri circles and shrine assemblies where Persianate mystical vocabulary merged with indigenous Kashmiri song forms. Initiated into a local Qadiri silsila, Naba Shah cultivated an austere contemplative life centered on silent remembrance and spiritual companionship (suhbah).\n\nHis literary legacy consists of Kashmiri ghazals and strophic vatsun songs preserved in handwritten mehfil notebooks (bayaz) and documented by historians Naji Munawar and Shafi Shauq. Avoiding scholastic artifice, his poems articulate experiential gnosis (marifah), heart-purification, and ardent longing for Divine union in south Kashmiri Sufiyana performance.",
+        "historicalControversies": "No doctrinal controversies attach to his life; textual scholarship addresses minor oral variants across south Kashmiri bayaz manuscripts.",
+        "majorTeachings": [
+          "True gnosis (marifah) arises from inward purification of the heart rather than outward scholastic disputation.",
+          "Devotional love (ishq) dissolves egoic separation and awakens constant witness of Divine beauty.",
+          "Fidelity to an initiated spiritual master safeguards the seeker traversing stations of longing."
+        ],
+        "manuscriptsTextualHeritage": "Naba Shah left no prose treatise; his poetic corpus circulated in Perso-Arabic Kashmiri bayaz manuscripts compiled by Sufiyana musicians and devotees in Shopian before partial publication in modern Kashmiri Sufi anthologies.",
+        "philosophicalContributions": [
+          "Vernacularization of Persianate marifah and wahdat terminology into musical Kashmiri vatsun prosody.",
+          "Poetic phenomenology of the purified heart (qalb) as the mirror of Divine self-disclosure."
+        ],
+        "primarySources": [
+          {
+            "citation": "Regional Kashmiri Sufi bayaz manuscripts of Shopian and south Kashmir, late 19th-early 20th centuries.",
+            "note": "Primary manuscript notebooks preserving Naba Shah's signature ghazals and vatsun refrains.",
+            "sourceType": "Manuscript Bayaz Anthology"
+          },
+          {
+            "citation": "Moti Lal Saqi (ed.), Kashur Sufi Shairi (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1985).",
+            "note": "Critical anthology preserving nineteenth-century Kashmiri Sufi poets from manuscript and oral sources.",
+            "sourceType": "Compiled Primary Poetic Anthology"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          },
+          {
+            "author": "Moti Lal Saqi",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages",
+            "title": "Kashur Sufi Shairi",
+            "year": "1985"
+          },
+          {
+            "author": "Jozef Pacholczyk",
+            "publication": "Verlag Neue Musik, Berlin",
+            "title": "Sufyana Musiqi: The Classical Music of Kashmir",
+            "year": "1996"
+          }
+        ],
+        "spiritualPractices": [
+          "Vocal and silent Qadiri dhikr integrated with nocturnal mehfil audition of vernacular mystical verse.",
+          "Muraqabah (meditative vigilance over the heart) paired with devotion at south Kashmiri Sufi shrines."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Traditional Regional Silsila Attestation",
+            "name": "Qadiri Mashayikh of Shopian",
+            "relationship": "Initiatory Qadiri spiritual preceptors in south Kashmir",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "South Kashmiri Qadiri initiatory circles of Shopian transmitting Gilani-Qadiri dhikr and vernacular mehfil poetics.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Sufi Poet of Shopian",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Affiliated with nineteenth-century south Kashmiri Qadiri devotional and poetic circles in Shopian.",
+          "isDisputed": false,
+          "role": "Vernacular Mystic Poet",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Naba Shah",
+      "originalScriptName": "نبأ شاہ کشمیری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Kalam-i Naba Shah (Shopian Sufi mehfil bayaz MSS)",
+        "Moti Lal Saqi, Kashur Sufi Shairi (Srinagar, 1985)"
+      ],
+      "regionSlug": "shopian-heerpora",
+      "residenceCenters": [
+        "Shopian"
+      ],
+      "shortSummary": "Nineteenth-century Qadiri Sufi poet of Shopian whose Kashmiri gnostic ghazals and vatsun songs enriched Valley mehfils.",
+      "slug": "naba-shah-kashmiri",
+      "teachingCenters": [
+        "Shopian"
+      ],
+      "themes": [
+        "sufiyana-musiqi-maqam",
+        "marifah-gnosis",
+        "vernacular-mystical-literature",
+        "divine-love-devotion"
+      ],
+      "transmissionNotes": [
+        "Initiated into south Kashmiri Qadiri circles active in nineteenth-century Shopian.",
+        "Poems transmitted through Kashmiri Sufiyana mehfil bayaz notebooks and oral recitation."
+      ],
+      "transmissionRoleLabel": "Qadiri Vernacular Mystic Poet of Shopian",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Asad Mir Kulgami",
+        "Asadullah Mir Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0662",
+      "biography": "Asad Mir (ca. 1845-1918) was a Kashmiri Sufi lyric poet from Kulgam in the Vishaw basin. His devotional ghazals bridged agrarian Rishi piety and the classical maqam repertoire of Sufiyana Musiqi.",
+      "birthPlace": "Kulgam, South Kashmir",
+      "birthYear": 1845,
+      "birthYearApprox": true,
+      "burialLocation": "Kulgam, Kashmir",
+      "chronologyNote": "Exact vital dates are unrecorded in revenue rolls; Kashmiri literary historians date his lifespan from ca. 1845 to ca. 1918 CE in Kulgam.",
+      "civilizationalImpacts": [
+        "Harmonized rural south Kashmiri Rishi-inflected devotion with classical Sufiyana Musiqi maqam performance.",
+        "Enriched modern Kashmiri lyric cadence through melodious ghazals of spiritual yearning preserved across Kashmir."
+      ],
+      "connectedModules": [
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/spiritual-heritage",
+          "label": "Spiritual Heritage"
+        }
+      ],
+      "deathYear": 1918,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Shauq-o-Firaq (mystical yearning and separation)",
+        "Ishq-i Ilahi (transformative love of the Beloved)",
+        "Tazkiyat al-Qalb (refinement of the inner heart)",
+        "Fana-i Nafs (dissolution of self-centeredness)"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authenticated in Anthologies",
+            "genre": "Kashmiri Sufi Lyric Poetry (Ghazaliyat and Vatsun)",
+            "note": "Anthologized in histories of Kashmiri literature and sung in Sufiyana and light-classical Kashmiri ensembles.",
+            "originalTitle": "کلامِ اسد میر کلگامی",
+            "title": "Kalam-i Asad Mir (Kashmiri Mystical Ghazals)"
+          }
+        ],
+        "civilizationalInfluence": "Asad Mir played a formative bridging role in south Kashmiri aesthetics, showing that delicate lyrical musicality and agrarian Kashmiri imagery could carry Sufi theology across both village shrine gatherings in Kulgam and urban Sufiyana Musiqi salons.",
+        "contemporaryRelevance": "Several of Asad Mir's Kashmiri lyrics remain active in broadcast archives, Sufiyana vocalists' notebooks, and university curricula as exemplars of late nineteenth-century mystical lyricism.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Literary and Musical Transmission",
+            "name": "South Kashmiri Sufiyana and Chakri Vocalists",
+            "relationship": "Performers and custodians of his devotional lyric corpus in Kulgam and Anantnag",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Critics discuss the interplay between romantic metaphor and esoteric allegory in his vatsun songs, which Kashmiri Sufi performers read through the principle of majaz leading to haqiqat.",
+          "historicalEvidence": "Documented by Triloki Nath Raina in A History of Kashmiri Literature, Naji Munawar and Shafi Shauq in Kashur Adabuk Tarikh, and Abdul Ahad Azad's literary history.",
+          "philosophicalCommentary": "Asad Mir exemplifies the Kashmiri aesthetic doctrine that sensory beauty and musical longing serve as an experiential bridge toward transcendent Divine reality.",
+          "traditionalNarrative": "Remembered in Kulgam oral tradition as a melody-gifted contemplative whose verses moved listeners at annual urs assemblies near the shrines of Sayyid Simnani and local Rishis."
+        },
+        "extendedBiography": "Asad Mir (ca. 1845-1918) emerged from the fertile Vishaw river basin of Kulgam, a south Kashmiri spiritual center shaped by the fourteenth-century mission of Mir Sayyid Husayn Simnani and indigenous Rishi asceticism. Raised amid this dual Persianate-Qadiri and vernacular devotional heritage, he absorbed the poetic legacy of Mahmud Gami and Rasul Mir while grounding his outlook in Sufi ethics of humility, detachment, and constant remembrance.\n\nPraised by Triloki Nath Raina and Shafi Shauq for his refined melodic sensitivity, Asad Mir crafted Kashmiri ghazals and vatsun lyrics whose fluid refrains suited classical Sufiyana Musiqi maqams as well as rural shrine assemblies. In his verse, the ache of separation (firaq) and fidelity to the Hidden Beloved become instruments of heart-purification uniting village piety with classical Kashmiri aesthetics.",
+        "historicalControversies": "None recorded; philological attention focuses on separating his authentic Kulgam lyrics from folk variants introduced by later singers.",
+        "majorTeachings": [
+          "Aesthetic longing, rightly oriented, awakens the soul from heedlessness toward transcendent Divine love.",
+          "Patient endurance of spiritual separation purifies egoic pretension more deeply than outward display.",
+          "Sacred song and measured remembrance attune the heart to subtle unveilings of Divine grace."
+        ],
+        "manuscriptsTextualHeritage": "Transmitted initially through Sufiyana musicians' bayaz notebooks and south Kashmiri oral repertoires in Kulgam and Anantnag, his poems were collected and published by twentieth-century Kashmiri literary historians.",
+        "philosophicalContributions": [
+          "Integration of the Persianate majaz-haqiqat dialectic into south Kashmiri agrarian and seasonal lyricism.",
+          "Aesthetic synthesis uniting local Rishi gentleness with structured Sufiyana Musiqi modal conventions."
+        ],
+        "primarySources": [
+          {
+            "citation": "Abdul Ahad Azad, Kashmiri Zaban aur Shairi, 3 vols. (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1959-1963).",
+            "note": "Early critical documentation and primary verse specimens of nineteenth-century south Kashmiri poets.",
+            "sourceType": "Literary Tadhkira and Anthology"
+          },
+          {
+            "citation": "Moti Lal Saqi (ed.), Kashur Sufi Shairi (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1985).",
+            "note": "Preserves authenticated mystical lyrics of Asad Mir from manuscript and oral sources.",
+            "sourceType": "Compiled Primary Poetic Anthology"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi, New Delhi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          },
+          {
+            "author": "Jozef Pacholczyk",
+            "publication": "Verlag Neue Musik, Berlin",
+            "title": "Sufyana Musiqi: The Classical Music of Kashmir",
+            "year": "1996"
+          }
+        ],
+        "spiritualPractices": [
+          "Devotional audition through Kashmiri Sufiyana maqam recitation and communal Qadiri dhikr.",
+          "Shrine visitation (ziyarat) and contemplative retreat in the Kulgam-Vishaw spiritual landscape."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Silsila Context",
+            "name": "Qadiri Sufi Circle of Kulgam",
+            "relationship": "Local Qadiri spiritual mentors in south Kashmir",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "South Kashmiri Qadiri devotional network centered on Kulgam shrine circles and vernacular Sufi poet-transmitters.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Lyric Mystic of Kulgam",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Rooted in the Qadiri devotional milieu of Kulgam while drawing deeply on south Kashmiri Rishi piety.",
+          "isDisputed": false,
+          "role": "Vernacular Sufi Lyricist",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Asad Mir",
+      "originalScriptName": "اسد میر کلگامی",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi (Srinagar)",
+        "Moti Lal Saqi, Kashur Sufi Shairi (Srinagar, 1985)"
+      ],
+      "regionSlug": "kulgam-vishaw",
+      "residenceCenters": [
+        "Kulgam"
+      ],
+      "shortSummary": "South Kashmiri Sufi lyricist of Kulgam whose melodious Kashmiri ghazals united rural devotion with Sufiyana Musiqi.",
+      "slug": "asad-mir-kulgami",
+      "teachingCenters": [
+        "Kulgam"
+      ],
+      "themes": [
+        "sufiyana-musiqi-maqam",
+        "divine-love-devotion",
+        "vernacular-mystical-literature",
+        "qalb-spiritual-heart"
+      ],
+      "transmissionNotes": [
+        "Formed within the Qadiri and Rishi devotional milieu of Kulgam in south Kashmir.",
+        "Lyrics entered classical Sufiyana Musiqi vocal bayaz collections across the Valley."
+      ],
+      "transmissionRoleLabel": "South Kashmiri Sufi Lyric Transmitter",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Muhammad Akram Bakkal",
+        "Akram Baqal Srinagari"
+      ],
+      "archiveId": "SSC-MPA-0663",
+      "biography": "Akram Bakkal (ca. 1850-1922) was a downtown Srinagar merchant and Qadiri Sufi poet. His Kashmiri verse joined ethical trade (kasb-i halal) with meditative self-accounting and spiritual chivalry.",
+      "birthPlace": "Srinagar (Shahr-i Khas), Kashmir",
+      "birthYear": 1850,
+      "birthYearApprox": true,
+      "burialLocation": "Srinagar, Kashmir",
+      "chronologyNote": "Exact vital dates are unrecorded in municipal annals; Azad and Saqi situate his career in downtown Srinagar between ca. 1850 and ca. 1922 CE.",
+      "civilizationalImpacts": [
+        "Exemplified urban Kashmiri guild-and-bazaar Sufism uniting honest commerce with contemplative discipline.",
+        "Contributed ethically probing Kashmiri ghazals to Srinagar's Qadiri khanaqah and Sufiyana mehfil circuits."
+      ],
+      "connectedModules": [
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        },
+        {
+          "href": "/knowledge-systems/psychology",
+          "label": "Sufi Psychology"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1922,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Kasb-i Halal (integrity of honest livelihood)",
+        "Muhasabat al-Nafs (daily moral self-accounting)",
+        "Muraqabah (inward meditative vigilance in trade)",
+        "Futuwwah (spiritual chivalry and civic service)"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authenticated in Anthologies",
+            "genre": "Kashmiri Didactic and Mystical Poetry (Ghazaliyat)",
+            "note": "Selected poems preserved in Srinagar bayaz manuscripts and anthologized by Abdul Ahad Azad and Moti Lal Saqi.",
+            "originalTitle": "کلامِ اکرم بقال سرینگری",
+            "title": "Kalam-i Akram Bakkal (Kashmiri Sufi Verse)"
+          }
+        ],
+        "civilizationalInfluence": "Akram Bakkal represents the artisan and shopkeeper stratum of Shahr-i Khas (old Srinagar) Sufism, showing how Qadiri spirituality permeated civic marketplaces and tempered commerce with conscience, charity, and vernacular metaphysical reflection.",
+        "contemporaryRelevance": "His integration of marketplace ethics with inward presence offers a historically grounded Kashmiri model of socially embedded Sufism relevant to Islamic business ethics and contemplative practice.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Anthological and Oral Attestation",
+            "name": "Shahr-i Khas Sufi Mehfil Circle",
+            "relationship": "Downtown Srinagar companions and reciters preserving his ethical-mystical lyrics",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "No major biographical disputes exist; orthographic variation between Baqal and Bakkal reflects Persian versus Kashmiri rendering of his mercantile surname.",
+          "historicalEvidence": "Recorded in Abdul Ahad Azad's Kashmiri Zaban aur Shairi and Moti Lal Saqi's compilations of Kashmiri Sufi poetry, corroborated by Srinagar bayaz manuscripts.",
+          "philosophicalCommentary": "His work echoes classical urban futuwwah and solitude within the crowd, distilled into crisp Kashmiri proverbs and ghazal couplets.",
+          "traditionalNarrative": "Srinagar oral memory recalls him measuring provisions with scrupulous fairness by day while spending nights in vigil and composing mystical verse free of worldly ambition."
+        },
+        "extendedBiography": "Akram Bakkal (ca. 1850-1922) lived and worked in Shahr-i Khas, the historic riverine heart of downtown Srinagar, where craft guilds, provision merchants, and khanaqah precincts formed an interwoven moral economy. As his occupational epithet Bakkal (grocer or grain merchant) indicates, he earned his bread directly in the bazaar while maintaining Qadiri initiatory discipline, refusing to separate spiritual realization from civic honesty.\n\nDocumented in the literary histories of Abdul Ahad Azad and Moti Lal Saqi, Akram Bakkal's Kashmiri ghazals translate classical Sufi doctrines of meditative vigilance (muraqabah), self-accounting (muhasabah), and spiritual chivalry (futuwwah) into vivid mercantile metaphors of just scales, untainted capital, and watchfulness over the breath, circulating widely in Srinagar's nocturnal Sufiyana assemblies.",
+        "historicalControversies": "None; his verse critiqued hypocritical religiosity and dishonest trade without engaging in sectarian polemics.",
+        "majorTeachings": [
+          "Lawful livelihood (kasb-i halal) and truthful dealing form the indispensable foundation of contemplative life.",
+          "The seeker must sustain inward remembrance of God amid marketplace duties, practicing solitude within society.",
+          "Daily self-accounting (muhasabah) weighs every motive on the scale of conscience before the final reckoning."
+        ],
+        "manuscriptsTextualHeritage": "His poems survived in early twentieth-century Srinagar bayaz manuscripts kept by Sufiyana ustads and downtown Qadiri devotees, from which Abdul Ahad Azad and Moti Lal Saqi edited representative selections.",
+        "philosophicalContributions": [
+          "Poetic articulation of bazaar metaphysics using scales, ledgers, and trust (amanah) as symbols of moral accountability.",
+          "Synthesis of urban futuwwah ethics with Qadiri heart-vigilance in idiomatic Srinagar Kashmiri."
+        ],
+        "primarySources": [
+          {
+            "citation": "Abdul Ahad Azad, Kashmiri Zaban aur Shairi, 3 vols. (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1959-1963).",
+            "note": "Biographical notice and primary poetic extracts of Akram Bakkal.",
+            "sourceType": "Literary Tadhkira and Anthology"
+          },
+          {
+            "citation": "Moti Lal Saqi (ed.), Kashur Sufi Shairi (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1985).",
+            "note": "Anthologized Kashmiri mystical poems of downtown Srinagar Sufi poets.",
+            "sourceType": "Compiled Primary Poetic Anthology"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Ahad Azad",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages",
+            "title": "Kashmiri Zaban aur Shairi",
+            "year": "1962"
+          },
+          {
+            "author": "Moti Lal Saqi",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages",
+            "title": "Kashur Sufi Shairi",
+            "year": "1985"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          }
+        ],
+        "spiritualPractices": [
+          "Continuous muraqabah (watchfulness of heart and breath) practiced while conducting daily marketplace trade.",
+          "Participation in downtown Srinagar Qadiri khatm sharif liturgies and Sufiyana kalam sessions."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Urban Silsila Context",
+            "name": "Qadiri Mashayikh of Shahr-i Khas Srinagar",
+            "relationship": "Initiatory Qadiri guides in downtown Srinagar",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Urban Srinagar Qadiri khanaqah network linking nineteenth-century Gilani-Qadiri masters with artisan and merchant disciples.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Merchant-Mystic of Srinagar",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Initiated into downtown Srinagar Qadiri circles integrating bazaar ethics with contemplative dhikr.",
+          "isDisputed": false,
+          "role": "Urban Merchant-Mystic Poet",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Akram Bakkal",
+      "originalScriptName": "اکرم بقال سرینگری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi (Srinagar)",
+        "Moti Lal Saqi, Kashur Sufi Shairi (Srinagar, 1985)"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Srinagar"
+      ],
+      "shortSummary": "Srinagar merchant-mystic and Qadiri poet integrating honest livelihood with inward vigilance in Kashmiri Sufi verse.",
+      "slug": "akram-bakkal-srinagari",
+      "teachingCenters": [
+        "Srinagar"
+      ],
+      "themes": [
+        "futuwwah-spiritual-chivalry",
+        "muraqabah-meditative-vigilance",
+        "vernacular-mystical-literature",
+        "tazkiyah-purification"
+      ],
+      "transmissionNotes": [
+        "Affiliated with nineteenth-century Qadiri khanaqah circles of downtown Srinagar.",
+        "Verse preserved in Srinagar bayaz notebooks and anthologized by Azad and Saqi."
+      ],
+      "transmissionRoleLabel": "Urban Qadiri Merchant-Poet of Srinagar",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Khazir Malik",
+        "Khidr Malik Safapori"
+      ],
+      "archiveId": "SSC-MPA-0664",
+      "biography": "Khazir Malik Safapori (ca. 1828-1894) was a Qadiri mystical poet of Safapora in Sonawari. He composed Kashmiri ghazals of divine longing and gnosis sung across north Kashmir's lake-basin circles.",
+      "birthPlace": "Safapora, Sonawari (Bandipora District), Kashmir",
+      "birthYear": 1828,
+      "birthYearApprox": true,
+      "burialLocation": "Safapora, Sonawari, Kashmir",
+      "chronologyNote": "Exact dates are unrecorded in Sikh- and Dogra-era rural records; Azad and Shauq place his life ca. 1828-1894 CE in Safapora near Manasbal Lake.",
+      "civilizationalImpacts": [
+        "Disseminated Qadiri mystical poetics across the agrarian and lacustrine communities of Sonawari and Bandipora.",
+        "Broadened the geographic canon of nineteenth-century Kashmiri Sufi literature across north Kashmir."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        },
+        {
+          "href": "/knowledge-systems/stations",
+          "label": "Stations of the Path"
+        }
+      ],
+      "deathYear": 1894,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Marifat-i Nafs (gnosis through self-recognition)",
+        "Fana wa Baqa (annihilation and subsistence in God)",
+        "Ishq-o-Wajd (ardent love and spiritual ecstasy)",
+        "Tawakkul (radical trust amid worldly impermanence)"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authenticated in Anthologies",
+            "genre": "Kashmiri Mystical Poetry (Ghazaliyat and Vatsun)",
+            "note": "Documented in Abdul Ahad Azad's literary history and north Kashmiri Sufi bayaz manuscripts.",
+            "originalTitle": "کلامِ خضر ملک صفاپوری",
+            "title": "Kalam-i Khazir Malik Safapori"
+          }
+        ],
+        "civilizationalInfluence": "Khazir Malik Safapori anchored vernacular Sufi literary production in the Manasbal-Wular lake belt of north Kashmir, shaping devotional assemblies among boatmen, cultivators, and weavers throughout Sonawari.",
+        "contemporaryRelevance": "His preserved poems provide vital linguistic and historical testimony to north Kashmiri Sufi devotional life in the nineteenth century and remain cited in standard literary histories.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Literary Transmission",
+            "name": "Sonawari and Bandipora Sufi Reciters",
+            "relationship": "North Kashmiri mehfil custodians who preserved his vernacular kalam",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Copyists occasionally confuse his lines with later poets named Khazir; Azad and Shauq distinguish his corpus by its Safapora nisba and mid-nineteenth-century diction.",
+          "historicalEvidence": "Recorded with biographical and textual notice in Abdul Ahad Azad's Kashmiri Zaban aur Shairi and Naji Munawar and Shafi Shauq's Kashur Adabuk Tarikh.",
+          "philosophicalCommentary": "His poetry employs aquatic imagery of lakes, ferry crossings, and submerged pearls natural to the Manasbal-Wular basin to depict immersion in Divine Unity.",
+          "traditionalNarrative": "Local Sonawari tradition remembers him as a saintly contemplative by Manasbal Lake whose recited verses consoled villagers during nineteenth-century floods and famines."
+        },
+        "extendedBiography": "Khazir Malik Safapori (ca. 1828-1894) was born in Safapora, an ancient settlement overlooking Manasbal Lake in the Sonawari tract of north Kashmir, during the transition from Sikh to Dogra rule. Immersed in Qadiri devotional networks connecting rural north Kashmiri shrines with Srinagar's khanaqahs, he combined Persian liturgical literacy with mastery of spoken Kashmiri lyric meters.\n\nChronicled by Abdul Ahad Azad and by Naji Munawar and Shafi Shauq in Kashur Adabuk Tarikh, Khazir Malik composed poignant Kashmiri ghazals exploring worldly transience, inward gnosis (marifah), and egoic effacement (fana). Drawing organically on the riverine landscape of Wular and Manasbal, including ferrymen, crossings, and hidden pearls, his lyrics became staples of Sufi mehfil recitation across Sonawari and Bandipora.",
+        "historicalControversies": "No doctrinal disputes recorded; historical work focuses on conserving surviving bayaz folios from private collections in Sonawari.",
+        "majorTeachings": [
+          "Worldly life is a brief river crossing requiring vigilant remembrance and guidance from a realized master.",
+          "Experiential gnosis unveils transient phenomena as shifting reflections over abiding Divine Presence.",
+          "Detachment from greed and steadfast trust (tawakkul) free the heart amid material adversity."
+        ],
+        "manuscriptsTextualHeritage": "Circulated in north Kashmiri Perso-Arabic bayaz notebooks across Safapora, Sumbal, and Bandipora before being surveyed and excerpted in twentieth-century literary historiography by Azad, Saqi, and Shauq.",
+        "philosophicalContributions": [
+          "Poetic deployment of north Kashmiri lacustrine ecology (lake depths, crossings, pearls) as symbols of Sufi ontology.",
+          "Vernacular transmission of classical fana-baqa metaphysics to rural Sonawari and Bandipora audiences."
+        ],
+        "primarySources": [
+          {
+            "citation": "Abdul Ahad Azad, Kashmiri Zaban aur Shairi, 3 vols. (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1959-1963).",
+            "note": "Primary literary-historical record establishing Khazir Malik Safapori's biography and verse specimens.",
+            "sourceType": "Literary Tadhkira and Anthology"
+          },
+          {
+            "citation": "North Kashmiri Sufi bayaz manuscripts of Sonawari and Bandipora, 19th-early 20th centuries.",
+            "note": "Regional manuscript witnesses preserving his oral-performative ghazals.",
+            "sourceType": "Manuscript Bayaz Anthology"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Ahad Azad",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages",
+            "title": "Kashmiri Zaban aur Shairi",
+            "year": "1962"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          },
+          {
+            "author": "Moti Lal Saqi",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages",
+            "title": "Kashur Sufi Shairi",
+            "year": "1985"
+          }
+        ],
+        "spiritualPractices": [
+          "Communal Qadiri dhikr and nocturnal mystical poetry audition in Sonawari village shrines.",
+          "Solitary contemplation and ascetic simplicity along the Manasbal-Jhelum littoral."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Silsila Attestation",
+            "name": "North Kashmiri Qadiri Preceptors of Sonawari",
+            "relationship": "Initiatory Qadiri spiritual guides in the Wular-Manasbal basin",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "North Kashmiri Qadiri silsila branches operating across Sonawari, Safapora, and Bandipora during the nineteenth century.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Mystic Poet of Safapora",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Active within nineteenth-century Qadiri devotional circles of the Sonawari and Manasbal-Wular basin.",
+          "isDisputed": false,
+          "role": "North Kashmiri Mystic Poet",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Khazir Malik Safapori",
+      "originalScriptName": "خضر ملک صفاپوری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi (Srinagar)",
+        "Kalam-i Khazir Malik Safapori (Sonawari bayaz MSS)"
+      ],
+      "regionSlug": "bandipora-sonawari",
+      "residenceCenters": [
+        "Safapora",
+        "Sonawari"
+      ],
+      "shortSummary": "Nineteenth-century Qadiri mystic poet of Safapora whose Kashmiri lyrics spread Sufi gnosis across the Wular basin.",
+      "slug": "khazir-malik-safapori",
+      "teachingCenters": [
+        "Safapora"
+      ],
+      "themes": [
+        "vernacular-mystical-literature",
+        "marifah-gnosis",
+        "divine-love-devotion",
+        "fana-baqa"
+      ],
+      "transmissionNotes": [
+        "Linked to nineteenth-century Qadiri Sufi circles in the Wular-Manasbal basin.",
+        "Documented in Abdul Ahad Azad's survey and Shafi Shauq's Kashur Adabuk Tarikh."
+      ],
+      "transmissionRoleLabel": "North Kashmiri Qadiri Mystic Poet",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mahjoor",
+        "Ghulam Ahmad Mahjoor",
+        "Shair-i Kashmir Mahjoor"
+      ],
+      "archiveId": "SSC-MPA-0665",
+      "biography": "Pirzada Ghulam Ahmad Mahjoor (1887-1952) of Mitrigam, Pulwama came from a Qadiri scholarly family. Alongside modern Kashmiri lyrics, he composed devotional naat and Sufi-humanist verse of harmony.",
+      "birthPlace": "Mitrigam, Pulwama, South Kashmir",
+      "birthYear": 1887,
+      "birthYearApprox": false,
+      "burialLocation": "Athwajan, Srinagar, Kashmir",
+      "chronologyNote": "Documented vital dates: born 11 August 1887 in Mitrigam, Pulwama; died 9 April 1952 and buried with state honors at Athwajan, Srinagar.",
+      "civilizationalImpacts": [
+        "Revitalized twentieth-century Kashmiri poetry while sustaining south Kashmir's Pirzada Qadiri devotional ethos.",
+        "Articulated a Kashmiri Sufi-humanist vision of intercommunal harmony, peasant dignity, and moral awakening."
+      ],
+      "connectedModules": [
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        },
+        {
+          "href": "/dialogues",
+          "label": "Scholarly Dialogues"
+        },
+        {
+          "href": "/foundations/intellectual-heritage",
+          "label": "Intellectual Heritage"
+        }
+      ],
+      "deathYear": 1952,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Hubb-i Rasul (Prophetic devotion in Kashmiri naat)",
+        "Insaniyat wa Wahdat (Sufi-grounded human amity)",
+        "Bedari-yi Ruh (collective spiritual awakening)",
+        "Khidmat-i Khalq (service to oppressed humanity)"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Historically Authenticated",
+            "genre": "Kashmiri Devotional, Sufi-Humanist, and Lyric Poetry",
+            "note": "Published in fascicles during his lifetime (Kalam-i Mahjoor) and later in critical editions by the J&K Cultural Academy.",
+            "originalTitle": "کلامِ مہجور",
+            "title": "Kalam-i Mahjoor (Collected Kashmiri Verse and Naat)"
+          },
+          {
+            "attributionStatus": "Historically Authenticated",
+            "genre": "Persian and Urdu Devotional and Lyric Verse",
+            "note": "Early compositions reflecting his classical Persian madrasa and Pirzada scholarly formation in Tral and Srinagar.",
+            "originalTitle": "اشعارِ فارسی و اردوی مہجور",
+            "title": "Early Persian and Urdu Ghazals and Naat"
+          }
+        ],
+        "civilizationalInfluence": "Honored as Shair-i Kashmir (Poet of Kashmir), Mahjoor bridged classical Persianate-Qadiri shrine culture and modern Kashmiri civic life, ensuring that vernacular literary renewal remained suffused with Sufi pluralism, Prophetic devotion, and shared ethical belonging.",
+        "contemporaryRelevance": "His devotional naats, spiritual-ethical anthems, and calls for Muslim-Hindu harmony remain foundational in Kashmiri education, musical performance, and studies of South Asian Sufi humanism.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Documented Literary Mentorship",
+            "name": "Abdul Ahad Azad",
+            "relationship": "Younger Kashmiri poet-historian mentored and inspired by Mahjoor's vernacular renewal",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Secular nationalist critics sometimes read Mahjoor solely as a modern romantic, whereas historians T.N. Raina and Chitralekha Zutshi demonstrate how deeply his idiom drew upon his Pirzada Sufi heritage.",
+          "historicalEvidence": "Extensively documented via autograph manuscripts, revenue service records as patwari, printed broadsides, All India Radio recordings, and burial records at Athwajan.",
+          "philosophicalCommentary": "Mahjoor transmuted the Kashmiri Sufi-Rishi ethic of universal compassion and inward renewal into modern civic pluralism without severing Prophetic devotional piety.",
+          "traditionalNarrative": "Popular Kashmiri memory reveres his metaphor of the garden where flowers of diverse faiths flourish together as a modern continuation of Nund Rishi's pluralist wisdom."
+        },
+        "extendedBiography": "Pirzada Ghulam Ahmad Mahjoor (1887-1952) was born in Mitrigam, Pulwama, into a south Kashmiri Pirzada lineage of Qadiri Sufi scholars and Persian teachers. Trained by his father, Pirzada Abdullah Shah, and at the Nusrat al-Islam madrasa in Srinagar before studying in Tral and visiting literary circles in Punjab, he composed in Persian and Urdu before turning decisively to Kashmiri, inspired by Rasul Mir and Habba Khatoon.\n\nServing as a regional patwari across Kashmir and Ladakh, Mahjoor witnessed rural hardship firsthand. Alongside modernizing Kashmiri lyric poetry, he composed luminous Persian and Kashmiri naats and Sufi-humanist poems calling for spiritual awakening, agrarian justice, and intercommunal harmony, as documented by T.N. Raina, Shafi Shauq, and Chitralekha Zutshi.",
+        "historicalControversies": "During political mobilization in the 1930s-1940s, ideological partisans debated his refusal to subordinate pluralist Sufi humanism to narrow communal or party dogma.",
+        "majorTeachings": [
+          "Authentic spiritual piety manifests socially in justice for the cultivator, compassion, and service to humanity.",
+          "Devotional love for the Prophet (hubb-i Rasul) refines moral character and fosters humility over sectarianism.",
+          "Kashmir's spiritual garden thrives only when diverse religious communities uphold mutual love and shared stewardship."
+        ],
+        "manuscriptsTextualHeritage": "Mahjoor's autograph notebooks, early lithographed fascicles (Kalam-i Mahjoor), and letters are preserved at the Jammu and Kashmir Academy of Art, Culture and Languages and edited in standard critical editions.",
+        "philosophicalContributions": [
+          "Rearticulation of Kashmiri Qadiri-Rishi spiritual universalism within twentieth-century vernacular civic ethics.",
+          "Elevation of spoken Kashmiri into a literary medium uniting classical naat devotion with modern social conscience."
+        ],
+        "primarySources": [
+          {
+            "citation": "Ghulam Ahmad Mahjoor, Kulliyat-i Mahjoor, ed. Mohammad Yousuf Taing (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1983).",
+            "note": "Standard collected critical edition of Mahjoor's Kashmiri corpus including devotional naats and ethical lyrics.",
+            "sourceType": "Critical Edition of Authored Works"
+          },
+          {
+            "citation": "Abdul Ahad Azad, Kashmiri Zaban aur Shairi, Vol. 3 (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1963).",
+            "note": "First-hand biographical and critical account by Mahjoor's younger contemporary.",
+            "sourceType": "Contemporary Literary History"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi, New Delhi",
+            "title": "Ghulam Ahmad Mahjoor",
+            "year": "1988"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          },
+          {
+            "author": "Chitralekha Zutshi",
+            "publication": "Permanent Black / Hurst and Co.",
+            "title": "Languages of Belonging: Islam, Regional Identity, and the Making of Kashmir",
+            "year": "2004"
+          }
+        ],
+        "spiritualPractices": [
+          "Composition and melodious recitation of Kashmiri and Persian Prophetic naat and munajat supplications.",
+          "Cultivation of Pirzada Qadiri adab, Persian devotional study, and contemplative reflection on Kashmir's sacred landscape."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Documented Familial Pedagogical Lineage",
+            "name": "Pirzada Abdullah Shah Mitrigami",
+            "relationship": "Father and primary instructor in Persian, Quranic sciences, and Qadiri devotional adab",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "South Kashmiri Pirzada Qadiri scholarly family lineage of Mitrigam, Pulwama transmitting Persianate adab and vernacular Prophetic piety.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Shair-i Kashmir (Poet of Kashmir)",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Born and educated within a hereditary south Kashmiri Pirzada Qadiri scholarly family of Pulwama.",
+          "isDisputed": false,
+          "role": "Pirzada Sufi-Humanist Poet",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Pirzada Ghulam Ahmad Mahjoor",
+      "originalScriptName": "پیرزادہ غلام احمد مہجور",
+      "periodSlug": "contemporary",
+      "primarySourcesBrief": [
+        "Kulliyat-i Mahjoor (J&K Cultural Academy, 1983)",
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi, Vol. 3"
+      ],
+      "regionSlug": "tral-pulwama-shopian",
+      "residenceCenters": [
+        "Mitrigam (Pulwama)",
+        "Srinagar"
+      ],
+      "shortSummary": "South Kashmiri Pirzada poet of Pulwama uniting Qadiri devotional piety with modern Kashmiri lyric renewal and harmony.",
+      "slug": "ghulam-ahmad-mahjoor",
+      "teachingCenters": [
+        "Mitrigam (Pulwama)",
+        "Srinagar"
+      ],
+      "themes": [
+        "vernacular-mystical-literature",
+        "social-reform-justice",
+        "poetry-artistic-expression",
+        "hadith-prophetic-piety"
+      ],
+      "transmissionNotes": [
+        "Formed within a south Kashmiri Pirzada Qadiri scholarly lineage in Mitrigam, Pulwama.",
+        "Mentored younger Kashmiri writers including Abdul Ahad Azad in vernacular poetic renewal."
+      ],
+      "transmissionRoleLabel": "Pirzada Sufi-Humanist Poet and Literary Renewer",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Rajab Hamid Badgami",
+        "Rajab Hamid Kashmiri"
+      ],
+      "archiveId": "SSC-MPA-0666",
+      "biography": "Rajab Hamid (ca. 1885-1958) was a central Kashmiri Sufi poet of Budgam in the contemplative school of Shamas Faqir and Samad Mir, expounding wahdat al-wujud in vernacular Kashmiri lyrics.",
+      "birthPlace": "Budgam District, Central Kashmir",
+      "birthYear": 1885,
+      "birthYearApprox": true,
+      "burialLocation": "Budgam District, Kashmir",
+      "chronologyNote": "Exact birth year is unrecorded in civil registries; Kashmiri Sufi anthologists led by Moti Lal Saqi place his lifespan ca. 1885-1958 CE in Budgam.",
+      "civilizationalImpacts": [
+        "Sustained the metaphysical Sufi school of Shamas Faqir and Samad Mir across mid-twentieth-century central Kashmir.",
+        "Articulated Akbari wahdat al-wujud ontology in lucid, contemplative Kashmiri verse for rural Budgam mehfils."
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/themes",
+          "label": "Core Themes"
+        },
+        {
+          "href": "/knowledge-systems/epistemology",
+          "label": "Epistemology & Method"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1958,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Wahdat al-Wujud (ontological Unity of Being)",
+        "Tajalli-yi Haqq (theophanic self-disclosure)",
+        "Irfan-i Zat (gnostic realization of Essence)",
+        "Pas-i Anfas (contemplative vigilance of breath)"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Authenticated in Anthologies",
+            "genre": "Kashmiri Metaphysical Sufi Poetry (Kalam)",
+            "note": "Collected from central Kashmiri Sufi notebooks and edited in Moti Lal Saqi's anthologies of Kashmiri Sufi poetry.",
+            "originalTitle": "کلامِ رجب حامد کشمیری",
+            "title": "Kalam-i Rajab Hamid (Kashmiri Wujudi Poems)"
+          }
+        ],
+        "civilizationalInfluence": "Rajab Hamid fortified central Kashmir's Budgam contemplative corridor, demonstrating the twentieth-century vitality of indigenous Kashmiri philosophical poetry rooted in Qadiri initiation, Akbari metaphysics, and shruk-vakh aphoristic density.",
+        "contemporaryRelevance": "His lyrics continue to be studied by historians of Kashmiri Sufism and sung in central Kashmiri Sufi gatherings as clear vernacular expositions of theophanic metaphysics and breath meditation.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Oral and Mehfil Transmission",
+            "name": "Central Kashmiri Sufi Mehfil Circles of Budgam",
+            "relationship": "Devotees and reciters preserving his metaphysical kalam across Budgam and Beerwah",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Literalist critics occasionally misread wujudi paradoxes in twentieth-century Kashmiri faqir verse as pantheism, whereas initiates of the Samad Mir circle interpret them through Akbari degrees of manifestation (maratib al-wujud) and Prophetic servanthood.",
+          "historicalEvidence": "Documented in Moti Lal Saqi's Kashur Sufi Shairi and literary surveys published by the Jammu and Kashmir Academy of Art, Culture and Languages.",
+          "philosophicalCommentary": "Rajab Hamid bridges Ibn Arabi's doctrine of perpetual theophany (tajalli) with the concise, paradox-rich vernacular idiom descending from Lal Ded and Nund Rishi through Shamas Faqir and Samad Mir.",
+          "traditionalNarrative": "Remembered in Budgam oral tradition as a humble gnostic dervish who elucidated subtle metaphysical truths in everyday village speech during nocturnal dhikr gatherings."
+        },
+        "extendedBiography": "Rajab Hamid (ca. 1885-1958) flourished in the Karewa uplands and villages of Budgam in central Kashmir, a district deeply shaped by the mystical school of Shamas Faqir and his eminent disciple Samad Mir of Agar-Nambalbal. Participating directly in this Qadiri-Akbari contemplative milieu, Rajab Hamid combined fidelity to ritual and inward dhikr with sustained meditation on the Unity of Being (wahdat al-wujud).\n\nAnthologized by Moti Lal Saqi in Kashur Sufi Shairi, his Kashmiri ghazals and gnostic poems condense subtle doctrines, including divine self-disclosure (tajalli), the microcosmic mystery of the human heart, and breath-vigilance (pas-i anfas), into resonant vernacular refrains linking Persianate irfan with Kashmir's indigenous shruk-vakh poetic sensibility.",
+        "historicalControversies": "Aside from reformist unease over ecstatic wujudi terminology in vernacular mehfils, his personal conduct and piety remained respected across central Kashmiri shrine communities.",
+        "majorTeachings": [
+          "Phenomenal multiplicity is the theophanic mirror (mazhar) of the One Real Being, perceived by a purified heart.",
+          "Self-knowledge and disciplined watchfulness over the breath unveil the microcosmic secret within humanity.",
+          "Metaphysical gnosis deepens rather than abrogates humble servanthood (ubudiyyah) on the Prophetic path."
+        ],
+        "manuscriptsTextualHeritage": "Preserved initially in mid-twentieth-century Perso-Arabic Kashmiri bayaz notebooks among reciters in Budgam, his representative poems were edited and published by Moti Lal Saqi for the Jammu and Kashmir Academy of Art, Culture and Languages.",
+        "philosophicalContributions": [
+          "Vernacular Kashmiri synthesis of Akbari maratib al-wujud (degrees of Being) with indigenous aphoristic poetics.",
+          "Continuation of the Shamas Faqir and Samad Mir contemplative school in twentieth-century central Kashmir."
+        ],
+        "primarySources": [
+          {
+            "citation": "Moti Lal Saqi (ed.), Kashur Sufi Shairi, 2 vols. (Srinagar: Jammu and Kashmir Academy of Art, Culture and Languages, 1985).",
+            "note": "Primary critical anthology preserving Rajab Hamid's biographical notice and authenticated Kashmiri Sufi poems.",
+            "sourceType": "Compiled Primary Poetic Anthology"
+          },
+          {
+            "citation": "Central Kashmiri Sufi bayaz notebooks of Budgam, mid-20th century.",
+            "note": "Manuscript collections circulated within the Samad Mir and Budgam mehfil network.",
+            "sourceType": "Manuscript Bayaz Anthology"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Moti Lal Saqi",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar",
+            "title": "Kashur Sufi Shairi",
+            "year": "1985"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1978"
+          },
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi, New Delhi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          }
+        ],
+        "spiritualPractices": [
+          "Breath-centered contemplative remembrance (pas-i anfas) and silent muraqabah taught in the Shamas Faqir-Samad Mir circle.",
+          "Nocturnal Kashmiri Sufi mehfil recitation expounding wujudi gnosis across Budgam."
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Documented Regional Contemplative School Affiliation",
+            "name": "Samad Mir",
+            "relationship": "Senior master of the Shamas Faqir Qadiri-wujudi contemplative school in central Kashmir",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Central Kashmiri Qadiri contemplative school descending through Shamas Faqir and Samad Mir across Budgam and Srinagar.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          },
+          {
+            "chainSummary": "Vernacular Kashmiri transmission of Ibn Arabi's wahdat al-wujud metaphysics via nineteenth- and twentieth-century Valley Sufi poets.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Akbariyya"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Wujudi Mystic Poet of Budgam",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Aligned with the central Kashmiri Qadiri faqir circle of Shamas Faqir and Samad Mir in Budgam.",
+          "isDisputed": false,
+          "role": "Contemplative Mystic Poet",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Expounded Akbari wahdat al-wujud ontology and theophanic cosmology in vernacular Kashmiri verse.",
+          "isDisputed": false,
+          "role": "Vernacular Wujudi Expositor",
+          "slug": "akbariyya"
+        }
+      ],
+      "name": "Rajab Hamid",
+      "originalScriptName": "رجب حامد کشمیری",
+      "periodSlug": "contemporary",
+      "primarySourcesBrief": [
+        "Moti Lal Saqi, Kashur Sufi Shairi (Srinagar, 1985)",
+        "Kalam-i Rajab Hamid (Budgam Sufi mehfil bayaz MSS)"
+      ],
+      "regionSlug": "beerwah-dreygam-budgam",
+      "residenceCenters": [
+        "Budgam"
+      ],
+      "shortSummary": "Twentieth-century Budgam Sufi poet in the Shamas Faqir-Samad Mir school expounding wahdat al-wujud in Kashmiri verse.",
+      "slug": "rajab-hamid-kashmiri",
+      "teachingCenters": [
+        "Budgam"
+      ],
+      "themes": [
+        "unity-of-being",
+        "shruk-vakh-mystical-poetics",
+        "vernacular-mystical-literature",
+        "marifah-gnosis"
+      ],
+      "transmissionNotes": [
+        "Formed within the central Kashmiri contemplative school of Shamas Faqir and Samad Mir.",
+        "Vernacular wujudi poems collected and edited by Moti Lal Saqi in Kashur Sufi Shairi."
+      ],
+      "transmissionRoleLabel": "Central Kashmiri Wujudi Mystic Poet",
+      "verificationStatus": "verified"
+    }
+  ]
+}

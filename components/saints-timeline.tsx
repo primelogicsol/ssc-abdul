@@ -1,6 +1,7 @@
 'use client';
 
 import { SaintWithRelations } from '@/lib/database.types';
+import { resolvePrimaryBadges } from '@/lib/mpa-taxonomy';
 import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
 
@@ -176,14 +177,18 @@ export function SaintsTimeline({ saints, onSaintClick, eraBands = [], onEraClick
                         <div className="text-xs text-[#AAB0D6]">
                           {lifespanLabel}
                         </div>
-                        {saint.lineages && saint.lineages.length > 0 && (
-                          <Badge
-                            variant="secondary"
-                            className="mt-1 text-xs bg-[#C8A75E]/20 text-[#C8A75E] border border-[#C8A75E]/30"
-                          >
-                            {saint.lineages[0].name}
-                          </Badge>
-                        )}
+                        {(() => {
+                          const badgeLabel = resolvePrimaryBadges(saint)[0] || null;
+                          if (!badgeLabel) return null;
+                          return (
+                            <Badge
+                              variant="secondary"
+                              className="mt-1 text-xs bg-[#C8A75E]/20 text-[#C8A75E] border border-[#C8A75E]/30"
+                            >
+                              {badgeLabel}
+                            </Badge>
+                          );
+                        })()}
                       </div>
                     </div>
                   </div>
