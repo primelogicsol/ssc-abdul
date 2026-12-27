@@ -101,11 +101,33 @@
   }
 }
 
-* {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
+/* Universal Institutional Scrollbar — Antique Gold (var(--soft-gold)) on Deep Space Navy (var(--deep-space)) */
+html {
+  overflow-y: scroll;
 }
 
-*::-webkit-scrollbar {
-  display: none;
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--deep-space);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--soft-gold);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E6D5A8;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html,
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--soft-gold) var(--deep-space);
+  }
 }
