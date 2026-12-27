@@ -400,7 +400,7 @@ export function SaintFilters({
 
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="text-sm">
-          <span className="text-[#F5F3EE] font-semibold">{filteredCount} Masters</span>
+          <span className="text-[#F5F3EE] font-semibold">{filteredCount} Documented Figures</span>
           {activeFiltersCount > 0 ? (
             <span className="text-[#AAB0D6] ml-2">filtered from {totalCount}</span>
           ) : (

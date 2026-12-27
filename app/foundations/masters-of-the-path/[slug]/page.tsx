@@ -260,20 +260,47 @@ export default async function MasterCompleteArchiveEntryPage({
                 </Badge>
               </div>
 
-              {saint.saintLineages.length > 0 && (
+              {saint.historicalClassification === 'prophetic_foundation' ? (
                 <div className="flex flex-wrap gap-1.5">
-                  {saint.saintLineages.map((sl) => (
-                    <Link
-                      key={sl.id}
-                      href={`/foundations/masters-of-the-path?lineage=${sl.lineage.slug}`}
-                    >
-                      <Badge className="bg-[#C8A75E]/15 text-[#C8A75E] border border-[#C8A75E]/30 hover:bg-[#C8A75E]/25 text-xs transition-colors">
-                        {sl.lineage.name}
-                        {sl.isDisputed ? ' (Trad./Disputed)' : ''}
-                      </Badge>
-                    </Link>
-                  ))}
+                  <Badge className="bg-[#C8A75E]/15 text-[#C8A75E] border border-[#C8A75E]/30 text-xs">
+                    Prophetic Foundation
+                  </Badge>
                 </div>
+              ) : saint.historicalClassification === 'companion_early_transmitter' ? (
+                <div className="flex flex-wrap gap-1.5">
+                  <Badge className="bg-[#C8A75E]/15 text-[#C8A75E] border border-[#C8A75E]/30 text-xs">
+                    Companion &amp; Early Transmitter
+                  </Badge>
+                  {saint.saintLineages
+                    .filter((sl) => sl.lineage.slug !== 'formative-sufi-era')
+                    .map((sl) => (
+                      <Link
+                        key={sl.id}
+                        href={`/foundations/masters-of-the-path?lineage=${sl.lineage.slug}`}
+                      >
+                        <Badge className="bg-[#C8A75E]/15 text-[#C8A75E] border border-[#C8A75E]/30 hover:bg-[#C8A75E]/25 text-xs transition-colors">
+                          {sl.lineage.name}
+                          {sl.isDisputed ? ' (Trad./Disputed)' : ''}
+                        </Badge>
+                      </Link>
+                    ))}
+                </div>
+              ) : (
+                saint.saintLineages.length > 0 && (
+                  <div className="flex flex-wrap gap-1.5">
+                    {saint.saintLineages.map((sl) => (
+                      <Link
+                        key={sl.id}
+                        href={`/foundations/masters-of-the-path?lineage=${sl.lineage.slug}`}
+                      >
+                        <Badge className="bg-[#C8A75E]/15 text-[#C8A75E] border border-[#C8A75E]/30 hover:bg-[#C8A75E]/25 text-xs transition-colors">
+                          {sl.lineage.name}
+                          {sl.isDisputed ? ' (Trad./Disputed)' : ''}
+                        </Badge>
+                      </Link>
+                    ))}
+                  </div>
+                )
               )}
             </div>
 
@@ -391,14 +418,155 @@ export default async function MasterCompleteArchiveEntryPage({
             </div>
           </Card>
 
-          {/* 3. Teachers, Disciples & Silsila Transmission */}
-          {(teachers.length > 0 || disciples.length > 0 || chains.length > 0) && (
+          {/* 3. Interactive Silsila Tree, Teachers, Disciples & Transmission */}
+          {(teachers.length > 0 || disciples.length > 0 || chains.length > 0 || saint.historicalClassification === 'prophetic_foundation') && (
             <Card className="p-6 glass-panel border-[rgba(255,255,255,0.08)] space-y-6">
-              <div className="flex items-center gap-2">
-                <GitBranch className="h-4 w-4 text-[#C8A75E]" />
-                <h2 className="text-xs font-bold text-[#C8A75E] uppercase tracking-widest">
-                  Spiritual Genealogy &amp; Transmission Architecture
-                </h2>
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <GitBranch className="h-4 w-4 text-[#C8A75E]" />
+                  <h2 className="text-xs font-bold text-[#C8A75E] uppercase tracking-widest">
+                    Interactive Silsila Tree &amp; Transmission Architecture
+                  </h2>
+                </div>
+                <span className="text-[11px] text-[#AAB0D6]/70">
+                  Select any linked node to traverse the spiritual genealogy
+                </span>
+              </div>
+
+              {/* Interactive Multi-Tier Silsila Graph */}
+              <div className="bg-[#0B0F2A]/80 border border-[rgba(200,167,94,0.18)] rounded-xl p-4 sm:p-5 space-y-3">
+                {/* Tier 1: Prophetic Foundation Anchor */}
+                {saint.slug !== 'prophet-muhammad' && (
+                  <>
+                    <div className="flex justify-center">
+                      <Link
+                        href="/foundations/masters-of-the-path/prophet-muhammad"
+                        className="inline-flex flex-col items-center px-4 py-2 rounded-lg border border-[#C8A75E]/45 bg-[#C8A75E]/10 hover:bg-[#C8A75E]/20 transition-colors text-center"
+                      >
+                        <span className="text-[10px] uppercase tracking-widest text-[#C8A75E] font-semibold">
+                          Prophetic Foundation
+                        </span>
+                        <span className="text-xs sm:text-sm font-serif font-semibold text-[#F5F3EE]">
+                          Prophet Muhammad ﷺ
+                        </span>
+                      </Link>
+                    </div>
+                    <div className="flex justify-center" aria-hidden="true">
+                      <div className="w-px h-4 bg-[#C8A75E]/40" />
+                    </div>
+                  </>
+                )}
+
+                {/* Tier 2: Primary Spiritual Transmission (when downstream of Ali / Abu Bakr) */}
+                {saint.slug !== 'prophet-muhammad' &&
+                  saint.slug !== 'ali-ibn-abi-talib' &&
+                  saint.slug !== 'abu-bakr-al-siddiq' && (
+                    <>
+                      <div className="flex flex-wrap justify-center gap-3">
+                        {saint.saintLineages.some((sl) =>
+                          ['naqshbandiyya', 'khwajagan', 'mujaddidiyya', 'khalidiyya', 'naqshbandiyya-ishaniyya', 'naqshbandi-menhuan-china'].includes(
+                            sl.lineage.slug
+                          )
+                        ) ? (
+                          <Link
+                            href="/foundations/masters-of-the-path/abu-bakr-al-siddiq"
+                            className="inline-flex flex-col items-center px-3.5 py-1.5 rounded-lg border border-[#C8A75E]/30 bg-[#0F1430] hover:border-[#C8A75E] transition-colors text-center"
+                          >
+                            <span className="text-[9px] uppercase tracking-wider text-[#C8A75E]/85">
+                              Siddiqi Transmission
+                            </span>
+                            <span className="text-xs font-medium text-[#F5F3EE]">
+                              Abu Bakr al-Siddiq (RA)
+                            </span>
+                          </Link>
+                        ) : null}
+                        <Link
+                          href="/foundations/masters-of-the-path/ali-ibn-abi-talib"
+                          className="inline-flex flex-col items-center px-3.5 py-1.5 rounded-lg border border-[#C8A75E]/30 bg-[#0F1430] hover:border-[#C8A75E] transition-colors text-center"
+                        >
+                          <span className="text-[9px] uppercase tracking-wider text-[#C8A75E]/85">
+                            Alid Transmission
+                          </span>
+                          <span className="text-xs font-medium text-[#F5F3EE]">
+                            Imam Ali ibn Abi Talib (RA)
+                          </span>
+                        </Link>
+                      </div>
+                      <div className="flex justify-center" aria-hidden="true">
+                        <div className="w-px h-4 bg-[#C8A75E]/30" />
+                      </div>
+                    </>
+                  )}
+
+                {/* Tier 3: Documented Spiritual Teachers */}
+                {teachers.length > 0 && (
+                  <>
+                    <div className="space-y-1.5">
+                      <p className="text-[10px] text-center uppercase tracking-widest text-[#AAB0D6]/70">
+                        Direct Spiritual Teachers &amp; Initiatic Predecessors
+                      </p>
+                      <div className="flex flex-wrap justify-center gap-2">
+                        {teachers.map((t, idx) => (
+                          <Link
+                            key={idx}
+                            href={
+                              t.slug
+                                ? `/foundations/masters-of-the-path/${t.slug}`
+                                : `/foundations/masters-of-the-path?q=${encodeURIComponent(t.name)}`
+                            }
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-white/12 bg-[#0F1430]/90 hover:border-[#C8A75E]/60 text-xs text-[#F5F3EE] hover:text-[#C8A75E] transition-colors"
+                          >
+                            <span>{t.name}</span>
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                    <div className="flex justify-center" aria-hidden="true">
+                      <div className="w-px h-4 bg-[#C8A75E]/45" />
+                    </div>
+                  </>
+                )}
+
+                {/* Tier 4: Focal Figure Node */}
+                <div className="flex justify-center">
+                  <div className="inline-flex flex-col items-center px-5 py-2.5 rounded-lg border-2 border-[#C8A75E] bg-[#C8A75E]/15 text-center shadow-sm">
+                    <span className="text-[10px] uppercase tracking-widest text-[#C8A75E] font-semibold">
+                      {saint.transmissionRoleLabel || classificationLabel}
+                    </span>
+                    <span className="text-sm sm:text-base font-serif font-bold text-[#F5F3EE]">
+                      {saint.name}
+                    </span>
+                  </div>
+                </div>
+
+                {/* Tier 5: Documented Disciples */}
+                {disciples.length > 0 && (
+                  <>
+                    <div className="flex justify-center" aria-hidden="true">
+                      <div className="w-px h-4 bg-[#C8A75E]/45" />
+                    </div>
+                    <div className="space-y-1.5">
+                      <p className="text-[10px] text-center uppercase tracking-widest text-[#AAB0D6]/70">
+                        Documented Disciples &amp; Downstream Transmitters
+                      </p>
+                      <div className="flex flex-wrap justify-center gap-2">
+                        {disciples.map((d, idx) => (
+                          <Link
+                            key={idx}
+                            href={
+                              d.slug
+                                ? `/foundations/masters-of-the-path/${d.slug}`
+                                : `/foundations/masters-of-the-path?q=${encodeURIComponent(d.name)}`
+                            }
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-white/12 bg-[#0F1430]/90 hover:border-[#C8A75E]/60 text-xs text-[#F5F3EE] hover:text-[#C8A75E] transition-colors"
+                          >
+                            <span>{d.name}</span>
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  </>
+                )}
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

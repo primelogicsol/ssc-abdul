@@ -19,6 +19,8 @@ const prisma = new PrismaClient();
 
 const VALID_CLASSIFICATIONS = new Set([
   'prophetic_foundation',
+  'primary_spiritual_transmitter',
+  'early_spiritual_transmitter',
   'companion_early_transmitter',
   'early_ascetic',
   'spiritual_master',
@@ -205,6 +207,9 @@ async function main() {
       for (const tSlug of r.themes) {
         if (!themeBySlug.has(tSlug)) {
           errors.push(`${ctx} Unknown theme slug: ${tSlug}`);
+        }
+        if (tSlug === 'prophecy-revelation' && r.historicalClassification !== 'prophetic_foundation') {
+          errors.push(`${ctx} Theme 'prophecy-revelation' is reserved exclusively for prophetic_foundation`);
         }
       }
     }

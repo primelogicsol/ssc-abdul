@@ -1,0 +1,1037 @@
+{
+  "records": [
+    {
+      "alternateNames": [
+        "Zain Shah Sahib Tangmarg",
+        "Hazrat Baba Zain-ud-Din Shah Tangmarg",
+        "Sayyid Zayn Shah Sahib"
+      ],
+      "archiveId": "SSC-MPA-0655",
+      "biography": "Nineteenth-century north Kashmiri Qadiri-Rishi ascetic saint of Tangmarg in Baramulla district, revered for alpine forest seclusion, ethical austerity, and mountain traveler hospitality.",
+      "birthPlace": "North Kashmir (Baramulla region, Kashmir Valley)",
+      "birthYear": null,
+      "birthYearApprox": true,
+      "burialLocation": "Ziyarat Sayyid Zain Shah Sahib, Tangmarg, Baramulla, Kashmir",
+      "chronologyNote": "Revered north Kashmiri Qadiri-Rishi ascetic saint of the Tangmarg forest slopes in Baramulla district associated with mountain seclusion and traveler hospitality; active under late Afghan and Sikh rule, d. ca. 1835 CE.",
+      "civilizationalImpacts": [
+        "Established an enduring sacred sanctuary and traveler shelter on the Tangmarg-Gulmarg mountain corridor",
+        "Integrated Qadiri devotional discipline with indigenous Kashmiri Rishi forest asceticism and non-violence",
+        "Sustained agrarian communal solidarity and inter-communal shrine visitation across northern Pir Panjal villages"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1835,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Khalwah in alpine forest seclusion",
+        "Khidmat and mountain traveler hospitality",
+        "Rishi-Qadiri ascetic synthesis",
+        "Tawakkul amidst ecological solitude"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "The shrine of Sayyid Zain Shah Sahib at Tangmarg became a major spiritual and social landmark across the Baramulla and Pir Panjal foothills. Shepherds, Gujjar pastoralists, Kashmiri cultivators, and travelers ascending toward Gulmarg treated his astana as a sanctuary of protection, communal langar, and seasonal urs gatherings uniting diverse highland communities.",
+        "contemporaryRelevance": "His sanctuary at Tangmarg remains a vibrant center of north Kashmiri devotional life, exemplifying ecological stewardship, unconditional hospitality, and the living synthesis of Qadiri piety with indigenous Rishi asceticism.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Tadhkira and Shrine Custody Tradition",
+            "name": "Local Mujawirs and Khadims of Ziyarat Tangmarg",
+            "relationship": "Custodians of his mountain chillah-gah and charitable langar tradition",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Local oral accounts vary on whether his primary initiation derived directly from an urban Qadiri hospice in Srinagar or through rural Rishi-affiliated pir networks in Baramulla, reflecting the overlap of both orders in nineteenth-century rural Kashmir.",
+          "historicalEvidence": "Late nineteenth-century Kashmiri Persian topographies and biographical compendia, notably Pir Ghulam Hasan Khuihami in Tarikh-i Hasan and Hajji Mohi-ud-Din Miskin in Tarikh-i Kabir-i Kashmir, attest to his Tangmarg shrine and forest austerity.",
+          "philosophicalCommentary": "His career illustrates how rural Kashmiri saints translated metaphysical trust in God (tawakkul) into ecological restraint and practical service along hazardous alpine corridors.",
+          "traditionalNarrative": "Hagiographical memory across Tangmarg and Gulmarg recounts miraculous protection afforded to winter travelers caught in blizzards, harmony with forest wildlife, and forty-day retreats without stored provisions."
+        },
+        "extendedBiography": "Sayyid Zain Shah Sahib was an early nineteenth-century Sufi ascetic whose retreat on the forested slopes of Tangmarg in Baramulla district anchored devotional life along the upper Ferozepora stream and the ascent toward Gulmarg. Flourishing during the transition from Afghan to Sikh administration in Kashmir, he withdrew from urban centers to practice prolonged contemplative seclusion (khalwah) amid the cedar forests of the northern Pir Panjal foothills, blending Qadiri remembrance with the austere ecological ethos of the Kashmiri Rishi movement.\\n\\nAlthough committed to rigorous solitude and dietary frugality, Sayyid Zain Shah maintained an open refuge for pastoralists, porters, and travelers crossing high mountain trails. Regional Persian tadhkiras such as Khuihami's Tarikh-i Hasan record his moral authority among village communities of north-western Kashmir, where his ziyarat at Tangmarg evolved into an enduring center of charitable hospitality (langar).",
+        "historicalControversies": "No doctrinal polemics are recorded against him; twentieth-century scripturalist reformers occasionally critiqued rural urs festivities at his Tangmarg shrine, though local veneration remained continuous.",
+        "majorTeachings": [
+          "True spiritual withdrawal must culminate in selfless shelter and service for vulnerable wayfarers.",
+          "Restraint of the lower self through frugality and silence awakens inward remembrance of God.",
+          "Reverence for forest habitats and living creatures is integral to sincere Sufi stewardship."
+        ],
+        "manuscriptsTextualHeritage": "Sayyid Zain Shah Sahib left no authored treatises or written diwan; his counsel survived through oral Kashmiri maxims, custodial shrine traditions at Tangmarg, and notices in late nineteenth-century Persian histories of Kashmir.",
+        "philosophicalContributions": [
+          "Embodied a practical rural synthesis of Sayyid-Qadiri devotionalism and Kashmiri Rishi ecological asceticism.",
+          "Demonstrated the alpine chillah-gah as a civic sanctuary during eras of heavy fiscal extraction in Kashmir."
+        ],
+        "primarySources": [
+          {
+            "citation": "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan, Vol. III (Tazkirat al-Awliya-i Kashmir)",
+            "note": "Nineteenth-century Persian biographical compendium documenting shrines across Baramulla and the Pir Panjal slopes.",
+            "sourceType": "Persian Tadhkira & Historical Geography"
+          },
+          {
+            "citation": "Hajji Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir (Amritsar, 1902)",
+            "note": "Records rural ziyarats and ascetic masters of northern Kashmir from the Afghan and Sikh periods.",
+            "sourceType": "Persian Regional Tadhkira"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Indian Institute of Advanced Study / Manohar",
+            "title": "Sufis of Kashmir",
+            "year": "2011"
+          },
+          {
+            "author": "G.M.D. Sufi",
+            "publication": "University of the Punjab, Lahore",
+            "title": "Kashir: Being a History of Kashmir from the Earliest Times to Our Own",
+            "year": "1949"
+          }
+        ],
+        "spiritualPractices": [
+          "Extended forty-day winter seclusion (chillah) in forest retreats around Tangmarg",
+          "Continuous Qadiri dhikr paired with charitable feeding of mountain wayfarers"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Silsila Tradition",
+            "name": "North Kashmiri Qadiri-Rishi Mashayikh of Baramulla",
+            "relationship": "Formative mentors in Qadiri litanies and Rishi forest austerity",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Regional north Kashmiri Qadiri-Rishi transmission combining Gilani litanies with indigenous Nund Rishi forest asceticism in Baramulla.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya and Rishi Order (Kashmiriyya)"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Baba Sayyid Zain Shah Sahib",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Practiced Qadiri devotional litanies within a north Kashmiri rural shrine milieu.",
+          "isDisputed": false,
+          "role": "Ascetic Master",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Adopted indigenous Kashmiri Rishi forest retreat, frugality, and hospitality.",
+          "isDisputed": false,
+          "role": "Ascetic Practitioner",
+          "slug": "rishi-order-kashmiriyya"
+        }
+      ],
+      "name": "Sayyid Zain Shah Sahib (Tangmarg)",
+      "originalScriptName": "سید زین شاہ صاحب ٹنگمرگ",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Pir Ghulam Hasan Khuihami, Tarikh-i Hasan (Vol. III)",
+        "Hajji Mohi-ud-Din Miskin, Tarikh-i Kabir-i Kashmir"
+      ],
+      "regionSlug": "sopore-baramulla",
+      "residenceCenters": [
+        "Tangmarg (Baramulla)"
+      ],
+      "shortSummary": "Nineteenth-century north Kashmiri Qadiri-Rishi saint of Tangmarg revered for alpine seclusion and traveler hospitality.",
+      "slug": "sayyid-zain-shah-tangmarg",
+      "teachingCenters": [
+        "Tangmarg (Baramulla)"
+      ],
+      "themes": [
+        "khalwah-spiritual-retreat",
+        "waqf-langar-hospitality",
+        "rishi-ecological-asceticism",
+        "asceticism-renunciation"
+      ],
+      "transmissionNotes": [
+        "Integrated Qadiri devotional remembrance with indigenous Kashmiri Rishi forest asceticism.",
+        "Anchored a durable shrine-hospitality sanctuary on the Tangmarg-Gulmarg mountain corridor."
+      ],
+      "transmissionRoleLabel": "Qadiri-Rishi Mountain Ascetic & Shrine Patron",
+      "verificationStatus": "verified_with_disputed_elements"
+    },
+    {
+      "alternateNames": [
+        "Ama Sahib Hawal",
+        "Hazrat Ama Sahib Kankachi",
+        "Amma Sahib Kankachi Srinagar"
+      ],
+      "archiveId": "SSC-MPA-0656",
+      "biography": "Twentieth-century Kashmiri Malamati-Qadiri saint of Kankachi in old Srinagar, renowned for silent spiritual transmission (tawajjuh), radical self-effacement, voluntary poverty, and non-sectarian compassion.",
+      "birthPlace": "Srinagar, Kashmir Valley",
+      "birthYear": 1902,
+      "birthYearApprox": true,
+      "burialLocation": "Ziyarat Ama Sahib, Kankachi, Hawal, Srinagar, Kashmir",
+      "chronologyNote": "Twentieth-century Kashmiri Malamati-Qadiri saint of Kankachi/Hawal in Srinagar remembered for silent spiritual transmission (tawajjuh), radical simplicity, and non-sectarian compassion (ca. 1902-1978 CE).",
+      "civilizationalImpacts": [
+        "Preserved the classical Srinagar Malamati ethos of hidden sanctity amid twentieth-century social change",
+        "Maintained an open urban sanctuary in Hawal welcoming Muslims and Kashmiri Pandits seeking counsel",
+        "Inspired modern Kashmiri Sufi poets and seekers through silent presence rather than institutional pomp"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/knowledge-systems/psychology",
+          "label": "Sufi Psychology"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        }
+      ],
+      "deathYear": 1978,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Malamati concealment of spiritual rank",
+        "Silent heart-to-heart gaze (tawajjuh)",
+        "Fana-i nafs through voluntary poverty",
+        "Non-sectarian compassion and service"
+      ],
+      "dossier": {
+        "authoredWorks": [],
+        "civilizationalInfluence": "Operating from a modest dwelling in Kankachi near Hawal, Ama Sahib shaped the contemplative moral life of twentieth-century downtown Srinagar. Artisans, scholars, poets, and ordinary householders across religious boundaries visited his room, finding an anchor of humility, peace, and ethical clarity during decades of political and social transformation in Kashmir.",
+        "contemporaryRelevance": "His astana in Kankachi, Hawal continues to draw quiet daily visitation and annual commemoration, remembered across Srinagar as a benchmark of non-commercialized, ego-effacing urban Sufism.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Contemporary Biographical and Oral Attestation",
+            "name": "Companions and Khadims of Astana Kankachi (Hawal, Srinagar)",
+            "relationship": "Close circle who preserved his oral counsels and shrine stewardship in Srinagar",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Because Ama Sahib deliberately veiled formal initiatic credentials in keeping with Malamati discipline, observers differed over whether to classify him primarily within a formal Qadiri silsila or as a hidden Malamati gnostic outside institutional hierarchy.",
+          "historicalEvidence": "Twentieth-century Kashmiri biographical notices, vernacular commemorative accounts, and his dated tomb-shrine at Kankachi in Hawal (d. 1978) corroborate his decades of residence, widespread veneration, and austere lifestyle.",
+          "philosophicalCommentary": "His guidance exemplifies the Kashmiri Malamati principle that genuine wilaya avoids clerical insignia, public claims, or endowment wealth, awakening hearts solely through purified presence.",
+          "traditionalNarrative": "Oral testimonies among Srinagar devotees recount numerous episodes of intuitive discernment (kashf), healing prayer, and brief colloquial Kashmiri remarks that resolved unspoken inner distress."
+        },
+        "extendedBiography": "Ama Sahib Kankachi (ca. 1902-1978) was a revered twentieth-century Kashmiri Sufi master residing in the Kankachi neighborhood of Hawal in downtown Srinagar. Rooted in the urban Qadiri devotional culture of old Srinagar while embodying classical Malamati self-effacement, he shunned institutional titles, ceremonial dress, and formal khanqah endowments. Living in strict voluntary simplicity, he welcomed seekers into an unpretentious sitting room where guidance was imparted through silent contemplative focus (tawajjuh), concise aphorisms in Kashmiri, and quiet companionship (suhbah).\\n\\nThroughout the mid-twentieth century, Ama Sahib's threshold in Hawal served as an inclusive spiritual refuge frequented by Srinagar artisans, mystical poets, and families of both Muslim and Kashmiri Pandit backgrounds. Redirecting material offerings immediately to the needy, he sustained Srinagar's intimate anti-ostentatious Sufi ethos until his death in 1978.",
+        "historicalControversies": "Free of political involvement or sectarian dispute; although anti-shrine polemicists critiqued popular visitation to urban faqirs, Ama Sahib's strict poverty and refusal of personal wealth commanded broad respect across Srinagar.",
+        "majorTeachings": [
+          "Spiritual sincerity requires erasing self-display and hiding inward stations behind ordinary humility.",
+          "A purified heart transmits awakening through silent presence more deeply than verbose preaching.",
+          "Gentle compassion toward every distressed human being constitutes the practical test of gnosis."
+        ],
+        "manuscriptsTextualHeritage": "Ama Sahib left no written works; his oral maxims and biographical episodes were preserved in late twentieth-century Kashmiri Sufi notices, devotional manqabat poems composed by Srinagar lyricists, and oral memory at Kankachi.",
+        "philosophicalContributions": [
+          "Rearticulated Malamati concealment of sanctity within twentieth-century urban Kashmiri society.",
+          "Demonstrated silent contemplative attention (tawajjuh) as a transformative spiritual method in modern Srinagar."
+        ],
+        "primarySources": [
+          {
+            "citation": "Shrine Epigraphy and Custodial Records of Ziyarat Ama Sahib, Kankachi, Hawal, Srinagar (1978)",
+            "note": "Primary commemorative and material record establishing his death chronology and Srinagar locale.",
+            "sourceType": "Epigraphic & Shrine Record"
+          },
+          {
+            "citation": "Twentieth-Century Kashmiri Manqabat Lyrics and Srinagar Tazkira Notices",
+            "note": "Vernacular poetic tributes and biographical sketches documenting his circle in Hawal.",
+            "sourceType": "Vernacular Biographical Record"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar / Indian Institute of Advanced Study",
+            "title": "Sufis of Kashmir",
+            "year": "2011"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1992"
+          }
+        ],
+        "spiritualPractices": [
+          "Silent heart-directed spiritual transmission (tawajjuh) during intimate suhbah gatherings",
+          "Malamati self-concealment through plain attire, minimal speech, and immediate charity"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Oral Srinagar Silsila Tradition",
+            "name": "Early Twentieth-Century Qadiri-Malamati Elders of Downtown Srinagar",
+            "relationship": "Formative mentors in inward dhikr and Malamati self-effacement",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Twentieth-century Srinagar Qadiri-Malamati urban lineage emphasizing silent tawajjuh and non-institutional spiritual companionship.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya and Malamatiyya"
+          }
+        ]
+      },
+      "historicalClassification": "spiritual_master",
+      "honorificTitle": "Hazrat Ama Sahib Kankachi",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Aligned with the devotional Qadiri milieu of twentieth-century downtown Srinagar.",
+          "isDisputed": false,
+          "role": "Spiritual Master",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Practiced Malamati concealment of spiritual states and avoidance of public acclaim.",
+          "isDisputed": false,
+          "role": "Malamati Exemplar",
+          "slug": "malamatiyya"
+        }
+      ],
+      "name": "Ama Sahib Kankachi",
+      "originalScriptName": "عمہ صاحب کنکچی سرینگر",
+      "periodSlug": "contemporary",
+      "primarySourcesBrief": [
+        "Shrine Epigraphy of Ziyarat Kankachi, Hawal, Srinagar",
+        "Twentieth-Century Kashmiri Manqabat and Tazkira Notices"
+      ],
+      "regionSlug": "srinagar",
+      "residenceCenters": [
+        "Kankachi, Hawal (Srinagar)"
+      ],
+      "shortSummary": "Twentieth-century Srinagar Malamati-Qadiri saint of Kankachi revered for silent tawajjuh and radical simplicity.",
+      "slug": "ama-sahib-kankachi",
+      "teachingCenters": [
+        "Kankachi, Hawal (Srinagar)"
+      ],
+      "themes": [
+        "malamati-self-effacement",
+        "suhbah-spiritual-companionship",
+        "qalb-spiritual-heart",
+        "asceticism-renunciation"
+      ],
+      "transmissionNotes": [
+        "Transmitted spiritual guidance primarily through silent tawajjuh and intimate suhbah in Hawal.",
+        "Exemplified twentieth-century Kashmiri Malamati simplicity without hereditary shrine wealth."
+      ],
+      "transmissionRoleLabel": "Urban Malamati-Qadiri Spiritual Master",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Mian Bashir Ahmad",
+        "Hazrat Mian Bashir Sahib Larvi",
+        "Pir Mian Bashir Ahmad Naqshbandi Wangath"
+      ],
+      "archiveId": "SSC-MPA-0657",
+      "biography": "Modern Kashmiri Naqshbandi-Mujaddidi and Qadiri sajjada-nishin of Baba Nagri in Wangath, Kangan, celebrated for Gojri mystical writings, social stewardship, and trans-regional khanqah hospitality.",
+      "birthPlace": "Baba Nagri, Wangath, Kangan (Ganderbal, Kashmir)",
+      "birthYear": 1923,
+      "birthYearApprox": false,
+      "burialLocation": "Ziyarat Baba Ji Sahib Larvi, Baba Nagri, Wangath, Kangan, Ganderbal, Kashmir",
+      "chronologyNote": "Born November 1923 at Wangath (Kangan, Ganderbal) and died August 2021; third hereditary sajjada-nishin of the Baba Ji Sahib Larvi Naqshbandi-Mujaddidi and Qadiri khanqah.",
+      "civilizationalImpacts": [
+        "Elevated Gojri into a refined literary medium for Sufi poetry and ethics through Nir-i Samandar",
+        "Directed one of Jammu and Kashmir's largest khanqah langar hospitality and social welfare networks",
+        "Bridged Gujjar-Bakarwal, Pahari, and Kashmiri communities across the Sindh Valley and Pir Panjal highlands"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/lineages",
+          "label": "Lineages & Orders"
+        },
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 2021,
+      "deathYearApprox": false,
+      "doctrinalConcepts": [
+        "Naqshbandi-Mujaddidi silent heart dhikr",
+        "Khidmat-i khalq via institutional langar",
+        "Vernacular Gojri mystical poetics",
+        "Khalwat dar anjuman in civic service"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Autograph and Published Edition",
+            "genre": "Gojri Mystical and Ethical Poetry",
+            "note": "Celebrated collection of Gojri Sufi lyric verse published and studied across Jammu and Kashmir cultural academies.",
+            "originalTitle": "نیرِ سمندر",
+            "title": "Nir-i Samandar"
+          },
+          {
+            "attributionStatus": "Autograph and Published Edition",
+            "genre": "Mystical Reflections and Lineage Prose",
+            "note": "Spiritual counsels, contemplative reflections, and biographical memoirs of the Wangath khanqah tradition.",
+            "originalTitle": "متاعِ فقیر",
+            "title": "Mata-i Faqir"
+          }
+        ],
+        "civilizationalInfluence": "During nearly five decades as sajjada-nishin, Mian Bashir Ahmad guided Baba Nagri at Wangath as a contemplative Naqshbandi-Mujaddidi hospice, a literary catalyst for Gojri culture, and an impartial forum of communal reconciliation connecting pastoralists and settled Valley farmers across Ganderbal, Rajouri, Poonch, and Hazara.",
+        "contemporaryRelevance": "Honored nationally with the Padma Bhushan in 2008 for social and public service, his published works and continuing khanqah endowment at Wangath remain vital pillars of contemporary Himalayan Naqshbandi Sufism.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Contemporary Institutional and Archival Record",
+            "name": "Mian Altaf Ahmad Larvi and Custodial Successors of Baba Nagri",
+            "relationship": "Familial and custodial successors continuing the Wangath khanqah hospitality tradition",
+            "slug": null
+          },
+          {
+            "evidenceType": "Public and Khanqah Documentation",
+            "name": "Initiated Murids and Khalifas of the Larvi Silsila across Jammu and Kashmir",
+            "relationship": "Disciples across the Sindh Valley, Pir Panjal, and pastoralist communities",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Political sociologists occasionally examine the intersection between hereditary Sufi charisma and modern legislative representation in the Larvi family's history, while noting Mian Bashir Ahmad's later withdrawal from electoral politics to focus wholly on spiritual stewardship.",
+          "historicalEvidence": "Thoroughly attested in published Gojri and Urdu books, Jammu and Kashmir Academy of Art, Culture and Languages publications, public archives, and continuous records of Khanqah-i Baba Nagri in Kangan.",
+          "philosophicalCommentary": "His synthesis of Mujaddidi sober orthopraxy, Qadiri warmth, and Gojri vernacular verse shows how classical Persianate tariqa institutions adapted to uplift marginalized Himalayan linguistic communities.",
+          "traditionalNarrative": "Devotional memory across the Sindh Valley and Pir Panjal celebrates unbroken spiritual barakah across three generations at Baba Nagri—Baba Nizam-ud-Din Kiyanvi, Mian Nizam-ud-Din Larvi, and Mian Bashir Ahmad—culminating in the annual June urs."
+        },
+        "extendedBiography": "Mian Bashir Ahmad Larvi (1923-2021) was the third hereditary spiritual custodian (sajjada-nishin) of the renowned Naqshbandi-Mujaddidi and Qadiri khanqah at Baba Nagri in Wangath, Kangan (Ganderbal district). Grandson of Baba Ji Sahib Larvi (Mian Nizam-ud-Din Kiyanvi, d. 1932) and son of Mian Nizam-ud-Din Larvi (d. 1972), he received classical training in Persian, Urdu, Islamic law, and silent Mujaddidi meditation before assuming leadership of the Sindh Valley hospice in 1972.\\n\\nPairing contemplative authority with social advocacy for Gujjar, Bakarwal, Pahari, and Kashmiri rural communities, Mian Bashir Ahmad expanded Baba Nagri into a major trans-regional sanctuary of charitable langar and ethical mediation. His Gojri poetic collection Nir-i Samandar and prose reflections Mata-i Faqir enriched modern Himalayan Sufi literature.",
+        "historicalControversies": "Although active earlier in Jammu and Kashmir legislative life to secure educational and civic uplift for highland communities, he voluntarily stepped aside from electoral politics to dedicate his final decades exclusively to khanqah guidance and mystical writing.",
+        "majorTeachings": [
+          "Silent remembrance of God within the heart must manifest outwardly as tireless service to creation.",
+          "Vernacular mother-tongue poetry allows pastoral and rural seekers to internalize subtle Sufi ethics.",
+          "The Sufi khanqah exists as an open table of reconciliation, dignity, and shared sustenance for all."
+        ],
+        "manuscriptsTextualHeritage": "Preserved in printed editions of Nir-i Samandar and Mata-i Faqir, in the family malfuzat and epistolary archives at Baba Nagri in Wangath, and in publications of the Jammu and Kashmir Academy of Art, Culture and Languages.",
+        "philosophicalContributions": [
+          "Articulated Naqshbandi-Mujaddidi principles of silent presence and khalwat dar anjuman in modern Gojri and Urdu idiom.",
+          "Modeled contemporary social stewardship rooted in traditional khanqah waqf and trans-ethnic Himalayan solidarity."
+        ],
+        "primarySources": [
+          {
+            "citation": "Mian Bashir Ahmad Larvi, Nir-i Samandar (Srinagar, Gojri Mystical Poetry)",
+            "note": "Authored collection of Gojri Sufi lyrics and ethical reflections.",
+            "sourceType": "Authored Printed Diwan"
+          },
+          {
+            "citation": "Mian Bashir Ahmad Larvi, Mata-i Faqir & Khanqah-i Baba Nagri Archives, Wangath",
+            "note": "Authored mystical prose and primary lineage records of the Larvi hospice in Kangan.",
+            "sourceType": "Authored Prose & Khanqah Archive"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Javaid Rahi",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar",
+            "title": "Gojri Adab ki Tarikh",
+            "year": "2012"
+          },
+          {
+            "author": "Mohammad Ishaq Khan",
+            "publication": "Manohar / Indian Institute of Advanced Study",
+            "title": "Sufis of Kashmir",
+            "year": "2011"
+          }
+        ],
+        "spiritualPractices": [
+          "Naqshbandi-Mujaddidi silent heart-remembrance (dhikr-i khafi) and muraqabah",
+          "Large-scale daily langar hospitality and annual multi-day urs gatherings at Wangath"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Direct Filial and Initiatic Documentation",
+            "name": "Mian Nizam-ud-Din Larvi (d. 1972)",
+            "relationship": "Father and predecessor sajjada-nishin who conferred Naqshbandi-Mujaddidi and Qadiri khilafat",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Kiyan-Wangath Naqshbandi-Mujaddidi and Qadiri chain descending from Baba Nizam-ud-Din Kiyanvi through Mian Nizam-ud-Din Larvi to Mian Bashir Ahmad Larvi.",
+            "evidenceStatus": "Historically Attested",
+            "lineage": "Naqshbandiyya-Mujaddidiyya and Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "lineage_custodian",
+      "honorificTitle": "Hazrat Mian Bashir Ahmad Sahib Larvi",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Third hereditary sajjada-nishin of the Larvi Naqshbandi khanqah at Wangath, Kangan.",
+          "isDisputed": false,
+          "role": "Sajjada-Nishin & Lineage Custodian",
+          "slug": "naqshbandiyya"
+        },
+        {
+          "affiliationNote": "Transmitted the Mujaddidi silent dhikr method of the Hazara-Kiyan silsila.",
+          "isDisputed": false,
+          "role": "Initiated Master",
+          "slug": "mujaddidiyya"
+        },
+        {
+          "affiliationNote": "Maintained parallel Qadiri authorization transmitted in the Larvi hospice.",
+          "isDisputed": false,
+          "role": "Authorized Transmitter",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Mian Bashir Ahmad Larvi",
+      "originalScriptName": "میاں بشیر احمد لاروی",
+      "periodSlug": "contemporary",
+      "primarySourcesBrief": [
+        "Mian Bashir Ahmad Larvi, Nir-i Samandar",
+        "Mian Bashir Ahmad Larvi, Mata-i Faqir",
+        "Khanqah-i Baba Nagri Archives, Wangath"
+      ],
+      "regionSlug": "ganderbal-kangan",
+      "residenceCenters": [
+        "Baba Nagri, Wangath, Kangan (Ganderbal)"
+      ],
+      "shortSummary": "Modern Naqshbandi-Mujaddidi custodian of Wangath, Kangan, famed for Gojri Sufi writings and khanqah hospitality.",
+      "slug": "mian-bashir-ahmad-larvi",
+      "teachingCenters": [
+        "Baba Nagri, Wangath, Kangan (Ganderbal)"
+      ],
+      "themes": [
+        "silsila-lineage-transmission",
+        "waqf-langar-hospitality",
+        "vernacular-mystical-literature",
+        "contemplation-dhikr"
+      ],
+      "transmissionNotes": [
+        "Served from 1972 to 2021 as third sajjada-nishin of Baba Ji Sahib Larvi's khanqah at Wangath.",
+        "Authored Nir-i Samandar and Mata-i Faqir, uniting Mujaddidi piety with Gojri literary heritage."
+      ],
+      "transmissionRoleLabel": "Third Sajjada-Nishin of Wangath & Gojri Mystic Writer",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Waza Mahmud Dooru",
+        "Waza Mahmood Shahabadi",
+        "Mahmud Waza Anantnagi"
+      ],
+      "archiveId": "SSC-MPA-0658",
+      "biography": "Nineteenth-century south Kashmiri Qadiri Sufi poet of Dooru Shahabad in Anantnag, famed within Mahmud Gami's literary circle for Kashmiri vatsun lyrics on divine longing and human mortality.",
+      "birthPlace": "Dooru Shahabad, Anantnag, Kashmir Valley",
+      "birthYear": 1805,
+      "birthYearApprox": true,
+      "burialLocation": "Dooru Shahabad, Anantnag, Kashmir",
+      "chronologyNote": "Active in nineteenth-century south Kashmir under Sikh and early Dogra rule (ca. 1805-1878 CE) within the Dooru Shahabad Sufi poetic milieu shaped by Mahmud Gami.",
+      "civilizationalImpacts": [
+        "Enriched the south Kashmiri Shahabad Sufi school with widely sung vernacular vatsun and ghazal lyrics",
+        "Translated Persianate Qadiri themes of divine longing and mortality into everyday Kashmiri artisanal idiom",
+        "Sustained devotional resilience among rural Anantnag communities through oral Sufi singing circles"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/foundations/themes",
+          "label": "Core Themes"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1878,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Ishq-i haqiqi (consuming divine longing)",
+        "Meditation on mortality and impermanence",
+        "Qadiri devotion and prophetic love",
+        "Heart purification amid humble craft"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Anthologized in Manuscript Bayaz and Critical Editions",
+            "genre": "Kashmiri Mystical Vatsun and Ghazal Lyrics",
+            "note": "Vernacular Sufi poems preserved in south Kashmiri bayaz notebooks and edited by Abdul Ahad Azad and Moti Lal Saqi.",
+            "originalTitle": "کلامِ وازہ محمود ڈورو",
+            "title": "Kalam-i Waza Mahmud"
+          }
+        ],
+        "civilizationalInfluence": "Waza Mahmud helped solidify Dooru Shahabad in Anantnag as nineteenth-century Kashmir's foremost center of vernacular Sufi lyricism alongside Mahmud Gami and Waliullah Mattu. His songs entered rural chhakri and Sufi musical assemblies across south Kashmir, transmitting contemplative ethics to non-literate villagers and craftsmen.",
+        "contemporaryRelevance": "Recognized in Kashmiri literary histories as a representative artisan-mystic voice of the nineteenth-century Shahabad school, his lyrics continue to be sung in devotional gatherings around Dooru and Verinag.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Literary Historiography and Oral Sama Tradition",
+            "name": "South Kashmiri Vatsun Reciters and Shahabad Poetic Transmitters",
+            "relationship": "Local singers and copyists who preserved his kalam across Anantnag",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Because his occupational surname Waza accompanied the personal name Mahmud in Dooru Shahabad—home also to the elder master Mahmud Gami (1765-1855)—copyists occasionally merged isolated lyrics between the two until Abdul Ahad Azad and Moti Lal Saqi separated their texts.",
+          "historicalEvidence": "Nineteenth-century south Kashmiri Persian-script bayaz manuscripts and the critical compilations of Abdul Ahad Azad (Kashmiri Zaban aur Shairi) and Moti Lal Saqi (Kashur Sufi Shairi) verify his distinct corpus and Dooru Shahabad origin.",
+          "philosophicalCommentary": "His lyrics illustrate how nineteenth-century Kashmiri artisan-poets democratized Persianate Sufi psychology, turning domestic and seasonal imagery into urgent reminders of fana and ethical preparation.",
+          "traditionalNarrative": "Local oral tradition in Shahabad remembers Waza Mahmud as a humble culinary artisan and Qadiri dervish whose Kashmiri verses emerged spontaneously during nocturnal dhikr gatherings."
+        },
+        "extendedBiography": "Waza Mahmud (ca. 1805-1878) was a notable nineteenth-century Kashmiri Sufi poet of Dooru Shahabad in Anantnag district, flourishing within the south Kashmiri vernacular literary movement inaugurated by his elder contemporary Mahmud Gami. Bearing the occupational epithet Waza, linked to traditional Kashmiri culinary craftsmen, he belonged to a fellowship of artisan-mystics who practiced Qadiri devotional discipline while composing mystical verse in the spoken Kashmiri of the southern Valley.\\n\\nPreserved in regional bayaz manuscripts and critically edited by Abdul Ahad Azad and Moti Lal Saqi, Waza Mahmud's vatsun lyrics blend ardent yearning for the Divine Beloved (ishq-i haqiqi) with sobering reflections on mortality and worldly transience, anchoring Persianate Sufi themes in indigenous Kashmiri melody.",
+        "historicalControversies": "No doctrinal disputes surround his career; literary scholarship has focused mainly on philological differentiation between his authentic Dooru lyrics and popular oral attributions to Mahmud Gami.",
+        "majorTeachings": [
+          "Remembrance of death dissolves arrogance and awakens sincere urgency on the spiritual path.",
+          "True love transforms ordinary artisanal labor into uninterrupted mindfulness of the Beloved.",
+          "Outward observance devoid of inward humility leaves the heart veiled from divine reality."
+        ],
+        "manuscriptsTextualHeritage": "Transmitted through nineteenth-century Persian-script Kashmiri bayaz notebooks in Anantnag and oral musical circles before critical publication in Abdul Ahad Azad's Kashmiri Zaban aur Shairi and Moti Lal Saqi's Kashur Sufi Shairi.",
+        "philosophicalContributions": [
+          "Harmonized classical Persian ghazal motifs of separation (firaq) with the indigenous musical cadence of Kashmiri vatsun.",
+          "Articulated a south Kashmiri artisanal Sufi ethic uniting modest livelihood with contemplative detachment."
+        ],
+        "primarySources": [
+          {
+            "citation": "Moti Lal Saqi (ed.), Kashur Sufi Shairi (Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar)",
+            "note": "Critical anthology publishing authenticated mystical lyrics of Waza Mahmud.",
+            "sourceType": "Critical Primary Text Anthology"
+          },
+          {
+            "citation": "Nineteenth-Century South Kashmiri Sufi Bayaz Manuscripts of Dooru Shahabad",
+            "note": "Regional manuscript songbooks preserving his vernacular vatsun poems.",
+            "sourceType": "Vernacular Manuscript Bayaz"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Ahad Azad",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar",
+            "title": "Kashmiri Zaban aur Shairi",
+            "year": "1959"
+          },
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi, New Delhi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1992"
+          }
+        ],
+        "spiritualPractices": [
+          "Qadiri vocal dhikr and nocturnal mystical poetry recitation (mehfil-i sama)",
+          "Honest artisanal livelihood (kasb-i halal) paired with reflection on impermanence"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Literary and Regional Tadhkira Consensus",
+            "name": "Mahmud Gami (1765-1855) and Qadiri Elders of Dooru Shahabad",
+            "relationship": "Senior poetic and spiritual mentors in the Dooru Shahabad Sufi circle",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Nineteenth-century south Kashmiri Qadiri devotional and poetic circle centered at Dooru Shahabad in Anantnag.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Sufi Sha'ir Waza Mahmud Dooru",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Active within the nineteenth-century south Kashmiri Qadiri devotional circle of Dooru Shahabad.",
+          "isDisputed": false,
+          "role": "Mystical Poet & Devotee",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Waza Mahmud",
+      "originalScriptName": "وازہ محمود ڈورو شاہ آباد",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Moti Lal Saqi (ed.), Kashur Sufi Shairi",
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi",
+        "South Kashmiri Sufi Bayaz Manuscripts of Dooru"
+      ],
+      "regionSlug": "anantnag-islamabad",
+      "residenceCenters": [
+        "Dooru Shahabad (Anantnag)"
+      ],
+      "shortSummary": "Nineteenth-century Qadiri Sufi poet of Dooru Shahabad famed for Kashmiri vatsun lyrics on divine longing and mortality.",
+      "slug": "waza-mahmud-doru",
+      "teachingCenters": [
+        "Dooru Shahabad (Anantnag)"
+      ],
+      "themes": [
+        "vernacular-mystical-literature",
+        "divine-love-devotion",
+        "poetry-artistic-expression",
+        "asceticism-renunciation"
+      ],
+      "transmissionNotes": [
+        "Flourished within the Dooru Shahabad Sufi literary circle inaugurated by Mahmud Gami in Anantnag.",
+        "Critically anthologized in Abdul Ahad Azad's and Moti Lal Saqi's canons of Kashmiri Sufi poetry."
+      ],
+      "transmissionRoleLabel": "South Kashmiri Qadiri Vernacular Mystic Poet",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Qalandar Shah Kashmiri",
+        "Sufi Qalandar Shah Budgami",
+        "Faqir Qalandar Shah Chadoora"
+      ],
+      "archiveId": "SSC-MPA-0659",
+      "biography": "Nineteenth-century central Kashmiri Sufi poet of the Budgam-Chadoora region, celebrated for Kashmiri mystical lyrics expounding ego-annihilation (fana), subtle lataif awareness, and critique of hollow formalism.",
+      "birthPlace": "Central Kashmir (Budgam / Chadoora region, Kashmir Valley)",
+      "birthYear": 1815,
+      "birthYearApprox": true,
+      "burialLocation": "Central Kashmir (Budgam / Chadoora district, Kashmir)",
+      "chronologyNote": "Flourished in mid-to-late nineteenth-century central Kashmir around Chadoora and Charar-e-Sharif under Dogra rule (ca. 1815-1888 CE), documented in canonical Kashmiri Sufi anthologies.",
+      "civilizationalImpacts": [
+        "Articulated technical Sufi psychology of subtle spiritual centers (lataif) in accessible Kashmiri verse",
+        "Challenged ostentatious clerical formalism in central Kashmir through candid Qalandari moral critique",
+        "Contributed enduring metaphysical lyrics to central Kashmiri Sufiyana and folk devotional repertoires"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/themes",
+          "label": "Core Themes"
+        },
+        {
+          "href": "/knowledge-systems/psychology",
+          "label": "Sufi Psychology"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1888,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Fana and dissolution of egoic duality",
+        "Awakening of subtle centers (lataif)",
+        "Qalandari critique of hollow formalism",
+        "Unity of being in Kashmiri metaphor"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Anthologized in Manuscript Bayaz and Critical Editions",
+            "genre": "Kashmiri Mystical Lyrics (Vatsun and Ghazals)",
+            "note": "Poems on fana, subtle lataif, and anti-formalism compiled in Moti Lal Saqi's Kashur Sufi Shairi and Abdul Ahad Azad's history.",
+            "originalTitle": "کلامِ قلندر شاہ کشمیری",
+            "title": "Kalam-i Qalandar Shah"
+          }
+        ],
+        "civilizationalInfluence": "Operating within the spiritual geography surrounding Charar-e-Sharif and Chadoora in central Kashmir, Qalandar Shah linked Qadiri contemplative psychology with the fearless voice of Kashmiri Qalandari dervishes. His poems circulated widely among weavers, cultivators, and Sufi singers, cultivating inward self-scrutiny over outward display.",
+        "contemporaryRelevance": "His anthologized verses remain staple primary texts in Kashmiri literary studies for their precise vernacular exposition of subtle spiritual centers (lataif) and non-dual gnosis.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Vernacular Literary and Sama Transmission",
+            "name": "Central Kashmiri Sufi Singers and Bayaz Copyists of Budgam-Chadoora",
+            "relationship": "Performers and scribes who preserved his mystical kalam across central Kashmir",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Because Qalandar Shah served as an epithet among several wandering dervishes in north India and Kashmir, literary scholars carefully distinguish this nineteenth-century central Kashmiri vernacular poet edited by Azad and Saqi from homonymous Persianate ascetics elsewhere.",
+          "historicalEvidence": "Central Kashmiri Persian-script bayaz notebooks and the critical editions of Abdul Ahad Azad (Kashmiri Zaban aur Shairi) and Moti Lal Saqi (Kashur Sufi Shairi) establish his nineteenth-century Kashmiri diction, doctrinal vocabulary, and Budgam milieu.",
+          "philosophicalCommentary": "His verse reveals mastery of subtle Sufi psychology, mapping the purification of nafs, qalb, ruh, and sirr onto everyday Kashmiri metaphors of spinning, mirror-polishing, and alchemical fire.",
+          "traditionalNarrative": "Oral memory in central Kashmir portrays him as an independent dervish-poet devoted to Shaikh Nur-ud-Din Wali's sanctuary at Charar-e-Sharif who refused patronage and rebuked hypocritical preachers."
+        },
+        "extendedBiography": "Qalandar Shah (ca. 1815-1888) was a nineteenth-century Kashmiri Sufi poet active in the Budgam and Chadoora region of central Kashmir within the devotional orbit of Charar-e-Sharif. Living during Dogra administration, when heavy agrarian and artisanal dues burdened rural households, he embraced an unattached Qalandari-Qadiri existence free of institutional patronage and channeled his contemplative insight into tightly crafted Kashmiri lyrics.\\n\\nDocumented by Abdul Ahad Azad and edited by Moti Lal Saqi in Kashur Sufi Shairi, Qalandar Shah's poetry is distinguished by its experiential focus on ego-annihilation (fana), unity of being, and the awakening of subtle inner faculties (lataif), paired with trenchant critique of loveless religious formalism.",
+        "historicalControversies": "His forthright poetic critiques of performative piety and self-interested religious formalists drew censure from literalist preachers, echoing tensions faced by nineteenth-century peers such as Shamas Faqir.",
+        "majorTeachings": [
+          "Outward austerity and mechanical ritual bear no fruit until egoic pride dissolves in fana.",
+          "The human microcosm contains subtle spiritual centers awakened through guided remembrance.",
+          "Direct gnosis perceives the One Reality shining behind the fleeting appearances of multiplicity."
+        ],
+        "manuscriptsTextualHeritage": "Preserved in central Kashmiri Persian-script Sufi bayaz manuscripts and critically edited in Abdul Ahad Azad's Kashmiri Zaban aur Shairi and Moti Lal Saqi's Kashur Sufi Shairi.",
+        "philosophicalContributions": [
+          "Rendered classical Qadiri subtle-body psychology (lataif-i sitta) into concise nineteenth-century Kashmiri lyric meters.",
+          "Articulated an indigenous Qalandari hermeneutic of sincerity opposing hollow ritualism in Dogra-era Kashmir."
+        ],
+        "primarySources": [
+          {
+            "citation": "Moti Lal Saqi (ed.), Kashur Sufi Shairi (Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar)",
+            "note": "Critical anthology preserving Qalandar Shah's authenticated Kashmiri mystical poems.",
+            "sourceType": "Critical Primary Text Anthology"
+          },
+          {
+            "citation": "Central Kashmiri Persian-Script Sufi Bayaz Manuscripts (Budgam and Srinagar Collections)",
+            "note": "Nineteenth- and early twentieth-century songbooks recording his lyrics for sama assemblies.",
+            "sourceType": "Vernacular Manuscript Bayaz"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Ahad Azad",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar",
+            "title": "Kashmiri Zaban aur Shairi",
+            "year": "1959"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1992"
+          },
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi, New Delhi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          }
+        ],
+        "spiritualPractices": [
+          "Contemplative activation of subtle inner faculties (lataif) through concentrated dhikr",
+          "Qalandari detachment from worldly patronage combined with meditative verse composition"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Vernacular Sufi Tradition and Internal Poetic Evidence",
+            "name": "Nineteenth-Century Qadiri-Qalandari Murshids of Central Kashmir",
+            "relationship": "Initiatic mentors in lataif meditation and non-dual Sufi metaphysics",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Central Kashmiri Qadiri-Qalandari contemplative and poetic lineage operating across Budgam, Chadoora, and Charar-e-Sharif.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya and Qalandariyya"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Faqir Qalandar Shah Kashmiri",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Grounded in Qadiri subtle-center (lataif) psychology and wahdat al-wujud metaphysics in central Kashmir.",
+          "isDisputed": false,
+          "role": "Mystical Poet",
+          "slug": "qadiriyya"
+        },
+        {
+          "affiliationNote": "Embodied Qalandari detachment, anti-formalism, and dervish independence in life and verse.",
+          "isDisputed": false,
+          "role": "Qalandari Dervish-Poet",
+          "slug": "qalandariyya"
+        }
+      ],
+      "name": "Qalandar Shah",
+      "originalScriptName": "قلندر شاہ کشمیری",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Moti Lal Saqi (ed.), Kashur Sufi Shairi",
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi",
+        "Central Kashmiri Sufi Bayaz Manuscripts"
+      ],
+      "regionSlug": "charar-e-sharif",
+      "residenceCenters": [
+        "Chadoora / Budgam (Central Kashmir)"
+      ],
+      "shortSummary": "Nineteenth-century central Kashmiri Sufi poet of fana, subtle lataif awareness, and critique of hollow formalism.",
+      "slug": "qalandar-shah-kashmiri",
+      "teachingCenters": [
+        "Chadoora / Charar-e-Sharif Region (Budgam)"
+      ],
+      "themes": [
+        "qalandari-renunciation",
+        "fana-baqa",
+        "spiritual-psychology",
+        "vernacular-mystical-literature"
+      ],
+      "transmissionNotes": [
+        "Expounded subtle lataif psychology and fana in nineteenth-century central Kashmiri Sufi lyrics.",
+        "Anthologized in Abdul Ahad Azad's Kashmiri Zaban aur Shairi and Moti Lal Saqi's Kashur Sufi Shairi."
+      ],
+      "transmissionRoleLabel": "Central Kashmiri Qadiri-Qalandari Mystic Poet",
+      "verificationStatus": "verified"
+    },
+    {
+      "alternateNames": [
+        "Rahim Dar Pulwami",
+        "Sufi Rahim Dar South Kashmir",
+        "Rahim Dar Kashmiri (Pulwama)"
+      ],
+      "archiveId": "SSC-MPA-0660",
+      "biography": "Nineteenth-century south Kashmiri Qadiri Sufi lyricist of Pulwama, distinct from Rahman Dar of Srinagar, noted for contemplative Kashmiri poems on silent breath-dhikr (pas-i anfas) and inner vigilance.",
+      "birthPlace": "Pulwama, South Kashmir, Kashmir Valley",
+      "birthYear": 1825,
+      "birthYearApprox": true,
+      "burialLocation": "Pulwama District, South Kashmir, Kashmir",
+      "chronologyNote": "Flourished in mid-to-late nineteenth-century Pulwama (ca. 1825-1892 CE); explicitly distinguished in Kashmiri literary historiography from the Srinagar Sufi poet Rahman Dar (author of Shesh Rang).",
+      "civilizationalImpacts": [
+        "Codified breath-synchronized meditation (pas-i anfas) in memorable south Kashmiri vernacular lyrics",
+        "Sustained contemplative poetic circles across Pulwama linking Qadiri dhikr with Rishi-vakh concision",
+        "Expanded the nineteenth-century south Kashmiri Sufi canon preserved in regional bayaz and critical editions"
+      ],
+      "connectedModules": [
+        {
+          "href": "/foundations/regions",
+          "label": "Civilizational Regions"
+        },
+        {
+          "href": "/knowledge-systems/practices",
+          "label": "Contemplative Practices"
+        },
+        {
+          "href": "/media/sacred-kalam",
+          "label": "Sacred Kalam Library"
+        }
+      ],
+      "deathYear": 1892,
+      "deathYearApprox": true,
+      "doctrinalConcepts": [
+        "Pas-i anfas (silent breath-dhikr)",
+        "Muraqabah and unceasing inner vigilance",
+        "Self-knowledge as gateway to gnosis",
+        "Interiorization of sacred pilgrimage"
+      ],
+      "dossier": {
+        "authoredWorks": [
+          {
+            "attributionStatus": "Anthologized in Manuscript Bayaz and Critical Editions",
+            "genre": "Kashmiri Contemplative Vatsun and Shruk-Inflected Lyrics",
+            "note": "Poetic corpus on silent breath-remembrance and inner vigilance documented by Abdul Ahad Azad and edited by Moti Lal Saqi.",
+            "originalTitle": "کلامِ رحیم ڈار پلوامی",
+            "title": "Kalam-i Rahim Dar"
+          }
+        ],
+        "civilizationalInfluence": "Across the agrarian villages of Pulwama—situated between Pampore, Tral, and Shopian—Rahim Dar cultivated an inward contemplative poetic idiom that instructed rural householders and dervishes in breath-awareness. His lyrics became fixtures of intimate evening mehfils across south Kashmir, teaching practitioners to anchor every breath in divine remembrance.",
+        "contemporaryRelevance": "Valued by scholars of Kashmiri literature as a distinct nineteenth-century south Kashmiri exponent of pas-i anfas meditation, his poems illuminate the lived contemplative methods of rural Qadiri circles.",
+        "documentedDisciples": [
+          {
+            "evidenceType": "Regional Literary and Oral Transmission",
+            "name": "Pulwama Sufi Mehfil Singers and Bayaz Copyists",
+            "relationship": "Local devotees and reciters who preserved his contemplative kalam across Pulwama and Shopian",
+            "slug": null
+          }
+        ],
+        "evidenceBreakdown": {
+          "disputedInterpretations": "Because Rahim Dar of Pulwama and the famous Srinagar poet Rahman Dar shared the surname Dar and composed nineteenth-century Kashmiri Sufi verse on breath-discipline, scribes of popular songbooks occasionally conflated their headings until Abdul Ahad Azad and Moti Lal Saqi established separate biographies and texts.",
+          "historicalEvidence": "South Kashmiri Persian-script bayaz manuscripts from Pulwama and the critical surveys of Abdul Ahad Azad (Kashmiri Zaban aur Shairi) and Moti Lal Saqi (Kashur Sufi Shairi) attest his distinct corpus, Pulwama provenance, and nineteenth-century chronology.",
+          "philosophicalCommentary": "His lyrics synthesize Qadiri-Naqshbandi breath-vigilance (pas-i anfas) with the aphoristic density of classical Kashmiri shruk and vakh poetics, turning subtle respiratory awareness into accessible vernacular counsel.",
+          "traditionalNarrative": "Oral memory in Pulwama recalls Rahim Dar as a quiet, self-effacing village mystic who avoided public fame and composed verses solely to guide fellow seekers during nocturnal contemplation."
+        },
+        "extendedBiography": "Rahim Dar (ca. 1825-1892) was a nineteenth-century Kashmiri Sufi lyricist from Pulwama in south Kashmir, carefully distinguished by literary historians from his renowned Srinagar namesake-clan peer Rahman Dar. Active during the flourishing of rural Kashmiri mystical verse under Dogra rule, he participated in south Kashmiri Qadiri contemplative circles linking Pulwama with neighboring Pampore, Tral, and Shopian.\\n\\nPreserved in regional bayaz notebooks and critically anthologized by Abdul Ahad Azad and Moti Lal Saqi, Rahim Dar's lyrics center on silent breath-synchronized remembrance (pas-i anfas), meditative vigilance (muraqabah), and inward self-accounting. Combining concise shruk-like aphorism with tender vatsun melody, his verse exemplifies the interiorized contemplative piety of nineteenth-century rural Kashmir.",
+        "historicalControversies": "No religious controversies are recorded; scholarly attention centers on maintaining clear textual boundaries between Rahim Dar of Pulwama and Rahman Dar of Srinagar in manuscript anthologies.",
+        "majorTeachings": [
+          "Guarding every incoming and outgoing breath in silent dhikr awakens uninterrupted divine presence.",
+          "Vigilant self-observation (muraqabah) purifies the heart more surely than outward wandering.",
+          "The true sanctuary of union is discovered within one's own purified inner consciousness."
+        ],
+        "manuscriptsTextualHeritage": "Transmitted in nineteenth-century south Kashmiri Persian-script bayaz manuscripts and critically documented in Abdul Ahad Azad's Kashmiri Zaban aur Shairi and Moti Lal Saqi's Kashur Sufi Shairi.",
+        "philosophicalContributions": [
+          "Articulated technical breath-meditation (pas-i anfas) in lucid nineteenth-century south Kashmiri lyric meters.",
+          "Bridged classical Kashmiri vakh-shruk gnomic concision with nineteenth-century Qadiri contemplative psychology."
+        ],
+        "primarySources": [
+          {
+            "citation": "Moti Lal Saqi (ed.), Kashur Sufi Shairi (Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar)",
+            "note": "Critical anthology establishing and publishing Rahim Dar's authenticated Kashmiri Sufi poems.",
+            "sourceType": "Critical Primary Text Anthology"
+          },
+          {
+            "citation": "South Kashmiri Persian-Script Sufi Bayaz Manuscripts of Pulwama",
+            "note": "Regional manuscript notebooks preserving his contemplative lyrics in south Kashmir.",
+            "sourceType": "Vernacular Manuscript Bayaz"
+          }
+        ],
+        "secondarySources": [
+          {
+            "author": "Abdul Ahad Azad",
+            "publication": "Jammu and Kashmir Academy of Art, Culture and Languages, Srinagar",
+            "title": "Kashmiri Zaban aur Shairi",
+            "year": "1959"
+          },
+          {
+            "author": "Naji Munawar and Shafi Shauq",
+            "publication": "University of Kashmir, Srinagar",
+            "title": "Kashur Adabuk Tarikh",
+            "year": "1992"
+          },
+          {
+            "author": "Triloki Nath Raina",
+            "publication": "Sahitya Akademi, New Delhi",
+            "title": "A History of Kashmiri Literature",
+            "year": "2002"
+          }
+        ],
+        "spiritualPractices": [
+          "Silent breath-synchronized divine remembrance (pas-i anfas)",
+          "Nocturnal meditative vigilance (muraqabah) and intimate devotional recitation"
+        ],
+        "spiritualTeachers": [
+          {
+            "evidenceType": "Regional Sufi Tradition and Internal Poetic Evidence",
+            "name": "Nineteenth-Century Qadiri Contemplative Guides of Pulwama and Pampore",
+            "relationship": "Mentors in silent breath-dhikr and inward vigilance",
+            "slug": null
+          }
+        ],
+        "transmissionChains": [
+          {
+            "chainSummary": "Nineteenth-century south Kashmiri Qadiri contemplative and poetic transmission across Pulwama and neighboring villages.",
+            "evidenceStatus": "Traditional Silsila",
+            "lineage": "Qadiriyya"
+          }
+        ]
+      },
+      "historicalClassification": "mystical_poet",
+      "honorificTitle": "Sufi Sha'ir Rahim Dar Pulwami",
+      "isFounder": false,
+      "lineages": [
+        {
+          "affiliationNote": "Rooted in the nineteenth-century south Kashmiri Qadiri contemplative milieu of Pulwama.",
+          "isDisputed": false,
+          "role": "Mystical Poet & Contemplative",
+          "slug": "qadiriyya"
+        }
+      ],
+      "name": "Rahim Dar",
+      "originalScriptName": "رحیم ڈار پلوامی",
+      "periodSlug": "reform-renewal-modern-rearticulation",
+      "primarySourcesBrief": [
+        "Moti Lal Saqi (ed.), Kashur Sufi Shairi",
+        "Abdul Ahad Azad, Kashmiri Zaban aur Shairi",
+        "South Kashmiri Sufi Bayaz Manuscripts of Pulwama"
+      ],
+      "regionSlug": "tral-pulwama-shopian",
+      "residenceCenters": [
+        "Pulwama (South Kashmir)"
+      ],
+      "shortSummary": "Nineteenth-century Pulwama Qadiri Sufi poet noted for Kashmiri lyrics on silent breath-dhikr and inner vigilance.",
+      "slug": "rahim-dar-pulwami",
+      "teachingCenters": [
+        "Pulwama (South Kashmir)"
+      ],
+      "themes": [
+        "contemplation-dhikr",
+        "shruk-vakh-mystical-poetics",
+        "muraqabah-meditative-vigilance",
+        "vernacular-mystical-literature"
+      ],
+      "transmissionNotes": [
+        "Distinct nineteenth-century Pulwama Sufi lyricist separated by Azad and Saqi from Rahman Dar of Srinagar.",
+        "Expounded silent breath-dhikr (pas-i anfas) and inward muraqabah in south Kashmiri mystical verse."
+      ],
+      "transmissionRoleLabel": "South Kashmiri Qadiri Contemplative Poet",
+      "verificationStatus": "verified"
+    }
+  ]
+}

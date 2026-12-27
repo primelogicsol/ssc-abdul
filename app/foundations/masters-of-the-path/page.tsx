@@ -8,8 +8,11 @@ import { SaintDetailDrawer } from '@/components/saint-detail-drawer';
 import { SaintFilters } from '@/components/saint-filters';
 import { SaintsTimeline } from '@/components/saints-timeline';
 import { SaintsAtlas } from '@/components/saints-atlas';
-import { ViewSwitcher } from '@/components/view-switcher';
+import { SpiritualGenealogyView } from '@/components/spiritual-genealogy-view';
+import { SufiOrdersView } from '@/components/sufi-orders-view';
+import { ViewSwitcher, ExplorationMode } from '@/components/view-switcher';
 import { SaintWithRelations, Lineage } from '@/lib/database.types';
+import { compareBySpiritualGenealogy } from '@/lib/mpa-taxonomy';
 import { Loader as Loader2, Users, Globe, Sparkles, Clock, Lightbulb, ChevronRight } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 
@@ -48,10 +51,8 @@ interface LineageWithHierarchy extends Lineage {
   group_label?: string | null;
 }
 
-/**
- * Normalize English transliteration diacritics and Arabic/Persian/Urdu/Kashmiri script
- * variants so multilingual search matches seamlessly inside the existing search bar.
- */
+const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+
 function normalizeSearchText(input?: string | null): string {
   if (!input) return '';
   return input
@@ -68,6 +69,15 @@ function normalizeSearchText(input?: string | null): string {
     .trim();
 }
 
+function firstAlphaLetter(name: string): string {
+  const clean = name
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^A-Za-z]/g, '')
+    .toUpperCase();
+  return clean[0] || 'A';
+}
+
 export default function MastersOfThePathPage() {
   const [saints, setSaints] = useState<SaintWithRelations[]>([]);
   const [lineages, setLineages] = useState<LineageWithHierarchy[]>([]);
@@ -76,12 +86,13 @@ export default function MastersOfThePathPage() {
   const [allRegions, setAllRegions] = useState<RegionWithHierarchy[]>([]);
   const [loading, setLoading] = useState(true);
   const [page, setPage] = useState(1);
+  const [alphaLetter, setAlphaLetter] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedLineage, setSelectedLineage] = useState<string | null>(null);
   const [selectedRegion, setSelectedRegion] = useState<string | null>(null);
   const [selectedEra, setSelectedEra] = useState<string | null>(null);
   const [selectedTheme, setSelectedTheme] = useState<string | null>(null);
-  const [view, setView] = useState<'grid' | 'timeline' | 'atlas'>('grid');
+  const [view, setView] = useState<ExplorationMode>('genealogy');
   const [selectedSaint, setSelectedSaint] = useState<SaintWithRelations | null>(null);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const limit = 12;
@@ -120,7 +131,6 @@ export default function MastersOfThePathPage() {
       setEras(loadedEras);
       setAllRegions(loadedRegions);
 
-      // Hydrate cross-module URL filter parameters (?lineage=, ?region=, ?era=, ?theme=, ?q=)
       if (typeof window !== 'undefined' && window.location.search) {
         const params = new URLSearchParams(window.location.search);
         const lParam = params.get('lineage');
@@ -128,6 +138,7 @@ export default function MastersOfThePathPage() {
         const eParam = params.get('era');
         const tParam = params.get('theme');
         const qParam = params.get('q');
+        const vParam = params.get('view') as ExplorationMode | null;
 
         if (lParam) {
           const found = loadedLineages.find((l) => l.slug === lParam || l.id === lParam);
@@ -148,6 +159,9 @@ export default function MastersOfThePathPage() {
         if (qParam) {
           setSearchQuery(qParam);
         }
+        if (vParam && ['genealogy', 'timeline', 'orders', 'atlas', 'grid'].includes(vParam)) {
+          setView(vParam);
+        }
       }
     } catch (error) {
       console.error('Failed to fetch foundations data:', error);
@@ -158,7 +172,7 @@ export default function MastersOfThePathPage() {
 
   useEffect(() => {
     setPage(1);
-  }, [searchQuery, selectedLineage, selectedRegion, selectedEra, selectedTheme]);
+  }, [searchQuery, selectedLineage, selectedRegion, selectedEra, selectedTheme, alphaLetter, view]);
 
   const saintSearchIndex = useMemo(() => {
     const map = new Map<string, string>();
@@ -229,15 +243,40 @@ export default function MastersOfThePathPage() {
   const normalizedQuery = useMemo(() => normalizeSearchText(searchQuery), [searchQuery]);
 
   const filteredSaints = useMemo(() => {
-    return saints.filter(
-      (saint) =>
-        matchesSearch(saint, normalizedQuery) &&
-        matchesLineage(saint, selectedLineage) &&
-        matchesRegion(saint, selectedRegion) &&
-        matchesEra(saint, selectedEra) &&
-        matchesTheme(saint, selectedTheme)
-    );
+    return saints
+      .filter(
+        (saint) =>
+          matchesSearch(saint, normalizedQuery) &&
+          matchesLineage(saint, selectedLineage) &&
+          matchesRegion(saint, selectedRegion) &&
+          matchesEra(saint, selectedEra) &&
+          matchesTheme(saint, selectedTheme)
+      )
+      .sort((a, b) => compareBySpiritualGenealogy(a, b));
   }, [saints, normalizedQuery, selectedLineage, selectedRegion, selectedEra, selectedTheme]);
+
+  // Chronological order (earliest to latest) for Chronology mode
+  const chronologicalSaints = useMemo(() => {
+    return [...filteredSaints].sort((a, b) => {
+      if (a.slug === 'prophet-muhammad') return -1;
+      if (b.slug === 'prophet-muhammad') return 1;
+      const ya = a.birth_year ?? (a.death_year ? a.death_year - 55 : 9999);
+      const yb = b.birth_year ?? (b.death_year ? b.death_year - 55 : 9999);
+      if (ya !== yb) return ya - yb;
+      return compareBySpiritualGenealogy(a, b);
+    });
+  }, [filteredSaints]);
+
+  // Alphabetical secondary reference index (excluding Prophetic Foundation from ordinary alphabetical listing unless filtered)
+  const alphabeticalSaints = useMemo(() => {
+    const sorted = [...filteredSaints].sort((a, b) => {
+      if (a.historical_classification === 'prophetic_foundation') return -1;
+      if (b.historical_classification === 'prophetic_foundation') return 1;
+      return a.name.localeCompare(b.name);
+    });
+    if (!alphaLetter) return sorted;
+    return sorted.filter((s) => firstAlphaLetter(s.name) === alphaLetter);
+  }, [filteredSaints, alphaLetter]);
 
   const availableLineages = useMemo(() => {
     const pool = saints.filter(
@@ -301,6 +340,7 @@ export default function MastersOfThePathPage() {
     setSelectedRegion(null);
     setSelectedEra(null);
     setSelectedTheme(null);
+    setAlphaLetter(null);
   }
 
   function handleSaintClick(saint: SaintWithRelations) {
@@ -310,19 +350,20 @@ export default function MastersOfThePathPage() {
 
   function handleEraClick(eraId: string) {
     setSelectedEra(eraId);
-    setView('grid');
+    setView('genealogy');
   }
 
+  const pagedSource = view === 'timeline' ? chronologicalSaints : alphabeticalSaints;
   const startIndex = (page - 1) * limit;
-  const currentData = filteredSaints.slice(startIndex, startIndex + limit);
-  const totalPages = Math.max(1, Math.ceil(filteredSaints.length / limit));
+  const currentData = pagedSource.slice(startIndex, startIndex + limit);
+  const totalPages = Math.max(1, Math.ceil(pagedSource.length / limit));
 
   return (
     <div className="min-h-screen bg-[#0B0F2A]">
       <ObservatoryHero
         subtitle="Foundational Studies"
         title="Masters of the Path"
-        description="The primary archive of Sufi masters — organized by lineage, region, era, and theme. Apply any filter combination to navigate the full civilizational record."
+        description="The global scholarly archive of Sufi spiritual transmission — organized by spiritual genealogy, historical chronology, orders, civilizational regions, and themes."
         backgroundImage="/images/hero/ssc-masters-of-the-path-hero.jpg"
         overlayOpacity={0.7}
       />
@@ -348,7 +389,7 @@ export default function MastersOfThePathPage() {
                     <Users className="h-7 w-7 text-[#C8A75E]" />
                     <span className="text-2xl font-bold text-[#F5F3EE]">{saints.length}</span>
                   </div>
-                  <p className="text-xs text-[#AAB0D6]">Sufi Masters</p>
+                  <p className="text-xs text-[#AAB0D6]">Documented Figures</p>
                 </Card>
 
                 <Card className="p-5 glass-panel border-[rgba(255,255,255,0.08)]">
@@ -356,7 +397,7 @@ export default function MastersOfThePathPage() {
                     <Sparkles className="h-7 w-7 text-[#C8A75E]" />
                     <span className="text-2xl font-bold text-[#F5F3EE]">{lineages.length}</span>
                   </div>
-                  <p className="text-xs text-[#AAB0D6]">Lineages</p>
+                  <p className="text-xs text-[#AAB0D6]">Lineages &amp; Traditions</p>
                 </Card>
 
                 <Card className="p-5 glass-panel border-[rgba(255,255,255,0.08)]">
@@ -416,7 +457,7 @@ export default function MastersOfThePathPage() {
 
               {filteredSaints.length === 0 ? (
                 <div className="text-center py-16">
-                  <p className="text-lg text-[#AAB0D6]">No masters found matching your criteria.</p>
+                  <p className="text-lg text-[#AAB0D6]">No documented figures found matching your criteria.</p>
                   <button
                     onClick={handleClearFilters}
                     className="mt-4 text-[#C8A75E] hover:text-[#E6D5A8] font-medium transition-colors"
@@ -426,61 +467,168 @@ export default function MastersOfThePathPage() {
                 </div>
               ) : (
                 <>
-                  {view === 'grid' && (
-                    <div>
-                      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 2k:grid-cols-4 4k:grid-cols-5 gap-5 lg:gap-6">
-                        {currentData.map((saint) => (
-                          <SaintCard
-                            key={saint.id}
-                            saint={saint}
-                            onClick={() => handleSaintClick(saint)}
-                            allRegions={allRegions}
-                          />
-                        ))}
-                      </div>
-                      <div className="mt-8 mb-4 w-full flex flex-col xs:flex-row items-center justify-between gap-4">
-                        <p className="text-base sm:text-lg text-[#AAB0D6]">
-                          Pages: {page} / {totalPages}
-                        </p>
-                        <div className="flex gap-3">
-                          <button
-                            className={`min-h-[44px] px-4 py-2 rounded-lg border bg-[#C8A75E]/30 border-[#C8A75E] ${
-                              page === 1 ? 'opacity-50 cursor-not-allowed' : ''
-                            }`}
-                            disabled={page === 1}
-                            onClick={() => setPage((prev) => Math.max(prev - 1, 1))}
-                          >
-                            Previous
-                          </button>
-                          <button
-                            className={`min-h-[44px] bg-[#C8A75E] px-4 py-2 text-black rounded-lg hover:bg-[#E6D5A8] ${
-                              page === totalPages ? 'opacity-50 cursor-not-allowed' : ''
-                            }`}
-                            disabled={page === totalPages}
-                            onClick={() => setPage((prev) => Math.min(prev + 1, totalPages))}
-                          >
-                            Next Page
-                          </button>
+                  {/* 1. SPIRITUAL GENEALOGY (Default Canonical Presentation: Sections I – X) */}
+                  {view === 'genealogy' && (
+                    <SpiritualGenealogyView
+                      saints={filteredSaints}
+                      onSaintClick={handleSaintClick}
+                      allRegions={allRegions}
+                    />
+                  )}
+
+                  {/* 2. HISTORICAL CHRONOLOGY (Multi-Century Timeline + Earliest-to-Latest Directory) */}
+                  {view === 'timeline' && (
+                    <div className="space-y-10">
+                      <SaintsTimeline
+                        saints={chronologicalSaints}
+                        onSaintClick={handleSaintClick}
+                        eraBands={eras}
+                        onEraClick={handleEraClick}
+                      />
+
+                      <div>
+                        <div className="mb-5">
+                          <h3 className="text-lg font-serif font-semibold text-[#F5F3EE]">
+                            Chronological Register (Earliest to Latest)
+                          </h3>
+                          <p className="text-xs text-[#AAB0D6]/75 mt-0.5">
+                            Ordered historically from the sixth century CE to the contemporary era
+                          </p>
+                        </div>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 2k:grid-cols-4 4k:grid-cols-5 gap-5 lg:gap-6">
+                          {currentData.map((saint) => (
+                            <SaintCard
+                              key={saint.id}
+                              saint={saint}
+                              onClick={() => handleSaintClick(saint)}
+                              allRegions={allRegions}
+                            />
+                          ))}
+                        </div>
+                        <div className="mt-8 mb-4 w-full flex flex-col xs:flex-row items-center justify-between gap-4">
+                          <p className="text-base sm:text-lg text-[#AAB0D6]">
+                            Pages: {page} / {totalPages}
+                          </p>
+                          <div className="flex gap-3">
+                            <button
+                              className={`min-h-[44px] px-4 py-2 rounded-lg border bg-[#C8A75E]/30 border-[#C8A75E] ${
+                                page === 1 ? 'opacity-50 cursor-not-allowed' : ''
+                              }`}
+                              disabled={page === 1}
+                              onClick={() => setPage((prev) => Math.max(prev - 1, 1))}
+                            >
+                              Previous
+                            </button>
+                            <button
+                              className={`min-h-[44px] bg-[#C8A75E] px-4 py-2 text-black rounded-lg hover:bg-[#E6D5A8] ${
+                                page === totalPages ? 'opacity-50 cursor-not-allowed' : ''
+                              }`}
+                              disabled={page === totalPages}
+                              onClick={() => setPage((prev) => Math.min(prev + 1, totalPages))}
+                            >
+                              Next Page
+                            </button>
+                          </div>
                         </div>
                       </div>
                     </div>
                   )}
 
-                  {view === 'timeline' && (
-                    <SaintsTimeline
+                  {/* 3. SUFI ORDERS & SPIRITUAL TRADITIONS */}
+                  {view === 'orders' && (
+                    <SufiOrdersView
                       saints={filteredSaints}
+                      lineages={lineages}
                       onSaintClick={handleSaintClick}
-                      eraBands={eras}
-                      onEraClick={handleEraClick}
+                      onSelectOrderFilter={(lid) => {
+                        setSelectedLineage(lid);
+                        setView('genealogy');
+                      }}
                     />
                   )}
 
+                  {/* 4. GEOGRAPHICAL REGIONS (Atlas) */}
                   {view === 'atlas' && (
                     <SaintsAtlas
                       saints={filteredSaints}
                       onSaintClick={handleSaintClick}
                       allRegions={allRegions}
                     />
+                  )}
+
+                  {/* 5. ALPHABETICAL INDEX (Secondary Reference Tool) */}
+                  {view === 'grid' && (
+                    <div>
+                      <div className="mb-6 flex flex-wrap items-center justify-center gap-1.5">
+                        <button
+                          onClick={() => setAlphaLetter(null)}
+                          className={`px-2.5 py-1 text-xs rounded-[2px] border transition-colors ${
+                            alphaLetter === null
+                              ? 'bg-[#C8A75E] text-[#0B0F2A] border-[#C8A75E] font-semibold'
+                              : 'border-white/10 text-[#AAB0D6] hover:border-[#C8A75E]/40 hover:text-[#F5F3EE]'
+                          }`}
+                        >
+                          All
+                        </button>
+                        {ALPHABET.map((ltr) => (
+                          <button
+                            key={ltr}
+                            onClick={() => setAlphaLetter(alphaLetter === ltr ? null : ltr)}
+                            className={`w-7 h-7 text-xs rounded-[2px] border transition-colors ${
+                              alphaLetter === ltr
+                                ? 'bg-[#C8A75E] text-[#0B0F2A] border-[#C8A75E] font-semibold'
+                                : 'border-white/10 text-[#AAB0D6] hover:border-[#C8A75E]/40 hover:text-[#F5F3EE]'
+                            }`}
+                          >
+                            {ltr}
+                          </button>
+                        ))}
+                      </div>
+
+                      {currentData.length === 0 ? (
+                        <p className="text-center py-12 text-sm text-[#AAB0D6]">
+                          No entries starting with &ldquo;{alphaLetter}&rdquo;.
+                        </p>
+                      ) : (
+                        <>
+                          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 2k:grid-cols-4 4k:grid-cols-5 gap-5 lg:gap-6">
+                            {currentData.map((saint) => (
+                              <SaintCard
+                                key={saint.id}
+                                saint={saint}
+                                onClick={() => handleSaintClick(saint)}
+                                allRegions={allRegions}
+                              />
+                            ))}
+                          </div>
+                          <div className="mt-8 mb-4 w-full flex flex-col xs:flex-row items-center justify-between gap-4">
+                            <p className="text-base sm:text-lg text-[#AAB0D6]">
+                              Pages: {page} / {totalPages}
+                            </p>
+                            <div className="flex gap-3">
+                              <button
+                                className={`min-h-[44px] px-4 py-2 rounded-lg border bg-[#C8A75E]/30 border-[#C8A75E] ${
+                                  page === 1 ? 'opacity-50 cursor-not-allowed' : ''
+                                }`}
+                                disabled={page === 1}
+                                onClick={() => setPage((prev) => Math.max(prev - 1, 1))}
+                              >
+                                Previous
+                              </button>
+                              <button
+                                className={`min-h-[44px] bg-[#C8A75E] px-4 py-2 text-black rounded-lg hover:bg-[#E6D5A8] ${
+                                  page === totalPages ? 'opacity-50 cursor-not-allowed' : ''
+                                }`}
+                                disabled={page === totalPages}
+                                onClick={() => setPage((prev) => Math.min(prev + 1, totalPages))}
+                              >
+                                Next Page
+                              </button>
+                            </div>
+                          </div>
+                        </>
+                      )}
+                    </div>
                   )}
                 </>
               )}

@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
+import { compareBySpiritualGenealogy } from '@/lib/mpa-taxonomy';
 
 export async function GET() {
   try {
@@ -133,11 +134,13 @@ export async function GET() {
       })),
     }));
 
+    mappedSaints.sort((a, b) => compareBySpiritualGenealogy(a, b));
+
     return NextResponse.json(
       { saints: mappedSaints },
       {
         headers: {
-          'Cache-Control': 'public, s-maxage=120, stale-while-revalidate=600',
+          'Cache-Control': 'public, s-maxage=30, stale-while-revalidate=120',
         },
       }
     );
