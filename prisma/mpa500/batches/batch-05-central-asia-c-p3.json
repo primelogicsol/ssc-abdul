@@ -1,0 +1,366 @@
+[
+  {
+    "alternateNames": [
+      "Qasim Shaykh Karminagi",
+      "Hazrat Qasim Shaykh Azizan",
+      "Qasim Shaykh of Karmana"
+    ],
+    "archiveId": "SSC-MPA-0285",
+    "biography": "Qasim Shaykh Azizan Karmingi (1500–1579) was a prominent Central Asian Yasawi master based in Karmana near Bukhara who mediated dynastic conflicts and mentored Abulkhairid rulers including Abdullah Khan II.",
+    "birthPlace": "Karmana, near Bukhara, Transoxiana (modern Navoiy Region, Uzbekistan)",
+    "birthYear": 1500,
+    "birthYearApprox": true,
+    "burialLocation": "Qasim Shaykh Complex, Karmana (Navoiy), Uzbekistan",
+    "chronologyNote": "Born c. 1500 CE in Karmana; died during the Transoxianan plague of 987 AH / 1579 CE.",
+    "civilizationalImpacts": [
+      "Brokered peace agreements among rival Shaybanid sultans, shielding Bukharan populations from siege warfare.",
+      "Maintained Yasawi institutional influence alongside Naqshbandi networks in sixteenth-century Transoxiana.",
+      "Inspired construction of the Qasim Shaykh khanqah complex in Karmana under Abulkhairid royal patronage."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1579,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Dhikr-i jahr (vocalized communal remembrance)",
+      "Shafa'at and civic mediation in appanage politics",
+      "Suhbat and ethical counsel to Transoxianan rulers",
+      "Synthesis of Yasawi pedagogy and Sharia observance"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Qasim Shaykh demonstrated that sixteenth-century Transoxianan Sufism was not monopolized by the Naqshbandiyya; his Karmana khanqah served as a diplomatic sanctuary between Bukhara and Samarkand, curbing military devastation during Abulkhairid civil wars and shaping royal architectural patronage.",
+      "contemporaryRelevance": "Remembered in Uzbekistan as a model of Sufi civic peacemaking and ethical restraint toward political power, anchored by the restored sixteenth-century Qasim Shaykh architectural ensemble in Karmana.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Hagiographical & Tabaqat Consensus",
+          "name": "Alim Shaykh Azizan Aliyabadi",
+          "relationship": "Indirect Yasawi chronicler and lineage successor via Pirim Shaykh",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical Chronicle & Hagiography",
+          "name": "Pirim Shaykh",
+          "relationship": "Principal Yasawi khalifa and spiritual successor",
+          "slug": null
+        },
+        {
+          "evidenceType": "Court Chronicle & Epigraphic Patronage",
+          "name": "Abdullah Khan II (Shaybanid ruler)",
+          "relationship": "Royal devotee and architectural patron",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later Naqshbandi-leaning and Yasawi-leaning court chronicles diverge over the relative political weight of Qasim Shaykh versus rival Juybari Naqshbandi shaykhs in Abdullah Khan II's consolidation of power.",
+        "historicalEvidence": "Extensively attested in sixteenth-century Shaybanid court chronicles (notably Hafiz Tanish's Sharaf-nama-yi shahi), biographical anthologies (Hasan Nithari's Mudhakkir-i ahbab), and standing architectural inscriptions at Karmana.",
+        "philosophicalCommentary": "Exemplifies the socio-ethical function of wilaya in post-Timurid Central Asia, where charismatic ascetic authority translated into practical arbitration among fragmented Chinggisid-Uzbek appanages.",
+        "traditionalNarrative": "Yasawi hagiographies portray Qasim Shaykh as possessing miraculous foresight and spiritual dominion (tasarruf) that compelled warring Uzbek princes to lay down arms at his threshold."
+      },
+      "extendedBiography": "Qasim Shaykh Azizan (c. 1500–1579) emerged from Karmana in the Zeravshan valley between Bukhara and Samarkand as a leading Yasawi master of sixteenth-century Transoxiana. Trained under Shaykh Khudadad Vali (d. 1532), he upheld the Yasawi discipline of vocal remembrance (dhikr-i jahr) and communal hospitality across Mawarannahr.\n\nAmid fierce succession wars among Abulkhairid (Shaybanid) appanage sultans, Qasim Shaykh intervened repeatedly as a civic mediator to spare urban and rural populations from plunder. Revered by Abdullah Khan II, who patronized the monumental khanqah complex around his shrine in Karmana, he maintained moral autonomy from court factions until his death in 1579.",
+      "historicalControversies": "Engaged in periodic doctrinal and ritual debates with strict proponents of exclusively silent dhikr in Bukhara, defending the legitimacy of communal vocal remembrance (dhikr-i jahr) within Sunni legal bounds while navigating rivalries with powerful Juybari Naqshbandi notables.",
+      "majorTeachings": [
+        "Communal vocalized remembrance (dhikr-i jahr / dhikr-i arra) awakens hardened hearts when practiced with sincere ethical discipline.",
+        "A Sufi master bears moral responsibility to intercede on behalf of vulnerable civilians during dynastic warfare.",
+        "Hospitality and service at the khanqah must remain independent of factional court co-optation even when accepting royal deference."
+      ],
+      "manuscriptsTextualHeritage": "Qasim Shaykh left no independent authored treatise; his teachings, letters, and oral counsels were preserved through Central Asian Persian Yasawi hagiographies—chiefly Alim Shaykh Azizan's Lamahat min nafahat al-quds (compiled 1626)—and sixteenth-century Bukharan court histories and tadhkiras.",
+      "philosophicalContributions": [
+        "Articulated a practical political ethics of Sufi mediation (shafa'at) suited to decentralized Uzbek appanage sovereignty.",
+        "Harmonized Turkic-Persian Yasawi contemplative praxis with urban Transoxianan Sunni scholarly norms."
+      ],
+      "primarySources": [
+        {
+          "citation": "Alim Shaykh Azizan, Lamahat min nafahat al-quds (compiled 1035 AH / 1626 CE)",
+          "note": "Principal Persian hagiographical compendium of the Yasawi order in early modern Transoxiana.",
+          "sourceType": "Sufi Tabaqat / Hagiography"
+        },
+        {
+          "citation": "Hafiz Tanish ibn Mir Muhammad Bukhari, Sharaf-nama-yi shahi (Abdullah-nama)",
+          "note": "Contemporary Shaybanid court chronicle documenting Qasim Shaykh's political mediations and relationship with Abdullah Khan II.",
+          "sourceType": "Court Chronicle"
+        },
+        {
+          "citation": "Hasan Nithari Bukhari, Mudhakkir-i ahbab (completed 974 AH / 1566 CE)",
+          "note": "Contemporary Bukharan biographical anthology attesting to Qasim Shaykh's stature during his lifetime.",
+          "sourceType": "Biographical Anthology (Tadhkira)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Florian Schwarz",
+          "publication": "Klaus Schwarz Verlag",
+          "title": "Unser Weg schließt tausend Wege ein: Derwische und Gesellschaft im islamischen Mittelasien im 16. Jahrhundert",
+          "year": "2000"
+        },
+        {
+          "author": "Devin DeWeese",
+          "publication": "Ashgate Variorum",
+          "title": "Studies on Sufism in Central Asia",
+          "year": "2012"
+        },
+        {
+          "author": "Audrey Burton",
+          "publication": "Curzon Press",
+          "title": "The Bukharans: A Dynastic, Diplomatic and Commercial History 1550–1702",
+          "year": "1997"
+        }
+      ],
+      "spiritualPractices": [
+        "Regular performance of communal vocalized remembrance (dhikr-i jahr) in khanqah assemblies.",
+        "Extended forty-day solitary retreats (chilla) combined with public feeding of travelers and refugees."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Shaykh Khudadad Vali (d. 1532)",
+          "relationship": "Primary initiating master in the Yasawi path near Samarkand",
+          "slug": null
+        },
+        {
+          "evidenceType": "Hagiographical Attestation",
+          "name": "Shaykh Jamal al-Din Azizan",
+          "relationship": "Senior Yasawi mentor in early spiritual training",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad Yasawi -> Hakim Ata -> Zangi Ata -> Uzun Hasan Ata -> Sayyid Ata -> ... -> Jamal al-Din Azizan -> Khudadad Vali -> Qasim Shaykh Azizan Karmingi -> Pirim Shaykh -> Alim Shaykh Azizan",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Yasawiyya (Azizan Central Asian branch)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Azizan (Venerated Master of Karmana)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Leading sixteenth-century master of the Transoxianan Yasawi ('Azizan') lineage centered at Karmana.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "yasawiyya"
+      }
+    ],
+    "name": "Qasim Shaykh Azizan Karmingi",
+    "originalScriptName": "قاسم شیخ عزیزان کرمینگی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Alim Shaykh Azizan, Lamahat min nafahat al-quds",
+      "Hafiz Tanish Bukhari, Sharaf-nama-yi shahi (Abdullah-nama)",
+      "Hasan Nithari Bukhari, Mudhakkir-i ahbab"
+    ],
+    "regionSlug": "bukhara",
+    "residenceCenters": [
+      "Karmana",
+      "Samarkand region"
+    ],
+    "shortSummary": "Sixteenth-century Yasawi Sufi master of Karmana renowned for vocal dhikr and civic mediation among Uzbek appanage rulers.",
+    "slug": "qasim-shaykh-karmingi",
+    "teachingCenters": [
+      "Karmana",
+      "Bukhara",
+      "Tashkent"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "social-reform-justice",
+      "political-mysticism",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Yasawi lineage by Shaykh Khudadad Vali of Ghazira near Samarkand.",
+      "Transmitted Yasawi vocal dhikr and spiritual authority across Bukhara and Mawarannahr."
+    ],
+    "transmissionRoleLabel": "Sixteenth-Century Yasawi Master and Transoxianan Civic Mediator",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Khwajagi Muhammad Amkanagi",
+      "Khwaja Muhammad Darwish Amkanagi",
+      "Mawlana Khwajagi Amkanagi"
+    ],
+    "archiveId": "SSC-MPA-0286",
+    "biography": "Khwaja Muhammad Amkanagi (1512–1599) was a Central Asian Naqshbandi master near Samarkand who preserved the Ahrari lineage and dispatched Khwaja Baqi Billah to establish the order in Delhi.",
+    "birthPlace": "Amkana, near Kitab and Shahrisabz (south of Samarkand, modern Uzbekistan)",
+    "birthYear": 1512,
+    "birthYearApprox": false,
+    "burialLocation": "Amkana Shrine Complex, Kitab District, Qashqadaryo Region, Uzbekistan",
+    "chronologyNote": "Born 918 AH / 1512–1513 CE in Amkana; died 22 Sha'ban 1008 AH / March 1599 CE (some sources converter-date early 1600 CE, standard 1599 CE).",
+    "civilizationalImpacts": [
+      "Bridged Transoxianan Ahrari Sufism and Mughal India by directing Khwaja Baqi Billah to settle in Delhi.",
+      "Sustained Amkana near Shahrisabz and Samarkand as a supraregional center of Naqshbandi instruction.",
+      "Laid the institutional foundation from which the Mujaddidi renewal emerged in seventeenth-century South Asia."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1599,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Dhikr-i khafi (silent remembrance of the heart)",
+      "Strict adherence to Prophetic Sunna and Sharia",
+      "Nisbat-i Naqshbandiyya (interior spiritual bond)",
+      "Tawajjuh (focused heart-to-heart transmission)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By investing Khwaja Baqi Billah with khilafat and commissioning his mission to Delhi, Amkanagi forged the decisive historical bridge through which Central Asian Ahrari Naqshbandi spirituality entered Mughal India and generated the globally influential Mujaddidiyya.",
+      "contemporaryRelevance": "Venerated across Central Asian, South Asian, and Ottoman-descended Naqshbandi silsilas as an indispensable link in the Golden Chain, with his restored shrine at Amkana remaining an active pilgrimage site in Uzbekistan.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary Letters & Tabaqat Consensus",
+          "name": "Khwaja Muhammad Baqi Billah (1564–1603)",
+          "relationship": "Authorized khalifa dispatched from Amkana to Hindustan (Delhi)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Naqshbandi Tabaqat Consensus",
+          "name": "Khwaja Abu al-Qasim Amkanagi (d. 1613)",
+          "relationship": "Son and hereditary successor at the Amkana khanqah",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate whether Amkanagi's dispatch of Baqi Billah to India reflected a coordinated Central Asian missionary strategy toward the Mughal court or an individualized spiritual directive rooted in visionary discernment.",
+        "historicalEvidence": "Firmly documented in early seventeenth-century Indo-Persian and Central Asian Naqshbandi sources—including Baqi Billah's correspondence and Kishmi's Zubdat al-maqamat—as well as shrine epigraphy in Amkana.",
+        "philosophicalCommentary": "Illustrates the economy of rapid Naqshbandi transmission (indiraj al-nihaya fi al-bidaya), wherein decades of interior formation culminate in concentrated heart-to-heart authorization (tawajjuh).",
+        "traditionalNarrative": "Naqshbandi accounts relate that Amkanagi foresaw a luminous spiritual destiny in Hindustan and overruled senior local disciples' objections to confer immediate, unrestricted khilafat on the young Baqi Billah after three days of retreat."
+      },
+      "extendedBiography": "Khwajagi Muhammad Amkanagi (1512–1599) was born in Amkana near Shahrisabz and Samarkand into an Ahrari Naqshbandi family linked to Khwaja Ubaydullah Ahrar via Muhammad Zahid Wakhshi. Trained by his father and predecessor, Khwaja Darwish Muhammad (d. 1562), he led the Amkana khanqah for nearly four decades, upholding silent remembrance, strict Sunna observance, and meditative vigilance.\n\nLate in life, Amkanagi received the Kabul-born traveler Khwaja Muhammad Baqi Billah at Amkana. After testing his inward readiness during an intensive three-day retreat, Amkanagi granted him full khilafat and directed him to Hindustan, forging the decisive institutional link between Transoxianan Naqshbandi masters and the Mujaddidi movement in Mughal India.",
+      "historicalControversies": "His rapid investiture of the newcomer Khwaja Baqi Billah ahead of long-serving Transoxianan disciples initially stirred jealousy within the Amkana circle, which Amkanagi resolved by affirming that Baqi Billah had arrived already matured and destined to illumine Hindustan.",
+      "majorTeachings": [
+        "Authentic spiritual realization depends on unwavering conformity to the Prophetic Sunna and avoidance of ritual innovation.",
+        "Silent remembrance of the heart (dhikr-i khafi) and constant awareness in breathing (hosh dar dam) preserve inward sobriety amidst worldly duties.",
+        "Spiritual transmission (nisbat) depends on preparedness of the heart and divine election rather than mere length of outward residence."
+      ],
+      "manuscriptsTextualHeritage": "Amkanagi authored no standalone books; his oral sayings, biographical notices, and correspondence survive in early seventeenth-century Naqshbandi compendia, notably Muhammad Hashim Kishmi's Zubdat al-maqamat (1627) and Badr al-Din Sirhindi's Hadarat al-quds.",
+      "philosophicalContributions": [
+        "Consolidated the Wakhshi-Darwishi sub-lineage of Ahrari Naqshbandi contemplative pedagogy in sixteenth-century Transoxiana.",
+        "Exemplified the doctrine of encompassing the end in the beginning through intensive heart-to-heart spiritual projection (tawajjuh)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad Hashim Kishmi Badakhshani, Zubdat al-maqamat (completed 1037 AH / 1627 CE)",
+          "note": "Earliest major biographical source detailing Amkanagi's life, lineage, and investiture of Khwaja Baqi Billah.",
+          "sourceType": "Sufi Tabaqat / Biography"
+        },
+        {
+          "citation": "Badr al-Din Sirhindi, Hadarat al-quds (compiled mid-17th century)",
+          "note": "Documents the Central Asian chain of Naqshbandi masters leading through Amkanagi to Baqi Billah and Ahmad Sirhindi.",
+          "sourceType": "Sufi Tabaqat / Hagiography"
+        },
+        {
+          "citation": "Khwaja Muhammad Baqi Billah, Kulliyat-i Baqi Billah (letters and discourses)",
+          "note": "Contains firsthand references by Amkanagi's foremost Indian deputy to his master's spiritual method and authorization.",
+          "sourceType": "Epistolary & Malfuzat Collection"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Volume II",
+          "year": "1983"
+        },
+        {
+          "author": "Arthur F. Buehler",
+          "publication": "University of South Carolina Press",
+          "title": "Sufi Heirs of the Prophet: The Indian Naqshbandiyya and the Rise of the Mediating Sufi Shaykh",
+          "year": "1998"
+        },
+        {
+          "author": "Dina Le Gall",
+          "publication": "State University of New York Press",
+          "title": "A Culture of Sufism: Naqshbandis in the Ottoman World, 1450–1700",
+          "year": "2005"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent heart remembrance (dhikr-i khafi) governed by the eleven classical Rashahat principles of the Khwajagan.",
+        "Intensive spiritual companionship (suhbah) paired with concentrated meditative transmission (tawajjuh)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested & Tabaqat Consensus",
+          "name": "Khwaja Darwish Muhammad (d. 1562)",
+          "relationship": "Father and primary initiating Naqshbandi master at Amkana",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Baha al-Din Naqshband -> Ala al-Din Attar -> Ya'qub Charkhi -> Ubaydullah Ahrar -> Muhammad Zahid Wakhshi -> Darwish Muhammad -> Khwaja Muhammad Amkanagi -> Khwaja Baqi Billah -> Ahmad Sirhindi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya (Ahrari-Mujaddidi Golden Chain)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Hazrat Khwajagi Amkanagi",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Custodian of the Ahrari Naqshbandi silsila in Transoxiana and direct initiator of Khwaja Baqi Billah.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Khwaja Muhammad Amkanagi",
+    "originalScriptName": "خواجه محمد امکنگی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Muhammad Hashim Kishmi, Zubdat al-maqamat",
+      "Badr al-Din Sirhindi, Hadarat al-quds",
+      "Khwaja Muhammad Baqi Billah, Kulliyat-i Baqi Billah"
+    ],
+    "regionSlug": "samarkand",
+    "residenceCenters": [
+      "Amkana (near Shahrisabz and Samarkand)"
+    ],
+    "shortSummary": "Sixteenth-century Naqshbandi custodian in Amkana near Samarkand who commissioned Khwaja Baqi Billah's mission to Delhi.",
+    "slug": "khwaja-muhammad-amkanagi",
+    "teachingCenters": [
+      "Amkana",
+      "Shahrisabz-Samarkand region"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "contemplation-dhikr",
+      "muraqabah-meditative-vigilance",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Received the Ahrari Naqshbandi transmission directly from his father, Khwaja Darwish Muhammad.",
+      "Authorized Khwaja Baqi Billah in Transoxiana to propagate the Naqshbandi path in Hindustan."
+    ],
+    "transmissionRoleLabel": "Custodian of the Ahrari Naqshbandi Silsila and Preceptor of Khwaja Baqi Billah",
+    "verificationStatus": "verified"
+  }
+]

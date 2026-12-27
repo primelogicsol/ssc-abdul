@@ -1,0 +1,1230 @@
+[
+  {
+    "alternateNames": [
+      "Mulla Sadra",
+      "Sadr al-Mutaʾallihin",
+      "Akhund Mulla Sadra",
+      "Sadr al-Din Shirazi"
+    ],
+    "archiveId": "SSC-MPA-0230",
+    "biography": "Born in Shiraz and trained in Isfahan under Mir Damad, Mulla Sadra forged al-Hikma al-Mutaʿaliya, integrating demonstrative philosophy, Qur'anic exegesis, and direct contemplative unveiling.",
+    "birthPlace": "Shiraz, Safavid Iran",
+    "birthYear": 1571,
+    "birthYearApprox": true,
+    "burialLocation": "Basra, Iraq",
+    "chronologyNote": "Born c. 1571–1572 CE (979–980 AH) in Shiraz; died c. 1635 or 1640 CE in Basra while performing his seventh pilgrimage to Mecca.",
+    "civilizationalImpacts": [
+      "Reoriented post-classical Islamic philosophy in Iran and South Asia around existential metaphysics.",
+      "Harmonized Akbarian mystical ontology and Illuminationist epistemology within Twelver Shiʿi seminaries.",
+      "Established the intellectual foundation for modern Iranian hikmat and seminary gnosis (ʿirfan)."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1640,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Asalat al-wujud (primacy of existence)",
+      "Harakat-i jawhariyya (substantial motion)",
+      "Tashkik al-wujud (gradation of being)",
+      "Al-Hikma al-Mutaʿaliya (Transcendent Philosophy)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph and Classical Consensus",
+          "genre": "Philosophical-Mystical Summa",
+          "note": "Monumental four-part metaphysical synthesis structured around four spiritual journeys of the seeker between creation and the Real.",
+          "originalTitle": "الحكمة المتعالية في الأسفار العقلية الأربعة",
+          "title": "Al-Hikma al-Mutaʿaliya fi al-Asfar al-ʿAqliyya al-Arbaʿa"
+        },
+        {
+          "attributionStatus": "Classical Consensus",
+          "genre": "Polemical & Spiritual Treatise",
+          "note": "Critique of antinomian and superficial claimants to Sufism alongside a defense of authentic inner purification and gnosis.",
+          "originalTitle": "كسر أصنام الجاهلية",
+          "title": "Kasr Asnam al-Jahiliyya"
+        },
+        {
+          "attributionStatus": "Classical Consensus",
+          "genre": "Persian Ethical-Mystical Treatise",
+          "note": "Autobiographical and ethical Persian critique of exoteric literalism that blocks self-knowledge and spiritual unveiling.",
+          "originalTitle": "سه اصل",
+          "title": "Sih Asl"
+        }
+      ],
+      "civilizationalInfluence": "Mulla Sadra's Transcendent Philosophy became the dominant metaphysical paradigm in Persianate seminaries from the late Safavid through Qajar and contemporary eras, shaping figures such as Hadi Sabzawari and Muhammad Husayn Tabatabaʾi, while also entering North Indian madrasa curricula through commentaries on his Sharh Hidayat al-Hikma.",
+      "contemporaryRelevance": "Studied globally in comparative metaphysics, consciousness studies, and Islamic philosophy for his dynamic process ontology of substantial motion, knowledge by presence, and integration of rational proof with contemplative practice.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autobiographical and Biographical Consensus",
+          "name": "Mulla Muhsin Fayz Kashani",
+          "relationship": "Principal Disciple and Son-in-Law",
+          "slug": "muhsin-fayz-kashani"
+        },
+        {
+          "evidenceType": "Biographical Consensus",
+          "name": "ʿAbd al-Razzaq Lahiji",
+          "relationship": "Principal Disciple and Son-in-Law",
+          "slug": "abd-al-razzaq-lahiji"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians debate the exact year of his death (1635/1045 AH per his grandson's note versus the conventional 1640/1050 AH) and whether his critique in Kasr Asnam al-Jahiliyya targeted institutional tariqa Sufism broadly or specifically antinomian populist dervishes.",
+        "historicalEvidence": "Autograph manuscripts, dated colophons, endowments connected to the Khan Madrasa of Shiraz built by Allahverdi Khan, and autobiographical passages in the Asfar and Sih Asl securely establish his studies in Isfahan, retreat at Kahak, and teaching career in Shiraz.",
+        "philosophicalCommentary": "Sadra revolutionized post-Avicennan thought by reversing Suhrawardi's primacy of quiddity in favor of the primacy and modulated unity of existence (wujud), providing philosophical demonstration for Ibn ʿArabi's mystical insights.",
+        "traditionalNarrative": "Seminary hagiography venerates him as Sadr al-Mutaʾallihin, emphasizing his seven barefoot pilgrimages to Mecca and visionary inspirations received during ascetic seclusion in Kahak."
+      },
+      "extendedBiography": "Sadr al-Din Muhammad Shirazi, known as Mulla Sadra and titled Sadr al-Mutaʾallihin, was born in Shiraz and studied rational and scriptural sciences in Isfahan under Mir Damad and Shaykh Bahaʾi. Facing opposition from literalist scholars over his metaphysical doctrines, he withdrew to Kahak near Qom for years of ascetic discipline and contemplative retreat.\n\nReturning to Shiraz to teach at the Khan Madrasa, he composed his magnum opus al-Asfar al-Arbaʿa, framing philosophy around four spiritual journeys of the intellect and soul. While critiquing antinomian pseudo-Sufis in Kasr Asnam al-Jahiliyya and Sih Asl, he championed authentic gnosis (ʿirfan) grounded in Ibn ʿArabi's ontology, dying in Basra during his seventh pilgrimage to Mecca.",
+      "historicalControversies": "Sadra faced stiff opposition from Safavid literalist jurists for upholding Ibn ʿArabi's unity of being, bodily resurrection via the imaginal body, and the ultimate cessation of chastisement, while simultaneously engaging in sharp polemics against unlearned populist Sufis.",
+      "majorTeachings": [
+        "Existence (wujud) is the sole foundational reality, modulated by degrees of ontological intensity from contingency to the Pure Light of God.",
+        "All corporeal and psychic reality undergoes continuous substantial motion (harakat-i jawhariyya), enabling the soul to evolve from materiality into pure intellect.",
+        "True philosophy requires the union of demonstrative reasoning (burhan), scriptural revelation (qurʾan), and mystical unveiling (ʿirfan)."
+      ],
+      "manuscriptsTextualHeritage": "A remarkably rich corpus of autograph manuscripts and early Safavid copies survives in Iranian collections (Tehran University, Majlis, Marʿashi Najafi, and Astan-i Quds libraries), forming the basis for critical editions produced by the Sadra Islamic Philosophy Research Institute.",
+      "philosophicalContributions": [
+        "Formulated the doctrine of substantial motion (harakat-i jawhariyya), explaining how the human soul is bodily in origination and spiritual in survival (jismaniyyat al-huduth wa-ruhaniyyat al-baqaʾ).",
+        "Developed the thesis of the unity of the knower and the known (ittihad al-ʿaqil wa-l-maʿqul) and primacy of modulated existence (asalat wa-tashkik al-wujud)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mulla Sadra, al-Hikma al-Mutaʿaliya fi al-Asfar al-ʿAqliyya al-Arbaʿa, 9 vols., ed. Rida Lutfi et al. (Beirut/Qom, 1981).",
+          "note": "Primary philosophical-mystical summa containing autobiographical preface.",
+          "sourceType": "Authored Philosophical Summa"
+        },
+        {
+          "citation": "Mulla Sadra, Risala-yi Sih Asl, ed. Seyyed Hossein Nasr (Tehran: Tehran University Press, 1961).",
+          "note": "Persian treatise defending contemplative self-knowledge against exoteric polemicists.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Mulla Sadra, Kasr Asnam al-Jahiliyya, ed. Muhammad Taqi Danishpazhuh (Tehran, 1962).",
+          "note": "Key primary text distinguishing authentic gnosis from antinomian pseudo-mysticism.",
+          "sourceType": "Authored Polemical Treatise"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Sajjad H. Rizvi",
+          "publication": "Routledge",
+          "title": "Mulla Sadra and Metaphysics: Modulation of Being",
+          "year": "2009"
+        },
+        {
+          "author": "Ibrahim Kalin",
+          "publication": "Oxford University Press",
+          "title": "Knowledge in Later Islamic Philosophy: Mulla Sadra on Existence, Intellect, and Intuition",
+          "year": "2010"
+        },
+        {
+          "author": "Fazlur Rahman",
+          "publication": "SUNY Press",
+          "title": "The Philosophy of Mulla Sadra",
+          "year": "1975"
+        }
+      ],
+      "spiritualPractices": [
+        "Riyadat and extended contemplative retreat (khalwa) practiced during his years of seclusion in Kahak to purify the heart for intellectual illumination.",
+        "Meditative Qur'anic contemplation (tadabbur) and ascetic vigilance (muraqaba) harmonized with obligatory Sharia observance."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical and Biographical Consensus",
+          "name": "Mir Muhammad Baqir Damad (Mir Damad)",
+          "relationship": "Principal Master in Philosophy and Hikmat",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Consensus",
+          "name": "Bahaʾ al-Din al-ʿAmili (Shaykh Bahaʾi)",
+          "relationship": "Teacher in Scriptural Sciences and Spiritual Ethics",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Suhrawardi and Dashtaki Shiraz School -> Mir Damad -> Mulla Sadra -> Fayz Kashani & ʿAbd al-Razzaq Lahiji",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "School of Isfahan & Transcendent Philosophy (Ishraqiyya-Hikmat)"
+        },
+        {
+          "chainSummary": "Ibn ʿArabi -> Sadr al-Din Qunawi -> Dawud Qaysari & Shah Niʿmatullah Wali textual reception -> Mulla Sadra",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbarian Theoretical Gnosis (ʿIrfan-i Nazari)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Sadr al-Mutaʾallihin (Foremost of the Theosophers)",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of al-Hikma al-Mutaʿaliya, transforming the Illuminationist and Avicennan traditions into Transcendent Philosophy.",
+        "isDisputed": false,
+        "role": "School Founder",
+        "slug": "ishraqiyya-hikmat"
+      },
+      {
+        "affiliationNote": "Integrated Ibn ʿArabi's ontology of wujud, Perfect Human, and imaginal realm into systematic Imami metaphysics without formal tariqa affiliation.",
+        "isDisputed": false,
+        "role": "Theoretical Interpreter",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Sadr al-Din Muhammad Shirazi (Mulla Sadra)",
+    "originalScriptName": "صدر الدین محمد شیرازی (ملا صدرا)",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Al-Hikma al-Mutaʿaliya fi al-Asfar al-ʿAqliyya al-Arbaʿa",
+      "Kasr Asnam al-Jahiliyya (Critique of Pseudo-Sufism)",
+      "Sih Asl (Three Principles, in Persian)",
+      "Al-Shawahid al-Rububiyya fi al-Manahij al-Sulukiyya"
+    ],
+    "regionSlug": "shiraz",
+    "residenceCenters": [
+      "Shiraz",
+      "Isfahan",
+      "Kahak (Qom)"
+    ],
+    "shortSummary": "Safavid philosopher-mystic who founded Transcendent Philosophy, uniting Akbarian gnosis and Ishraqi metaphysics.",
+    "slug": "mulla-sadra-shirazi",
+    "teachingCenters": [
+      "Shiraz (Khan Madrasa)",
+      "Qom"
+    ],
+    "themes": [
+      "ontology-metaphysics",
+      "unity-of-being",
+      "ishraqi-illuminationism",
+      "philosophy-mystical-thought",
+      "quranic-esoteric-exegesis"
+    ],
+    "transmissionNotes": [
+      "Studied under Mir Damad and Shaykh Bahaʾi in Safavid Isfahan before retreating to Kahak.",
+      "Transmitted his philosophical-mystical synthesis to Fayz Kashani and ʿAbd al-Razzaq Lahiji."
+    ],
+    "transmissionRoleLabel": "Founder of Transcendent Philosophy (al-Hikma al-Mutaʿaliya)",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Fayyaz Lahiji",
+      "Mulla ʿAbd al-Razzaq Lahiji"
+    ],
+    "archiveId": "SSC-MPA-0231",
+    "biography": "Son-in-law and disciple of Mulla Sadra, ʿAbd al-Razzaq Lahiji taught in Qom, crafting an influential Persian synthesis of philosophical theology and Sufi spiritual stations.",
+    "birthPlace": "Lahijan or Qom, Safavid Iran",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Qom, Iran",
+    "chronologyNote": "Birth date unrecorded in Safavid sources; active across mid-seventeenth-century Qom under Shah ʿAbbas II and died in 1661–1662 CE (1072 AH).",
+    "civilizationalImpacts": [
+      "Made post-Avicennan theology and Sufi ethics accessible in lucid Persian prose through Gawhar-i Murad.",
+      "Preserved contemplative philosophy within Qom's seminary milieu during seventeenth-century polemics."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1662,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Harmony of hikmat, kalam, and tasawwuf",
+      "Maqamat of spiritual wayfaring (suluk)",
+      "Theological epistemology of divine unity"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Classical Consensus",
+          "genre": "Persian Theological-Mystical Treatise",
+          "note": "Dedicated to Shah ʿAbbas II; culminates in an explicit exposition of Sufi wayfaring and spiritual stations as the peak of human perfection.",
+          "originalTitle": "گوهر مراد",
+          "title": "Gawhar-i Murad"
+        },
+        {
+          "attributionStatus": "Classical Consensus",
+          "genre": "Philosophical Kalam Commentary",
+          "note": "Extensive Arabic commentary on Nasir al-Din Tusi's Tajrid al-Iʿtiqad, widely taught in Iranian seminaries.",
+          "originalTitle": "شوارق الإلهام في شرح تجريد الكلام",
+          "title": "Shawariq al-Ilham fi Sharh Tajrid al-Kalam"
+        },
+        {
+          "attributionStatus": "Classical Consensus",
+          "genre": "Persian Mystical Poetry",
+          "note": "Collection of ghazals and qasidas composed under the pen name Fayyaz in the Sabk-i Hindi (Indian style).",
+          "originalTitle": "دیوان فیاض لاهیجی",
+          "title": "Diwan-i Fayyaz Lahiji"
+        }
+      ],
+      "civilizationalInfluence": "Lahiji's Shawariq al-Ilham became a staple textbook of rational theology in Shiʿi madrasas, while Gawhar-i Murad offered educated Persian readers a balanced defense of both philosophical inquiry and Sufi spiritual realization during an era of intensifying clerical hostility toward Sufism.",
+      "contemporaryRelevance": "Examined by historians of post-classical Islamic thought for how philosophers navigated religious censorship by harmonizing Avicennan kalam, Illuminationist insight, and mystical ethics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical Consensus",
+          "name": "Qazi Saʿid Qummi",
+          "relationship": "Student in Philosophy and Theology in Qom",
+          "slug": "qazi-said-qummi"
+        },
+        {
+          "evidenceType": "Biographical Consensus",
+          "name": "Mirza Hasan Lahiji",
+          "relationship": "Son and Philosophical Successor in Qom",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate whether Lahiji's adherence to Avicennan and Suhrawardian positions over Mulla Sadra's innovations in Shawariq al-Ilham reflects genuine philosophical disagreement or prudent dissimulation (taqiyya) amid anti-Sadrian clerical pressure.",
+        "historicalEvidence": "Safavid literary anthologies such as Nasrabadi's Tadhkira, dated manuscripts of Gawhar-i Murad dedicated to Shah ʿAbbas II, and records of his teaching at the Maʿsuma Madrasa in Qom securely document his career and death in 1072/1661–1662.",
+        "philosophicalCommentary": "Lahiji distinguished two valid paths to divine knowledge—the theoretical method of the philosophers (hukamaʾ) and the ascetic-experiential method of the Sufis—arguing in Gawhar-i Murad that inner purification yields a direct certainty surpassing discursive proof alone.",
+        "traditionalNarrative": "Remembered alongside his brother-in-law Fayz Kashani as one of the two wings transmitting Mulla Sadra's intellectual legacy, honored by Sadra himself with the sobriquet Fayyaz ('the Effusive')."
+      },
+      "extendedBiography": "ʿAbd al-Razzaq ibn ʿAli Lahiji, descended from a family of Lahijan, became one of the two foremost disciples and sons-in-law of Mulla Sadra, who conferred upon him the pen name Fayyaz. Settling in Qom, he taught philosophy and theology at the Maʿsuma Madrasa, training scholars such as his son Hasan Lahiji and Qazi Saʿid Qummi.\n\nIn his Arabic commentary Shawariq al-Ilham, Lahiji cautiously framed metaphysics through Avicennan and Tusi's kalam amidst rising anti-philosophical polemics. Yet in his Persian treatise Gawhar-i Murad, dedicated to Shah ʿAbbas II, and in his mystical Diwan, he affirmed Sufi wayfaring and inner unveiling as the highest realization of theological truth.",
+      "historicalControversies": "Operating in Qom during a mid-seventeenth-century backlash against institutional Sufism and controversial Sadrian doctrines, Lahiji carefully calibrated his Arabic madrasa commentaries while defending classical Sufi spiritual psychology in Persian courtly prose.",
+      "majorTeachings": [
+        "Human perfection requires uniting intellectual knowledge of divine unity with ethical purification of the soul.",
+        "Philosophical demonstration and Sufi contemplative asceticism represent complementary outer and inner paths to the same truth.",
+        "True tawhid culminates beyond conceptual belief in experiential witnessing attained through the stations of spiritual wayfaring."
+      ],
+      "manuscriptsTextualHeritage": "Numerous seventeenth- and eighteenth-century manuscripts of Gawhar-i Murad, Shawariq al-Ilham, Sarmaya-yi Iman, and his Diwan survive across Iranian and Indian libraries, attesting to rapid circulation in both courtly and seminary circles.",
+      "philosophicalContributions": [
+        "Articulated an influential post-Sadrian synthesis of philosophical kalam that mediated between Avicennism, Nasir al-Din Tusi's theology, and Illuminationist ethics.",
+        "Systematized a clear Persian phenomenology of prophecy, imamate, and Sufi spiritual stations (maqamat) in the concluding books of Gawhar-i Murad."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Razzaq Lahiji, Gawhar-i Murad, ed. Zayn al-ʿAbidin Qurbani Lahiji (Tehran: Wizarat-i Farhang wa Irshad-i Islami, 1993).",
+          "note": "Primary Persian summa reconciling theology, philosophy, and Sufism.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Muhammad Tahir Nasrabadi, Tadhkira-yi Nasrabadi, ed. Wahid Dastgirdi (Tehran, 1938).",
+          "note": "Contemporary Safavid biographical notice documenting Lahiji's life, poetry, and circle in Qom.",
+          "sourceType": "Contemporary Biographical Anthology"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Sajjad H. Rizvi",
+          "publication": "Encyclopaedia Iranica",
+          "title": "Lāhiji, ʿAbd-al-Razzāq",
+          "year": "2012"
+        },
+        {
+          "author": "Henry Corbin",
+          "publication": "Kegan Paul International",
+          "title": "History of Islamic Philosophy",
+          "year": "1993"
+        },
+        {
+          "author": "Leonard Lewisohn",
+          "publication": "I.B. Tauris",
+          "title": "Sufism and Theology in the Safavid Period (in The Heritage of Sufism, Vol. III)",
+          "year": "1999"
+        }
+      ],
+      "spiritualPractices": [
+        "Tazkiyat al-nafs (ethical purification of the soul) structured through classical Sufi stations of repentance, patience, trust, and love.",
+        "Contemplative poetic composition (ghazal) used as a vehicle for expressing metaphysical longing and spiritual detachment."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical and Biographical Consensus",
+          "name": "Sadr al-Din Muhammad Shirazi (Mulla Sadra)",
+          "relationship": "Principal Master in Philosophy and Father-in-Law",
+          "slug": "mulla-sadra-shirazi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mir Damad -> Mulla Sadra -> ʿAbd al-Razzaq Lahiji -> Hasan Lahiji & Qazi Saʿid Qummi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qom Circle of Post-Sadrian Hikmat (Ishraqiyya-Hikmat)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Fayyaz (The Effusive Sage)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal transmitter of Mulla Sadra's philosophical circle in Qom, harmonizing Avicennan kalam, Illuminationist thought, and Sufi ethics.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "ishraqiyya-hikmat"
+      }
+    ],
+    "name": "ʿAbd al-Razzaq Lahiji",
+    "originalScriptName": "عبدالرزاق لاهیجی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Gawhar-i Murad (Persian Summa of Theology and Sufism)",
+      "Shawariq al-Ilham fi Sharh Tajrid al-Kalam",
+      "Diwan-i Fayyaz Lahiji (Persian Mystical Poetry)"
+    ],
+    "regionSlug": "isfahan",
+    "residenceCenters": [
+      "Qom",
+      "Shiraz",
+      "Isfahan"
+    ],
+    "shortSummary": "Safavid philosopher, theologian, and Persian poet of Qom who reconciled philosophical theology, Sadrian wisdom, and Sufi ethics.",
+    "slug": "abd-al-razzaq-lahiji",
+    "teachingCenters": [
+      "Qom (Maʿsuma Madrasa)"
+    ],
+    "themes": [
+      "theology-kalam",
+      "philosophy-mystical-thought",
+      "maqamat-ahwal",
+      "tazkiyah-purification",
+      "poetry-artistic-expression"
+    ],
+    "transmissionNotes": [
+      "Studied directly under Mulla Sadra in Shiraz and Qom, receiving the honorific title Fayyaz.",
+      "Taught Qazi Saʿid Qummi and anchored philosophical-mystical instruction in Safavid Qom."
+    ],
+    "transmissionRoleLabel": "Qom Transmitter of Sadrian Wisdom & Philosophical Kalam",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Fayz Kashani",
+      "Mulla Muhsin Kashani",
+      "Muhammad ibn Shah Murtada Kashani"
+    ],
+    "archiveId": "SSC-MPA-0232",
+    "biography": "Disciple and son-in-law of Mulla Sadra, Muhsin Fayz Kashani bridged hadith scholarship, Qur'anic exegesis, and ʿirfan, recasting al-Ghazali's Ihyaʾ within Twelver Shiʿi devotional and ethical life.",
+    "birthPlace": "Kashan, Safavid Iran",
+    "birthYear": 1598,
+    "birthYearApprox": false,
+    "burialLocation": "Kashan, Iran",
+    "chronologyNote": "Born 1598 CE (1007 AH) in Kashan; died 1680 CE (1091 AH) in Kashan after serving both in his hometown and intermittently as Friday prayer leader in Isfahan under Shah ʿAbbas II.",
+    "civilizationalImpacts": [
+      "Naturalized al-Ghazali's ethical-mystical pedagogy in Shiʿi piety through al-Mahajjat al-Baydaʾ.",
+      "Anchored Akbarian metaphysics within Imami scriptural exegesis via Kalimat-i Maknuna and Tafsir al-Safi."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1680,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Imami recasting of Ghazalian spiritual ethics",
+      "Akbarian cosmology of the Perfect Human",
+      "Esoteric hermeneutics of hadith and Qur'an",
+      "Synthesis of zahir piety and batin gnosis"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph and Classical Consensus",
+          "genre": "Ethical-Mystical Compendium",
+          "note": "Monumental Imami recension of al-Ghazali's Ihyaʾ ʿUlum al-Din replacing Sunni hadith materials with authenticated narrations from the Ahl al-Bayt.",
+          "originalTitle": "المحجة البيضاء في تهذيب الإحياء",
+          "title": "Al-Mahajjat al-Baydaʾ fi Tahdhib al-Ihyaʾ"
+        },
+        {
+          "attributionStatus": "Autograph and Classical Consensus",
+          "genre": "Gnostic Metaphysical Treatise",
+          "note": "Bilingual Arabic-Persian treatise of one hundred chapters integrating Ibn ʿArabi's metaphysics of wujud and wilayah with sayings of the Twelve Imams.",
+          "originalTitle": "كلمات مكنونة من علوم أهل الحكمة والمعرفة",
+          "title": "Kalimat-i Maknuna min ʿUlum Ahl al-Hikma wa-l-Maʿrifa"
+        },
+        {
+          "attributionStatus": "Classical Consensus",
+          "genre": "Qur'anic Exegesis",
+          "note": "Influential Qur'anic commentary rooted in Imami traditions that acknowledges layered esoteric meanings (batin) beneath the literal text.",
+          "originalTitle": "الصافي في تفسير كلام الله الوافي",
+          "title": "Al-Safi fi Tafsir Kalam Allah al-Wafi"
+        }
+      ],
+      "civilizationalInfluence": "Fayz Kashani remains one of the towering figures of Imami intellectual history; his al-Wafi became one of the major late hadith compilations, while al-Mahajjat al-Baydaʾ and Kalimat-i Maknuna permanently embedded Ghazalian moral psychology and Akbarian-Sadrian gnosis into Shiʿi seminary spirituality (akhlaq wa-ʿirfan).",
+      "contemporaryRelevance": "Widely studied in contemporary Islamic ethics, inter-sectarian intellectual exchange, and Akbarian studies for demonstrating constructive engagement between Sunni Ghazalian/Akbarian spirituality and Twelver Imami tradition.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical and Ijaza Consensus",
+          "name": "Qazi Saʿid Qummi",
+          "relationship": "Disciple in Hadith and Esoteric Gnosis in Kashan",
+          "slug": "qazi-said-qummi"
+        },
+        {
+          "evidenceType": "Biographical Consensus",
+          "name": "Muhammad ʿAlam al-Huda Kashani",
+          "relationship": "Son, Student, and Literary Custodian",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians examine his evolving attitude toward public Sufi orders: while defending inner gnosis and classical Sufi masters, late treatises such as Sharh-i Sadr express disillusionment with populist dervish groups and rigid exoteric jurists alike.",
+        "historicalEvidence": "Fayz Kashani's own autobiographical bibliobibliographies (Fihrist books and Sharh-i Sadr), surviving autographs in Kashan and Tehran, and court correspondence with Shah ʿAbbas II provide unusually detailed documentation of his life and chronology.",
+        "philosophicalCommentary": "By identifying Ibn ʿArabi's Perfect Human (al-insan al-kamil) and Seal of Sainthood with the cosmic wilayah of the Prophet and Twelve Imams, Fayz bridged Akbarian ontology and Akhbari scriptural devotion.",
+        "traditionalNarrative": "Revered in Kashan where his tomb remains a site of scholarly visitation, and celebrated alongside Lahiji as co-heir to Mulla Sadra's circle."
+      },
+      "extendedBiography": "Muhammad ibn Shah Murtada, known as Mulla Muhsin Fayz Kashani, was born in Kashan and studied hadith, jurisprudence, and philosophy under Shaykh Bahaʾi, Mir Damad, and Mulla Sadra. Marrying Sadra's daughter and studying under him for years in Qom and Shiraz, he received the title Fayz before returning to Kashan to teach and write.\n\nAuthoring over a hundred works and a Persian Diwan, Fayz Kashani united Imami scriptural tradition with Akbarian ontology and Sadrian wisdom. In Kalimat-i Maknuna he articulated divine manifestation and wilayah through sayings of the Imams, while his celebrated al-Mahajjat al-Baydaʾ recast al-Ghazali's Ihyaʾ ʿUlum al-Din within Twelver Shiʿi law and spiritual ethics.",
+      "historicalControversies": "Fayz Kashani came under attack from anti-Sufi clerics in Isfahan for defending Ibn ʿArabi, engaging al-Ghazali, and upholding metaphysical doctrines on universal mercy, prompting his candid autobiographical defense in Sharh-i Sadr and Muhakama bayn al-Mutasawwifa wa-Ghayrihim.",
+      "majorTeachings": [
+        "Authentic scriptural knowledge of the Qur'an and hadith of the Imams unfolds in outer legal observance and inner gnostic unveiling.",
+        "Purification of the heart from spiritual vices is indispensable before metaphysical truths can be realized.",
+        "The Muhammadan Reality and Imami wilayah constitute the cosmic axis of divine self-disclosure (tajalli)."
+      ],
+      "manuscriptsTextualHeritage": "Fayz Kashani compiled precise dated catalogs of his over 120 works; numerous autograph manuscripts and author-collated copies are preserved in the Marʿashi Najafi, Majlis, and Kashan libraries.",
+      "philosophicalContributions": [
+        "Synthesized Akhbari scriptural epistemology with Sadrian-Akbarian metaphysics, showing how demonstrative wisdom and Prophetic-Imami traditions illuminate one another.",
+        "Reconstructed Ghazalian spiritual psychology within an Imami legal and theological framework in al-Mahajjat al-Baydaʾ."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhsin Fayz Kashani, al-Mahajjat al-Baydaʾ fi Tahdhib al-Ihyaʾ, 8 vols., ed. ʿAli Akbar al-Ghaffari (Qom, 1960).",
+          "note": "Masterwork integrating Ghazalian spiritual ethics into Twelver hadith and jurisprudence.",
+          "sourceType": "Authored Compendium"
+        },
+        {
+          "citation": "Muhsin Fayz Kashani, Kalimat-i Maknuna, ed. Sadiq Hasanzada (Qom, 2007).",
+          "note": "Core gnostic treatise uniting Akbarian ontology with Imami traditions.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Muhsin Fayz Kashani, Sharh-i Sadr, ed. Muhsin Naji Nasrabadi (Tehran, 2000).",
+          "note": "Autobiographical reflection written in 1065/1654 detailing his teachers, spiritual trials, and scholarly mission.",
+          "sourceType": "Autobiographical Treatise"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "William C. Chittick",
+          "publication": "Encyclopaedia Iranica",
+          "title": "Moḥsen Fayż Kāšāni",
+          "year": "1999"
+        },
+        {
+          "author": "Todd Lawson",
+          "publication": "I.B. Tauris",
+          "title": "The Hidden Words of Fayz Kashani (in Iran: Questions et Connaissances)",
+          "year": "2002"
+        },
+        {
+          "author": "Rasoul Rasoulipour",
+          "publication": "Oxford University Press / Journal of Shi'a Islamic Studies",
+          "title": "Mulla Muhsin Fayd Kashani and Mystical Ethics in Safavid Iran",
+          "year": "2011"
+        }
+      ],
+      "spiritualPractices": [
+        "Methodical self-examination (muhasaba) and ethical purification of the heart modeled on his Imami adaptation of the Ihyaʾ.",
+        "Contemplative recitation of the Qur'an and supplications of the Ahl al-Bayt combined with meditative vigilance (muraqaba)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Consensus",
+          "name": "Sadr al-Din Muhammad Shirazi (Mulla Sadra)",
+          "relationship": "Principal Master in Hikmat and Gnosis; Father-in-Law",
+          "slug": "mulla-sadra-shirazi"
+        },
+        {
+          "evidenceType": "Autobiographical Consensus",
+          "name": "Bahaʾ al-Din al-ʿAmili (Shaykh Bahaʾi)",
+          "relationship": "Teacher in Hadith and Jurisprudence in Isfahan",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh Bahaʾi & Mir Damad -> Mulla Sadra -> Muhsin Fayz Kashani -> Qazi Saʿid Qummi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Sadrian Gnosis and Imami Hadith-ʿIrfan Synthesis (Ishraqiyya-Hikmat)"
+        },
+        {
+          "chainSummary": "Ibn ʿArabi -> Qunawi & Haydar Amuli textual synthesis -> Mulla Sadra -> Muhsin Fayz Kashani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Imami Reception of Akbarian Metaphysics (Akbariyya)"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Mulla Muhsin Fayz",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal disciple and son-in-law of Mulla Sadra who transmitted Transcendent Philosophy within Imami scriptural scholarship.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "ishraqiyya-hikmat"
+      },
+      {
+        "affiliationNote": "Synthesized Ibn ʿArabi's metaphysics of divine manifestation and the Perfect Human with Imami traditions in Kalimat-i Maknuna.",
+        "isDisputed": false,
+        "role": "Theoretical Synthesizer",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Mulla Muhsin Fayz Kashani",
+    "originalScriptName": "ملا محسن فیض کاشانی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Al-Mahajjat al-Baydaʾ fi Tahdhib al-Ihyaʾ",
+      "Kalimat-i Maknuna min ʿUlum Ahl al-Hikma wa-l-Maʿrifa",
+      "Al-Safi fi Tafsir Kalam Allah al-Wafi"
+    ],
+    "regionSlug": "isfahan",
+    "residenceCenters": [
+      "Kashan",
+      "Isfahan",
+      "Shiraz",
+      "Qom"
+    ],
+    "shortSummary": "Safavid scholar and Sadrian gnostic who integrated Ghazalian spiritual ethics and Akbarian metaphysics into Imami tradition.",
+    "slug": "muhsin-fayz-kashani",
+    "teachingCenters": [
+      "Kashan (Fayziyya Madrasa)",
+      "Isfahan"
+    ],
+    "themes": [
+      "hadith-prophetic-piety",
+      "quranic-esoteric-exegesis",
+      "unity-of-being",
+      "tazkiyah-purification",
+      "wilayah-sainthood"
+    ],
+    "transmissionNotes": [
+      "Studied eight years with Mulla Sadra in Qom and Shiraz, receiving the sobriquet Fayz.",
+      "Transmitted Sadrian gnosis and Imami hadith synthesis to Qazi Saʿid Qummi in Kashan."
+    ],
+    "transmissionRoleLabel": "Harmonizer of Sadrian Gnosis, Ghazalian Ethics & Imami Tradition",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Muhammad Saʿid Qummi",
+      "Hakim-i Kuchak",
+      "Qadi Saʿid Qummi"
+    ],
+    "archiveId": "SSC-MPA-0233",
+    "biography": "Personal physician to Safavid monarchs and judge of Qom, Qazi Saʿid Qummi developed a distinctive apophatic metaphysics and symbolic taʾwil connecting Neoplatonic contemplation with Imami esotericism.",
+    "birthPlace": "Qom, Safavid Iran",
+    "birthYear": 1639,
+    "birthYearApprox": false,
+    "burialLocation": "Qom, Iran",
+    "chronologyNote": "Born 1639 CE (1049 AH) in Qom; died 1696 CE (1107 AH) in Qom after serving under Shah ʿAbbas II, Shah Sulayman, and briefly under Shah Sultan Husayn.",
+    "civilizationalImpacts": [
+      "Formulated one of the deepest symbolic interpretations of Islamic ritual and sacred architecture in Qom.",
+      "Bridged late Safavid medical science, Neoplatonic negative theology, and Imami gnostic commentary."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1696,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Apophatic theology (tanzih) of the Divine Essence",
+      "Taʾwil and symbolic hermeneutics of ritual",
+      "Imaginal world (ʿalam al-mithal) and subtle body"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph and Classical Consensus",
+          "genre": "Esoteric Hadith Commentary",
+          "note": "Three-volume philosophical and gnostic commentary on Shaykh al-Saduq's Kitab al-Tawhid expounding apophatic theology.",
+          "originalTitle": "شرح توحيد الصدوق",
+          "title": "Sharh Tawhid al-Saduq"
+        },
+        {
+          "attributionStatus": "Classical Consensus",
+          "genre": "Symbolic Hermeneutics of Ritual",
+          "note": "Esoteric treatise unveiling the inner cosmic and spiritual correspondences of ritual purity, prayer, fasting, and pilgrimage to the Kaʿba.",
+          "originalTitle": "أسرار العبادات وحقيقة الصلاة",
+          "title": "Asrar al-ʿIbadat wa-Haqiqat al-Salat"
+        },
+        {
+          "attributionStatus": "Autograph and Classical Consensus",
+          "genre": "Philosophical-Mystical Collection",
+          "note": "Cycle of treatises (unfinished forty-part project, ten extant) covering divine transcendence, subtle spiritual physiology, and notes on the Theology of Aristotle.",
+          "originalTitle": "الأربعينيات لكشف أنوار القدسيات",
+          "title": "Al-Arbaʿiniyyat li-Kashf Anwar al-Qudsiyyat"
+        }
+      ],
+      "civilizationalInfluence": "Qazi Saʿid Qummi preserved an alternative apophatic school of late Safavid hikmat alongside the Sadrian mainstream, deeply influencing later Qom mystics and attracting extensive twentieth-century philosophical retrieval through the editions and studies of Henry Corbin and Najafquli Habibi.",
+      "contemporaryRelevance": "Central to contemporary scholarship on Islamic Neoplatonism, negative theology, phenomenology of sacred space, and symbolic hermeneutics of ritual worship.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical Notice",
+          "name": "Students of the Qom Hikmat and Medical Circle",
+          "relationship": "Late Safavid Qom Seminary Disciples",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Philosophical historians compare the degree of Qazi Saʿid's dependence on Rajab ʿAli Tabrizi's equivocity of being (ishtirak lafzi al-wujud) versus his creative debt to Suhrawardi and Ibn ʿArabi's doctrine of the imaginal realm (ʿalam al-mithal).",
+        "historicalEvidence": "Dated colophons in his own hand—including compositions written during his confinement at the fortress of Alamut in 1101–1102/1690—and biographical entries by Afandi in Riyad al-ʿUlamaʾ confirm his offices, teachers, and death in Qom in 1107/1696.",
+        "philosophicalCommentary": "By combining Neoplatonic apophaticism (via his glosses on the Arabic Plotinus/Theology of Aristotle) with Suhrawardian light imagery and Imami hadith, Qazi Saʿid constructed a rigorous metaphysics of divine unknowability balanced by sacramental symbolism.",
+        "traditionalNarrative": "Known affectionately in Qom as Hakim-i Kuchak ('the Junior Sage') alongside his elder physician-father Hakim Muhammad Mufid, and remembered as a contemplative sage uniting healing of body and soul."
+      },
+      "extendedBiography": "Muhammad Saʿid ibn Muhammad Mufid, known as Qazi Saʿid Qummi, learned medicine from his father in Qom before studying philosophy and gnosis under Rajab ʿAli Tabrizi, Fayz Kashani, and ʿAbd al-Razzaq Lahiji. Serving as judge of Qom and court physician to Shah ʿAbbas II and Shah Sulayman, he briefly suffered political imprisonment at Alamut late in life.\n\nDeparting from Sadrian univocity of being, Qazi Saʿid drew on Tabrizi and the Theology of Aristotle to articulate a rigorous apophatic theology situating the Divine Essence beyond creaturely existence. In Sharh Tawhid al-Saduq and Asrar al-ʿIbadat, he developed a profound symbolic hermeneutics (taʾwil) reading prayer, fasting, and the Kaʿba as inner stations of contemplative ascent.",
+      "historicalControversies": "His brief imprisonment at Alamut early in the reign of Shah Sultan Husayn reflected late Safavid court factionalism and growing clerical suspicion toward court philosophers and esotericists.",
+      "majorTeachings": [
+        "The Divine Essence transcends both existence and non-existence as conceived by human intellect, approachable only through apophatic negation (tanzih) and revealed names.",
+        "Every outward act of ritual worship (ʿibada) possesses an inner spiritual archetype (batin) corresponding to cosmic hierarchy and the heart's ascent.",
+        "Through contemplative detachment, the soul activates its subtle imaginal faculty to perceive supersensible realities beyond the physical cosmos."
+      ],
+      "manuscriptsTextualHeritage": "Autograph and early copies of Sharh Tawhid al-Saduq, al-Arbaʿiniyyat, Kalid-i Bihisht, and Taʿliqat ʿala Uthulujiya survive in Qom and Tehran libraries and have been published in modern critical editions in Iran.",
+      "philosophicalContributions": [
+        "Articulated the most systematic late Safavid statement of apophatic theology and equivocity of wujud, drawing directly on the Arabic Theology of Aristotle.",
+        "Developed an original phenomenology of sacred space, temporal cycles, and geometric temple symbolism in his esoteric analysis of the Kaʿba and prayer."
+      ],
+      "primarySources": [
+        {
+          "citation": "Qazi Saʿid Qummi, Sharh Tawhid al-Saduq, 3 vols., ed. Najafquli Habibi (Tehran: Wizarat-i Farhang wa Irshad-i Islami, 1994).",
+          "note": "Monumental esoteric and apophatic commentary on Imami traditions of divine unity.",
+          "sourceType": "Authored Commentary"
+        },
+        {
+          "citation": "Qazi Saʿid Qummi, al-Arbaʿiniyyat li-Kashf Anwar al-Qudsiyyat, ed. Najafquli Habibi (Tehran: Miras-i Maktub, 2002).",
+          "note": "Collection of ten extant treatises including dated Alamut prison colophons and Neoplatonic glosses.",
+          "sourceType": "Authored Treatise Collection"
+        },
+        {
+          "citation": "Mirza ʿAbd Allah Afandi Isfahani, Riyad al-ʿUlamaʾ wa-Hiyad al-Fudalaʾ, 6 vols. (Qom, 1981).",
+          "note": "Near-contemporary Safavid biographical dictionary documenting Qazi Saʿid's life and works.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Henry Corbin",
+          "publication": "Gallimard",
+          "title": "En Islam iranien: Aspects spirituels et philosophiques, Vol. IV (L'École d'Ispahan)",
+          "year": "1972"
+        },
+        {
+          "author": "Sajjad H. Rizvi",
+          "publication": "Brill / Oriens",
+          "title": "Whatever Happened to the School of Isfahan? Philosophy in 18th-Century Iran (including Qazi Saʿid Qummi and Rajab ʿAli Tabrizi)",
+          "year": "2011"
+        },
+        {
+          "author": "Christian Jambet",
+          "publication": "Verdier",
+          "title": "Se rendre immortel, suivi du Traité de la résurrection de Mollâ Sadrâ et études sur Qâzî Sa'îd Qommî",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative performance of canonical prayer (salat) and fasting experienced through inward symbolic presence (hudur al-qalb).",
+        "Apophatic meditation stripping conceptual idols from the intellect to attain silent awe before divine transcendence."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical and Biographical Consensus",
+          "name": "Mulla Rajab ʿAli Tabrizi",
+          "relationship": "Principal Master in Apophatic Philosophy in Isfahan",
+          "slug": null
+        },
+        {
+          "evidenceType": "Ijaza and Biographical Consensus",
+          "name": "Mulla Muhsin Fayz Kashani",
+          "relationship": "Master in Hadith and Esoteric Gnosis",
+          "slug": "muhsin-fayz-kashani"
+        },
+        {
+          "evidenceType": "Biographical Consensus",
+          "name": "ʿAbd al-Razzaq Lahiji",
+          "relationship": "Teacher in Philosophy and Theology in Qom",
+          "slug": "abd-al-razzaq-lahiji"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mir Findiriski -> Rajab ʿAli Tabrizi -> Qazi Saʿid Qummi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Apophatic & Neoplatonic Hikmat Lineage (Ishraqiyya-Hikmat)"
+        },
+        {
+          "chainSummary": "Mulla Sadra -> Fayz Kashani & ʿAbd al-Razzaq Lahiji -> Qazi Saʿid Qummi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qom-Kashan Contemplative Exegesis Circle (Ishraqiyya-Hikmat)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Hakim-i Kuchak (The Sage of Qom)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Synthesized the apophatic metaphysics of Rajab ʿAli Tabrizi with Illuminationist symbolism and the Qom-Kashan legacy of Lahiji and Fayz Kashani.",
+        "isDisputed": false,
+        "role": "Mystical Philosopher & Exegete",
+        "slug": "ishraqiyya-hikmat"
+      }
+    ],
+    "name": "Qazi Saʿid Qummi",
+    "originalScriptName": "قاضی سعید قمی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Sharh Tawhid al-Saduq (Esoteric Commentary on Tawhid)",
+      "Asrar al-ʿIbadat wa-Haqiqat al-Salat",
+      "Al-Arbaʿiniyyat li-Kashf Anwar al-Qudsiyyat"
+    ],
+    "regionSlug": "isfahan",
+    "residenceCenters": [
+      "Qom",
+      "Isfahan",
+      "Alamut (brief imprisonment)"
+    ],
+    "shortSummary": "Safavid physician, jurist, and mystical philosopher of Qom renowned for apophatic theology and esoteric symbolic hermeneutics.",
+    "slug": "qazi-said-qummi",
+    "teachingCenters": [
+      "Qom"
+    ],
+    "themes": [
+      "tawhid-divine-unity",
+      "ontology-metaphysics",
+      "ritual-practice",
+      "ishraqi-illuminationism",
+      "sufi-epistemology"
+    ],
+    "transmissionNotes": [
+      "Studied under Rajab ʿAli Tabrizi, Muhsin Fayz Kashani, and ʿAbd al-Razzaq Lahiji.",
+      "Synthesized Tabrizi's apophatic ontology with Sadrian-Ishraqi contemplative exegesis."
+    ],
+    "transmissionRoleLabel": "Expositor of Apophatic Theology & Symbolic Hermeneutics",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sayyid Mir ʿAbd al-Hamid Dakani",
+      "Mir Maʿsum ʿAli Shah Haidarabadi",
+      "Maʿsum ʿAli Shah Hindi"
+    ],
+    "archiveId": "SSC-MPA-0234",
+    "biography": "Dispatched from the Deccan by Rida ʿAli Shah Dakani around 1776, Sayyid Mir ʿAbd al-Hamid Maʿsum ʿAli Shah revitalized the Niʿmatullahiyya in Shiraz, Isfahan, and Kirman before his martyrdom in Kermanshah.",
+    "birthPlace": "Hyderabad / Deccan, India",
+    "birthYear": 1753,
+    "birthYearApprox": true,
+    "burialLocation": "Kermanshah (Qarasu River bank), Iran",
+    "chronologyNote": "Born c. 1753–1754 CE (1167 AH) in the Deccan; arrived in Shiraz c. 1776–1777 CE (1190 AH); executed in Kermanshah in 1797–1798 CE (1212 AH). Not to be confused with late Qajar author Maʿsum ʿAli Shah Shirazi (d. 1926).",
+    "civilizationalImpacts": [
+      "Reintroduced institutional Niʿmatullahi Sufism from Deccani India back into its ancestral Iranian homeland.",
+      "Catalyzed the modern revival of Persianate tariqa Sufism across Zand and early Qajar urban centers."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1797,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Dhikr-i qalbi (remembrance of the heart)",
+      "Wilayah and living Sufi masterhood (piri)",
+      "Ascetic poverty (faqr) and ecstatic love"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Every contemporary branch of the Niʿmatullahi order in Iran and the global diaspora—including the Gunabadi (Sultan ʿAli Shahi), Safi ʿAli Shahi, and Munawwar ʿAli Shahi/Javad Nurbakhsh lineages—traces its unbroken initiatory revival directly to Maʿsum ʿAli Shah Dakani's mission from Hyderabad to Shiraz.",
+      "contemporaryRelevance": "A pivotal case study in transregional Indo-Persian religious circulation, demonstrating how South Asian Deccani shrine networks preserved and repatriated an Iranian Sufi lineage after two centuries of Safavid rupture.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Silsila and Chronicler Consensus",
+          "name": "Nur ʿAli Shah Isfahani",
+          "relationship": "Principal Khalifa and Poet-Successor",
+          "slug": "nur-ali-shah-isfahani"
+        },
+        {
+          "evidenceType": "Silsila and Chronicler Consensus",
+          "name": "Fayz ʿAli Shah Isfahani",
+          "relationship": "Senior Initiate in Shiraz and Father of Nur ʿAli Shah",
+          "slug": null
+        },
+        {
+          "evidenceType": "Silsila and Chronicler Consensus",
+          "name": "Mushtaq ʿAli Shah Kirmani",
+          "relationship": "Prominent Companion-Disciple and Martyred Mystic-Musician",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While Usuli clerical polemicists accused Maʿsum ʿAli Shah's circle of antinomian disregard for legal norms and claims to independent spiritual authority, Niʿmatullahi chronicles portray him as an orthodox Twelver Husayni sayyid restoring inner remembrance (dhikr) within Imami devotion.",
+        "historicalEvidence": "Near-contemporary accounts by Zayn al-ʿAbidin Shirwani (a direct disciple of his successors), early Qajar court chronicles (such as Malcolm's History of Persia), and anti-Sufi tracts from the Bihbahani circle corroborate his arrival from the Deccan, banishment from Shiraz and Isfahan, and execution in Kermanshah in 1212/1797–1798.",
+        "philosophicalCommentary": "Maʿsum ʿAli Shah emphasized practical initiatory transmission (talqin-i dhikr) and the transformative gaze and companionship (suhba) of the living master over scholastic textbook commentary.",
+        "traditionalNarrative": "Venerated in Niʿmatullahi memory as Qutb al-ʿArifin and a martyr of divine love whose execution by drowning in the Qarasu River at Kermanshah sealed the rebirth of Iranian Sufism."
+      },
+      "extendedBiography": "Sayyid Mir ʿAbd al-Hamid, titled Maʿsum ʿAli Shah, was born into a Husayni family in the Indian Deccan, where the Niʿmatullahi order had flourished since leaving Safavid Iran. Commissioned by his master Rida ʿAli Shah Dakani, he arrived in Shiraz around 1776 under Karim Khan Zand to reestablish the order in its Persian homeland.\n\nIn Shiraz he initiated Fayz ʿAli Shah and Nur ʿAli Shah Isfahani, sparking a rapid revival of Niʿmatullahi circles across Isfahan, Kirman, and Mahan. Persecuted and mutilated under ʿAli Murad Khan Zand, he traveled through Herat, India, and Iraq's shrine cities before being arrested and executed in Kermanshah in 1797 at the instigation of the anti-Sufi jurist Aqa Muhammad ʿAli Bihbahani, known as Sufi-kush.",
+      "historicalControversies": "His mass following among urban artisans, poets, and elites provoked fierce opposition from resurgent Usuli Shiʿi jurists—above all Aqa Muhammad ʿAli Bihbahani—and suspicious Zand and early Qajar rulers, culminating in physical mutilation, exile, and execution for alleged heresy.",
+      "majorTeachings": [
+        "Initiatory transmission of silent remembrance of the heart (dhikr-i qalbi) from an authorized master awakens direct inward realization of tawhid.",
+        "Spiritual poverty (faqr) and detachment from worldly status restore the heart's fidelity to Imami wilayah.",
+        "Living companionship (suhba) and ecstatic devotion surpass dry disputational learning in transforming character."
+      ],
+      "manuscriptsTextualHeritage": "Maʿsum ʿAli Shah Dakani left no authenticated independent book-length compositions; his oral teachings, spiritual directives, and biographical record were preserved in the writings of his deputy Nur ʿAli Shah Isfahani, the travel-chronicles of Zayn al-ʿAbidin Shirwani (Riyad al-Siyaha), and the comprehensive Qajar history Taraʾiq al-Haqaʾiq.",
+      "philosophicalContributions": [
+        "Restored the practical epistemology of initiatory heart-remembrance (talqin-i dhikr) and living master-disciple pedagogy in post-Safavid Iran.",
+        "Reconnected Indo-Deccani Akbarian-Niʿmatullahi contemplative culture with Twelver Iranian devotional life."
+      ],
+      "primarySources": [
+        {
+          "citation": "Zayn al-ʿAbidin Shirwani (Mast ʿAli Shah), Riyad al-Siyaha, ed. Asghar Hamid Rabbani (Tehran, 1960).",
+          "note": "Near-contemporary Niʿmatullahi geographical-biographical chronicle detailing Maʿsum ʿAli Shah's mission and martyrdom.",
+          "sourceType": "Primary Sufi Chronicle"
+        },
+        {
+          "citation": "Muhammad Maʿsum Shirazi (Maʿsum ʿAli Shah Naʾib al-Sadr), Taraʾiq al-Haqaʾiq, 3 vols., ed. Muhammad Jaʿfar Mahjub (Tehran, 1960–1966).",
+          "note": "Authoritative archival history of the eighteenth-century Niʿmatullahi revival drawing on order documents and letters.",
+          "sourceType": "Order Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Nasrollah Pourjavady and Peter Lamborn Wilson",
+          "publication": "Imperial Iranian Academy of Philosophy",
+          "title": "Kings of Love: The Poetry and History of the Niʿmatullāhī Sufi Order",
+          "year": "1978"
+        },
+        {
+          "author": "Leonard Lewisohn",
+          "publication": "British Journal of Middle Eastern Studies / I.B. Tauris",
+          "title": "An Introduction to the History of Modern Persian Sufism, Part I: The Niʿmatullāhī Revival",
+          "year": "1998"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Encyclopaedia Iranica",
+          "title": "Maʿṣum-ʿAli Šāh Dakani",
+          "year": "2010"
+        }
+      ],
+      "spiritualPractices": [
+        "Talqin-i dhikr-i qalbi (initiatory instruction in continuous silent remembrance of the heart).",
+        "Itinerant dervish poverty (siyaha wa-faqr) and devotional gatherings centered on Persian mystical poetry."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Silsila and Chronicler Consensus",
+          "name": "Shah Rida ʿAli Dakani",
+          "relationship": "Initiating Niʿmatullahi Qutb in the Deccan",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shah Niʿmatullah Wali -> Deccani Niʿmatullahi Qutbs -> Rida ʿAli Shah Dakani -> Maʿsum ʿAli Shah Dakani -> Nur ʿAli Shah Isfahani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Indo-Iranian Niʿmatullahi Revival Silsila (Nimatullahiyya)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Qutb al-ʿArifin / Shahid-i Rah-i Haqq",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Envoy of the Deccani qutb Rida ʿAli Shah who reestablished the Niʿmatullahi order in late eighteenth-century Iran after two centuries of absence.",
+        "isDisputed": false,
+        "role": "Reviver & Envoy Master",
+        "slug": "nimatullahiyya"
+      }
+    ],
+    "name": "Maʿsum ʿAli Shah Dakani",
+    "originalScriptName": "معصوم‌علی شاه دکنی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Riyad al-Siyaha by Zayn al-ʿAbidin Shirwani",
+      "Bustan al-Siyaha by Zayn al-ʿAbidin Shirwani",
+      "Taraʾiq al-Haqaʾiq by Maʿsum ʿAli Shah Shirazi"
+    ],
+    "regionSlug": "kirman-mahan",
+    "residenceCenters": [
+      "Hyderabad (Deccan)",
+      "Shiraz",
+      "Isfahan",
+      "Kirman & Mahan",
+      "Karbala & Kermanshah"
+    ],
+    "shortSummary": "Deccani Niʿmatullahi master sent from Hyderabad who spearheaded the late eighteenth-century revival of Sufi orders across Iran.",
+    "slug": "masum-ali-shah-dakani",
+    "teachingCenters": [
+      "Shiraz",
+      "Isfahan",
+      "Mahan (Shrine of Shah Niʿmatullah Wali)"
+    ],
+    "themes": [
+      "reform-renewal",
+      "silsila-lineage-transmission",
+      "contemplation-dhikr",
+      "spiritual-authority-shaykhhood",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Initiated and commissioned in the Deccan by Rida ʿAli Shah Dakani to revive Iranian Sufism.",
+      "Initiated Nur ʿAli Shah Isfahani, Fayz ʿAli Shah, and Mushtaq ʿAli Shah in Shiraz."
+    ],
+    "transmissionRoleLabel": "Deccani Reviver of the Iranian Niʿmatullahiyya",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Muhammad ʿAli ibn ʿAbd al-Husayn Isfahani",
+      "Muhammad ʿAli Tuni Isfahani",
+      "Nur ʿAli Shah Awwal"
+    ],
+    "archiveId": "SSC-MPA-0235",
+    "biography": "Born in Isfahan and initiated by Maʿsum ʿAli Shah Dakani, Muhammad ʿAli Nur ʿAli Shah led the Niʿmatullahi revival through charismatic teaching and Persian mystical verse until his death in Mosul.",
+    "birthPlace": "Isfahan, Iran",
+    "birthYear": 1748,
+    "birthYearApprox": true,
+    "burialLocation": "Mosul, Iraq",
+    "chronologyNote": "Born c. 1748–1750 CE (c. 1161–1163 AH) in Isfahan to a scholarly family originally from Tun in Khurasan; died in Mosul in June–July 1797 CE (Dhu al-Hijja 1212 AH).",
+    "civilizationalImpacts": [
+      "Revitalized classical Rumi-inspired Persian mathnawi and ghazal poetry within late eighteenth-century Iran.",
+      "Consolidated the organizational and doctrinal continuity of all modern Iranian Niʿmatullahi branches."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1797,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Wahdat al-wujud in classical Persian verse",
+      "Imami wilayah united with Sufi qutbiyya",
+      "Ecstatic love (ʿishq) and spiritual poverty"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph and Classical Consensus",
+          "genre": "Persian Mystical Mathnawi",
+          "note": "Expansive didactic and ecstatic epic poem modeled on Rumi's Mathnawi, completed in chapters by his successors Rawnaq ʿAli Shah and Nizam ʿAli Shah.",
+          "originalTitle": "جنات الوصال",
+          "title": "Jannat al-Wisal"
+        },
+        {
+          "attributionStatus": "Classical Consensus",
+          "genre": "Persian Lyric Poetry",
+          "note": "Influential collection of ghazals, tarjiʿ-bands, and quatrains celebrating divine unity, intoxication of love, and devotion to ʿAli ibn Abi Talib.",
+          "originalTitle": "دیوان نورعلی شاه اصفهانی",
+          "title": "Diwan-i Nur ʿAli Shah Isfahani"
+        },
+        {
+          "attributionStatus": "Classical Consensus",
+          "genre": "Persian Mystical Prose Treatise",
+          "note": "Prose exposition of the stations of spiritual poverty, remembrance, wilayah, and harmony between Sharia, Tariqa, and Haqiqa.",
+          "originalTitle": "جامع الأسرار",
+          "title": "Jamiʿ al-Asrar"
+        }
+      ],
+      "civilizationalInfluence": "Nur ʿAli Shah provided the literary voice and institutional resilience that ensured the survival of the Niʿmatullahiyya despite the martyrdom of Maʿsum ʿAli Shah and Mushtaq ʿAli Shah; through his deputy Husayn ʿAli Shah Isfahani, he stands as the spiritual ancestor of all nineteenth- and twentieth-century Iranian Niʿmatullahi masters.",
+      "contemporaryRelevance": "His ghazals and mathnawi verses remain actively sung in Persian Sufi dhikr and traditional classical music assemblies, while scholars study his prose treatises for their synthesis of Twelver Imami theology and tariqa authority.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Silsila and Written Ijaza Consensus",
+          "name": "Husayn ʿAli Shah Isfahani",
+          "relationship": "Principal Successor (Qutb) of the Niʿmatullahi Order",
+          "slug": null
+        },
+        {
+          "evidenceType": "Silsila and Biographical Consensus",
+          "name": "Rawnaq ʿAli Shah Kirmani",
+          "relationship": "Close Disciple, Chronicler, and Co-Continuator of Jannat al-Wisal",
+          "slug": null
+        },
+        {
+          "evidenceType": "Silsila and Biographical Consensus",
+          "name": "Majdhub ʿAli Shah Hamadani",
+          "relationship": "Initiated Disciple and Subsequent Qutb after Husayn ʿAli Shah",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Opponents in the Usuli clerical establishment misread his ecstatic poetic paradoxes (shathiyyat) in Jannat al-Wisal and his Diwan as claims to divinity or antinomianism, whereas his prose treatises like Jamiʿ al-Asrar and Usul wa-Furuʿ explicitly affirm Sharia compliance and Imami creed.",
+        "historicalEvidence": "Extant manuscripts of his prose and verse works dated during his stays in Kirman, Karbala, and Baghdad, contemporary clerical refutations (such as Bihbahani's Khayratiyya), and detailed itineraries by Shirwani securely document his travels, persecution, and death in Mosul in 1212/1797.",
+        "philosophicalCommentary": "Nur ʿAli Shah translated the technical metaphysics of Ibn ʿArabi and Shah Niʿmatullah Wali into vivid Persian poetic symbolism while grounding the Sufi concept of the spiritual pole (qutb) as the deputy of the Hidden Imam's esoteric guidance.",
+        "traditionalNarrative": "Niʿmatullahi tradition recounts that after surviving an earlier poisoning attempt in Baghdad, he succumbed to poison administered by agents of his clerical adversaries in Mosul shortly after Maʿsum ʿAli Shah's martyrdom in Kermanshah."
+      },
+      "extendedBiography": "Muhammad ʿAli ibn ʿAbd al-Husayn, famed as Nur ʿAli Shah, was born in Isfahan where his father led prayers before both traveled to Shiraz and entered the circle of Maʿsum ʿAli Shah Dakani. Appointed chief deputy of the Niʿmatullahi revival, he drew large followings in Isfahan, Mahan, and Kirman alongside his companion, the martyred musician-mystic Mushtaq ʿAli Shah.\n\nDriven into exile by Zand rulers and anti-Sufi jurists led by Muhammad ʿAli Bihbahani, he journeyed through Karbala, Baghdad, and Mosul, dying there in 1797 under suspected poisoning. Through his expansive mathnawi Jannat al-Wisal, his lyrical Diwan, and prose treatises such as Jamiʿ al-Asrar, he wove together Akbarian ontology, Rumi's poetics, and Imami devotion, anchoring all modern Iranian Niʿmatullahi lineages.",
+      "historicalControversies": "Subjected to physical mutilation alongside Maʿsum ʿAli Shah by ʿAli Murad Khan Zand in 1782, witnessed the stoning of his close companion Mushtaq ʿAli Shah in Kirman in 1792, and was targeted by takfir fatwas from Aqa Muhammad ʿAli Bihbahani in Karbala and Kermanshah.",
+      "majorTeachings": [
+        "Sharia, Tariqa, and Haqiqa form an indivisible triad in which outward fidelity to Prophetic law matures into inward remembrance and direct gnosis.",
+        "Divine love (ʿishq) dissolves egoic selfhood (fanaʾ) so that the heart reflects the unitary light of Being.",
+        "Devotion to ʿAli ibn Abi Talib and the Twelve Imams is the fountainhead of authentic Sufi wilayah and spiritual initiation."
+      ],
+      "manuscriptsTextualHeritage": "Rich late eighteenth- and nineteenth-century manuscripts of Jannat al-Wisal, his Diwan, Jamiʿ al-Asrar, and Kanz al-Asrar survive in Iranian and Iraqi collections and were edited in modern Tehran printings by Javad Nurbakhsh and Niʿmatullahi scholars.",
+      "philosophicalContributions": [
+        "Articulated a systematic early-modern defence of tariqa initiation within Twelver Shiʿism by harmonizing Sufi qutbiyya with Imami wilayah in Jamiʿ al-Asrar.",
+        "Revived classical Persian mystical mathnawi hermeneutics as a pedagogical bridge between Akbarian metaphysics and popular devotional culture."
+      ],
+      "primarySources": [
+        {
+          "citation": "Nur ʿAli Shah Isfahani, Jannat al-Wisal, ed. Javad Nurbakhsh (Tehran: Intisharat-i Khanaqah-i Niʿmatullahi, 1969).",
+          "note": "Monumental Persian mystical mathnawi of the eighteenth-century revival.",
+          "sourceType": "Authored Mystical Poem"
+        },
+        {
+          "citation": "Nur ʿAli Shah Isfahani, Majmuʿa-yi Athar-i Nur ʿAli Shah Isfahani (including Jamiʿ al-Asrar), ed. Javad Nurbakhsh (Tehran, 1971).",
+          "note": "Collected prose treatises defending and expounding Niʿmatullahi doctrine and practice.",
+          "sourceType": "Authored Prose Collection"
+        },
+        {
+          "citation": "Aqa Muhammad ʿAli Bihbahani, Risala-yi Khayratiyya dar Ibtal-i Tariqa-yi Sufiyya, ed. Mahdi Rajaʾi (Qom, 1991).",
+          "note": "Hostile contemporary clerical polemic providing crucial historical evidence of Nur ʿAli Shah's movements and influence.",
+          "sourceType": "Contemporary Polemical Source"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Nasrollah Pourjavady and Peter Lamborn Wilson",
+          "publication": "Imperial Iranian Academy of Philosophy",
+          "title": "Kings of Love: The Poetry and History of the Niʿmatullāhī Sufi Order",
+          "year": "1978"
+        },
+        {
+          "author": "Leonard Lewisohn",
+          "publication": "British Journal of Middle Eastern Studies",
+          "title": "An Introduction to the History of Modern Persian Sufism, Part I: The Niʿmatullāhī Revival",
+          "year": "1998"
+        },
+        {
+          "author": "Michel de Miras",
+          "publication": "Librairie d'Amérique et d'Orient Adrien-Maisonneuve",
+          "title": "La méthode spirituelle d'un maître du soufisme iranien, Nûr 'Alî-Shâh (circa 1748–1798)",
+          "year": "1973"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent dhikr of the heart combined with contemplative audition (samaʿ) of classical Persian mystical verse.",
+        "Periodic forty-day spiritual retreats (chilla-nishini) and ascetic wandering (siyaha) at sacred shrines such as Mahan and Karbala."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Silsila and Autograph Consensus",
+          "name": "Maʿsum ʿAli Shah Dakani",
+          "relationship": "Initiating Master in the Niʿmatullahi Order",
+          "slug": "masum-ali-shah-dakani"
+        },
+        {
+          "evidenceType": "Biographical Consensus",
+          "name": "Fayz ʿAli Shah Isfahani",
+          "relationship": "Father and Early Spiritual Companion-Teacher",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Rida ʿAli Shah Dakani -> Maʿsum ʿAli Shah Dakani -> Nur ʿAli Shah Isfahani -> Husayn ʿAli Shah Isfahani -> Majdhub ʿAli Shah Hamadani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Central Iranian Niʿmatullahi Silsila (Nimatullahiyya)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Nur ʿAli Shah",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal deputy of Maʿsum ʿAli Shah Dakani and central spiritual pole connecting the Deccani revival to all subsequent Iranian Niʿmatullahi branches.",
+        "isDisputed": false,
+        "role": "Principal Successor & Poet-Master",
+        "slug": "nimatullahiyya"
+      }
+    ],
+    "name": "Nur ʿAli Shah Isfahani",
+    "originalScriptName": "نورعلی شاه اصفهانی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Jannat al-Wisal (Persian Mystical Mathnawi)",
+      "Diwan-i Nur ʿAli Shah Isfahani",
+      "Jamiʿ al-Asrar (Prose Treatise on Sufi Path)"
+    ],
+    "regionSlug": "isfahan",
+    "residenceCenters": [
+      "Isfahan",
+      "Shiraz",
+      "Kirman & Mahan",
+      "Karbala & Baghdad",
+      "Mosul"
+    ],
+    "shortSummary": "Foremost Persian poet-master of the eighteenth-century Niʿmatullahi revival and author of the verse compendium Jannat al-Wisal.",
+    "slug": "nur-ali-shah-isfahani",
+    "teachingCenters": [
+      "Isfahan",
+      "Mahan & Kirman",
+      "Karbala & Baghdad"
+    ],
+    "themes": [
+      "poetry-artistic-expression",
+      "divine-love-devotion",
+      "unity-of-being",
+      "wilayah-sainthood",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Initiated along with his father Fayz ʿAli Shah by Maʿsum ʿAli Shah Dakani in Shiraz.",
+      "Appointed Husayn ʿAli Shah Isfahani and Majdhub ʿAli Shah Hamadani in the Niʿmatullahi chain."
+    ],
+    "transmissionRoleLabel": "Poet-Master & Principal Khalifa of the Niʿmatullahi Revival",
+    "verificationStatus": "verified"
+  }
+]

@@ -1,0 +1,1165 @@
+[
+  {
+    "alternateNames": [
+      "Ahmad ibn Muhammad al-Biyabanki al-Simnani",
+      "Rukn al-Din Ala al-Dawla Simnani"
+    ],
+    "archiveId": "SSC-MPA-0216",
+    "biography": "Ilkhanid-era Kubrawi shaykh and former courtier who codified a sevenfold subtle physiology of visionary light while articulating an experiential critique of Ibn ʿArabi's doctrine of absolute being.",
+    "birthPlace": "Biyabank, Simnan, Khurasan (present-day Iran)",
+    "birthYear": 1261,
+    "birthYearApprox": false,
+    "burialLocation": "Sufiabad Khudadad (near Simnan), Iran",
+    "chronologyNote": "Born Dhu al-Hijja 659 AH (November 1261 CE); died 22 Rajab 736 AH (6 March 1336 CE) at Sufiabad Khudadad.",
+    "civilizationalImpacts": [
+      "Established the Sufiabad Khudadad khanaqah complex as a major Ilkhanid center of Sunni Sufi learning.",
+      "Formulated the sevenfold subtle physiology adopted across Central Asian and South Asian Sufi orders.",
+      "Prefigured early modern Mujaddidi critiques of Akbari monism through his debate with al-Kashani."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1336,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Lataʾif sabʿa (seven subtle spiritual centers)",
+      "Hierarchy of photic colors and prophetic types",
+      "Critique of ontological wahdat al-wujud",
+      "Bahr al-hayat and esoteric Qurʾanic exegesis"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Metaphysical and Contemplative Treatise",
+          "note": "Composed in Arabic and translated by Simnani himself into Persian, outlining the middle way between theological transcendence and Sufi experiential realization.",
+          "originalTitle": "العروة لأهل الخلوة والجلوة",
+          "title": "al-ʿUrwa li-Ahl al-Khalwa wa-l-Jalwa"
+        },
+        {
+          "attributionStatus": "Authentic (Compiled Discourses)",
+          "genre": "Malfuzat (Oral Discourses)",
+          "note": "Recorded in Persian by his disciple Amir Iqbal Sistani, preserving Simnani's autobiographical conversion account and khanaqah pedagogy.",
+          "originalTitle": "چهل مجلس",
+          "title": "Chihil Majlis"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Esoteric Qurʾanic Exegesis",
+          "note": "Continuation of Najm al-Din Razi Daya's Kubrawi Qurʾanic commentary structured around the seven inner levels of scriptural meaning and subtle organs.",
+          "originalTitle": "تفسير نجم القرآن",
+          "title": "Tafsir Najm al-Qurʾan (ʿAyn al-Hayat)"
+        }
+      ],
+      "civilizationalInfluence": "Simnani reshaped Kubrawi mysticism during the Ilkhanid period by wedding visionary photisms to Sunni orthodoxy and subtle anatomy. Through his disciple Mahmud Mazdaqani and grand-disciple Sayyid ʿAli Hamadani, his teachings traveled to Badakhshan, Kashmir, and North India, while his epistemological critique of wahdat al-wujud provided a conceptual precedent for Ahmad Sirhindi's formulation of wahdat al-shuhud.",
+      "contemporaryRelevance": "Modern scholarship in religious studies, phenomenology of consciousness, and Islamic philosophy engages Simnani's writings as one of the most sophisticated premodern mappings of subtle embodiment, color-vision phenomenology, and internal Sufi debate over non-duality.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Epistolary Attestation",
+          "name": "Shaykh Mahmud Mazdaqani",
+          "relationship": "Principal khalifa and transmitter to Sayyid ʿAli Hamadani",
+          "slug": null
+        },
+        {
+          "evidenceType": "Direct Textual Compilation",
+          "name": "Amir Iqbal Sistani",
+          "relationship": "Disciple and compiler of Chihil Majlis",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Literary Attestation",
+          "name": "Khwaju Kirmani",
+          "relationship": "Poet-disciple who resided at Sufiabad Khudadad and edited Simnani's poetry",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later South Asian hagiographies claim direct initiation between Simnani and Ashraf Jahangir Simnani, though chronological scrutiny points to mediated or brief youthful contact alongside Uwaysi reverence.",
+        "historicalEvidence": "Extensively documented through autograph and dated Ilkhanid manuscripts, his epistolary exchange with ʿAbd al-Razzaq al-Kashani and Nur al-Din al-Isfaraʾini, court chronicles, and Amir Iqbal Sistani's contemporaneous malfuzat.",
+        "philosophicalCommentary": "Henry Corbin, Hermann Landolt, and Jamal Elias highlight Simnani's shift from ontological monism toward a dynamic theophanic psychology centered on divine act (fiʿl) and subtle organ realization.",
+        "traditionalNarrative": "Kubrawi hagiography celebrates his battlefield vision before the Ilkhan Arghun in 1284 as a sudden divine rapture (jadhba) that turned a powerful Mongol courtier into an uncompromising ascetic master."
+      },
+      "extendedBiography": "Born into a prominent administrative family in Simnan, Ahmad ibn Muhammad al-Biyabanki served at the Ilkhan Arghun's court until a visionary crisis in 1284 led him to renounce state office. Initiated into the Kubrawiyya by Nur al-Din ʿAbd al-Rahman al-Isfaraʾini, he founded the Sufiabad Khudadad khanaqah near Simnan, making it a major center of contemplative training and Sunni scholarship.\n\nSimnani systematized Kubrawi psychology into seven subtle centers (lataʾif sabʿa) linked to prophetic archetypes and colored lights. In famed correspondence with ʿAbd al-Razzaq al-Kashani, he critiqued monistic readings of wahdat al-wujud, anticipating later formulations of wahdat al-shuhud.",
+      "historicalControversies": "Simnani navigated acute confessional tensions at the Ilkhanid court—debating Buddhist monks in his youth and opposing extreme Shiʿi shifts under Uljaytu—while sparking a famous intra-Sufi polemic with ʿAbd al-Razzaq al-Kashani over Ibn ʿArabi's identification of Absolute Being with God.",
+      "majorTeachings": [
+        "Correlation of seven subtle centers (qalabiyya, nafsiyya, qalbiyya, sirriyya, ruhiyya, khafiyya, haqqiyya) with seven prophets from Adam to Muhammad.",
+        "Progression through visionary colored lights culminating in the emerald light and luminous black pearl of the Muhammadan subtle center.",
+        "Subordination of ecstatic states of unity to sober servanthood and adherence to the Prophetic Sunna."
+      ],
+      "manuscriptsTextualHeritage": "Simnani left a vast corpus of over sixty Arabic and Persian treatises, epistles, and waqf records, many surviving in early fourteenth-century copies supervised by his own scriptorium at Sufiabad Khudadad and preserved in collections in Istanbul, Tehran, and Leiden.",
+      "philosophicalContributions": [
+        "Distinguished divine essence from the act of existentiation (ijad), arguing that identifying unrestricted Being directly with God compromises divine transcendence.",
+        "Developed an interiorized hermeneutics linking seven hierarchical levels of Qurʾanic meaning directly to the seeker's awakened subtle organs."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAlaʾ al-Dawla al-Simnani, al-ʿUrwa li-Ahl al-Khalwa wa-l-Jalwa, ed. Najib Mayil Harawi (Tehran: Mawla, 1983).",
+          "note": "Critical edition containing both the Arabic original and Persian authorial translation.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Amir Iqbal Sistani, Chihil Majlis, ya Risala-yi Iqbal, ed. Najib Mayil Harawi (Tehran: Adib, 1987).",
+          "note": "Primary contemporaneous record of Simnani's assemblies and biographical reminiscences.",
+          "sourceType": "Malfuzat / Discourses"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-Uns min Hadarat al-Quds, ed. Mahmud ʿAbidi (Tehran: Ittilaʿat, 1991).",
+          "note": "Preserves the famous epistolary debate between Simnani and ʿAbd al-Razzaq al-Kashani.",
+          "sourceType": "Classical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jamal J. Elias",
+          "publication": "State University of New York Press",
+          "title": "The Throne Carrier of God: The Life and Thought of ʿAlaʾ ad-Dawla as-Simnani",
+          "year": "1995"
+        },
+        {
+          "author": "Henry Corbin",
+          "publication": "Omega Publications / Gallimard",
+          "title": "The Man of Light in Iranian Sufism",
+          "year": "1978"
+        },
+        {
+          "author": "Giovanni Maria Martini",
+          "publication": "Brill",
+          "title": "ʿAlaʾ al-Dawla al-Simnani Between Spiritual Authority and Political Power",
+          "year": "2018"
+        }
+      ],
+      "spiritualPractices": [
+        "Strict forty-day cell retreat (khalwa) governed by eight Junaydian-Kubrawi conditions including silence, fasting, and continuous negation-affirmation dhikr.",
+        "Methodical presentation of visionary photisms and auditory phenomena to the directing shaykh for diagnostic verification."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical & Epistolary Attestation",
+          "name": "Nur al-Din ʿAbd al-Rahman al-Isfaraʾini",
+          "relationship": "Initiating Kubrawi master in Baghdad and via correspondence",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical Attestation",
+          "name": "Sharaf al-Din Saʿd Allah al-Simnani (Akhawayn)",
+          "relationship": "Early local spiritual guide who instructed him in vocal and silent dhikr",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Najm al-Din Kubra -> Razi al-Din ʿAli Lala -> Ahmad al-Jurpani -> Nur al-Din ʿAbd al-Rahman al-Isfaraʾini -> ʿAlaʾ al-Dawla al-Simnani -> Mahmud Mazdaqani -> Sayyid ʿAli Hamadani.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Kubrawiyya-Rukniyya-Hamadaniyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Rukn al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Eponym of the Rukniyya branch of the Kubrawiyya centered at Sufiabad Khudadad.",
+        "isDisputed": false,
+        "role": "Principal Transmitter & Systematizer",
+        "slug": "kubrawiyya"
+      }
+    ],
+    "name": "ʿAlaʾ al-Dawla al-Simnani",
+    "originalScriptName": "علاء الدولة السمناني",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "al-ʿUrwa li-Ahl al-Khalwa wa-l-Jalwa",
+      "Chihil Majlis (discourses compiled by Iqbal Sistani)",
+      "Tafsir Najm al-Qurʾan (esoteric Qurʾanic commentary)"
+    ],
+    "regionSlug": "hamadan-rayy",
+    "residenceCenters": [
+      "Simnan",
+      "Tabriz",
+      "Baghdad",
+      "Sufiabad Khudadad"
+    ],
+    "shortSummary": "Kubrawi master of Simnan who systematized the seven subtle centers and critiqued monistic ontology.",
+    "slug": "ala-al-dawla-simnani",
+    "teachingCenters": [
+      "Sufiabad Khudadad (Simnan)"
+    ],
+    "themes": [
+      "spiritual-psychology",
+      "wahdat-al-shuhud",
+      "khalwah-spiritual-retreat",
+      "quranic-esoteric-exegesis",
+      "consciousness-phenomenology"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Kubrawiyya by Nur al-Din ʿAbd al-Rahman al-Isfaraʾini in Baghdad.",
+      "Transmitted Kubrawi contemplative discipline via Mahmud Mazdaqani to Sayyid ʿAli Hamadani."
+    ],
+    "transmissionRoleLabel": "Kubrawi Master of Subtle Physiology & Contemplative Reformer",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Safi al-Din Ishaq Ardabili",
+      "Shaykh Safi al-Din Ishaq ibn Jibraʾil"
+    ],
+    "archiveId": "SSC-MPA-0217",
+    "biography": "Venerated Kurdish-Persian Sufi master of Ardabil and chief successor of Zahid Gilani whose multi-ethnic Sunni khanaqah later evolved under his descendants into the militant Shiʿi Safavid movement.",
+    "birthPlace": "Kalkhoran (near Ardabil), Azerbaijan (present-day Iran)",
+    "birthYear": 1252,
+    "birthYearApprox": true,
+    "burialLocation": "Shaykh Safi al-Din Shrine Complex, Ardabil, Iran",
+    "chronologyNote": "Born 650 AH (1252/1253 CE) near Ardabil; died 12 Muharram 735 AH (12 September 1334 CE) in Ardabil.",
+    "civilizationalImpacts": [
+      "Built the Ardabil shrine-khanaqah into a transregional spiritual network linking Iran and Anatolia.",
+      "Preserved rare Old Azeri and Gilaki vernacular mystical quatrains within his biographical corpus.",
+      "Laid the institutional foundation later transformed by his descendants into the Safavid Empire."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1334,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Sober Sunni-Suhrawardi ethical self-vigilance",
+      "Perpetual remembrance of God (dawam al-dhikr)",
+      "Khanaqah hospitality and social intercession",
+      "Master-disciple fidelity (iradat wa-suhbah)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Shaykh Safi al-Din's khanaqah in Ardabil became one of the wealthiest and most socially influential religious endowments of late Ilkhanid Azerbaijan, commanding allegiance from urban guilds, Mongol amirs, and Anatolian Turkmen tribes. Its hereditary administration enabled his fifteenth-century descendants—Shaykh Junayd, Haydar, and Ismaʿil I—to forge the Safavid imperial state, while his tomb complex became a UNESCO-recognized masterpiece of Islamic sacred architecture.",
+      "contemporaryRelevance": "Safi al-Din Ardabili stands at the center of historical scholarship on tariqa institutionalization, Sunni-to-Shiʿi confessional fluidity in post-Mongol Iran, hagiographical redaction, and the linguistic preservation of pre-Turkic Old Azeri Iranian dialects.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Archival Attestation",
+          "name": "Shaykh Sadr al-Din Musa Ardabili",
+          "relationship": "Son, designated khalifa, and institutional builder of the Ardabil shrine",
+          "slug": null
+        },
+        {
+          "evidenceType": "Hagiographical Attestation",
+          "name": "Akhi Sulayman",
+          "relationship": "Senior khanaqah disciple transmitted in early Safwat al-Safa accounts",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Imperial Safavid revisions of Safwat al-Safa by Abu al-Fath al-Husayni under Shah Tahmasp I retroactively portrayed Safi al-Din as a Twelver Shiʿi sayyid descended from Imam Musa al-Kazim, contradicting pre-1500 manuscripts that attest his Kurdish ancestry and Shafiʿi-Sunni confession.",
+        "historicalEvidence": "Anchored in pre-Safavid manuscripts of Ibn Bazzaz's Safwat al-Safa (completed c. 1358), Ilkhanid letters of Rashid al-Din Fazl Allah, Ardabil waqf and real-estate deeds (Sarih al-Milk), and Hamd Allah Mustawfi's Nuzhat al-Qulub.",
+        "philosophicalCommentary": "Modern historians emphasize how Safi al-Din embodied non-speculative communal Sufism focused on intercessory charisma (baraka) and ethical discipline rather than theoretical metaphysics.",
+        "traditionalNarrative": "Safavid hagiography depicts visionary premonitions in which prophets and saints invested Safi al-Din with a crimson crown and sword heralding his progeny's future world sovereignty."
+      },
+      "extendedBiography": "Born in Ardabil to a Shafiʿi family of Kurdish origin, Safi al-Din Ishaq traveled to Shiraz before becoming the chief disciple and son-in-law of Shaykh Zahid Gilani on the Caspian coast. Succeeding Zahid Gilani in 1301, he centered the order in Ardabil, building a prominent khanaqah patronized by Ilkhanid officials, townspeople, and Turkmen tribes across Azerbaijan and Anatolia.\n\nPreserved in Ibn Bazzaz's early Safwat al-Safa, his teaching reflected mainstream Sunni-Suhrawardi piety grounded in dhikr, retreat, and hospitality. In the fifteenth century, his descendants recast the Safaviyya into a militant Shiʿi movement and dynasty, interpolating Alid genealogies into later manuscripts.",
+      "historicalControversies": "His succession to Shaykh Zahid Gilani was initially contested by Zahid's biological son Jamal al-Din ʿAli in Gilan, prompting Safi al-Din to consolidate an independent center at Ardabil. Centuries later, the deliberate sectarian alteration of his genealogy and creed by royal Safavid editors became a classic case study in modern philological criticism.",
+      "majorTeachings": [
+        "Strict observance of Shafiʿi ritual law joined to interior repentance (tawba) and scrupulous avoidance of unlawful livelihood.",
+        "Sustained vocal and heart-centered dhikr combined with periodic forty-day retreats under the pir's supervision.",
+        "Service to travelers, peasants, and the poor through the khanaqah table as an essential duty of spiritual leadership."
+      ],
+      "manuscriptsTextualHeritage": "Safi al-Din authored no formal prose treatises; his oral homilies, Qurʾanic interpretations, and eleven vernacular quatrains (dubaytis) in Old Azeri Iranian dialect survive in Ibn Bazzaz Ardabili's monumental biography Safwat al-Safa (1358), whose unredacted fourteenth-century manuscripts (such as the Leiden and Ayasofya codices) were critically distinguished from sixteenth-century Safavid recensions by Ahmad Kasravi and Zeki Velidi Togan.",
+      "philosophicalContributions": [
+        "Articulated a practical theology of saintly mediation (himma) binding rural and nomadic constituencies to urban Islamic moral order during Mongol rule.",
+        "Integrated vernacular Persian and Old Azeri poetic aphorisms into popular Sufi pedagogy accessible beyond Arabic-literate elites."
+      ],
+      "primarySources": [
+        {
+          "citation": "Tawakkul ibn Ismaʿil Ibn Bazzaz Ardabili, Safwat al-Safa, ed. Ghulam-Riza Tabatabaʾi Majd (Tehran: Zaryab, 1994).",
+          "note": "Foundational fourteenth-century biography compiled under his son Sadr al-Din Musa.",
+          "sourceType": "Hagiographical Monograph"
+        },
+        {
+          "citation": "Hamd Allah Mustawfi Qazwini, Nuzhat al-Qulub (completed 1340 CE).",
+          "note": "Contemporaneous geographical chronicle noting Ardabil's predominantly Shafiʿi population following Shaykh Safi al-Din.",
+          "sourceType": "Historical Chronicle"
+        },
+        {
+          "citation": "Zayn al-Din ʿAli ibn Husayn Sarih al-Milk, Ardabil Shrine Archival Registers.",
+          "note": "Documented property and endowment records of the early Ardabil khanaqah estate.",
+          "sourceType": "Archival Waqf Register"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Michel M. Mazzaoui",
+          "publication": "Franz Steiner Verlag",
+          "title": "The Origins of the Safawids: Šīʿism, Ṣūfism, and the Ġulāt",
+          "year": "1972"
+        },
+        {
+          "author": "Zeki Velidi Togan",
+          "publication": "Bulletin of the School of Oriental and African Studies",
+          "title": "Sur l'origine des Safavides",
+          "year": "1957"
+        },
+        {
+          "author": "Roger M. Savory",
+          "publication": "Cambridge University Press",
+          "title": "Iran Under the Safavids",
+          "year": "1980"
+        }
+      ],
+      "spiritualPractices": [
+        "Communal vocal dhikr gatherings (halqa-yi dhikr) accompanied by controlled spiritual audition and penitential weeping.",
+        "Annual forty-day winter retreat (chilla-nishini) practiced within the dedicated cells of the Ardabil khanaqah."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary Hagiographical & Historical Consensus",
+          "name": "Shaykh Taj al-Din Ibrahim Zahid Gilani",
+          "relationship": "Initiating master, father-in-law, and predecessor in Gilan",
+          "slug": null
+        },
+        {
+          "evidenceType": "Hagiographical Attestation",
+          "name": "Mawlana Razi al-Din Ahmad Shirazi",
+          "relationship": "Early teacher in Shiraz with whom Safi al-Din studied Qurʾanic exegesis before meeting Zahid Gilani",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Najib al-Suhrawardi -> Qutb al-Din al-Abhari -> Rukn al-Din Muhammad al-Sujasi -> Shihab al-Din Mahmud al-Tabrizi -> Jamal al-Din Gilani -> Ibrahim Zahid Gilani -> Safi al-Din Ardabili -> Sadr al-Din Musa.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Suhrawardiyya-Zahidiyya-Safaviyya"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Qutb al-Awliyaʾ",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous founder of the Ardabil khanaqah brotherhood that bore his name.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "safaviyya"
+      },
+      {
+        "affiliationNote": "Initiated through the Abhariyya-Zahidiyya branch of the Suhrawardi lineage via Ibrahim Zahid Gilani.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "Shaykh Safi al-Din Ardabili",
+    "originalScriptName": "صفي الدين الأردبيلي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Ibn Bazzaz Ardabili, Safwat al-Safa",
+      "Jami, Nafahat al-Uns min Hadarat al-Quds",
+      "Silsilat al-Nasab al-Safawiyya"
+    ],
+    "regionSlug": "tabriz-ardabil",
+    "residenceCenters": [
+      "Ardabil",
+      "Shiraz",
+      "Hilya-Karan (Gilan)"
+    ],
+    "shortSummary": "Shafiʿi-Sunni Sufi master of Ardabil and eponymous founder of the Safaviyya khanaqah and order.",
+    "slug": "safi-al-din-ardabili",
+    "teachingCenters": [
+      "Ardabil"
+    ],
+    "themes": [
+      "institutional-orders",
+      "khanaqah-ribat-institutions",
+      "contemplation-dhikr",
+      "silsila-lineage-transmission",
+      "vernacular-mystical-literature"
+    ],
+    "transmissionNotes": [
+      "Invested as principal khalifa by Shaykh Taj al-Din Ibrahim Zahid Gilani before 1301.",
+      "Succeeded at the Ardabil khanaqah by his son Sadr al-Din Musa, consolidating hereditary rule."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Safaviyya Order & Ardabil Khanaqah Master",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Saʿd al-Din Mahmud ibn ʿAbd al-Karim Shabistari",
+      "Mahmud ibn Amin al-Din Shabistari"
+    ],
+    "archiveId": "SSC-MPA-0218",
+    "biography": "Fourteenth-century Persian Sufi poet and theologian of Tabriz whose didactic masnavi Gulshan-i Raz became the definitive poetic compendium of Ibn ʿArabi's ontology and symbolic hermeneutics.",
+    "birthPlace": "Shabistar (near Tabriz), Azerbaijan (present-day Iran)",
+    "birthYear": 1288,
+    "birthYearApprox": true,
+    "burialLocation": "Gulshan Garden Tomb, Shabistar, East Azerbaijan, Iran",
+    "chronologyNote": "Born c. 687 AH (1288 CE) in Shabistar; composed Gulshan-i Raz in Shawwal 717 AH (December 1317 CE); died c. 740 AH (1339/1340 CE).",
+    "civilizationalImpacts": [
+      "Standardized the metaphysical decoding of Persian lyrical tropes across Turco-Persianate literature.",
+      "Inspired major philosophical commentaries, notably Shams al-Din Lahiji's Mafatih al-Iʿjaz in 1473."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1340,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Wahdat al-wujud in Persian poetic symbolism",
+      "Theophanic mirror of non-being and Absolute Being",
+      "Metaphysics of the Perfect Human (insan-i kamil)",
+      "Esoteric lexicon of wine, idol, and zunnar"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Didactic Metaphysical Masnavi",
+          "note": "Composed in roughly 1,000 Persian couplets in 1317 CE in response to seventeen philosophical-mystical questions sent by Amir Husayni Harawi.",
+          "originalTitle": "گلشن راز",
+          "title": "Gulshan-i Raz (The Rose Garden of Mystery)"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Metaphysical Prose Treatise",
+          "note": "Structured in eight chapters corresponding to the eight gates of paradise, expounding divine manifestation, knowledge, and annihilation.",
+          "originalTitle": "حق اليقين في معرفة رب العالمين",
+          "title": "Haqq al-Yaqin fi Maʿrifat Rabb al-ʿAlamin"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Theological-Mystical Masnavi",
+          "note": "Approximately 3,000 couplets integrating Ashʿari theology, critiques of purely discursive Peripatetic reason, and autobiographical travel reflections.",
+          "originalTitle": "سعادت‌نامه",
+          "title": "Saʿadat-nama"
+        }
+      ],
+      "civilizationalInfluence": "Gulshan-i Raz became the single most widely memorized and commented primer of Sufi metaphysics in the Persianate world, bridging Arabic Akbari ontology and the Persian ghazal tradition of Hafiz and Jami. Translated into Ottoman Turkish and Urdu, it also became one of the earliest Persian Sufi texts introduced to nineteenth-century European scholarship.",
+      "contemporaryRelevance": "Shabistari's synthesis of non-dual ontology, epistemology of imagination, and trans-confessional aesthetics—famous for declaring that if the Muslim knew what the idol truly is, he would recognize religion within idol-worship—remains central to comparative mysticism and Islamic aesthetics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Textual & Regional Biographical Attestation",
+          "name": "Shaykh Ibrahim Babai Shabistari",
+          "relationship": "Local companion and custodian of his teaching circle in Shabistar",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Minor chronological uncertainty surrounds his exact death date—ranging in later tadhkiras from 720 AH (1320 CE) at age thirty-three to c. 740 AH (1339/1340 CE)—with modern critical scholarship favoring c. 1339–1340 based on internal references in Saʿadat-nama.",
+        "historicalEvidence": "Firmly dated internal colophons and prologue of Gulshan-i Raz (Shawwal 717 AH / December 1317 CE), autobiographical passages in Saʿadat-nama naming his teacher Bahaʾ al-Din Yaʿqub Tabrizi, and his preserved tomb monument in Shabistar alongside his teacher.",
+        "philosophicalCommentary": "Shams al-Din Muhammad Lahiji's Mafatih al-Iʿjaz (1473) and modern studies by Leonard Lewisohn demonstrate how Shabistari synthesized Ashʿari occasionalism (continuous re-creation) with Ibn ʿArabi's doctrine of perpetual theophany (tajalli).",
+        "traditionalNarrative": "Literary tadhkiras recount that when Amir Husayni's envoy read his rhymed questions in a Tabriz assembly, Shabistari improvised poetic answers on the spot before expanding them within days into Gulshan-i Raz."
+      },
+      "extendedBiography": "Born in Shabistar near Tabriz during the Ilkhanid cultural efflorescence, Saʿd al-Din Mahmud Shabistari studied Ashʿari theology, Arabic sciences, and Akbari metaphysics in Tabriz under Shaykh Bahaʾ al-Din Yaʿqub Tabrizi. Living amidst political upheaval following Mongol conversion to Islam, he traveled through Egypt, Syria, and the Hijaz before spending his final years teaching in Tabriz and Shabistar.\n\nIn December 1317, responding to metaphysical queries sent from Khurasan by Amir Husayni Harawi, Shabistari composed the thousand-couplet Gulshan-i Raz. Alongside his prose treatise Haqq al-Yaqin, the poem harmonized divine unity, the Perfect Human, and Persian poetic symbolism, inspiring classic commentaries such as Shams al-Din Lahiji's Mafatih al-Iʿjaz.",
+      "historicalControversies": "Because Shabistari employed bold antinomian (qalandari) imagery—praising the tavern, Magian elder, idol, and Christian girdle (zunnar) as symbols of pure monotheistic detachment from egoic hypocrisy—later commentators labored carefully to shield his verses from literalist charges of heresy while criticizing purely rationalist philosophers (falasifa).",
+      "majorTeachings": [
+        "Absolute Being alone possesses true existence, while contingent multiplicity appears like reflections in the mirror of non-existence (ʿadam).",
+        "The Perfect Human traverses the descending arc of cosmic manifestation and the ascending arc of moral and contemplative realization.",
+        "Poetic symbols such as wine, curl, cheek, and idol denote precise epistemological states of divine manifestation, concealment, and gnosis."
+      ],
+      "manuscriptsTextualHeritage": "Hundreds of illuminated and scholarly manuscripts of Gulshan-i Raz survive across libraries in Iran, Turkey, India, and Europe, accompanied by over thirty premodern Persian and Turkish commentaries, preeminently Lahiji's Mafatih al-Iʿjaz fi Sharh Gulshan-i Raz, alongside critical editions of his prose works Haqq al-Yaqin and Mirʾat al-Muhaqqiqin.",
+      "philosophicalContributions": [
+        "Reconciled Ashʿari continuous creation (tajaddud-i amthal) with Akbari ontology, portraying cosmic time and form as moment-by-moment divine self-disclosures.",
+        "Established a systematic hermeneutic dictionary translating ecstatic Persian erotic and bacchic tropes into rigorous metaphysical categories."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mahmud Shabistari, Majmuʿa-yi Athar-i Shaykh Mahmud Shabistari, ed. Samad Muwahhid (Tehran: Tahuri, 1986).",
+          "note": "Critical edition gathering Gulshan-i Raz, Saʿadat-nama, Haqq al-Yaqin, and Mirʾat al-Muhaqqiqin.",
+          "sourceType": "Collected Authored Works"
+        },
+        {
+          "citation": "Shams al-Din Muhammad Lahiji, Mafatih al-Iʿjaz fi Sharh Gulshan-i Raz, ed. Muhammad-Riza Barzgar Khaliqi and ʿIffat Karbasi (Tehran: Zawwar, 1992).",
+          "note": "Monumental fifteenth-century Kubrawi-Nurbakhshi commentary elucidating Shabistari's metaphysics and biography.",
+          "sourceType": "Classical Philosophical Commentary"
+        },
+        {
+          "citation": "Hafiz Husayn Karbalaʾi Tabrizi, Rawdat al-Jinan wa-Jannat al-Janan, ed. Jaʿfar Sultan al-Qurraʾi (Tehran, 1965–1970).",
+          "note": "Sixteenth-century topographical and biographical chronicle of Tabrizi saints recording Shabistari's tomb and master.",
+          "sourceType": "Regional Tabaqat & Shrine Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Leonard Lewisohn",
+          "publication": "Curzon Press",
+          "title": "Beyond Faith and Infidelity: The Sufi Poetry and Teachings of Mahmud Shabistari",
+          "year": "1995"
+        },
+        {
+          "author": "J.T.P. de Bruijn",
+          "publication": "E.J. Brill",
+          "title": "Persian Sufi Poetry: An Introduction to the Mystical Use of Classical Persian Poems",
+          "year": "1997"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "University of North Carolina Press",
+          "title": "Mystical Dimensions of Islam",
+          "year": "1975"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative meditation (tafakkur) conceived as passing from illusory self-regard to direct witnessing of the Real in every sign.",
+        "Interiorized ethical purification combining Ashʿari-Shafiʿi orthopraxy with detachment from spiritual ostentation (riyaʾ)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct Autobiographical Reference in Saʿadat-nama",
+          "name": "Shaykh Bahaʾ al-Din Yaʿqub Tabrizi",
+          "relationship": "Primary spiritual master in Tabriz, buried beside Shabistari in Shabistar",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Muhyi al-Din Ibn ʿArabi -> Sadr al-Din al-Qunawi -> Persianate Akbari-Kubrawi circles of Tabriz -> Bahaʾ al-Din Yaʿqub Tabrizi -> Mahmud Shabistari -> Persianate commentarial tradition (Shah Niʿmat Allah Wali & Shams al-Din Lahiji).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya Metaphysical Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Saʿd al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal fourteenth-century Persianate poetic exponent of Ibn ʿArabi's metaphysical school.",
+        "isDisputed": false,
+        "role": "Metaphysical Poet & Expositor",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Shaykh Mahmud Shabistari",
+    "originalScriptName": "محمود شبستري",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Gulshan-i Raz (The Rose Garden of Mystery)",
+      "Haqq al-Yaqin fi Maʿrifat Rabb al-ʿAlamin",
+      "Saʿadat-nama (theological-mystical masnavi)"
+    ],
+    "regionSlug": "tabriz-ardabil",
+    "residenceCenters": [
+      "Shabistar",
+      "Tabriz"
+    ],
+    "shortSummary": "Azerbaijani mystical poet of Tabriz whose Gulshan-i Raz distilled Akbari metaphysics into Persian verse.",
+    "slug": "mahmud-shabistari",
+    "teachingCenters": [
+      "Tabriz",
+      "Shabistar"
+    ],
+    "themes": [
+      "unity-of-being",
+      "poetry-artistic-expression",
+      "al-insan-al-kamil",
+      "ontology-metaphysics",
+      "marifah-gnosis"
+    ],
+    "transmissionNotes": [
+      "Trained in Tabriz in Akbari metaphysics under Shaykh Bahaʾ al-Din Yaʿqub Tabrizi.",
+      "Composed Gulshan-i Raz in 1317 answering queries from Khurasani master Amir Husayni Harawi."
+    ],
+    "transmissionRoleLabel": "Master Poet of Persian Akbari Metaphysics",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Amin al-Din Muhammad ibn ʿAli Baliyani Kazaruni",
+      "Shaykh Amin al-Din Balyani"
+    ],
+    "archiveId": "SSC-MPA-0219",
+    "biography": "Leading Suhrawardi shaykh of fourteenth-century Kazarun whose khanaqah combined rigorous contemplative discipline, charitable endowment management, and patronage of Persian mystical poets.",
+    "birthPlace": "Kazarun, Fars (present-day Iran)",
+    "birthYear": 1270,
+    "birthYearApprox": false,
+    "burialLocation": "Dar al-Safa Khanaqah Tomb, Kazarun, Fars, Iran",
+    "chronologyNote": "Born Muharram 668 AH (September 1269 / 1270 CE) in Kazarun; died 11 Dhu al-Qaʿda 745 AH (16 March 1345 CE) in Kazarun.",
+    "civilizationalImpacts": [
+      "Constructed the Dar al-Safa khanaqah, madrasa, and public waterworks sustaining Kazarun in Fars.",
+      "Shaped fourteenth-century Shirazi literary mysticism through mentorship of Khwaju Kirmani's circle."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1345,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Suhrawardi adab and communal khanaqah discipline",
+      "Integration of hadith piety and forty-day khalwa",
+      "Charitable service (khidma) as spiritual station"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Mystical Lyric Poetry (Ghazals and Quatrains)",
+          "note": "Collection of Persian devotional and mystical poems reflecting sober Suhrawardi longing and Shirazi literary sensibility.",
+          "originalTitle": "ديوان أمين الدين بلياني",
+          "title": "Diwan-i Amin al-Din Baliyani"
+        }
+      ],
+      "civilizationalInfluence": "Operating alongside the ancient Murshidiyya-Kazaruniyya foundation of Abu Ishaq Kazaruni, Baliyani's Dar al-Safa khanaqah anchored civic welfare, fiscal protection of peasants against oppressive Ilkhanid-Injuid taxation, and literary flourishing across fourteenth-century Fars, leaving a vivid imprint on Khwaju Kirmani, ʿUbayd Zakani, and Hafiz's Shiraz milieu.",
+      "contemporaryRelevance": "Baliyani's career, preserved in unusually rich urban hagiographical detail, offers historians of Islamic civilization an exemplary model of how provincial Sufi institutions integrated contemplative pedagogy, hadith transmission, architectural philanthropy, and civic mediation during Mongol rule.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Direct Authored Biography",
+          "name": "Mahmud ibn ʿUthman",
+          "relationship": "Devoted disciple and author of Miftah al-Hidaya wa-Misbah al-ʿInaya",
+          "slug": null
+        },
+        {
+          "evidenceType": "Literary Dedications & Biographical Consensus",
+          "name": "Khwaju Kirmani",
+          "relationship": "Renowned Persian poet and disciple who composed panegyrics and masnavis in his honor",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Careful prosopographical scholarship distinguishes Amin al-Din Muhammad Baliyani (d. 1345), a sober Suhrawardi master, from his uncle Awhad al-Din ʿAbd Allah Baliyani (d. 1288), to whom the radical monistic Arabic Risalat al-Ahadiyya (often misattributed to Ibn ʿArabi) belongs.",
+        "historicalEvidence": "Exceptionally well attested by Mahmud ibn ʿUthman's contemporaneous biography Miftah al-Hidaya (completed 747 AH / 1346–1347 CE, shortly after Baliyani's death), surviving architectural remains and inscriptions in Kazarun, and panegyrics in Khwaju Kirmani's Diwan and Rawdat al-Anwar.",
+        "philosophicalCommentary": "Denise Aigle highlights Baliyani's deliberate avoidance of speculative ontological controversies in favor of prophetic sunna, hadith transmission (especially al-Baghawi's Masabih al-Sunna), and communal khidma.",
+        "traditionalNarrative": "Local Fars hagiography portrays Baliyani miraculously protecting Kazarun's inhabitants from Injuid military extortion and multiplying his khanaqah's grain reserves during regional famines."
+      },
+      "extendedBiography": "Born in Kazarun into the distinguished Baliyani scholarly family, Amin al-Din Muhammad received early spiritual formation from his father Ziyaʾ al-Din ʿAli and his uncle Awhad al-Din ʿAbd Allah Baliyani within a Suhrawardi-affiliated lineage. Establishing the Dar al-Safa khanaqah complex in Kazarun alongside civic mosques, cisterns, and madrasas, he became the preeminent spiritual authority of Injuid Fars.\n\nImmortalized in his disciple Mahmud ibn ʿUthman's hagiography Miftah al-Hidaya wa-Misbah al-ʿInaya, Baliyani integrated sober Suhrawardi adab, forty-day retreats, and prophetic hadith scholarship with social mediation under Mongol-Injuid rule. His circle nurtured major poets including Khwaju Kirmani, who dedicated works to him and preserved his influence across Shiraz and Kazarun.",
+      "historicalControversies": "Baliyani maintained principled independence from Injuid rulers such as Mahmud Shah Inju and Abu Ishaq Inju, repeatedly refusing tainted state stipends while intervening boldly against abusive tax collectors in Fars, while maintaining cordial synergy rather than rivalry with the older Kazaruniyya shrine administration.",
+      "majorTeachings": [
+        "Harmonization of Prophetic hadith study (notably Masabih al-Sunna) with structured khanaqah etiquette based on Abu Hafs ʿUmar al-Suhrawardi's ʿAwarif al-Maʿarif.",
+        "Primacy of selfless public service (khidma), feeding the indigent, and infrastructural charity over ostentatious miracle-mongering.",
+        "Balanced practice of solitary forty-day retreats tempered by communal prayer and sober spiritual companionship."
+      ],
+      "manuscriptsTextualHeritage": "Baliyani's mystical poetry survives in manuscript anthologies (safinas) of fourteenth-century Fars and modern critical editions, while his sermons, letters, ritual routines, and architectural endowments are documented in Mahmud ibn ʿUthman's Miftah al-Hidaya wa-Misbah al-ʿInaya, critically edited from rare Persian manuscripts in 1997.",
+      "philosophicalContributions": [
+        "Exemplified the practical institutional synthesis of Suhrawardi khanaqah constitutionalism (ʿAwarif al-Maʿarif) within provincial Iranian urban society.",
+        "Demonstrated how classical Persian ghazal aesthetics functioned as devotional pedagogy within shariʿa-centered Sufi communities."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mahmud ibn ʿUthman, Miftah al-Hidaya wa-Misbah al-ʿInaya: Sirat-nama-yi Shaykh Amin al-Din Muhammad Baliyani, ed. ʿImad al-Din Shaykh al-Hukamaʾi (Tehran: Rawzana, 1997).",
+          "note": "Indispensable eyewitness biography completed less than two years after Baliyani's death.",
+          "sourceType": "Contemporaneous Hagiographical Biography"
+        },
+        {
+          "citation": "Khwaju Kirmani, Rawdat al-Anwar (composed 743 AH / 1342 CE).",
+          "note": "Didactic mystical masnavi composed at Kazarun and dedicated directly to Shaykh Amin al-Din Baliyani.",
+          "sourceType": "Dedicated Poetic Masnavi"
+        },
+        {
+          "citation": "Muʿin al-Din Abu al-Qasim Junayd Shirazi, Shadd al-Izar fi Hatt al-Awzar ʿan Zuwwar al-Mazar, ed. Muhammad Qazwini and ʿAbbas Iqbal (Tehran, 1949).",
+          "note": "Fourteenth-century biographical guide to saints of Fars corroborating the Baliyani family's stature.",
+          "sourceType": "Regional Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Denise Aigle",
+          "publication": "Institut Français de Recherche en Iran (Peeters)",
+          "title": "Le Fars sous la domination mongole: Politique et fiscalité (XIIIe–XIVe s.)",
+          "year": "2005"
+        },
+        {
+          "author": "Denise Aigle",
+          "publication": "Bibliothèque de l'École des Hautes Études / Brepols",
+          "title": "Un fondateur d'ordre en milieu rural: Le cheikh Amīn al-Dīn Balyānī (in Saints orientaux)",
+          "year": "1995"
+        },
+        {
+          "author": "A. J. Arberry",
+          "publication": "University of Oklahoma Press",
+          "title": "Shiraz: Persian City of Saints and Poets",
+          "year": "1960"
+        }
+      ],
+      "spiritualPractices": [
+        "Annual and seasonal forty-day retreats (arbaʿiniyya) governed by progressive fasting, nocturnal tahajjud prayer, and continuous dhikr.",
+        "Public audition and instructional recitation of Suhrawardi's ʿAwarif al-Maʿarif and al-Baghawi's Masabih al-Sunna inside the Dar al-Safa khanaqah."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct Biographical Attestation in Miftah al-Hidaya",
+          "name": "Ziyaʾ al-Din ʿAli Baliyani",
+          "relationship": "Father and early instructor in religious sciences and ascetic discipline",
+          "slug": null
+        },
+        {
+          "evidenceType": "Direct Biographical Attestation in Miftah al-Hidaya",
+          "name": "Awhad al-Din ʿAbd Allah Baliyani",
+          "relationship": "Paternal uncle and senior Suhrawardi-affiliated shaykh who invested him with the khirqa in youth",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shihab al-Din Abu Hafs ʿUmar al-Suhrawardi -> Najib al-Din ʿAli ibn Buzghush Shirazi / Zahir al-Din ʿAbd al-Rahman Buzghush -> Baliyani family line of Kazarun (Awhad al-Din ʿAbd Allah & Ziyaʾ al-Din ʿAli Baliyani) -> Amin al-Din Muhammad Baliyani.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Suhrawardiyya of Fars (Kazarun Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shaykh al-Islam wa-Qudwat al-Awliyaʾ",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal fourteenth-century representative of the Suhrawardi khanaqah tradition in Kazarun and Fars.",
+        "isDisputed": false,
+        "role": "Regional Khanaqah Master",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "Amin al-Din Baliyani",
+    "originalScriptName": "أمين الدين البلياني",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Mahmud ibn ʿUthman, Miftah al-Hidaya wa-Misbah al-ʿInaya",
+      "Diwan-i Amin al-Din Baliyani (mystical poems)",
+      "Junayd Shirazi, Shadd al-Izar"
+    ],
+    "regionSlug": "shiraz",
+    "residenceCenters": [
+      "Kazarun",
+      "Shiraz"
+    ],
+    "shortSummary": "Kazaruni-Suhrawardi master of Fars whose khanaqah shaped fourteenth-century Persian civic piety.",
+    "slug": "amin-al-din-baliyani",
+    "teachingCenters": [
+      "Kazarun (Dar al-Safa Khanaqah)"
+    ],
+    "themes": [
+      "khanaqah-ribat-institutions",
+      "adab-spiritual-etiquette",
+      "khalwah-spiritual-retreat",
+      "hadith-prophetic-piety"
+    ],
+    "transmissionNotes": [
+      "Initiated in Kazarun by his father Ziyaʾ al-Din ʿAli and uncle Awhad al-Din Baliyani.",
+      "Spiritual mentor to biographer Mahmud ibn ʿUthman and Persian poet Khwaju Kirmani."
+    ],
+    "transmissionRoleLabel": "Suhrawardi Master of Kazarun & Patron of Shirazi Mystical Literature",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Bahaʾ al-Din Haydar ibn ʿAli al-Husayni al-Amuli",
+      "Sayyid Bahaʾ al-Din Haydar Amuli"
+    ],
+    "archiveId": "SSC-MPA-0220",
+    "biography": "Fourteenth-century Husaynid scholar and mystic from Mazandaran whose Jamiʿ al-Asrar unified Twelver Imami imamology with Akbari metaphysics, arguing that true Shiʿis and true Sufis share one reality.",
+    "birthPlace": "Amul, Mazandaran (present-day Iran)",
+    "birthYear": 1319,
+    "birthYearApprox": false,
+    "burialLocation": "Najaf, Iraq (exact grave site unpreserved)",
+    "chronologyNote": "Born 720 AH (1319/1320 CE) in Amul; renounced court office in 750 AH (1349 CE); still active in Najaf in 787 AH (1385 CE).",
+    "civilizationalImpacts": [
+      "Established the foundational synthesis of Twelver Shiʿism and Akbari metaphysics in Islamic philosophy.",
+      "Directly influenced Safavid Hikmat thinkers, notably Mulla Sadra and Shiʿi gnostic (ʿirfan) traditions."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      }
+    ],
+    "deathYear": 1385,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Ontological tawhid versus theological tawhid",
+      "Convergence of true Imami Shiʿism and Sufism",
+      "Ali and the Twelve Imams as seal of sainthood",
+      "Triad of shariʿa, tariqa, and haqiqa"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Metaphysical and Theological Compendium",
+          "note": "Magnum opus demonstrating the underlying unity of Twelver Imami theology and Sufi metaphysics through a tripartite analysis of tawhid, revelation, and sainthood.",
+          "originalTitle": "جامع الأسرار ومنبع الأنوار",
+          "title": "Jamiʿ al-Asrar wa-Manbaʿ al-Anwar"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Philosophical-Mystical Commentary",
+          "note": "Extensive Arabic commentary on Ibn ʿArabi's Fusus al-Hikam featuring complex circular mandalic diagrams (dawaʾir) and an Imami critique of Ibn ʿArabi's seal of sainthood.",
+          "originalTitle": "نص النصوص في شرح فصوص الحكم",
+          "title": "Nass al-Nusus fi Sharh Fusus al-Hikam"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Esoteric Qurʾanic Exegesis",
+          "note": "Seven-volume esoteric Qurʾanic commentary modeled intentionally as a Twelver counterpart to Najm al-Din Razi and Simnani's Bahr al-Haqaʾiq.",
+          "originalTitle": "المحيط الأعظم والبحر الخضم في تأويل كتاب الله العزيز المحكم",
+          "title": "al-Muhit al-Aʿzam wa-l-Bahr al-Khidamm"
+        }
+      ],
+      "civilizationalInfluence": "By domesticating Ibn ʿArabi, Sadr al-Din al-Qunawi, and ʿAbd al-Razzaq al-Kashani within rigorous Twelver Imami scholarship at Najaf, Haydar Amuli created the intellectual bridge from classical Sunni-Akbari Sufism to Shiʿi theoretical gnosis (ʿirfan-i nazari), profoundly shaping Ibn Abi Jumhur al-Ahsaʾi, Mulla Sadra, Qadi Saʿid Qummi, and modern seminary teachers from Allama Tabatabaʾi to Ruhollah Khomeini.",
+      "contemporaryRelevance": "Amuli's dialogical thesis that exoteric Shiʿi jurists and anti-Alid Sufis both grasp only fragments of prophetic truth—while realized Imamis and realized Sufis converge at the summit of haqiqa—offers an enduring philosophical resource for intra-Islamic ecumenism and comparative metaphysics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Textual & Later Shiʿi Biographical Reception",
+          "name": "Najaf Imami-ʿIrfani Scholarly Circle",
+          "relationship": "Students and copyists in fourteenth-century Iraq who preserved his autograph diagrams and commentaries",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later anti-Sufi Twelver polemicists in the late Safavid period criticized Amuli's embrace of Ibn ʿArabi, whereas Shiʿi hukamaʾ and ʿurafaʾ honored him as a foundational mujtahid-gnostic. His exact death date after 787 AH (1385 CE) remains unrecorded.",
+        "historicalEvidence": "Richly documented through detailed autobiographical introductions to Nass al-Nusus and Risalat Naqd al-Nuqud, a dated ijaza written by Fakhr al-Muhaqqiqin al-Hilli in 759 AH (1358 CE), and surviving autograph manuscripts with geometric cosmological diagrams in Istanbul (Carullah) and Tehran.",
+        "philosophicalCommentary": "Henry Corbin and Hermann Landolt emphasize Amuli's distinction between theological tawhid (God alone is worshiped: la maʿbuda illa Allah) brought by prophets and ontological tawhid (nothing exists save God: la mawjuda illa Allah) unveiled through saintly wilayah.",
+        "traditionalNarrative": "Biographical memory highlights his dramatic nocturnal conversion in Amul, when he discarded ministerial robes for a coarse sackcloth just before assassins struck down his Bavandid royal patron Fakhr al-Dawla Hasan."
+      },
+      "extendedBiography": "Born into an Alid family in Amul, Mazandaran, Sayyid Haydar Amuli studied jurisprudence in Khurasan and Astarabad before serving briefly as minister and confidant to the Bavandid ruler Fakhr al-Dawla Hasan. Following an inward spiritual crisis on the eve of his patron's assassination in 1349, he abandoned courtly life, donned the Sufi cloak under Shaykh Nur al-Din Tihrani in Isfahan, and journeyed to the Hijaz and Iraq.\n\nSettling in Najaf, where he received scholarly authorization from Fakhr al-Muhaqqiqin al-Hilli, Amuli composed Jamiʿ al-Asrar and Nass al-Nusus, his monumental commentary on Ibn ʿArabi's Fusus al-Hikam. While accepting Akbari ontological tawhid, he critiqued Ibn ʿArabi's theory of the seal of sainthood, identifying absolute Muhammadan wilayah with Ali ibn Abi Talib and the Twelve Imams.",
+      "historicalControversies": "Amuli engaged in a double critique: he rebuked literalist Imami jurists who rejected Sufi unveiling and inner purification, while simultaneously refuting Ibn ʿArabi's claim that Jesus or Ibn ʿArabi himself served as Seal of Universal/Muhammadan Sainthood, insisting on textual and metaphysical grounds that Ali ibn Abi Talib holds absolute wilayah and the Mahdi holds particular Muhammadan sealing.",
+      "majorTeachings": [
+        "Distinction between exoteric prophetic tawhid al-uluhiyya (unity of worship) and esoteric saintly tawhid al-wujud (ontological unity of Being), symbolized as ink and letters.",
+        "Essential identity of the true Twelver Shiʿi (muʾmin mumtahan) and the realized Sufi, since both inherit prophetic haqiqa through the Imams' wilayah.",
+        "Organic integration of shariʿa (outer law), tariqa (moral-spiritual path), and haqiqa (direct ontological witnessing) as concentric dimensions of one reality."
+      ],
+      "manuscriptsTextualHeritage": "Remarkable autograph manuscripts of Nass al-Nusus (completed in Najaf c. 1380) survive with twenty-eight intricate multicolored concentric diagrams drafted by Amuli's own hand to visualize ontological emanation, prophethood, and the Twelve Imams, critically published by Henry Corbin and Osman Yahya.",
+      "philosophicalContributions": [
+        "Reconfigured Ibn ʿArabi's theory of Khatm al-Awliyaʾ (Seal of Saints) into a systematic philosophical Imamology centered on Ali ibn Abi Talib and the Muhammadan Mahdi.",
+        "Synthesized transmission-based knowledge (naql), demonstrative reason (ʿaql), and mystical unveiling (kashf) as three mutually confirming epistemic scales (mawazin)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Sayyid Haydar Amuli, La philosophie shiʿite: 1. Somme des doctrines ésotériques (Jamiʿ al-Asrar); 2. Traité de la connaissance de l'être (Fi Maʿrifat al-Wujud), ed. Henry Corbin and Osman Yahya (Tehran/Paris: Adrien-Maisonneuve, 1969).",
+          "note": "Landmark critical edition of Amuli's flagship synthesis.",
+          "sourceType": "Authored Metaphysical Treatise"
+        },
+        {
+          "citation": "Sayyid Haydar Amuli, Le texte des textes (Nass al-Nusus): Commentaire des Fusus al-hikam d'Ibn ʿArabi, Prolégomènes, ed. Henry Corbin and Osman Yahya (Tehran/Paris, 1975).",
+          "note": "Critical edition of the extensive prologue and twenty-eight metaphysical diagrams from his autograph codex.",
+          "sourceType": "Authored Commentary & Diagrams"
+        },
+        {
+          "citation": "Mirza ʿAbd Allah Afandi Isfahani, Riyad al-ʿUlamaʾ wa-Hiyad al-Fudalaʾ (Qum, 1981).",
+          "note": "Classical Imami bio-bibliographical notice preserving records of Amuli's ijazas and manuscripts.",
+          "sourceType": "Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Henry Corbin",
+          "publication": "Gallimard",
+          "title": "En Islam iranien: Aspects spirituels et philosophiques, Tome III: Les fidèles d'amour, shî'isme et soufisme",
+          "year": "1972"
+        },
+        {
+          "author": "Etan Kohlberg",
+          "publication": "Encyclopaedia Iranica Foundation",
+          "title": "Āmolī, Sayyed Bahāʾ-al-Dīn Ḥaydar (Encyclopaedia Iranica)",
+          "year": "1985"
+        },
+        {
+          "author": "Peter Antes",
+          "publication": "Klaus Schwarz Verlag",
+          "title": "Zur Theologie der Schiʿa: Eine Untersuchung des Ǧāmiʿ al-asrār wa-manbaʿ al-anwār von Sayyid Ḥaidar Āmulī",
+          "year": "1971"
+        }
+      ],
+      "spiritualPractices": [
+        "Wearing the formal Sufi khirqa combined with contemplative seclusion, fasting, and continuous invocation of the divine names at the shrines of Iraq.",
+        "Visual-meditative contemplation of cosmological mandalic diagrams (dawaʾir) mapping the descent of Being and return of consciousness."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct Autobiographical Attestation",
+          "name": "Shaykh Nur al-Din Tihrani",
+          "relationship": "Sufi master in Isfahan who invested Amuli with the formal khirqa-yi surat after 1349",
+          "slug": null
+        },
+        {
+          "evidenceType": "Dated Written Ijaza (759 AH / 1358 CE)",
+          "name": "Fakhr al-Muhaqqiqin Muhammad ibn al-Hasan al-Hilli",
+          "relationship": "Leading Twelver Imami jurist-theologian in Iraq who granted him scholarly authorization",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Muhyi al-Din Ibn ʿArabi -> Sadr al-Din al-Qunawi -> Muʾayyad al-Din al-Jandi -> ʿAbd al-Razzaq al-Kashani & Dawud al-Qaysari -> Sayyid Haydar Amuli -> Ibn Abi Jumhur al-Ahsaʾi -> Mulla Sadra Shirazi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya / Shiʿi ʿIrfan Synthesis"
+        },
+        {
+          "chainSummary": "Imam ʿAli ibn Abi Talib -> Early Ascetics & Kubrawi/Suhrawardi Khirqa Transmitters -> Shaykh Nur al-Din Tihrani (Isfahan) -> Sayyid Haydar Amuli.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Imami-Sufi Khirqa Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Sultan al-Muhaqqiqin wa-Bahaʾ al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Major fourteenth-century Imami commentator on Ibn ʿArabi's Fusus al-Hikam and architect of Shiʿi Akbari gnosis.",
+        "isDisputed": false,
+        "role": "Imami-Akbari Commentator & Synthesist",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Sayyid Haydar Amuli",
+    "originalScriptName": "حيدر الآملي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Jamiʿ al-Asrar wa-Manbaʿ al-Anwar",
+      "Nass al-Nusus fi Sharh Fusus al-Hikam",
+      "Tafsir al-Muhit al-Aʿzam"
+    ],
+    "regionSlug": "isfahan",
+    "residenceCenters": [
+      "Amul",
+      "Astarabad",
+      "Isfahan",
+      "Baghdad",
+      "Najaf"
+    ],
+    "shortSummary": "Twelver Shiʿi mystic-philosopher who synthesized Imami theology with Ibn ʿArabi's ontology of tawhid.",
+    "slug": "haydar-amuli",
+    "teachingCenters": [
+      "Najaf"
+    ],
+    "themes": [
+      "tawhid-divine-unity",
+      "unity-of-being",
+      "wilayah-sainthood",
+      "philosophy-mystical-thought",
+      "quranic-esoteric-exegesis"
+    ],
+    "transmissionNotes": [
+      "Invested with the Sufi cloak by Shaykh Nur al-Din Tihrani in Isfahan after 1349.",
+      "Received Twelver scholarly ijaza in Iraq from Fakhr al-Muhaqqiqin al-Hilli in 1358."
+    ],
+    "transmissionRoleLabel": "Architect of the Twelver Imami & Akbari Metaphysical Synthesis",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Siraj al-Din ʿUmar ibn Akmal al-Din al-Lahiji al-Khalwati",
+      "Pir ʿUmar Khalwati"
+    ],
+    "archiveId": "SSC-MPA-0221",
+    "biography": "Iranian ascetic master active across Khwarazm, Tabriz, and Herat whose rigorous practice of forty-day solitary retreats gave name and contemplative structure to the widespread Khalwatiyya Sufi order.",
+    "birthPlace": "Lahijan, Gilan (present-day Iran)",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Tabriz (grave near Surkhab/Valiyan-Kuh tradition), East Azerbaijan, Iran",
+    "chronologyNote": "Birth year unrecorded (early fourteenth century in Gilan); died Shaʿban 800 AH (April/May 1397 CE) in Tabriz.",
+    "civilizationalImpacts": [
+      "Inspired the Khalwatiyya order, which became one of the largest Sufi networks of the Ottoman and Arab worlds.",
+      "Codified intensive cell-retreat discipline and seven-name dhikr pedagogy within post-Mongol Sufism."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1397,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Extended forty-day solitary retreat (khalwa)",
+      "Progressive dhikr of the seven divine names",
+      "Purification of the seven stages of the nafs",
+      "Visionary dream analysis under master guidance"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Although ʿUmar al-Khalwati operated over an informal circle of ascetic renunciants during the turbulent post-Ilkhanid and Timurid transitions, his lineage—systematized two generations later by Sayyid Yahya al-Shirwani al-Bakuvi (d. 1464)—expanded into the most prolific Sufi network of the Ottoman Empire, the Balkans, Egypt (al-Azhar), and North Africa, spawning major sub-orders including the Gulshaniyya, Shabaniyya, Jarrahiyya, and Sammaniyya.",
+      "contemporaryRelevance": "ʿUmar al-Khalwati's legacy remains central to living Khalwati/Halveti contemplative communities worldwide and to historical investigations of how decentralized rural-urban Persianate ascetic circles evolved into structured imperial tariqas.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus (Nafahat al-Uns & Lemezat)",
+          "name": "Shaykh Akhi Miram al-Khalwati",
+          "relationship": "Principal successor who propagated the Khalwati method in Herat and Anatolia",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Attestation",
+          "name": "Hajji ʿIzz al-Din Turkmani",
+          "relationship": "Azerbaijani successor linking ʿUmar al-Khalwati via Sadr al-Din Khiyawi to Yahya al-Shirwani",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Ottoman Halveti hagiographers occasionally attributed short Arabic tracts on retreat etiquette (Risala fi Adab al-Khalwa) directly to ʿUmar al-Khalwati, whereas critical historians (such as John J. Curry and B.G. Martin) treat early Khalwati transmission as primarily oral and practical prior to Yahya al-Shirwani's fifteenth-century codification.",
+        "historicalEvidence": "Attested within eighty years of his death in ʿAbd al-Rahman Jami's Nafahat al-Uns (1478)—drawing on Herati eyewitness memory—and corroborated by Hafiz Husayn Karbalaʾi's Rawdat al-Jinan in Tabriz and Lamiʿi Chalabi's Ottoman additions.",
+        "philosophicalCommentary": "Modern scholarship highlights how early Khalwatiyya carried forward the Abhariyya-Zahidiyya branch of the Suhrawardiyya—sharing its spiritual ancestor Ibrahim Zahid Gilani with the Safaviyya—while pivoting toward individualized cell asceticism and seven-stage nafs psychology.",
+        "traditionalNarrative": "Khalwati hagiography (notably Hulvi's Lemezat) recounts that ʿUmar withdrew into the hollow trunk of a massive plane tree in the mountains to complete forty consecutive forty-day retreats, prompting his uncle Akhi Muhammad to address him as 'O Khalwati!'"
+      },
+      "extendedBiography": "Originating from Lahijan in Gilan, ʿUmar al-Khalwati trained in Khwarazm under his uncle Akhi Muhammad, a successor of Ibrahim Zahid Gilani in the Abhariyya-Suhrawardiyya lineage. After succeeding his uncle, ʿUmar moved across post-Ilkhanid Persia, establishing disciples in Qara Qoyunlu Tabriz, visiting Mamluk Egypt, and teaching in Timurid Herat before dying in Tabriz in 1397.\n\nFamed in hagiography for performing consecutive forty-day retreats inside solitary cells and a hollow plane tree, he received the epithet al-Khalwati. Centered on strict fasting, silence, dream analysis, and progressive dhikr of the divine names, his contemplative discipline was later codified into the transregional Khalwatiyya order by Yahya al-Shirwani.",
+      "historicalControversies": "According to Jami and Ottoman chroniclers, ʿUmar declined sumptuous royal patronage in Mamluk Cairo and navigated delicate relations with Qara Qoyunlu and Timurid rulers—reportedly meeting Timur in Herat or Azerbaijan—while strictly forbidding disciples from trading ascetic solitude for courtly sinecures.",
+      "majorTeachings": [
+        "Solitary retreat (khalwa) in a dark, narrow cell or wilderness refuge as the decisive crucible for breaking egoic attachments.",
+        "Stepwise ascent of the soul across seven degrees of the nafs—from commanding (ammara) to purified (kamilah/mardiyya)—paired with invocation of specific divine names (asmaʾ-i sabʿa).",
+        "Continuous disclosure of nocturnal dreams and waking visions (waqiʿat) to the shaykh to diagnose subtle self-deception."
+      ],
+      "manuscriptsTextualHeritage": "ʿUmar al-Khalwati left no confirmed authentic book from his own pen; his biographical record, ascetic maxims, and retreat instructions were preserved orally among Herati and Azerbaijani disciples before entering written transmission in Jami's Nafahat al-Uns (1478), Karbalaʾi's Rawdat al-Jinan, and Mahmud Cemaleddin Hulvi's seventeenth-century Ottoman compendium Lemezat-i Hulviyye.",
+      "philosophicalContributions": [
+        "Translated Suhrawardi khanaqah spirituality into an intensive interior psychology of the seven stages of the nafs matched to progressive divine names.",
+        "Demonstrated the portability of cell-based retreat pedagogy across shifting post-Mongol political frontiers from Khwarazm and Herat to Tabriz."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-Uns min Hadarat al-Quds, ed. Mahmud ʿAbidi (Tehran: Ittilaʿat, 1991).",
+          "note": "Earliest major Persian tabaqat notice documenting ʿUmar al-Khalwati's residence in Herat and Tabriz and his uncle Akhi Muhammad.",
+          "sourceType": "Classical Tabaqat"
+        },
+        {
+          "citation": "Mahmud Cemaleddin el-Hulvi, Lemezat-i Hulviyye ez Lemʿat-i ʿUlviyye, ed. Mehmet Serhan Tayşi (Istanbul, 1993).",
+          "note": "Comprehensive Ottoman Halveti biographical chronicle preserving early lineage traditions and retreat anecdotes.",
+          "sourceType": "Order Hagiographical Chronicle"
+        },
+        {
+          "citation": "Hafiz Husayn Karbalaʾi Tabrizi, Rawdat al-Jinan wa-Jannat al-Janan, ed. Jaʿfar Sultan al-Qurraʾi (Tehran, 1965–1970).",
+          "note": "Local Tabrizi shrine history documenting ʿUmar al-Khalwati's death date (800 AH) and burial site in Tabriz.",
+          "sourceType": "Regional Shrine Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "John J. Curry",
+          "publication": "Edinburgh University Press",
+          "title": "The Transformation of Muslim Mystical Thought in the Ottoman Empire: The Rise of the Halveti Order, 1350–1650",
+          "year": "2010"
+        },
+        {
+          "author": "B. G. Martin",
+          "publication": "University of California Press",
+          "title": "A Short History of the Khalwati Order of Dervishes (in Scholars, Saints, and Sufis, ed. Nikki R. Keddie)",
+          "year": "1972"
+        },
+        {
+          "author": "J. Spencer Trimingham",
+          "publication": "Oxford University Press",
+          "title": "The Sufi Orders in Islam",
+          "year": "1971"
+        }
+      ],
+      "spiritualPractices": [
+        "Consecutive forty-day solitary retreats (arbaʿin) marked by minimal food intake, perpetual ablution, silence, and nocturnal vigil.",
+        "Vocal and silent repetition of the seven foundational divine names (starting with La ilaha illa Allah, Allah, Hu) correlated with inner spiritual stations."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Akhi Muhammad ibn Nur al-Khalwati (al-Khorazmi)",
+          "relationship": "Paternal/maternal uncle and initiating master in Khwarazm",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Najib al-Suhrawardi -> Qutb al-Din al-Abhari -> Ibrahim Zahid Gilani -> Akhi Muhammad al-Khalwati -> ʿUmar al-Khalwati -> Akhi Miram / Hajji ʿIzz al-Din -> Sadr al-Din Khiyawi -> Sayyid Yahya al-Shirwani al-Bakuvi.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Suhrawardiyya-Zahidiyya-Khalwatiyya (Pir-i Awwal to Pir-i Thani)"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Pir-i Awwal & Siraj al-Din",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Revered as Pir-i Awwal (First Master) and eponymous exemplar of the Khalwatiyya order.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "khalwatiyya"
+      },
+      {
+        "affiliationNote": "Trained in the Abhariyya-Zahidiyya branch of the Suhrawardiyya via his uncle Akhi Muhammad.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "ʿUmar al-Khalwati",
+    "originalScriptName": "عمر الخلوتي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Jami, Nafahat al-Uns min Hadarat al-Quds",
+      "Hulvi, Lemezat-i Hulviyye ez Lemʿat-i ʿUlviyye",
+      "Lamiʿi Chalabi, Tarjuma-yi Nafahat al-Uns"
+    ],
+    "regionSlug": "tabriz-ardabil",
+    "residenceCenters": [
+      "Lahijan",
+      "Khwarazm",
+      "Tabriz",
+      "Herat"
+    ],
+    "shortSummary": "Fourteenth-century Suhrawardi ascetic and eponymous founder of the Khalwatiyya Sufi order in Tabriz.",
+    "slug": "umar-al-khalwati",
+    "teachingCenters": [
+      "Tabriz",
+      "Herat"
+    ],
+    "themes": [
+      "khalwah-spiritual-retreat",
+      "contemplation-dhikr",
+      "asceticism-renunciation",
+      "dreams-visions",
+      "institutional-orders"
+    ],
+    "transmissionNotes": [
+      "Initiated in Khwarazm by his uncle Akhi Muhammad al-Khalwati in the Zahidi-Suhrawardi line.",
+      "Spiritual lineage institutionalized across Baku and Anatolia via Yahya al-Shirwani al-Bakuvi."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder (Pir-i Awwal) of the Khalwatiyya Order",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

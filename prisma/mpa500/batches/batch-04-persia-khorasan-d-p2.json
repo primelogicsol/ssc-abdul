@@ -1,0 +1,1168 @@
+[
+  {
+    "alternateNames": [
+      "Mirza Muhammad Taqi Kirmani",
+      "Muzaffar Ali Shah"
+    ],
+    "archiveId": "SSC-MPA-0236",
+    "biography": "Mirza Muhammad Taqi Kirmani, titled Muzaffar ʿAli Shah, was a physician-philosopher of Kirman and leading Nimatullahi master during the late eighteenth-century Sufi revival.",
+    "birthPlace": "Kirman, Iran",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Kermanshah, Iran",
+    "chronologyNote": "Birth year unrecorded in Qajar biographical sources; died in detention in Kermanshah in 1215 AH / 1800 CE.",
+    "civilizationalImpacts": [
+      "Defended the revival of Nimatullahi Sufism within Twelver Shiʿi scholarly culture in Kirman.",
+      "Composed Divan-i Mushtaqiyya, preserving the lyrical memory of the martyred Mushtaq ʿAli Shah.",
+      "Articulated Sufi-philosophical hermeneutics in Persian prose works read across Qajar Iran."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1800,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of Imami Shiʿism and Akbari gnosis",
+      "Spiritual alchemy of the purified heart",
+      "Wilayah as esoteric axis of prophetic law",
+      "Poetic remembrance of the martyred master"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Unanimously Attested",
+          "genre": "Mystical-theological prose treatise",
+          "note": "Persian exposition harmonizing Twelver Shiʿi doctrine, spiritual alchemy, and Sufi gnosis.",
+          "originalTitle": "کبریت احمر",
+          "title": "Kibrit-i Ahmar (The Red Sulphur)"
+        },
+        {
+          "attributionStatus": "Unanimously Attested",
+          "genre": "Mystical poetry (ghazals and elegies)",
+          "note": "Dedicated to the memory and spiritual presence of his master Mushtaq ʿAli Shah.",
+          "originalTitle": "دیوان مشتاقیه",
+          "title": "Divan-i Mushtaqiyya"
+        },
+        {
+          "attributionStatus": "Unanimously Attested",
+          "genre": "Didactic mathnawi commentary",
+          "note": "Versified mystical exegesis of Surat al-Fatiha and foundational theological mysteries.",
+          "originalTitle": "بحر الاسرار (سبع المثانی)",
+          "title": "Bahr al-Asrar"
+        }
+      ],
+      "civilizationalInfluence": "Muzaffar ʿAli Shah elevated the intellectual stature of the Deccani-Iranian Nimatullahi revival by framing ecstatic dervish spirituality in the learned idiom of Avicennan medicine, Sadrian philosophy, and Twelver jurisprudence. His prose and verse established an enduring literary canon for Qajar-era Persian Sufism.",
+      "contemporaryRelevance": "His works remain foundational texts in contemporary Nimatullahi circles for understanding how contemplative love (ʿishq) and rigorous philosophical theology coexist within modern Persianate Sufism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical tabaqat attestation",
+          "name": "Rawnaq ʿAli Shah Bami (Muhammad Husayn)",
+          "relationship": "Close Kirmani companion and co-disciple who studied esoteric doctrine in his circle",
+          "slug": null
+        },
+        {
+          "evidenceType": "Nimatullahi biographical chronicle",
+          "name": "Mirza Muhammad ʿAli Kirmani",
+          "relationship": "Local Kirmani scholarly disciple and transmitter of his poetic corpus",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Anti-Sufi clerical accounts describe his death in Kermanshah in 1800 as natural illness during questioning, whereas Nimatullahi chronicles attribute it to deliberate poisoning in Agha Muhammad ʿAli Bihbahani's custody.",
+        "historicalEvidence": "His medical-scholarly background in Kirman, initiation into the circle of Mushtaq ʿAli Shah and Nur ʿAli Shah, authorship of Kibrit-i Ahmar and Divan-i Mushtaqiyya, and detention in Kermanshah in 1215/1800 are documented across Qajar chronicles.",
+        "philosophicalCommentary": "His writings treat spiritual guidance through the metaphor of red sulphur (al-kibrit al-ahmar), signifying the rare transformative agency of the realized saint upon the seeker's soul.",
+        "traditionalNarrative": "Nimatullahi hagiography venerates him as an ecstatic sage whose sudden conversion from elite Kirmani scholar to barefoot disciple followed a single transformative gaze from Mushtaq ʿAli Shah."
+      },
+      "extendedBiography": "Mirza Muhammad Taqi Kirmani mastered medicine, philosophy, and Twelver Shiʿi jurisprudence in Kirman before meeting the Nimatullahi masters Mushtaq ʿAli Shah and Nur ʿAli Shah Isfahani. After Mushtaq ʿAli Shah's stoning in 1792, he embraced dervish discipline, received the title Muzaffar ʿAli Shah, and served as a senior spiritual deputy.\n\nIn Kibrit-i Ahmar, Bahr al-Asrar, and the Divan-i Mushtaqiyya, he harmonized Akbari metaphysics with Imami devotion. Summoned to Kermanshah during the anti-Sufi purges led by the jurist Agha Muhammad ʿAli Bihbahani, Muzaffar ʿAli Shah died under detention in 1800 and was commemorated in Nimatullahi memory as a martyr of the Iranian revival.",
+      "historicalControversies": "His prominent defection from Kirman's clerical-medical elite to the reviled wandering dervishes provoked fierce hostility from strict Usuli jurists, culminating in his arrest in Kermanshah by Agha Muhammad ʿAli Bihbahani ('Sufi-kush').",
+      "majorTeachings": [
+        "True adherence to the Imami shariʿa requires inward realization of wilayah through a living spiritual guide.",
+        "Transformative divine love dissolves scholarly pride and awakens direct experiential gnosis (maʿrifa).",
+        "The realized master acts as spiritual elixir (kibrit-i ahmar) transmuting base egoic faculties into luminous spirit."
+      ],
+      "manuscriptsTextualHeritage": "Manuscripts of Kibrit-i Ahmar, Bahr al-Asrar, Majmaʿ al-Bihar, and Divan-i Mushtaqiyya circulated widely in nineteenth-century Kirman, Shiraz, and Tehran before lithograph and modern critical editions were published in Iran.",
+      "philosophicalContributions": [
+        "Synthesized Akbari ontology and Sadrian soul-theory with Twelver Shiʿi imamology in accessible Persian prose.",
+        "Developed a poetic-hermeneutic commentary on Quranic opening verses in Bahr al-Asrar."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muzaffar ʿAli Shah Kirmani, Divan-i Mushtaqiyya, Tehran / Kirman lithograph and modern printings.",
+          "note": "Primary poetic record of his devotion to Mushtaq ʿAli Shah and Nur ʿAli Shah.",
+          "sourceType": "Authored Poetic Corpus"
+        },
+        {
+          "citation": "Zayn al-ʿAbidin Shirwani (Mast ʿAli Shah), Riyad al-Siyaha, ed. Asghar Hamid Rabbani (Tehran, 1960).",
+          "note": "Early nineteenth-century Nimatullahi biographical notice detailing his life and death in Kermanshah.",
+          "sourceType": "Sufi Biographical Geography"
+        },
+        {
+          "citation": "Maʿsum ʿAli Shah Shirazi, Taraʾiq al-Haqaʾiq, ed. Muhammad Jaʿfar Mahjub, 3 vols. (Tehran, 1960–1966).",
+          "note": "Comprehensive Qajar Sufi chronicle preserving letters, notices, and lineage data.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Nasrollah Pourjavady and Peter Lamborn Wilson",
+          "publication": "Imperial Iranian Academy of Philosophy",
+          "title": "Kings of Love: The Poetry and History of the Niʿmatullāhī Sufi Order",
+          "year": "1978"
+        },
+        {
+          "author": "Leonard Lewisohn",
+          "publication": "Bulletin of the School of Oriental and African Studies 61/3",
+          "title": "An Introduction to the History of Modern Persian Sufism, Part I: The Niʿmatullāhī Order: Persecution, Revival and Schism",
+          "year": "1998"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Niʿmat-Allāhiyya",
+          "year": "1995"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent invocation of the heart (dhikr-i qalbi) transmitted through Nimatullahi initiation.",
+        "Contemplative composition and audition of elegiac mystical ghazals honoring spiritual masters."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical verse and tabaqat consensus",
+          "name": "Mushtaq ʿAli Shah Isfahani",
+          "relationship": "Primary spiritual awakener and companion in Kirman",
+          "slug": null
+        },
+        {
+          "evidenceType": "Initiatic silsila and authored works",
+          "name": "Nur ʿAli Shah Isfahani",
+          "relationship": "Initiating Nimatullahi master who conferred the title Muzaffar ʿAli Shah",
+          "slug": "nur-ali-shah-isfahani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Maʿsum ʿAli Shah Dakkani -> Nur ʿAli Shah Isfahani (with Mushtaq ʿAli Shah) -> Muzaffar ʿAli Shah Kirmani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Nimatullahiyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Qudwat al-ʿArifin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Senior khalifa of Nur ʿAli Shah Isfahani and intellectual pillar of the Kirman circle.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "nimatullahiyya"
+      }
+    ],
+    "name": "Muzaffar ʿAli Shah Kirmani",
+    "originalScriptName": "مظفرعلی‌شاه کرمانی (میرزا محمدتقی کرمانی)",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Kibrit-i Ahmar (The Red Sulphur)",
+      "Divan-i Mushtaqiyya (Lyrical Divan)",
+      "Bahr al-Asrar (versified Quranic-mystical treatise)"
+    ],
+    "regionSlug": "kirman-mahan",
+    "residenceCenters": [
+      "Kirman",
+      "Kermanshah"
+    ],
+    "shortSummary": "Eighteenth-century Kirmani physician, poet, and Nimatullahi master who bridged Shiʿi philosophy and Sufi lyricism.",
+    "slug": "muzaffar-ali-shah-kirmani",
+    "teachingCenters": [
+      "Kirman"
+    ],
+    "themes": [
+      "wilayah-sainthood",
+      "poetry-artistic-expression",
+      "unity-of-being",
+      "divine-love-devotion"
+    ],
+    "transmissionNotes": [
+      "Initiated in Kirman by Mushtaq ʿAli Shah and authorized by Nur ʿAli Shah Isfahani.",
+      "Transmitted Nimatullahi esoteric doctrine to early Qajar scholarly disciples."
+    ],
+    "transmissionRoleLabel": "Physician-Philosopher & Nimatullahi Master of Kirman",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Mulla Muhammad Jaʿfar Qaraguzlu Kabudarahangi",
+      "Majdhub ʿAli Shah Hamadani"
+    ],
+    "archiveId": "SSC-MPA-0237",
+    "biography": "Mulla Muhammad Jaʿfar Kabudarahangi, titled Majdhub ʿAli Shah, was a Hamadani jurist and mystic who led the Nimatullahi order from 1818 until his death in Tabriz in 1823.",
+    "birthPlace": "Kabudarahang, Hamadan, Iran",
+    "birthYear": 1762,
+    "birthYearApprox": false,
+    "burialLocation": "Tabriz (near Sayyid Hamza Shrine), Iran",
+    "chronologyNote": "Born 1175 AH / 1762 CE in Kabudarahang; served as Nimatullahi qutb from 1818 until his death in 1238 AH / 1823 CE.",
+    "civilizationalImpacts": [
+      "Bridged the divide between Usuli Shiʿi seminary learning and revived Nimatullahi Sufism.",
+      "Authored Mirʾat al-Haqq and practical treatises defending Sufi dhikr on scriptural grounds."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1823,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Harmony of shariʿa jurisprudence and tariqa",
+      "Heart-invocation (dhikr-i qalbi) discipline",
+      "Imami wilayah as inner reality of Sufism",
+      "Ascetic detachment within scholarly life"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Unanimously Attested",
+          "genre": "Theological and mystical treatise",
+          "note": "Systematic defense and exposition of Sufi doctrine, wilayah, and spiritual practice within Twelver Islam.",
+          "originalTitle": "مرآت الحق",
+          "title": "Mirʾat al-Haqq (The Mirror of Truth)"
+        },
+        {
+          "attributionStatus": "Unanimously Attested",
+          "genre": "Manual of spiritual wayfaring",
+          "note": "Practical Persian guide to stages of ethical purification, invocation, and contemplation.",
+          "originalTitle": "مراحل السالکین",
+          "title": "Marahil al-Salikin"
+        },
+        {
+          "attributionStatus": "Unanimously Attested",
+          "genre": "Collected epistles",
+          "note": "Doctrinal letters and treatises on dhikr, ascetic conduct, and esoteric Shiʿi hermeneutics.",
+          "originalTitle": "رسائل مجذوبیه",
+          "title": "Rasaʾil-i Majdhubiyya"
+        }
+      ],
+      "civilizationalInfluence": "By uniting impeccable credentials as an Usuli-trained Twelver jurist with supreme leadership of the Nimatullahi order, Majdhub ʿAli Shah shielded Persian Sufism from complete marginalization after the eighteenth-century anti-Sufi purges and re-anchored the order in sober, literate seminary culture.",
+      "contemporaryRelevance": "His treatises remain central manuals in modern Nimatullahi branches for articulating the legal and scriptural foundations of silent dhikr and spiritual discipleship within Shiʿi Islam.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Direct succession and autobiographical notice in Riyad al-Siyaha",
+          "name": "Zayn al-ʿAbidin Shirwani (Mast ʿAli Shah)",
+          "relationship": "Principal successor and designated qutb of the central Nimatullahi line",
+          "slug": "mast-ali-shah-shirazi"
+        },
+        {
+          "evidenceType": "Qajar Sufi chronicles",
+          "name": "Kawthar ʿAli Shah Hamadani (Mulla Rida Hamadani)",
+          "relationship": "Senior disciple and authorized shaykh who led a parallel Nimatullahi circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Following his death in 1823, disciples diverged over whether supreme leadership passed exclusively to Mast ʿAli Shah Shirwani or also through Kawthar ʿAli Shah Hamadani and other deputies.",
+        "historicalEvidence": "His seminary education in Isfahan and Iraq under figures such as Mirza Qummi and Bahr al-ʿUlum, initiation under Nur ʿAli Shah and Husayn ʿAli Shah, authorship of Mirʾat al-Haqq, and burial in Tabriz in 1238/1823 are firmly attested.",
+        "philosophicalCommentary": "His writings draw on both Sadrian metaphysics and classical hadith corpora of al-Kulayni and Ibn Babawayh to present Sufism as the inward spirit of Twelver jurisprudence.",
+        "traditionalNarrative": "Order chronicles emphasize that even while attaining recognition as an authoritative mujtahid, he experienced profound spiritual attraction (jadhba) under Nur ʿAli Shah, earning the title Majdhub ʿAli Shah."
+      },
+      "extendedBiography": "Born in Kabudarahang near Hamadan in 1762, Mulla Muhammad Jaʿfar Qaraguzlu studied jurisprudence, hadith, and philosophy in Isfahan, Kashan, and the Iraqi shrine cities under leading Shiʿi scholars. Drawn toward inward realization, he pledged allegiance to Nur ʿAli Shah Isfahani and later completed his spiritual training under Husayn ʿAli Shah, whom he succeeded as Nimatullahi qutb in 1818.\n\nCombining seminary authority with contemplative rigor, Majdhub ʿAli Shah composed Mirʾat al-Haqq and Marahil al-Salikin to demonstrate the compatibility of Sufi dhikr and spiritual guidance with Twelver orthodoxy. Facing renewed clerical hostility in central Iran, he traveled northwest and died in Tabriz in 1823, leaving a stabilized network of literate Nimatullahi deputies.",
+      "historicalControversies": "Despite his stature as a trained jurist, anti-Sufi ulama in Hamadan and Isfahan denounced his Sufi teaching circles, prompting his relocation toward Tabriz in his final year; after his death, leadership succession saw the first minor Qajar-era branching within the revived Nimatullahiyya.",
+      "majorTeachings": [
+        "Outward observance of prophetic and Imami law is inseparable from inward purification of the heart.",
+        "Perpetual silent invocation (dhikr-i khafi) polishes the mirror of the intellect to receive divine unveiling.",
+        "Authentic spiritual guidance transmits the esoteric wilayah of the Imams without claiming legislative authority."
+      ],
+      "manuscriptsTextualHeritage": "Autograph and early Qajar copies of Mirʾat al-Haqq, Marahil al-Salikin, and Rasaʾil-i Majdhubiyya are preserved in Iranian manuscript libraries in Tehran, Mashhad, and Hamadan, with multiple modern editions published by Nimatullahi presses.",
+      "philosophicalContributions": [
+        "Formulated a rigorous apologetic integrating Usuli legal methodology with Akbari-Sadrian spiritual ontology.",
+        "Systematized the phenomenology of silent heart-invocation and forty-day retreats for Shiʿi seminary audiences."
+      ],
+      "primarySources": [
+        {
+          "citation": "Majdhub ʿAli Shah Kabudarahangi, Mirʾat al-Haqq (Tehran critical edition).",
+          "note": "Principal doctrinal treatise defending Sufi gnosis and practice.",
+          "sourceType": "Authored Doctrinal Treatise"
+        },
+        {
+          "citation": "Zayn al-ʿAbidin Shirwani, Bustan al-Siyaha (Tehran lithograph, 1897).",
+          "note": "Firsthand biographical account written by his chief disciple and successor.",
+          "sourceType": "Sufi Biographical Geography"
+        },
+        {
+          "citation": "Maʿsum ʿAli Shah Shirazi, Taraʾiq al-Haqaʾiq, ed. M. J. Mahjub (Tehran, 1960–1966).",
+          "note": "Detailed archival biography, correspondence, and lineage notices.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Leonard Lewisohn",
+          "publication": "Bulletin of the School of Oriental and African Studies 61/3",
+          "title": "An Introduction to the History of Modern Persian Sufism, Part I: The Niʿmatullāhī Order: Persecution, Revival and Schism",
+          "year": "1998"
+        },
+        {
+          "author": "Nasrollah Pourjavady and Peter Lamborn Wilson",
+          "publication": "Imperial Iranian Academy of Philosophy",
+          "title": "Kings of Love: The Poetry and History of the Niʿmatullāhī Sufi Order",
+          "year": "1978"
+        },
+        {
+          "author": "Matthijs van den Bos",
+          "publication": "Brill",
+          "title": "Mystic Regimes: Sufism and the State in Iran, from the Late Qajar Era to the Islamic Republic",
+          "year": "2002"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent heart-centered invocation (dhikr-i qalbi) coordinated with breath and meditative vigilance.",
+        "Periodic forty-day spiritual seclusion (arbaʿin / chilla) anchored in canonical ritual prayer and fasting."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical and silsila attestation",
+          "name": "Nur ʿAli Shah Isfahani",
+          "relationship": "Initial initiating master in the Nimatullahi path",
+          "slug": "nur-ali-shah-isfahani"
+        },
+        {
+          "evidenceType": "Unanimous Nimatullahi silsila consensus",
+          "name": "Husayn ʿAli Shah Isfahani",
+          "relationship": "Completing spiritual master who appointed him supreme successor in 1818",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Nur ʿAli Shah Isfahani -> Husayn ʿAli Shah Isfahani -> Majdhub ʿAli Shah Kabudarahangi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Nimatullahiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Qutb al-ʿArifin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Supreme qutb of the Nimatullahiyya (1818–1823) who consolidated its seminary-literate wing.",
+        "isDisputed": false,
+        "role": "Lineage Pole (Qutb)",
+        "slug": "nimatullahiyya"
+      }
+    ],
+    "name": "Majdhub ʿAli Shah Kabudarahangi",
+    "originalScriptName": "مجذوب‌علی‌شاه کبودرآهنگی (ملا محمدجعفر قره‌گوزلو)",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Mirʾat al-Haqq (The Mirror of Truth)",
+      "Rasaʾil-i Majdhubiyya (Collected Epistles)",
+      "Marahil al-Salikin (Stages of the Wayfarers)"
+    ],
+    "regionSlug": "hamadan-rayy",
+    "residenceCenters": [
+      "Kabudarahang",
+      "Hamadan",
+      "Isfahan",
+      "Tabriz"
+    ],
+    "shortSummary": "Twelver jurist turned Nimatullahi pole who consolidated the order's doctrinal legitimacy in early Qajar Iran.",
+    "slug": "majdhub-ali-shah-hamadani",
+    "teachingCenters": [
+      "Hamadan",
+      "Kabudarahang",
+      "Tabriz"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "jurisprudence-fiqh",
+      "silsila-lineage-transmission",
+      "wilayah-sainthood"
+    ],
+    "transmissionNotes": [
+      "Initiated by Nur ʿAli Shah Isfahani and appointed successor by Husayn ʿAli Shah in 1818.",
+      "Authorized Mast ʿAli Shah Shirwani and key early Qajar Nimatullahi shaykhs."
+    ],
+    "transmissionRoleLabel": "Jurist-Mystic & Nimatullahi Lineage Pole",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Hajj Zayn al-ʿAbidin Shirwani",
+      "Mast ʿAli Shah Shirazi",
+      "Tamkin"
+    ],
+    "archiveId": "SSC-MPA-0238",
+    "biography": "Hajj Zayn al-ʿAbidin Shirwani, titled Mast ʿAli Shah, was a Nimatullahi master in Shiraz whose Persian travel-geographies documented Sufi lineages and scholars across Islamdom.",
+    "birthPlace": "Shamakhi, Shirwan (present-day Azerbaijan)",
+    "birthYear": 1780,
+    "birthYearApprox": false,
+    "burialLocation": "Near Jeddah / Red Sea Hajj route, Hijaz",
+    "chronologyNote": "Born Shaʿban 1194 AH / August 1780 CE in Shamakhi; died en route to Mecca near Jeddah in 1253 AH / 1837 CE.",
+    "civilizationalImpacts": [
+      "Compiled Bustan al-Siyaha and Riyad al-Siyaha, major Qajar sources on global Sufi geography.",
+      "Expanded Nimatullahi patronage and courtly protection in Shiraz and Qajar intellectual circles."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1837,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Cosmopolitan brotherhood of spiritual seekers",
+      "Siyaha (sacred travel) as experiential gnosis",
+      "Historical continuity of Nimatullahi wilayah"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Unanimously Attested",
+          "genre": "Geographical and biographical encyclopedia",
+          "note": "Completed in 1827, surveying cities, Sufi orders, and scholars of Iran, Central Asia, India, and Arab lands.",
+          "originalTitle": "ریاض السیاحه",
+          "title": "Riyad al-Siyaha (Gardens of Travel)"
+        },
+        {
+          "attributionStatus": "Unanimously Attested",
+          "genre": "Geographical-historical compendium",
+          "note": "Intermediate geographical and mystical survey completed in 1826 in Fars.",
+          "originalTitle": "حدائق السیاحه",
+          "title": "Hadaʾiq al-Siyaha (Groves of Travel)"
+        },
+        {
+          "attributionStatus": "Unanimously Attested",
+          "genre": "Alphabetical Sufi travel-encyclopedia",
+          "note": "Completed in 1832, widely printed in Qajar Iran for its notices on Sufi orders, religions, and cultural history.",
+          "originalTitle": "بستان السیاحه",
+          "title": "Bustan al-Siyaha (Orchard of Travel)"
+        }
+      ],
+      "civilizationalInfluence": "Mast ʿAli Shah transformed Persian Sufi historiography in the nineteenth century by combining traditional tabaqat biography with firsthand global travelogue across the Ottoman Empire, Egypt, Yemen, India, Afghanistan, and Iran, while cultivating royal Qajar protection that prepared the institutional flourishing of modern Iranian Sufism.",
+      "contemporaryRelevance": "Modern historians rely extensively on his trilogy of travel-geographies for empirical ethnography of early nineteenth-century Sufi khanaqahs, cross-confessional encounters, and urban intellectual life across Asia and the Middle East.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Written authorization and unanimous order consensus",
+          "name": "Rahmat ʿAli Shah Shirazi (Mirza Zayn al-ʿAbidin)",
+          "relationship": "Principal successor and designated Nimatullahi qutb in Shiraz",
+          "slug": "rahmat-ali-shah-shirazi"
+        },
+        {
+          "evidenceType": "Qajar historical chronicles",
+          "name": "Muhammad Shah Qajar (sympathetic royal patron/associate)",
+          "relationship": "Qajar monarch who admired his counsel before acceding to the throne and protected Nimatullahi dervishes",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Rival branches originating under fellow disciples of Majdhub ʿAli Shah contested his exclusive claim to the supreme Nimatullahi polehood, though his line through Rahmat ʿAli Shah became the largest trunk of the order.",
+        "historicalEvidence": "Autobiographical entries in Riyad al-Siyaha and Bustan al-Siyaha, Qajar court chronicles, and Taraʾiq al-Haqaʾiq provide precise dates for his birth in Shamakhi (1194/1780), travels, residence in Shiraz and Qumsha, and death on the Red Sea Hajj voyage (1253/1837).",
+        "philosophicalCommentary": "His works exhibit an open-minded comparative curiosity toward Sunni orders, Hindu ascetics, and diverse philosophical schools while upholding Twelver Nimatullahi metaphysics.",
+        "traditionalNarrative": "Nimatullahi tradition recounts that his predicted spiritual blessing to the young prince Muhammad Mirza preceded Muhammad Shah Qajar's accession and the elevation of the Sufi-inclined premier Hajji Mirza Aqasi."
+      },
+      "extendedBiography": "Born in Shamakhi in Shirwan in 1780 and raised in Karbala, Zayn al-ʿAbidin Shirwani spent decades traveling across Iraq, Iran, Central Asia, India, Yemen, Egypt, and Anatolia, conversing with Sufi shaykhs, philosophers, and ascetics of diverse orders. Initiated into the Nimatullahiyya by Majdhub ʿAli Shah, he received the title Mast ʿAli Shah and assumed leadership of the order after 1823.\n\nSettling primarily in Fars and Shiraz while navigating intermittent clerical opposition, he enjoyed cordial ties with Qajar notables including Muhammad Shah Qajar. His monumental Persian geographical-biographical works—Riyad al-Siyaha, Hadaʾiq al-Siyaha, and Bustan al-Siyaha—preserve invaluable eyewitness accounts of nineteenth-century Sufi institutions before his death near Jeddah in 1837.",
+      "historicalControversies": "His broad-minded praise of non-Shiʿi Sufis and philosophers in his travelogues drew sharp takfir accusations from anti-Sufi jurists in Fars and Isfahan, forcing periodic relocations between Shiraz, Qumsha, and Tehran despite princely protection.",
+      "majorTeachings": [
+        "Journeying through the outer world (siyaha) mirrors inward wayfaring when guided by spiritual discernment.",
+        "Authentic seekers recognize threads of divine wisdom across diverse cultural climes and contemplative lineages.",
+        "Initiatic fidelity to the living pole preserves the prophetic deposit of heart-knowledge amid sectarian strife."
+      ],
+      "manuscriptsTextualHeritage": "Numerous nineteenth-century manuscripts of Riyad al-Siyaha, Hadaʾiq al-Siyaha, and Bustan al-Siyaha survive across Iran, London, and St. Petersburg; Bustan al-Siyaha achieved wide readership following its 1897 Tehran lithograph edition.",
+      "philosophicalContributions": [
+        "Pioneered a cosmopolitan Sufi human geography integrating classical Islamic climes with firsthand modern ethnography.",
+        "Defended the universality of experiential gnosis across confessional boundaries within Qajar Persian letters."
+      ],
+      "primarySources": [
+        {
+          "citation": "Zayn al-ʿAbidin Shirwani, Riyad al-Siyaha, ed. Asghar Hamid Rabbani (Tehran, 1960).",
+          "note": "Contains extensive autobiographical narrative and notices on contemporary Nimatullahi masters.",
+          "sourceType": "Authored Biographical Geography"
+        },
+        {
+          "citation": "Zayn al-ʿAbidin Shirwani, Bustan al-Siyaha (Tehran, 1315/1897 lithograph).",
+          "note": "Alphabetically arranged encyclopedia of regions, Sufi lineages, and intellectual history.",
+          "sourceType": "Authored Encyclopedia"
+        },
+        {
+          "citation": "Maʿsum ʿAli Shah Shirazi, Taraʾiq al-Haqaʾiq, ed. M. J. Mahjub (Tehran, 1960–1966).",
+          "note": "Archives his succession documents, travels, and relationship with Rahmat ʿAli Shah.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hamid Algar",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Niʿmat-Allāhiyya",
+          "year": "1995"
+        },
+        {
+          "author": "Leonard Lewisohn",
+          "publication": "Bulletin of the School of Oriental and African Studies 62/1",
+          "title": "An Introduction to the History of Modern Persian Sufism, Part II: A Socio-Cultural Profile of Sufism, from the Dhahabī Revival to the Present Day",
+          "year": "1999"
+        },
+        {
+          "author": "Nile Green",
+          "publication": "Oxford University Press",
+          "title": "Terrains of Exchange: Religious Economies of Global Islam",
+          "year": "2015"
+        }
+      ],
+      "spiritualPractices": [
+        "Disciplined Sufi itinerancy (siyaha) combined with companionship (suhba) of living masters across regions.",
+        "Silent Nimatullahi dhikr and spiritual guidance conducted in domestic circles in Shiraz and Fars."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical testimony in Riyad al-Siyaha",
+          "name": "Majdhub ʿAli Shah Kabudarahangi",
+          "relationship": "Initiating Nimatullahi master and spiritual predecessor",
+          "slug": "majdhub-ali-shah-hamadani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Husayn ʿAli Shah Isfahani -> Majdhub ʿAli Shah Kabudarahangi -> Mast ʿAli Shah Shirwani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Nimatullahiyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Sultan al-Saʾihin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Qutb of the primary Nimatullahi line (1823–1837) and historian-geographer of the order.",
+        "isDisputed": false,
+        "role": "Lineage Pole (Qutb)",
+        "slug": "nimatullahiyya"
+      }
+    ],
+    "name": "Zayn al-ʿAbidin Shirwani (Mast ʿAli Shah)",
+    "originalScriptName": "زین‌العابدین شیروانی (مست‌علی‌شاه)",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Bustan al-Siyaha (Orchard of Travel)",
+      "Riyad al-Siyaha (Gardens of Travel)",
+      "Hadaʾiq al-Siyaha (Groves of Travel)"
+    ],
+    "regionSlug": "shiraz",
+    "residenceCenters": [
+      "Shamakhi",
+      "Karbala",
+      "Shiraz",
+      "Qumsha"
+    ],
+    "shortSummary": "Nimatullahi master and cosmopolitan Sufi traveler whose encyclopedic geographies mapped nineteenth-century Islamdom.",
+    "slug": "mast-ali-shah-shirazi",
+    "teachingCenters": [
+      "Shiraz",
+      "Qumsha"
+    ],
+    "themes": [
+      "institutional-orders",
+      "silsila-lineage-transmission",
+      "education-knowledge-preservation",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Initiated by Majdhub ʿAli Shah Kabudarahangi and succeeded him as Nimatullahi qutb in 1823.",
+      "Trained and appointed Rahmat ʿAli Shah Shirazi as custodian of the main Nimatullahi line."
+    ],
+    "transmissionRoleLabel": "Nimatullahi Pole & Sufi Geographer-Historian",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Bibi Jan Kirmani",
+      "Hayati Bami Kirmani",
+      "Bibi Hayati"
+    ],
+    "archiveId": "SSC-MPA-0239",
+    "biography": "Bibi Jan Hayati of Bam and Kirman was a prominent woman mystic and Persian poet of the Nimatullahi revival, married to Nur ʿAli Shah Isfahani and celebrated for her ecstatic Divan-i Hayati.",
+    "birthPlace": "Bam, Kirman Province, Iran",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Kirman, Iran",
+    "chronologyNote": "Birth year unrecorded (late eighteenth century in Bam); lived in Kirman until approximately 1270 AH / 1853–1854 CE.",
+    "civilizationalImpacts": [
+      "Authored one of the most substantial surviving Persian Sufi divans by a Qajar-era woman poet.",
+      "Sustained Nimatullahi devotional memory in Kirman across decades of anti-Sufi persecution."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      }
+    ],
+    "deathYear": 1853,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Ishq-i ilahi (transformative divine love)",
+      "Annihilation of ego in the spiritual beloved",
+      "Feminine voice in classical Persian ghazal",
+      "Devotion to Imami-Nimatullahi saintly guides"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Unanimously Attested",
+          "genre": "Mystical Persian poetry (ghazals, rubaʿiyyat, tarjiʿ-bands)",
+          "note": "Rich collection of ecstatic Sufi lyrics celebrating divine unity, Ali ibn Abi Talib, and Nur ʿAli Shah.",
+          "originalTitle": "دیوان بی‌بی حیاتی کرمانی",
+          "title": "Divan-i Hayati"
+        }
+      ],
+      "civilizationalInfluence": "Bibi Hayati stands as a foremost female literary voice of nineteenth-century Persian Sufism, proving that women actively participated as poets, spiritual counselors, and transmitters of mystical culture during the Nimatullahi revival in Qajar Iran.",
+      "contemporaryRelevance": "Her Divan-i Hayati attracts growing scholarly and contemplative attention in studies of gender in Islamic mysticism and Qajar women's literary history.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Nimatullahi oral and biographical tradition in Kirman",
+          "name": "Kirmani Nimatullahi women's devotional circle",
+          "relationship": "Guided female and family initiates in Kirman for decades after Nur ʿAli Shah's death",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Minor chronological variations exist in Qajar tadhkiras regarding the exact year of her death in the early 1850s (around 1270 AH) and the precise date of her marriage to Nur ʿAli Shah.",
+        "historicalEvidence": "Her family background in Bam as sister of Muhammad Husayn Rawnaq ʿAli Shah, marriage and discipleship with Nur ʿAli Shah Isfahani, long widowhood in Kirman, and authorship of Divan-i Hayati are attested in Qajar biographical anthologies and surviving manuscripts.",
+        "philosophicalCommentary": "Her ghazals employ classical Akbari and Rumian motifs of the wine of pre-eternal love, annihilation (fanaʾ), and the epiphany of divine beauty in the face of the perfected guide.",
+        "traditionalNarrative": "Nimatullahi accounts celebrate her spiritual audacity and loyalty, recounting how she accompanied Nur ʿAli Shah on arduous journeys before safeguarding his relics and memory in Kirman for over fifty years."
+      },
+      "extendedBiography": "Born into a cultured family in Bam in Kirman province, Bibi Jan—known by her poetic pen-name Hayati—entered the revived Nimatullahi movement alongside her brother Muhammad Husayn Rawnaq ʿAli Shah. She became an initiated disciple and wife of the charismatic revivalist Nur ʿAli Shah Isfahani, accompanying his circle before returning to Kirman after his death in Mosul in 1797.\n\nLiving for over half a century after her husband's passing until around 1853, Bibi Hayati served as a respected custodian of Nimatullahi memory and spiritual counsel in Kirman. Her Divan-i Hayati blends classical Persian ghazal conventions from Rumi and Hafiz with bold expressions of ecstatic love, grief for martyred masters, and Imami-Sufi metaphysics.",
+      "historicalControversies": "As an outspoken Sufi poet and widow of the persecuted revivalist Nur ʿAli Shah in Kirman—where Mushtaq ʿAli Shah had been stoned—she maintained dervish devotion and poetic expression in an environment marked by clerical suspicion of both Sufism and public female authorship.",
+      "majorTeachings": [
+        "Passionate divine love (ʿishq) transcends conventional social formalities and consumes the veil of selfhood.",
+        "Remembrance of the realized spiritual master awakens the heart to the living light of prophetic and Imami wilayah.",
+        "Spiritual realization is equally open to women and men who surrender the ego on the path of poverty (faqr)."
+      ],
+      "manuscriptsTextualHeritage": "Manuscript copies of Divan-i Hayati were preserved by Nimatullahi families in Kirman and Tehran, later edited and published in modern Tehran printings by Javad Nurbakhsh and Iranian literary scholars.",
+      "philosophicalContributions": [
+        "Revoiced classical Persian Sufi metaphysics of wahdat al-wujud and fanaʾ from an explicitly female authorial standpoint.",
+        "Integrated elegiac historical witness of the Kirman Nimatullahi martyrs into contemplative ghazal poetics."
+      ],
+      "primarySources": [
+        {
+          "citation": "Bibi Hayati Kirmani, Divan-i Hayati (Tehran: Khaniqah-i Niʿmatullahi edition).",
+          "note": "Complete surviving Persian poetic corpus of ghazals, quatrains, and strophic poems.",
+          "sourceType": "Authored Poetic Corpus"
+        },
+        {
+          "citation": "Maʿsum ʿAli Shah Shirazi, Taraʾiq al-Haqaʾiq, ed. M. J. Mahjub (Tehran, 1960–1966).",
+          "note": "Qajar Sufi chronicle recording her kinship with Rawnaq ʿAli Shah and marriage to Nur ʿAli Shah.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Nasrollah Pourjavady and Peter Lamborn Wilson",
+          "publication": "Imperial Iranian Academy of Philosophy",
+          "title": "Kings of Love: The Poetry and History of the Niʿmatullāhī Sufi Order",
+          "year": "1978"
+        },
+        {
+          "author": "Javad Nurbakhsh",
+          "publication": "Khaniqahi-Nimatullahi Publications",
+          "title": "Sufi Women",
+          "year": "1983"
+        },
+        {
+          "author": "Leonard Lewisohn",
+          "publication": "Bulletin of the School of Oriental and African Studies 61/3",
+          "title": "An Introduction to the History of Modern Persian Sufism, Part I: The Niʿmatullāhī Order: Persecution, Revival and Schism",
+          "year": "1998"
+        }
+      ],
+      "spiritualPractices": [
+        "Composition and recitation of devotional ghazals as contemplative remembrance (dhikr) of the Beloved.",
+        "Heart-invocation and ascetic fidelity (faqr) practiced within the domestic Nimatullahi circle of Kirman."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical chronicles and explicit poetic tributes in Divan-i Hayati",
+          "name": "Nur ʿAli Shah Isfahani",
+          "relationship": "Initiating Nimatullahi master and husband",
+          "slug": "nur-ali-shah-isfahani"
+        },
+        {
+          "evidenceType": "Family and regional Kirmani Nimatullahi chronicle",
+          "name": "Rawnaq ʿAli Shah Bami (Muhammad Husayn)",
+          "relationship": "Elder brother and senior Nimatullahi shaykh who introduced her to the revivalist circle",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Maʿsum ʿAli Shah Dakkani -> Nur ʿAli Shah Isfahani -> Bibi Hayati Kirmani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Nimatullahiyya"
+        }
+      ]
+    },
+    "historicalClassification": "woman_mystic_teacher",
+    "honorificTitle": "Bibi Jan Hayati",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Prominent woman mystic-poet of the Kirman Nimatullahi revival and spouse-disciple of Nur ʿAli Shah.",
+        "isDisputed": false,
+        "role": "Initiated Poet-Mystic",
+        "slug": "nimatullahiyya"
+      }
+    ],
+    "name": "Bibi Hayati Kirmani",
+    "originalScriptName": "بی‌بی حیاتی کرمانی (بی‌بی جان بامی)",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Divan-i Bibi Hayati Kirmani (Persian Mystical Divan)",
+      "Taraʾiq al-Haqaʾiq by Maʿsum ʿAli Shah Shirazi"
+    ],
+    "regionSlug": "kirman-mahan",
+    "residenceCenters": [
+      "Bam",
+      "Kirman"
+    ],
+    "shortSummary": "Nineteenth-century Kirmani Sufi poet and Nimatullahi initiate whose Persian divan articulated feminine mystical devotion.",
+    "slug": "bibi-hayati-kirmani",
+    "teachingCenters": [
+      "Kirman"
+    ],
+    "themes": [
+      "gender-spirituality",
+      "poetry-artistic-expression",
+      "divine-love-devotion",
+      "fana-baqa"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Nimatullahi path alongside her brother Rawnaq ʿAli Shah and Nur ʿAli Shah.",
+      "Preserved oral and poetic teachings for female and male disciples in Kirman until mid-century."
+    ],
+    "transmissionRoleLabel": "Nimatullahi Woman Mystic & Persian Sufi Poet",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Mirza Zayn al-ʿAbidin Shirazi",
+      "Naʾib al-Sadr Shirazi",
+      "Rahmat Ali Shah"
+    ],
+    "archiveId": "SSC-MPA-0240",
+    "biography": "Mirza Zayn al-ʿAbidin Shirazi, titled Rahmat ʿAli Shah, led the Nimatullahi order from Shiraz between 1837 and 1861, training the masters who founded its principal modern Iranian branches.",
+    "birthPlace": "Shiraz, Iran",
+    "birthYear": 1794,
+    "birthYearApprox": false,
+    "burialLocation": "Shiraz, Iran",
+    "chronologyNote": "Born 1208 AH / 1793–1794 CE in Shiraz; served as Nimatullahi qutb from 1837 until his death in 1278 AH / 1861 CE.",
+    "civilizationalImpacts": [
+      "Secured royal Qajar esteem as Naʾib al-Sadr in Fars, easing persecution of Nimatullahi dervishes.",
+      "Formed the pivotal node from which the Munawwar-ʿAli-Shahi, Safi-ʿAli-Shahi, and Gunabadi lines emerged."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1861,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Institutional adab of the Nimatullahi khanaqah",
+      "Union of outer Imami piety and inner suluk",
+      "Custodianship of the Deccani-Iranian silsila"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Rahmat ʿAli Shah presided over the mid-nineteenth-century institutional consolidation of Nimatullahi Sufism in Qajar Iran. By integrating high civic respectability in Shiraz with traditional spiritual authority, he turned the order from a persecuted mendicant movement into an enduring network embracing aristocrats, merchants, scholars, and artisans.",
+      "contemporaryRelevance": "Virtually every major contemporary branch of the Nimatullahi order worldwide—including the Munawwar-ʿAli-Shahi (Dhul-Riyasatayn), Safi-ʿAli-Shahi, and Sultan-ʿAli-Shahi Gunabadi lineages—converges directly upon his spiritual authority in Shiraz.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Direct familial and initiatic succession in Taraʾiq al-Haqaʾiq",
+          "name": "Munawwar ʿAli Shah Shirazi (Hajj Aqa Muhammad)",
+          "relationship": "Paternal uncle and designated successor leading the Munawwar-ʿAli-Shahi line",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical and silsila records",
+          "name": "Safi ʿAli Shah Isfahani (Mirza Hasan)",
+          "relationship": "Prominent disciple and poetic commentator who established the Safi-ʿAli-Shahi branch",
+          "slug": "safi-ali-shah-isfahani"
+        },
+        {
+          "evidenceType": "Gunabadi Nimatullahi silsila archives",
+          "name": "Saʿadat ʿAli Shah Isfahani (Hajj Muhammad Kazim)",
+          "relationship": "Senior authorized deputy through whom the Sultan-ʿAli-Shahi Gunabadi branch descended",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "After his death in 1861, three major circles traced supreme succession differently through his uncle Munawwar ʿAli Shah, Saʿadat ʿAli Shah Isfahani, and Safi ʿAli Shah, crystallizing the principal sub-orders of modern Iranian Nimatullahism.",
+        "historicalEvidence": "His hereditary office of Naʾib al-Sadr in Shiraz, initiation and appointment by Mast ʿAli Shah Shirwani, patronage during Muhammad Shah Qajar's reign, and burial in Shiraz in Safar 1278 / August 1861 are thoroughly documented by his grandson Maʿsum ʿAli Shah Shirazi in Taraʾiq al-Haqaʾiq.",
+        "philosophicalCommentary": "Rather than composing speculative tomes, he emphasized embodied spiritual etiquette (adab), silent remembrance, and ethical service within civic life.",
+        "traditionalNarrative": "Nimatullahi biographical memory portrays him as the compassionate pole ('Rahmat') whose gentle authority healed decades of friction between Fars notables, jurists, and dervishes."
+      },
+      "extendedBiography": "Born in Shiraz in 1794 into an eminent clerical and administrative family holding the hereditary title Naʾib al-Sadr, Mirza Zayn al-ʿAbidin studied Islamic sciences in Shiraz and Isfahan before entering the spiritual discipline of Mast ʿAli Shah Shirwani. Upon his master's death in 1837, he assumed the mantle of Nimatullahi qutb under the initiatic name Rahmat ʿAli Shah.\n\nFrom his residence in Shiraz, Rahmat ʿAli Shah combined social dignity, charitable hospitality, and contemplative sobriety, earning the respect of Muhammad Shah Qajar and civic notables in Fars. Before his death in 1861, he trained the pivotal disciples—Munawwar ʿAli Shah, Safi ʿAli Shah, and Saʿadat ʿAli Shah—through whom the modern Nimatullahi branches took shape.",
+      "historicalControversies": "While his personal diplomacy averted violent persecution in Shiraz, his passing in 1861 without universally uncontested single-pole centralism precipitated the peaceful institutional tripartition of the Qajar Nimatullahiyya.",
+      "majorTeachings": [
+        "Spiritual poverty (faqr) resides in inward non-attachment rather than outward neglect of social duty.",
+        "Courtesy (adab), service to creation, and fidelity to canonical worship form the vessel of esoteric gnosis.",
+        "The master's silent spiritual companionship (suhba) transmits heart-awakening more surely than disputation."
+      ],
+      "manuscriptsTextualHeritage": "Rahmat ʿAli Shah left no major standalone doctrinal books; his letters, initiatic authorizations (ijazat), and oral counsels were systematically archived by his grandson Muhammad Maʿsum Shirazi (Maʿsum ʿAli Shah) in the monumental Taraʾiq al-Haqaʾiq.",
+      "philosophicalContributions": [
+        "Modelled a civic, socially integrated paradigm of Qajar Sufi authority harmonizing notable office with dervish adab.",
+        "Preserved and transmitted the integrated Deccani-Iranian contemplative pedagogy to late-Qajar masters."
+      ],
+      "primarySources": [
+        {
+          "citation": "Maʿsum ʿAli Shah Shirazi, Taraʾiq al-Haqaʾiq, ed. M. J. Mahjub, vol. 3 (Tehran, 1966).",
+          "note": "Authoritative family and order archive compiled by Rahmat ʿAli Shah's grandson, containing letters and ijazat.",
+          "sourceType": "Biographical & Archival Compendium"
+        },
+        {
+          "citation": "Rida Quli Khan Hidayat, Riyad al-ʿArifin (Tehran lithograph, 1888).",
+          "note": "Contemporary Qajar literary-mystical anthology noticing his stature in Shiraz.",
+          "sourceType": "Contemporary Biographical Anthology"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Leonard Lewisohn",
+          "publication": "Bulletin of the School of Oriental and African Studies 61/3",
+          "title": "An Introduction to the History of Modern Persian Sufism, Part I: The Niʿmatullāhī Order: Persecution, Revival and Schism",
+          "year": "1998"
+        },
+        {
+          "author": "Matthijs van den Bos",
+          "publication": "Brill",
+          "title": "Mystic Regimes: Sufism and the State in Iran, from the Late Qajar Era to the Islamic Republic",
+          "year": "2002"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Niʿmat-Allāhiyya",
+          "year": "1995"
+        }
+      ],
+      "spiritualPractices": [
+        "Transmission of the fivefold Nimatullahi dhikr of the heart during formal bayʿa initiation.",
+        "Weekly contemplative gatherings (majalis-i faqr) grounded in ethical counsel, hospitality, and silent meditation."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Written ijaza and unanimous silsila attestation",
+          "name": "Zayn al-ʿAbidin Shirwani (Mast ʿAli Shah)",
+          "relationship": "Initiating master who designated him supreme successor of the Nimatullahiyya",
+          "slug": "mast-ali-shah-shirazi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Majdhub ʿAli Shah Kabudarahangi -> Mast ʿAli Shah Shirwani -> Rahmat ʿAli Shah Shirazi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Nimatullahiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Naʾib al-Sadr",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Last undivided Qajar pole (1837–1861) uniting the main modern Iranian Nimatullahi branches.",
+        "isDisputed": false,
+        "role": "Lineage Pole (Qutb)",
+        "slug": "nimatullahiyya"
+      }
+    ],
+    "name": "Rahmat ʿAli Shah Shirazi",
+    "originalScriptName": "رحمت‌علی‌شاه شیرازی (میرزا زین‌العابدین نایب‌الصدر)",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Taraʾiq al-Haqaʾiq by Maʿsum ʿAli Shah Shirazi",
+      "Riyad al-ʿArifin by Rida Quli Khan Hidayat"
+    ],
+    "regionSlug": "shiraz",
+    "residenceCenters": [
+      "Shiraz"
+    ],
+    "shortSummary": "Qajar-era Nimatullahi pole of Shiraz under whose stewardship the order stabilized before branching into modern lineages.",
+    "slug": "rahmat-ali-shah-shirazi",
+    "teachingCenters": [
+      "Shiraz"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "institutional-orders",
+      "spiritual-authority-shaykhhood",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Appointed supreme master of the Nimatullahiyya by Mast ʿAli Shah Shirwani before 1837.",
+      "Initiated Munawwar ʿAli Shah, Safi ʿAli Shah, and Saʿadat ʿAli Shah Isfahani in Shiraz."
+    ],
+    "transmissionRoleLabel": "Unified Qajar Pole of the Nimatullahi Order",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mulla Hadi Sabzawari",
+      "Asrar Sabzawari",
+      "Muhaqqiq-i Sabzawari"
+    ],
+    "archiveId": "SSC-MPA-0241",
+    "biography": "Hajj Mulla Hadi Sabzawari, poetically pen-named Asrar, was Qajar Iran's foremost exponent of Sadrian transcendent philosophy, teaching mystical metaphysics and Rumi's Masnavi in Sabzawar.",
+    "birthPlace": "Sabzawar, Khurasan, Iran",
+    "birthYear": 1797,
+    "birthYearApprox": false,
+    "burialLocation": "Sabzawar, Khurasan, Iran",
+    "chronologyNote": "Born 1212 AH / 1797–1798 CE in Sabzawar; died there on 28 Dhu al-Hijja 1289 AH / February 1873 CE.",
+    "civilizationalImpacts": [
+      "Authored Sharh al-Manzuma, the standard textbook of Islamic philosophy in Iranian seminaries.",
+      "Integrated Rumi's poetic mysticism with Mulla Sadra's ontology in Sharh-i Asrar-i Masnavi.",
+      "Trained generations of Qajar philosophers and gnostics across Khurasan, Tehran, and Iraq."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1873,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Asalat al-wujud (primacy and gradation of Being)",
+      "Unity of demonstrative intellect and unveiling",
+      "Sadrian hermeneutics of Rumi's Masnavi",
+      "Ascetic purification as prerequisite for hikmat"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Unanimously Attested",
+          "genre": "Didactic philosophical poem and auto-commentary",
+          "note": "Arabic versification of logic and Sadrian metaphysics with his own authoritative commentary, standard in hawza curricula.",
+          "originalTitle": "غرر الفرائد (شرح المنظومة)",
+          "title": "Ghurar al-Faraʾid (Sharh al-Manzuma)"
+        },
+        {
+          "attributionStatus": "Unanimously Attested",
+          "genre": "Mystical-philosophical poetry commentary",
+          "note": "Monumental Persian commentary interpreting Jalal al-Din Rumi's Masnavi through Sadrian, Ishraqi, and Akbari metaphysics.",
+          "originalTitle": "شرح اسرار مثنوی",
+          "title": "Sharh-i Asrar-i Masnavi"
+        },
+        {
+          "attributionStatus": "Unanimously Attested",
+          "genre": "Persian philosophical-mystical treatise",
+          "note": "Composed at the request of Nasir al-Din Shah Qajar on metaphysics and eschatology.",
+          "originalTitle": "اسرار الحکم فی المفتتح والمختتم",
+          "title": "Asrar al-Hikam"
+        }
+      ],
+      "civilizationalInfluence": "Sabzawari revitalized Islamic philosophy in nineteenth-century Khurasan and made Mulla Sadra's transcendent theosophy (al-hikma al-mutaʿaliya) the living backbone of modern Iranian intellectual culture, seamlessly uniting rational demonstration (burhan), Quranic spirituality, Illuminationist intuition, and Sufi gnosis (ʿirfan).",
+      "contemporaryRelevance": "His Sharh al-Manzuma remains a foundational text taught in traditional philosophy seminars from Qum and Mashhad to Najaf and global academic programs in Islamic philosophy.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Seminary ijaza and historical chronicles",
+          "name": "Akhund Mulla Muhammad Kazim Khurasani",
+          "relationship": "Studied philosophy in Sabzawari's circle before rising as premier Usuli jurist in Najaf",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical and philosophical lineage records",
+          "name": "Mulla Ismaʿil Sabzawari & Aqa Mirza Muhammad Yazdi",
+          "relationship": "Senior philosophical disciples who transmitted his Sadrian curriculum in Khurasan and Tehran",
+          "slug": null
+        },
+        {
+          "evidenceType": "Gunabadi Sufi and seminary records",
+          "name": "Sultan ʿAli Shah Gunabadi (Hajj Mulla Sultan Muhammad)",
+          "relationship": "Studied Sadrian hikmat under Sabzawari in Sabzawar before becoming Gunabadi Nimatullahi pole",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later Sadrian commentators such as Allama Tabatabaʾi and Murtada Mutahhari critically refined certain technical points in Sabzawari's Sharh al-Manzuma while honoring it as the indispensable gateway to Sadrian ontology.",
+        "historicalEvidence": "Sabzawari's short autobiography, Nasir al-Din Shah Qajar's documented 1867 royal visit to his modest home in Sabzawar, dated autographs, and photographs confirm his life, ascetic habits, and teaching career in remarkable detail.",
+        "philosophicalCommentary": "He expounded wahdat al-wujud through tashkik al-wujud (the systematic analogical gradation of Being), arguing that sheer Pure Light unfolds across hierarchies of intensity without compromising divine transcendence.",
+        "traditionalNarrative": "Biographical accounts highlight his years in Kirman where, concealing his scholarly rank, he swept a madrasa courtyard and drew water at night until the resident teacher discovered him solving intractable problems of Mulla Sadra's Asfar."
+      },
+      "extendedBiography": "Born in Sabzawar in Khurasan in 1797, Hajj Mulla Hadi studied preliminary sciences in Mashhad before spending nearly a decade in Isfahan mastering Mulla Sadra's transcendent theosophy (al-hikma al-mutaʿaliya) under Mulla Ismaʿil Isfahani and Mulla ʿAli Nuri. After pilgrimage to Mecca and ascetic residence in Kirman, where he lived anonymously in austere service at a madrasa, he returned to Sabzawar.\n\nFor four decades until his death in 1873, Sabzawari led a renowned circle uniting demonstrative metaphysics, Ishraqi illumination, Akbari gnosis, and strict contemplative asceticism. His Sharh al-Manzuma became the premier seminary curriculum of Islamic philosophy, while Asrar al-Hikam, his Persian poetry under the pen-name Asrar, and his commentary on Rumi's Masnavi fused philosophy and Sufism.",
+      "historicalControversies": "Although he eschewed formal Sufi order affiliation (khanaqah institutionalism) in favor of seminary-based gnosis (ʿirfan-i nazari wa ʿamali), strict literalist jurists occasionally viewed his teaching of Ibn ʿArabi, Rumi, and Sadrian unity of Being with suspicion, offset by widespread public reverence for his saintly austerity.",
+      "majorTeachings": [
+        "Existence (wujud) is a single, fundamentally real, and graded luminous truth ranging from contingent degrees to the Necessary Being.",
+        "Discursive philosophical demonstration remains incomplete until verified by ascetic purification of the soul and direct unveiling (kashf).",
+        "The symbolic verse of Rumi's Masnavi and the supplications of the Imams express the highest truths of Sadrian and Akbari metaphysics."
+      ],
+      "manuscriptsTextualHeritage": "Sabzawari's corpus—including Sharh al-Manzuma, glosses on Sadra's Asfar, Sharh al-Asmaʾ al-Husna, Sharh-i Asrar-i Masnavi, Asrar al-Hikam, and Divan-i Asrar—was rapidly lithographed in Qajar Tehran during and shortly after his lifetime and exists in critical modern editions.",
+      "philosophicalContributions": [
+        "Codified Mulla Sadra's expansive Asfar into a concise, pedagogically rigorous versified summa (al-Manzuma) and commentary.",
+        "Synthesized Rumi's poetic Sufism with Sadrian ontology and Illuminationist epistemology in a landmark Persian commentary."
+      ],
+      "primarySources": [
+        {
+          "citation": "Hadi Sabzawari, Sharh Ghurar al-Faraʾid (Sharh-i Manzuma), ed. Mehdi Mohaghegh and Toshihiko Izutsu (Tehran, 1969).",
+          "note": "Critical edition of his masterwork on metaphysics and theology.",
+          "sourceType": "Authored Philosophical Summa"
+        },
+        {
+          "citation": "Hadi Sabzawari, Sharh-i Mathnawi, ed. Mustafa Burujirdi, 3 vols. (Tehran, 1995).",
+          "note": "Full mystical-philosophical commentary on Rumi's Masnavi.",
+          "sourceType": "Authored Mystical Commentary"
+        },
+        {
+          "citation": "Rida Quli Khan Hidayat, Rawdat al-Safa-yi Nasiri / Riyad al-ʿArifin (Tehran Qajar editions).",
+          "note": "Contemporary Qajar chronicle and literary notice by a personal acquaintance.",
+          "sourceType": "Contemporary Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Toshihiko Izutsu and Mehdi Mohaghegh",
+          "publication": "Caravan Books",
+          "title": "The Metaphysics of Sabzavari",
+          "year": "1977"
+        },
+        {
+          "author": "Seyyed Hossein Nasr",
+          "publication": "State University of New York Press",
+          "title": "Islamic Philosophy from Its Origin to the Present: Philosophy in the Land of Prophecy",
+          "year": "2006"
+        },
+        {
+          "author": "Seyyed Hossein Nasr",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Sabzawārī",
+          "year": "1995"
+        }
+      ],
+      "spiritualPractices": [
+        "Night vigil (tahajjud), contemplative recitation of Sharh al-Asmaʾ al-Husna (Jawshan al-Kabir), and strict dietary and worldly austerity.",
+        "Meditative vigilance (muraqaba) integrating Illuminationist light-contemplation with devotion to the Prophetic and Imami litanies."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical account and philosophical ijaza chain",
+          "name": "Mulla ʿAli Nuri Isfahani",
+          "relationship": "Premier master of Sadrian transcendent philosophy in Isfahan",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical account",
+          "name": "Mulla Ismaʿil Isfahani (Wahid al-ʿAyn)",
+          "relationship": "Primary metaphysics mentor in Isfahan under whom he studied Mulla Sadra's works",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mulla Sadra Shirazi -> Isfahan Sadrian School (Aqa Muhammad Bidabadi -> Mulla ʿAli Nuri & Mulla Ismaʿil Isfahani) -> Hajj Mulla Hadi Sabzawari",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Ishraqiyya-Hikmat (School of Isfahan & Sabzawar)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Khatam al-Hukamaʾ",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Architect of the School of Sabzawar uniting Sadrian hikmat, Suhrawardian Ishraq, and Akbari ʿirfan.",
+        "isDisputed": false,
+        "role": "Principal Master of Hikmat",
+        "slug": "ishraqiyya-hikmat"
+      }
+    ],
+    "name": "Hajj Mulla Hadi Sabzawari",
+    "originalScriptName": "حاج ملا هادی سبزواری (اسرار)",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Ghurar al-Faraʾid / Sharh al-Manzuma (Metaphysics)",
+      "Sharh-i Asrar-i Masnavi (Commentary on Rumi)",
+      "Sharh al-Asmaʾ al-Husna (Commentary on Divine Names)",
+      "Asrar al-Hikam fi al-Muftatah wa-l-Mukhtatam"
+    ],
+    "regionSlug": "nishapur",
+    "residenceCenters": [
+      "Sabzawar",
+      "Mashhad",
+      "Isfahan",
+      "Kirman"
+    ],
+    "shortSummary": "Preeminent nineteenth-century Iranian philosopher-mystic who synthesized Sadrian metaphysics, Illuminationism, and Rumi.",
+    "slug": "mulla-hadi-sabzawari",
+    "teachingCenters": [
+      "Sabzawar"
+    ],
+    "themes": [
+      "ontology-metaphysics",
+      "ishraqi-illuminationism",
+      "philosophy-mystical-thought",
+      "unity-of-being",
+      "divine-names-attributes"
+    ],
+    "transmissionNotes": [
+      "Studied Sadrian hikmat in Isfahan under Mulla ʿAli Nuri and Mulla Ismaʿil Isfahani.",
+      "Transformed Sabzawar into an international school of Islamic philosophy and gnosis."
+    ],
+    "transmissionRoleLabel": "Master of the Sabzawar School of Sadrian Hikmat & Gnosis",
+    "verificationStatus": "verified"
+  }
+]

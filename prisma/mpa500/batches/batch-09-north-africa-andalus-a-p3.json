@@ -1,0 +1,629 @@
+[
+  {
+    "alternateNames": [
+      "Abu ʿAbd Allah Muhammad ibn Ibrahim ibn ʿAbbad al-Nafzi al-Rundi",
+      "Ibn ʿAbbad al-Rundi",
+      "Ibn ʿAbbad of Fez"
+    ],
+    "archiveId": "SSC-MPA-0425",
+    "biography": "Born in Ronda and trained in Salé under Ahmad ibn ʿAshir, Ibn ʿAbbad served as Friday preacher at the Qarawiyyin in Fez while authoring foundational Shadhili epistles and his classic Hikam commentary.",
+    "birthPlace": "Ronda, Al-Andalus",
+    "birthYear": 1333,
+    "birthYearApprox": false,
+    "burialLocation": "Fez, Morocco",
+    "chronologyNote": "733–792 AH / 1333–1390 CE; flourished across Marinid Morocco and Nasrid Al-Andalus.",
+    "civilizationalImpacts": [
+      "Established the first major commentary tradition on Ibn ʿAtaʾ Allah's Hikam across North Africa and beyond.",
+      "Pioneered the Arabic epistle of spiritual direction as a literary genre for guiding urban scholars and layfolk.",
+      "Anchored sober Shadhili ethics at the Qarawiyyin Mosque, bridging Maliki scholarship and contemplative piety."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1390,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Bast and Qabd (spiritual expansion and contraction)",
+      "Epistolary spiritual direction (al-nasiha)",
+      "Gratitude in tribulation and radical trust",
+      "Interiorized Shadhili sobriety within Maliki piety"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Aphoristic Commentary",
+          "note": "The foundational Maghribi commentary on the Hikam of Ibn ʿAtaʾ Allah al-Iskandari, completed around 777/1375.",
+          "originalTitle": "غيث المواهب العلية في شرح الحكم العطائية",
+          "title": "Ghayth al-mawahib al-ʿaliyya fi sharh al-Hikam al-ʿAtaʾiyya"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Epistolary Spiritual Direction",
+          "note": "Sixteen letters of personal spiritual counsel addressed primarily to the Fez scholar Yahya al-Sarraj.",
+          "originalTitle": "الرسائل الصغرى",
+          "title": "al-Rasaʾil al-sughra"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Epistolary Spiritual Direction",
+          "note": "Thirty-eight letters responding to doctrinal, juridical, and psychological questions from scholars including Abu Ishaq al-Shatibi.",
+          "originalTitle": "الرسائل الكبرى",
+          "title": "al-Rasaʾil al-kubra"
+        }
+      ],
+      "civilizationalInfluence": "Ibn ʿAbbad transformed the reception of eastern Shadhili mysticism in the Islamic West by translating its aphoristic wisdom into sustained pastoral prose. His commentary on Ibn ʿAtaʾ Allah's Hikam became the standard textbook for Maghribi Sufism, studied in mosques and madrasas from Fez and Tlemcen to Cairo and Damascus, while his epistles demonstrated how contemplative counsel could flourish within mainstream urban Maliki religiosity.",
+      "contemporaryRelevance": "Modern historians and comparative theologians study Ibn ʿAbbad's letters as a rare premodern archive of individualized spiritual psychology, illuminating subtle states of desolation, scrupulosity, and discernment of the ego without reliance on institutional hierarchy.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Epistolary Corpus",
+          "name": "Abu Zakariyya Yahya al-Sarraj",
+          "relationship": "Principal recipient and compiler-preserver of the sixteen Minor Letters (al-Rasaʾil al-sughra) in Fez.",
+          "slug": null
+        },
+        {
+          "evidenceType": "Epistolary Correspondence",
+          "name": "Abu Ishaq Ibrahim al-Shatibi",
+          "relationship": "Granadan Maliki legal theorist who corresponded with Ibn ʿAbbad regarding Sufi practice, scrupulosity, and religious innovation.",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate whether Ibn ʿAbbad held formal initiatory khirqa authorization within an unbroken Egyptian Shadhili chain or primarily transmitted Shadhili teaching through textual mastery and the Andalusi ascetic formation of Ibn ʿAshir.",
+        "historicalEvidence": "His chronology, fifteen-year tenure as imam and khatib of the Qarawiyyin Mosque, correspondence with named Marinid and Nasrid jurists, and dated manuscripts of his Hikam commentary and epistles are firmly attested in contemporary fourteenth-century Maghribi biographical notices, notably Ibn Qunfudh's Uns al-faqir.",
+        "philosophicalCommentary": "Paul Nwyia highlighted Ibn ʿAbbad's distinction between the 'shaykh of instruction' (shaykh al-taʿlim) and the 'shaykh of intimate formation' (shaykh al-tarbiya), noting how his writings allowed texts and fraternal counsel to guide seekers when a perfected living master was unavailable.",
+        "traditionalNarrative": "Moroccan hagiography venerates him as a celibate, self-effacing preacher of radiant humility whose Friday sermons moved Fez's populace to tears and whose grave became a respected site of pious visitation."
+      },
+      "extendedBiography": "Born in Ronda in 733/1333, Muhammad ibn Ibrahim ibn ʿAbbad al-Nafzi studied Maliki jurisprudence, theology, and Arabic sciences in Tlemcen and Marinid Fez under masters such as al-Abili. Seeking contemplative discipline, he withdrew to Salé to train under the renowned ascetic Ahmad ibn ʿAshir, cultivating scrupulous piety (waraʿ) and inward vigilance before settling permanently in Fez around 1375.\n\nAppointed imam and preacher at the Qarawiyyin Mosque, he embedded sober Shadhili spirituality within urban scholarly piety until his death in 792/1390. His epistles of spiritual direction and landmark commentary on Ibn ʿAtaʾ Allah's Hikam naturalized eastern Shadhili doctrine across the Maghrib and standardized textual counsel alongside direct discipleship.",
+      "historicalControversies": "Unlike speculative Akbari metaphysicians or ecstatic mendicants, Ibn ʿAbbad avoided theological censure, yet engaged directly in fourteenth-century Andalusi-Maghribi debates with jurists such as al-Shatibi over collective dhikr, spiritual direction by books, and the boundaries between prophetic sunna and Sufi custom.",
+      "majorTeachings": [
+        "Spiritual contraction (qabd) requires patient stillness and recognition of creaturely poverty, whereas expansion (bast) demands heightened ethical vigilance against egoic complacency.",
+        "True servitude (ʿubudiyya) consists in relinquishing self-direction (tadbir) and discerning divine grace within apparent tribulation and spiritual dryness.",
+        "When a fully realized master of spiritual upbringing (shaykh al-tarbiya) cannot be found, sincere study of classical Sufi treatises paired with fraternal counsel safeguards the seeker."
+      ],
+      "manuscriptsTextualHeritage": "Numerous early Maghribi manuscripts of Ghayth al-mawahib al-ʿaliyya, al-Rasaʾil al-sughra, al-Rasaʾil al-kubra, and his Qarawiyyin liturgical sermons (Khutab) survive in the Qarawiyyin Library in Fez, the Royal Library (al-Khizana al-Hasaniyya) in Rabat, and the Escorial collection. Paul Nwyia critically edited the epistolary collections in Beirut (1958).",
+      "philosophicalContributions": [
+        "Articulated an introspective phenomenology of spiritual states (qabd and bast) grounded in moral psychology rather than speculative ontology.",
+        "Reframed Sufi pedagogy around textual hermeneutics and epistolary accompaniment during periods of perceived decline in charismatic mastership."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn Qunfudh al-Qasantini, Uns al-faqir wa-ʿizz al-haqir (written 787/1385 during Ibn ʿAbbad's lifetime).",
+          "note": "Eyewitness fourteenth-century Maghribi biographical account of Ibn ʿAbbad in Fez and his relationship with Ahmad ibn ʿAshir.",
+          "sourceType": "Contemporary Biographical Notice"
+        },
+        {
+          "citation": "Ahmad Baba al-Tinbukti, Nayl al-ibtihaj bi-tatriz al-Dibaj.",
+          "note": "Maliki biographical dictionary documenting Ibn ʿAbbad's scholarly teachers, Qarawiyyin appointment, and authored corpus.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        },
+        {
+          "citation": "Ibn ʿAbbad al-Rundi, al-Rasaʾil al-sughra, ed. Paul Nwyia (Beirut: Imprimerie Catholique, 1958).",
+          "note": "Critical edition of his sixteen minor letters of spiritual direction.",
+          "sourceType": "Critical Edition of Primary Text"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Paul Nwyia",
+          "publication": "Beirut: Dar el-Machreq",
+          "title": "Un mystique prédicateur à la Qarawiyin de Fès: Ibn ʿAbbad de Ronda (1332–1390)",
+          "year": "1961"
+        },
+        {
+          "author": "John Renard",
+          "publication": "New York: Paulist Press",
+          "title": "Ibn ʿAbbad of Ronda: Letters on the Sufi Path",
+          "year": "1986"
+        },
+        {
+          "author": "Kenneth L. Honerkamp",
+          "publication": "Louisville: Fons Vitae",
+          "title": "Ibn ʿAbbad of Ronda: Letters on the Spiritual Path (al-Rasaʾil al-Sughra)",
+          "year": "2005"
+        }
+      ],
+      "spiritualPractices": [
+        "Methodical self-examination (muhasaba) combined with scrupulous abstinence (waraʿ) in livelihood and social speech.",
+        "Contemplative reading of classical Sufi aphorisms and classical treatises (such as al-Makki's Qut al-qulub) alongside liturgical prayer."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Contemporary Biographical Attestation",
+          "name": "Ahmad ibn ʿAshir al-Andalusi al-Salawi",
+          "relationship": "Primary ascetic and spiritual master in Salé with whom Ibn ʿAbbad resided for years of silent formation.",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Muhammad ibn Ibrahim al-Abili",
+          "relationship": "Leading Maghribi rational and theological scholar under whom Ibn ʿAbbad studied in Fez and Tlemcen.",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Hasan al-Shadhili -> Abu al-ʿAbbas al-Mursi -> Ibn ʿAtaʾ Allah al-Iskandari (textual and doctrinal transmission) synthesized with the Andalusi ascetic discipline of Ahmad ibn ʿAshir -> Ibn ʿAbbad of Ronda.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Maghribi Shadhili Textual & Ascetic Synthesis"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Khatib al-Qarawiyyin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Naturalized eastern Shadhili doctrine in Morocco through his pioneering Hikam commentary and letters of spiritual direction.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "Muhammad Ibn ʿAbbad of Ronda",
+    "originalScriptName": "محمد بن إبراهيم بن عباد النفزي الرندي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Ghayth al-mawahib al-ʿaliyya (Sharh al-Hikam)",
+      "al-Rasaʾil al-sughra (Minor Letters of Direction)",
+      "al-Rasaʾil al-kubra (Major Letters of Direction)"
+    ],
+    "regionSlug": "murcia-almeria-granada",
+    "residenceCenters": [
+      "Ronda",
+      "Tlemcen",
+      "Salé",
+      "Fez"
+    ],
+    "shortSummary": "Andalusi-Maghribi Shadhili master, Qarawiyyin preacher, and pioneering commentator on Ibn ʿAtaʾ Allah's Hikam.",
+    "slug": "ibn-abbad-of-ronda",
+    "teachingCenters": [
+      "Salé",
+      "Fez"
+    ],
+    "themes": [
+      "spiritual-psychology",
+      "maqamat-ahwal",
+      "adab-spiritual-etiquette",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Introduced Ibn ʿAtaʾ Allah's Hikam into Western Maghribi Shadhili pedagogy via commentary.",
+      "Synthesized Andalusi asceticism from Ahmad ibn ʿAshir with Egyptian Shadhili doctrine."
+    ],
+    "transmissionRoleLabel": "Andalusi-Maghribi Shadhili Commentator & Spiritual Director",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu ʿAbd Allah Muhammad ibn Sulayman al-Jazuli al-Simlali",
+      "Imam al-Jazuli",
+      "Sidi Ben Slimane al-Jazuli"
+    ],
+    "archiveId": "SSC-MPA-0426",
+    "biography": "Originating in the Moroccan Sous, al-Jazuli revitalized Maghribi Shadhili Sufism around prophetic devotion and social solidarity, compiling Dalaʾil al-Khayrat, one of Islam's most widely recited litanies.",
+    "birthPlace": "Sous Region, Morocco",
+    "birthYear": 1404,
+    "birthYearApprox": true,
+    "burialLocation": "Marrakesh, Morocco",
+    "chronologyNote": "Born c. 807/1404 in the Sous; died 870/1465 at Afughal; remains transferred to Marrakesh in 930/1523–24.",
+    "civilizationalImpacts": [
+      "Authored Dalaʾil al-Khayrat, inspiring centuries of manuscript illumination and devotional recitation worldwide.",
+      "Catalyzed rural and urban zawiya networks that mobilized Moroccan resistance to Iberian coastal expansion.",
+      "Enshrined among the Seven Patron Saints of Marrakesh after the Saʿdian transfer of his tomb in 1524."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1465,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Prophetic veneration and tasliya (salawat)",
+      "al-Tariqa al-Muhammadiyya devotional ethos",
+      "Communal spiritual mobilization and ribat renewal",
+      "Sainthood rooted in genealogical and prophetic grace"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Liturgical Manual of Prophetic Blessings",
+          "note": "Divided into daily sections (ahzab) of invocations and blessings upon Prophet Muhammad, compiled in Fez and recited from West Africa to Southeast Asia.",
+          "originalTitle": "دلائل الخيرات وشوارق الأنوار في ذكر الصلاة على النبي المختار",
+          "title": "Dalaʾil al-khayrat wa-shawariq al-anwar fi dhikr al-salat ʿala al-Nabi al-mukhtar"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Devotional Litany",
+          "note": "Vernacularly and liturgically transmitted invocation of divine permanence recited across Jazuliyya zawiyas.",
+          "originalTitle": "حزب سبحان الدائم لا يزول",
+          "title": "Hizb Subhan al-Daʾim"
+        },
+        {
+          "attributionStatus": "Traditionally Attributed",
+          "genre": "Devotional Litany",
+          "note": "Short Shadhili-Jazuli litany of spiritual victory and divine protection preserved in Maghribi prayer compendia.",
+          "originalTitle": "حزب الفلاح",
+          "title": "Hizb al-Falah"
+        }
+      ],
+      "civilizationalInfluence": "Al-Jazuli reshaped North and West African religious life by democratizing Shadhili initiation through collective recitation of blessings upon the Prophet and network-based zawiya organization. Alongside its socio-political impact in forging Sharifian solidarity in Morocco, Dalaʾil al-Khayrat became the second most frequently copied devotional book after the Quran in Ottoman, Maghribi, and Indian Ocean manuscript culture, pioneering schematic depictions of the Sacred Precincts of Mecca and Medina.",
+      "contemporaryRelevance": "Dalaʾil al-Khayrat remains an active weekly liturgy in Sufi circles across Morocco, Senegal, Egypt, Turkey, South Asia, and Indonesia, while art historians and historians of early modern statecraft examine al-Jazuli's movement as a paradigm of devotional visual culture and communal reform.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu Faris ʿAbd al-ʿAziz al-Tabbaʿ",
+          "relationship": "Principal institutional successor who established the urban Jazuliyya-Tabbaʿiyya center in Marrakesh.",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu ʿAbd Allah Muhammad al-Saghir al-Suhayli",
+          "relationship": "Senior Jazuli khalifa who propagated the order's litanies and spiritual discipline in the Marrakesh region.",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians debate the extent of al-Jazuli's putative eastern travels to Cairo and Mecca—mentioned in late hagiographies but doubted by Vincent Cornell and modern critical scholars—as well as the exact balance between his Sharifian genealogy and Berber tribal charisma in mobilizing followers.",
+        "historicalEvidence": "Al-Jazuli's leadership at Afughal, initiation through the Amghar lineage of Tit-n-Fitr, compilation of Dalaʾil al-Khayrat, death in 870/1465, and the 1523–24 Saʿdian translation of his body to Marrakesh are thoroughly documented in early Maghribi chronicles and biographical compendia, especially Muhammad al-Mahdi al-Fasi's Mumtiʿ al-asmaʿ.",
+        "philosophicalCommentary": "Vincent Cornell analyzed al-Jazuli's doctrine as a practical Maghribi instantiation of the 'Muhammadan Way' (al-Tariqa al-Muhammadiyya), wherein perpetual invocation of blessings on the Prophet bridges ontological distance and empowers the saint as a socially engaged deputy of prophetic mercy.",
+        "traditionalNarrative": "Hagiographical tradition recounts that al-Jazuli resolved to compile Dalaʾil al-Khayrat after witnessing a young girl perform marvels through constant salawat, spent fourteen years in solitary khalwa before emerging to initiate over twelve thousand disciples, and died while in prostration at dawn prayer after being poisoned by political rivals."
+      },
+      "extendedBiography": "Born around 1404 among the Jazula Berbers of the Moroccan Sous, Muhammad ibn Sulayman al-Jazuli studied in Fez at the Saffarin Madrasa, where he compiled his celebrated manual of blessings upon the Prophet, Dalaʾil al-Khayrat. Returning to the Atlantic coast, he received Shadhili initiation at Tit-n-Fitr under Muhammad Amghar al-Saghir and undertook prolonged spiritual retreat.\n\nEstablishing his zawiya at Afughal, al-Jazuli gathered thousands of disciples into a Shadhili renewal uniting prophetic devotion, moral reform, and communal solidarity amid Portuguese coastal expansion. After his death in 870/1465, Jazuliyya networks spread across Morocco, and in 1524 the Saʿdians transferred his remains to Marrakesh among its Seven Saints.",
+      "historicalControversies": "Rapid growth of al-Jazuli's mass movement at Afughal alarmed local Marinid-Wattasid governors and certain jurists wary of messianic or political autonomy. After his sudden death in 1465—widely attributed by followers to poisoning—his militant disciple ʿUmar al-Sayyaf led an armed twenty-year rebellion bearing al-Jazuli's bier before the movement re-centered under urban spiritual masters like al-Tabbaʿ.",
+      "majorTeachings": [
+        "Ceaseless invocation of blessings upon Prophet Muhammad (tasliya) purifies the heart, awakens prophetic proximity, and serves as an accessible spiritual gateway for all believers.",
+        "Authentic sainthood manifests not solely in solitary contemplation but in ethical reform, feeding the poor, and defending the Muslim community in times of crisis.",
+        "Initiatory transmission channels prophetic baraka into disciplined communal solidarity under a living spiritual guide."
+      ],
+      "manuscriptsTextualHeritage": "Thousands of manuscripts of Dalaʾil al-Khayrat survive globally, beginning with early Saharan and Fassi copies noting variant recensions (such as the Sahliya and Fasiya recensions systematized by Muhammad al-Mahdi al-Fasi in Mataliʿ al-masarrat). From the sixteenth century onward, illuminated copies featuring twin paintings of the Prophet's Rawda in Medina and the Kaʿba in Mecca proliferated across North Africa and the Ottoman Empire.",
+      "philosophicalContributions": [
+        "Translated metaphysical doctrines of the Muhammadan Reality (al-Haqiqa al-Muhammadiyya) into participatory liturgical praxis accessible across literacy boundaries.",
+        "Linked Sharifian genealogical legitimacy with institutional Sufi authority, shaping early modern Moroccan political theology."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad al-Mahdi al-Fasi (d. 1109/1698), Mumtiʿ al-asmaʿ fi dhikr al-Jazuli wa-l-Tabbaʿ wa-ma lahuma min al-atbaʿ.",
+          "note": "Principal classical biographical dictionary of al-Jazuli and the early Jazuliyya masters.",
+          "sourceType": "Hagiographical & Biographical Compendium"
+        },
+        {
+          "citation": "Muhammad al-Mahdi al-Fasi, Mataliʿ al-masarrat bi-jalaʾ Dalaʾil al-khayrat.",
+          "note": "Authoritative commentary and textual verification of the manuscript recensions of Dalaʾil al-Khayrat.",
+          "sourceType": "Textual Commentary"
+        },
+        {
+          "citation": "Ibn ʿAskar al-Shafshawni (d. 986/1578), Dawhat al-nashir li-mahasin man kana bi-l-Maghrib min mashayikh al-qarn al-ʿashir.",
+          "note": "Sixteenth-century Moroccan biographical source documenting the immediate successors and socio-political afterlife of al-Jazuli.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Vincent J. Cornell",
+          "publication": "Austin: University of Texas Press",
+          "title": "Realm of the Saint: Power and Authority in Moroccan Sufism",
+          "year": "1998"
+        },
+        {
+          "author": "Mohamed Ben Cheneb",
+          "publication": "Leiden: Brill (Encyclopaedia of Islam, Second Edition)",
+          "title": "al-Djazuli",
+          "year": "1965"
+        },
+        {
+          "author": "Hiba Abid",
+          "publication": "Journal of Islamic Manuscripts 8(2)",
+          "title": "Material Images and Mental Ziyara: Depicting the Prophet's Grave in North African Devotional Books (Dalaʾil al-Khayrat)",
+          "year": "2017"
+        }
+      ],
+      "spiritualPractices": [
+        "Structured daily and weekly recitation of Dalaʾil al-Khayrat divided into liturgical sections (ahzab) accompanied by collective dhikr.",
+        "Extended solitary spiritual retreat (khalwa) followed by service and moral instruction within regional zawiyas."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu ʿAbd Allah Muhammad Amghar al-Saghir",
+          "relationship": "Shadhili master of the ribat of Tit-n-Fitr who initiated al-Jazuli into the Maghribi Shadhili silsila.",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Hasan al-Shadhili -> Abu al-ʿAbbas al-Mursi -> Ibn ʿAtaʾ Allah -> Abu ʿUthman Saʿid al-Hartanani -> Abu Zayd ʿAbd al-Rahman al-Rajraji -> Muhammad Amghar al-Saghir (Tit-n-Fitr) -> Muhammad ibn Sulayman al-Jazuli.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Jazuliyya-Shadhiliyya Maghribi Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Sahib Dalaʾil al-Khayrat",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the Jazuliyya renewal branch of the Shadhiliyya, which became the dominant matrix of Moroccan Sufi orders.",
+        "isDisputed": false,
+        "role": "Branch Founder (Jazuliyya)",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "Muhammad ibn Sulayman al-Jazuli",
+    "originalScriptName": "محمد بن سليمان الجزولي السملالي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Dalaʾil al-khayrat wa-shawariq al-anwar",
+      "Hizb Subhan al-Daʾim and Hizb al-Falah",
+      "Mumtiʿ al-asmaʿ by Muhammad al-Mahdi al-Fasi"
+    ],
+    "regionSlug": "morocco",
+    "residenceCenters": [
+      "Sous",
+      "Fez",
+      "Tit-n-Fitr",
+      "Afughal"
+    ],
+    "shortSummary": "Moroccan Shadhili reformer, founder of the Jazuliyya movement, and compiler of the global devotional manual Dalaʾil al-Khayrat.",
+    "slug": "muhammad-ibn-sulayman-al-jazuli",
+    "teachingCenters": [
+      "Afughal"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "hadith-prophetic-piety",
+      "contemplation-dhikr",
+      "institutional-orders",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Shadhiliyya through Abu ʿAbd Allah Amghar al-Saghir at Tit-n-Fitr.",
+      "Generated the Jazuliyya network that reshaped Moroccan Sufi orders and Sharifian legitimacy."
+    ],
+    "transmissionRoleLabel": "Founder of the Jazuliyya Shadhili Renewal & Liturgical Compiler",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Shihab al-Din Abu al-ʿAbbas Ahmad ibn Ahmad ibn Muhammad ibn ʿIsa al-Burnusi al-Fasi",
+      "Ahmad Zarruq al-Fasi",
+      "Sidi Ahmad Zarruq"
+    ],
+    "archiveId": "SSC-MPA-0427",
+    "biography": "Trained in Fez and Cairo and buried in Misrata, Ahmad Zarruq synthesized Maliki jurisprudence with sober Shadhili mysticism, codifying critical standards for spiritual authority in Qawaʿid al-Tasawwuf.",
+    "birthPlace": "Fez, Morocco",
+    "birthYear": 1442,
+    "birthYearApprox": false,
+    "burialLocation": "Misrata, Libya",
+    "chronologyNote": "846–899 AH / 1442–1493 CE; active across Fez, Tlemcen, Cairo, Bejaia, and Misrata.",
+    "civilizationalImpacts": [
+      "Codified over two hundred aphoristic principles regulating Sufi ethics and legal accountability in North Africa.",
+      "Authored more than thirty commentaries on the Hikam, shaping Maghribi and Azhari Shadhili curricula for centuries.",
+      "Established Misrata in Libya as a trans-regional spiritual hub bridging the Western Maghrib and the Mashriq."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1493,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Juridical Sufism (tasawwuf al-faqih)",
+      "Critical verification of spiritual claims",
+      "Harmonization of Maliki fiqh and Shadhili ethics",
+      "Methodical maxims of spiritual discipline (qawaʿid)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Methodological Treatise of Sufi Maxims",
+          "note": "Systematizes over two hundred concise principles (qawaʿid) defining Sufism's epistemological, ethical, and legal foundations on the model of usul al-fiqh.",
+          "originalTitle": "قواعد التصوف",
+          "title": "Qawaʿid al-tasawwuf"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Manual of Spiritual Ethics & Discernment",
+          "note": "Critiques false claimants to sainthood and outlines practical spiritual discipline grounded in prophetic sunna.",
+          "originalTitle": "عدة المريد الصادق",
+          "title": "ʿUddat al-murid al-sadiq"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Autobiographical & Historical Notebook",
+          "note": "Personal memoir documenting his orphaned childhood in Fez, scholarly teachers, travels in Egypt and the Hijaz, and social observations.",
+          "originalTitle": "الكناش",
+          "title": "al-Kunnash"
+        }
+      ],
+      "civilizationalInfluence": "Ahmad Zarruq forged the classic paradigm of 'juridical Sufism' across North Africa and Egypt, offering ulama and seekers an intellectually rigorous alternative to uncritical miracle-veneration and dry legal formalism alike. His Qawaʿid al-tasawwuf, Maliki legal commentaries, and Wazifa Zarruqiyya were adopted from Morocco and Timbuktu to al-Azhar and Ottoman Tripolitania, directly inspiring subsequent Shadhili branches including the Rashidiyya, Nasiriyya, and Darqawiyya.",
+      "contemporaryRelevance": "Zarruq's Qawaʿid al-tasawwuf and ethical manuals are widely taught today in both traditional Islamic seminaries and Western academic curricula as foundational texts on spiritual accountability, abuse of charismatic authority, and the integration of law and interior ethics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu al-Hasan ʿAli al-Kharrubi al-Tarabulusi",
+          "relationship": "Prominent Tripolitanian-Algerian transmitter of the Zarruqiyya way and commentator on Zarruq's litanies.",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Juridical Attestation",
+          "name": "Muhammad ibn ʿAbd al-Rahman al-Hattab al-Kabir",
+          "relationship": "Tripolitanian-Meccan Maliki jurist who studied closely under Zarruq in Misrata and transmitted his legal-mystical synthesis.",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars examine the tension between Zarruq's polemics against populist Jazuliyya excesses in Morocco and his own recognition of unveiling (kashf) and saintly charisma when strictly subordinated to legal proofs.",
+        "historicalEvidence": "Zarruq belongs to the best-documented Sufis of the fifteenth century due to his surviving autobiographical notebook (al-Kunnash), dated autograph and early manuscripts of his thirty-six Hikam commentaries, and contemporary notices by his Cairo hadith teacher Shams al-Din al-Sakhawi in al-Dawʾ al-lamiʿ.",
+        "philosophicalCommentary": "Scott Kugle demonstrated how Zarruq adapted the genre of legal maxims (al-qawaʿid al-fiqhiyya) to mysticism, creating an analytical metalanguage capable of auditing spiritual states without negating experiential gnosis.",
+        "traditionalNarrative": "Maghribi and Libyan tradition honors him as an uncompromising moral truth-teller forced out of Fez by scholarly envy whose sanctuary in Misrata became a beacon of learned sobriety and protective baraka."
+      },
+      "extendedBiography": "Born in Fez in 846/1442 and orphaned in infancy, Ahmad ibn Ahmad al-Burnusi—nicknamed Zarruq—received his early legal education from his grandmother Umm al-Banin before mastering Maliki jurisprudence and Ashʿari theology under Fez's leading scholars. Traveling east in 1468, he studied hadith in Cairo with al-Sakhawi and found his decisive spiritual master in the ascetic Shadhili teacher Ahmad ibn ʿUqba al-Hadrami.\n\nReturning to a politically fractured Maghrib, Zarruq critiqued both dry legalism and unbridled charismatic excesses, earning the epithet Muhtasib al-Awliyaʾ ('Censor of the Saints'). Around 1481 he settled in Misrata, Libya, where he composed Qawaʿid al-Tasawwuf and numerous Hikam commentaries until his death in 899/1493, leaving the sober Zarruqiyya lineage across North Africa.",
+      "historicalControversies": "During the Wattasid crisis and the rise of populist Jazuliyya militancy in Morocco, Zarruq sharply criticized self-proclaimed mahdis, antinomian dervishes, and venal jurists, provoking boycotts in Fez that contributed to his voluntary departure eastward to Bejaia and ultimately Misrata.",
+      "majorTeachings": [
+        "There is no authentic Sufism without jurisprudence (fiqh) to reveal God's outward rulings, and no fruitful jurisprudence without Sufism to realize inward sincerity (sidq) and mindfulness.",
+        "Every mystical unveiling (kashf) or charismatic claim must be audited against the Quran, Prophetic Sunna, and sound legal reasoning; the jurist's ruling constrains the Sufi in outward conduct.",
+        "Spiritual mentorship requires ethical transparency and adherence to objective principles (qawaʿid) rather than blind submission to untested claims of sainthood."
+      ],
+      "manuscriptsTextualHeritage": "An exceptionally rich manuscript corpus of Zarruq's works—including Qawaʿid al-tasawwuf, over thirty distinct commentaries on Ibn ʿAtaʾ Allah's Hikam, Sharh Risalat Ibn Abi Zayd, ʿUddat al-murid, al-Nasiha al-kafiya, and al-Kunnash—is preserved across Rabat, Fez, Tunis, Tripoli, Misrata, and Cairo's Dar al-Kutub, with multiple critical editions published in the twentieth and twenty-first centuries.",
+      "philosophicalContributions": [
+        "Transposed the juristic methodology of universal maxims (qawaʿid) into Sufi theory to establish verifiable criteria for spiritual epistemology and ethics.",
+        "Formulated a triadic typology of Sufism—ascetic-ethical, psychological-devotional, and metaphysical—harmonizing Ghazalian, Maliki, and Shadhili traditions."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad Zarruq, al-Kunnash, ed. ʿAli Fahmi Khushaym (Tripoli, 1980).",
+          "note": "Zarruq's first-person autobiographical notebook detailing his upbringing, teachers, and travels.",
+          "sourceType": "Autobiographical Manuscript"
+        },
+        {
+          "citation": "Shams al-Din al-Sakhawi (d. 902/1497), al-Dawʾ al-lamiʿ li-ahl al-qarn al-tasiʿ.",
+          "note": "Contemporary Egyptian biographical notice written by Zarruq's own Cairo hadith teacher.",
+          "sourceType": "Contemporary Biographical Dictionary"
+        },
+        {
+          "citation": "Ahmad Baba al-Tinbukti, Nayl al-ibtihaj bi-tatriz al-Dibaj.",
+          "note": "Authoritative West African/Maghribi Maliki tabaqat entry cataloguing Zarruq's vast corpus and disciples.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Scott Kugle",
+          "publication": "Bloomington: Indiana University Press",
+          "title": "Rebel Between Spirit and Law: Ahmad Zarruq, Sainthood, and Authority in Islam",
+          "year": "2006"
+        },
+        {
+          "author": "Ali Fahmi Khushaim",
+          "publication": "Tripoli: General Company for Publication",
+          "title": "Zarruq the Sufi: A Guide in the Way and a Leader to the Truth",
+          "year": "1976"
+        },
+        {
+          "author": "Zaineb S. Istrabadi",
+          "publication": "PhD Dissertation, Indiana University",
+          "title": "The Principles of Sufism (Qawaʿid al-Tasawwuf): An Annotated Translation with Introduction",
+          "year": "1988"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily recitation of the Wazifa Zarruqiyya (Safinat al-naja) combining Quranic verses, istighfar, and prophetic blessings.",
+        "Rigorous ethical self-auditing (muhasaba) guided by Maliki legal scrupulosity and reflective study of Shadhili aphorisms."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical & Contemporary Attestation",
+          "name": "Ahmad ibn ʿUqba al-Hadrami",
+          "relationship": "Yemeni-born Shadhili ascetic in Cairo who served as Zarruq's principal spiritual master and initiatory guide.",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical Attestation",
+          "name": "Muhammad ibn Qasim al-Qawri",
+          "relationship": "Chief mufti and Maliki scholar of Fez under whom Zarruq studied jurisprudence and Ashʿari theology.",
+          "slug": null
+        },
+        {
+          "evidenceType": "Contemporary Biographical Attestation",
+          "name": "Shams al-Din Muhammad al-Sakhawi",
+          "relationship": "Leading Mamluk hadith master in Cairo with whom Zarruq studied prophetic traditions.",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Hasan al-Shadhili -> Abu al-ʿAbbas al-Mursi -> Ibn ʿAtaʾ Allah al-Iskandari -> Dawud ibn Bakhila -> Muhammad Wafa -> ʿAli Wafa -> Yahya al-Qadiri -> Ahmad ibn ʿUqba al-Hadrami -> Ahmad Zarruq.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Wafaʾi-Hadrami Shadhili to Zarruqiyya Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Muhtasib al-ʿUlamaʾ wa-l-Awliyaʾ",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated in Cairo through the Egyptian Wafaʾi-Shadhili line of Ahmad ibn ʿUqba al-Hadrami and authored over thirty commentaries on the Hikam.",
+        "isDisputed": false,
+        "role": "Initiated Master & Commentator",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Eponymous founder of the sober, legally anchored Zarruqiyya Shadhili branch across North Africa.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "zarruqiyya"
+      }
+    ],
+    "name": "Shaykh Ahmad Zarruq",
+    "originalScriptName": "أحمد بن أحمد بن محمد بن عيسى البرنسي الفاسي المعروف بزروق",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Qawaʿid al-tasawwuf (Principles of Sufism)",
+      "ʿUddat al-murid al-sadiq (Provision of the Seeker)",
+      "al-Kunnash (Autobiographical Notebook)",
+      "Multiple commentaries on al-Hikam al-ʿAtaʾiyya"
+    ],
+    "regionSlug": "fez",
+    "residenceCenters": [
+      "Fez",
+      "Cairo",
+      "Bejaia",
+      "Misrata"
+    ],
+    "shortSummary": "Moroccan Maliki jurist and Shadhili reformer famed as 'Censor of the Saints' and author of Qawaʿid al-Tasawwuf.",
+    "slug": "ahmad-zarruq",
+    "teachingCenters": [
+      "Fez",
+      "Cairo",
+      "Misrata"
+    ],
+    "themes": [
+      "jurisprudence-fiqh",
+      "reform-renewal",
+      "tazkiyah-purification",
+      "spiritual-authority-shaykhhood",
+      "sufi-epistemology"
+    ],
+    "transmissionNotes": [
+      "Initiated in Cairo by the Yemeni-Egyptian Shadhili master Ahmad ibn ʿUqba al-Hadrami.",
+      "Founded the Zarruqiyya Shadhili branch linking Morocco, Algeria, Tunisia, and Libya."
+    ],
+    "transmissionRoleLabel": "Founder of the Zarruqiyya Branch & Codifier of Juridical Sufism",
+    "verificationStatus": "verified"
+  }
+]

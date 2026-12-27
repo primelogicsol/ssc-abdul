@@ -1,0 +1,1329 @@
+[
+  {
+    "alternateNames": [
+      "Ahmad ibn Muhammad al-Madani al-Dajjani",
+      "Safi al-Din al-Qushashi"
+    ],
+    "archiveId": "SSC-MPA-0173",
+    "biography": "Safi al-Din Ahmad al-Qushashi was a Palestinian-descended Medinan scholar and Sufi shaykh whose circle linked South Asian Shattari lineages with Arab, Kurdish, and Southeast Asian scholars.",
+    "birthPlace": "Medina, Hijaz",
+    "birthYear": 1583,
+    "birthYearApprox": false,
+    "burialLocation": "Jannat al-Baqi, Medina",
+    "chronologyNote": "991–1071 AH (1583–1661 CE)",
+    "civilizationalImpacts": [
+      "Established Medina as a transregional hub transmitting Indian Shattari Sufism to Southeast Asia.",
+      "Codified dozens of Sufi silsilas and dhikr formulas in his encyclopedic manual al-Simt al-Majid."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1661,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Multiple-tariqa initiatic synthesis",
+      "Harmonization of hadith and Akbari metaphysics",
+      "Shattari dhikr and contemplative discipline",
+      "Prophetic emulation in initiatic conduct"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Autograph Tradition",
+          "genre": "Initiatic & Liturgical Manual",
+          "note": "Comprehensive compendium of Sufi lineages, dhikr formulas, and rules of spiritual companionship.",
+          "originalTitle": "السمط المجيد في شأن البيعة والذكر وتلقينه وسلاسل أهل التوحيد",
+          "title": "Al-Simt al-Majid fi Sha'n al-Bay'a wa-l-Dhikr wa-Talqinihi wa-Salasil Ahl al-Tawhid"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Metaphysical Treatise",
+          "note": "Exposition defending Ibn Arabi's ontology of wahdat al-wujud within Sunni theological bounds.",
+          "originalTitle": "كلمة الجود المقررة في وحدة الوجود",
+          "title": "Kalimat al-Jud al-Muqarrara fi Wahdat al-Wujud"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Devotional & Pilgrimage Treatise",
+          "note": "Guide to sacred etiquette and visitation of the Prophet's sanctuary in Medina.",
+          "originalTitle": "الدرة الثمينة فيما لزائر النبي إلى المدينة",
+          "title": "Al-Durra al-Thamina fima li-Za'ir al-Nabi ila al-Madina"
+        }
+      ],
+      "civilizationalInfluence": "Al-Qushashi transformed seventeenth-century Medina into an Indian Ocean crossroads where Gujarati Shattari and Naqshbandi teachings merged with Arab hadith scholarship and Akbari metaphysics. Through his Acehnese khalifa Abd al-Rauf al-Sinkili and his Kurdish successor Ibrahim al-Kurani, his teachings structured Islamic mysticism and legal-spiritual pedagogy across Sumatra, Java, Syria, and North Africa.",
+      "contemporaryRelevance": "Studied extensively in early-modern global Islamic history as a key architect of cosmopolitan Haramayn networks connecting South Asia, the Middle East, and the Malay-Indonesian archipelago.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Direct ijaza and succession records in al-Amam li-Iqaz al-Himam",
+          "name": "Ibrahim al-Kurani",
+          "relationship": "Chief Medinan successor and intellectual heir",
+          "slug": "ibrahim-al-kurani"
+        },
+        {
+          "evidenceType": "Autobiographical colophon in Umdat al-Muhtajin",
+          "name": "ʿAbd al-Raʾuf al-Sinkili",
+          "relationship": "Principal Acehnese khalifa who introduced the Shattariyya to Sumatra",
+          "slug": null
+        },
+        {
+          "evidenceType": "Firsthand biographical notice in Khabaya al-Zawaya",
+          "name": "Hasan ibn ʿAli al-ʿUjaymi",
+          "relationship": "Meccan hadith scholar and historian of Sufi orders initiated by al-Qushashi",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Twentieth-century historiography sometimes grouped al-Qushashi's circle under 'Neo-Sufism' as anti-Akbari reformism, a thesis overturned by manuscript studies demonstrating his explicit defense of Ibn Arabi's wahdat al-wujud.",
+        "historicalEvidence": "Attested through his surviving manuscripts, autographed ijazas, al-Muhibbi's Khulasat al-Athar, al-Ujaymi's Khabaya al-Zawaya, and the colophons of his Arab and Southeast Asian disciples.",
+        "philosophicalCommentary": "Integrates Ibn Arabi's ontology of divine self-disclosure (tajalli) with strict Maliki and Shafi'i legal observance and Shattari meditative cosmology.",
+        "traditionalNarrative": "Haramayn hagiographies revere him as a saintly custodian of the Prophetic sanctuary who held over a dozen Sufi lineages and united outward sunna compliance with inward gnosis."
+      },
+      "extendedBiography": "Born in Medina to the Palestinian Dajjani family from Jerusalem, Safi al-Din Ahmad al-Qushashi traveled early with his father Muhammad Yunus to Yemen, studying jurisprudence and early Sufism before returning to the Hijaz. In Medina he attached himself to Abu al-Mawahib Ahmad al-Shinnawi, the Egyptian disciple of the Indian Shattari master Sibghat Allah al-Barwaji, eventually marrying al-Shinnawi's daughter and succeeding him as head of his Medinan circle.\n\nCombining Maliki and Shafi'i legal training with hadith scholarship and Akbari metaphysics, al-Qushashi turned Medina into an international nexus of Sufi transmission. Through works like al-Simt al-Majid and disciples such as Ibrahim al-Kurani and Abd al-Rauf al-Sinkili, he bridged South Asian, Arab, and Malay-Indonesian spiritual networks.",
+      "historicalControversies": "Al-Qushashi defended Akbari ontology against literalist detractors in the Hijaz while criticizing antinomian Sufis who invoked wahdat al-wujud to neglect obligatory shari'a duties.",
+      "majorTeachings": [
+        "Accumulation and harmonization of multiple authentic tariqa affiliations under Prophetic sunna.",
+        "Strict interdependence of shari'a legal observance and haqiqa metaphysical realization.",
+        "Methodical instruction of vocal and silent dhikr tailored to the temperament of the seeker."
+      ],
+      "manuscriptsTextualHeritage": "Al-Simt al-Majid was printed in Hyderabad (1327 AH) and survives in numerous manuscripts in Medina, Cairo, Istanbul, Leiden, and Jakarta, alongside unedited theological and Akbari epistles.",
+      "philosophicalContributions": [
+        "Synthesized Indian Shattari cosmological psychology with the classical Akbari school of Damascus and Cairo.",
+        "Articulated a theological framework reconciling Ash'ari divine transcendence with Akbari immanence."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad al-Qushashi, al-Simt al-Majid fi Sha'n al-Bay'a wa-l-Dhikr (Hyderabad: Da'irat al-Ma'arif al-Nizamiyya, 1327 AH).",
+          "note": "Primary manual recording his initiatic practices and silsilas.",
+          "sourceType": "Authored Printed & Manuscript Text"
+        },
+        {
+          "citation": "Muhammad Amin al-Muhibbi, Khulasat al-Athar fi A'yan al-Qarn al-Hadi 'Ashar, vol. 1, pp. 343–346.",
+          "note": "Detailed seventeenth-century biographical notice.",
+          "sourceType": "Classical Biographical Dictionary"
+        },
+        {
+          "citation": "Hasan al-'Ujaymi, Khabaya al-Zawaya, Cairo Dar al-Kutub MS.",
+          "note": "Firsthand account by a direct Meccan disciple.",
+          "sourceType": "Primary Tabaqat Manuscript"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Azyumardi Azra",
+          "publication": "Allen & Unwin / ASAA",
+          "title": "The Origins of Islamic Reformism in Southeast Asia: Networks of Malay-Indonesian and Middle Eastern 'Ulama' in the Seventeenth and Eighteenth Centuries",
+          "year": "2004"
+        },
+        {
+          "author": "Khaled El-Rouayheb",
+          "publication": "Cambridge University Press",
+          "title": "Islamic Intellectual History in the Seventeenth Century: Scholarly Currents in the Ottoman Empire and the Maghreb",
+          "year": "2015"
+        },
+        {
+          "author": "Rachida Chih",
+          "publication": "Brill (Encyclopaedia of Islam, THREE)",
+          "title": "al-Qushashi, Ahmad",
+          "year": "2017"
+        }
+      ],
+      "spiritualPractices": [
+        "Talqin al-dhikr (initiatic implantation of the divine name) across Shattari and Qadiri modes.",
+        "Muraqaba and breath-regulated remembrance coupled with supererogatory Prophetic devotions."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Explicit silsila and ijaza documentation in al-Simt al-Majid",
+          "name": "Abu al-Mawahib Ahmad al-Shinnawi",
+          "relationship": "Primary Sufi master and father-in-law in Medina",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical accounts in Khulasat al-Athar",
+          "name": "Muhammad Yunus al-Qushashi al-Dajjani",
+          "relationship": "Father and early instructor in jurisprudence and Qadiri piety",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Wajih al-Din al-'Alawi al-Gujarati -> Sibghat Allah al-Barwaji -> Ahmad al-Shinnawi -> Ahmad al-Qushashi -> Ibrahim al-Kurani & 'Abd al-Ra'uf al-Sinkili",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shattariyya (Haramayn-Southeast Asian Transmission)"
+        },
+        {
+          "chainSummary": "Sibghat Allah al-Barwaji -> Ahmad al-Shinnawi -> Ahmad al-Qushashi -> Ibrahim al-Kurani",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Naqshbandiyya-Qadiriyya Composite Haramayn Chain"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Safi al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Succeeded his master Ahmad al-Shinnawi as chief Shattari authority in Medina.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "shattariyya"
+      },
+      {
+        "affiliationNote": "Transmitted the Indian-Haramayn Naqshbandi chain received via Sibghat Allah al-Barwaji and al-Shinnawi.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Conferred Qadiri affiliations alongside Shattari and Shadhili chains in Medina.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Safi al-Din Ahmad al-Qushashi",
+    "originalScriptName": "صفي الدين أحمد بن محمد القشاشي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Al-Simt al-Majid fi Sha'n al-Bay'a wa-l-Dhikr",
+      "Kalimat al-Jud al-Muqarrara fi Wahdat al-Wujud",
+      "Al-Muhibbi, Khulasat al-Athar fi A'yan al-Qarn al-Hadi 'Ashar"
+    ],
+    "regionSlug": "mecca-medina-haramayn",
+    "residenceCenters": [
+      "Medina",
+      "Yemen",
+      "Mecca"
+    ],
+    "shortSummary": "Cosmopolitan Medinan Sufi master who synthesized Shattari, Naqshbandi, and Qadiri transmissions across the Indian Ocean.",
+    "slug": "ahmad-al-qushashi",
+    "teachingCenters": [
+      "Medina"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "initiation-bayah",
+      "unity-of-being",
+      "hadith-prophetic-piety",
+      "contemplation-dhikr"
+    ],
+    "transmissionNotes": [
+      "Initiated in Medina by Ahmad al-Shinnawi into the Shattariyya and multiple sister orders.",
+      "Appointed Ibrahim al-Kurani and Abd al-Rauf al-Sinkili as principal khalifas."
+    ],
+    "transmissionRoleLabel": "Cosmopolitan Medinan Shattari-Naqshbandi Master",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Burhan al-Din Ibrahim ibn Hasan al-Shahrazuri",
+      "Mulla Ibrahim al-Kurani"
+    ],
+    "archiveId": "SSC-MPA-0174",
+    "biography": "Burhan al-Din Ibrahim al-Kurani was a leading seventeenth-century Medinan hadith authority and Sufi theologian whose treatises reconciled Ash'ari kalam, Hanbali literalism, and Akbari metaphysics.",
+    "birthPlace": "Shahranch (Shahrizor region), Kurdistan",
+    "birthYear": 1616,
+    "birthYearApprox": false,
+    "burialLocation": "Jannat al-Baqi, Medina",
+    "chronologyNote": "1025–1101 AH (1616–1690 CE)",
+    "civilizationalImpacts": [
+      "Resolved theological controversies in Aceh and Java through his widely circulated treatise Ithaf al-Dhaki.",
+      "Revived the study of Ibn Arabi alongside rigorous hadith transmission for Ottoman, Indian, and African ulama."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1690,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Reconciliation of kalam and wahdat al-wujud",
+      "Kasb and divine agency through Akbari ontology",
+      "Tahqiq (independent rational-mystical verification)",
+      "Primacy of hadith isnad alongside Sufi silsila"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified",
+          "genre": "Metaphysical Commentary",
+          "note": "Landmark commentary on Muhammad ibn Fadl Allah al-Burhanpuri's al-Tuhfa al-Mursala composed for Southeast Asian scholars.",
+          "originalTitle": "إتحاف الذكي بشرح التحفة المرسلة إلى النبي",
+          "title": "Ithaf al-Dhaki bi-Sharh al-Tuhfa al-Mursala ila al-Nabi"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Thabat (Hadith & Sufi Isnad Compendium)",
+          "note": "Authoritative register of hadith collections and Sufi silsilas transmitted through Medina.",
+          "originalTitle": "الأمم لإيقاظ الهمم",
+          "title": "Al-Amam li-Iqaz al-Himam"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Theological Treatise",
+          "note": "Exposition on human action, divine power, and Akbari metaphysics.",
+          "originalTitle": "مسلك السداد إلى مسألة خلق أفعال العباد",
+          "title": "Maslak al-Sadad ila Mas'alat Khalq Af'al al-'Ibad"
+        }
+      ],
+      "civilizationalInfluence": "Al-Kurani stood at the center of seventeenth-century transregional scholarship in Medina. His synthesis of rigorous hadith isnad scholarship and Akbari ontology influenced Shah Waliullah of Delhi (who studied under al-Kurani's son Abu Tahir), shaped Malay-Indonesian orthodoxy through Abd al-Rauf al-Sinkili and Yusuf al-Makassari, and reached West African scholarly lineages.",
+      "contemporaryRelevance": "Central to modern scholarship on seventeenth-century tahqiq (verification), challenging narratives of Ottoman-era intellectual decline and illustrating the global reach of Medinan Sufi theology.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Direct filial ijaza and hadith-Sufi transmission records",
+          "name": "Abu Tahir Muhammad ibn Ibrahim al-Kurani",
+          "relationship": "Son, Medinan successor, and teacher of Shah Waliullah Dihlawi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Documented correspondence and Southeast Asian colophons",
+          "name": "ʿAbd al-Raʾuf al-Sinkili",
+          "relationship": "Acehnese peer-disciple who studied advanced Akbari texts under al-Kurani",
+          "slug": null
+        },
+        {
+          "evidenceType": "Ijaza records from Medinan study",
+          "name": "Yusuf al-Makassari al-Khalwati",
+          "relationship": "Sulawesi scholar and Shattari-Khalwati master trained in Medina",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "His defense of the 'faith of Pharaoh' passage in Ibn Arabi's Fusus and his reading of early Hanbali texts on divine attributes drew sharp polemics from Damascene and Moroccan Ash'ari scholars.",
+        "historicalEvidence": "Over eighty extant treatises, dated autograph manuscripts, his printed thabat al-Amam, and detailed biographical entries in al-Muradi's Silk al-Durar and al-Jabarti.",
+        "philosophicalCommentary": "Employs the school of tahqiq to synthesize Ash'ari occasionalism, Athari scriptural affirmation, and Ibn Arabi's doctrine of non-delimited Being (al-wujud al-mutlaq).",
+        "traditionalNarrative": "Celebrated in Haramayn and Indonesian memory as Shaykh al-Islam of Medina whose erudition answered the most delicate spiritual questions arriving from the lands 'below the winds'."
+      },
+      "extendedBiography": "Born in the Kurdish highlands of Shahrizor, Ibrahim al-Kurani studied Ash'ari theology, logic, and Persian mystical literature in Iran and Baghdad before spending four years in Damascus and visiting Cairo. Arriving in Medina around 1651, he entered the Sufi circle of Safi al-Din Ahmad al-Qushashi, who trained him in Shattari, Naqshbandi, and Qadiri methods while deepening his mastery of Ibn Arabi's metaphysical corpus.\n\nFollowing al-Qushashi's death in 1661, al-Kurani became Medina's preeminent teacher at the Prophet's Mosque. Drawing students from West Africa, Syria, India, and the Malay-Indonesian archipelago, he authored over eighty works—most notably Ithaf al-Dhaki—defending wahdat al-wujud within orthodox Sunni theology and hadith verification (tahqiq).",
+      "historicalControversies": "Engaged in vigorous epistolary debates with Moroccan and Syrian Ash'ari theologians over his interpretation of divine attributes, human free agency (kasb), and the orthodoxy of Ibn Arabi and al-Burhanpuri.",
+      "majorTeachings": [
+        "True wahdat al-wujud affirms divine transcendence (tanzih) alongside immanent manifestation (tashbih) without pantheistic fusion.",
+        "Human beings possess real, God-granted secondary agency within divine omnipotence, preserving moral accountability.",
+        "Direct verification (tahqiq) of hadith and metaphysical texts takes precedence over uncritical partisan imitation (taqlid)."
+      ],
+      "manuscriptsTextualHeritage": "Dozens of manuscripts survive in Medina's Arif Hikmat Library, Istanbul's Suleymaniye collections, Damascus, Cairo, and Leiden; al-Amam was printed in Hyderabad (1328 AH) and several treatises including Ithaf al-Dhaki have critical modern studies and editions.",
+      "philosophicalContributions": [
+        "Formulated an original metaphysical theory of human acquisition (kasb) grounded in Akbari ontological determinations (ta'ayyunat).",
+        "Reconciled late Ash'ari philosophical kalam with Hanbali scripturalism and Ibn Arabi's theory of divine names."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibrahim al-Kurani, al-Amam li-Iqaz al-Himam (Hyderabad: Matba'at Majlis Da'irat al-Ma'arif al-Nizamiyya, 1328 AH).",
+          "note": "Autobiographical record of his intellectual and initiatic chains.",
+          "sourceType": "Authored Printed Text"
+        },
+        {
+          "citation": "Ibrahim al-Kurani, Ithaf al-Dhaki bi-Sharh al-Tuhfa al-Mursala ila al-Nabi, Cairo & Istanbul MSS.",
+          "note": "Principal commentary addressing Southeast Asian controversies over Seven Grades of Being.",
+          "sourceType": "Authored Manuscript Treatise"
+        },
+        {
+          "citation": "Muhammad Khalil al-Muradi, Silk al-Durar fi A'yan al-Qarn al-Thani 'Ashar, vol. 1, pp. 5–6.",
+          "note": "Standard Ottoman-era biographical notice.",
+          "sourceType": "Classical Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Khaled El-Rouayheb",
+          "publication": "Cambridge University Press",
+          "title": "Islamic Intellectual History in the Seventeenth Century: Scholarly Currents in the Ottoman Empire and the Maghreb",
+          "year": "2015"
+        },
+        {
+          "author": "Naser Dumairieh",
+          "publication": "Brill",
+          "title": "Intellectual Life in the Hijaz in the 17th Century: The Works and Thought of Ibrahim al-Kurani (1025–1101/1616–1690)",
+          "year": "2021"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "SUNY Press",
+          "title": "Ibn 'Arabi in the Later Islamic Tradition: The Making of a Polemical Image in Medieval Islam",
+          "year": "1999"
+        }
+      ],
+      "spiritualPractices": [
+        "Shattari and Naqshbandi dhikr disciplines integrated with contemplative reading of hadith.",
+        "Metaphysical meditation (muraqaba) on the manifestations of the divine names."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Explicit ijaza and succession documented in al-Amam li-Iqaz al-Himam",
+          "name": "Safi al-Din Ahmad al-Qushashi",
+          "relationship": "Primary Sufi master and initiator in Medina",
+          "slug": "ahmad-al-qushashi"
+        },
+        {
+          "evidenceType": "Documented Damascene study in al-Amam",
+          "name": "Najm al-Din Muhammad al-Ghazzi",
+          "relationship": "Damascene hadith authority under whom al-Kurani studied",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sibghat Allah al-Barwaji -> Ahmad al-Shinnawi -> Ahmad al-Qushashi -> Ibrahim al-Kurani -> Abu Tahir al-Kurani & Yusuf al-Makassari",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shattariyya-Naqshbandiyya Haramayn Lineage"
+        },
+        {
+          "chainSummary": "Sadr al-Din al-Qunawi -> Akbari Commentarial Tradition -> Ahmad al-Shinnawi -> Ahmad al-Qushashi -> Ibrahim al-Kurani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya (Haramayn Exegetical Transmission)"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Burhan al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Primary successor to Ahmad al-Qushashi in Medina, guiding Southeast Asian and Arab disciples.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "shattariyya"
+      },
+      {
+        "affiliationNote": "Transmitted Naqshbandi chains documented in his thabat al-Amam li-Iqaz al-Himam.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Foremost seventeenth-century defender and systematic interpreter of Ibn Arabi in the Haramayn.",
+        "isDisputed": false,
+        "role": "Exegetical Master",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Ibrahim al-Kurani",
+    "originalScriptName": "برهان الدين إبراهيم بن حسن الكوراني",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Ithaf al-Dhaki bi-Sharh al-Tuhfa al-Mursala ila al-Nabi",
+      "Al-Amam li-Iqaz al-Himam (thabat of chains and transmissions)",
+      "Al-Muradi, Silk al-Durar fi A'yan al-Qarn al-Thani 'Ashar"
+    ],
+    "regionSlug": "mecca-medina-haramayn",
+    "residenceCenters": [
+      "Baghdad",
+      "Damascus",
+      "Cairo",
+      "Medina"
+    ],
+    "shortSummary": "Kurdish-born Medinan hadith scholar and Akbari metaphysician who shaped Islamic thought from the Hijaz to Southeast Asia.",
+    "slug": "ibrahim-al-kurani",
+    "teachingCenters": [
+      "Medina"
+    ],
+    "themes": [
+      "unity-of-being",
+      "theology-kalam",
+      "hadith-prophetic-piety",
+      "silsila-lineage-transmission",
+      "ontology-metaphysics"
+    ],
+    "transmissionNotes": [
+      "Succeeded Ahmad al-Qushashi in 1661 as chief Shattari and Naqshbandi teacher in Medina.",
+      "Composed Ithaf al-Dhaki in response to doctrinal queries from Javanese and Acehnese scholars."
+    ],
+    "transmissionRoleLabel": "Medinan Hadith Master and Akbari Synthesist",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Imam al-Haddad",
+      "Qutb al-Irshad Abdullah al-Haddad"
+    ],
+    "archiveId": "SSC-MPA-0175",
+    "biography": "Imam ʿAbdullah ibn ʿAlawi al-Haddad was a blind sayyid of Tarim whose lucid treatises and litanies revitalized the Ba ʿAlawi Sufi tradition across Yemen, East Africa, and the Malay world.",
+    "birthPlace": "Subayr (outskirts of Tarim), Hadramawt",
+    "birthYear": 1634,
+    "birthYearApprox": false,
+    "burialLocation": "Zanbal Cemetery, Tarim, Hadramawt",
+    "chronologyNote": "1044–1132 AH (1634–1720 CE)",
+    "civilizationalImpacts": [
+      "Reoriented Ba ʿAlawi Sufism toward public moral pedagogy, accessible Arabic prose, and daily litanies.",
+      "Shaped Islamic education across Swahili East Africa and Southeast Asia through Hadrami diaspora networks."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1720,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ghazalian ethical purification (tazkiyah)",
+      "Integration of Shafi'i fiqh and inward ihsan",
+      "Prophetic lineage stewardship and service",
+      "Communal litanies (rawatib) as spiritual anchor"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified",
+          "genre": "Ethical & Spiritual Manual",
+          "note": "Concise manual of inward sincerity, devotional discipline, and social ethics for seekers and ordinary believers.",
+          "originalTitle": "رسالة المعاونة والمظاهرة والمؤازرة للراغبين من المؤمنين في سلوك طريق الآخرة",
+          "title": "Risalat al-Mu'awanah wa-l-Muzaharah wa-l-Mu'azarah"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Compendium of Practical Sufism",
+          "note": "Accessible distillation of al-Ghazali's Ihya' 'Ulum al-Din integrating Shafi'i obligation and spiritual psychology.",
+          "originalTitle": "النصائح الدينية والوصايا الإيمانية",
+          "title": "Al-Nasa'ih al-Diniyya wa-l-Wasaya al-Imaniyya"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Mystical Poetry & Litanies",
+          "note": "Collected didactic and gnostic verse alongside Ratib al-Haddad and Wird al-Latif.",
+          "originalTitle": "الدر المنظوم لذوي العقول والفهوم (ديوان الإمام الحداد)",
+          "title": "Al-Durr al-Manzum li-Dhawi al-'Uqul wa-l-Fuhum"
+        }
+      ],
+      "civilizationalInfluence": "Imam al-Haddad gave the Tariqa Ba ʿAlawiyya its enduring modern pedagogical form. By translating classical Ghazalian and Ba ʿAlawi teachings into clear, portable handbooks and communal litanies (Ratib al-Haddad), he provided the curriculum carried by Hadrami scholar-merchants to Zanzibar, Lamu, Comoros, Malabar, Java, and Malaysia.",
+      "contemporaryRelevance": "His books and litanies remain foundational textbooks in traditional madrasas from Tarim's Dar al-Mustafa to Indonesia, Malaysia, East Africa, and Western diaspora communities.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical record in Ghayat al-Qasd wa-l-Murad and authored commentaries",
+          "name": "Ahmad ibn Zayn al-Habashi",
+          "relationship": "Foremost khalifa who spread al-Haddad's works across Hadramawt",
+          "slug": null
+        },
+        {
+          "evidenceType": "Filial succession and editorial transmission in Tarim",
+          "name": "Hasan ibn ʿAbdullah al-Haddad",
+          "relationship": "Son and custodian of the al-Hawi teaching circle in Tarim",
+          "slug": null
+        },
+        {
+          "evidenceType": "Ba 'Alawi biographical registers",
+          "name": "Muhammad ibn Zayn ibn Sumayt",
+          "relationship": "Leading Shibam-based disciple and transmitter of his epistles",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While al-Haddad discouraged teaching speculative Akbari ontology to unprepared laypeople, his private poetry and correspondence affirm classical Sufi metaphysics rather than anti-metaphysical literalism.",
+        "historicalEvidence": "Richly documented through his dated epistles (Mukatabat), his disciple Muhammad ibn Zayn ibn Sumayt's biography Ghayat al-Qasd wa-l-Murad, and early Hadrami manuscript copies.",
+        "philosophicalCommentary": "Prioritizes existential realization of certainty (yaqin) in three ascending degrees—knowledge, vision, and reality of certainty—grounded in al-Ghazali's moral psychology.",
+        "traditionalNarrative": "Venerated in the Ba ʿAlawi tradition as Qutb al-Irshad (the Axis of Spiritual Guidance) and the Mujaddid (Renewer) of the twelfth Islamic century."
+      },
+      "extendedBiography": "Born in Subayr near Tarim into the Prophetic household (Ahl al-Bayt) of Hadramawt, ʿAbdullah ibn ʿAlawi al-Haddad lost his eyesight to smallpox before age four yet memorized the Qur'an early and mastered Shafi'i jurisprudence, hadith, and Ghazalian Sufism. Guided by senior Ba ʿAlawi masters such as ʿUmar ibn ʿAbd al-Rahman al-ʿAttas and ʿAqil ibn ʿAbd al-Rahman al-Saqqaf, he established his residence and teaching hospice at al-Hawi in Tarim.\n\nDeliberately avoiding abstruse metaphysical jargon in public instruction, al-Haddad synthesized Abu Hamid al-Ghazali's Ihya' into concise, lucid manuals including Risalat al-Mu'awanah and al-Nasa'ih al-Diniyya. His litanies—especially Ratib al-Haddad—and his disciples carried renewed Ba ʿAlawi piety from Yemen to the Hijaz, East Africa, India, and the Malay-Indonesian world.",
+      "historicalControversies": "Criticized tribal warfare, political tyranny in Hadramawt, and ostentatious Sufi claims void of shari'a compliance, advocating active social counsel (nasiha) and agricultural self-sufficiency.",
+      "majorTeachings": [
+        "Rectification of intention (niyya) and heart purification (tazkiyah) as the inner spirit of all legal worship.",
+        "Pedagogical reservation of esoteric metaphysics from public discourse in favor of universally beneficial ethical guidance.",
+        "Steadfast adherence to the Qur'an, Prophetic sunna, and the path of the pious ancestors of Ahl al-Bayt."
+      ],
+      "manuscriptsTextualHeritage": "Early manuscripts of his treatises, letters (al-Fusul al-'Ilmiyya and Mukatabat), and diwan are preserved in Tarim's Ahqaf Library and Cairo, with widespread nineteenth- and twentieth-century print editions across Cairo, Mecca, Surabaya, and Beirut.",
+      "philosophicalContributions": [
+        "Systematized a tripartite Sufi epistemology of yaqin (ilm al-yaqin, 'ayn al-yaqin, haqq al-yaqin) in his treatise Ithaf al-Sa'il.",
+        "Articulated a socially engaged model of Ghazalian practical ethics adapted for merchant, agrarian, and scholarly communities."
+      ],
+      "primarySources": [
+        {
+          "citation": "'Abdullah ibn 'Alawi al-Haddad, Risalat al-Mu'awanah wa-l-Muzaharah wa-l-Mu'azarah (Cairo: Mustafa al-Babi al-Halabi, 1357 AH).",
+          "note": "Foundational manual of Ba 'Alawi ethical practice.",
+          "sourceType": "Authored Printed & Manuscript Text"
+        },
+        {
+          "citation": "'Abdullah ibn 'Alawi al-Haddad, al-Nasa'ih al-Diniyya wa-l-Wasaya al-Imaniyya (Beirut / Tarim critical eds.).",
+          "note": "Comprehensive guide to Islamic creed, worship, and Sufi ethics.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Muhammad ibn Zayn ibn Sumayt, Ghayat al-Qasd wa-l-Murad fi Manaqib al-Imam 'Abdullah ibn 'Alawi al-Haddad.",
+          "note": "Primary biography compiled by a direct disciple.",
+          "sourceType": "Contemporary Hagiographical Biography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Anne K. Bang",
+          "publication": "RoutledgeCurzon",
+          "title": "Sufis and Scholars of the Sea: Family Networks in East Africa, 1860–1925",
+          "year": "2003"
+        },
+        {
+          "author": "Engseng Ho",
+          "publication": "University of California Press",
+          "title": "The Graves of Tarim: Genealogy and Mobility across the Indian Ocean",
+          "year": "2006"
+        },
+        {
+          "author": "Mostafa al-Badawi",
+          "publication": "Fons Vitae",
+          "title": "Sufi Sage of Arabia: Imam 'Abdallah ibn 'Alawi al-Haddad",
+          "year": "2005"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily communal and individual recitation of Ratib al-Haddad and Wird al-Latif after obligatory prayers.",
+        "Methodical self-examination (muhasaba), remembrance of death, and silent contemplation of divine blessings."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Documented initiatic relationship in Ghayat al-Qasd wa-l-Murad",
+          "name": "ʿUmar ibn ʿAbd al-Rahman al-ʿAttas",
+          "relationship": "Senior Hadrami Ba ʿAlawi spiritual mentor (composer of Ratib al-'Attas)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Ba 'Alawi biographical sources and correspondence",
+          "name": "ʿAqil ibn ʿAbd al-Rahman al-Saqqaf",
+          "relationship": "Tarim master in inward illumination and spiritual discipline",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Muhammad al-Faqih al-Muqaddam -> 'Abd al-Rahman al-Saqqaf -> Abu Bakr ibn Salim -> 'Umar al-'Attas -> 'Abdullah ibn 'Alawi al-Haddad -> Ahmad ibn Zayn al-Habashi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Ba ʿAlawiyya (Hadrami Prophetic & Initiatic Chain)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Qutb al-Irshad",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Universally recognized within the Tariqa Alawiyya as Qutb al-Irshad and chief early-modern systematizer.",
+        "isDisputed": false,
+        "role": "Spiritual Renewer",
+        "slug": "ba-alawiyya"
+      }
+    ],
+    "name": "ʿAbdullah ibn ʿAlawi al-Haddad",
+    "originalScriptName": "عبد الله بن علوي بن محمد الحداد",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Risalat al-Mu'awanah wa-l-Muzaharah wa-l-Mu'azarah",
+      "Al-Nasa'ih al-Diniyya wa-l-Wasaya al-Imaniyya",
+      "Al-Durr al-Manzum li-Dhawi al-'Uqul wa-l-Fuhum (Diwan)"
+    ],
+    "regionSlug": "hadramawt-tarim",
+    "residenceCenters": [
+      "Tarim",
+      "Al-Hawi (Tarim)"
+    ],
+    "shortSummary": "Renowned Hadrami scholar and Ba ʿAlawi renewer who distilled Ghazalian ethics and Prophetic devotion into accessible prose.",
+    "slug": "abdullah-ibn-alawi-al-haddad",
+    "teachingCenters": [
+      "Tarim"
+    ],
+    "themes": [
+      "tazkiyah-purification",
+      "ihsan-spiritual-excellence",
+      "contemplation-dhikr",
+      "hadith-prophetic-piety",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Trained in Tarim by prominent Ba ʿAlawi masters and corresponded with Haramayn scholars.",
+      "His Ratib al-Haddad and Wird al-Latif became standard daily litanies across the Indian Ocean."
+    ],
+    "transmissionRoleLabel": "Principal Renewer of the Ba ʿAlawi Way",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "ʿAbd al-Ghani ibn Ismaʿil al-Dimashqi",
+      "Shaykh ʿAbd al-Ghani al-Nabulusi"
+    ],
+    "archiveId": "SSC-MPA-0176",
+    "biography": "ʿAbd al-Ghani al-Nabulusi was an Ottoman Damascene polymath and Naqshbandi-Qadiri master who authored over two hundred works on Akbari metaphysics, Hanafi law, poetry, and sacred travel.",
+    "birthPlace": "Damascus, Ottoman Syria",
+    "birthYear": 1641,
+    "birthYearApprox": false,
+    "burialLocation": "Salihiyya Quarter, Damascus",
+    "chronologyNote": "1050–1143 AH (1641–1731 CE)",
+    "civilizationalImpacts": [
+      "Countered anti-Sufi Kadizadeli puritanism through rigorous Hanafi legal rulings and metaphysical treatises.",
+      "Documented Ottoman sacred geography across Syria, Palestine, Egypt, and the Hijaz in vivid rihla chronicles."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1731,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Defense and explication of wahdat al-wujud",
+      "Legitimacy of sama' and musical aesthetics",
+      "Symbolic science of dream interpretation",
+      "Universal divine mercy and spiritual tolerance"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified",
+          "genre": "Metaphysical Treatise",
+          "note": "Lucid public explanation distinguishing authentic Akbari wahdat al-wujud from incarnationism (hulul) and monistic fusion (ittihad).",
+          "originalTitle": "إيضاح المقصود من معنى وحدة الوجود",
+          "title": "Idah al-Maqsud min Ma'na Wahdat al-Wujud"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Akbari Commentary",
+          "note": "Monumental two-volume commentary on Ibn Arabi's Fusus al-Hikam.",
+          "originalTitle": "جواهر النصوص في حل كلمات الفصوص",
+          "title": "Jawahir al-Nusus fi Hall Kalimat al-Fusus"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Mystical Travelogue (Rihla)",
+          "note": "Account of his 1693–1694 journey through Syria, Palestine, Egypt, and the Hijaz, mapping shrines and living scholars.",
+          "originalTitle": "الحقيقة والمجاز في الرحلة إلى بلاد الشام ومصر والحجاز",
+          "title": "Al-Haqiqa wa-l-Majaz fi al-Rihla ila Bilad al-Sham wa-Misr wa-l-Hijaz"
+        }
+      ],
+      "civilizationalInfluence": "Al-Nabulusi stood as the towering intellectual defender of Sufi culture, Akbari metaphysics, and Ottoman urban aesthetics during the late seventeenth and early eighteenth centuries. His legal and mystical writings legitimized shrine visitation, musical audition (sama'), coffee, and tobacco against puritanical movements, while his encyclopedic dream dictionary Ta'tir al-Anam became a classic across the Arabic-speaking world.",
+      "contemporaryRelevance": "Widely studied in contemporary Ottoman and Islamic intellectual history for his humanist aesthetics, defense of religious pluralism under divine mercy, and early-modern subjectivity.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Direct study and praise epistles documented in al-Muradi and al-Ghazzi",
+          "name": "Mustafa Kemal al-Din al-Bakri",
+          "relationship": "Damascene disciple in Akbari metaphysics and devotional literature",
+          "slug": "mustafa-al-bakri"
+        },
+        {
+          "evidenceType": "Travelogue companionships and copyist colophons",
+          "name": "Muhammad ibn Ibrahim al-Dikdikji",
+          "relationship": "Devoted scribe, companion, and transmitter of his corpus",
+          "slug": null
+        },
+        {
+          "evidenceType": "Documented Damascene ijaza records",
+          "name": "Ismaʿil ibn Muhammad al-ʿAjluni",
+          "relationship": "Renowned Damascene hadith scholar who received authorization from al-Nabulusi",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars debate whether elements of al-Nabulusi's empiricism, defense of sensory pleasure, and critique of social hypocrisy represent an indigenous early-modern Islamic 'enlightenment' or a creative continuation of classical Akbari and Hanafi discourse.",
+        "historicalEvidence": "Exceptionally well attested through over two hundred extant works, dated autograph manuscripts in Damascus's Zahiriyya collection, al-Muradi's Silk al-Durar, and his great-grandson Kamal al-Din al-Ghazzi's detailed biography al-Wird al-Unsi.",
+        "philosophicalCommentary": "Articulates Being (al-wujud al-haqq) as solely belonging to God while contingent things subsist as relational manifestations of divine names, harmonizing ontological unity with strict Hanafi legal differentiation.",
+        "traditionalNarrative": "Revered in Levantine memory as the 'spiritual son' of Shaykh al-Akbar Ibn Arabi, whose Salihiyya teaching circle revived the light of gnosis in Damascus."
+      },
+      "extendedBiography": "Born into a distinguished Damascene family of jurists originally from Nablus, ʿAbd al-Ghani al-Nabulusi mastered Hanafi law, hadith, and Arabic belles-lettres while immersing himself early in the writings of Ibn Arabi, Ibn Sab'in, and ʿAfif al-Din al-Tilimsani. Initiated into the Qadiriyya and Naqshbandiyya, he underwent a renowned seven-year domestic spiritual retreat (1680–1687) in Damascus, producing major metaphysical commentaries and mystical poetry.\n\nEmerging from seclusion, al-Nabulusi undertook extensive journeys across Lebanon, Palestine, Egypt, and the Hijaz, chronicled in monumental travelogues. Settling in Salihiyya near Ibn Arabi's shrine and briefly serving as Hanafi mufti of Damascus, he authored over two hundred works defending wahdat al-wujud, saint veneration, and sama' against Kadizadeli rigorism.",
+      "historicalControversies": "Clashed fiercely with Kadizadeli-influenced preachers in Ottoman Syria and Anatolia over the permissibility of musical instruments in sama', tomb visitation, smoking tobacco, and the mercy extended to non-Muslims in Akbari theology.",
+      "majorTeachings": [
+        "Wahdat al-wujud signifies that true existence belongs exclusively to God, while creatures appear solely through divine self-disclosure.",
+        "Audition of music and poetry (sama') is legally permissible when it awakens spiritual yearning rather than licentiousness.",
+        "Outward Hanafi jurisprudence governs social and ritual order while inward Akbari gnosis unveils universal divine wisdom."
+      ],
+      "manuscriptsTextualHeritage": "Vast manuscript holdings survive in the Assad National Library (formerly Zahiriyya) in Damascus, Suleymaniye in Istanbul, Berlin, and Princeton, with major printed editions of Jawahir al-Nusus, Ta'tir al-Anam, Diwan al-Haqa'iq, and his four travelogues.",
+      "philosophicalContributions": [
+        "Developed an aesthetic metaphysics linking sensory beauty, musical harmony, and poetic metaphor (majaz) to divine reality (haqiqa).",
+        "Systematized Islamic oneirology (dream hermeneutics) as an epistemological bridge between the imaginal realm ('alam al-mithal) and waking life."
+      ],
+      "primarySources": [
+        {
+          "citation": "'Abd al-Ghani al-Nabulusi, Jawahir al-Nusus fi Hall Kalimat al-Fusus (Cairo: Matba'at Bulaq / al-'Amira, 1304–1323 AH).",
+          "note": "Major Akbari philosophical commentary.",
+          "sourceType": "Authored Printed Text"
+        },
+        {
+          "citation": "Kamal al-Din Muhammad al-Ghazzi, al-Wird al-Unsi wa-l-Warid al-Qudsi fi Tarjamat al-'Arif 'Abd al-Ghani al-Nabulusi, ed. Samer Akkach (Leiden: Brill, 2012).",
+          "note": "Comprehensive family biography with full bibliography of his works.",
+          "sourceType": "Primary Biographical Monograph"
+        },
+        {
+          "citation": "Muhammad Khalil al-Muradi, Silk al-Durar fi A'yan al-Qarn al-Thani 'Ashar, vol. 3, pp. 30–38.",
+          "note": "Eighteenth-century Damascene biographical notice.",
+          "sourceType": "Classical Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Samer Akkach",
+          "publication": "Oneworld Publications",
+          "title": "'Abd al-Ghani al-Nabulusi: Islam and the Enlightenment",
+          "year": "2007"
+        },
+        {
+          "author": "Elizabeth Sirriyeh",
+          "publication": "RoutledgeCurzon",
+          "title": "Sufi Visionary of Ottoman Damascus: 'Abd al-Ghani al-Nabulusi, 1641–1731",
+          "year": "2005"
+        },
+        {
+          "author": "Barbara Rosenow von Schlegell",
+          "publication": "University of California, Berkeley (Ph.D. Dissertation)",
+          "title": "Sufism in the Ottoman Arab World: Shaykh 'Abd al-Ghani al-Nabulusi (d. 1143/1731)",
+          "year": "1997"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended contemplative domestic retreat (uzla) paired with continuous writing and meditative reading.",
+        "Silent Naqshbandi heart-remembrance alongside Qadiri dhikr and regulated poetic-musical sama'."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Initiatic certificate recorded in al-Wird al-Unsi",
+          "name": "Abu Saʿid al-Balkhi",
+          "relationship": "Central Asian Naqshbandi master who initiated him in Damascus in 1676",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical documentation in al-Wird al-Unsi and Silk al-Durar",
+          "name": "ʿAbd al-Razzaq al-Kilani al-Hamawi",
+          "relationship": "Qadiri shaykh of Hama who conferred the Qadiri initiation",
+          "slug": null
+        },
+        {
+          "evidenceType": "Early Damascene ijaza records",
+          "name": "Najm al-Din Muhammad al-Ghazzi",
+          "relationship": "Early hadith teacher in Damascus",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Baha' al-Din Naqshband -> Central Asian Khwajagan-Naqshbandi Masters -> Abu Sa'id al-Balkhi -> 'Abd al-Ghani al-Nabulusi -> Mustafa al-Bakri",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya (Ottoman Syrian Line)"
+        },
+        {
+          "chainSummary": "Muhyi al-Din Ibn 'Arabi (Uwaysi & Textual Heritage) -> 'Abd al-Ghani al-Nabulusi -> Mustafa al-Bakri & Damascene Commentators",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya (Damascene Exegetical & Uwaysi Transmission)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "ʿAlam al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Regarded himself as the spiritual son of Ibn Arabi, teaching beside his tomb in Salihiyya.",
+        "isDisputed": false,
+        "role": "Exegetical Master",
+        "slug": "akbariyya"
+      },
+      {
+        "affiliationNote": "Initiated in 1676 by the Central Asian shaykh Abu Sa'id al-Balkhi in Damascus.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Received the Qadiri cloak and ijaza from Shaykh Abd al-Razzaq al-Kilani of Hama.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "ʿAbd al-Ghani al-Nabulusi",
+    "originalScriptName": "عبد الغني بن إسماعيل النابلسي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Idah al-Maqsud min Ma'na Wahdat al-Wujud",
+      "Al-Haqiqa wa-l-Majaz fi al-Rihla ila Bilad al-Sham wa-Misr wa-l-Hijaz",
+      "Ta'tir al-Anam fi Ta'bir al-Manam",
+      "Jawahir al-Nusus fi Hall Kalimat al-Fusus"
+    ],
+    "regionSlug": "damascus-jerusalem-aleppo",
+    "residenceCenters": [
+      "Damascus",
+      "Salihiyya (Damascus)"
+    ],
+    "shortSummary": "Prolific Damascene Hanafi jurist, poet, and Akbari metaphysician who defended Sufi aesthetics and ontology in Ottoman Syria.",
+    "slug": "abd-al-ghani-al-nabulusi",
+    "teachingCenters": [
+      "Damascus"
+    ],
+    "themes": [
+      "unity-of-being",
+      "jurisprudence-fiqh",
+      "sama-sacred-music",
+      "dreams-visions",
+      "poetry-artistic-expression"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Qadiriyya in Hama and the Naqshbandiyya by Abu Sa'id al-Balkhi in Damascus.",
+      "Trained Mustafa al-Bakri and generations of Levantine scholars near Ibn Arabi's shrine."
+    ],
+    "transmissionRoleLabel": "Damascene Akbari Commentator and Hanafi Master",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mustafa ibn Kamal al-Din al-Bakri al-Siddiqi",
+      "Qutb al-Din Mustafa al-Bakri"
+    ],
+    "archiveId": "SSC-MPA-0177",
+    "biography": "Mustafa Kamal al-Din al-Bakri was a Syrian Khalwati master and liturgical author active in Damascus, Jerusalem, and Cairo whose disciples launched the modern Egyptian Khalwati revival and the Sammaniyya.",
+    "birthPlace": "Damascus, Ottoman Syria",
+    "birthYear": 1688,
+    "birthYearApprox": false,
+    "burialLocation": "Qarafa Cemetery (Mujawirin), Cairo",
+    "chronologyNote": "1099–1162 AH (1688–1749 CE)",
+    "civilizationalImpacts": [
+      "Catalyzed the eighteenth-century Khalwati expansion at al-Azhar through his chief khalifa Muhammad al-Hifni.",
+      "Composed Wird al-Sahar, a pre-dawn litany still recited across Khalwati, Tijani, and Sammani branches."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1749,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Disciplined Khalwati retreat and seven-name dhikr",
+      "Devotional attachment to the Prophet via salawat",
+      "Synthesis of Akbari metaphysics and strict shari'a"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified",
+          "genre": "Liturgical Devotional Text",
+          "note": "Celebrated pre-dawn supplication (Wird al-Sahar) adopted across numerous eighteenth- and nineteenth-century Sufi orders.",
+          "originalTitle": "الفتح القدسي والكشف الأنسي (ورد السحر)",
+          "title": "Al-Fath al-Qudsi wa-l-Kashf al-Unsi (Wird al-Sahar)"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Sufi Manual & Polemic",
+          "note": "Defense of strict shari'a adherence and structured Khalwati discipline against antinomian claimants.",
+          "originalTitle": "السيوف الحداد في أعناق أهل الزندقة والإلحاد",
+          "title": "Al-Suyuf al-Hidad fi A'naq Ahl al-Zandaqa wa-l-Ilhad"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Initiatic & Etiquette Treatise",
+          "note": "Practical rulebook on the duties of companionship (suhba), retreat (khalwa), and dhikr progression.",
+          "originalTitle": "الوصية الجلية للسالكين طريقة الخلوتية",
+          "title": "Al-Wasiyya al-Jaliyya li-l-Salikin Tariqat al-Khalwatiyya"
+        }
+      ],
+      "civilizationalInfluence": "Al-Bakri bridged Anatolian-Syrian Karabashi Khalwati Sufism with the Arab provinces of Jerusalem, Egypt, and the Hijaz. Through his Cairene deputy Shams al-Din Muhammad al-Hifni (later Rector of al-Azhar) and his Medinan disciple Muhammad al-Samman, al-Bakri's lineage became the trunk from which the Egyptian Khalwatiyya, Sammaniyya, Dardiriyya, Sawiyya, and Rahmani-Tijani backgrounds emerged.",
+      "contemporaryRelevance": "A focal figure in academic debates over eighteenth-century Sufi renewal, devotional mobility in Ottoman Bilad al-Sham, and the liturgical roots of modern African Sufi orders.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Direct khilafa authorization documented in al-Jabarti",
+          "name": "Shams al-Din Muhammad ibn Salim al-Hifni",
+          "relationship": "Chief Egyptian khalifa and Shaykh al-Azhar who institutionalized the Khalwatiyya in Egypt",
+          "slug": null
+        },
+        {
+          "evidenceType": "Initiatic chains in Sammani manuals and Haramayn tabaqat",
+          "name": "Muhammad ibn ʿAbd al-Karim al-Samman",
+          "relationship": "Medinan disciple who incorporated al-Bakri's Khalwati method into the Sammaniyya",
+          "slug": "muhammad-ibn-abd-al-karim-al-samman"
+        },
+        {
+          "evidenceType": "Biographical accounts in al-Jabarti's 'Aja'ib al-Athar",
+          "name": "Mahmud al-Kurdi",
+          "relationship": "Cairene Khalwati master who subsequently initiated Ahmad al-Tijani in Cairo",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While Trimingham and Fazlur Rahman portrayed al-Bakri as a centralizing institutional 'Neo-Sufi' reformer, Frederick De Jong and Ralf Elger demonstrated that organizational centralization occurred primarily under his Egyptian successor Muhammad al-Hifni rather than al-Bakri himself.",
+        "historicalEvidence": "Extensively documented through dozens of autograph travelogues, diwans, and manuals in Jerusalem (Khalidi Library), Cairo, Berlin, and Damascus, as well as notices in al-Muradi and al-Jabarti.",
+        "philosophicalCommentary": "Remained loyal to the Akbari metaphysics of his teacher al-Nabulusi and 'Ali Efendi Qarabash Wali while insisting that esoteric insight must reinforce outward legal scrupulousness.",
+        "traditionalNarrative": "Honored across Khalwati branches as al-Mujaddid (the Renewer) of the Karabashi-Shabani path whose journeys planted the seeds of spiritual awakening from Jerusalem to the Nile."
+      },
+      "extendedBiography": "Born in Damascus to a scholarly family claiming Siddiqi descent, Mustafa Kamal al-Din al-Bakri studied Hanafi learning and Akbari metaphysics under ʿAbd al-Ghani al-Nabulusi while receiving Karabashi Khalwati initiation from ʿAbd al-Latif ibn Husam al-Din al-Halabi. Over four decades he traveled extensively across Damascus, Jerusalem—where he kept a zawiya—Istanbul, the Hijaz, and Cairo.\n\nAuthoring numerous treatises, travelogues, poems, and litanies—most famously Wird al-Sahar—al-Bakri emphasized strict shari'a observance, periodic retreat (khalwa), and invocation of the seven divine names. While scholars debate how centralized his organizational aims were, his disciples Muhammad al-Hifni and Muhammad al-Samman reshaped Egyptian, Hijazi, and African Sufism.",
+      "historicalControversies": "Faced friction with rival claimants in Jerusalem and Damascus over zawiya endowments and wrote sharp polemics against undisciplined dervishes who neglected ritual law.",
+      "majorTeachings": [
+        "Progression of the soul through its seven stages (al-atwar al-sab'a) via the seven divine names of the Khalwati path.",
+        "Uncompromising conformity to the shari'a and Prophetic adab as the touchstone of authentic sainthood.",
+        "Pre-dawn vigil, penitential litanies, and intense salawat upon the Prophet as catalysts for spiritual opening (fath)."
+      ],
+      "manuscriptsTextualHeritage": "Rich manuscript collections of his works, including multiple versified mawlids, travel accounts, and commentaries, reside in the Khalidi Library in Jerusalem, Dar al-Kutub in Cairo, and Staatsbibliothek zu Berlin; Wird al-Sahar and al-Wasiyya al-Jaliyya have seen numerous Cairo printings.",
+      "philosophicalContributions": [
+        "Integrated Qarabash Wali's Ottoman Akbari-Khalwati psychology of the seven subtle stages of the soul into Arabic Sufi pedagogy.",
+        "Modeled early-modern Arabic autobiographical travel writing (rihla) as an instrument of spiritual self-representation and saintly networking."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mustafa Kamal al-Din al-Bakri, al-Wasiyya al-Jaliyya li-l-Salikin Tariqat al-Khalwatiyya (Cairo printings & Berlin MS).",
+          "note": "Concise instructional rulebook for Khalwati initiates.",
+          "sourceType": "Authored Manual"
+        },
+        {
+          "citation": "'Abd al-Rahman al-Jabarti, 'Aja'ib al-Athar fi al-Tarajim wa-l-Akhbar, vol. 1, pp. 165–166.",
+          "note": "Primary Egyptian chronicle detailing his Cairo circle and khalifas.",
+          "sourceType": "Historical Chronicle & Tabaqat"
+        },
+        {
+          "citation": "Muhammad Khalil al-Muradi, Silk al-Durar fi A'yan al-Qarn al-Thani 'Ashar, vol. 4, pp. 190–200.",
+          "note": "Extensive Syrian biographical notice listing his journeys and works.",
+          "sourceType": "Classical Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Frederick De Jong",
+          "publication": "University Press of Florida (in Eighteenth-Century Renewal and Reform in Islam, ed. N. Levtzion & J. Voll)",
+          "title": "Mustafa Kamal al-Din al-Bakri (1688–1749): Revival and Reform of the Khalwatiyya Tradition?",
+          "year": "1987"
+        },
+        {
+          "author": "Rachida Chih",
+          "publication": "Cambridge University Press",
+          "title": "Sufism in Ottoman Egypt: Circulation, Renewal and Authority in the Seventeenth and Eighteenth Centuries",
+          "year": "2019"
+        },
+        {
+          "author": "Ralf Elger",
+          "publication": "EB-Verlag",
+          "title": "Mustafa al-Bakri: Zur Selbstdarstellung eines syrischen Gelehrten, Sufis und Dichters des 18. Jahrhunderts",
+          "year": "2004"
+        }
+      ],
+      "spiritualPractices": [
+        "Pre-dawn vigil and recitation of Wird al-Sahar followed by communal Khalwati hadra.",
+        "Secluded spiritual retreat (khalwa) coupled with graduated dhikr of the seven divine names (al-asma' al-sab'a)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Explicit silsila and biographical record in Silk al-Durar",
+          "name": "ʿAbd al-Latif ibn Husam al-Din al-Halabi",
+          "relationship": "Primary Karabashi Khalwati master who initiated him in Damascus",
+          "slug": null
+        },
+        {
+          "evidenceType": "Direct study and praise works preserved in Damascus manuscripts",
+          "name": "ʿAbd al-Ghani al-Nabulusi",
+          "relationship": "Damascene teacher in Akbari metaphysics, hadith, and literature",
+          "slug": "abd-al-ghani-al-nabulusi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sha'ban-i Veli -> 'Ali Efendi Qarabash Wali -> Mustafa Ma'nawi -> 'Abd al-Latif al-Halabi -> Mustafa Kamal al-Din al-Bakri -> Muhammad al-Hifni & Muhammad al-Samman",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khalwatiyya (Karabashi-Shabani Arab Revival Line)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Kamal al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal transmitter of the Karabashi-Shabani Khalwati line into Jerusalem, Cairo, and the Hijaz.",
+        "isDisputed": false,
+        "role": "Spiritual Renewer",
+        "slug": "khalwatiyya"
+      }
+    ],
+    "name": "Mustafa Kemal al-Din al-Bakri",
+    "originalScriptName": "مصطفى كمال الدين بن كمال الدين البكري الصديقي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Al-Fath al-Qudsi wa-l-Kashf al-Unsi (Wird al-Sahar)",
+      "Al-Suyuf al-Hidad fi A'naq Ahl al-Zandaqa wa-l-Ilhad",
+      "Al-Jabarti, 'Aja'ib al-Athar fi al-Tarajim wa-l-Akhbar"
+    ],
+    "regionSlug": "damascus-jerusalem-aleppo",
+    "residenceCenters": [
+      "Damascus",
+      "Jerusalem",
+      "Cairo"
+    ],
+    "shortSummary": "Damascene-born Khalwati master and devotional author whose disciples sparked major eighteenth-century Sufi renewals in Egypt.",
+    "slug": "mustafa-al-bakri",
+    "teachingCenters": [
+      "Jerusalem",
+      "Damascus",
+      "Cairo"
+    ],
+    "themes": [
+      "khalwah-spiritual-retreat",
+      "contemplation-dhikr",
+      "reform-renewal",
+      "silsila-lineage-transmission",
+      "poetry-artistic-expression"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Karabashi Khalwatiyya in Damascus by Shaykh Abd al-Latif al-Halabi.",
+      "Initiated Muhammad al-Hifni in Cairo and Muhammad ibn Abd al-Karim al-Samman in Medina."
+    ],
+    "transmissionRoleLabel": "Eighteenth-Century Levantine-Egyptian Khalwati Renewer",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shaykh Muhammad al-Samman",
+      "Abu al-Mawahib Muhammad al-Madani al-Qurashi"
+    ],
+    "archiveId": "SSC-MPA-0178",
+    "biography": "Muhammad ibn ʿAbd al-Karim al-Samman was a Medinan Sufi master who founded the Sammaniyya order, fusing Khalwati, Qadiri, and Naqshbandi disciplines transmitted to Sudan and Southeast Asia.",
+    "birthPlace": "Medina, Hijaz",
+    "birthYear": 1718,
+    "birthYearApprox": false,
+    "burialLocation": "Jannat al-Baqi, Medina",
+    "chronologyNote": "1130–1189 AH (1718–1775 CE)",
+    "civilizationalImpacts": [
+      "Established the Sammaniyya in Medina, creating a major Sufi network across the Nile Valley and Horn of Africa.",
+      "Shaped Malay-Indonesian Sufism through his disciple Abd al-Samad al-Palimbani in Palembang, Aceh, and Sulawesi."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1775,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Composite synthesis of major Sufi tariqas",
+      "Light of Muhammad (al-Nur al-Muhammadi) devotion",
+      "Graduated vocal and silent dhikr methodology",
+      "Tariqa Muhammadiyya prophetic orientation"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified",
+          "genre": "Sufi Methodological Manual",
+          "note": "Core manual outlining the stages of spiritual wayfaring, Prophetic orientation, and composite dhikr in the Sammani path.",
+          "originalTitle": "النفحات الإلهية في كيفية سلوك الطريقة المحمدية",
+          "title": "Al-Nafahat al-Ilahiyya fi Kayfiyyat Suluk al-Tariqa al-Muhammadiyya"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Devotional & Ethical Treatise",
+          "note": "Treatise on spiritual yearning, divine love, and reliance upon God.",
+          "originalTitle": "إغاثة اللهفان ومؤنسة الولهان",
+          "title": "Ighathat al-Lahfan wa-Mu'nisat al-Walhan"
+        },
+        {
+          "attributionStatus": "Verified",
+          "genre": "Initiatic Compendium",
+          "note": "Practical guide on rules of discipleship, retreat, and litanies for novices.",
+          "originalTitle": "عنوان الجلوة في شأن الخلوة",
+          "title": "'Unwan al-Jalwa fi Sha'n al-Khalwa"
+        }
+      ],
+      "civilizationalInfluence": "Operating from the historical house of Abu Bakr al-Siddiq in Medina, al-Samman forged one of the most dynamic eighteenth-century transregional Sufi orders. In Sudan, his khalifa Ahmad al-Tayyib ibn al-Bashir made the Sammaniyya a premier religious institution across the Nile Valley and Eritrea/Ethiopia; in Southeast Asia, Abd al-Samad al-Palimbani and Nafis al-Banjari popularized Ratib Samman across Sumatra, Kalimantan, and South Sulawesi; additionally, Ahmad al-Tijani visited him in Medina during his formative pilgrimage.",
+      "contemporaryRelevance": "Remains the eponymous master of living Sammani communities in Sudan, Ethiopia, Egypt, Indonesia, and Malaysia, and a central subject in studies of eighteenth-century Tariqa Muhammadiyya movements.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Direct ijaza and authored Malay-Arabic manuals (Siyar al-Salikin)",
+          "name": "ʿAbd al-Samad al-Palimbani",
+          "relationship": "Principal Southeast Asian khalifa who spread the Sammaniyya to Palembang and the Malay world",
+          "slug": null
+        },
+        {
+          "evidenceType": "Sudanese Sammani silsilas and biographical chronicles",
+          "name": "Ahmad al-Tayyib ibn al-Bashir",
+          "relationship": "Sudanese khalifa who implanted the Sammaniyya in Sinnar and Omdurman",
+          "slug": null
+        },
+        {
+          "evidenceType": "Authored hagiography Manaqib al-Shaykh Muhammad al-Samman",
+          "name": "Siddiq ibn ʿUmar Khan al-Madani",
+          "relationship": "Medinan disciple and primary contemporary biographer",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Earlier scholarship classified al-Samman's 'Tariqa Muhammadiyya' as a break from medieval Akbari metaphysics, whereas textual analysis of al-Nafahat al-Ilahiyya shows his deep continuity with Ibn Arabi's doctrine of al-Haqiqa al-Muhammadiyya (the Muhammadan Reality).",
+        "historicalEvidence": "Documented through his printed treatises, his direct disciple Siddiq ibn Umar Khan's biography, al-Jabarti's notice, and independent Sudanese and Malay-Indonesian khilafa lineages.",
+        "philosophicalCommentary": "Centers cosmology and spiritual realization on the primordial Light of Muhammad (al-Nur al-Muhammadi) as the mediating reality between divine essence and creation.",
+        "traditionalNarrative": "Venerated across Sudanese and Indonesian hagiographies (Hikayat Syekh Muhammad Samman) as Qutb al-Akwan and custodian of the Prophetic sanctuary in Medina."
+      },
+      "extendedBiography": "Born in Medina to a Qurashi family, Muhammad ibn ʿAbd al-Karim al-Samman studied hadith and Sufism in the Haramayn, converting the historic Medinan house of Abu Bakr al-Siddiq into his zawiya. Initiated into the Khalwatiyya by Mustafa Kamal al-Din al-Bakri, he also received Qadiri, Naqshbandi, and Shadhili authorizations from masters such as Muhammad Tahir Sunbul and Muhammad Hayya al-Sindi.\n\nSynthesizing these lineages into the Sammaniyya—framed as a Tariqa Muhammadiyya—he combined vocal communal dhikr with Khalwati seclusion and devotion to the Prophetic light. From Medina, his chief khalifas Ahmad al-Tayyib ibn al-Bashir and ʿAbd al-Samad al-Palimbani implanted the order across Sudan, Ethiopia, and the Malay-Indonesian world.",
+      "historicalControversies": "The energetic vocal and rhythmic communal dhikr (Ratib Samman) introduced by his followers provoked occasional critiques from Wahhabi and strict juristic circles in Arabia and the Malay archipelago.",
+      "majorTeachings": [
+        "Unification of Khalwati, Qadiri, Naqshbandi, and Shadhili methods into a single Prophetic path (Tariqa Muhammadiyya).",
+        "Experiential bonding with the Prophet's spiritual reality (al-Haqiqa al-Muhammadiyya) through constant salawat and sunna emulation.",
+        "Progression from purifying vocal communal dhikr to silent heart contemplation and secluded retreat (khalwa)."
+      ],
+      "manuscriptsTextualHeritage": "Al-Nafahat al-Ilahiyya was printed in Cairo (1326 AH) and survives in manuscripts in Cairo, Medina, Khartoum, Leiden, and Jakarta, alongside Malay adaptations of his litanies (Ratib Samman) and hagiographies.",
+      "philosophicalContributions": [
+        "Articulated a practical Haramayn synthesis of Akbari logos metaphysics (al-Haqiqa al-Muhammadiyya) and multi-order initiatic pedagogy.",
+        "Harmonized ecstatic vocal dhikr traditions (Qadiri/Khalwati) with sober meditative vigilance (Naqshbandi/Shadhili)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad ibn 'Abd al-Karim al-Samman, al-Nafahat al-Ilahiyya fi Kayfiyyat Suluk al-Tariqa al-Muhammadiyya (Cairo, 1326 AH).",
+          "note": "Principal programmatic manual of the Sammaniyya.",
+          "sourceType": "Authored Printed & Manuscript Text"
+        },
+        {
+          "citation": "Siddiq ibn 'Umar Khan al-Madani, Manaqib al-Qutb al-Rabbani Sayyidi Muhammad ibn 'Abd al-Karim al-Samman, Cairo & Leiden MSS.",
+          "note": "Primary biography written by a close Medinan disciple.",
+          "sourceType": "Contemporary Hagiographical Biography"
+        },
+        {
+          "citation": "'Abd al-Rahman al-Jabarti, 'Aja'ib al-Athar fi al-Tarajim wa-l-Akhbar, vol. 1, p. 415.",
+          "note": "Eighteenth-century Arabic biographical record.",
+          "sourceType": "Historical Chronicle & Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Ali Salih Karrar",
+          "publication": "Hurst & Company",
+          "title": "The Sufi Brotherhoods in the Sudan",
+          "year": "1992"
+        },
+        {
+          "author": "Azyumardi Azra",
+          "publication": "Allen & Unwin / ASAA",
+          "title": "The Origins of Islamic Reformism in Southeast Asia: Networks of Malay-Indonesian and Middle Eastern 'Ulama' in the Seventeenth and Eighteenth Centuries",
+          "year": "2004"
+        },
+        {
+          "author": "R. S. O'Fahey and Bernd Radtke",
+          "publication": "Der Islam 70 (1), pp. 52–87",
+          "title": "Neo-Sufism Reconsidered",
+          "year": "1993"
+        }
+      ],
+      "spiritualPractices": [
+        "Communal vocal dhikr and rhythmic invocation known across the Indian Ocean and Nile Valley as Ratib al-Samman.",
+        "Secluded Khalwati retreat ('uzla/khalwa) combined with invocation of the seven divine names and continuous salawat."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Documented Khalwati ijaza in Sammani manuals and al-Jabarti",
+          "name": "Mustafa Kemal al-Din al-Bakri",
+          "relationship": "Primary Khalwati master who authorized him as khalifa",
+          "slug": "mustafa-al-bakri"
+        },
+        {
+          "evidenceType": "Haramayn initiatic chains in al-Nafahat al-Ilahiyya and Manaqib al-Samman",
+          "name": "Muhammad Saʿid Tahir Sunbul",
+          "relationship": "Haramayn Naqshbandi and hadith teacher",
+          "slug": null
+        },
+        {
+          "evidenceType": "Medinan scholarly records",
+          "name": "Muhammad Hayya al-Sindi",
+          "relationship": "Medinan hadith scholar and Qadiri-Naqshbandi affiliate under whom he studied",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "'Abd al-Latif al-Halabi -> Mustafa Kamal al-Din al-Bakri -> Muhammad ibn 'Abd al-Karim al-Samman -> Ahmad al-Tayyib ibn al-Bashir & 'Abd al-Samad al-Palimbani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Sammaniyya-Khalwatiyya Foundational Chain"
+        },
+        {
+          "chainSummary": "Qadiri & Naqshbandi Haramayn Masters (Muhammad Tahir Sunbul) -> Muhammad ibn 'Abd al-Karim al-Samman -> Sudanese & Southeast Asian Sammani Branches",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Sammaniyya Composite Qadiri-Naqshbandi Synthesis"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Shaykh al-Tariqa",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founded the Sammaniyya in Medina by combining Khalwati, Qadiri, Naqshbandi, and Shadhili practices.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "sammaniyya"
+      },
+      {
+        "affiliationNote": "Authorized as a Khalwati khalifa by Mustafa Kamal al-Din al-Bakri.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "khalwatiyya"
+      }
+    ],
+    "name": "Muhammad ibn ʿAbd al-Karim al-Samman",
+    "originalScriptName": "محمد بن عبد الكريم السمان المدني",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Al-Nafahat al-Ilahiyya fi Kayfiyyat Suluk al-Tariqa al-Muhammadiyya",
+      "Ighathat al-Lahfan wa-Mu'nisat al-Walhan",
+      "'Unwan al-Jalwa fi Sha'n al-Khalwa"
+    ],
+    "regionSlug": "mecca-medina-haramayn",
+    "residenceCenters": [
+      "Medina"
+    ],
+    "shortSummary": "Medinan Sufi master who founded the Sammaniyya order, synthesizing Khalwati, Qadiri, Naqshbandi, and Shadhili methods.",
+    "slug": "muhammad-ibn-abd-al-karim-al-samman",
+    "teachingCenters": [
+      "Medina"
+    ],
+    "themes": [
+      "institutional-orders",
+      "silsila-lineage-transmission",
+      "contemplation-dhikr",
+      "prophecy-revelation",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Khalwatiyya by Mustafa al-Bakri alongside Qadiri and Naqshbandi lines.",
+      "His khalifas Ahmad al-Tayyib al-Bashir and Abd al-Samad al-Palimbani spread the Sammaniyya."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Sammaniyya Order",
+    "verificationStatus": "verified"
+  }
+]

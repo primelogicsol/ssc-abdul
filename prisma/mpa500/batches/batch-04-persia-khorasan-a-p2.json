@@ -1,0 +1,1156 @@
+[
+  {
+    "alternateNames": [
+      "Muhammad ibn al-Husayn al-Sulami",
+      "Abu 'Abd al-Rahman al-Sulami al-Naysaburi"
+    ],
+    "archiveId": "SSC-MPA-0193",
+    "biography": "Abu ʿAbd al-Rahman al-Sulami (937–1021) was a preeminent scholar of Nishapur whose biographical dictionaries and esoteric Qur'anic commentaries established the textual foundations of classical Sufism.",
+    "birthPlace": "Nishapur, Khurasan",
+    "birthYear": 937,
+    "birthYearApprox": false,
+    "burialLocation": "Nishapur, Iran",
+    "chronologyNote": "Born 325 AH (937 CE) in Nishapur; died Shaʿban 412 AH (November 1021 CE) in his lodge in Nishapur.",
+    "civilizationalImpacts": [
+      "Systematized Sufi historiography into five generational classes in Tabaqat al-Sufiyya.",
+      "Preserved early female Sufi biographies in the foundational treatise Dhikr al-Niswa.",
+      "Compiled Haqa'iq al-Tafsir, the major corpus of classical Sufi Qur'anic commentary."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1021,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Malamati self-blame and concealment of piety",
+      "Futuwwa (spiritual chivalry and altruism)",
+      "Ishari (allusive) Qur'anic exegesis",
+      "Adab al-suhba (etiquette of companionship)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Historically Certain",
+          "genre": "Biographical Compendium (Tabaqat)",
+          "note": "Covers 105 early Sufis across five generations, forming the model for Ansari and Jami.",
+          "originalTitle": "طبقات الصوفية",
+          "title": "Tabaqat al-Sufiyya"
+        },
+        {
+          "attributionStatus": "Autograph / Historically Certain",
+          "genre": "Esoteric Qur'anic Exegesis (Tafsir Ishari)",
+          "note": "Major compilation of symbolic and spiritual Qur'anic interpretations from early masters, supplemented by Ziyadat Haqa'iq al-Tafsir.",
+          "originalTitle": "حقائق التفسير",
+          "title": "Haqa'iq al-Tafsir"
+        },
+        {
+          "attributionStatus": "Autograph / Historically Certain",
+          "genre": "Biographical Treatise",
+          "note": "Earliest extant dedicated collection documenting over eighty pious and Sufi women of early Islam.",
+          "originalTitle": "ذكر النسوة المتعبدات الصوفيات",
+          "title": "Dhikr al-Niswa al-Mutaʿabbidat al-Sufiyyat"
+        }
+      ],
+      "civilizationalInfluence": "Al-Sulami forged the enduring synthesis between the Khurasani Malamati tradition of hidden virtue and the Iraqi school of Junayd. His lodge library and textual compilations supplied the primary source material for Abu Nuʿaym al-Isfahani, Abu al-Qasim al-Qushayri, al-Bayhaqi, and Abdullah Ansari, shaping Sunni Sufi self-definition for centuries.",
+      "contemporaryRelevance": "His Dhikr al-Niswa, recovered in a modern manuscript discovery in Riyadh, has transformed contemporary scholarship on women's authority in formative Islam, while his treatises on spiritual chivalry (futuwwa) and ethical etiquette (adab) remain central to studies of Islamic virtue ethics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical and chain attestation",
+          "name": "Abu al-Qasim al-Qushayri",
+          "relationship": "Principal transmitter of al-Sulami's Sufi teachings and citations in al-Risala al-Qushayriyya",
+          "slug": "abu-al-qasim-al-qushayri"
+        },
+        {
+          "evidenceType": "Hagiographical and historical attestation",
+          "name": "Abu Saʿid ibn Abi al-Khayr",
+          "relationship": "Invested with the Sufi cloak (khirqa) by al-Sulami in Nishapur",
+          "slug": "abu-said-abi-al-khayr"
+        },
+        {
+          "evidenceType": "Hadith and biographical transmission",
+          "name": "Ahmad ibn al-Husayn al-Bayhaqi",
+          "relationship": "Major Shafiʿi hadith student who transmitted extensively from al-Sulami",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later anti-esoteric polemicists such as Ibn al-Jawzi and Ibn Taymiyya criticized Haqa'iq al-Tafsir for including unverified traditions and Batinite-sounding glosses, whereas mainstream Sunni authorities like al-Dhahabi acknowledged his personal piety while advising caution regarding weak hadith chains.",
+        "historicalEvidence": "Extensively documented by his direct student al-Khatib al-Baghdadi's informants, al-Hakim al-Naysaburi, and Abd al-Ghafir al-Farisi, alongside dozens of surviving manuscripts of his exegetical, ethical, and biographical treatises.",
+        "philosophicalCommentary": "Modern scholarship highlights al-Sulami not merely as an archivist, but as a deliberate architect of orthodoxy who framed Malamati psychology and futuwwa chivalry as fidelity to the Prophetic Sunna.",
+        "traditionalNarrative": "Revered across Sufi orders as the authoritative guardian of early Khurasani spiritual memory whose duwayra lodge in Nishapur radiated blessing and scholarly rigor."
+      },
+      "extendedBiography": "Born in Nishapur into an Arab family steeped in asceticism and hadith scholarship, Muhammad ibn al-Husayn al-Sulami inherited the library and spiritual legacy of his maternal grandfather, Ismaʿil ibn Nujayd, a direct disciple of Abu ʿUthman al-Hiri. Traveling across Iraq, the Hijaz, and Khurasan to collect Prophetic traditions, he established a small lodge (duwayra) in Nishapur that served as a major center for spiritual instruction and manuscript study.\n\nAl-Sulami authored over one hundred works harmonizing Khurasani Malamati inwardness and chivalry (futuwwa) with the Baghdad school of Junayd. His Tabaqat al-Sufiyya, Dhikr al-Niswa, and Haqa'iq al-Tafsir preserved the sayings of early mystics and provided the direct textual groundwork for later syntheses by Abu Nuʿaym al-Isfahani, al-Qushayri, and Abdullah Ansari.",
+      "historicalControversies": "Some strict hadith critics questioned his reliability in hadith transmission (jarh wa-taʿdil), alleging he transmitted poorly authenticated reports for Sufis, and theologians debated whether purely allusive exegesis (ishara) in Haqa'iq al-Tafsir risked overshadowing literal philological meaning (zahir).",
+      "majorTeachings": [
+        "Concealment of spiritual states and constant self-scrutiny against spiritual pride in accordance with Malamati discipline.",
+        "Integration of outward adherence to Shafiʿi jurisprudence and Prophetic adab with inward contemplative realization.",
+        "Futuwwa as selfless service, hospitality, forgiveness, and bearing the burdens of fellow human beings."
+      ],
+      "manuscriptsTextualHeritage": "Over thirty works survive in manuscripts across Istanbul, Cairo, Damascus, Berlin, and Riyadh out of more than one hundred attributed titles, critically edited by Johannes Pedersen, Nur al-Din Shurayba, Gerhard Böwering, Kenneth Honerkamp, and Rkia Cornell.",
+      "philosophicalContributions": [
+        "Articulated a hermeneutic distinguishing legitimate spiritual allusion (ishara) rooted in experiential tasting from arbitrary allegorical distortion of Scripture.",
+        "Classified spiritual psychology through detailed treatises on the faults of the lower soul (ʿUyub al-Nafs) and the ranks of the sincere."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyya, ed. Johannes Pedersen (Leiden: Brill, 1960).",
+          "note": "Critical edition of his foundational five-generation Sufi biographical dictionary.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Early Sufi Women: Dhikr an-Niswa al-Mutaʿabbidat as-Sufiyyat, ed. and trans. Rkia Elaroui Cornell (Louisville: Fons Vitae, 1999).",
+          "note": "Bilingual critical edition based on the unique Riyadh manuscript.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Al-Khatib al-Baghdadi, Tarikh Baghdad, biographical notice on Muhammad ibn al-Husayn al-Sulami.",
+          "note": "Early eleventh-century historical evaluation of his scholarship and Nishapuri lodge.",
+          "sourceType": "Classical Biographical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Gerhard Böwering",
+          "publication": "Brill",
+          "title": "The Qur'an Commentary of al-Sulami in Islamic Mystical Exegesis and Encyclopaedia of Islam (2nd ed., s.v. 'al-Sulami')",
+          "year": "1997"
+        },
+        {
+          "author": "Rkia Elaroui Cornell",
+          "publication": "Fons Vitae",
+          "title": "Early Sufi Women: Dhikr an-Niswa al-Mutaʿabbidat as-Sufiyyat (Introduction and Historical Study)",
+          "year": "1999"
+        },
+        {
+          "author": "Jean-Jacques Thibon",
+          "publication": "Institut Français d'Archéologie Orientale",
+          "title": "L'œuvre d'Abu ʿAbd al-Rahman al-Sulami (325/937–412/1021) et la formation du soufisme",
+          "year": "2009"
+        }
+      ],
+      "spiritualPractices": [
+        "Rigorous observation of Prophetic etiquette (adab al-sunna) in speech, dress, eating, and companionship.",
+        "Methodical self-examination (muhasabat al-nafs) to expose subtle ostentation in acts of worship."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct familial and initiatic attestation",
+          "name": "Abu ʿAmr Ismaʿil ibn Nujayd al-Sulami",
+          "relationship": "Maternal grandfather and Malamati master who educated him and bequeathed his library",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical biographical attestation",
+          "name": "Abu Sahl Muhammad al-Suʿluki",
+          "relationship": "Shafiʿi jurist and Sufi master of Nishapur who conferred the khirqa and authorization to teach",
+          "slug": null
+        },
+        {
+          "evidenceType": "Textual and chain attestation",
+          "name": "Abu al-Qasim al-Nasrabadhi",
+          "relationship": "Khurasani master trained in Baghdad under Shibli from whom al-Sulami transmitted Sufi teachings",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hamidun al-Qassar / Abu Hafs al-Haddad -> Abu ʿUthman al-Hiri -> Ismaʿil ibn Nujayd -> Abu ʿAbd al-Rahman al-Sulami",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khurasani Malamatiyya Transmission"
+        },
+        {
+          "chainSummary": "Al-Junayd al-Baghdadi -> Abu Bakr al-Shibli -> Abu al-Qasim al-Nasrabadhi / Abu Sahl al-Suʿluki -> al-Sulami -> Abu al-Qasim al-Qushayri",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Baghdad-Nishapur Classical Sufi Chain"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Shaykh al-Sufiyya wa-Muhaddith Khurasan",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Custodian and principal theoretician of the Nishapuri Malamati heritage through his grandfather Ibn Nujayd.",
+        "isDisputed": false,
+        "role": "Principal Theorist & Transmitter",
+        "slug": "malamatiyya"
+      },
+      {
+        "affiliationNote": "Central biographer and khirqa transmitter linking formative Baghdad and Khurasan lineages.",
+        "isDisputed": false,
+        "role": "Canonical Biographer & Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu ʿAbd al-Rahman al-Sulami",
+    "originalScriptName": "أبو عبد الرحمن محمد بن الحسين السلمي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Tabaqat al-Sufiyya (Generations of the Sufis)",
+      "Haqa'iq al-Tafsir (Realities of Exegesis)",
+      "Dhikr al-Niswa al-Mutaʿabbidat al-Sufiyyat",
+      "Risalat al-Malamatiyya (Treatise on the Malamatiyya)"
+    ],
+    "regionSlug": "nishapur",
+    "residenceCenters": [
+      "Nishapur",
+      "Baghdad",
+      "Merv"
+    ],
+    "shortSummary": "Nishapuri hadith scholar, biographer, and Qur'anic exegete who synthesized Khurasani Malamati ethics with Iraqi Sufism.",
+    "slug": "abu-abd-al-rahman-al-sulami",
+    "teachingCenters": [
+      "Nishapur"
+    ],
+    "themes": [
+      "malamati-self-effacement",
+      "quranic-esoteric-exegesis",
+      "adab-spiritual-etiquette",
+      "hadith-prophetic-piety",
+      "gender-spirituality"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Malamati tradition by his maternal grandfather Ismaʿil ibn Nujayd.",
+      "Invested with the Sufi khirqa by the Shafiʿi scholar Abu Sahl al-Suʿluki in Nishapur."
+    ],
+    "transmissionRoleLabel": "Malamati Synthesizer & Canonical Sufi Biographer",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "ʿAli ibn Ahmad al-Kharaqani",
+      "Shaykh Abu'l-Hasan Kharaqani"
+    ],
+    "archiveId": "SSC-MPA-0194",
+    "biography": "Abu al-Hasan ʿAli al-Kharaqani (963–1033) was a pivotal Khurasani mystic near Bistam whose non-physical initiation by Bayazid Bastami and radical hospitality shaped Persian and Central Asian Sufism.",
+    "birthPlace": "Kharaqan (near Bistam), Qumis",
+    "birthYear": 963,
+    "birthYearApprox": false,
+    "burialLocation": "Kharaqan (near Shahrud, Semnan Province), Iran",
+    "chronologyNote": "Born 352 AH (963 CE) in Kharaqan; died 10 Muharram 425 AH (December 1033 CE) in Kharaqan.",
+    "civilizationalImpacts": [
+      "Established a renowned khanaqah in Kharaqan feeding guests regardless of religious creed.",
+      "Anchored the Uwaysi paradigm of supra-temporal initiation in Naqshbandi sacred history."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      }
+    ],
+    "deathYear": 1033,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Uwaysi non-physical spiritual initiation",
+      "Shafqat-i khalq (universal compassion for creation)",
+      "Fana' and radical self-naughting before God",
+      "Jawanmardi (spiritual magnanimity and service)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Kharaqani became an archetype of vernacular Persian sanctity, bridging ecstatic Bistami spirituality with practical service to humanity. His sayings inspired Abdullah Ansari, Farid al-Din ʿAttar, and Jalal al-Din Rumi, while his spiritual link from Bayazid Bastami to Abu ʿAli al-Farmadi became an essential link in the Golden Chain of the Khwajagan and Naqshbandiyya.",
+      "contemporaryRelevance": "His famous maxim inscribed in modern cultural memory—'Whoever enters this house, give him bread and do not ask him of his faith, for anyone worthy of a soul before God is worthy of bread at Abu al-Hasan's table'—remains an emblem of Islamic universal humanism and hospitality.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Direct autobiographical testimony in Ansari's works",
+          "name": "Khwaja ʿAbd Allah al-Ansari al-Harawi",
+          "relationship": "Transformative spiritual mentor whom Ansari met in 1033 and credited with unlocking his spiritual path",
+          "slug": "abdullah-ansari-of-herat"
+        },
+        {
+          "evidenceType": "Classical Naqshbandi and Khurasani silsila consensus",
+          "name": "Abu ʿAli al-Farmadi",
+          "relationship": "Transmitter of Kharaqani's spiritual lineage into the Khwajagan-Naqshbandi chain and mentor to al-Ghazali",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians evaluate which encounters with contemporaries—such as Ibn Sina, Mahmud of Ghazna, and Abu Saʿid ibn Abi al-Khayr—reflect verbatim historical meetings versus didactic hagiographical dialogues contrasting esoteric gnosis with royal power or scholastic philosophy.",
+        "historicalEvidence": "Directly attested by his immediate disciple Abdullah Ansari of Herat (d. 1089) and contemporary Khurasani reports, as well as the early Persian compilation Nur al-ʿUlum preserved in a British Library manuscript abridged in 1299.",
+        "philosophicalCommentary": "Kharaqani transformed Bayazid Bastami's ecstatic paradoxes (shathiyyat) into an ethic of grief-stricken tenderness, holding that true intimacy with God manifests as bearing the sorrow and need of God's creatures.",
+        "traditionalNarrative": "Celebrated in Tadhkirat al-Awliya' and Rumi's Mathnawi as a lion-taming saint of humble peasant stock whose spiritual awe humbled al-Qushayri and Sultan Mahmud alike."
+      },
+      "extendedBiography": "Born to a farming family in Kharaqan near Bistam, Abu al-Hasan ʿAli ibn Ahmad spent years in nightly vigils at the shrine of Abu Yazid al-Bastami. Though unlettered in formal scholastic sciences, he gained wide renown as an Uwaysi master guided through the spiritual presence (ruhaniyya) of Bastami, drawing visitors including Abu Saʿid ibn Abi al-Khayr, al-Qushayri, and Mahmud of Ghazna.\n\nKharaqani taught intense Divine longing, self-effacement, and universal compassion, instructing his khanaqah attendants to feed every guest without inquiring into their creed. His vernacular Persian sayings, preserved in Nur al-ʿUlum and ʿAttar's Tadhkirat al-Awliya', formatively shaped his disciple Abdullah Ansari and became a cornerstone of the Khwajagan-Naqshbandi silsila.",
+      "historicalControversies": "While respected by traditionalists like Abdullah Ansari for his strict personal observance of the shariʿa, some of his bold ecstatic utterances (munajat and shathiyyat) expressing radical intimacy with God required careful interpretive contextualization by later orthodox commentators.",
+      "majorTeachings": [
+        "True Sufism requires no patched cloak or outward title, consisting instead in inward sincerity and annihilation of egoic claim.",
+        "Unconditional compassion (shafqat) and hospitality toward all human beings reflect reverence for the Divine Creator.",
+        "Direct spiritual education (tarbiya) can occur across time through the awakened spirit (ruhaniyya) of departed masters."
+      ],
+      "manuscriptsTextualHeritage": "Left no personally penned books; his oral Persian discourses, prayers, and biographical anecdotes were collected by disciples and preserved in the unique British Library manuscript of Nur al-ʿUlum (ed. E. E. Berthels and Mujtaba Minovi) and extensively in ʿAttar's Tadhkirat al-Awliya'.",
+      "philosophicalContributions": [
+        "Formulated an experiential phenomenology of spiritual sorrow (anduh) as a purifying fire superior to self-satisfied asceticism.",
+        "Exemplified the epistemological primacy of unlettered direct unveiling (kashf) over discursive scholastic theology."
+      ],
+      "primarySources": [
+        {
+          "citation": "Nur al-ʿUlum, ed. Mujtaba Minovi, in Ahwal wa Aqwal-i Shaykh Abu'l-Hasan Kharaqani (Tehran: Tahuri, 1975).",
+          "note": "Primary abridged thirteenth-century Persian manuscript witness to his sayings and biography.",
+          "sourceType": "Hagiographical Saying Collection"
+        },
+        {
+          "citation": "Farid al-Din ʿAttar, Tadhkirat al-Awliya', ed. Reynold A. Nicholson (London/Leiden: Luzac/Brill, 1905–1907), vol. 2.",
+          "note": "Extensive chapter preserving Kharaqani's discourses, prayers, and anecdotes.",
+          "sourceType": "Classical Hagiography"
+        },
+        {
+          "citation": "ʿAbd Allah al-Ansari, Tabaqat al-Sufiyya, ed. Muhammad Sarwar Mawla'i (Tehran: Tus, 1983).",
+          "note": "Firsthand recollections of Kharaqani by his foremost direct disciple.",
+          "sourceType": "Direct Disciple Testimony"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hermann Landolt",
+          "publication": "Encyclopaedia Iranica (vol. 1, pp. 305–306)",
+          "title": "Abu'l-Hasan Kharaqani",
+          "year": "1983"
+        },
+        {
+          "author": "Mohammad Reza Shafii-Kadkani",
+          "publication": "Intisharat-i Sukhan (Tehran)",
+          "title": "Niwishta bar Darya: Az Mirath-i ʿIrfani-yi Abu'l-Hasan Kharaqani",
+          "year": "2005"
+        },
+        {
+          "author": "J. T. P. de Bruijn",
+          "publication": "Encyclopaedia of Islam (2nd ed., Suppl.)",
+          "title": "al-Kharakani",
+          "year": "1982"
+        }
+      ],
+      "spiritualPractices": [
+        "Prolonged nocturnal prayer vigils and spiritual communion (rabita/tawajjuh) at the shrine of Bayazid Bastami.",
+        "Manual agricultural labor paired with continuous hosting and feeding of travelers and the destitute."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Uwaysi spiritual initiation consensus",
+          "name": "Abu Yazid Tayfur al-Bastami",
+          "relationship": "Non-physical (Uwaysi) initiator whose tomb in nearby Bistam Kharaqani visited nightly for twelve years",
+          "slug": "bayazid-bastami"
+        },
+        {
+          "evidenceType": "Hagiographical attestation in Asrar al-Tawhid and Nafahat al-Uns",
+          "name": "Abu al-ʿAbbas Ahmad al-Qassab al-Amuli",
+          "relationship": "Living master in Tabaristan linked with Kharaqani's outward recognition and khirqa context",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Jaʿfar al-Sadiq -> (Uwaysi) Bayazid al-Bastami -> (Uwaysi) Abu al-Hasan al-Kharaqani -> Abu ʿAli al-Farmadi -> Yusuf al-Hamadani",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Tayfuriyya / Khwajagan-Naqshbandi Golden Chain"
+        },
+        {
+          "chainSummary": "Abu al-Hasan al-Kharaqani -> Khwaja ʿAbd Allah al-Ansari of Herat",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khurasani Hanbali-Sufi Spiritual Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Sultan al-ʿArifin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Paradigmatic exemplar of Uwaysi initiation through the spiritual presence of Bayazid Bastami.",
+        "isDisputed": false,
+        "role": "Archetypal Uwaysi Master",
+        "slug": "uwaysi-tradition"
+      },
+      {
+        "affiliationNote": "Major eleventh-century Persian master connecting Bistami ecstasy to institutional Khurasani Sufism.",
+        "isDisputed": false,
+        "role": "Initiated Master & Guide",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu al-Hasan al-Kharaqani",
+    "originalScriptName": "أبو الحسن علي بن أحمد الخرقاني",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Nur al-ʿUlum (anonymous hagiography and sayings)",
+      "Farid al-Din ʿAttar, Tadhkirat al-Awliya'",
+      "Abdullah Ansari, Tabaqat al-Sufiyya"
+    ],
+    "regionSlug": "bistam-kharqan",
+    "residenceCenters": [
+      "Kharaqan",
+      "Bistam"
+    ],
+    "shortSummary": "Unlettered Persian spiritual master of Kharaqan renowned for his Uwaysi bond with Bayazid Bastami and universal compassion.",
+    "slug": "abu-al-hasan-kharaqani",
+    "teachingCenters": [
+      "Kharaqan"
+    ],
+    "themes": [
+      "uwaysi-transmission",
+      "fana-baqa",
+      "divine-love-devotion",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Received Uwaysi spiritual transmission at the tomb of Abu Yazid al-Bastami in Bistam.",
+      "Mentored Abdullah Ansari of Herat and formed a pivotal link in the Khwajagan silsila."
+    ],
+    "transmissionRoleLabel": "Uwaysi Master & Khwajagan Precursor",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shaykh Murshid Abu Ishaq Kazaruni",
+      "Ibrahim ibn Shahriyar al-Kazaruni"
+    ],
+    "archiveId": "SSC-MPA-0195",
+    "biography": "Abu Ishaq Ibrahim ibn Shahriyar al-Kazaruni (963–1033) was an ascetic master of Fars who founded the Kazaruniyya order, creating a transregional network of hospices providing charity and safe travel.",
+    "birthPlace": "Navard (Kazarun), Fars",
+    "birthYear": 963,
+    "birthYearApprox": false,
+    "burialLocation": "Kazarun, Fars Province, Iran",
+    "chronologyNote": "Born 15 Ramadan 352 AH (October 963 CE) in Kazarun; died 8 Dhu al-Qaʿda 426 AH (September 1035 CE or 424/1033 CE in alternate notices; widely cited as 963–1033 CE).",
+    "civilizationalImpacts": [
+      "Established sixty-five ribats across Fars providing food, shelter, and poor relief.",
+      "Created a maritime baraka insurance and safe-passage network reaching India and China."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1033,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Khidma (organized charitable service to the poor)",
+      "Ribat hospitality and frontier missionary piety",
+      "Zuhd (strict asceticism and voluntary poverty)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Al-Kazaruni created one of the earliest proto-tariqa organizations in Islamic history—the Kazaruniyya (also called Ishaqiyya or Murshidiyya). Its ribat network transformed the Islamization of western Fars, channeled merchant endowments into systematic famine and poverty relief, and later spread to coastal India, China's port cities, and early Ottoman Anatolia.",
+      "contemporaryRelevance": "Studied by social and economic historians of the Indian Ocean world as a pioneering model of transregional Sufi civic infrastructure, charitable endowment management, and mutual aid for travelers and seafarers.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical attestation in Firdaws al-Murshidiyya",
+          "name": "Khatib Abu Bakr Muhammad ibn ʿAbd al-Karim",
+          "relationship": "Designated successor (khalifa) who administered the central Kazarun ribat after Abu Ishaq's passing",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians examine the dynamic between missionary zeal and intercommunal tension in Buyid-era Fars, where Kazarun still possessed an influential Zoroastrian population and governor prior to Abu Ishaq's preaching campaigns.",
+        "historicalEvidence": "Richly documented through the lost eleventh-century Arabic biography by Abu Bakr Muhammad al-Khatib (d. 1109), preserved in Mahmud ibn ʿUthman's 1328 Persian translation Firdaws al-Murshidiyya, and independently corroborated by Ibn Battuta's fourteenth-century eyewitness accounts of Kazaruni hospices in India and China.",
+        "philosophicalCommentary": "Represented the practical, sober Shirazi school descending from Ibn Khafif, channeling mystical devotion outward into disciplined social welfare rather than speculative metaphysics.",
+        "traditionalNarrative": "Venerated as 'Shaykh-i Murshid,' whose baraka protected storm-tossed ships across the Indian Ocean and whose sacred soil (turba) from Kazarun served as a talisman of safety for travelers."
+      },
+      "extendedBiography": "Born into a family of Zoroastrian background in Kazarun, Fars, Abu Ishaq Ibrahim ibn Shahriyar embraced Islam in youth despite initial paternal resistance and studied hadith and Sufism in Shiraz. He received the Sufi cloak through the lineage of the eminent Shirazi master Ibn Khafif (d. 982) via Husayn al-Akkaf al-Firuzabadi. Returning to Kazarun, he combined strict asceticism with public preaching and organized relief for the destitute.\n\nOvercoming early communal tensions around his mosque and central lodge, al-Kazaruni established sixty-five ribats across Fars. Following his death in 1033, his Kazaruniyya (Murshidiyya) order expanded across maritime Indian Ocean and Anatolian routes, gaining renown in Ibn Battuta's accounts for its charitable hospices and system of votive pledges protecting merchants at sea.",
+      "historicalControversies": "His assertive construction of a mosque and ribat in predominantly Zoroastrian Kazarun provoked fierce opposition, physical attacks, and appeals to Buyid authorities in Shiraz before eventual reconciliation and widespread local conversion.",
+      "majorTeachings": [
+        "Authentic renunciation (zuhd) must be paired with tireless service (khidma) and feeding of the hungry rather than passive withdrawal.",
+        "Strict adherence to the Qur'an, Prophetic hadith, and ethical scrupulousness (waraʿ) in food and livelihood.",
+        "Hospitality in the ribat as a permanent trust uniting wealthy benefactors and impoverished wayfarers."
+      ],
+      "manuscriptsTextualHeritage": "Al-Kazaruni left no authored treatises; his sermons, rules, and historical deeds survive primarily in Mahmud ibn ʿUthman's Firdaws al-Murshidiyya fi Asrar al-Samadiyya (composed 728/1328 from an eleventh-century Arabic original), edited by Fritz Meier in 1948.",
+      "philosophicalContributions": [
+        "Institutionalized the ribat not merely as a contemplative retreat, but as a self-sustaining charitable and financial clearinghouse redistributing votive pledges (nadhr) directly to travelers and the poor.",
+        "Translated Ibn Khafif's sober Sunni Sufism into a durable communal rule that anticipated the formal tariqa structures of the twelfth century."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mahmud ibn ʿUthman, Die Vita des Scheich Abu Ishaq al-Kazaruni (Firdaws al-Murshidiyya fi Asrar al-Samadiyya), ed. Fritz Meier (Leipzig: Brockhaus, 1948).",
+          "note": "Definitive critical edition of the foundational Kazaruni biography based on an eleventh-century Arabic source.",
+          "sourceType": "Primary Hagiographical Chronicle"
+        },
+        {
+          "citation": "Ibn Battuta, Rihla (Travels of Ibn Battuta), accounts of Kazarun, Calicut, Quilon, and Zaytun.",
+          "note": "Fourteenth-century eyewitness description of the Kazaruniyya maritime votive-pledge and hospice network.",
+          "sourceType": "Historical Travelogue"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hamid Algar",
+          "publication": "Encyclopaedia Iranica (vol. 1, pp. 274–277)",
+          "title": "Abu Eshaq Kazaruni",
+          "year": "1983"
+        },
+        {
+          "author": "Arthur J. Arberry",
+          "publication": "Islamic Culture 24 (pp. 16–47)",
+          "title": "The Biography of Shaikh Abu Ishaq al-Kazaruni",
+          "year": "1950"
+        },
+        {
+          "author": "J. Spencer Trimingham",
+          "publication": "Oxford University Press",
+          "title": "The Sufi Orders in Islam (pp. 21–24, 236)",
+          "year": "1971"
+        }
+      ],
+      "spiritualPractices": [
+        "Lifelong vegetarian abstinence, fasting, and scrupulous avoidance of doubtful income (waraʿ).",
+        "Daily communal distribution of cooked meals and lodging to wayfarers across the ribat network."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary biographical attestation in Firdaws al-Murshidiyya",
+          "name": "Abu ʿAli Husayn ibn Muhammad al-Akkaf al-Firuzabadi",
+          "relationship": "Direct initiating master in Shiraz who invested him with the Sufi cloak in 988 CE",
+          "slug": null
+        },
+        {
+          "evidenceType": "Spiritual lineage affiliation in Shiraz",
+          "name": "Abu ʿAbd Allah Ibn Khafif al-Shirazi",
+          "relationship": "Principal master of Shiraz whose circle and teachings formed Abu Ishaq's direct spiritual lineage",
+          "slug": "ibn-khafif-al-shirazi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ruwaym ibn Ahmad / Ibn ʿAta' -> Ibn Khafif al-Shirazi -> Abu ʿAli al-Akkaf al-Firuzabadi -> Abu Ishaq al-Kazaruni -> Kazaruniyya (Ishaqiyya) Khulafa'",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khafifiyya-Kazaruniyya (Murshidiyya) Chain"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Shaykh-i Murshid",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the early Kazaruniyya (Ishaqiyya/Murshidiyya) ribat order emerging out of Ibn Khafif's Shirazi lineage during the late formative era.",
+        "isDisputed": false,
+        "role": "Eponymous Founder (Kazaruniyya)",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu Ishaq Ibrahim al-Kazaruni",
+    "originalScriptName": "أبو إسحاق إبراهيم بن شهريار الكازروني",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Mahmud ibn ʿUthman, Firdaws al-Murshidiyya",
+      "Farid al-Din ʿAttar, Tadhkirat al-Awliya'",
+      "Ibn Battuta, Rihla (accounts of Kazaruni hospices)"
+    ],
+    "regionSlug": "shiraz",
+    "residenceCenters": [
+      "Kazarun",
+      "Shiraz"
+    ],
+    "shortSummary": "Founder of the Kazaruniyya order in Fars whose network of sixty-five ribats pioneered institutionalized Sufi social welfare.",
+    "slug": "abu-ishaq-al-kazaruni",
+    "teachingCenters": [
+      "Kazarun"
+    ],
+    "themes": [
+      "institutional-orders",
+      "khanaqah-ribat-institutions",
+      "asceticism-renunciation",
+      "social-reform-justice"
+    ],
+    "transmissionNotes": [
+      "Trained in Shiraz under Abu ʿAli Husayn ibn Muhammad al-Firuzabadi in the Khafifi line.",
+      "Founded the Ishaqiyya-Kazaruniyya hospice network linking Fars to maritime trade routes."
+    ],
+    "transmissionRoleLabel": "Founder of the Kazaruniyya Ribat Network",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Ahmad ibn ʿAbd Allah al-Isfahani",
+      "al-Hafiz Abu Nuʿaym al-Asbahani"
+    ],
+    "archiveId": "SSC-MPA-0196",
+    "biography": "Abu Nuʿaym Ahmad ibn ʿAbd Allah al-Isfahani (948–1038) was a premier Shafiʿi traditionalist and historian who compiled Hilyat al-Awliya', legitimizing Sufism through chains of Prophetic transmission.",
+    "birthPlace": "Isfahan, Jibal (Persia)",
+    "birthYear": 948,
+    "birthYearApprox": false,
+    "burialLocation": "Mardaban, Isfahan, Iran",
+    "chronologyNote": "Born Rajab 336 AH (January/February 948 CE) in Isfahan; died 20 Muharram 430 AH (October 1038 CE) in Isfahan.",
+    "civilizationalImpacts": [
+      "Authored Hilyat al-Awliya', preserving nearly seven hundred early ascetic and Sufi lives.",
+      "Demonstrated harmony between rigorous Shafiʿi hadith criticism and orthodox Sufism."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1038,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Hadith-verified genealogy of early Islamic piety",
+      "Wilaya grounded in Prophetic Sunna and asceticism",
+      "Continuity from Companions to classical Sufis"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Historically Certain",
+          "genre": "Biographical & Hadith Encyclopedia",
+          "note": "Monumental ten-volume encyclopedia containing 689 biographies of Companions, Followers, Imams, ascetics, and early Sufis with full isnads.",
+          "originalTitle": "حلية الأولياء وطبقات الأصفياء",
+          "title": "Hilyat al-Awliya' wa-Tabaqat al-Asfiya'"
+        },
+        {
+          "attributionStatus": "Autograph / Historically Certain",
+          "genre": "Local & Biographical History",
+          "note": "Two-volume biographical dictionary of scholars, traditionalists, and ascetics associated with Isfahan.",
+          "originalTitle": "ذكر أخبار أصبهان",
+          "title": "Dhikr Akhbar Isfahan"
+        },
+        {
+          "attributionStatus": "Autograph / Historically Certain",
+          "genre": "Prophetic Biography & Hadith Theology",
+          "note": "Systematic collection of hadith and historical reports establishing the signs and miracles of the Prophet Muhammad.",
+          "originalTitle": "دلائل النبوة",
+          "title": "Dala'il al-Nubuwwa"
+        }
+      ],
+      "civilizationalInfluence": "Hilyat al-Awliya' became the single largest archival treasury of early Islamic ascetic and mystical traditions, providing the primary source for Ibn al-Jawzi's Sifat al-Safwa (which abridged and critiqued it) and remaining an indispensable reference across hadith studies, Shiʿi-Sunni shared reverence for Ahl al-Bayt, and Sufi historiography.",
+      "contemporaryRelevance": "Modern historians of formative Islam rely heavily on Hilyat al-Awliya' to reconstruct pre-classical zuhd (renunciation), early Basran, Kufan, and Syrian devotional movements, and the emergence of classical Sufism from mainstream hadith circles.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Direct isnad transmission in Tarikh Baghdad",
+          "name": "Al-Khatib al-Baghdadi",
+          "relationship": "Foremost eleventh-century hadith historian who traveled to Isfahan specifically to study under Abu Nuʿaym",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical attestation in Siyar Aʿlam al-Nubala'",
+          "name": "Abu Salih al-Mu'adhdhin al-Naysaburi",
+          "relationship": "Prominent Khurasani hadith transmitter and disciple",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Ibn al-Jawzi later composed Sifat al-Safwa as a critical revision of Hilyat al-Awliya', arguing that Abu Nuʿaym diluted Sufi biography with overly long hadith variants and swept non-Sufi Companions into Sufi genealogy—precisely the genealogical continuity Abu Nuʿaym sought to establish.",
+        "historicalEvidence": "Exceptionally well-attested by his direct student al-Khatib al-Baghdadi, Ibn Khallikan, al-Subki, and al-Dhahabi, with extensive manuscript witnesses surviving for his major historical and hadith works.",
+        "philosophicalCommentary": "By documenting every mystical maxim and ascetic report through formal chains of transmission (isnad), Abu Nuʿaym countered accusations that Sufism was an alien innovation (bidʿa), framing sainthood (wilaya) as the living continuation of Prophetic interiority.",
+        "traditionalNarrative": "Honored across the Islamic world as the preeminent 'Hafiz of the Age,' whose lectures in Isfahan drew circles of scholars for decades until sectarian politics briefly forced his exclusion from the Friday mosque."
+      },
+      "extendedBiography": "Born in Isfahan, Abu Nuʿaym Ahmad ibn ʿAbd Allah was the maternal grandson of the ascetic master Muhammad ibn Yusuf al-Banna'. After traveling through Iraq, Khurasan, and the Hijaz to collect Prophetic traditions from leading authorities, he returned to Isfahan as a premier Shafiʿi-Ashʿari hadith scholar, attracting students from across the eastern Islamic lands.\n\nHis monumental ten-volume Hilyat al-Awliya' wa-Tabaqat al-Asfiya' presents nearly seven hundred biographies with full chains of transmission (isnads), tracing ascetic and mystical piety from the Companions and Ahl al-Bayt to classical Sufis. Despite local Hanbali theological disputes, his work permanently anchored Sufi historiography within orthodox Sunni traditionalism.",
+      "historicalControversies": "Bitter theological rivalry in Isfahan between Ashʿari-Shafiʿis and Hanbali traditionalists led by Ibn Manda resulted in mutual polemics and Abu Nuʿaym's temporary expulsion from Isfahan's congregational mosque.",
+      "majorTeachings": [
+        "True sainthood (wilaya) is distinguishable from imposture or heresy by fidelity to the Qur'an, Prophetic Sunna, and sound theological creed.",
+        "Classical Sufism stands in unbroken moral and spiritual continuity with Abu Bakr, ʿUmar, ʿUthman, ʿAli, Ahl al-Bayt, and the ascetic Followers (Tabiʿun).",
+        "Rigorous preservation of isnads safeguards spiritual wisdom against antinomian distortion (ibaha) and pantheistic excess (hulul)."
+      ],
+      "manuscriptsTextualHeritage": "The ten-volume Hilyat al-Awliya' was printed in Cairo (1932–1938) from multiple medieval manuscripts; Dhikr Akhbar Isfahan was critically edited by Sven Dedering (Leiden, 1931–1934).",
+      "philosophicalContributions": [
+        "Constructed an apologetic taxonomy in his introduction to Hilyat al-Awliya' differentiating authentic Sufis from antinomians and incarnationists.",
+        "Integrated the epistemological authority of hadith science (riwaya) with experiential ascetic testimony."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu Nuʿaym al-Isfahani, Hilyat al-Awliya' wa-Tabaqat al-Asfiya', 10 vols. (Cairo: Matbaʿat al-Saʿada, 1932–1938).",
+          "note": "Standard ten-volume edition of his encyclopedic biographical and hadith compilation.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Abu Nuʿaym al-Isfahani, Geschichte Isbahans (Dhikr Akhbar Isfahan), ed. Sven Dedering, 2 vols. (Leiden: Brill, 1931–1934).",
+          "note": "Critical edition of his biographical history of Isfahani scholars and mystics.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Shams al-Din al-Dhahabi, Siyar Aʿlam al-Nubala', biography of al-Hafiz Abu Nuʿaym al-Isfahani.",
+          "note": "Comprehensive evaluation of his teachers, students, works, and dispute with Ibn Manda.",
+          "sourceType": "Classical Biographical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Raif Georges Khoury",
+          "publication": "Bull. d'Études Orientales / Encyclopaedia of Islam (2nd ed.)",
+          "title": "Importance et authenticité des textes de Hilyat al-Awliya' wa-Tabaqat al-Asfiya' d'Abu Nuʿaym al-Isbahani",
+          "year": "1976"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "Brill",
+          "title": "Islamic Mysticism: A Short History (pp. 125–128)",
+          "year": "2000"
+        },
+        {
+          "author": "Jawid A. Mojaddedi",
+          "publication": "Curzon / Routledge",
+          "title": "The Biographical Tradition in Sufism: The Tabaqat Genre from al-Sulami to Jami (Chapter 2)",
+          "year": "2001"
+        }
+      ],
+      "spiritualPractices": [
+        "Transmission and contemplative audition of Prophetic hadith and early ascetic exhortations (raqa'iq) as an act of devotion.",
+        "Ascetic moderation, humility, and ethical scrupulousness inherited from the Isfahani school of Ibn al-Banna'."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Familial and biographical attestation",
+          "name": "Abu Bakr Ahmad ibn Musa ibn Mardawayh / Household of Muhammad ibn Yusuf al-Banna'",
+          "relationship": "Educated in the Sufi-ascetic household heritage of his maternal grandfather Muhammad ibn Yusuf al-Banna' al-Isfahani",
+          "slug": null
+        },
+        {
+          "evidenceType": "Direct isnad attestation across Hilyat al-Awliya'",
+          "name": "Abu al-Qasim Sulayman ibn Ahmad al-Tabarani",
+          "relationship": "Principal hadith mentor in Isfahan from whom Abu Nuʿaym transmitted major Prophetic and ascetic corpora",
+          "slug": null
+        },
+        {
+          "evidenceType": "Direct textual transmission in Hilyat al-Awliya'",
+          "name": "Abu Bakr Muhammad ibn al-Husayn al-Ajurri",
+          "relationship": "Studied in Mecca under the pious traditionalist and ethical author al-Ajurri",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Al-Junayd al-Baghdadi -> Muhammad ibn Yusuf al-Banna' al-Isfahani -> Familial & Isfahani Circle -> Abu Nuʿaym al-Isfahani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Isfahani Ascetic-Sufi Heritage"
+        },
+        {
+          "chainSummary": "Abu al-Qasim al-Tabarani / Abu Bakr al-Ajurri -> Abu Nuʿaym al-Isfahani -> Al-Khatib al-Baghdadi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Sunni Hadith & Hagiographical Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Hafiz al-ʿAsr",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Grandson of the Junaydi master Ibn al-Banna' and monumental compiler of formative ascetic and Sufi biographies.",
+        "isDisputed": false,
+        "role": "Canonical Biographer & Hadith Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu Nuʿaym al-Isfahani",
+    "originalScriptName": "أبو نعيم أحمد بن عبد الله الأصبهاني",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Hilyat al-Awliya' wa-Tabaqat al-Asfiya'",
+      "Dala'il al-Nubuwwa (Proofs of Prophethood)",
+      "Dhikr Akhbar Isfahan (History of Isfahan)"
+    ],
+    "regionSlug": "isfahan",
+    "residenceCenters": [
+      "Isfahan",
+      "Baghdad",
+      "Mecca"
+    ],
+    "shortSummary": "Leading hadith authority of Isfahan whose ten-volume Hilyat al-Awliya' anchored Sufi saintly biography within Sunni tradition.",
+    "slug": "abu-nuaym-al-isfahani",
+    "teachingCenters": [
+      "Isfahan"
+    ],
+    "themes": [
+      "hadith-prophetic-piety",
+      "wilayah-sainthood",
+      "asceticism-renunciation",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Inherited Sufi lineage from his maternal grandfather Muhammad ibn Yusuf al-Banna'.",
+      "Transmitted hadith and ascetic reports from hundreds of masters across Iraq and Hijaz."
+    ],
+    "transmissionRoleLabel": "Encyclopedic Hadith Master & Sufi Historiographer",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Fadl Allah ibn Abi al-Khayr al-Mayhani",
+      "Shaykh Abu Saʿid-i Abu'l-Khayr"
+    ],
+    "archiveId": "SSC-MPA-0197",
+    "biography": "Abu Saʿid Fadl Allah ibn Abi al-Khayr (967–1049) of Mayhana and Nishapur pioneered regulated communal khanaqah life, aesthetic devotion through samaʿ, and the liturgical use of Persian Sufi poetry.",
+    "birthPlace": "Mayhana (Meana), Khurasan (modern Turkmenistan)",
+    "birthYear": 967,
+    "birthYearApprox": false,
+    "burialLocation": "Mayhana (Meana, Ahal Region), Turkmenistan",
+    "chronologyNote": "Born 1 Muharram 357 AH (7 December 967 CE) in Mayhana; died 4 Shaʿban 440 AH (12 January 1049 CE) in Mayhana.",
+    "civilizationalImpacts": [
+      "Codified ten enduring rules for Sufi lodge residents that shaped later tariqa discipline.",
+      "Integrated vernacular Persian love quatrains into Sufi preaching and musical auditions."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1049,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ten foundational rules of communal khanaqah life",
+      "Samaʿ and Persian rubaʿiyyat as spiritual catalyst",
+      "Fana' al-nafs (eradication of the egoic self)",
+      "Rahat al-qulub (bringing comfort to human hearts)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Abu Saʿid transformed the Khurasani khanaqah from an informal ascetic hostel into a structured communal institution governed by a ten-point rule of purity, collective prayer, nightly vigil, dhikr, and hospitality. By reciting secular and mystical Persian quatrains (rubaʿiyyat) in sermons and samaʿ, he catalyzed the golden age of Persian Sufi poetry leading to Sana'i, ʿAttar, and Rumi.",
+      "contemporaryRelevance": "Widely studied in literary history and religious sociology for elevating vernacular poetry and music into sacred pedagogy and for defining Sufism as selfless joy, humility, and bringing comfort to human hearts.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary biographical attestation in Asrar al-Tawhid",
+          "name": "Khwaja Abu Tahir Saʿid ibn Fadl Allah",
+          "relationship": "Eldest son and hereditary custodian of the Mayhana khanaqah lineage",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary biographical attestation in Asrar al-Tawhid",
+          "name": "Hasan-i Mu'addib",
+          "relationship": "Chief attendant (khadim) and organizer of Abu Saʿid's Nishapur and Mayhana lodges",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern philologists led by Fritz Meier and Shafii-Kadkani have demonstrated that most Persian quatrains popularly attributed to Abu Saʿid as author were actually composed by earlier or contemporary poets and recited by Abu Saʿid in his sermons, as explicitly stated in Asrar al-Tawhid.",
+        "historicalEvidence": "Documented by near-contemporary notices in Hujwiri's Kashf al-Mahjub and Ibn Hazm, alongside two rich twelfth-century Persian biographies compiled by his descendants: Halat wa Sukhanan-i Shaykh Abu Saʿid and Muhammad ibn Munawwar's Asrar al-Tawhid (c. 1179).",
+        "philosophicalCommentary": "Abu Saʿid's reported dialogue with Ibn Sina ('What I see, he knows; what he knows, I see,' though literarily stylized) became the classic emblem in Islamic intellectual history for the complementary rivalry between discursive philosophy and mystical intuition.",
+        "traditionalNarrative": "Celebrated as the radiant 'Sultan of Khorasanian Mystics' whose forty years of fierce youthful mortification gave way to effortless grace, clairvoyant insight (firasa), and joyful hospitality."
+      },
+      "extendedBiography": "Born in Mayhana in Khurasan, Abu Saʿid Fadl Allah studied Shafiʿi law and hadith in Merv and Sarakhs before embracing the Sufi path under Abu al-Fadl al-Sarakhsi. Following years of severe retreats and khirqa investiture by al-Sulami and Abu al-ʿAbbas al-Qassab of Amul, he directed flourishing spiritual communities in Mayhana and cosmopolitan Nishapur.\n\nMoving from early austerity to expansive hospitality and musical audition (samaʿ), Abu Saʿid integrated Persian love quatrains into his sermons and codified ten foundational rules of communal etiquette and service for khanaqah residents. Though initially questioned by Nishapuri scholars over samaʿ, his teachings—recorded in Asrar al-Tawhid—decisively shaped Persianate Sufi lodge culture.",
+      "historicalControversies": "During his residence in Nishapur, Karrami ascetics, conservative jurists, and initially even the sober Sufi scholar Abu al-Qasim al-Qushayri criticized his lavish banquets funded on credit, the participation of young disciples in ecstatic dancing (samaʿ), and his unconventional pulpit style, though biographies record mutual respect eventually developing between him and al-Qushayri.",
+      "majorTeachings": [
+        "Sufism consists in laying aside whatever is in your head (pride), giving away whatever is in your hand (generosity), and not shrinking from whatever befalls you (surrender).",
+        "The shortest path to God lies not in prideful ascetic feats, but in bringing comfort and relief to the hearts of fellow Muslims and human beings.",
+        "The egoic self (nafs) is the sole veil between the servant and the Real; when self-regard falls away, all creation becomes a mirror of Divine beauty."
+      ],
+      "manuscriptsTextualHeritage": "Abu Saʿid deliberately refrained from writing books; his sermons, letters, ten khanaqah rules, and recited verses survive in two twelfth-century family biographies—Jamal al-Din Abu Rawh Lutfullah's Halat wa Sukhanan and Muhammad ibn Munawwar's masterpiece Asrar al-Tawhid fi Maqamat al-Shaykh Abi Saʿid.",
+      "philosophicalContributions": [
+        "Pioneered an aesthetic theology in which poetic metaphor and musical rhythm awaken dormant spiritual memory when heard by a purified heart.",
+        "Replaced individualistic eremitic asceticism with a codified rule of collective spiritual fraternity anticipating later tariqa constitutions."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad ibn Munawwar, Asrar al-Tawhid fi Maqamat al-Shaykh Abi Saʿid, ed. Mohammad Reza Shafii-Kadkani, 2 vols. (Tehran: Agah, 1987); trans. John O'Kane, The Secrets of God's Mystical Oneness (Costa Mesa: Mazda, 1992).",
+          "note": "Major twelfth-century Persian biography and collection of his discourses compiled by his great-great-grandson.",
+          "sourceType": "Primary Family Hagiography"
+        },
+        {
+          "citation": "Jamal al-Din Abu Rawh Lutfullah, Halat wa Sukhanan-i Shaykh Abu Saʿid-i Abu'l-Khayr, ed. Iraj Afshar (Tehran, 1962).",
+          "note": "Earliest surviving family memoir of Abu Saʿid's life and sayings.",
+          "sourceType": "Primary Family Hagiography"
+        },
+        {
+          "citation": "ʿAli ibn ʿUthman al-Hujwiri, Kashf al-Mahjub, trans. Reynold A. Nicholson (Leiden: Brill, 1911).",
+          "note": "Eleventh-century contemporary notice honoring Abu Saʿid among the leading masters of the age.",
+          "sourceType": "Contemporary Sufi Treatise"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Fritz Meier",
+          "publication": "Brill",
+          "title": "Abu Saʿid-i Abu l-Hayr (357–440/967–1049): Wirklichkeit und Legende",
+          "year": "1976"
+        },
+        {
+          "author": "Reynold A. Nicholson",
+          "publication": "Cambridge University Press",
+          "title": "Studies in Islamic Mysticism (Chapter 1: Abu Sa'id ibn Abi 'l-Khayr)",
+          "year": "1921"
+        },
+        {
+          "author": "Terry Graham",
+          "publication": "Oneworld (in The Heritage of Sufism, vol. 1, ed. Leonard Lewisohn)",
+          "title": "Abu Saʿid ibn Abi'l-Khayr and the School of Khurasan",
+          "year": "1999"
+        }
+      ],
+      "spiritualPractices": [
+        "Communal musical audition (samaʿ) featuring Persian mystical poetry to kindle spiritual ecstasy (wajd).",
+        "Adherence to his ten-point khanaqah rule: ritual purity, congregational prayer, tahajjud vigil, dawn forgiveness prayer, collective Qur'an recitation, silence between dawn prayer and sunrise, constant dhikr, welcoming the needy, eating together, and resting only with permission."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary biographical attestation in Asrar al-Tawhid",
+          "name": "Shaykh Abu al-Fadl Muhammad ibn al-Hasan al-Sarakhsi",
+          "relationship": "Primary spiritual guide in Sarakhs who directed his dhikr retreats and early ascetic training",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary biographical attestation in Asrar al-Tawhid",
+          "name": "Abu ʿAbd al-Rahman al-Sulami",
+          "relationship": "Invested Abu Saʿid with the Sufi khirqa in Nishapur after Abu al-Fadl al-Sarakhsi's passing",
+          "slug": "abu-abd-al-rahman-al-sulami"
+        },
+        {
+          "evidenceType": "Primary biographical attestation in Asrar al-Tawhid",
+          "name": "Abu al-ʿAbbas Ahmad al-Qassab al-Amuli",
+          "relationship": "Master in Amul (Tabaristan) with whom Abu Saʿid spent a year and received a second khirqa investiture",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Al-Junayd al-Baghdadi -> Abu Bakr al-Shibli -> Abu Nasr al-Sarraj -> Abu al-Fadl al-Sarakhsi -> Abu Saʿid ibn Abi al-Khayr",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Baghdad-Sarakhs Khurasani Chain"
+        },
+        {
+          "chainSummary": "Abu ʿUthman al-Hiri -> Ismaʿil ibn Nujayd -> Abu ʿAbd al-Rahman al-Sulami -> Abu Saʿid ibn Abi al-Khayr",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Nishapuri Khirqa Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Sultan-i Tariqat",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Architect of the ten-point khanaqah rule and master bridging classical Baghdad-Nishapur lineages to Persian institutional Sufism.",
+        "isDisputed": false,
+        "role": "Khanaqah Legislator & Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu Saʿid ibn Abi al-Khayr",
+    "originalScriptName": "أبو سعيد فضل الله بن أبي الخير الميهني",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Muhammad ibn Munawwar, Asrar al-Tawhid",
+      "Jamal al-Din Abu Rawh, Halat wa Sukhanan-i Shaykh Abu Saʿid",
+      "ʿAli al-Hujwiri, Kashf al-Mahjub"
+    ],
+    "regionSlug": "nishapur",
+    "residenceCenters": [
+      "Mayhana",
+      "Nishapur",
+      "Merv",
+      "Sarakhs",
+      "Amul"
+    ],
+    "shortSummary": "Khurasani spiritual master who codified ten foundational khanaqah rules and popularized Persian mystical quatrains in samaʿ.",
+    "slug": "abu-said-abi-al-khayr",
+    "teachingCenters": [
+      "Mayhana",
+      "Nishapur"
+    ],
+    "themes": [
+      "khanaqah-ribat-institutions",
+      "sama-sacred-music",
+      "poetry-artistic-expression",
+      "adab-spiritual-etiquette",
+      "divine-love-devotion"
+    ],
+    "transmissionNotes": [
+      "Guided in asceticism by Abu al-Fadl al-Sarakhsi in Sarakhs after Shafiʿi legal training.",
+      "Invested with the Sufi khirqa by al-Sulami in Nishapur and Abu al-ʿAbbas al-Qassab in Amul."
+    ],
+    "transmissionRoleLabel": "Codifier of Khanaqah Etiquette & Samaʿ Master",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Baba Tahir Hamadani",
+      "Baba Tahir-i ʿUryan"
+    ],
+    "archiveId": "SSC-MPA-0198",
+    "biography": "Baba Tahir ʿUryan (c. 1000–c. 1055) was a wandering mystic of Hamadan renowned for poignant Persian dialect quatrains (do-baytis) of spiritual exile and a concise collection of Arabic gnostic aphorisms.",
+    "birthPlace": "Hamadan region, Jibal (Western Iran)",
+    "birthYear": 1000,
+    "birthYearApprox": true,
+    "burialLocation": "Hamadan, Iran",
+    "chronologyNote": "Exact birth and death dates undocumented; historically anchored by his recorded encounter with Seljuq Sultan Tughril Beg in Hamadan c. 447–450 AH (1055–1058 CE).",
+    "civilizationalImpacts": [
+      "Pioneered the hazaj-meter dialect do-bayti as an enduring medium of Persian folk mysticism.",
+      "Bridged wandering dervish piety and learned Arabic philosophical Sufism in western Iran."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1055,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Burning spiritual exile and ardent Divine love",
+      "Tajrid (radical detachment from worldly ties)",
+      "Maʿrifa and experiential certainty in aphoristic form"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Traditional Corpus with Authentic Core",
+          "genre": "Vernacular Mystical Poetry (Do-bayti / Fahlawiyyat)",
+          "note": "Lyrical quatrains in a western Iranian dialect composed in the hazaj-i musaddas meter, expanded in later manuscript anthologies.",
+          "originalTitle": "دوبیتی‌های باباطاهر",
+          "title": "Do-baytiha (Mystical Quatrains)"
+        },
+        {
+          "attributionStatus": "Classical Attribution (Commented in 12th c.)",
+          "genre": "Arabic Mystical Aphorisms",
+          "note": "Over three hundred concise Arabic maxims arranged into chapters on knowledge, gnosis, love, ecstasy, and tawhid.",
+          "originalTitle": "الكلمات القصار (إشارات بابا طاهر)",
+          "title": "Al-Kalimat al-Qisar (Isharat)"
+        }
+      ],
+      "civilizationalInfluence": "Baba Tahir became the beloved voice of heartfelt, unadorned Persian folk mysticism. His hazaj-meter do-baytis entered the living musical repertoire of Iran across social strata and devotional traditions, while his Arabic aphorisms nourished the Hamadani mystical school that produced ʿAyn al-Qudat al-Hamadani.",
+      "contemporaryRelevance": "His verses remain staples of traditional Persian classical music (radif) and devotional singing, cherished for expressing existential vulnerability, poverty of spirit, and longing for the Transcendent without scholastic artifice.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate whether the unpretentious dialect poet of the Do-baytiha and the learned Arabic aphorist of al-Kalimat al-Qisar represent two facets of the same eleventh-century Hamadani mystic or a conflation of traditions, though Vladimir Minorsky and Nasrollah Pourjavady show early twelfth-century Hamadani Sufi engagement with his Arabic maxims.",
+        "historicalEvidence": "Earliest firm chronicle evidence is Muhammad ibn ʿAli al-Rawandi's Rahat al-Sudur (completed 1202), recounting Baba Tahir's meeting in Hamadan with Sultan Tughril Beg (c. 1055–1058), complemented by twelfth-century Arabic commentary manuscripts (Sharh Kalimat Baba Tahir) linked to the circle of ʿAyn al-Qudat al-Hamadani (d. 1131).",
+        "philosophicalCommentary": "Al-Kalimat al-Qisar systematically distills classical Sufi epistemology—defining gnosis (maʿrifa), certainty (yaqin), audition (samaʿ), and love (mahabba)—demonstrating deep familiarity with the technical vocabulary of Junayd, Hallaj, and al-Sulami.",
+        "traditionalNarrative": "Portrayed in popular memory as a barefoot, half-clad 'wise fool' (majdhub) wandering Mount Alvand whose burning spiritual heat melted snow around him and whose broken ewer ring served as a reminder of royal justice to Sultan Tughril."
+      },
+      "extendedBiography": "Active in eleventh-century Hamadan, Baba Tahir ʿUryan ('the Naked,' denoting radical detachment from worldly possessions) lived as a wandering ascetic. His earliest historical notice appears in al-Rawandi's Rahat al-Sudur (1202), which recounts the Seljuq sultan Tughril Beg visiting Hamadan around 1055, dismounting respectfully before Baba Tahir, and receiving his admonition to rule with justice.\n\nBaba Tahir holds a foundational place in Persian mystical literature for his poignant quatrains (do-baytis) in a local western Iranian dialect and hazaj meter, voicing spiritual homelessness and ardent longing for God. Alongside his vernacular lyrics, concise Arabic aphorisms on gnosis and ecstasy (al-Kalimat al-Qisar) circulated under his name in learned Sufi circles.",
+      "historicalControversies": "Because his vernacular quatrains circulated orally before appearing in fifteenth-century and later anthologies, philologists carefully sift early fahlawiyyat dialect verses from later folkloric accretions; separately, Ahl-i Haqq (Yarsan) communities later incorporated him into their sacred cosmology alongside his mainstream Sunni-Sufi veneration.",
+      "majorTeachings": [
+        "Radical poverty and stripping away of worldly attachments (ʿuryani / tajrid) free the heart for unmediated devotion to God.",
+        "Temporal rulers stand accountable directly before the Qur'anic command of justice and beneficence (Q 16:90), as Baba Tahir reminded Tughril Beg.",
+        "Experiential gnosis (maʿrifa) consumes self-will in the fire of longing until only the Beloved remains as witness and witnessed."
+      ],
+      "manuscriptsTextualHeritage": "Early manuscripts of the commentary on his Arabic aphorisms (Sharh-i Kalimat-i Baba Tahir, often attributed to ʿAyn al-Qudat al-Hamadani or a close contemporary) date from the twelfth to fourteenth centuries; his dialect do-baytis survive in scattered medieval safinas and expanded early modern diwans.",
+      "philosophicalContributions": [
+        "Demonstrated that regional non-courtly Iranian dialects (fahlawiyyat) could convey profound metaphysical yearning with direct emotional immediacy.",
+        "Synthesized ecstatic love mysticism and sober epistemic definitions in concise Arabic aphorisms that bridged eleventh-century Sufism to ʿAyn al-Qudat's thought."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad ibn ʿAli al-Rawandi, Rahat al-Sudur wa-Ayat al-Surur, ed. Muhammad Iqbal (London: Luzac / Gibb Memorial Series, 1921), pp. 98–99.",
+          "note": "Earliest historical chronicle describing Baba Tahir's encounter with Seljuq Sultan Tughril Beg in Hamadan.",
+          "sourceType": "Classical Historical Chronicle"
+        },
+        {
+          "citation": "Name-yi Parsi / Sharh-i Kalimat-i Baba Tahir, ed. Javad Maqsud (Tehran: Anjuman-i Athar-i Milli, 1975).",
+          "note": "Critical edition of Baba Tahir's Arabic aphorisms and their early twelfth-century commentary.",
+          "sourceType": "Authored Primary Text & Commentary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "L. P. Elwell-Sutton",
+          "publication": "Encyclopaedia Iranica (vol. 3, pp. 296–297)",
+          "title": "Baba Taher ʿOryan",
+          "year": "1988"
+        },
+        {
+          "author": "Vladimir Minorsky",
+          "publication": "Encyclopaedia of Islam (2nd ed., vol. 1, pp. 839–840)",
+          "title": "Baba Tahir",
+          "year": "1960"
+        },
+        {
+          "author": "J. T. P. de Bruijn",
+          "publication": "I.B. Tauris",
+          "title": "Persian Sufi Poetry: An Introduction to the Mystical Use of Classical Persian Poems (pp. 13–16)",
+          "year": "1997"
+        }
+      ],
+      "spiritualPractices": [
+        "Wandering ascetic detachment (tajrid) and solitary vigils in the mountain environs of Hamadan.",
+        "Chanted recitation of vernacular hazaj quatrains expressing repentance, humility, and love-longing."
+      ],
+      "spiritualTeachers": [],
+      "transmissionChains": [
+        {
+          "chainSummary": "Baba Tahir ʿUryan of Hamadan -> Hamadani Mystical Circle (Baraka & Aphorism Commentary Tradition) -> ʿAyn al-Qudat al-Hamadani",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Hamadani Ecstatic & Aphoristic Heritage"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Baba-yi Hamadan",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Independent eleventh-century Hamadani dervish-poet and aphorist whose legacy fed into western Iranian mystical circles prior to formal tariqa consolidation.",
+        "isDisputed": false,
+        "role": "Independent Dervish-Poet & Aphorist",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Baba Tahir ʿUryan",
+    "originalScriptName": "بابا طاهر عريان الهمداني",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Do-baytiha (Vernacular Persian Mystical Quatrains)",
+      "Al-Kalimat al-Qisar (Arabic Mystical Aphorisms)",
+      "Muhammad al-Rawandi, Rahat al-Sudur"
+    ],
+    "regionSlug": "hamadan-rayy",
+    "residenceCenters": [
+      "Hamadan"
+    ],
+    "shortSummary": "Eleventh-century dervish-poet of Hamadan celebrated for his vernacular Persian do-bayti quatrains of ardent mystical longing.",
+    "slug": "baba-tahir-uryan",
+    "teachingCenters": [
+      "Hamadan"
+    ],
+    "themes": [
+      "vernacular-mystical-literature",
+      "poetry-artistic-expression",
+      "divine-love-devotion",
+      "asceticism-renunciation",
+      "marifah-gnosis"
+    ],
+    "transmissionNotes": [
+      "Documented in Rawandi's Rahat al-Sudur meeting Seljuq Sultan Tughril Beg in Hamadan.",
+      "Arabic aphorisms (al-Kalimat al-Qisar) elicited a commentary attributed to ʿAyn al-Qudat."
+    ],
+    "transmissionRoleLabel": "Pioneer of Vernacular Persian Mystical Quatrains",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

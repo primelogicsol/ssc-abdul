@@ -1,0 +1,1311 @@
+[
+  {
+    "alternateNames": [
+      "Yusuf al-Makassari",
+      "Shaykh Yusuf Taj al-Khalwati al-Maqassari",
+      "Tuanta Salamaka ri Gowa",
+      "Abadin Tadia Tjoessoep"
+    ],
+    "archiveId": "SSC-MPA-0473",
+    "biography": "Born in Gowa, Sulawesi, Shaykh Yusuf studied across Yemen, the Haramayn, and Damascus before serving as mufti of Banten. Exiled by the Dutch VOC to Ceylon and the Cape, he established South African Islam.",
+    "birthPlace": "Gowa (Makassar), South Sulawesi",
+    "birthYear": 1626,
+    "birthYearApprox": false,
+    "burialLocation": "Kramat at Macassar (Faure), Cape Town, South Africa, and Lakiung, Gowa, South Sulawesi",
+    "chronologyNote": "Born 1626 CE in Gowa; departed for Arabia 1644; mufti in Banten c. 1670-1683; exiled to Ceylon 1684 and Cape of Good Hope 1694; died 23 May 1699.",
+    "civilizationalImpacts": [
+      "Founded the earliest organized Muslim spiritual community at the Cape of Good Hope under Dutch exile.",
+      "Established the Khalwatiyya-Yusufiyya lineage across South Sulawesi and the western Malay Archipelago.",
+      "Synthesized Akbari metaphysics and legal orthopraxy across Arabic, Bugis, and Makassarese treatises."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1699,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Harmony of Sharia and Haqiqah",
+      "Wahdat al-wujud within prophetic bounds",
+      "Al-Insan al-Kamil (The Perfect Human)",
+      "Silent and vocal dhikr disciplines"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph & Manuscript Consensus",
+          "genre": "Mystical Treatise",
+          "note": "Arabic treatise on divine gnosis, prophetic orthopraxy, and Sufi cosmology.",
+          "originalTitle": "زبدة الأسرار في تحقيق بعض مشارف الأخيار",
+          "title": "Zubdat al-Asrar fi Tahqiq Ba'd Masharib al-Akhyar"
+        },
+        {
+          "attributionStatus": "Autograph & Manuscript Consensus",
+          "genre": "Mystical Epistle",
+          "note": "Composed during his exile in Ceylon (Sri Lanka) for archipelago pilgrims and disciples.",
+          "originalTitle": "النفحة السيلانية في المنحة الرحمانية",
+          "title": "Al-Nafhat al-Saylaniyya fi al-Minhat al-Rahmaniyya"
+        },
+        {
+          "attributionStatus": "Manuscript Consensus",
+          "genre": "Sufi Manual",
+          "note": "Concise guide on multiple Sufi affiliations, litanies, and initiatic chains.",
+          "originalTitle": "سفينة النجاة",
+          "title": "Safinat al-Najah"
+        }
+      ],
+      "civilizationalInfluence": "Shaykh Yusuf bridged seventeenth-century Levantine and Hijazi Sufi reformism with the Indian Ocean world. In Banten and South Sulawesi, his Khalwatiyya-Yusufiyya lineage became an enduring spiritual order, while his forced exile to Ceylon and the Cape of Good Hope laid the institutional and devotional foundation of Islam in South Africa.",
+      "contemporaryRelevance": "Honored as a National Hero in both Indonesia and South Africa, Shaykh Yusuf exemplifies transoceanic Islamic scholarship, ethical resilience under colonial displacement, and the synthesis of legal observance with contemplative metaphysics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Manuscript & Tabaqat Attestation",
+          "name": "Abu al-Fath 'Abd al-Basir al-Darir (Tuan Rappang)",
+          "relationship": "Principal khalifa who transmitted the Khalwatiyya-Yusufiyya back to South Sulawesi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Archival Attestation",
+          "name": "Sultan Ageng Tirtayasa of Banten",
+          "relationship": "Royal patron, disciple, and anti-VOC ally in the Sultanate of Banten",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Dutch VOC records and Sulawesi chronicles differ on whether his bodily remains were repatriated to Gowa in 1705 or remained buried at Faure near Cape Town, resulting in venerated shrines in both regions.",
+        "historicalEvidence": "Extant Arabic manuscripts in Jakarta, Leiden, and Berlin bearing colophons from Banten and Ceylon, alongside Dutch East India Company (VOC) diplomatic and exile records, document his career, capture, and banishment.",
+        "philosophicalCommentary": "His treatises interpret Ibn 'Arabi's ontology through Ibrahim al-Kurani's Medinan synthesis, balancing divine immanence (tashbih) and transcendence (tanzih) so mystical realization reinforces strict adherence to the Sharia.",
+        "traditionalNarrative": "Makassarese lontara chronicles and Cape Muslim hagiographies revere him as Tuanta Salamaka ('Our Gracious Master who Grants Safety') and recount miraculous karamat during his oceanic voyages and exile."
+      },
+      "extendedBiography": "Born in Gowa, South Sulawesi, Yusuf al-Makassari departed in 1644 for decades of study in Yemen, the Haramayn, and Damascus. He received Naqshbandi and Shattari initiations from Ibrahim al-Kurani in Medina and Khalwati authorization from Ayyub al-Khalwati in Damascus, earning the title Taj al-Khalwati. Returning around 1670, he served as chief mufti and preceptor to Sultan Ageng Tirtayasa of Banten.\\n\\nAfter resisting Dutch East India Company expansion, Yusuf was captured in 1683 and exiled to Ceylon in 1684, composing Arabic treatises such as Al-Nafhat al-Saylaniyya. Transferred to the Cape of Good Hope in 1694 to sever his archipelago networks, he settled at Zandvliet near Cape Town, where his retinue formed the foundational Muslim community of South Africa.",
+      "historicalControversies": "While Shaykh Yusuf repudiated antinomian readings of wahdat al-wujud, his leadership in Sultan Ageng Tirtayasa's resistance against Dutch hegemony led VOC authorities to treat his pilgrim networks in Ceylon as a security threat, prompting his secondary banishment to southern Africa.",
+      "majorTeachings": [
+        "Inseparability of outward prophetic law (Sharia) and inward spiritual realization (Haqiqah).",
+        "Balanced affirmation of divine transcendence (tanzih) alongside divine self-disclosure (tajalli) to prevent antinomianism.",
+        "Graduated purification of the heart through perpetual remembrance of God (dhikr) matched to the disciple's capacity."
+      ],
+      "manuscriptsTextualHeritage": "Over twenty Arabic treatises by Shaykh Yusuf survive in Jakarta National Library codices (notably MSS A 101 and A 108) and Leiden University Library collections, alongside Bugis and Makassarese lontara transmissions in South Sulawesi.",
+      "philosophicalContributions": [
+        "Transmitted Ibrahim al-Kurani's Medinan reconciliation of Akbari ontology and Ash'ari theology into the Indian Ocean world.",
+        "Defined al-Insan al-Kamil through realized servanthood ('ubudiyya) rather than ontological fusion (ittihad) or incarnation (hulul)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Jakarta National Library MS A 101 & MS A 108 (Arabic treatises of Shaykh Yusuf al-Makassari, including Zubdat al-Asrar and Al-Nafhat al-Saylaniyya).",
+          "note": "Primary manuscript witnesses of his Banten and Ceylon writings.",
+          "sourceType": "Manuscript Codex"
+        },
+        {
+          "citation": "Dutch East India Company (VOC) Dagregisters of Batavia and Cape archival dispatches (1683-1699).",
+          "note": "Contemporary colonial records of his surrender, Ceylon detention, and Zandvliet exile.",
+          "sourceType": "Archival Record"
+        },
+        {
+          "citation": "Lontara Riwaya'na Tuanta Salamaka ri Gowa (Makassarese biographical chronicle).",
+          "note": "Indigenous South Sulawesi historical and hagiographical chronicle.",
+          "sourceType": "Regional Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Azyumardi Azra",
+          "publication": "University of Hawai'i Press",
+          "title": "The Origins of Islamic Reformism in Southeast Asia: Networks of Malay-Indonesian and Middle Eastern 'Ulama' in the Seventeenth and Eighteenth Centuries",
+          "year": "2004"
+        },
+        {
+          "author": "Suleman Essop Dangor",
+          "publication": "Iqra Publishers",
+          "title": "Shaykh Yusuf of Makasar",
+          "year": "1994"
+        },
+        {
+          "author": "Martin van Bruinessen",
+          "publication": "Archipel",
+          "title": "The Tariqa Khalwatiyya in South Celebes",
+          "year": "1991"
+        }
+      ],
+      "spiritualPractices": [
+        "Progression from vocal negation-affirmation dhikr (La ilaha illa Allah) to silent remembrance of Allah-Allah and Huwa-Huwa.",
+        "Breath discipline, meditative vigilance (muraqabah), and spiritual retreat (khalwah) under Khalwati-Naqshbandi guidance."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autograph Silsila & Manuscript Attestation",
+          "name": "Ibrahim al-Kurani",
+          "relationship": "Medinan master who conferred Shattari and Naqshbandi authorizations and Akbari training",
+          "slug": "ibrahim-al-kurani"
+        },
+        {
+          "evidenceType": "Autograph Silsila & Manuscript Attestation",
+          "name": "Ayyub ibn Ahmad al-Khalwati",
+          "relationship": "Damascene shaykh who initiated him into the Khalwatiyya and bestowed the title Taj al-Khalwati",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autograph Silsila Attestation",
+          "name": "Muhammad ibn 'Abd al-Baqi al-Mizjaji",
+          "relationship": "Yemeni Naqshbandi master in Zabid who initiated him into the Naqshbandiyya",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ayyub al-Khalwati (Damascus) -> Shaykh Yusuf al-Makassari -> Abu al-Fath 'Abd al-Basir al-Darir -> Khalwatiyya-Yusufiyya masters of South Sulawesi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khalwatiyya (Khalwatiyya-Yusufiyya)"
+        },
+        {
+          "chainSummary": "Ahmad al-Qushashi -> Ibrahim al-Kurani (Medina) -> Shaykh Yusuf al-Makassari (Banten, Ceylon, and Cape networks).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shattariyya & Naqshbandiyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Taj al-Khalwati",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated in Damascus by Ayyub al-Khalwati; eponym of the Khalwatiyya-Yusufiyya branch in Sulawesi.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "khalwatiyya"
+      },
+      {
+        "affiliationNote": "Received Naqshbandi authorizations in Yemen from Muhammad al-Mizjaji and in Medina from Ibrahim al-Kurani.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Initiated in Medina by Ibrahim al-Kurani and transmitted Shattari dhikr formulas in Safinat al-Najah.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "shattariyya"
+      }
+    ],
+    "name": "Shaykh Yusuf al-Makassari (Taj al-Khalwati)",
+    "originalScriptName": "الشيخ يوسف المكاساري تاج الخلوتي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Zubdat al-Asrar fi Tahqiq Ba'd Masharib al-Akhyar",
+      "Al-Nafhat al-Saylaniyya fi al-Minhat al-Rahmaniyya",
+      "Safinat al-Najah (treatise on Sufi orders and dhikr)"
+    ],
+    "regionSlug": "java-malay-archipelago",
+    "residenceCenters": [
+      "Gowa (Makassar)",
+      "Mecca & Medina",
+      "Damascus",
+      "Banten",
+      "Ceylon (Sri Lanka)",
+      "Cape Town (Zandvliet)"
+    ],
+    "shortSummary": "Makassarese Khalwati, Naqshbandi, and Shattari master who harmonized Sharia with Sufism and carried Islam to Cape Town in exile.",
+    "slug": "yusuf-al-makassari",
+    "teachingCenters": [
+      "Banten",
+      "Ceylon (Sri Lanka)",
+      "Cape Town (Macassar)"
+    ],
+    "themes": [
+      "unity-of-being",
+      "al-insan-al-kamil",
+      "contemplation-dhikr",
+      "political-mysticism",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Khalwatiyya in Damascus by Ayyub al-Khalwati as Taj al-Khalwati.",
+      "Received Naqshbandi and Shattari authorizations from Ibrahim al-Kurani in Medina."
+    ],
+    "transmissionRoleLabel": "Transoceanic Khalwati-Naqshbandi Reformer & Founder of Cape Muslim Spirituality",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abdus Samad al-Palimbani",
+      "'Abd al-Samad ibn 'Abd Allah al-Jawi al-Palimbani",
+      "Shaykh 'Abd al-Samad Palembang"
+    ],
+    "archiveId": "SSC-MPA-0474",
+    "biography": "Born in Palembang and active in Mecca, 'Abd al-Samad al-Palimbani was a senior Jawi disciple of Muhammad al-Samman who synthesized Ghazalian ethics and Akbari metaphysics in classical Malay prose.",
+    "birthPlace": "Palembang, South Sumatra",
+    "birthYear": 1704,
+    "birthYearApprox": true,
+    "burialLocation": "Ta'if, Hijaz (or Kedah-Patani borderlands in regional tradition)",
+    "chronologyNote": "Born c. 1704 CE in Palembang; settled in the Haramayn by the late 1730s; completed Siyar al-Salikin in Ta'if in 1788; died c. 1789 CE.",
+    "civilizationalImpacts": [
+      "Authored Siyar al-Salikin and Hidayat al-Salikin, standardizing Ghazalian Sufism in Malay madrasas.",
+      "Harmonized Ibn 'Arabi's graded ontology with Shafi'i-Ash'ari orthodoxy for Southeast Asian readers.",
+      "Spread the Sammaniyya order from Medina to Palembang, Aceh, Kedah, and South Kalimantan."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      }
+    ],
+    "deathYear": 1789,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Ghazalian purification of the heart",
+      "Seven grades of being (Martabat Tujuh)",
+      "Integration of fiqh and tasawwuf",
+      "Graduated mystical pedagogy"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph & Print Consensus",
+          "genre": "Sufi Compendium",
+          "note": "Four-volume Malay adaptation and expansion of Lubab Ihya' 'Ulum al-Din completed in Mecca and Ta'if (1779-1788).",
+          "originalTitle": "سير السالكين إلى عبادة رب العالمين",
+          "title": "Siyar al-Salikin ila 'Ibadat Rabb al-'Alamin"
+        },
+        {
+          "attributionStatus": "Autograph & Print Consensus",
+          "genre": "Ethical-Mystical Manual",
+          "note": "Malay adaptation and expansion of al-Ghazali's Bidayat al-Hidaya completed in Mecca in 1778.",
+          "originalTitle": "هداية السالكين في سلوك مسلك المتقين",
+          "title": "Hidayat al-Salikin fi Suluk Maslak al-Muttaqin"
+        },
+        {
+          "attributionStatus": "Manuscript Consensus",
+          "genre": "Theological-Legal Treatise",
+          "note": "Arabic treatise on ethical-spiritual steadfastness and defense of Muslim polities against colonial incursion.",
+          "originalTitle": "نصيحة المسلمين وتذكرة المؤمنين",
+          "title": "Nasihat al-Muslimin wa Tadhkirat al-Mu'minin"
+        }
+      ],
+      "civilizationalInfluence": "'Abd al-Samad al-Palimbani reoriented Malay-Indonesian Sufism toward an integrated synthesis of Ghazalian moral psychology and Sammani-Khalwati initiatic practice. Printed across Mecca, Cairo, Bombay, and Singapore, Siyar al-Salikin and Hidayat al-Salikin remain core texts in pondok and pesantren curricula throughout Southeast Asia.",
+      "contemporaryRelevance": "His three-tier syllabus—guiding students from ritual obedience through character purification to advanced metaphysical gnosis—continues to anchor ethical instruction in traditional Malay and Indonesian Islamic seminaries.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical & Silsila Attestation",
+          "name": "Dawud ibn 'Abdullah al-Fatani",
+          "relationship": "Younger Patani scholar in Mecca trained within al-Palimbani's Jawi circle",
+          "slug": "dawud-ibn-abdullah-al-fatani"
+        },
+        {
+          "evidenceType": "Historical & Manuscript Attestation",
+          "name": "Muhammad Muhyi al-Din ibn Shihab al-Din al-Palimbani",
+          "relationship": "Palembang disciple who transmitted the Sammaniyya to the Sultanate of Palembang",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Arabic biographical dictionaries place his death in Arabia shortly after finishing Siyar al-Salikin in 1788-1789, whereas Kedah-Patani local traditions claim he returned to the Malay Peninsula and died around 1828-1832.",
+        "historicalEvidence": "Dated colophons of Zuhrah al-Murid (1764), Hidayat al-Salikin (1778), and Siyar al-Salikin (1788), Dutch interception in 1772 of his Arabic letters to Javanese princes, and Arabic tabaqat notices establish his career.",
+        "philosophicalCommentary": "In volume three of Siyar al-Salikin, al-Palimbani grades Sufi literature by spiritual maturity, reserving works on wahdat al-wujud and the Seven Grades (Martabat Tujuh) for advanced initiates firmly grounded in Sharia.",
+        "traditionalNarrative": "Palembang and Kedah traditions revere him as the saintly patron who dispatched the Ratib Samman to the Palembang sultanate and inspired anti-colonial defense across Sumatra and the Malay Peninsula."
+      },
+      "extendedBiography": "Born in Palembang, South Sumatra, and educated in Kedah before settling in Mecca and Ta'if, 'Abd al-Samad al-Palimbani led the eighteenth-century Jawi scholarly circle in the Haramayn. Initiated in Medina by Muhammad ibn 'Abd al-Karim al-Samman and trained under scholars such as Siddiq ibn 'Umar Khan, he served as the primary conduit of the Sammaniyya order to Southeast Asian pilgrims.\\n\\nIn Hidayat al-Salikin (1778) and his four-volume Siyar al-Salikin (1779-1788), he adapted al-Ghazali's Bidayat al-Hidaya and Lubab Ihya' 'Ulum al-Din into classical Malay while grading Sufi texts from basic ethics to Akbari metaphysics. His Arabic treatise Nasihat al-Muslimin also shaped religious resistance literature in Aceh, Palembang, and Java.",
+      "historicalControversies": "In 1772 Dutch VOC authorities intercepted Arabic letters sent by al-Palimbani from Mecca to Javanese courts in Mataram praising pious rule, underscoring colonial alarm over Haramayn Sufi networks. Later reformists also debated his qualified endorsement of seventeenth-century Acehnese Martabat Tujuh metaphysics for advanced gnostics.",
+      "majorTeachings": [
+        "Threefold gradation of mystical instruction for beginners (mubtadi'), intermediates (mutawassit), and adepts (muntahi).",
+        "Purification of the heart (tazkiyat al-nafs) from ostentation and pride through al-Ghazali's therapeutic ethics.",
+        "Reconciliation of Ash'ari creed with experiential realization of divine unity in acts, attributes, and essence."
+      ],
+      "manuscriptsTextualHeritage": "Eighteenth- and nineteenth-century Jawi manuscripts of Siyar al-Salikin, Hidayat al-Salikin, and Ratib 'Abd al-Samad survive in Jakarta, Leiden, and Kuala Lumpur, followed by widely circulated nineteenth-century Meccan, Cairo, and Singapore printings.",
+      "philosophicalContributions": [
+        "Defused earlier Acehnese polemics over wahdat al-wujud by embedding the Seven Grades of Being inside a Ghazalian legal-ethical framework.",
+        "Forged a precise classical Malay philosophical vocabulary for Arabic spiritual psychology and Akbari ontology."
+      ],
+      "primarySources": [
+        {
+          "citation": "'Abd al-Samad al-Palimbani, Siyar al-Salikin ila 'Ibadat Rabb al-'Alamin (early Mecca/Cairo printings and Jakarta National Library MSS).",
+          "note": "Contains dated authorial colophons, teacher lists, and graded Sufi bibliography.",
+          "sourceType": "Authored Text & Colophon"
+        },
+        {
+          "citation": "'Abd al-Razzaq al-Baytar, Hilyat al-Bashar fi Tarikh al-Qarn al-Thalith 'Ashar (Damascus).",
+          "note": "Arabic biographical dictionary recording his scholarly life in the Hijaz.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        },
+        {
+          "citation": "VOC Archive (Nationaal Archief, The Hague), 1772 translations of Arabic letters from 'Abd al-Samad al-Palimbani to Javanese rulers.",
+          "note": "Contemporary archival record of his Haramayn correspondence.",
+          "sourceType": "Archival Record"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Azyumardi Azra",
+          "publication": "University of Hawai'i Press",
+          "title": "The Origins of Islamic Reformism in Southeast Asia: Networks of Malay-Indonesian and Middle Eastern 'Ulama' in the Seventeenth and Eighteenth Centuries",
+          "year": "2004"
+        },
+        {
+          "author": "G.W.J. Drewes",
+          "publication": "Brill",
+          "title": "'Abd al-Samad al-Palimbani (Encyclopaedia of Islam, Second Edition)",
+          "year": "1986"
+        },
+        {
+          "author": "Michael Francis Laffan",
+          "publication": "Princeton University Press",
+          "title": "The Makings of Indonesian Islam: Orientalism and the Narration of a Sufi Past",
+          "year": "2011"
+        }
+      ],
+      "spiritualPractices": [
+        "Congregational and individual performance of Sammani vocal dhikr and the Ratib Samman liturgy.",
+        "Daily self-examination (muhasabah) and devotional litanies structured on al-Ghazali's Bidayat al-Hidaya."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autograph Textual Attestation",
+          "name": "Muhammad ibn 'Abd al-Karim al-Samman",
+          "relationship": "Medinan founder of the Sammaniyya who appointed him khalifa for Jawi disciples",
+          "slug": "muhammad-ibn-abd-al-karim-al-samman"
+        },
+        {
+          "evidenceType": "Autograph Textual Attestation",
+          "name": "Siddiq ibn 'Umar Khan al-Madani",
+          "relationship": "Medinan Sammani scholar who taught him Akbari metaphysics and hadith",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autograph Textual Attestation",
+          "name": "Ahmad al-Damanhuri",
+          "relationship": "Azhari scholar from whom he received ijaza in religious sciences",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mustafa al-Bakri -> Muhammad ibn 'Abd al-Karim al-Samman (Medina) -> 'Abd al-Samad al-Palimbani -> Palembang, Kedah, and Nusantara Sammani circles.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Sammaniyya & Khalwatiyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Shaykh al-Jawi al-Palimbani",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Senior Jawi khalifa of Muhammad ibn 'Abd al-Karim al-Samman in Medina and Mecca.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "sammaniyya"
+      },
+      {
+        "affiliationNote": "Initiated into the Khalwatiyya-Bakriyya lineage through al-Samman in Medina.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "khalwatiyya"
+      }
+    ],
+    "name": "ʿAbd al-Samad al-Palimbani",
+    "originalScriptName": "عبد الصمد الفلمباني",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Siyar al-Salikin ila 'Ibadat Rabb al-'Alamin",
+      "Hidayat al-Salikin fi Suluk Maslak al-Muttaqin",
+      "Zuhrah al-Murid fi Bayan Kalimat al-Tawhid",
+      "Nasihat al-Muslimin wa Tadhkirat al-Mu'minin"
+    ],
+    "regionSlug": "aceh-sumatra",
+    "residenceCenters": [
+      "Palembang",
+      "Kedah",
+      "Mecca & Medina",
+      "Ta'if"
+    ],
+    "shortSummary": "Sumatran scholar in the Haramayn who adapted al-Ghazali's Sufi ethics into Malay and spread the Sammaniyya across Southeast Asia.",
+    "slug": "abd-al-samad-al-palimbani",
+    "teachingCenters": [
+      "Mecca",
+      "Ta'if"
+    ],
+    "themes": [
+      "tazkiyah-purification",
+      "jurisprudence-fiqh",
+      "vernacular-mystical-literature",
+      "unity-of-being",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Authorized as khalifa of the Sammaniyya and Khalwatiyya in Medina by Muhammad al-Samman.",
+      "Transmitted Jawi Sammani networks linking Palembang, Aceh, Kedah, and Borneo with Mecca."
+    ],
+    "transmissionRoleLabel": "Principal Malay-Jawi Transmitter of Ghazalian Ethics & Sammani Sufism",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Syekh Muhammad Arsyad al-Banjari",
+      "Datu Kalampayan",
+      "Tuan Haji Besar"
+    ],
+    "archiveId": "SSC-MPA-0475",
+    "biography": "Sent by the Banjar Sultanate to study for thirty years in Mecca and Medina, Muhammad Arshad al-Banjari returned to Martapura as a Sammani master and composed Sabil al-Muhtadin, a pillar of Malay fiqh.",
+    "birthPlace": "Lok Gabang, Martapura, South Kalimantan",
+    "birthYear": 1710,
+    "birthYearApprox": false,
+    "burialLocation": "Kalampayan, Astambul, Banjar Regency, South Kalimantan",
+    "chronologyNote": "Born March 1710 CE in Lok Gabang; studied in Mecca and Medina c. 1737-1772; returned to Martapura 1772; authored Sabil al-Muhtadin 1779-1781; died October 1812.",
+    "civilizationalImpacts": [
+      "Authored Sabil al-Muhtadin (1779-1781), the standard Malay Shafi'i manual across Borneo and Sumatra.",
+      "Reformed judicial administration and established the mufti office within the Sultanate of Banjar.",
+      "Embedded Sammani dhikr and orthodox Ash'ari-Ghazalian Sufism into South Kalimantan society."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1812,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Sharia compliance as basis of suluk",
+      "Sammani vocal dhikr and ratib",
+      "Critique of antinomian wujudiyya",
+      "Ash'ari creed and Shafi'i orthopraxy"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph & Print Consensus",
+          "genre": "Jurisprudential Compendium",
+          "note": "Two-volume Malay Shafi'i manual on ritual law commissioned by Sultan Tahmidullah II (1779-1781).",
+          "originalTitle": "سبيل المهتدين للتفقه في أمر الدين",
+          "title": "Sabil al-Muhtadin li-al-Tafaqquh fi Amr al-Din"
+        },
+        {
+          "attributionStatus": "Manuscript & Print Consensus",
+          "genre": "Theological Treatise",
+          "note": "Malay treatise clarifying Sunni faith, heresiography, and rejection of spirit-propitiation customs (1774).",
+          "originalTitle": "تحفة الراغبين في بيان حقيقة إيمان المؤمنين",
+          "title": "Tuhfat al-Raghibin fi Bayan Haqiqat Iman al-Mu'minin"
+        },
+        {
+          "attributionStatus": "Traditional Attribution & Manuscript Witness",
+          "genre": "Mystical Treatise",
+          "note": "Concise Malay exposition on divine gnosis (ma'rifah) and Sammani contemplative devotion.",
+          "originalTitle": "كنز المعرفة",
+          "title": "Kanz al-Ma'rifah"
+        }
+      ],
+      "civilizationalInfluence": "Muhammad Arshad al-Banjari transformed South Kalimantan into a major center of Malay-Islamic learning. His Dalam Pagar academy produced a multi-generational scholarly network across Borneo and Sumatra, while Sabil al-Muhtadin became a premier Shafi'i legal reference across maritime Southeast Asia.",
+      "contemporaryRelevance": "Venerated across Kalimantan as Datu Kalampayan, his integration of civic jurisprudence, agrarian community building around Dalam Pagar, and sober Sammani devotion remains central to Banjar Muslim identity.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Genealogical Attestation",
+          "name": "Shaykh 'Abd al-Wahhab Bugis",
+          "relationship": "Fellow Haramayn student, son-in-law, and senior co-teacher at Dalam Pagar",
+          "slug": null
+        },
+        {
+          "evidenceType": "Genealogical & Manuscript Attestation",
+          "name": "Mufti Jamal al-Din ibn Muhammad Arshad al-Banjari",
+          "relationship": "Son, disciple, and jurist in the Sultanate of Banjar",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars have debated whether Tuhfat al-Raghibin was authored solely by Muhammad Arshad al-Banjari or linked to 'Abd al-Samad al-Palimbani, though Banjar manuscripts dated 1188 AH (1774 CE) tie it closely to al-Banjari's Borneo reforms.",
+        "historicalEvidence": "Dated colophons of Sabil al-Muhtadin (1193-1195 AH / 1779-1781 CE), fatwa exchanges with Sulayman al-Kurdi, and Banjar royal land grants for Dalam Pagar firmly document his institutional career.",
+        "philosophicalCommentary": "Al-Banjari insisted that experiential gnosis (ma'rifah) remain bounded by Ash'ari theology and Shafi'i ritual law, rejecting pantheistic claims that collapse the ontological distinction between Creator and creation.",
+        "traditionalNarrative": "Banjar manaqib recount his verification of mosque qibla directions in Batavia during his 1772 return journey and celebrate his transformation of marshlands into thriving settlements at Dalam Pagar and Kalampayan."
+      },
+      "extendedBiography": "Born in Lok Gabang near Martapura, South Kalimantan, Muhammad Arshad al-Banjari received royal patronage from the Sultanate of Banjar to study in Mecca and Medina for over three decades. In the Haramayn he mastered Shafi'i jurisprudence under Sulayman al-Kurdi and took initiation into the Sammaniyya order from Muhammad ibn 'Abd al-Karim al-Samman alongside 'Abd al-Samad al-Palimbani.\\n\\nReturning to Banjar in 1772, he founded the Dalam Pagar scholarly enclave near Martapura, reformed the sultanate's Sharia courts, and wrote Sabil al-Muhtadin (1779-1781) for Sultan Tahmidullah II. Pairing rigorous Shafi'i fiqh with Sammani dhikr while curbing antinomian pantheistic currents, his lineage shaped Islamic scholarship across Kalimantan.",
+      "historicalControversies": "After returning to Banjar, al-Banjari opposed antinomian wujudiyya preachers—remembered in Banjar chronicles through the case of Haji Abdul Hamid Abulung—whose claims of unmediated divine-human identity led Sultan Tahmidullah II to suppress heterodox teaching alongside syncretic spirit-offering rituals.",
+      "majorTeachings": [
+        "Strict observance of Shafi'i ritual law as the indispensable foundation for authentic Sufi contemplation.",
+        "Defense of Sunni monotheism (tawhid) against both spirit-offering rituals and antinomian pantheism.",
+        "Cultivation of communal devotion through the Ratib Samman, vocal dhikr, and public legal education."
+      ],
+      "manuscriptsTextualHeritage": "Early Borneo manuscripts of Sabil al-Muhtadin, Luqtat al-'Ajlan, and Tuhfat al-Raghibin survive in Martapura family collections, Jakarta, and Leiden alongside his celebrated handwritten multi-volume Qur'an codex; Sabil al-Muhtadin was printed widely in Mecca, Cairo, and Istanbul.",
+      "philosophicalContributions": [
+        "Institutionalized Haramayn legal-mystical reformism in Borneo by uniting Sulayman al-Kurdi's Shafi'i fiqh with Muhammad al-Samman's contemplative path.",
+        "Formulated clear Malay theological criteria distinguishing orthodox Sufi ma'rifah from monistic heresy."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad Arshad al-Banjari, Sabil al-Muhtadin li-al-Tafaqquh fi Amr al-Din (Mecca: al-Matba'a al-Miriyya edition and Jakarta MSS).",
+          "note": "Contains authorial preface recording Sultan Tahmidullah II's commission and composition dates.",
+          "sourceType": "Authored Text & Colophon"
+        },
+        {
+          "citation": "Sulayman al-Kurdi, Fatawa al-Kurdi / Qurrat al-'Ayn bi-Fatawa 'Ulama' al-Haramayn.",
+          "note": "Preserves Medina legal responsa answering questions submitted by Muhammad Arshad al-Banjari regarding Banjar governance.",
+          "sourceType": "Fatwa Collection"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Azyumardi Azra",
+          "publication": "University of Hawai'i Press",
+          "title": "The Origins of Islamic Reformism in Southeast Asia: Networks of Malay-Indonesian and Middle Eastern 'Ulama' in the Seventeenth and Eighteenth Centuries",
+          "year": "2004"
+        },
+        {
+          "author": "Karel A. Steenbrink",
+          "publication": "Bulan Bintang",
+          "title": "Beberapa Aspek tentang Islam di Indonesia Abad ke-19",
+          "year": "1984"
+        },
+        {
+          "author": "Martin van Bruinessen",
+          "publication": "Mizan",
+          "title": "Kitab Kuning, Pesantren dan Tarekat: Tradisi-tradisi Islam di Indonesia",
+          "year": "1995"
+        }
+      ],
+      "spiritualPractices": [
+        "Congregational recitation of the Ratib Samman and rhythmic vocal dhikr inherited from Muhammad al-Samman.",
+        "Integration of fastidious ritual purity and canonical worship with inward presence of heart (hudur al-qalb)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Manuscript & Tabaqat Attestation",
+          "name": "Muhammad ibn 'Abd al-Karim al-Samman",
+          "relationship": "Medinan Sufi master who initiated him into the Sammaniyya tariqa",
+          "slug": "muhammad-ibn-abd-al-karim-al-samman"
+        },
+        {
+          "evidenceType": "Fatwa & Manuscript Attestation",
+          "name": "Sulayman al-Kurdi",
+          "relationship": "Chief Shafi'i jurist of Medina who trained him in fiqh and issued fatwas for Banjar",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Consensus",
+          "name": "'Ata' Allah ibn Ahmad al-Azhari al-Misri",
+          "relationship": "Scholar in Mecca under whom he studied exegesis and Shafi'i jurisprudence",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Muhammad ibn 'Abd al-Karim al-Samman (Medina) -> Shaykh Muhammad Arshad al-Banjari -> Dalam Pagar & Martapura Sammani lineages in Kalimantan.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Sammaniyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Datu Kalampayan",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated in Medina by Muhammad al-Samman; established the Sammaniyya across South Kalimantan.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "sammaniyya"
+      }
+    ],
+    "name": "Shaykh Muhammad Arshad al-Banjari",
+    "originalScriptName": "الشيخ محمد أرشد البنجري",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Sabil al-Muhtadin li-al-Tafaqquh fi Amr al-Din",
+      "Tuhfat al-Raghibin fi Bayan Haqiqat Iman al-Mu'minin",
+      "Kanz al-Ma'rifah (treatise on Sufi gnosis)"
+    ],
+    "regionSlug": "java-malay-archipelago",
+    "residenceCenters": [
+      "Martapura (Dalam Pagar)",
+      "Mecca & Medina"
+    ],
+    "shortSummary": "Bornean Shafi'i jurist and Sammani mystic whose Sabil al-Muhtadin anchored legal and contemplative Islam across Kalimantan.",
+    "slug": "muhammad-arshad-al-banjari",
+    "teachingCenters": [
+      "Martapura (Dalam Pagar)"
+    ],
+    "themes": [
+      "jurisprudence-fiqh",
+      "contemplation-dhikr",
+      "theology-kalam",
+      "education-knowledge-preservation",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Sammaniyya in Medina alongside al-Palimbani by Muhammad al-Samman.",
+      "Established the Dalam Pagar scholarly settlement in Martapura to train Bornean ulama."
+    ],
+    "transmissionRoleLabel": "Architect of Bornean Shafi'i-Sammani Orthopraxy & Dalam Pagar Scholarship",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Shaykh Da'ud bin 'Abd Allah al-Fatani",
+      "Tok Syeikh Daud Patani",
+      "Shaykh Dawud al-Jawi al-Fatani"
+    ],
+    "archiveId": "SSC-MPA-0476",
+    "biography": "Displaced from Patani during Siamese conflicts, Dawud ibn 'Abdullah al-Fatani settled in Mecca and Ta'if, authoring over sixty Malay treatises on fiqh, kalam, and Shattari-Sammani metaphysics.",
+    "birthPlace": "Kerisik, Patani (modern Southern Thailand)",
+    "birthYear": 1769,
+    "birthYearApprox": false,
+    "burialLocation": "Ta'if, Hijaz (near the shrine of 'Abdullah ibn 'Abbas)",
+    "chronologyNote": "Born 1769 CE in Kerisik, Patani; departed Patani late 1780s via Aceh to Mecca; wrote prolifically 1809-1843; died in Ta'if in July 1847.",
+    "civilizationalImpacts": [
+      "Produced the largest single-author Jawi-Malay corpus bridging Haramayn learning and pondok schools.",
+      "Clarified metaphysical vocabulary on divine unity and the Seven Grades in Al-Manhal al-Safi.",
+      "Sustained Patani scholarly identity in Mecca through translations, fatwas, and student endowments."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1847,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Martabat Tujuh (Seven Grades of Being)",
+      "Synthesis of Shattari and Ghazalian paths",
+      "Ash'ari creedal precision",
+      "Heart-centered dhikr and muraqabah"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph & Manuscript Consensus",
+          "genre": "Mystical Treatise",
+          "note": "Malay exposition of Sufi symbolic terminology, divine unity, and the Seven Grades of Being.",
+          "originalTitle": "المنهل الصافي في بيان رمز أهل الصوفي",
+          "title": "Al-Manhal al-Safi fi Bayan Ramz Ahl al-Sufi"
+        },
+        {
+          "attributionStatus": "Autograph & Print Consensus",
+          "genre": "Liturgical-Devotional Manual",
+          "note": "Completed in Mecca in 1827; integrates Shafi'i prayer jurisprudence with contemplative presence (khushu').",
+          "originalTitle": "منية المصلي",
+          "title": "Munyat al-Musalli"
+        },
+        {
+          "attributionStatus": "Autograph & Print Consensus",
+          "genre": "Theological Compendium",
+          "note": "Completed in 1817; authoritative Jawi treatise on Ash'ari creed and divine attributes.",
+          "originalTitle": "الدر الثمين في عقائد المؤمنين",
+          "title": "Al-Durr al-Thamin fi 'Aqa'id al-Mu'minin"
+        }
+      ],
+      "civilizationalInfluence": "Shaykh Dawud al-Fatani forged the textual backbone of the nineteenth-century pondok network across Patani, Kelantan, Terengganu, and Kedah. When Meccan and Cairo presses directed by Ahmad al-Fatani printed his corpus from the 1880s, his Jawi prose standardized Malay Islamic learning across the peninsula.",
+      "contemporaryRelevance": "Works such as Munyat al-Musalli, Furu' al-Masa'il, and Al-Manhal al-Safi remain living textbooks in traditional pondok seminaries across southern Thailand and Malaysia.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Manuscript Attestation",
+          "name": "Shaykh Ahmad Khatib al-Sambasi",
+          "relationship": "West Bornean scholar in Mecca who studied within Dawud al-Fatani's Jawi circle",
+          "slug": "ahmad-khatib-al-sambasi"
+        },
+        {
+          "evidenceType": "Genealogical & Manuscript Attestation",
+          "name": "Shaykh 'Abd al-Qadir ibn 'Abd al-Rahman al-Fatani",
+          "relationship": "Kinsman and Patani disciple in Mecca who copied and transmitted his writings",
+          "slug": null
+        },
+        {
+          "evidenceType": "Manuscript Attestation",
+          "name": "Shaykh Zayn al-'Abidin ibn Muhammad al-Fatani (Tuan Minal)",
+          "relationship": "Prominent Patani scholar formed within Shaykh Dawud's Meccan teaching network",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians debate whether Shaykh Dawud returned briefly to join the 1831-1832 Patani-Kedah campaign against Siam or supported displaced Patani communities exclusively from Mecca through scholarship and waqf patronage.",
+        "historicalEvidence": "Dozens of dated autograph and scribal colophons spanning 1809-1843 in Mecca and Ta'if, alongside Meccan residential endowments (waqf) for Patani students, securely anchor his biography.",
+        "philosophicalCommentary": "In Al-Manhal al-Safi, Shaykh Dawud explains Sufi symbolic expressions (ramz ahl al-sufi), showing that the Seven Grades of manifestation describe relational modes of divine self-disclosure without compromising God's indivisible Essence.",
+        "traditionalNarrative": "Patani pondok memory reveres him as a saintly scholar-exile in Ta'if whose pen preserved Patani's Islamic heritage following the fall of the Patani Sultanate."
+      },
+      "extendedBiography": "Born in Kerisik, Patani, Dawud ibn 'Abdullah al-Fatani departed amid late eighteenth-century Siamese-Patani wars, studying in Aceh before settling in Mecca and Ta'if. In the Haramayn he studied with Hijazi ulama and senior Jawi masters including 'Abd al-Samad al-Palimbani's circle, receiving authorizations in both the Shattariyya and Sammaniyya orders.\\n\\nLeading the Patani-Malay scholarly community in Mecca, Shaykh Dawud authored over sixty Jawi works across Shafi'i fiqh, Ash'ari theology, and tasawwuf. In Al-Manhal al-Safi, he articulated Shattari cosmology and the Seven Grades of Being within orthodox bounds, while his legal and devotional texts became core curricula in pondok schools across the Malay Peninsula.",
+      "historicalControversies": "Because condensed Sufi expressions on wahdat al-wujud periodically sparked legal censure or lay misunderstanding in the Malay world, Shaykh Dawud composed Al-Manhal al-Safi to clarify technical Sufi metaphors so jurists and initiates could uphold shared Sunni norms.",
+      "majorTeachings": [
+        "Mastery of Ash'ari creed (usul al-din) and Shafi'i law as essential prerequisites for metaphysical contemplation.",
+        "Presence of heart (hudur al-qalb) and reverent mindfulness as the inward reality of canonical prayer.",
+        "Orthodox interpretation of the Seven Grades of Being (Martabat Tujuh) preserving divine transcendence."
+      ],
+      "manuscriptsTextualHeritage": "Hundreds of Jawi manuscripts of Shaykh Dawud's sixty-plus treatises survive in Kuala Lumpur, Leiden, Mecca, and Patani collections, later systematically edited and printed in Mecca and Cairo by Shaykh Ahmad ibn Muhammad Zayn al-Fatani.",
+      "philosophicalContributions": [
+        "Unified Medinan Shattari ontology and Ghazalian-Sammani ethical mysticism within a single Malay madrasa syllabus.",
+        "Established rigorous Malay hermeneutics for Sufi symbolic terminology (ramz) to reconcile legal and mystical sciences."
+      ],
+      "primarySources": [
+        {
+          "citation": "Dawud ibn 'Abdullah al-Fatani, Al-Manhal al-Safi fi Bayan Ramz Ahl al-Sufi (Malay MSS in Kuala Lumpur and early Meccan printings).",
+          "note": "Primary treatise detailing his Shattari metaphysics and Sufi lexicon.",
+          "sourceType": "Authored Manuscript & Print"
+        },
+        {
+          "citation": "Dawud ibn 'Abdullah al-Fatani, Kaifiyyat Khatm al-Qur'an and silsila ijaza manuscripts in Patani collections.",
+          "note": "Documents his Shattari and Sammani chains of transmission in the Haramayn.",
+          "sourceType": "Initiatic Silsila Record"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Francis R. Bradley",
+          "publication": "University of Hawai'i Press",
+          "title": "Forging Islamic Power and Place: The Legacy of Shaykh Da'ud bin 'Abd Allah al-Fatani in Mecca and Southeast Asia",
+          "year": "2016"
+        },
+        {
+          "author": "Azyumardi Azra",
+          "publication": "University of Hawai'i Press",
+          "title": "The Origins of Islamic Reformism in Southeast Asia: Networks of Malay-Indonesian and Middle Eastern 'Ulama' in the Seventeenth and Eighteenth Centuries",
+          "year": "2004"
+        },
+        {
+          "author": "Virginia Matheson & M.B. Hooker",
+          "publication": "Journal of Southeast Asian Studies",
+          "title": "Jawi Literature in Patani: The Maintenance of an Islamic Tradition",
+          "year": "1988"
+        }
+      ],
+      "spiritualPractices": [
+        "Shattari dhikr formulas paired with meditative watchfulness (muraqabah) over the heart's subtle states.",
+        "Sammani litanies, prophetic invocations (salawat), and contemplative prayer discipline taught in Munyat al-Musalli."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Manuscript & Tabaqat Attestation",
+          "name": "Muhammad Salih ibn Ibrahim al-Ra'is",
+          "relationship": "Meccan Shafi'i mufti under whom he studied jurisprudence and Hijazi religious sciences",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Silsila Attestation",
+          "name": "'Abd al-Samad al-Palimbani",
+          "relationship": "Senior Jawi Sammani master in the Haramayn who transmitted Ghazalian-Sammani teachings",
+          "slug": "abd-al-samad-al-palimbani"
+        },
+        {
+          "evidenceType": "Silsila Attestation",
+          "name": "Muhammad As'ad",
+          "relationship": "Haramayn Shattari master recorded in Shaykh Dawud's Shattariyya chain of initiation",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ibrahim al-Kurani -> Tahir al-Kurani -> Hijazi Shattari masters -> Muhammad As'ad -> Shaykh Dawud ibn 'Abdullah al-Fatani -> Patani and Kelantan Shattari ulama.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shattariyya"
+        },
+        {
+          "chainSummary": "Muhammad ibn 'Abd al-Karim al-Samman -> 'Abd al-Samad al-Palimbani / Haramayn khalifas -> Shaykh Dawud al-Fatani.",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Sammaniyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Al-'Allama Shaykh Dawud al-Fatani",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Authorized Shattari master who expounded Shattari metaphysics in Al-Manhal al-Safi.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "shattariyya"
+      },
+      {
+        "affiliationNote": "Initiated into the Sammaniyya within the Haramayn Jawi scholarly circle.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "sammaniyya"
+      }
+    ],
+    "name": "Shaykh Dawud ibn ʿAbdullah al-Fatani",
+    "originalScriptName": "الشيخ داود بن عبد الله الفطاني",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Al-Manhal al-Safi fi Bayan Ramz Ahl al-Sufi",
+      "Munyat al-Musalli (Malay treatise on ritual prayer)",
+      "Al-Durr al-Thamin fi 'Aqa'id al-Mu'minin",
+      "Furu' al-Masa'il wa Usul al-Wasa'il"
+    ],
+    "regionSlug": "java-malay-archipelago",
+    "residenceCenters": [
+      "Patani (Kerisik)",
+      "Aceh",
+      "Mecca",
+      "Ta'if"
+    ],
+    "shortSummary": "Patani scholar in Mecca and Shattari-Sammani master who forged the premier nineteenth-century Jawi-Malay religious corpus.",
+    "slug": "dawud-ibn-abdullah-al-fatani",
+    "teachingCenters": [
+      "Mecca",
+      "Ta'if"
+    ],
+    "themes": [
+      "vernacular-mystical-literature",
+      "unity-of-being",
+      "jurisprudence-fiqh",
+      "theology-kalam",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Shattariyya by Muhammad As'ad and the Sammaniyya via Haramayn masters.",
+      "Mentored successive generations of Patani, Kelantan, and Malay scholars in Mecca."
+    ],
+    "transmissionRoleLabel": "Foremost Architect of the Nineteenth-Century Jawi-Malay Scholarly & Sufi Corpus",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Ahmad Khatib ibn 'Abd al-Ghaffar al-Sambasi al-Jawi",
+      "Syekh Ahmad Khatib Sambas"
+    ],
+    "archiveId": "SSC-MPA-0477",
+    "biography": "Born in Sambas, West Kalimantan, and active in Mecca, Ahmad Khatib al-Sambasi united Qadiri vocal dhikr and Naqshbandi silent subtle-center meditation into the Tariqa Qadiriyya wa Naqshbandiyya.",
+    "birthPlace": "Kampung Dagang, Sambas, West Kalimantan",
+    "birthYear": 1803,
+    "birthYearApprox": false,
+    "burialLocation": "Jannat al-Mu'alla Cemetery, Mecca",
+    "chronologyNote": "Born Safar 1217 AH (1802/1803 CE) in Sambas; settled in Mecca c. 1821; taught at Masjid al-Haram until his death in Mecca in 1875 (1292 AH).",
+    "civilizationalImpacts": [
+      "Founded the Tariqa Qadiriyya wa Naqshbandiyya (TQN), one of Indonesia's largest mass Sufi orders.",
+      "Trained khalifas from Banten, Cirebon, Madura, and Lombok who institutionalized TQN networks.",
+      "Unified Qadiri vocal liturgy and Naqshbandi subtle psychology in the concise manual Fath al-'Arifin."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1875,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Dual vocal and silent dhikr methodology",
+      "Naqshbandi subtle centers (lata'if)",
+      "Twenty modes of muraqabah contemplation",
+      "Strict adherence to Sunni Sharia"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Dictated to Disciple & Print Consensus",
+          "genre": "Initiatic Practice Manual",
+          "note": "Concise Malay manual dictated in Mecca to his scribe Muhammad Isma'il ibn 'Abd al-Rahim al-Bali; printed from 1878.",
+          "originalTitle": "فتح العارفين",
+          "title": "Fath al-'Arifin"
+        }
+      ],
+      "civilizationalInfluence": "By fusing two major orders into a single cohesive liturgy rather than transmitting multiple tariqas separately, Ahmad Khatib al-Sambasi created an institutional form uniquely influential across Southeast Asia. Major TQN centers such as Suryalaya, Rejoso (Jombang), and Mranggen grew directly out of his Meccan deputy network.",
+      "contemporaryRelevance": "The Tariqa Qadiriyya wa Naqshbandiyya remains one of the largest living Sufi orders in Indonesia and Malaysia, applying Fath al-'Arifin's dual vocal and silent dhikr curriculum in contemporary spiritual guidance.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Silsila Attestation",
+          "name": "Shaykh 'Abd al-Karim al-Bantani",
+          "relationship": "Principal successor (khalifa) in Mecca and Banten",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Silsila Attestation",
+          "name": "Shaykh Tolhah ibn Talabuddin of Cirebon",
+          "relationship": "Authorized khalifa who transmitted TQN to West Java and the Suryalaya lineage",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Biographical Attestation",
+          "name": "Shaykh Muhammad Nawawi al-Bantani",
+          "relationship": "Javanese scholar in Mecca who studied religious and ethical sciences under him",
+          "slug": "nawawi-al-bantani"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars note that Fath al-'Arifin lists a single Qadiri-linked silsila through Shams al-Din without recording a separate Naqshbandi chain, sparking historical inquiry into which Meccan Mujaddidi-Naqshbandi teacher supplied his lata'if and muraqabah system.",
+        "historicalEvidence": "Early Meccan and Cairo printings of Fath al-'Arifin (from 1295 AH / 1878 CE), nineteenth-century observations by Christiaan Snouck Hurgronje in Mecca, and extant khalifa diplomas across Java, Sambas, and Lombok confirm his foundational leadership.",
+        "philosophicalCommentary": "Fath al-'Arifin sets aside speculative cosmological debate in favor of practical spiritual psychology, mapping ten subtle faculties (lata'if of the 'Alam al-Amr and 'Alam al-Khalq) and twenty progressive contemplations (muraqabah) rooted in Mujaddidi Naqshbandi practice.",
+        "traditionalNarrative": "TQN manaqib revere Shaykh Ahmad Khatib Sambas as the supreme spiritual pole (qutb) of the Jawi community in Mecca who gathered Qadiri, Naqshbandi, Anfasi, Junaydi, and Muwaffaqi transmissions into one complete path."
+      },
+      "extendedBiography": "Born in Sambas, West Kalimantan, Ahmad Khatib ibn 'Abd al-Ghaffar al-Sambasi journeyed to Mecca around age nineteen and taught for decades at the Masjid al-Haram. Studying fiqh, kalam, and tasawwuf under Haramayn masters including Dawud al-Fatani and his Sufi preceptor Shams al-Din, he rose to become the foremost Jawi spiritual guide in mid-nineteenth-century Mecca.\\n\\nRather than conferring his initiations separately, al-Sambasi fused them into a unified order, the Tariqa Qadiriyya wa Naqshbandiyya (TQN), pairing Qadiri vocal dhikr with Naqshbandi silent meditation on the subtle centers (lata'if). Recorded in the Malay manual Fath al-'Arifin and spread by khalifas such as 'Abd al-Karim of Banten, TQN became one of Indonesia's largest Sufi orders.",
+      "historicalControversies": "Although al-Sambasi taught sober Shafi'i orthopraxy in Mecca, Dutch colonial officials viewed the rapid expansion of TQN networks under his Bantenese disciples—culminating in the 1888 Banten peasant revolt—as a potent vehicle of anticolonial mobilization.",
+      "majorTeachings": [
+        "Complementary union of Qadiri vocal remembrance (dhikr jahr) and Naqshbandi silent heart remembrance (dhikr khafi).",
+        "Progressive purification and illumination of the ten subtle centers (lata'if) within the human microcosm.",
+        "Uncompromising observance of Shafi'i jurisprudence and Ash'ari creed as the vessel of tariqa practice."
+      ],
+      "manuscriptsTextualHeritage": "His teachings survive chiefly through Fath al-'Arifin, scribed in Malay in Mecca by his disciple Muhammad Isma'il al-Bali, preserved in Jawi manuscripts and printed repeatedly in Mecca, Cairo, Singapore, and Surabaya from 1878 onward.",
+      "philosophicalContributions": [
+        "Synthesized Qadiri devotional liturgy with Mujaddidi-Naqshbandi subtle psychology into an integrated contemplative method.",
+        "Standardized a concise twenty-stage muraqabah sequence in Malay accessible to wide archipelago audiences."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad Khatib al-Sambasi (dictated to Muhammad Isma'il ibn 'Abd al-Rahim al-Bali), Fath al-'Arifin (Mecca, 1295 AH / 1878 CE print and Jawi MSS).",
+          "note": "Foundational manual detailing TQN bay'ah, dhikr, lata'if, muraqabah, and silsila.",
+          "sourceType": "Authored/Dictated Manual"
+        },
+        {
+          "citation": "Christiaan Snouck Hurgronje, Mekka in the Latter Part of the 19th Century (original German ed. 1888-1889).",
+          "note": "Firsthand nineteenth-century account of al-Sambasi's Jawi circle and successors in Mecca.",
+          "sourceType": "Contemporary Historical Account"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Martin van Bruinessen",
+          "publication": "Mizan",
+          "title": "Kitab Kuning, Pesantren dan Tarekat: Tradisi-tradisi Islam di Indonesia",
+          "year": "1995"
+        },
+        {
+          "author": "Sartono Kartodirdjo",
+          "publication": "Martinus Nijhoff",
+          "title": "The Peasants' Revolt of Banten in 1888: Its Conditions, Course and Sequel",
+          "year": "1966"
+        },
+        {
+          "author": "Michael Francis Laffan",
+          "publication": "Princeton University Press",
+          "title": "The Makings of Indonesian Islam: Orientalism and the Narration of a Sufi Past",
+          "year": "2011"
+        }
+      ],
+      "spiritualPractices": [
+        "Recitation of vocal dhikr (La ilaha illa Allah) directed sequentially toward the heart and subtle centers after canonical prayers.",
+        "Silent dhikr (dhikr khafi) across the lata'if combined with twenty graded modes of meditative vigilance (muraqabah)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Silsila Attestation in Fath al-'Arifin",
+          "name": "Shaykh Shams al-Din",
+          "relationship": "Primary Sufi master in Mecca recorded at the head of al-Sambasi's Qadiri silsila",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Biographical Attestation",
+          "name": "Shaykh Dawud ibn 'Abdullah al-Fatani",
+          "relationship": "Senior Jawi scholar in Mecca under whom he studied Shafi'i fiqh and tasawwuf",
+          "slug": "dawud-ibn-abdullah-al-fatani"
+        },
+        {
+          "evidenceType": "Biographical Attestation",
+          "name": "Shaykh Muhammad Salih al-Ra'is",
+          "relationship": "Meccan Shafi'i mufti under whom he studied jurisprudence in the Haramayn",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "'Abd al-Qadir al-Jilani -> Qadiri masters -> Murad -> Shams al-Din -> Shaykh Ahmad Khatib al-Sambasi -> 'Abd al-Karim al-Bantani, Tolhah Cirebon, and Ahmad Hasbullah al-Maduri.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya wa Naqshbandiyya (TQN)"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Murshid al-Kamil Shaykh Ahmad Khatib Sambas",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder in Mecca of the combined Tariqa Qadiriyya wa Naqshbandiyya codified in Fath al-'Arifin.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "qadiriyya-wa-naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Authorized Qadiri master via Shaykh Shams al-Din in Mecca.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "qadiriyya"
+      },
+      {
+        "affiliationNote": "Transmitted Mujaddidi-Naqshbandi lata'if and muraqabah practices into the combined TQN liturgy.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Shaykh Ahmad Khatib al-Sambasi",
+    "originalScriptName": "الشيخ أحمد خطيب السمباسي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Fath al-'Arifin (foundational Malay TQN manual)",
+      "Silsila and TQN khalifa ijaza documents from Mecca"
+    ],
+    "regionSlug": "java-malay-archipelago",
+    "residenceCenters": [
+      "Sambas (West Kalimantan)",
+      "Mecca"
+    ],
+    "shortSummary": "West Bornean master in Mecca who founded the Tariqa Qadiriyya wa Naqshbandiyya and codified its dual dhikr in Fath al-'Arifin.",
+    "slug": "ahmad-khatib-al-sambasi",
+    "teachingCenters": [
+      "Mecca (Masjid al-Haram)"
+    ],
+    "themes": [
+      "institutional-orders",
+      "contemplation-dhikr",
+      "muraqabah-meditative-vigilance",
+      "spiritual-psychology",
+      "initiation-bayah"
+    ],
+    "transmissionNotes": [
+      "Synthesized Qadiri and Naqshbandi initiations in Mecca into a single unified order (TQN).",
+      "Authorized Javanese, Madurese, and Bornean khalifas who spread TQN across the archipelago."
+    ],
+    "transmissionRoleLabel": "Founder of the Tariqa Qadiriyya wa Naqshbandiyya (TQN) in Mecca",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Abu 'Abd al-Mu'ti Muhammad Nawawi ibn 'Umar al-Tanari al-Bantani al-Jawi",
+      "Syekh Nawawi al-Bantani",
+      "Imam Nawawi Banten"
+    ],
+    "archiveId": "SSC-MPA-0478",
+    "biography": "Born in Tanara, Banten, and resident in Mecca, Muhammad Nawawi al-Bantani authored prolific Arabic commentaries on exegesis, fiqh, and Ghazalian-Qadiri Sufi ethics that shaped Indonesian pesantren curricula.",
+    "birthPlace": "Tanara, Serang, Banten, West Java",
+    "birthYear": 1813,
+    "birthYearApprox": false,
+    "burialLocation": "Jannat al-Mu'alla Cemetery, Mecca",
+    "chronologyNote": "Born 1813 CE in Tanara, Banten; first pilgrimage c. 1828; settled permanently in Mecca c. 1855; published widely in Cairo from the 1880s; died in Mecca in 1897.",
+    "civilizationalImpacts": [
+      "Authored foundational Arabic kitab kuning manuals taught across thousands of Indonesian pesantrens.",
+      "Institutionalized sober Ghazalian Sufi ethics via Maraqi al-'Ubudiyya and Salalim al-Fudala'.",
+      "Mentored archipelago founders of major Islamic movements including Hasyim Asy'ari and Khalil Bangkalan."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1897,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Harmony of Sharia, Tariqah, and Haqiqah",
+      "Ghazalian ethical self-purification",
+      "Stages of repentance and sincere devotion",
+      "Adab of the seeker and scholar"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph & Print Consensus",
+          "genre": "Sufi Ethical Commentary",
+          "note": "Widely studied Arabic commentary on al-Ghazali's Bidayat al-Hidaya printed in Cairo in 1881.",
+          "originalTitle": "مراقي العبودية شرح بداية الهداية",
+          "title": "Maraqi al-'Ubudiyya Sharh Bidayat al-Hidaya"
+        },
+        {
+          "attributionStatus": "Autograph & Print Consensus",
+          "genre": "Sufi Didactic Commentary",
+          "note": "Arabic commentary on Zayn al-Din al-Malibari's poem Hidayat al-Adhkiya' ila Tariq al-Awliya' expounding Sharia, Tariqah, and Haqiqah.",
+          "originalTitle": "سلالم الفضلاء شرح هداية الأذكياء إلى طريق الأولياء",
+          "title": "Salalim al-Fudala' Sharh Hidayat al-Adhkiya'"
+        },
+        {
+          "attributionStatus": "Autograph & Print Consensus",
+          "genre": "Qur'anic Exegesis",
+          "note": "Two-volume Arabic Qur'anic commentary integrating philology, jurisprudence, and ethical-spiritual insight.",
+          "originalTitle": "مراح لبيد لكشف معنى القرآن المجيد",
+          "title": "Marah Labid li-Kashf Ma'na al-Qur'an al-Majid (al-Tafsir al-Munir)"
+        }
+      ],
+      "civilizationalInfluence": "Honored in Cairo and Mecca as Sayyid 'Ulama al-Hijaz, Nawawi al-Bantani served as the intellectual bridge between nineteenth-century Arab print culture and Javanese pesantren education. Through students such as KH Hasyim Asy'ari (founder of Nahdlatul Ulama) and KH Ahmad Dahlan, his scholarship shaped mainstream Indonesian Islam.",
+      "contemporaryRelevance": "Maraqi al-'Ubudiyya, Salalim al-Fudala', and Nasha'ih al-'Ibad remain mandatory texts on akhlaq and tasawwuf in traditional pesantrens across Java, Sumatra, and Malaysia.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Biographical Attestation",
+          "name": "KH Hasyim Asy'ari",
+          "relationship": "Javanese disciple in Mecca who founded Pesantren Tebuireng and Nahdlatul Ulama",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Biographical Attestation",
+          "name": "Shaykh Khalil ibn 'Abd al-Latif al-Bangkalani",
+          "relationship": "Influential Madurese scholar and spiritual preceptor trained in Nawawi's Meccan circle",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Biographical Attestation",
+          "name": "Shaykh Arshad Thawil al-Bantani",
+          "relationship": "Bantenese disciple in Mecca who studied fiqh and Sufi ethics under Nawawi",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While Nawawi studied under TQN founder Ahmad Khatib al-Sambasi and honored Qadiri saints (composing a gloss on the manaqib of 'Abd al-Qadir al-Jilani), scholars note he avoided acting as an institutional tariqa recruiting shaykh, preferring universal Ghazalian ethical instruction for all students.",
+        "historicalEvidence": "Dated Cairo typographic editions from Bulaq and Mustafa al-Babi al-Halabi during his lifetime, eyewitness observations by Christiaan Snouck Hurgronje in Mecca in 1885, and Arabic biographical entries by 'Umar 'Abd al-Jabbar thoroughly verify his life and bibliography.",
+        "philosophicalCommentary": "In Salalim al-Fudala', Nawawi employs the classic triad comparing Sharia to a ship, Tariqah to the ocean, and Haqiqah to the pearl: none can obtain the pearl of gnosis without boarding the vessel of revealed law and traversing methodical moral discipline.",
+        "traditionalNarrative": "Javanese pesantren hagiographies celebrate his ascetic humility in Mecca's Shi'b 'Ali quarter, his lineal descent from Sunan Gunung Jati of Banten, and his acclaim among Egyptian Azhari scholars during the publication of Marah Labid."
+      },
+      "extendedBiography": "Born in Tanara, Banten, into a scholarly lineage, Muhammad Nawawi ibn 'Umar al-Bantani settled permanently in Mecca around 1855 after studying in Java and the Haramayn. Studying under Ahmad Khatib al-Sambasi, Ahmad Zayni Dahlan, and Yusuf al-Sumbulawini, he earned acclaim across the Arab and Malay worlds as Sayyid 'Ulama al-Hijaz while mentoring generations of archipelago scholars.\\n\\nWriting in accessible Arabic, Nawawi composed dozens of works spanning Qur'anic exegesis, Shafi'i law, creed, and tasawwuf. Through Maraqi al-'Ubudiyya (on al-Ghazali's Bidayat al-Hidaya) and Salalim al-Fudala' (on Zayn al-Din al-Malibari's Hidayat al-Adhkiya'), he institutionalized sober Ghazalian ethical Sufism as a pillar of Southeast Asian pesantren education.",
+      "historicalControversies": "Dutch colonial advisers monitored Nawawi closely in Mecca after several Bantenese figures associated with the 1888 Cilegon revolt had attended his lectures; Snouck Hurgronje concluded, however, that Nawawi personally eschewed political agitation in favor of quietist scholarship and spiritual rectitude.",
+      "majorTeachings": [
+        "Organic unity of Sharia (revealed law), Tariqah (moral-contemplative path), and Haqiqah (realized truth).",
+        "Disciplined governance of the limbs, tongue, and heart according to al-Ghazali's Bidayat al-Hidaya.",
+        "Caution against unlettered entry into esoteric tariqa exercises without foundational mastery of obligatory fiqh and creed."
+      ],
+      "manuscriptsTextualHeritage": "Unlike earlier Jawi authors who wrote primarily in Malay, Nawawi published directly in Arabic through Cairo and Meccan printing presses from the 1860s to 1890s; early prints and manuscripts of his over forty works survive across Cairo, Mecca, Leiden, and Indonesian pesantren libraries.",
+      "philosophicalContributions": [
+        "Translated classical Ghazalian and Malibarian Sufi ethics into lucid scholastic Arabic commentaries tailored for non-Arab madrasa pedagogy.",
+        "Articulated a balanced scholarly Sufism that insulated pesantren orthodoxy from both dry legalism and antinomian mysticism."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad Nawawi al-Bantani, Salalim al-Fudala' Sharh Hidayat al-Adhkiya' (Cairo/Mecca late 19th-century editions).",
+          "note": "Primary exposition of the relationship between Sharia, Tariqah, and Haqiqah.",
+          "sourceType": "Authored Commentary"
+        },
+        {
+          "citation": "'Umar 'Abd al-Jabbar, Siyar wa Tarajim Ba'd 'Ulama'ina fi al-Qarn al-Rabi' 'Ashar li-al-Hijra (Mecca).",
+          "note": "Arabic biographical dictionary of Masjid al-Haram scholars documenting Nawawi's life and works.",
+          "sourceType": "Biographical Dictionary (Tabaqat)"
+        },
+        {
+          "citation": "Christiaan Snouck Hurgronje, Mekka in the Latter Part of the 19th Century (1888-1889).",
+          "note": "Firsthand portrait of Nawawi's scholarly life and teaching circle in Mecca.",
+          "sourceType": "Contemporary Historical Account"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Alex Wijoyo",
+          "publication": "Columbia University (PhD Dissertation)",
+          "title": "Shaykh Nawawi of Banten: Texts, Authority, and the Gloss Tradition",
+          "year": "1997"
+        },
+        {
+          "author": "Martin van Bruinessen",
+          "publication": "Mizan",
+          "title": "Kitab Kuning, Pesantren dan Tarekat: Tradisi-tradisi Islam di Indonesia",
+          "year": "1995"
+        },
+        {
+          "author": "Abdurrahman Mas'ud",
+          "publication": "LKiS",
+          "title": "Dari Haramain ke Nusantara: Jejak Intelektual Arsitek Pesantren",
+          "year": "2006"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily schedule of supererogatory prayers, Qur'anic litanies, and ethical vigilance modeled in Maraqi al-'Ubudiyya.",
+        "Devotional veneration of the Prophet and Qadiri saints paired with scrupulous abstinence (wara') and humility."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historical & Biographical Attestation",
+          "name": "Shaykh Ahmad Khatib al-Sambasi",
+          "relationship": "Senior Jawi master in Mecca under whom Nawawi studied religious and Sufi sciences",
+          "slug": "ahmad-khatib-al-sambasi"
+        },
+        {
+          "evidenceType": "Biographical Consensus",
+          "name": "Sayyid Ahmad Zayni Dahlan",
+          "relationship": "Chief Shafi'i mufti of Mecca under whom he studied jurisprudence and theology",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Consensus",
+          "name": "Shaykh Yusuf al-Sumbulawini",
+          "relationship": "Egyptian scholar in Mecca from whom he studied Arabic sciences and exegesis",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh Ahmad Khatib al-Sambasi & Haramayn Qadiri-Ghazalian masters -> Shaykh Muhammad Nawawi al-Bantani -> KH Hasyim Asy'ari & Javanese pesantren ulama.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya & Ghazalian Ethical Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Sayyid 'Ulama al-Hijaz",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Studied under Qadiri-Naqshbandi founder Ahmad Khatib al-Sambasi and authored an Arabic gloss on the manaqib of 'Abd al-Qadir al-Jilani, teaching sober Qadiri-Ghazalian piety without acting as a formal tariqa murshid.",
+        "isDisputed": false,
+        "role": "Scholarly Affiliate & Ethical Transmitter",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Shaykh Muhammad Nawawi al-Bantani",
+    "originalScriptName": "الشيخ محمد نووي البنتني الجاوي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Maraqi al-'Ubudiyya Sharh Bidayat al-Hidaya",
+      "Salalim al-Fudala' Sharh Hidayat al-Adhkiya'",
+      "Marah Labid (al-Tafsir al-Munir)",
+      "Nasha'ih al-'Ibad (ethical-devotional commentary)"
+    ],
+    "regionSlug": "java-malay-archipelago",
+    "residenceCenters": [
+      "Tanara (Banten)",
+      "Mecca"
+    ],
+    "shortSummary": "Javanese scholar in Mecca honored as Sayyid 'Ulama al-Hijaz whose Arabic commentaries anchored Sufi ethics across pesantrens.",
+    "slug": "nawawi-al-bantani",
+    "teachingCenters": [
+      "Mecca (Shi'b 'Ali & Masjid al-Haram)"
+    ],
+    "themes": [
+      "adab-spiritual-etiquette",
+      "tazkiyah-purification",
+      "jurisprudence-fiqh",
+      "quranic-esoteric-exegesis",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Studied in Mecca under Ahmad Khatib al-Sambasi, Ahmad Zayni Dahlan, and Egyptian ulama.",
+      "Transmitted Ghazalian Sufi ethics to Hasyim Asy'ari and Javanese pesantren founders."
+    ],
+    "transmissionRoleLabel": "Master Commentator of Hijazi-Javanese Pesantren Ethics & Ghazalian Sufism",
+    "verificationStatus": "verified"
+  }
+]

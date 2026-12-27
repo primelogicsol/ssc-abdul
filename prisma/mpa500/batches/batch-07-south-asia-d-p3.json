@@ -1,0 +1,199 @@
+[
+  {
+    "alternateNames": [
+      "Shaykh Nizam al-Din Aurangabadi",
+      "Nizamuddin Chishti Kakorawi"
+    ],
+    "archiveId": "SSC-MPA-0353",
+    "biography": "Born in Kakori and trained in Delhi under Shah Kalimullah Jahanabadi, Shah Nizamuddin established a major Chishti-Nizami center in Aurangabad and systematized contemplative dhikr in Nizam al-Qulub.",
+    "birthPlace": "Kakori, Awadh (Uttar Pradesh, India)",
+    "birthYear": 1650,
+    "birthYearApprox": true,
+    "burialLocation": "Aurangabad, Maharashtra, India",
+    "chronologyNote": "c. 1060–1142 AH / c. 1650–1730 CE",
+    "civilizationalImpacts": [
+      "Established Aurangabad's premier Chishti khanqah during late Mughal military campaigns in the Deccan.",
+      "Codified Chishti meditative exercises in Nizam al-Qulub, shaping later South Asian Sufi pedagogy.",
+      "Trained Shah Fakhruddin Dihlavi, enabling the return of Chishti-Nizami leadership to imperial Delhi."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1730,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Psychophysical techniques of Chishti dhikr",
+      "Integration of shari'a and inner recollection",
+      "Breath regulation (pas-i anfas) in meditation",
+      "Inclusive spiritual outreach across social strata"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authenticated",
+          "genre": "Manual of Contemplative Practice & Dhikr",
+          "note": "Concise Persian treatise detailing Chishti-Nizami methods of dhikr, breath control, and meditative concentration.",
+          "originalTitle": "نظام القلوب",
+          "title": "Nizam al-Qulub"
+        }
+      ],
+      "civilizationalInfluence": "By anchoring the Chishti-Nizami revival in Aurangabad during the transition from Mughal imperial rule to Asaf Jahi autonomy, Shah Nizamuddin bridged northern and Deccani Sufi networks. His khanqah served as a stabilizing civic and spiritual institution, and through his son Shah Fakhruddin Dihlavi his pedagogical lineage reshaped Sufi life in Delhi, Punjab, and Rajasthan.",
+      "contemporaryRelevance": "Nizam al-Qulub remains a foundational handbook within Chishti-Nizami circles in South Asia for instruction in meditative dhikr, while his shrine (dargah) in Aurangabad continues to function as an active center of devotional pilgrimage and annual urs observance.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Documented silsila and biographical consensus",
+          "name": "Shah Fakhruddin Dihlavi",
+          "relationship": "Son, Principal Khalifa & Chishti-Nizami Successor",
+          "slug": "fakhruddin-dihlavi"
+        },
+        {
+          "evidenceType": "Authored Ahsan al-Shama'il recording his discourses",
+          "name": "Kamgar Khan",
+          "relationship": "Disciple & Malfuzat Compiler",
+          "slug": null
+        },
+        {
+          "evidenceType": "Deccan historical chronicles and Chishti tazkiras",
+          "name": "Nizam al-Mulk Asaf Jah I",
+          "relationship": "Devotee & Patron Associate in Aurangabad",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Exact birth year in Kakori is unrecorded in contemporary registers and conventionally estimated around 1650 CE; historians also debate the extent of his political influence over Nizam al-Mulk versus his adherence to classical Chishti aloofness from state patronage.",
+        "historicalEvidence": "His career in Delhi and Aurangabad, correspondence with Shah Kalimullah Jahanabadi, authorship of Nizam al-Qulub, interactions with Mughal Deccan elites including Nizam al-Mulk Asaf Jah I, and burial in Aurangabad in 1142 AH / 1730 CE are securely attested through contemporary epistolary collections, malfuzat (Ahsan al-Shama'il), and Deccan chronicles.",
+        "philosophicalCommentary": "Modern scholarship highlights Nizam al-Qulub alongside Kalimullah's Kashkul-i Kalimi as evidence of eighteenth-century Chishti systematization, integrating breath awareness and subtle contemplative physiology within an unmistakably Chishti devotional framework.",
+        "traditionalNarrative": "Chishti hagiographies emphasize his extraordinary ascetic vigils, miraculous spiritual attraction (tawajjuh) drawing thousands of initiates across the Deccan, and blessings heralding Asaf Jahi rule that echo earlier Chishti-dynastic narratives."
+      },
+      "extendedBiography": "Born in Kakori in Awadh to a family claiming Suhrawardi descent, Shah Nizamuddin studied in Delhi and became the foremost disciple of the Chishti-Nizami master Shah Kalimullah Jahanabadi. Following intensive training, Kalimullah invested him with full initiatic authority and dispatched him to Aurangabad, the strategic capital of late Mughal administration in the Deccan.\n\nIn Aurangabad, Nizamuddin founded a vibrant khanqah attracting Mughal officials—including Nizam al-Mulk Asaf Jah I—soldiers, and commoners alike. Guided by Kalimullah's letters, he systematized Chishti meditative exercises in Nizam al-Qulub and trained his son Shah Fakhruddin Dihlavi, ensuring the resurgence of the Chishti-Nizami silsila across eighteenth-century South Asia.",
+      "historicalControversies": "Letters in Maktubat-i Kalimi reveal tensions with purist jurists and rival Sufi circles in Aurangabad over the Chishti practice of sama' and the broad admission of Mughal troopers and non-Muslims to khanqah gatherings, as well as occasional cautions from Kalimullah regarding proximity to political grandees such as Nizam al-Mulk.",
+      "majorTeachings": [
+        "Methodical practice of vocal and silent dhikr harmonized with breath control and subtle spiritual centers.",
+        "Strict adherence to prophetic sunna paired with accessible hospitality in the khanqah regardless of social rank.",
+        "Continuous self-examination and alignment of the heart (qalb) under the supervision of an authorized shaykh."
+      ],
+      "manuscriptsTextualHeritage": "Nizam al-Qulub survives in numerous Persian manuscripts across Indian and European collections and was repeatedly lithographed in nineteenth-century Delhi and Lucknow alongside Chishti manuals; his oral teachings were preserved by his disciple Kamgar Khan in the malfuzat collection Ahsan al-Shama'il, while his Deccan mission is extensively documented in Shah Kalimullah Jahanabadi's Maktubat-i Kalimi.",
+      "philosophicalContributions": [
+        "Systematized the practical phenomenology of Chishti meditation in Nizam al-Qulub as a pedagogical counterpart to Kalimullah Jahanabadi's Kashkul-i Kalimi.",
+        "Articulated an inclusive practical Sufism adapted to the pluralistic urban and military milieu of the eighteenth-century Mughal Deccan."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shah Nizamuddin Aurangabadi, Nizam al-Qulub (Persian lithograph ed., Delhi: Matba'-i Mujtaba'i, 1891).",
+          "note": "Primary manual of Chishti-Nizami dhikr and meditative discipline.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Shah Kalimullah Jahanabadi, Maktubat-i Kalimi (Delhi: Matba'-i Mujtaba'i, 1883).",
+          "note": "Contains extensive directives sent from Delhi to Shah Nizamuddin in Aurangabad.",
+          "sourceType": "Epistolary Collection"
+        },
+        {
+          "citation": "Kamgar Khan, Ahsan al-Shama'il (Persian MS compilation of discourses and biography of Shah Nizamuddin Aurangabadi).",
+          "note": "Eyewitness malfuzat compiled by a direct disciple in Aurangabad.",
+          "sourceType": "Malfuzat / Hagiography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. 2",
+          "year": "1983"
+        },
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Idarah-i Adabiyat-i Delli",
+          "title": "Tarikh-i Masha'ikh-i Chisht, Vol. 5",
+          "year": "1985"
+        }
+      ],
+      "spiritualPractices": [
+        "Structured dhikr postures, breath regulation (pas-i anfas), and contemplative focus detailed in Nizam al-Qulub.",
+        "Regulated spiritual audition (sama') conducted within strict ethical etiquette alongside communal khanqah hospitality."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct epistolary and hagiographical attestation (Maktubat-i Kalimi)",
+          "name": "Shah Kalimullah Jahanabadi",
+          "relationship": "Initiating Chishti-Nizami Shaykh & Mentor",
+          "slug": "kalimullah-jahanabadi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Yahya Madani -> Shah Kalimullah Jahanabadi -> Shah Nizamuddin Aurangabadi -> Shah Fakhruddin Dihlavi -> Nur Muhammad Maharvi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Shah",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal eighteenth-century Deccan deputy in the Chishti revival movement.",
+        "isDisputed": false,
+        "role": "Lineage Custodian",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Linked Shah Kalimullah Jahanabadi to Shah Fakhruddin Dihlavi in the late Mughal Chishti-Nizami silsila.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "nizamiyya"
+      }
+    ],
+    "name": "Shah Nizamuddin Aurangabadi",
+    "originalScriptName": "شاہ نظام الدین اورنگ آبادی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Nizam al-Qulub by Shah Nizamuddin Aurangabadi",
+      "Maktubat-i Kalimi of Shah Kalimullah Jahanabadi",
+      "Ahsan al-Shama'il (malfuzat compiled by Kamgar Khan)",
+      "Takmila-yi Siyar al-Awliya by Gul Muhammad Ahmadpuri"
+    ],
+    "regionSlug": "deccan-gulbarga",
+    "residenceCenters": [
+      "Kakori",
+      "Delhi",
+      "Aurangabad"
+    ],
+    "shortSummary": "Chief Chishti-Nizami deputy of Kalimullah Jahanabadi who spearheaded eighteenth-century Sufi revitalization across the Deccan.",
+    "slug": "nizamuddin-aurangabadi",
+    "teachingCenters": [
+      "Aurangabad"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "tariqah-contemplative-method",
+      "silsila-lineage-transmission",
+      "khanaqah-ribat-institutions",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Appointed by Shah Kalimullah Jahanabadi to direct Chishti-Nizami expansion in the Deccan.",
+      "Transmitted the revitalized Chishti-Nizami silsila to his son Shah Fakhruddin Dihlavi."
+    ],
+    "transmissionRoleLabel": "Chief Deccan Khalifa & Chishti-Nizami Revitalizer",
+    "verificationStatus": "verified"
+  }
+]

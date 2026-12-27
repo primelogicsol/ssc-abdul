@@ -1,0 +1,1160 @@
+[
+  {
+    "alternateNames": [
+      "Ibn al-Farid",
+      "Sharaf al-Din ʿUmar ibn ʿAli al-Misri al-Saʿdi"
+    ],
+    "archiveId": "SSC-MPA-0419",
+    "biography": "Born in Cairo to a family from Hama, Ibn al-Farid spent fifteen years in solitary contemplation around Mecca before returning to al-Azhar, composing classical Arabic Sufi poetry's supreme masterpieces.",
+    "birthPlace": "Cairo, Ayyubid Egypt",
+    "birthYear": 1181,
+    "birthYearApprox": false,
+    "burialLocation": "Qarafa Cemetery at the foot of Mount Muqattam, Cairo, Egypt",
+    "chronologyNote": "576–632 AH / 1181–1235 CE; flourished in Ayyubid Cairo and Mecca.",
+    "civilizationalImpacts": [
+      "Established the classical benchmark for metaphysical love poetry in the Arabic literary canon.",
+      "Generated centuries of Akbari philosophical commentaries from Farghani and Qaysari to Nabulusi."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      }
+    ],
+    "deathYear": 1235,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ittihad (experiential union in divine love)",
+      "Pre-eternal intoxication (al-khamr al-azaliyya)",
+      "Fana' and baqa' along the contemplative path"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Indisputable",
+          "genre": "Didactic-mystical ode (760 verses)",
+          "note": "Monumental poem charting the stages of spiritual realization and experiential union.",
+          "originalTitle": "نظم السلوك (التائية الكبرى)",
+          "title": "Nazm al-Suluk (al-Ta'iyya al-Kubra)"
+        },
+        {
+          "attributionStatus": "Autograph / Indisputable",
+          "genre": "Mystical lyric ode",
+          "note": "Celebrated ode on pre-eternal divine wine and spiritual intoxication.",
+          "originalTitle": "الخمرية",
+          "title": "Al-Khamriyya (The Wine Ode)"
+        },
+        {
+          "attributionStatus": "Compiled by grandson ʿAli Sibt Ibn al-Farid",
+          "genre": "Collected mystical poetry",
+          "note": "Authoritative corpus of odes, ghazals, and epigrams with biographical preface (Dibaja).",
+          "originalTitle": "ديوان ابن الفارض",
+          "title": "Diwan Ibn al-Farid"
+        }
+      ],
+      "civilizationalInfluence": "Honored as Sultan al-ʿAshiqin (Sultan of Lovers), Ibn al-Farid elevated classical Arabic prosody into a vehicle for subtle mystical phenomenology. Although independent of Ibn ʿArabi, his Ta'iyya and Khamriyya became foundational proof-texts for Akbari commentators across Mamluk, Ottoman, and Persianate worlds and remain central to vocal inshad and samaʿ gatherings throughout the Arab East.",
+      "contemporaryRelevance": "Ibn al-Farid's corpus serves modern scholars of Arabic poetics, comparative mysticism, and phenomenology of consciousness as a primary study in how classical rhetorical craft articulates non-dual experiential states while sustaining living liturgical performance in Cairo and the Levant.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary biographical preface (Dibaja)",
+          "name": "Kamal al-Din Muhammad (son) and ʿAli Sibt Ibn al-Farid (grandson)",
+          "relationship": "Familial transmitters and redactor of his poetic Diwan",
+          "slug": null
+        },
+        {
+          "evidenceType": "Commentarial and audition transmission",
+          "name": "Saʿid al-Din al-Farghani",
+          "relationship": "Early Akbari commentator who systematized Nazm al-Suluk in Persian and Arabic",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later commentators debated whether his language of ittihad signified ontological monism (wahdat al-wujud) in the Akbari key or an experiential testimony of loving self-annihilation (ittihad shuhudi) devoid of systematic metaphysics.",
+        "historicalEvidence": "Well-documented through contemporary and near-contemporary Ayyubid sources, including Ibn Khallikan's Wafayat al-Aʿyan, al-Mundhiri's Takmila, and the detailed Dibaja composed by his grandson ʿAli.",
+        "philosophicalCommentary": "From Saʿid al-Din al-Farghani (d. 1300) and Dawud al-Qaysari (d. 1350) to ʿAbd al-Ghani al-Nabulusi (d. 1731), his Nazm al-Suluk served as a primary poetic text for expounding Akbari ontology and spiritual psychology.",
+        "traditionalNarrative": "Hagiographical accounts recorded in the Dibaja emphasize visionary guidance by an elderly greengrocer directing him to Mecca, ecstatic trances lasting days during samaʿ, and miraculous encounters around Mount Muqattam."
+      },
+      "extendedBiography": "Sharaf al-Din ʿUmar ibn ʿAli ibn al-Farid was born in Cairo to a respected legal official from Hama. Educated in Shafiʿi jurisprudence, hadith, and classical Arabic philology, he periodically retreated to the Muqattam hills before spending approximately fifteen years in solitary contemplation in the valleys around Mecca. Returning to Cairo around 1231, he resided at al-Azhar, revered by Ayyubid notables, scholars, and commoners until his death in 1235.\n\nOperating independently of nascent institutional orders, Ibn al-Farid distilled mystical realization into masterworks of Arabic verse. His 760-verse Nazm al-Suluk maps the stations of self-annihilation and abiding union in divine love, while his Khamriyya celebrates pre-eternal spiritual intoxication, inspiring centuries of philosophical commentary.",
+      "historicalControversies": "In Mamluk Cairo, particularly during the 874–875/1469–1470 controversy involving Burhan al-Din al-Biqaʿi, polemicists accused Ibn al-Farid's Ta'iyya of incarnationism (hulul) and monistic union (ittihad), prompting major juridical fatwas in his defense by Jalal al-Din al-Suyuti, Zakariyya al-Ansari, and Ibn Hajar al-Haytami.",
+      "majorTeachings": [
+        "Love (mahabba) transforms dualistic striving into experiential realization of unity where lover and Beloved are no longer perceived apart.",
+        "Spiritual intoxication (sukr) precedes creation, symbolized by pre-eternal wine drunk by the spirits before earthly embodiment.",
+        "True abiding (baqa') follows total self-naughting (fana'), restoring prophetic sobriety within transformed consciousness."
+      ],
+      "manuscriptsTextualHeritage": "Preserved in hundreds of manuscripts copied from the seventh/thirteenth century onward, anchored by the critical recension and biographical Dibaja compiled around 1333 by his grandson ʿAli Sibt Ibn al-Farid, alongside an extensive commentarial corpus in Arabic, Persian, and Ottoman Turkish.",
+      "philosophicalContributions": [
+        "Articulated a first-person phenomenology of non-dual consciousness in classical Arabic grammar and rhetorical figures (badiʿ) without reliance on Peripatetic vocabulary.",
+        "Provided the poetic armature through which Qunawi's school bridged experiential ecstasy and systematic Akbari ontology."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAli Sibt Ibn al-Farid, Dibajat Diwan Ibn al-Farid (14th-century biographical preface and recension).",
+          "note": "Primary familial biography and textual recension of the Diwan.",
+          "sourceType": "Poetic compilation and biography"
+        },
+        {
+          "citation": "Ibn Khallikan, Wafayat al-Aʿyan wa-Anba' Abna' al-Zaman.",
+          "note": "Early independent biographical notice confirming dates, origin, and poetic renown.",
+          "sourceType": "Classical biographical dictionary"
+        },
+        {
+          "citation": "Saʿid al-Din al-Farghani, Mashariq al-Darari and Muntaha al-Madarik.",
+          "note": "Foundational thirteenth-century Persian and Arabic commentaries on Nazm al-Suluk.",
+          "sourceType": "Mystical-philosophical commentary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Th. Emil Homerin",
+          "publication": "University of South Carolina Press",
+          "title": "From Arab Poet to Muslim Saint: Ibn al-Farid, His Verse, and His Shrine",
+          "year": "1994"
+        },
+        {
+          "author": "Th. Emil Homerin",
+          "publication": "Paulist Press",
+          "title": "ʿUmar Ibn al-Farid: Sufi Verse, Saintly Life",
+          "year": "2001"
+        },
+        {
+          "author": "Giuseppe Scattolin",
+          "publication": "Institut Français d'Archéologie Orientale",
+          "title": "The Diwan of Ibn al-Farid: Readings of its Text Throughout History",
+          "year": "2004"
+        }
+      ],
+      "spiritualPractices": [
+        "Prolonged solitary retreat (khalwa) in desert wadis around Mount Muqattam and Mecca.",
+        "Contemplative audition (samaʿ) and rhythmic poetic recitation inducing states of ecstatic absorption (wajd)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Early legal-hadith formation",
+          "name": "Baha' al-Din al-Qasim ibn ʿAsakir",
+          "relationship": "Hadith teacher in Cairo during Ibn al-Farid's early scholarly training",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Independent contemplative formation in Cairo and Mecca -> poetic transmission via Ibn al-Farid's audition circles -> textual preservation by his son Kamal al-Din and grandson ʿAli Sibt Ibn al-Farid.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Pre-tariqa Egyptian contemplative and poetic transmission"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Sultan al-ʿAshiqin (Sultan of Lovers)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Flourished independently of organized tariqa hierarchies, transmitting gnosis through poetic audition and solitary asceticism.",
+        "isDisputed": false,
+        "role": "Independent Master Poet",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "ʿUmar ibn al-Farid",
+    "originalScriptName": "عمر بن الفارض",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Diwan Ibn al-Farid (compiled by Sibt Ibn al-Farid)",
+      "Nazm al-Suluk (al-Ta'iyya al-Kubra)",
+      "Al-Khamriyya (The Mystical Wine Ode)"
+    ],
+    "regionSlug": "cairo",
+    "residenceCenters": [
+      "Cairo",
+      "Mecca"
+    ],
+    "shortSummary": "Preeminent Arabic mystical poet of Ayyubid Cairo, renowned for al-Ta'iyya al-Kubra and the Wine Ode.",
+    "slug": "umar-ibn-al-farid",
+    "teachingCenters": [
+      "Cairo (al-Azhar)"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "poetry-artistic-expression",
+      "fana-baqa",
+      "maqamat-ahwal",
+      "sama-sacred-music"
+    ],
+    "transmissionNotes": [
+      "Operated outside formal tariqa structures, transmitting gnosis through poetic audition.",
+      "His Diwan was compiled and prefaced by his grandson ʿAli Sibt Ibn al-Farid."
+    ],
+    "transmissionRoleLabel": "Supreme Arabic Mystical Poet",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "al-Shushtari",
+      "Abu al-Hasan ʿAli ibn ʿAbd Allah al-Numayri al-Shushtari"
+    ],
+    "archiveId": "SSC-MPA-0420",
+    "biography": "Born near Guadix in Granada, al-Shushtari traversed North Africa and the Levant as a disciple of Ibn Sabʿin before dying near Damietta, popularizing philosophical Sufism through vernacular liturgical song.",
+    "birthPlace": "Shushtar (near Guadix, Granada), Al-Andalus",
+    "birthYear": 1212,
+    "birthYearApprox": true,
+    "burialLocation": "Damietta, Nile Delta, Egypt",
+    "chronologyNote": "c. 610–668 AH / 1212–1269 CE; active across Al-Andalus, the Maghreb, Egypt, and Syria.",
+    "civilizationalImpacts": [
+      "Pioneered the use of colloquial Andalusi-Maghrebi Arabic strophic poetry for high Sufi metaphysics.",
+      "Shaped North African and Levantine samaʿ liturgy, bridging elite Akbari thought and popular devotion."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1269,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Absolute existential unity (wahda mutlaqa)",
+      "Vernacular liturgical audition (zajal and muwashshah)",
+      "Mendicant detachment (tajrid) and self-effacement"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Classical Consensus",
+          "genre": "Strophic zajal, muwashshah, and classical qasida collection",
+          "note": "Groundbreaking poetic corpus wedding vernacular Andalusi song forms to philosophical monism.",
+          "originalTitle": "ديوان أبي الحسن الششتري",
+          "title": "Diwan Abi al-Hasan al-Shushtari"
+        },
+        {
+          "attributionStatus": "Classical Consensus",
+          "genre": "Epistle on Sufi stations and radical poverty",
+          "note": "Prose treatise detailing spiritual detachment, initiatic lineages, and stages of realization.",
+          "originalTitle": "الرسالة البغدادية",
+          "title": "Al-Risala al-Baghdadiyya"
+        },
+        {
+          "attributionStatus": "Classical Consensus",
+          "genre": "Didactic metaphysical poem",
+          "note": "Famous ode inventorying the classical and philosophical Sufi masters from Hallaj to Ibn ʿArabi and Ibn Sabʿin.",
+          "originalTitle": "القصيدة النونية",
+          "title": "Al-Qasida al-Nuniyya"
+        }
+      ],
+      "civilizationalInfluence": "By transposing complex Akbari and Sabʿini metaphysics into accessible colloquial Andalusi strophic songs (azjal and muwashshahat), al-Shushtari permanently transformed Arabic sacred music. His lyrics remain staples of Moroccan, Algerian, Tunisian, and Syrian samaʿ ensembles and inspired major commentaries by Ahmad Zarruq and Ibn ʿAjiba.",
+      "contemporaryRelevance": "Al-Shushtari is studied globally in Andalusi literary history, ethnomusicology, and Islamic philosophy for demonstrating how vernacular aesthetics, interreligious imagery, and high metaphysical theology converged across the thirteenth-century Mediterranean.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Maghrebi-Egyptian biographical records",
+          "name": "Mendicant Sabʿini-Shushtari fuqara' of Damietta and Cairo",
+          "relationship": "Itinerant disciples who transmitted his Diwan and buried him at Damietta",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later Shadhili commentators such as Ahmad Zarruq and Ibn ʿAjiba reinterpreted al-Shushtari's radical Sabʿini monism (wahda mutlaqa) within orthodox Shadhili experiential norms to safeguard his liturgical corpus against juristic censure.",
+        "historicalEvidence": "Well-attested by near-contemporary Maghrebi and Andalusi biographers including al-Ghubrini ('Unwan al-Diraya, written c. 1300), Ibn al-Khatib (al-Ihata), and al-Maqqari (Nafh al-Tib).",
+        "philosophicalCommentary": "His Nuniyya explicitly situates his intellectual genealogy among philosophers and mystics including Ibn Sina, Ibn Tufayl, Suhrawardi, Ibn ʿArabi, and Ibn Sabʿin, documenting the fusion of Falsafa and tasawwuf in late Al-Andalus.",
+        "traditionalNarrative": "Sufi memory celebrates the noble-born Andalusi scholar renouncing wealth at Ibn Sabʿin's command, donning a patched cloak, and wandering marketplaces playing a bendir while singing 'Shuwaykh min ard Miknas'."
+      },
+      "extendedBiography": "Abu al-Hasan ʿAli al-Shushtari was born of noble lineage near Guadix in Granada and received a thorough education in Quranic readings, jurisprudence, and philosophical sciences. As Christian conquests advanced in Al-Andalus, he migrated across Morocco and Ifriqiya, training in the Madaniyya-Shadhiliyya tradition of Abu Madyan before meeting the younger Andalusi philosopher-mystic Ibn Sabʿin in Bougie around 1248 and embracing radical mendicancy.\n\nSettling intermittently in Egypt, Mecca, and Syria while leading itinerant fuqara', al-Shushtari died near Damietta in 1269. By adapting colloquial Andalusi zajal and muwashshah song forms—employing tavern, monastic, and marketplace symbols—to articulate existential unity, he embedded philosophical Sufism within enduring Mediterranean samaʿ liturgies.",
+      "historicalControversies": "Because of his allegiance to Ibn Sabʿin's doctrine of absolute unity (al-wahda al-mutlaqa) and his provocative poetic use of Christian monastic tropes, strict jurists such as Ibn Taymiyya criticized his circle, even as mainstream Shadhili masters canonized his songs through orthodox commentary.",
+      "majorTeachings": [
+        "Divine Reality encompasses all manifestations without multiplicity, perceived when egoic selfhood dissolves through radical poverty (faqr).",
+        "Colloquial speech and popular musical rhythm can awaken contemplative remembrance more directly than scholastic disputation.",
+        "Outward social rank must be relinquished through mendicant humility and blame-accepting sincerity."
+      ],
+      "manuscriptsTextualHeritage": "Survives in multiple Maghrebi and Mashriqi recensions distinguishing Syrian and Egyptian manuscript families, critically edited by ʿAli Sami al-Nashshar (1960) and Federico Corriente (1988), alongside major commentaries by Ahmad Zarruq and Ahmad ibn ʿAjiba.",
+      "philosophicalContributions": [
+        "Bridged Andalusi philosophical monism (Ibn ʿArabi and Ibn Sabʿin) with popular strophic poetics, creating a vernacular register for ontological metaphysics.",
+        "Documented in his Nuniyya an explicit canon of Islamic philosophical mysticism uniting Peripatetic thinkers and ecstatic Sufis."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad al-Ghubrini, ʿUnwan al-Diraya fi-man ʿUrifa min al-ʿUlama' fi al-Mi'a al-Sabiʿa bi-Bijaya.",
+          "note": "Earliest detailed biographical account by a thirteenth-century Bougie scholar.",
+          "sourceType": "Classical biographical dictionary"
+        },
+        {
+          "citation": "Lisan al-Din ibn al-Khatib, al-Ihata fi Akhbar Gharnata.",
+          "note": "Granadan historical biography preserving key details of his Andalusi background and travels.",
+          "sourceType": "Regional historical chronicle"
+        },
+        {
+          "citation": "Ahmad ibn ʿAjiba, Sharh Nuniyyat wa-Khamriyyat wa-Muwashshahat al-Shushtari.",
+          "note": "Major Darqawi-Shadhili doctrinal commentary on al-Shushtari's lyrics.",
+          "sourceType": "Sufi poetic commentary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Lourdes María Alvarez",
+          "publication": "Paulist Press",
+          "title": "Abu al-Hasan al-Shushtari: Songs of Love and Devotion",
+          "year": "2009"
+        },
+        {
+          "author": "Federico Corriente",
+          "publication": "Consejo Superior de Investigaciones Científicas",
+          "title": "Poesía estrófica (cejeles y/o muwaššahat) atribuida al místico granadino Aš-Šuštari",
+          "year": "1988"
+        },
+        {
+          "author": "Louis Massignon",
+          "publication": "Bulletin d'Études Orientales",
+          "title": "Recherches sur Shushtari, poète andalou enterré à Damiette",
+          "year": "1949"
+        }
+      ],
+      "spiritualPractices": [
+        "Communal liturgical singing (samaʿ) of colloquial azjal and muwashshahat accompanied by frame drum.",
+        "Itinerant mendicancy (siyaha and tajrid) designed to dismantle social prestige and attachment."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical treatises and al-Ghubrini's biography",
+          "name": "Abu Muhammad ʿAbd al-Haqq ibn Sabʿin",
+          "relationship": "Primary philosophical-mystical master met in Bougie around 1248",
+          "slug": null
+        },
+        {
+          "evidenceType": "Initiatic notice in al-Risala al-Baghdadiyya",
+          "name": "Disciples of Abu Madyan Shuʿayb (Madaniyya circle)",
+          "relationship": "Early Maghrebi spiritual mentors prior to his allegiance to Ibn Sabʿin",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Madyan's Maghrebi circle & Ibn Sabʿin -> Abu al-Hasan al-Shushtari -> Sabʿini-Shushtari mendicants in Egypt -> integration into Shadhili-Zarruqi and Darqawi liturgical chains.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Sabʿiniyya-Madaniyya and Shadhiliyya liturgical transmission"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Shaykh al-Fuqara' wa-Shaʿir al-Wahda",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Trained in Abu Madyan's Maghrebi stream and canonized across Shadhili-Darqawi liturgical and commentarial traditions.",
+        "isDisputed": false,
+        "role": "Liturgical Poet & Transmitter",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Expounded Akbari and Sabʿini existential unity in strophic and classical Arabic verse.",
+        "isDisputed": false,
+        "role": "Poetic Expositor",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Abu al-Hasan al-Shushtari",
+    "originalScriptName": "أبو الحسن الششتري",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Diwan Abi al-Hasan al-Shushtari (qasa'id and azjal)",
+      "Al-Risala al-Baghdadiyya (epistle on Sufi stations)",
+      "Al-Ghubrini, ʿUnwan al-Diraya (biographical notice)"
+    ],
+    "regionSlug": "murcia-almeria-granada",
+    "residenceCenters": [
+      "Guadix (Granada)",
+      "Bougie (Bijaya)",
+      "Cairo",
+      "Damietta"
+    ],
+    "shortSummary": "Andalusi Sufi poet who pioneered colloquial Arabic strophic zajal songs expounding metaphysical unity.",
+    "slug": "abu-al-hasan-al-shushtari",
+    "teachingCenters": [
+      "Bougie",
+      "Damascus",
+      "Damietta"
+    ],
+    "themes": [
+      "unity-of-being",
+      "vernacular-mystical-literature",
+      "poetry-artistic-expression",
+      "sama-sacred-music",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Synthesized Madaniyya-Shadhiliyya praxis with the philosophical monism of Ibn Sabʿin.",
+      "His songs entered Shadhili, Darqawi, and Andalusi-Maghrebi samaʿ repertoires."
+    ],
+    "transmissionRoleLabel": "Pioneer of Vernacular Sufi Zajal",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "al-Sayyid al-Badawi",
+      "Abu al-Fityan Ahmad ibn ʿAli al-Badawi",
+      "Shaykh al-ʿArab"
+    ],
+    "archiveId": "SSC-MPA-0421",
+    "biography": "Born in Fez of Sharifian descent and raised in Mecca, Ahmad al-Badawi traveled to Rifaʿi centers in Iraq before settling in Tanta around 1236, founding Egypt's most influential Delta Sufi order.",
+    "birthPlace": "Fez, Morocco",
+    "birthYear": 1199,
+    "birthYearApprox": true,
+    "burialLocation": "Mosque-Shrine of Sayyid Ahmad al-Badawi, Tanta, Egypt",
+    "chronologyNote": "596–675 AH / 1199–1276 CE; settled in Tanta c. 634/1236 during late Ayyubid and early Mamluk rule.",
+    "civilizationalImpacts": [
+      "Anchored the Badawiyya (Ahmadiyya) network across the Nile Delta, integrating rural and urban Egyptian society.",
+      "Made Tanta Egypt's premier pilgrimage center outside Cairo through an enduring civic and devotional mawlid."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1276,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Qutbiyya (axial sainthood of the Four Poles)",
+      "Silent rooftop contemplation (sutuhiyya)",
+      "Chivalric service and protection of the vulnerable"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Traditional Liturgical Attribution",
+          "genre": "Devotional litanies and prayers",
+          "note": "Short Quranic and Prophetic invocations transmitted orally through his khalifa ʿAbd al-ʿAl and Badawi lodges.",
+          "originalTitle": "أحزاب وأوراد السيد البدوي",
+          "title": "Ahzab wa-Awrad al-Sayyid al-Badawi"
+        }
+      ],
+      "civilizationalInfluence": "Revered as one of the Four Spiritual Poles (al-Aqtab al-Arbaʿa) alongside ʿAbd al-Qadir al-Jilani, Ahmad al-Rifaʿi, and Ibrahim al-Dusuqi, al-Badawi generated the Badawiyya (Ahmadiyya) fraternity and over a dozen sub-branches—including the Bayyumiyya, Shinnawiyya, and Sutuhiyya—which shaped Egyptian popular piety, guild solidarities, and Mamluk-Ottoman patronage for seven centuries.",
+      "contemporaryRelevance": "The Mosque-Shrine of Sayyid Ahmad al-Badawi in Tanta remains one of the largest pilgrimage sites in the Sunni world, drawing millions annually during his autumn mawlid and serving historians and anthropologists as a primary model of institutional sainthood and social cohesion in Egypt.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Mamluk chronicles and Badawi silsila consensus",
+          "name": "Shaykh ʿAbd al-ʿAl (d. 1333)",
+          "relationship": "Principal khalifa and institutional organizer of the Sutuhiyya-Badawiyya community in Tanta",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians such as Catherine Mayeur-Jaouen contrast the sparse early Mamluk chronicle notices of an austere, taciturn ascetic on a Tanta rooftop with the expansive warrior-saint liberating Christian-held captives in later Mamluk and Ottoman popular epics.",
+        "historicalEvidence": "Attested in fourteenth- and fifteenth-century Mamluk biographical dictionaries by Ibn al-Mulaqqin, Ibn Taghribirdi, al-Sakhawi, and Ibn Hajar al-ʿAsqalani, which confirm his Husayni genealogy, arrival from Mecca via Iraq, residence in Tanta, death in 675/1276, and succession by ʿAbd al-ʿAl.",
+        "philosophicalCommentary": "Though non-speculative in personal method, later Egyptian scholars such as ʿAbd al-Wahhab al-Shaʿrani integrated al-Badawi's axial sainthood (qutbiyya) into classical theories of cosmic spiritual hierarchy (rijal al-ghayb).",
+        "traditionalNarrative": "Badawi hagiography portrays him as a veiled youth ('al-Badawi') of heroic horsemanship in Mecca who experienced spiritual transformation, journeyed to the graves of Rifaʿi and Jilani in Iraq, subdued rival miracle-workers such as Fatima bint Birri, and miraculously rescued Muslim captives from Crusader prisons."
+      },
+      "extendedBiography": "Abu al-Fityan Ahmad ibn ʿAli al-Badawi was born in Fez to a Husayni family that migrated to Mecca around 1206. After memorizing the Quran and studying Shafiʿi law, he embraced silence and asceticism, traveling around 1230 to southern Iraq to visit Rifaʿi and Qadiri centers before following a visionary directive to Tanta in Egypt's central Nile Delta around 1236.\n\nIn Tanta, al-Badawi practiced prolonged silent vigil and fasting atop a host's rooftop, earning his early disciples the name Sutuhiyya ('rooftop dwellers'). Leaving no formal treatises, he transmitted brief litanies and ethical counsels centered on feeding the poor and defending the vulnerable; after his death in 1276, his successor ʿAbd al-ʿAl organized the Badawiyya into Egypt's foremost popular tariqa.",
+      "historicalControversies": "Periodically across Mamluk, Ottoman, and modern times, reformist jurists criticized exuberant festival practices around the Tanta mawlid while defending al-Badawi's personal piety and Sharifian sanctity—most notably in juridical defenses by al-Suyuti, al-Shaʿrani, and Azhari scholars.",
+      "majorTeachings": [
+        "True sainthood expresses itself in compassionate feeding of the destitute, shelter for the weak, and patient endurance of harm.",
+        "Prolonged silence, fasting, and continuous dhikr purify the heart far more reliably than ostentatious scholarly dispute.",
+        "Chivalric integrity (futuwwa) requires humility before God combined with fearless moral solidarity toward fellow creatures."
+      ],
+      "manuscriptsTextualHeritage": "Al-Badawi authored no prose treatises; his textual legacy consists of orally transmitted litanies (ahzab), brief ethical testamentary counsels (wasaya) to his disciple ʿAbd al-ʿAl, and rich Mamluk-Ottoman manaqib compilations such as al-Jawahir al-Saniyya.",
+      "philosophicalContributions": [
+        "Exemplified the synthesis of Sharifian charisma, Iraqi Rifaʿi asceticism, and Egyptian futuwwa ethics into an enduring model of civic wilayah.",
+        "Became a central archetype in Egyptian Sufi cosmology of the Four Axial Poles (al-Aqtab al-Arbaʿa) governing spiritual dispensation."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn Taghribirdi, al-Nujum al-Zahira fi Muluk Misr wa-al-Qahira.",
+          "note": "Mamluk historical chronicle recording al-Badawi's biography, death date in Tanta, and early disciples.",
+          "sourceType": "Mamluk historical chronicle"
+        },
+        {
+          "citation": "ʿAbd al-Wahhab al-Shaʿrani, al-Tabaqat al-Kubra (Lawaqih al-Anwar).",
+          "note": "Authoritative sixteenth-century Egyptian Sufi biographical notice by a Badawi-affiliated scholar.",
+          "sourceType": "Sufi biographical tabaqat"
+        },
+        {
+          "citation": "ʿAbd al-Samad al-Ahmadi, al-Jawahir al-Saniyya wa-al-Karamat al-Ahmadiyya.",
+          "note": "Classic seventeenth-century hagiographical compilation of Badawi traditions and counsels.",
+          "sourceType": "Hagiographical manaqib"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Catherine Mayeur-Jaouen",
+          "publication": "Institut Français d'Archéologie Orientale",
+          "title": "Al-Sayyid al-Badawi: Un grand saint de l'islam égyptien",
+          "year": "1994"
+        },
+        {
+          "author": "Karl Vollers & Enno Littmann",
+          "publication": "Brill (Encyclopaedia of Islam, 2nd ed.)",
+          "title": "Ahmad al-Badawi",
+          "year": "1960"
+        },
+        {
+          "author": "J. Spencer Trimingham",
+          "publication": "Oxford University Press",
+          "title": "The Sufi Orders in Islam",
+          "year": "1971"
+        }
+      ],
+      "spiritualPractices": [
+        "Prolonged silent contemplation, fasting, and nocturnal vigil conducted on rooftops (sutuhiyya).",
+        "Communal recitation of short Quranic ahzab and red-bannered dhikr assemblies centered on Tanta."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical tabaqat and Iraqi-Egyptian initiatic accounts",
+          "name": "Shaykh Birri (Rifaʿi-Bata'ihi master in Iraq)",
+          "relationship": "Initiatic link in southern Iraq prior to al-Badawi's settlement in Tanta",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Iraqi Rifaʿi-Bata'ihi masters -> Sayyid Ahmad al-Badawi -> Shaykh ʿAbd al-ʿAl -> Sutuhiyya, Shinnawiyya, Halabiyya, and Bayyumiyya branches of the Badawiyya.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Badawiyya (Ahmadiyya) foundational silsila"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Qutb al-Aqtab / Abu al-Fityan",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous founder of the Badawiyya (Ahmadiyya) order institutionalized in Tanta by his khalifa ʿAbd al-ʿAl.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "badawiyya"
+      },
+      {
+        "affiliationNote": "Visited Rifaʿi-Bata'ihi centers in southern Iraq and incorporated early Iraqi initiatic elements before moving to Egypt.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "rifaiyya"
+      }
+    ],
+    "name": "Sayyid Ahmad al-Badawi",
+    "originalScriptName": "السيد أحمد البدوي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Hizb al-Badawi and liturgical awrad attributed to him",
+      "Al-Shaʿrani, al-Tabaqat al-Kubra (hagiographical notice)",
+      "ʿAbd al-Samad al-Ahmadi, al-Jawahir al-Saniyya"
+    ],
+    "regionSlug": "egypt",
+    "residenceCenters": [
+      "Fez",
+      "Mecca",
+      "Tanta"
+    ],
+    "shortSummary": "Eponymous founder of the Badawiyya order in Tanta and one of the Four Spiritual Poles of Sunni Sufism.",
+    "slug": "ahmad-al-badawi",
+    "teachingCenters": [
+      "Tanta"
+    ],
+    "themes": [
+      "wilayah-sainthood",
+      "institutional-orders",
+      "asceticism-renunciation",
+      "contemplation-dhikr",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Initiated into Iraqi Rifaʿi-Bata'ihi lineages before establishing his own circle in Tanta.",
+      "Institutional consolidation of the Badawiyya was carried out by his khalifa ʿAbd al-ʿAl."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Badawiyya",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shihab al-Din Abu al-ʿAbbas Ahmad ibn ʿUmar al-Ansari al-Mursi",
+      "Sidi Abu al-ʿAbbas al-Mursi"
+    ],
+    "archiveId": "SSC-MPA-0422",
+    "biography": "Born in Murcia and initiated by Abu al-Hasan al-Shadhili in Tunis, Abu al-ʿAbbas al-Mursi led the emerging Shadhili community in Alexandria for thirty years and trained Ibn ʿAta' Allah al-Iskandari.",
+    "birthPlace": "Murcia, Al-Andalus",
+    "birthYear": 1219,
+    "birthYearApprox": false,
+    "burialLocation": "Abu al-ʿAbbas al-Mursi Mosque, Alexandria, Egypt",
+    "chronologyNote": "616–686 AH / 1219–1287 CE; succeeded al-Shadhili in 656/1258 and taught in Alexandria until his death.",
+    "civilizationalImpacts": [
+      "Institutionalized Alexandria as the intellectual nexus connecting Andalusi, Maghrebi, and Mamluk Sufism.",
+      "Mentored Ibn ʿAta' Allah and al-Busiri, shaping the literary and doctrinal foundations of the Shadhiliyya."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1287,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Gratitude (shukr) and reliance upon Divine Providence",
+      "Sober integration of inward gnosis and outward law",
+      "Fourfold division of human times between grace and trial"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Traditional Liturgical Attribution (recorded by Ibn ʿAta' Allah)",
+          "genre": "Devotional litany",
+          "note": "Liturgical prayer preserved within early Shadhili collections alongside his oral aphorisms in Lata'if al-Minan.",
+          "originalTitle": "حزب أبي العباس المرسي",
+          "title": "Hizb Abi al-ʿAbbas al-Mursi"
+        }
+      ],
+      "civilizationalInfluence": "As the crucial second link of the Shadhiliyya, al-Mursi ensured that Abu al-Hasan al-Shadhili's oral teaching did not remain an ephemeral charismatic circle but matured into an enduring urban Sufi school respected by Mamluk jurists such as ʿIzz al-Din ibn ʿAbd al-Salam and Ibn Daqiq al-ʿId. His Alexandria mosque remains the spiritual landmark of Egypt's Mediterranean coast.",
+      "contemporaryRelevance": "Al-Mursi's psychology of the four human conditions—blessing calling for gratitude, trial calling for patience, obedience calling for humility, and slip calling for repentance—remains a foundational framework taught across contemporary Shadhili communities worldwide.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Firsthand eyewitness testimony in Lata'if al-Minan",
+          "name": "Taj al-Din Ibn ʿAta' Allah al-Iskandari",
+          "relationship": "Chief successor, biographer, and doctrinal codifier of the Shadhiliyya",
+          "slug": "ibn-ata-allah-al-iskandari"
+        },
+        {
+          "evidenceType": "Contemporary Egyptian literary and Shadhili sources",
+          "name": "Sharaf al-Din Muhammad al-Busiri",
+          "relationship": "Disciple and panegyric poet of the Prophet in Alexandria and Cairo",
+          "slug": "sharaf-al-din-al-busiri"
+        },
+        {
+          "evidenceType": "Mamluk biographical and Shadhili sources",
+          "name": "Yaqut al-ʿArshi",
+          "relationship": "Senior Ethiopian-born spiritual successor in Alexandria",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Like al-Shadhili before him, al-Mursi explicitly declined to compose books, stating 'my companions are my books'; scholars highlight how Ibn ʿAta' Allah's literary formulation faithfully preserved his oral pedagogy while systematizing it for Mamluk scholarly audiences.",
+        "historicalEvidence": "Exceptionally well-documented through the firsthand memoir Lata'if al-Minan written by his direct disciple Ibn ʿAta' Allah al-Iskandari (d. 1309), corroborated by Mamluk biographical dictionaries of al-Subki, al-Dhahabi, and al-Suyuti.",
+        "philosophicalCommentary": "His oral exegeses in Lata'if al-Minan articulate a refined epistemology of divine names, providential causality, and constant witnessing (shuhud) amid ordinary professional life without requiring monastic withdrawal.",
+        "traditionalNarrative": "Shadhili tradition recounts al-Shadhili's declaration: 'Abu al-ʿAbbas, I have only kept company with you so that you might become me and I become you,' affirming full transmission of his inward station before al-Shadhili's death at Humaythara in 1258."
+      },
+      "extendedBiography": "Shihab al-Din Abu al-ʿAbbas Ahmad ibn ʿUmar al-Mursi was born in Murcia in 1219 to a prosperous merchant family and educated in Quran, jurisprudence, and literature. In 1242 he sailed with his parents toward Mecca; after a shipwreck off Cape Bon in Tunisia left him and his brother surviving in Tunis, he encountered Abu al-Hasan al-Shadhili, married his master's daughter, and accompanied him to Alexandria around 1244.\n\nDesignated principal successor before al-Shadhili died at Humaythara in 1258, al-Mursi guided the Shadhiliyya in Alexandria for nearly three decades until his death in 1287. Refusing state stipends and abstaining from writing books, he formed disciples as living texts—most notably Ibn ʿAta' Allah al-Iskandari and al-Busiri—rooting sober contemplative gnosis at the heart of Mamluk scholarly life.",
+      "historicalControversies": "Unlike ecstatic or mendicant movements, al-Mursi avoided open conflict with Mamluk jurists through strict adherence to Sunni orthopraxy and refusal of royal endowments, though he firmly corrected literalist scholars—including the young jurist Ibn ʿAta' Allah prior to his conversion to Sufism—who denied experiential gnosis beyond outward legal rulings.",
+      "majorTeachings": [
+        "Human experience revolves through four moments—grace, trial, obedience, and sin—each demanding its proper inward response: gratitude, patience, witnessing divine favor, and repentance.",
+        "Authentic spiritual poverty consists of inner non-attachment and reliance on God while fulfilling worldly duties with scrupulous integrity.",
+        "True books are transformed human hearts rather than ink on paper; living companionship (suhbah) transmits realization."
+      ],
+      "manuscriptsTextualHeritage": "Although al-Mursi deliberately wrote no treatises, an extensive verbatim corpus of his discourses, Quranic interpretations, prayers (ahzab), and spiritual counsels was recorded directly by his disciple Ibn ʿAta' Allah al-Iskandari in Lata'if al-Minan.",
+      "philosophicalContributions": [
+        "Formulated the fourfold typology of temporal states (aqsam al-awqat) that became a cornerstone of Shadhili moral and contemplative psychology.",
+        "Articulated the doctrine of sober engagement with social causality (asbab) while maintaining inward witnessing of sole Divine Agency."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn ʿAta' Allah al-Iskandari, Lata'if al-Minan fi Manaqib Abi al-ʿAbbas al-Mursi wa-Shaykhihi Abi al-Hasan.",
+          "note": "Primary firsthand biography and collection of al-Mursi's oral teachings by his chief disciple.",
+          "sourceType": "Firsthand Sufi biography"
+        },
+        {
+          "citation": "Ibn al-Sabbagh, Durrat al-Asrar wa-Tuhfat al-Abrar.",
+          "note": "Early fourteenth-century North African Shadhili source confirming Tunisian and Alexandrian succession.",
+          "sourceType": "Sufi biographical chronicle"
+        },
+        {
+          "citation": "Jalal al-Din al-Suyuti, Husn al-Muhadara fi Tarikh Misr wa-al-Qahira.",
+          "note": "Mamluk historical notice attesting al-Mursi's standing among Egyptian scholars and saints.",
+          "sourceType": "Mamluk historical compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Nancy Roberts (trans.)",
+          "publication": "Fons Vitae",
+          "title": "The Subtle Blessings in the Saintly Lives of Abu al-Abbas al-Mursi and His Master Abu al-Hasan (Lata'if al-Minan)",
+          "year": "2005"
+        },
+        {
+          "author": "Victor Danner",
+          "publication": "Studia Islamica",
+          "title": "The Shadhiliyyah and North African Sufism",
+          "year": "1973"
+        },
+        {
+          "author": "Éric Geoffroy",
+          "publication": "Brill (Encyclopaedia of Islam, 2nd ed., Suppl.)",
+          "title": "al-Mursi, Abu 'l-ʿAbbas",
+          "year": "2004"
+        }
+      ],
+      "spiritualPractices": [
+        "Transformative spiritual companionship (suhbah) and disciplined self-examination across the four states of time.",
+        "Regular recitation of Shadhili litanies (Hizb al-Bahr, Hizb al-Kabir, and Hizb al-Mursi) integrated with daily obligatory worship."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Firsthand documentation in Lata'if al-Minan",
+          "name": "Abu al-Hasan al-Shadhili",
+          "relationship": "Initiating master and father-in-law from Tunis to Alexandria (1242–1258)",
+          "slug": "abu-al-hasan-al-shadhili"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Madyan -> ʿAbd al-Salam ibn Mashish -> Abu al-Hasan al-Shadhili -> Abu al-ʿAbbas al-Mursi -> Ibn ʿAta' Allah al-Iskandari & Yaqut al-ʿArshi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Foundational Shadhiliyya axial silsila"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Qutb al-Zaman Shihab al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Chief khalifa of Abu al-Hasan al-Shadhili who consolidated the order in Alexandria and trained Ibn ʿAta' Allah.",
+        "isDisputed": false,
+        "role": "Principal Successor & Custodian",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "Abu al-ʿAbbas al-Mursi",
+    "originalScriptName": "أبو العباس المرسي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Ibn ʿAta' Allah al-Iskandari, Lata'if al-Minan",
+      "Hizb Abi al-ʿAbbas al-Mursi (liturgical litany)",
+      "Ibn al-Sabbagh, Durrat al-Asrar"
+    ],
+    "regionSlug": "egypt",
+    "residenceCenters": [
+      "Murcia",
+      "Tunis",
+      "Alexandria",
+      "Cairo"
+    ],
+    "shortSummary": "Andalusi-born chief successor of Abu al-Hasan al-Shadhili who consolidated the Shadhiliyya in Alexandria.",
+    "slug": "abu-al-abbas-al-mursi",
+    "teachingCenters": [
+      "Alexandria",
+      "Cairo"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "suhbah-spiritual-companionship",
+      "spiritual-psychology",
+      "tazkiyah-purification",
+      "spiritual-authority-shaykhhood"
+    ],
+    "transmissionNotes": [
+      "Designated principal khalifa of Abu al-Hasan al-Shadhili prior to the master's death in 1258.",
+      "His oral teachings were preserved by his disciple Ibn ʿAta' Allah in Lata'if al-Minan."
+    ],
+    "transmissionRoleLabel": "Second Master of the Shadhiliyya",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Imam al-Busiri",
+      "Abu ʿAbd Allah Muhammad ibn Saʿid al-Sanhaji al-Busiri"
+    ],
+    "archiveId": "SSC-MPA-0423",
+    "biography": "Of Sanhaja Berber ancestry, al-Busiri served in Egyptian administration before joining Abu al-ʿAbbas al-Mursi's circle, composing Prophetic panegyrics recited across the global Muslim world.",
+    "birthPlace": "Dalas or Abusir, Beni Suef / Nile Delta region, Egypt",
+    "birthYear": 1212,
+    "birthYearApprox": false,
+    "burialLocation": "Mosque of Imam al-Busiri, Alexandria, Egypt",
+    "chronologyNote": "608–c. 694 AH / 1212–1294 CE (some sources give 695 or 696 AH); active in Bilbays, Cairo, and Alexandria.",
+    "civilizationalImpacts": [
+      "Authored Qasidat al-Burda, generating hundreds of commentaries, takhmis expansions, and translations globally.",
+      "Embedded communal Burda recitation into architectural epigraphy, healing rituals, and Sufi gatherings worldwide."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1294,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Mahabba Muhammadiyya (devotional love of the Prophet)",
+      "Tawassul and shafaʿa (intercession through praise)",
+      "Moral self-reckoning of the commanding soul (nafs)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Indisputable",
+          "genre": "160-verse Prophetic panegyric ode (madih nabawi)",
+          "note": "Most celebrated poem in Islamic devotional history, moving from elegiac longing and psychological self-critique to Prophetic biography and supplication.",
+          "originalTitle": "الكواكب الدرية في مدح خير البرية (قصيدة البردة)",
+          "title": "Al-Kawakib al-Durriyya fi Madh Khayr al-Bariyya (Qasidat al-Burda)"
+        },
+        {
+          "attributionStatus": "Autograph / Indisputable",
+          "genre": "456-verse Prophetic panegyric ode rhyming in hamza",
+          "note": "Encyclopedic devotional ode detailing the Prophet's life, miracles, virtues, and pilgrimage sites.",
+          "originalTitle": "أم القرى في مدح خير الورى (القصيدة الهمزية)",
+          "title": "Umm al-Qura fi Madh Khayr al-Wara (al-Qasida al-Hamziyya)"
+        },
+        {
+          "attributionStatus": "Autograph / Indisputable",
+          "genre": "Collected poetry and Prophetic odes",
+          "note": "Includes al-Mudariyya, Dhukhr al-Maʿad, and social-satirical verse from his Mamluk administrative career.",
+          "originalTitle": "ديوان البوصيري",
+          "title": "Diwan al-Busiri"
+        }
+      ],
+      "civilizationalInfluence": "Al-Busiri's Burda and Hamziyya established the universal liturgical standard for madih nabawi from Morocco and West Africa to Ottoman Anatolia, South Asia, and the Malay Archipelago. Over ninety Arabic commentaries and countless translations into Persian, Urdu, Swahili, Turkish, Javanese, and Hausa transformed the Burda into a shared civilizational grammar of love for the Prophet.",
+      "contemporaryRelevance": "Recited weekly in Shadhili, Ba ʿAlawi, Tijani, Qadiri, and Chishti gatherings worldwide, the Burda also anchors contemporary scholarship on material religion, calligraphic architecture (such as Cairo's and Istanbul's shrines), and Sufi devotional aesthetics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Mamluk literary and recitational isnads",
+          "name": "Athir al-Din Abu Hayyan al-Gharnati and Mamluk hadith-literary transmitters",
+          "relationship": "Transmitters who received ijaza directly from al-Busiri to recite the Burda and his Diwan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Hanbali-Salafi polemicists later criticized final supplicatory verses of the Burda addressing the Prophet for intercession, whereas mainstream Ashʿari-Maturidi jurists and Sufi commentators—including al-Bajuri, al-Qastallani, and Ibn Hajar al-Haytami—defended them as orthodox rhetorical expressions of tawassul dependent entirely on Divine Will.",
+        "historicalEvidence": "Thoroughly documented by near-contemporary Mamluk biographers including Ibn Shakir al-Kutubi (Fawat al-Wafayat), al-Safadi (al-Wafi bi-al-Wafayat), and al-Maqrizi, recording his scribal posts in Bilbays, calligraphy skills, companionship with Abu al-ʿAbbas al-Mursi, and composition of the Burda.",
+        "philosophicalCommentary": "Commentators such as Khalid al-Azhari, Mulla ʿAli al-Qari, and Ahmad ibn ʿAjiba analyzed chapters two and three of the Burda as a concise manual of Sufi psychology diagnosing the subtleties of the commanding ego (al-nafs al-ammara) before turning toward Prophetic illumination.",
+        "traditionalNarrative": "As narrated in al-Kutubi's early account from al-Busiri himself, while afflicted by hemiplegia (falij), the poet composed the ode in solitary prayer, beheld the Prophet in a dream casting his mantle (burda) over him, and awoke physically healed."
+      },
+      "extendedBiography": "Sharaf al-Din Abu ʿAbd Allah Muhammad ibn Saʿid al-Busiri was born in 1212 in Upper/Middle Egypt of Sanhaja Berber descent, bearing nisbas to both Dalas and Abusir. Trained in Arabic philology, calligraphy, and Quranic sciences in Cairo, he worked for years as a financial clerk and scribe in Bilbays in the eastern Delta while composing sharp social verse on Mamluk bureaucratic corruption.\n\nLater drawn into the Alexandrian and Cairene Shadhili circle of Abu al-ʿAbbas al-Mursi alongside Ibn ʿAta' Allah, al-Busiri redirected his poetic mastery entirely toward Prophetic devotion. Composing al-Kawakib al-Durriyya (Qasidat al-Burda) during recovery from paralysis, together with the monumental Hamziyya, he created Islam's most widely memorized and commented liturgical poem before dying around 1294.",
+      "historicalControversies": "While universally embraced across classical Sunni madrasa curricula and Sufi orders, modern Wahhabi-Salafi critics objected to verses such as 'O noblest of creation, I have none to turn to save you in universal calamity'; Sunni scholastics consistently replied in formal commentaries that such poetic address affirms Prophetic shafaʿa by God's leave rather than independent divinity.",
+      "majorTeachings": [
+        "Relentless discipline of the egoic soul—likened to weaning a stubborn infant—is prerequisite to genuine spiritual longing.",
+        "Wholehearted love and praise of the Prophet Muhammad align the believer's character with prophetic mercy and moral beauty.",
+        "Poetic devotion unites aesthetic excellence, theological orthodoxy, and heartfelt contrition as a means of spiritual healing."
+      ],
+      "manuscriptsTextualHeritage": "Among the richest manuscript traditions in Islamic history, featuring luxury Mamluk, Ilkhanid, Timurid, and Ottoman illuminated codices, healing talismanic scrolls, architectural friezes, over ninety classical Arabic sharh commentaries, and dozens of five-line takhmis expansions.",
+      "philosophicalContributions": [
+        "Structured the madih nabawi genre as an integrated spiritual itinerary moving from nostalgic yearning (nasib) and nafs-diagnosis to sacred history and eschatological hope.",
+        "Synthesized sober Shadhili self-scrutiny with accessible devotional lyricism capable of uniting elite scholars and lay congregations."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn Shakir al-Kutubi, Fawat al-Wafayat.",
+          "note": "Early fourteenth-century biographical notice preserving the dream-healing account of the Burda.",
+          "sourceType": "Mamluk biographical dictionary"
+        },
+        {
+          "citation": "Salah al-Din al-Safadi, al-Wafi bi-al-Wafayat.",
+          "note": "Detailed fourteenth-century literary biography recording al-Busiri's life, posts, and poetic works.",
+          "sourceType": "Classical biographical encyclopedia"
+        },
+        {
+          "citation": "Ibrahim al-Bajuri and Ahmad ibn ʿAjiba, Shuruh Qasidat al-Burda.",
+          "note": "Representative Azhari juristic and Shadhili mystical commentaries on the Burda.",
+          "sourceType": "Theological and Sufi commentaries"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Suzanne Pinckney Stetkevych",
+          "publication": "Indiana University Press",
+          "title": "The Mantle Odes: Arabic Praise Poems to the Prophet Muhammad",
+          "year": "2010"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "Columbia University Press",
+          "title": "And Muhammad Is His Messenger: The Veneration of the Prophet in Islamic Piety",
+          "year": "1985"
+        },
+        {
+          "author": "Th. Emil Homerin",
+          "publication": "Brill (Encyclopaedia of Islam, THREE)",
+          "title": "al-Busiri",
+          "year": "2010"
+        }
+      ],
+      "spiritualPractices": [
+        "Choral and antiphonal recitation of Qasidat al-Burda and al-Mudariyya in Thursday-eve and dawn Sufi gatherings.",
+        "Contemplative invocation of blessings upon the Prophet (salawat) paired with moral self-accounting (muhasabat al-nafs)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Early Shadhili and Mamluk biographical records",
+          "name": "Abu al-ʿAbbas al-Mursi",
+          "relationship": "Shadhili spiritual master in Alexandria and Cairo",
+          "slug": "abu-al-abbas-al-mursi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Hasan al-Shadhili -> Abu al-ʿAbbas al-Mursi -> Sharaf al-Din al-Busiri -> global ijaza chains for reciting Qasidat al-Burda and al-Hamziyya.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya spiritual and Burda recitational transmission"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Madih Khayr al-Anam Imam Sharaf al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated disciple of Abu al-ʿAbbas al-Mursi in Alexandria and companion of Ibn ʿAta' Allah al-Iskandari.",
+        "isDisputed": false,
+        "role": "Initiated Disciple & Devotional Poet",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "Sharaf al-Din Muhammad al-Busiri",
+    "originalScriptName": "شرف الدين محمد البوصيري",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Al-Kawakib al-Durriyya (Qasidat al-Burda)",
+      "Al-Qasida al-Hamziyya (Umm al-Qura)",
+      "Diwan al-Busiri (collected Prophetic panegyrics)"
+    ],
+    "regionSlug": "egypt",
+    "residenceCenters": [
+      "Bilbays",
+      "Cairo",
+      "Alexandria"
+    ],
+    "shortSummary": "Egyptian Shadhili poet whose Qasidat al-Burda became the most widely recited Prophetic ode in Islam.",
+    "slug": "sharaf-al-din-al-busiri",
+    "teachingCenters": [
+      "Cairo",
+      "Alexandria"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "hadith-prophetic-piety",
+      "poetry-artistic-expression",
+      "nafs-selfhood",
+      "ritual-practice"
+    ],
+    "transmissionNotes": [
+      "Initiated into the early Shadhiliyya in Alexandria under Shaykh Abu al-ʿAbbas al-Mursi.",
+      "Transmitted Prophetic devotion through public recitation networks across Mamluk Egypt."
+    ],
+    "transmissionRoleLabel": "Master Poet of Prophetic Panegyric",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Burhan al-Din Ibrahim ibn Abi al-Majd al-Dusuqi",
+      "Abu al-ʿAynayn",
+      "Sidi Ibrahim al-Dusuqi"
+    ],
+    "archiveId": "SSC-MPA-0424",
+    "biography": "Born and active in Dusuq in the Nile Delta, Ibrahim al-Dusuqi integrated Rifaʿi, Suhrawardi, and Shadhili spiritual currents to establish the Burhaniyya order while authoring ethical-mystical treatises.",
+    "birthPlace": "Dusuq, Nile Delta, Egypt",
+    "birthYear": 1255,
+    "birthYearApprox": true,
+    "burialLocation": "Mosque-Shrine of Sidi Ibrahim al-Dusuqi, Dusuq, Egypt",
+    "chronologyNote": "c. 653–696 AH / 1255–1296 CE (variants place birth 633–653 AH and death 676–696 AH); lived in Mamluk Egypt.",
+    "civilizationalImpacts": [
+      "Founded the Burhaniyya-Dusuqiyya order, which became one of Egypt and Sudan's foundational Sufi institutions.",
+      "Transformed Dusuq into a major Delta devotional and educational center during the early Mamluk sultanate."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1296,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Synthesis of sober legal rectitude and unveiling",
+      "Purification of intention and inner vigilance",
+      "Qutbiyya and spiritual guardianship in the Delta"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Classical Tabaqat Attribution (preserved in al-Shaʿrani and Dusuqi manuscripts)",
+          "genre": "Ethical-mystical treatise and aphorisms",
+          "note": "Excerpts extensively quoted by al-Shaʿrani teaching strict adherence to Shariʿa, self-scrutiny, and etiquette of the spiritual guide.",
+          "originalTitle": "الجواهر (أو الحقائق)",
+          "title": "Al-Jawahir (and al-Haqa'iq excerpts)"
+        },
+        {
+          "attributionStatus": "Traditional Liturgical Attribution",
+          "genre": "Initiatic litanies",
+          "note": "Core daily invocations recited across all branches of the Burhaniyya-Dusuqiyya order.",
+          "originalTitle": "الحزب الكبير والحزب الصغير",
+          "title": "Al-Hizb al-Kabir and al-Hizb al-Saghir"
+        }
+      ],
+      "civilizationalInfluence": "Honored as the youngest of the Four Axial Poles (al-Aqtab al-Arbaʿa) of Sunni hagiography, Ibrahim al-Dusuqi anchored the Burhaniyya-Dusuqiyya order (including its Sharnubiyya, Shahawiyya, and modern Sudanese-Egyptian Burhaniyya-Dasuqiyya-Shadhiliyya branches). Sultan Qaytbay and subsequent rulers endowed his Dusuq sanctuary, cementing its role in Egyptian and Nilotic religious life.",
+      "contemporaryRelevance": "Dusuq hosts one of Egypt's largest annual mawlids, while the Burhaniyya-Dasuqiyya-Shadhiliyya expanded in the twentieth century from Egypt and Sudan to Western Europe and North America, keeping al-Dusuqi's ahzab and ethical teachings in active transnational practice.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical tabaqat and Burhani silsila records",
+          "name": "Shaykh Musa Abu al-ʿImran (brother and chief successor)",
+          "relationship": "Brother, spiritual companion, and primary transmitter of the Dusuqiyya lineage",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Exact birth and death years vary across Mamluk and Ottoman notices (with dates ranging between 633/1235–676/1277 and 653/1255–696/1296), and modern historians examine how twentieth-century Burhani publishers systematized manuscripts attributed to him alongside al-Shaʿrani's verified sixteenth-century quotations.",
+        "historicalEvidence": "Attested in Mamluk and early Ottoman Egyptian biographical compendia by Ibn al-Mulaqqin (Tabaqat al-Awliya'), al-Munawi (al-Kawakib al-Durriyya), and especially ʿAbd al-Wahhab al-Shaʿrani (al-Tabaqat al-Kubra), who quotes directly from al-Dusuqi's written counsels and records Mamluk royal endowments at his zawiya.",
+        "philosophicalCommentary": "Unlike purely silent Delta ascetics, al-Dusuqi's preserved maxims insist on uniting outward Shafiʿi jurisprudence (shariʿa) with inward spiritual reality (haqiqa), warning severely against antinomian claimants of sainthood.",
+        "traditionalNarrative": "Hagiographical literature celebrates his Husayni-Rifaʿi ancestry, infant fasting in Ramadan, command of esoteric languages ('Syriac' and languages of birds and beasts), rescuing a child swallowed by a Nile crocodile, and decline of stipends offered by Mamluk Sultan al-Ashraf Khalil."
+      },
+      "extendedBiography": "Burhan al-Din Ibrahim ibn Abi al-Majd al-Dusuqi was born in Dusuq on the Rosetta branch of the Nile to a devout Husayni father and a mother linked to the Iraqi Rifaʿi family. Educated in Shafiʿi jurisprudence and Quranic sciences, he trained in Suhrawardi, Rifaʿi, and early Egyptian Shadhili circles before entering a twenty-year period of secluded retreat and ascetic discipline in his hometown zawiya.\n\nEmerging as a widely revered master during the reigns of Mamluk Sultans Qalawun and al-Ashraf Khalil, al-Dusuqi declined political patronage until requesting endowment revenues strictly to feed the poor and sustain students at his lodge. Dying in Dusuq in his early forties around 1296, he bequeathed ethical writings and litanies that united legal sobriety with axial sainthood at the foundation of the Burhaniyya order.",
+      "historicalControversies": "Al-Dusuqi himself polemicized sharply in his counsels against antinomian dervishes who neglected obligatory prayer or dietary scruples; in modern times, debates occasionally arose in Egypt over edited printings of al-Jawahir, though Azhari authorities upheld his orthodox stature among the Four Poles.",
+      "majorTeachings": [
+        "No claimant attains genuine haqiqa while violating a single precept of Prophetic Shariʿa and scrupulous lawful livelihood.",
+        "The spiritual guide must cleanse his heart of ambition, anger, and desire for public acclaim before instructing aspirants.",
+        "Generous service to travelers and the poor in the zawiya must accompany rigorous nocturnal dhikr and solitary vigilance."
+      ],
+      "manuscriptsTextualHeritage": "Substantial passages of his prose counsels (al-Jawahir and al-Haqa'iq) and poetry were preserved by al-Shaʿrani in the sixteenth century and al-Munawi in the seventeenth, alongside widely copied manuscript prayer books containing al-Hizb al-Kabir, al-Hizb al-Saghir, and al-Salat al-Dhatiyya.",
+      "philosophicalContributions": [
+        "Synthesized the scholastic sobriety of the Suhrawardiyya and Shadhiliyya with the populist Sharifian axiality of Nile Delta orders.",
+        "Articulated criteria of ethical accountability for tariqa shaykhs during the formative institutionalization of Mamluk-era Sufism."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn al-Mulaqqin, Tabaqat al-Awliya'.",
+          "note": "Fourteenth-century Egyptian Shafiʿi biographical notice attesting al-Dusuqi's sanctity and Delta sanctuary.",
+          "sourceType": "Classical Sufi tabaqat"
+        },
+        {
+          "citation": "ʿAbd al-Wahhab al-Shaʿrani, al-Tabaqat al-Kubra.",
+          "note": "Extensive sixteenth-century biographical entry preserving direct quotations from al-Dusuqi's writings.",
+          "sourceType": "Sufi biographical tabaqat"
+        },
+        {
+          "citation": "ʿAbd al-Ra'uf al-Munawi, al-Kawakib al-Durriyya fi Tarajim al-Sada al-Sufiyya.",
+          "note": "Early Ottoman-Egyptian compendium synthesizing Mamluk notices on al-Dusuqi's teachings and lineage.",
+          "sourceType": "Biographical encyclopedia"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Helena Hallenberg",
+          "publication": "Finnish Oriental Society (Studia Orientalia)",
+          "title": "Ibrahim al-Dasuqi (1255–1296): A Saint Invented",
+          "year": "2005"
+        },
+        {
+          "author": "J. Spencer Trimingham",
+          "publication": "Oxford University Press",
+          "title": "The Sufi Orders in Islam",
+          "year": "1971"
+        },
+        {
+          "author": "Catherine Mayeur-Jaouen",
+          "publication": "Brill (Encyclopaedia of Islam, THREE)",
+          "title": "al-Dasuqi, Ibrahim",
+          "year": "2014"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily recitation of al-Hizb al-Kabir and al-Hizb al-Saghir combined with structured vocal and silent dhikr.",
+        "Extended forty-day and multi-year retreats (khalwa) paired with hospitality service in the Dusuq zawiya."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical tabaqat and Burhani initiatic records",
+          "name": "Abu al-Majd al-Qurashi (father) & Najm al-Din Mahmud al-Isfahani",
+          "relationship": "Early familial mentor and Suhrawardi-affiliated teacher in Egypt",
+          "slug": null
+        },
+        {
+          "evidenceType": "Traditional Burhani-Shadhili initiatic accounts",
+          "name": "Abu al-Hasan al-Shadhili / early Egyptian Shadhili circle",
+          "relationship": "Spiritual affiliation linking Burhaniyya liturgy with early Egyptian Shadhili transmission",
+          "slug": "abu-al-hasan-al-shadhili"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Rifaʿi, Suhrawardi (via Najm al-Din al-Isfahani), and early Shadhili lines -> Shaykh Ibrahim al-Dusuqi -> Musa Abu al-ʿImran -> Sharnubiyya, Shahawiyya, and Sudanese-Egyptian Burhaniyya branches.",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Burhaniyya-Dusuqiyya foundational silsila"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Burhan al-Milla wa-al-Din / Abu al-ʿAynayn",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous founder of the Burhaniyya (Dusuqiyya) order centered at Dusuq in the western Nile Delta.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "burhaniyya-dusuqiyya"
+      },
+      {
+        "affiliationNote": "Integrated early Egyptian Shadhili teachings and liturgical currents into the Burhaniyya-Dasuqiyya synthesis.",
+        "isDisputed": false,
+        "role": "Synthesizing Master",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "Shaykh Ibrahim al-Dusuqi",
+    "originalScriptName": "الشيخ إبراهيم الدسوقي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Al-Jawahir (or al-Haqa'iq, attributed ethical prose)",
+      "Al-Hizb al-Kabir and al-Hizb al-Saghir (litanies)",
+      "Al-Shaʿrani, al-Tabaqat al-Kubra (biographical entry)"
+    ],
+    "regionSlug": "egypt",
+    "residenceCenters": [
+      "Dusuq"
+    ],
+    "shortSummary": "Eponymous founder of the Burhaniyya-Dusuqiyya order in the Nile Delta and fourth of Egypt's Four Poles.",
+    "slug": "ibrahim-al-dusuqi",
+    "teachingCenters": [
+      "Dusuq"
+    ],
+    "themes": [
+      "institutional-orders",
+      "wilayah-sainthood",
+      "jurisprudence-fiqh",
+      "khalwah-spiritual-retreat",
+      "tazkiyah-purification"
+    ],
+    "transmissionNotes": [
+      "Synthesized Rifaʿi, Suhrawardi, and Shadhili initiatic lines into the Burhaniyya-Dusuqiyya.",
+      "Recognized alongside Rifaʿi, Jilani, and Badawi among the Four Poles (al-Aqtab al-Arbaʿa)."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Burhaniyya",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

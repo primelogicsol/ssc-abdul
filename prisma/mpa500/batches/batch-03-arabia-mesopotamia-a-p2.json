@@ -1,0 +1,1112 @@
+[
+  {
+    "alternateNames": [
+      "Habib al-Farisi",
+      "Abu Muhammad Habib ibn Muhammad al-ʿAjami",
+      "Habib al-Ajami"
+    ],
+    "archiveId": "SSC-MPA-0136",
+    "biography": "A Persian merchant in Basra who renounced wealth under Hasan al-Basri's guidance, Habib al-ʿAjami became renowned for sincere contrition and serving as a key link in classical Sufi transmission chains.",
+    "birthPlace": "Persia (settled in Basra, Iraq)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Basra, Iraq",
+    "chronologyNote": "Death dates in classical prosopography range between c. 119–130 AH (737–748 CE) and c. 156 AH (772 CE); c. 772 CE accommodates his traditional meeting with Dawud al-Taʾi.",
+    "civilizationalImpacts": [
+      "Exemplified the integration of non-Arab Persian converts into early Basran Muslim piety and asceticism.",
+      "Anchored the primary initiatic chain connecting Hasan al-Basri to the Baghdad school and later tariqas."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 772,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Tawbah (sincere repentance from illicit gain)",
+      "Ikhlas (unlettered sincerity of heart)",
+      "Zuhd (renunciation of worldly accumulation)",
+      "Duʿaʾ and nocturnal vigil devotion"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Habib al-ʿAjami occupies a strategic position in Islamic spiritual historiography both as an emblem of early Persian-Arab religious synthesis in garrison Basra and as one of the four earliest links in the major Sunni Sufi silsila leading through Dawud al-Taʾi and Maʿruf al-Karkhi to Junayd of Baghdad, as well as an early link in the Naqshbandi Golden Chain through Salman al-Farisi and later masters.",
+      "contemporaryRelevance": "His biographical memory remains vital in contemporary studies of early Islamic social history, non-Arab client (mawali) piety, and the primacy of ethical sincerity over purely formalist display.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Sufi silsila and tabaqat tradition",
+          "name": "Dawud al-Taʾi",
+          "relationship": "Spiritual transmittee in classical initiatic chains",
+          "slug": "dawud-al-tai"
+        },
+        {
+          "evidenceType": "Early biographical notices in Hilyat al-Awliyaʾ",
+          "name": "Jaʿfar ibn Sulayman al-Dubaʿi",
+          "relationship": "Basran ascetic companion and transmitter of reports",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians and medieval hadith prosopographers note chronological tension between early death dates (c. 737–748 CE) and his direct initiatic transmission to Dawud al-Taʾi (d. c. 781 CE), whereas later tariqa historiography affirms a direct transmission around c. 772 CE.",
+        "historicalEvidence": "Attested in early Iraqi biographical strata preserved by Abu Nuʿaym al-Isfahani and Ibn al-Jawzi as a Persian-speaking ascetic resident of Basra associated with Hasan al-Basri, Bakr ibn ʿAbdallah al-Muzani, and Sulayman al-Taymi.",
+        "philosophicalCommentary": "Represents the interiorization of ritual ethics in eighth-century Basra, where sincerity of intention (niyyah) and contrition of heart take precedence over linguistic mastery of Arabic formalism.",
+        "traditionalNarrative": "Sufi hagiography portrays his sudden conversion from usurious commerce after children at play warned one another against the dust raised by 'Habib the usurer,' leading him directly to Hasan al-Basri's assembly and later miracles of efficacious prayer."
+      },
+      "extendedBiography": "Habib ibn Muhammad al-ʿAjami was a Persian-born resident of Basra whose epithet reflects his accented Arabic speech. Early biographical compendia such as Abu Nuʿaym's Hilyat al-Awliyaʾ report that he initially engaged in commerce and moneylending before Hasan al-Basri's preaching moved him to radical repentance, restitution of wealth, and lifelong ascetic devotion.\n\nThough not a formal jurist, Habib earned respect among Basran pietists for inward sincerity and nocturnal prayer that valued contrition over rhetorical fluency. Later Sufi institutional genealogies placed him as the decisive link between Hasan al-Basri and Dawud al-Taʾi, even as medieval prosopographers debated whether he died around 737 or 772 CE.",
+      "historicalControversies": "No doctrinal heresy was attributed to him; scholarly debate centers strictly on prosopographical chronology regarding his death year and the historicity of continuous khirqah investment between Hasan al-Basri, Habib, and Dawud al-Taʾi.",
+      "majorTeachings": [
+        "Authentic repentance requires immediate restitution of unlawful wealth and severance from exploitative livelihood.",
+        "Sincerity of heart before God outweighs ornate Arabic pronunciation or outward scholarly prestige.",
+        "Detachment from worldly anxiety frees the believer for constant remembrance and intercessory compassion."
+      ],
+      "manuscriptsTextualHeritage": "Habib al-ʿAjami left no written treatises; his prayers, conversion narrative, and aphorisms survived through oral Basran ascetic transmission compiled in tenth- to thirteenth-century Arabic and Persian tabaqat manuscripts.",
+      "philosophicalContributions": [
+        "Elevated interior contrition and non-elitist spiritual sincerity above linguistic or scholastic privilege in early Islamic piety.",
+        "Helped establish the exemplar of the repentant merchant whose economic ethics grounded contemplative life."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ wa-Tabaqat al-Asfiyaʾ, vol. 6",
+          "note": "Primary early Arabic collection of biographical reports and supplications attributed to Habib.",
+          "sourceType": "Classical Tabaqat Compendium"
+        },
+        {
+          "citation": "Ibn al-Jawzi, Sifat al-Safwah, Basran notices",
+          "note": "Critical biographical digest preserving early Iraqi ascetic anecdotes on Habib al-Farisi.",
+          "sourceType": "Biographical Anthology"
+        },
+        {
+          "citation": "Farid al-Din ʿAttar, Tadhkirat al-Awliyaʾ, notice on Habib al-ʿAjami",
+          "note": "Influential Persian hagiographical elaboration of his conversion and companionship with Hasan al-Basri.",
+          "sourceType": "Persian Hagiography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "University of North Carolina Press",
+          "title": "Mystical Dimensions of Islam",
+          "year": "1975"
+        },
+        {
+          "author": "J. Spencer Trimingham",
+          "publication": "Oxford University Press",
+          "title": "The Sufi Orders in Islam",
+          "year": "1971"
+        },
+        {
+          "author": "Alexander D. Knysh",
+          "publication": "Brill",
+          "title": "Islamic Mysticism: A Short History",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended nocturnal vigil prayers (tahajjud) accompanied by weeping and heartfelt supplication.",
+        "Attendance at Basran homiletic circles combined with daily distribution of wealth to debtors and the poor."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical tabaqat consensus and early Basran reports",
+          "name": "Hasan al-Basri",
+          "relationship": "Primary spiritual guide and preacher of repentance",
+          "slug": "hasan-al-basri"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hasan al-Basri -> Habib al-ʿAjami -> Dawud al-Taʾi -> Maʿruf al-Karkhi -> Sari al-Saqati -> Junayd al-Baghdadi",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Formative Basra-to-Baghdad Initiatic Chain"
+        }
+      ]
+    },
+    "historicalClassification": "early_ascetic",
+    "honorificTitle": "Shaykh al-Zuhhad al-Farisi",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Key Basran ascetic bridging Hasan al-Basri and Kufan-Baghdadi transmission chains.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Habib al-ʿAjami",
+    "originalScriptName": "حبيب العجمي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ",
+      "Ibn al-Jawzi, Sifat al-Safwah",
+      "Farid al-Din ʿAttar, Tadhkirat al-Awliyaʾ"
+    ],
+    "regionSlug": "basra",
+    "residenceCenters": [
+      "Basra"
+    ],
+    "shortSummary": "Persian-born Basran ascetic and companion of Hasan al-Basri who forms a key early link in classical Sufi silsilas.",
+    "slug": "habib-al-ajami",
+    "teachingCenters": [
+      "Basra"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "tazkiyah-purification",
+      "contemplation-dhikr",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Attested disciple and companion of Hasan al-Basri in eighth-century Basra.",
+      "Links Hasan al-Basri to Dawud al-Taʾi in major Sunni Sufi silsila traditions."
+    ],
+    "transmissionRoleLabel": "Early Basran Ascetic Link",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Abu ʿAbdallah Sufyan ibn Saʿid ibn Masruq al-Thawri",
+      "Amir al-Muʾminin fi al-Hadith"
+    ],
+    "archiveId": "SSC-MPA-0137",
+    "biography": "Born in Kufa, Sufyan al-Thawri united encyclopedic hadith mastery and independent jurisprudence with rigorous scrupulosity (waraʿ) and principled refusal of Abbasid judicial appointments.",
+    "birthPlace": "Kufa, Iraq",
+    "birthYear": 716,
+    "birthYearApprox": false,
+    "burialLocation": "Basra, Iraq",
+    "chronologyNote": "Born 97 AH (716 CE) in Kufa; died in hiding in Basra in Shaʿban 161 AH (778 CE).",
+    "civilizationalImpacts": [
+      "Founded the Thawri school of Sunni jurisprudence that persisted across Iraq and Khurasan for centuries.",
+      "Established ethical scrupulosity and scholarly autonomy from political power as benchmarks of early Sufism."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 778,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Waraʿ (rigorous ethical and legal scrupulosity)",
+      "Zuhd fi al-riʾasah (renouncing status and power)",
+      "Ikhlas al-niyyah (rectifying scholarly intention)",
+      "Independence of religious scholars from rulers"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Attested (surviving recension via Abu Hudhayfah al-Nahdi)",
+          "genre": "Quranic Exegesis (Tafsir bi-l-Maʾthur)",
+          "note": "One of the earliest extant tradition-based Quranic commentaries, published from surviving Rampur manuscript witness.",
+          "originalTitle": "تفسير سفيان الثوري",
+          "title": "Tafsir al-Qurʾan al-Karim"
+        },
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Islamic Inheritance Jurisprudence",
+          "note": "Concise legal treatise on shares of inheritance reflecting Kufan Thawri fiqh.",
+          "originalTitle": "كتاب الفرائض",
+          "title": "Kitab al-Faraʾid"
+        }
+      ],
+      "civilizationalInfluence": "Revered equally by Sunni traditionists and classical Sufi compilers—including al-Sarraj, Abu Nuʿaym, and al-Qushayri—Sufyan al-Thawri demonstrated that encyclopedic scriptural learning and interiorized ascetic vigilance belonged to a single moral vocation, profoundly influencing Junayd al-Baghdadi, who practiced jurisprudence according to the Thawri madhhab.",
+      "contemporaryRelevance": "His writings and biographical legacy remain central to academic research on formative Islamic law, early Quranic exegesis, and the ethics of scholarly independence vis-à-vis state authority.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically attested hadith and ascetic transmission",
+          "name": "ʿAbdallah ibn al-Mubarak",
+          "relationship": "Senior student in hadith, jurisprudence, and ethical renunciation",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically attested companionship in Kufa and Mecca",
+          "name": "Fudayl ibn ʿIyad",
+          "relationship": "Hadith student and fellow ascetic in the Haramayn",
+          "slug": "fudayl-ibn-iyad"
+        },
+        {
+          "evidenceType": "Classical biographical notices in Hilyat al-Awliyaʾ",
+          "name": "Wuhaib ibn al-Ward",
+          "relationship": "Meccan ascetic companion and interlocutor",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars debate whether Sufyan should be categorized primarily as a proto-Sunni traditionist-ascetic rather than a 'Sufi' in the later institutional sense, while noting his reported admiration for Abu Hashim al-Sufi.",
+        "historicalEvidence": "Extensively documented across ninth-century rijal, tarikh, and legal sources (Ibn Saʿd, Ibn Abi Hatim, al-Tabari), corroborated by surviving recensions of his Tafsir and Faraʾid and universal attestation of his flight from Caliph al-Mansur and Caliph al-Mahdi.",
+        "philosophicalCommentary": "Articulated an epistemology of knowledge-in-action (ʿamal bi-l-ʿilm) wherein legal learning without inward fear of God and scrupulous livelihood becomes spiritual liability.",
+        "traditionalNarrative": "Sufi manuals preserve his famous remark regarding Abu Hashim al-Kufi—'Had it not been for Abu Hashim al-Sufi, I would not have perceived the subtleties of ostentation (riyaʾ) in the soul'—making him an authoritative witness to early Kufan Sufism."
+      },
+      "extendedBiography": "Abu ʿAbdallah Sufyan ibn Saʿid al-Thawri (716–778) emerged in Kufa as one of the foremost traditionists and jurists of the second Islamic century. Trained by leading Kufan, Basran, and Hijazi authorities, he compiled major hadith and exegetical collections and articulated an independent legal methodology—the Thawri madhhab—that commanded followers from Iraq to Khurasan and al-Andalus into the eleventh century.\n\nEqually celebrated in Sufi tabaqat works, Sufyan defined true renunciation not as coarse clothing but as restraining hope and eating exclusively from lawful earnings. Refusing judicial office under the Abbasid caliphs al-Mansur and al-Mahdi, he spent his final years in hiding in Mecca and Basra, shaping ascetic masters such as Fudayl ibn ʿIyad, Ibrahim ibn Adham, and Wuhaib ibn al-Ward.",
+      "historicalControversies": "His refusal to accept an Abbasid judgeship and sharp written admonitions to Caliph Harun's predecessors forced him underground as a fugitive from state arrest during his last years in Mecca and Basra.",
+      "majorTeachings": [
+        "True renunciation (zuhd) consists in curtailing worldly expectation (qisar al-amal), not merely wearing coarse wool.",
+        "Pursuit of sacred knowledge demands pure intention and complete abstention from dubious income or courtly patronage.",
+        "Subtle ostentation (riyaʾ) corrupts religious deeds unless subjected to relentless inward self-examination."
+      ],
+      "manuscriptsTextualHeritage": "Although he reportedly ordered some personal notebooks destroyed or buried near death to prevent state appropriation, substantial transmissions of his Tafsir (preserved in a celebrated Rampur manuscript edited by Imtiyaz ʿAli ʿArshi) and Kitab al-Faraʾid survive alongside massive citations in early hadith and fiqh corpora.",
+      "philosophicalContributions": [
+        "Synthesized rigorous prophetic hadith criticism with an interior moral psychology focused on intention and hidden egoism.",
+        "Provided the legal-ethical framework later adopted by Junayd al-Baghdadi, who adhered to the Thawri school of law."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn Saʿd, Kitab al-Tabaqat al-Kubra, vol. 6 (Kufan scholars)",
+          "note": "Early ninth-century biographical record establishing his chronology, teachers, and flight to Basra.",
+          "sourceType": "Early Biographical Dictionary"
+        },
+        {
+          "citation": "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ, vols. 6–7",
+          "note": "Extensive dossier of his ethical epistles, ascetic maxims, and interactions with early mystics.",
+          "sourceType": "Classical Tabaqat Compendium"
+        },
+        {
+          "citation": "Sufyan al-Thawri, Tafsir Sufyan al-Thawri, ed. Imtiyaz ʿAli ʿArshi (Rampur, 1965)",
+          "note": "Critical edition of his surviving exegetical transmissions.",
+          "sourceType": "Authored Primary Text"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hans-Peter Raddatz",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Sufyan al-Thawri",
+          "year": "1997"
+        },
+        {
+          "author": "Steven C. Judd",
+          "publication": "Routledge",
+          "title": "Religious Scholars and the Umayyads: Piety-Minded Supporters of the Marwanid Caliphate",
+          "year": "2014"
+        },
+        {
+          "author": "Christopher Melchert",
+          "publication": "Journal of the Royal Asiatic Society",
+          "title": "The Transition from Asceticism to Mysticism at the Middle of the Ninth Century C.E.",
+          "year": "1996"
+        }
+      ],
+      "spiritualPractices": [
+        "Strict verification of the lawful provenance (halal) of food, ink, clothing, and daily livelihood.",
+        "Epistolary spiritual counsel (munasahah) and night vigils centered on Quranic reflection and accountability."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically attested Kufan hadith transmission",
+          "name": "Saʿid ibn Masruq al-Thawri",
+          "relationship": "Father and first teacher in prophetic tradition",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically attested Kufan scholarly transmission",
+          "name": "Sulayman ibn Mihran al-Aʿmash",
+          "relationship": "Principal Kufan master in hadith and Quranic recitation",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Sufi historiographical reports (al-Sarraj, Abu Nuʿaym)",
+          "name": "Abu Hashim al-Sufi al-Kufi",
+          "relationship": "Ascetic interlocutor credited with exposing subtle ostentation",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Kufan Successors (al-Aʿmash & Mansur ibn al-Muʿtamir) -> Sufyan al-Thawri -> Fudayl ibn ʿIyad & Ibn al-Mubarak -> Bishr al-Hafi & Sari al-Saqati",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Formative Hadith-Ascetic Ethical Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Amir al-Muʾminin fi al-Hadith",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Foundational Kufan scholar-ascetic whose legal school (Thawri) and ethical teaching directly shaped Junayd's Baghdad circle.",
+        "isDisputed": false,
+        "role": "Exemplar of Ethical Scrupulosity",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Sufyan al-Thawri",
+    "originalScriptName": "سفيان الثوري",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Sufyan al-Thawri, Tafsir al-Qurʾan al-Karim",
+      "Sufyan al-Thawri, Kitab al-Faraʾid",
+      "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ",
+      "Ibn Saʿd, Kitab al-Tabaqat al-Kubra"
+    ],
+    "regionSlug": "kufa",
+    "residenceCenters": [
+      "Kufa",
+      "Mecca",
+      "Basra"
+    ],
+    "shortSummary": "Preeminent Kufan hadith master, independent jurist, and exemplar of ethical scrupulosity revered across early Sufi literature.",
+    "slug": "sufyan-al-thawri",
+    "teachingCenters": [
+      "Kufa",
+      "Mecca",
+      "Sanaa",
+      "Basra"
+    ],
+    "themes": [
+      "jurisprudence-fiqh",
+      "hadith-prophetic-piety",
+      "asceticism-renunciation",
+      "tazkiyah-purification",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Transmitted hadith and ascetic ethics to Fudayl ibn ʿIyad and ʿAbdallah ibn al-Mubarak.",
+      "Frequently cited by al-Qushayri and Abu Nuʿaym as a foundational model of pious scholarship."
+    ],
+    "transmissionRoleLabel": "Hadith Master & Ascetic Jurist",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu Sulayman Dawud ibn Nusayr al-Taʾi",
+      "Dawud al-Tai"
+    ],
+    "archiveId": "SSC-MPA-0138",
+    "biography": "Originally a distinguished student of Abu Hanifa in Kufa, Dawud al-Taʾi cast aside polemical disputation for solitary asceticism, becoming a pivotal link between Kufan renunciation and Baghdad Sufism.",
+    "birthPlace": "Kufa, Iraq",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Kufa, Iraq",
+    "chronologyNote": "Death dates recorded in early tabaqat vary between 160 AH (777 CE), 162 AH (779 CE), and 165 AH (781–782 CE).",
+    "civilizationalImpacts": [
+      "Modeled the shift from legal disputation to interiorized contemplative discipline in eighth-century Iraq.",
+      "Formed a central genealogical bridge in the Golden Chain of most classical Sunni Sufi orders."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 781,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "ʿUzlah (contemplative seclusion from society)",
+      "Samt (disciplined silence over disputation)",
+      "Qanaʿah (frugal contentment on lawful inheritance)",
+      "Zuhd as inward detachment from worldly distraction"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Dawud al-Taʾi became the archetypal scholar-turned-recluse in Islamic civilization, cited equally in Hanafi legal biographies and Sufi silsilas—including the Qadiriyya, Suhrawardiyya, Chishtiyya, and Kubrawiyya—as the bridge uniting early legal erudition with total contemplative withdrawal.",
+      "contemporaryRelevance": "His life remains an important case study for historians examining the eighth-century divergence and mutual respect between urban circles of jurisprudence (fiqh) and solitary contemplative asceticism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Sufi silsila tradition (disputed direct contact in early tarikh)",
+          "name": "Maʿruf al-Karkhi",
+          "relationship": "Spiritual successor in the classical Iraqi Sufi silsila",
+          "slug": "maruf-al-karkhi"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Critical historians such as al-Dhahabi and modern scholars (e.g., Gramlich, Melchert) note scant contemporary evidence that Maʿruf al-Karkhi studied directly with Dawud in Kufa, viewing the Habib -> Dawud -> Maʿruf link partly as tenth-century silsila systematization.",
+        "historicalEvidence": "Firmly attested in Ibn Saʿd, al-Sulami, Abu Nuʿaym, and al-Khatib al-Baghdadi as a senior Kufan member of Abu Hanifa's legal circle who abandoned public debate and subsisted for two decades on a small ancestral inheritance.",
+        "philosophicalCommentary": "Demonstrated that spiritual silence is not anti-intellectualism, since Abu Hanifa specifically instructed him to practice stillness only after he had completed rigorous mastery of sacred law.",
+        "traditionalNarrative": "Sufi biographies recount that after Abu Hanifa praised his completion of outward knowledge, Dawud sat silently in assemblies for a year to train his ego, drowned his books in the Euphrates, and mentored Maʿruf al-Karkhi."
+      },
+      "extendedBiography": "Abu Sulayman Dawud ibn Nusayr al-Taʾi of Kufa belonged to the Arab tribe of Tayyiʾ and mastered philology, hadith, and jurisprudence in the circle of Abu Hanifa. After two decades among Kufa's leading legal scholars, an existential crisis over worldly ambition led him to submerge his notebooks in the Euphrates and commit himself to silent seclusion, fasting, and nocturnal Quranic contemplation.\n\nLiving frugally over twenty years on a modest paternal inheritance of four hundred dirhams and refusing gifts from Abbasid elites including Harun al-Rashid, Dawud urged seekers to fast from worldly attachment until death. While historians examine whether Maʿruf al-Karkhi met him directly, classical Sufi tabaqat make Dawud a cornerstone of Iraqi transmission.",
+      "historicalControversies": "Some traditionists questioned his radical destruction of written scholarly notebooks and refusal to marry or socialize, though figures like Muhammad ibn al-Hasan al-Shaybani and Ibn al-Mubarak defended his integrity and independent self-sufficiency.",
+      "majorTeachings": [
+        "Fast from the seductions of this world and make death the breaking of your fast.",
+        "Flee from human acclaim and idle company as swiftly as one flees from a predatory lion.",
+        "Mastery of religious law fulfills its purpose only when transmuted into silence, humility, and awe before God."
+      ],
+      "manuscriptsTextualHeritage": "Having deliberately destroyed his personal legal and philological manuscripts upon entering seclusion, Dawud left no authored books; his aphorisms survive through reports transmitted by Ibn al-Sammak, Abu Bakr ibn ʿAyyash, and later tabaqat compilers.",
+      "philosophicalContributions": [
+        "Articulated contemplative seclusion (ʿuzlah) as a disciplined post-scholastic practice grounded in economic self-reliance rather than mendicancy.",
+        "Established disciplined silence (samt) as an active pedagogical method for overcoming intellectual pride formed in legal disputation."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyyah, entry on Dawud al-Taʾi",
+          "note": "Foundational tenth-century Sufi biographical entry placing him in the first generation of masters.",
+          "sourceType": "Classical Sufi Tabaqat"
+        },
+        {
+          "citation": "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ, vol. 7",
+          "note": "Detailed preservation of Kufan eyewitness anecdotes from his legal colleagues and neighbors.",
+          "sourceType": "Classical Tabaqat Compendium"
+        },
+        {
+          "citation": "Al-Khatib al-Baghdadi, Tarikh Baghdad, biographical notice on Dawud ibn Nusayr",
+          "note": "Prosopographical assessment of his study under Abu Hanifa and variant death dates.",
+          "sourceType": "Historical Prosopography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Christopher Melchert",
+          "publication": "Brill (Encyclopaedia of Islam, THREE)",
+          "title": "Dawud al-Taʾi",
+          "year": "2011"
+        },
+        {
+          "author": "Alexander D. Knysh",
+          "publication": "Brill",
+          "title": "Islamic Mysticism: A Short History",
+          "year": "2000"
+        },
+        {
+          "author": "Ahmet T. Karamustafa",
+          "publication": "Edinburgh University Press",
+          "title": "Sufism: The Formative Period",
+          "year": "2007"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended domestic seclusion (ʿuzlah) combined with solitary night prayer and meditative Quranic recitation.",
+        "One-year novitiate of voluntary silence inside scholarly assemblies prior to full contemplative withdrawal."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically attested Kufan legal circle",
+          "name": "Abu Hanifa al-Nuʿman",
+          "relationship": "Master in jurisprudence (fiqh) for twenty years in Kufa",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Sufi silsila tradition",
+          "name": "Habib al-ʿAjami",
+          "relationship": "Initiatic mentor in classical Sufi genealogies",
+          "slug": "habib-al-ajami"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hasan al-Basri -> Habib al-ʿAjami -> Dawud al-Taʾi -> Maʿruf al-Karkhi -> Sari al-Saqati -> Junayd al-Baghdadi",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Classical Iraqi & Pan-Tariqa Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "early_ascetic",
+    "honorificTitle": "Zahid al-Kufah",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Central Kufan link connecting Basran asceticism and Hanafi learning to the Baghdad Sufi lineage.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Dawud al-Taʾi",
+    "originalScriptName": "داود الطائي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyyah",
+      "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ",
+      "Al-Khatib al-Baghdadi, Tarikh Baghdad"
+    ],
+    "regionSlug": "kufa",
+    "residenceCenters": [
+      "Kufa",
+      "Baghdad"
+    ],
+    "shortSummary": "Kufan jurist trained by Abu Hanifa who abandoned public scholarship for contemplative seclusion and mentored Maʿruf al-Karkhi.",
+    "slug": "dawud-al-tai",
+    "teachingCenters": [
+      "Kufa"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "khalwah-spiritual-retreat",
+      "tazkiyah-purification",
+      "jurisprudence-fiqh",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Studied jurisprudence for twenty years under Abu Hanifa before turning to seclusion.",
+      "Serves in classical silsilas as spiritual link between Habib al-ʿAjami and Maʿruf al-Karkhi."
+    ],
+    "transmissionRoleLabel": "Contemplative Recluse & Silsila Link",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Abu ʿAli al-Fudayl ibn ʿIyad ibn Masʿud al-Tamimi al-Yarbuʿi",
+      "ʿAbid al-Haramayn"
+    ],
+    "archiveId": "SSC-MPA-0139",
+    "biography": "Born in Khurasan and trained in hadith at Kufa, Fudayl ibn ʿIyad settled in the Haramayn as a revered traditionist-ascetic whose teachings united prophetic sunnah, moral vigilance, and spiritual sorrow.",
+    "birthPlace": "Samarqand (raised in Abiward, Khurasan)",
+    "birthYear": 726,
+    "birthYearApprox": true,
+    "burialLocation": "Mecca, Hijaz",
+    "chronologyNote": "Born c. 107 AH (c. 726 CE) in Samarqand; died in Muharram 187 AH (January 803 CE) in Mecca.",
+    "civilizationalImpacts": [
+      "Integrated rigorous Sunni hadith scholarship with interiorized ascetic psychology in the Two Sanctuaries.",
+      "Shaped the classical Sufi synthesis of sincere intention and prophetic law cited across later manuals."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 803,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Huzn and khawf (salutary grief and reverent awe)",
+      "Ikhlas wa-sawab (sincerity and conformity to Sunnah)",
+      "Tawbah (transformative ethical repentance)",
+      "Moral counsel (nasihah) without worldly deference"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Placed by al-Sulami at the very opening of his Tabaqat al-Sufiyyah and honored as 'Worshipper of the Two Sanctuaries' (ʿAbid al-Haramayn), Fudayl provided Sunni mysticism with an unimpeachably orthodox exemplar whose hadith transmissions entered both Sahih collections and whose exegesis of 'best in deed' (Quran 67:2) became canonical across Islamic ethics.",
+      "contemporaryRelevance": "His teachings on accountability of political power, non-performative sincerity, and balancing awe with hope continue to anchor contemporary Islamic spiritual ethics and homiletics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical tabaqat reports (al-Qushayri, Ibn Khallikan)",
+          "name": "Bishr al-Hafi",
+          "relationship": "Ascetic transmittee linked with Fudayl's legacy in early Baghdad piety",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically attested Meccan transmission",
+          "name": "ʿAli ibn al-Fudayl",
+          "relationship": "Son and devoted ascetic companion known for ecstatic awe during Quran recitation",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically attested hadith transmission in Mecca",
+          "name": "Muhammad ibn Idris al-Shafiʿi",
+          "relationship": "Transmitted hadith from Fudayl during residence in Mecca",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians examine whether the dramatic account of Fudayl's youth as a Khurasani highway bandit between Abiward and Sarakhs reflects historical fact or hagiographical amplification of his pre-scholarly repentance.",
+        "historicalEvidence": "Universally verified in ninth-century hadith rijal works (Ibn Saʿd, Yahya ibn Maʿin, al-Bukhari, Muslim) as a reliable Kufan-trained transmitter who resided permanently in Mecca and died in Muharram 187/803.",
+        "philosophicalCommentary": "His celebrated formula on Quran 67:2—that a deed is accepted only when both khalis (purely for God) and sawab (conforming to prophetic Sunnah)—bridged legal orthopraxy and mystical psychology.",
+        "traditionalNarrative": "Al-Qushayri and ʿAttar recount his conversion while scaling a wall for an illicit tryst upon hearing a reciter chant Quran 57:16 ('Has the time not come for the believers that their hearts humble themselves to the remembrance of God?'), as well as his fearless nocturnal admonition of Caliph Harun al-Rashid in Mecca."
+      },
+      "extendedBiography": "Abu ʿAli al-Fudayl ibn ʿIyad al-Tamimi (c. 726–803) was born in Samarqand and raised in Abiward in Khurasan. Later hagiographies famously portray him as a highwayman transformed upon hearing Quran 57:16 during a nocturnal climb, after which he traveled to Kufa to study hadith under Mansur ibn al-Muʿtamir, al-Aʿmash, and Sufyan al-Thawri, earning recognition among Sunni critics as a trustworthy transmitter.\n\nSettling in Mecca as a neighbor of the Sanctuary (mujawir), Fudayl became a leading moral voice of the early Abbasid age, admonishing Caliph Harun al-Rashid on ruler accountability. Positioned first in al-Sulami's Tabaqat al-Sufiyyah, he defined accepted action by pure sincerity and fidelity to the Sunnah while uniting salutary grief with late-life reflection on divine love.",
+      "historicalControversies": "No theological controversy surrounded his orthodoxy; later hadith critics noted only occasional confusion when transmitting late in life out of intense grief following the death of his pious son ʿAli.",
+      "majorTeachings": [
+        "Abandoning an action for the sake of people is ostentation (riyaʾ), whereas performing it for people is subtle associationism (shirk); sincerity is liberation from both.",
+        "An action is accepted by God only when simultaneously sincere in intention (khalis) and faithful to prophetic normative practice (sawab).",
+        "In health, reverent fear (khawf) restrains heedlessness, whereas in illness and approaching death, hope (rajaʾ) and love take precedence."
+      ],
+      "manuscriptsTextualHeritage": "Fudayl composed no independent treatise; his hadith narrations are preserved throughout the canonical Six Books, and his ethical maxims survive in early dictation notebooks and chapters opening al-Sulami's Tabaqat al-Sufiyyah and al-Qushayri's Risalah.",
+      "philosophicalContributions": [
+        "Formulated a foundational psychology of intention distinguishing authentic sincerity from reactive self-consciousness before society.",
+        "Demonstrated the developmental shift in early Islamic interiority from penitential fear (khawf) during vigorous life toward divine love (mahabbah) and trust."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyyah, opening biography",
+          "note": "Places Fudayl as the inaugural figure of the first classical Sufi generation.",
+          "sourceType": "Classical Sufi Tabaqat"
+        },
+        {
+          "citation": "Abu al-Qasim al-Qushayri, al-Risalah al-Qushayriyyah, biographical section",
+          "note": "Canonical eleventh-century Sufi synthesis preserving his repentance account and aphorisms.",
+          "sourceType": "Sufi Manual & Tabaqat"
+        },
+        {
+          "citation": "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ, vol. 8",
+          "note": "Comprehensive collection of his hadith transmissions, letters, and admonitions to Harun al-Rashid.",
+          "sourceType": "Classical Tabaqat Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jacqueline Chabbi",
+          "publication": "Bulletin d'Études Orientales",
+          "title": "Fudayl b. ʿIyad, un précurseur du hanbalisme (187/803)",
+          "year": "1978"
+        },
+        {
+          "author": "Deborah G. Tor",
+          "publication": "Brill (Encyclopaedia of Islam, THREE)",
+          "title": "al-Fudayl b. ʿIyad",
+          "year": "2014"
+        },
+        {
+          "author": "Alexander D. Knysh",
+          "publication": "Brill",
+          "title": "Islamic Mysticism: A Short History",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Permanent pious residence (mujawarah) and contemplative vigil at the Sacred Mosque in Mecca.",
+        "Rigorous introspection over subtle ostentation paired with mutual spiritual consultation with men and women ascetics."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically attested Kufan hadith and ascetic fellowship",
+          "name": "Sufyan al-Thawri",
+          "relationship": "Teacher and senior Kufan companion in hadith and scrupulosity",
+          "slug": "sufyan-al-thawri"
+        },
+        {
+          "evidenceType": "Historically attested Kufan hadith transmission",
+          "name": "Mansur ibn al-Muʿtamir",
+          "relationship": "Early Kufan teacher of prophetic tradition",
+          "slug": null
+        },
+        {
+          "evidenceType": "Attested in al-Sulami and Ibn al-Jawzi",
+          "name": "Shaʿwanah of Ubullah",
+          "relationship": "Basran contemplative preacher whom Fudayl visited for prayer and counsel",
+          "slug": "shawanah-of-ubullah"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mansur ibn al-Muʿtamir & Sufyan al-Thawri -> Fudayl ibn ʿIyad -> Bishr al-Hafi & Sari al-Saqati -> Junayd al-Baghdadi",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Khurasan-Kufa-Haramayn Ascetic Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "early_ascetic",
+    "honorificTitle": "ʿAbid al-Haramayn",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Inaugural figure of al-Sulami's Tabaqat al-Sufiyyah uniting Khurasani, Kufan, and Hijazi piety.",
+        "isDisputed": false,
+        "role": "Foundational Ascetic Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Fudayl ibn ʿIyad",
+    "originalScriptName": "الفضيل بن عياض",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyyah",
+      "Abu Nuʿaym al-Isfahani, Hilyat al-Awliyaʾ",
+      "Al-Qushayri, al-Risalah al-Qushayriyyah"
+    ],
+    "regionSlug": "hijaz",
+    "residenceCenters": [
+      "Abiward",
+      "Kufa",
+      "Mecca"
+    ],
+    "shortSummary": "Khurasani-born traditionist and ascetic of Mecca and Medina renowned for ethical introspection, contrition, and prophetic piety.",
+    "slug": "fudayl-ibn-iyad",
+    "teachingCenters": [
+      "Kufa",
+      "Mecca",
+      "Medina"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "tazkiyah-purification",
+      "hadith-prophetic-piety",
+      "spiritual-psychology",
+      "muraqabah-meditative-vigilance"
+    ],
+    "transmissionNotes": [
+      "Transmitted reliable hadith accepted in both Sahih al-Bukhari and Sahih Muslim.",
+      "Interacted closely with Sufyan al-Thawri, Ibn al-Mubarak, Bishr al-Hafi, and Shaʿwanah."
+    ],
+    "transmissionRoleLabel": "Ascetic-Traditionist of the Haramayn",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shaʿwanah al-Ubulliyyah",
+      "Shaʿwanah al-Farisiyyah",
+      "Shawanah of Ubullah"
+    ],
+    "archiveId": "SSC-MPA-0140",
+    "biography": "Residing in the port of Ubullah near Basra, Shaʿwanah was a Persian-born preacher and contemplative guide whose sermons on contrition and divine longing drew prominent ascetics including Fudayl ibn ʿIyad.",
+    "birthPlace": "Persia (settled in Ubullah near Basra, Iraq)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Ubullah (Basra region), Iraq",
+    "chronologyNote": "Flourished in late eighth-century Ubullah during the lifetime of Fudayl ibn ʿIyad (d. 803 CE); death placed c. 178–180 AH (c. 795 CE).",
+    "civilizationalImpacts": [
+      "Demonstrated women's recognized public authority as preachers and spiritual guides in eighth-century Basra.",
+      "Bridged early Basran penitential weeping (bukaʾ) with the emerging affective discourse of divine love."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 795,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Bukaʾ (transformative weeping out of longing)",
+      "Mahabbah and shawq (yearning for divine proximity)",
+      "Dhikr as unceasing sustenance of the heart",
+      "Public homiletic exhortation (waʿz) by women"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Alongside Rabiʿah al-ʿAdawiyyah, Maryam of Basra, and Muʿadhah al-ʿAdawiyyah, Shaʿwanah exemplifies the influential female spiritual culture of early Abbasid Basra and Ubullah, where women taught male and female disciples, conducted homiletic assemblies, and pioneered an affective language of yearning (shawq) and intimacy with God.",
+      "contemporaryRelevance": "Her prominent documentation in al-Sulami's newly recovered Dhikr al-Niswah has reshaped modern historical understanding of gender, homiletic authority, and mixed spiritual circles in formative Islam.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical notices in al-Sulami and Ibn al-Jawzi",
+          "name": "Fudayl ibn ʿIyad",
+          "relationship": "Prominent ascetic visitor who sought her supplications and spiritual counsel",
+          "slug": "fudayl-ibn-iyad"
+        },
+        {
+          "evidenceType": "Preserved reports in Ibn al-Jawzi's Sifat al-Safwah",
+          "name": "Mudar al-Qariʾ",
+          "relationship": "Basran reciter and attendee of her devotional exhortation circles",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later hagiographers occasionally blurred motifs between Basran female weepers (bakkaʾat), requiring historians to rely on al-Sulami's and Ibn al-Jawzi's named chains of Basran transmitters (such as Rawh ibn ʿUbadah and Muhammad ibn al-Husayn al-Burjulani) to anchor her distinct historical profile.",
+        "historicalEvidence": "Documented through ninth-century Iraqi ascetic transmitters cited in al-Sulami's Dhikr al-Niswah al-Mutaʿabbidat al-Sufiyyat (drawn partly from al-Burjulani's lost books on ascetics) and Ibn al-Jawzi's Sifat al-Safwah under the notices on pious women of Ubullah.",
+        "philosophicalCommentary": "Reframed physical weeping from fearful dread of punishment into an expression of ardent longing (shawq) in which bodily affliction is welcomed if born of love for the Beloved.",
+        "traditionalNarrative": "Biographical accounts describe her former renown in Ubullah for a captivating singing voice before a sudden spiritual awakening transformed her assemblies into gatherings of melodious Quranic admonition and ecstatic contrition."
+      },
+      "extendedBiography": "Shaʿwanah (d. c. 795) was a Persian-born woman mystic active in Ubullah, the port town near Basra. Biographical accounts in al-Sulami's Dhikr al-Niswah and Ibn al-Jawzi's Sifat al-Safwah recount how she redirected her celebrated vocal eloquence toward ascetic devotion, public preaching (waʿz), and liturgical recitation that moved Basran gatherings to contrition.\n\nPresiding over instructional circles attended by ascetics, devotees, and scholars, Shaʿwanah advised Fudayl ibn ʿIyad, who visited her seeking spiritual counsel and prayer. Warned that continual weeping might cost her eyesight, she replied that blindness born of yearning for God surpassed sight veiled from Him, linking Basran penitential sorrow with intimate divine love.",
+      "historicalControversies": "None recorded in classical tabaqat; conservative jurists who criticized certain popular preachers (qussas) nonetheless saw early compilers like Ibn al-Jawzi preserve Shaʿwanah's homilies as exemplary models of sincere warning and love.",
+      "majorTeachings": [
+        "Sight veiled from yearning for God is truer blindness than losing physical vision through tears of longing.",
+        "The heart incapable of weeping out of separation from its Lord requires deeper compassion than weeping eyes.",
+        "Unceasing remembrance (dhikr) of God is the rightful occupation of every breath before death's arrival."
+      ],
+      "manuscriptsTextualHeritage": "Shaʿwanah left no written works; her sermons, poetic verses, and dialogues were transmitted orally by Basran ascetics—preserved via Muhammad ibn al-Husayn al-Burjulani (d. 852)—and survive in the Riyadh manuscript of al-Sulami's Dhikr al-Niswah as well as Ibn al-Jawzi's Sifat al-Safwah.",
+      "philosophicalContributions": [
+        "Articulated an aesthetic and affective spirituality in which vocal cadence, tears, and yearning became vehicles of gnosis rather than mere penitential fear.",
+        "Demonstrated reciprocal spiritual authority between female contemplative guides and leading male hadith-ascetics of the eighth century."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Dhikr al-Niswah al-Mutaʿabbidat al-Sufiyyat, ed. Rkia E. Cornell (1999)",
+          "note": "Earliest extant Sufi biographical dictionary of women mystics containing a dedicated notice on Shaʿwanah.",
+          "sourceType": "Classical Sufi Tabaqat"
+        },
+        {
+          "citation": "Ibn al-Jawzi, Sifat al-Safwah, section on devout women of Ubullah",
+          "note": "Extensive twelfth-century preservation of early Basran reports on her preaching, prayers, and exchange with Fudayl ibn ʿIyad.",
+          "sourceType": "Biographical Anthology"
+        },
+        {
+          "citation": "ʿAbd al-Raʾuf al-Munawi, al-Kawakib al-Durriyyah fi Tarajim al-Sadah al-Sufiyyah",
+          "note": "Later encyclopedic synthesis preserving her sayings on divine longing and weeping.",
+          "sourceType": "Sufi Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Rkia Elaroui Cornell",
+          "publication": "Fons Vitae",
+          "title": "Early Sufi Women: Dhikr an-Niswa al-Mutaʿabbidat as-Sufiyyat by Abu ʿAbd ar-Rahman as-Sulami",
+          "year": "1999"
+        },
+        {
+          "author": "Margaret Smith",
+          "publication": "Cambridge University Press",
+          "title": "Rabiʿa the Mystic and Her Fellow-Saints in Islam",
+          "year": "1928"
+        },
+        {
+          "author": "Laury Silvers",
+          "publication": "Journal of Feminist Studies in Religion",
+          "title": "Early Pious, Mystic Sufi Women",
+          "year": "2015"
+        }
+      ],
+      "spiritualPractices": [
+        "Public homiletic exhortation (waʿz) and melodious devotional recitation in instructional assemblies at Ubullah.",
+        "Contemplative weeping (bukaʾ) and sustained nocturnal remembrance born of yearning (shawq) for God."
+      ],
+      "spiritualTeachers": [],
+      "transmissionChains": [
+        {
+          "chainSummary": "Basran Women Ascetics & Preachers of Ubullah (Shaʿwanah) -> Fudayl ibn ʿIyad & Basran Devotional Circles -> Preserved via al-Burjulani to al-Sulami",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Basran Female Contemplative & Homiletic Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "woman_mystic_teacher",
+    "honorificTitle": "Waʿizat al-Ubullah",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Prominent Basran woman preacher and contemplative guide documented in al-Sulami's Dhikr al-Niswah.",
+        "isDisputed": false,
+        "role": "Contemplative Preacher & Guide",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Shaʿwanah of Ubullah",
+    "originalScriptName": "شعوانة الأبلية",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Al-Sulami, Dhikr al-Niswah al-Mutaʿabbidat al-Sufiyyat",
+      "Ibn al-Jawzi, Sifat al-Safwah",
+      "ʿAbd al-Raʾuf al-Munawi, al-Kawakib al-Durriyyah"
+    ],
+    "regionSlug": "basra",
+    "residenceCenters": [
+      "Ubullah",
+      "Basra"
+    ],
+    "shortSummary": "Persian-born woman preacher, ascetic weeper, and contemplative guide of Ubullah near Basra consulted by Fudayl ibn ʿIyad.",
+    "slug": "shawanah-of-ubullah",
+    "teachingCenters": [
+      "Ubullah",
+      "Basra"
+    ],
+    "themes": [
+      "gender-spirituality",
+      "divine-love-devotion",
+      "asceticism-renunciation",
+      "contemplation-dhikr",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Consulted for prayers and spiritual counsel by Fudayl ibn ʿIyad and Basran ascetics.",
+      "Documented prominently in al-Sulami's Dhikr al-Niswah and Ibn al-Jawzi's Sifat al-Safwah."
+    ],
+    "transmissionRoleLabel": "Basran Woman Preacher & Contemplative Guide",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu Mahfuz Maʿruf ibn Firuz al-Karkhi",
+      "Maruf al-Karkhi",
+      "al-Tiryaq al-Mujarrab"
+    ],
+    "archiveId": "SSC-MPA-0141",
+    "biography": "Born near Wasit or Baghdad to Sabian or Christian parents, Maʿruf al-Karkhi embraced Islam and became the revered spiritual master of Karkh, inaugurating Baghdad Sufism and training Sari al-Saqati.",
+    "birthPlace": "Wasit or Karkh (Iraq)",
+    "birthYear": 750,
+    "birthYearApprox": true,
+    "burialLocation": "Karkh, West Baghdad, Iraq",
+    "chronologyNote": "Born c. 132–135 AH (c. 750 CE); died in Muharram 200 AH (August–September 815 CE) in Baghdad.",
+    "civilizationalImpacts": [
+      "Formulated one of the earliest recorded definitions of Sufism centered on spiritual realities and detachment.",
+      "Anchored the Baghdad school and became the patron saint whose Karkh tomb remained an enduring civic shrine."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 815,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tasawwuf as grasping realities (al-akhdh bi-l-haqaʾiq)",
+      "Mahabbah as divine gift beyond human acquisition",
+      "Futuwwah (chivalrous altruism and forbearance)",
+      "Despair of what lies in creatures' hands"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Al-Qushayri singled out Maʿruf as one of the pivotal shaykhs whose tomb in Baghdad was universally recognized as 'proven antidote' (al-tiryaq al-mujarrab) for answered supplication. Genealogically, virtually every major Sunni and Shiʿi-inflected Sufi tariqa—including the Qadiriyya, Suhrawardiyya, Kubrawiyya, Mevleviyya, Niʿmatullahiyya, and Bektashiyya—converges on Maʿruf al-Karkhi as the master of Sari al-Saqati.",
+      "contemporaryRelevance": "Maʿruf's definition of Sufism, compassionate interreligious biography, and union of mystical gnosis with everyday urban chivalry remain foundational touchstones in both academic Sufi historiography and living tariqa pedagogy.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically attested direct discipleship in Baghdad",
+          "name": "Sari al-Saqati",
+          "relationship": "Principal disciple and successor in the Baghdad mystical school",
+          "slug": "sari-al-saqati"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians (e.g., Massignon, Nicholson, Melchert, Karamustafa) examine two issues in his traditional lineage: first, whether his Sabian/Christian parents belonged to Mandaean baptists of Wasit; second, whether his conversion at the hands of the Eighth Shiʿi Imam ʿAli al-Rida in Khurasan/Baghdad and his study under Dawud al-Taʾi represent eleventh-century harmonizations of Alid and Sunni ascetic chains, since early ninth-century notices emphasize his Baghdad companionship with Bakr ibn Khunays.",
+        "historicalEvidence": "Securely attested in ninth- and tenth-century Baghdad sources—including remarks by Ahmad ibn Hanbal, al-Sulami's Tabaqat, al-Khatib al-Baghdadi's Tarikh Baghdad, and Ibn al-Jawzi's dedicated monograph Manaqib Maʿruf al-Karkhi—as the preeminent ascetic master of Karkh who died in 200/815 and directly mentored Sari al-Saqati.",
+        "philosophicalCommentary": "Marked the decisive conceptual shift from early Iraqi zuhd (ascetic renunciation) to classical tasawwuf by explicitly defining Sufism in epistemological terms—grasping ultimate realities (haqaʾiq)—and grounding divine love (mahabbah) in unmerited grace rather than ascetic exertion.",
+        "traditionalNarrative": "Classical Sufi silsilas credit Maʿruf as the confluence of two luminous streams: conversion to Islam and investiture by Imam ʿAli ibn Musa al-Rida (for whom he reportedly served as gatekeeper) and ascetic discipline transmitted from Dawud al-Taʾi."
+      },
+      "extendedBiography": "Abu Mahfuz Maʿruf ibn Firuz al-Karkhi (c. 750–815) grew up in a Christian or Mandaean-Sabian family in Iraq before embracing Islam, returning seamlessly to win his parents' conversion through gentle filial conduct. Settling in the Karkh quarter of west Baghdad, he harmonized renunciation with urban chivalry (futuwwah), earning praise even from traditionist Ahmad ibn Hanbal for experiential knowledge of God.\n\nMaʿruf offered one of the earliest definitions of Sufism—seizing ultimate realities and renouncing what creatures possess—while teaching that divine love is a divine gift rather than a learned art. As direct teacher of Sari al-Saqati, he inaugurated the Baghdad mystical school, and his Karkh shrine became renowned across Iraq as a proven spiritual refuge.",
+      "historicalControversies": "While universally admired across Hanbali, Sunni Sufi, and Imami memories in Baghdad—Ahmad ibn Hanbal defended him by asking 'Is knowledge anything other than what Maʿruf attained?'—critics later debated the historical plausibility of his serving Imam ʿAli al-Rida prior to 815 CE.",
+      "majorTeachings": [
+        "Sufism is seizing ultimate realities (al-akhdh bi-l-haqaʾiq) and renouncing expectation of what lies in the hands of creatures.",
+        "Love (mahabbah) is not acquired through human instruction; it belongs to the gifts of the All-Merciful.",
+        "True spiritual chivalry (futuwwah) displays fidelity without precondition, generosity without solicitation, and prayer even for wrongdoers."
+      ],
+      "manuscriptsTextualHeritage": "Maʿruf composed no written works; his maxims and biographical reports circulated through Sari al-Saqati and Junayd al-Baghdadi, culminating in major entries in al-Sulami and al-Khatib al-Baghdadi as well as Ibn al-Jawzi's surviving monograph Manaqib Maʿruf al-Karkhi wa-Akhbaruhu.",
+      "philosophicalContributions": [
+        "Formulated one of the earliest surviving definitions of tasawwuf, linking ontological truth (haqaʾiq) directly to social detachment.",
+        "Established divine grace—rather than voluntarist ascetic merit—as the source of mystical love (mahabbah) and gnosis (maʿrifah) in the Baghdad tradition."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyyah, entry on Maʿruf al-Karkhi",
+          "note": "Records his foundational definition of tasawwuf and transmission through Sari al-Saqati.",
+          "sourceType": "Classical Sufi Tabaqat"
+        },
+        {
+          "citation": "Ibn al-Jawzi, Manaqib Maʿruf al-Karkhi wa-Akhbaruhu",
+          "note": "Dedicated twelfth-century biographical monograph gathering early Baghdadi chains of transmission on his life and shrine.",
+          "sourceType": "Biographical Monograph"
+        },
+        {
+          "citation": "Al-Khatib al-Baghdadi, Tarikh Baghdad, notice on Maʿruf ibn Firuz",
+          "note": "Preserves early Hanbali and Baghdadi testimonials along with shrine visitation accounts in Karkh.",
+          "sourceType": "Historical Prosopography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Reynold A. Nicholson & R. W. J. Austin",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Maʿruf al-Karkhi",
+          "year": "1991"
+        },
+        {
+          "author": "Ahmet T. Karamustafa",
+          "publication": "Edinburgh University Press",
+          "title": "Sufism: The Formative Period",
+          "year": "2007"
+        },
+        {
+          "author": "Atif Khalil",
+          "publication": "State University of New York Press",
+          "title": "Repentance and the Return to God: Tawba in Early Sufism",
+          "year": "2018"
+        }
+      ],
+      "spiritualPractices": [
+        "Constant quiet invocation (dhikr), fasting, and compassionate intercessory prayer for sinners and neighbors in Karkh.",
+        "Chivalrous service (futuwwah) to orphans, travelers, and disciples in informal urban companionship (suhbah)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Sufi silsila consensus (debated in critical prosopography)",
+          "name": "Dawud al-Taʾi",
+          "relationship": "Predecessor in the Kufa-to-Baghdad ascetic chain",
+          "slug": "dawud-al-tai"
+        },
+        {
+          "evidenceType": "Classical Sufi silsila tradition (al-Sulami, ʿAttar)",
+          "name": "ʿAli ibn Musa al-Rida",
+          "relationship": "Traditional converter and Alid initiatic source in Golden Chain accounts",
+          "slug": null
+        },
+        {
+          "evidenceType": "Attested in early Baghdad reports (Ibn al-Jawzi)",
+          "name": "Bakr ibn Khunays",
+          "relationship": "Kufan-Baghdadi ascetic teacher associated with Maʿruf in early akhbar",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hasan al-Basri -> Habib al-ʿAjami -> Dawud al-Taʾi -> Maʿruf al-Karkhi -> Sari al-Saqati -> Junayd al-Baghdadi",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Classical Iraqi Ascetic-Sufi Chain"
+        },
+        {
+          "chainSummary": "Prophetic Ahl al-Bayt -> Jaʿfar al-Sadiq -> Musa al-Kazim -> ʿAli al-Rida -> Maʿruf al-Karkhi -> Sari al-Saqati -> Junayd al-Baghdadi",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Silsilat al-Dhahab (Alid Golden Chain)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shaykh al-Mashayikh bi-Baghdad",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Foundational master of the Baghdad school and convergent node of classical Sufi initiatic lineages.",
+        "isDisputed": false,
+        "role": "Foundational Master of Baghdad School",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Maʿruf al-Karkhi",
+    "originalScriptName": "معروف الكرخي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyyah",
+      "Al-Qushayri, al-Risalah al-Qushayriyyah",
+      "Al-Khatib al-Baghdadi, Tarikh Baghdad",
+      "Ibn al-Jawzi, Manaqib Maʿruf al-Karkhi"
+    ],
+    "regionSlug": "baghdad-eiw",
+    "residenceCenters": [
+      "Wasit",
+      "Baghdad"
+    ],
+    "shortSummary": "Foundational master of the Baghdad Sufi school, teacher of Sari al-Saqati, and pivotal node of classical initiatic lineages.",
+    "slug": "maruf-al-karkhi",
+    "teachingCenters": [
+      "Baghdad"
+    ],
+    "themes": [
+      "haqiqah-ultimate-reality",
+      "divine-love-devotion",
+      "marifah-gnosis",
+      "silsila-lineage-transmission",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Primary master of Sari al-Saqati and precursor to Junayd's sober Baghdad school.",
+      "Unites lineages from Dawud al-Taʾi and ʿAli al-Rida in classical Sufi silsilas."
+    ],
+    "transmissionRoleLabel": "Foundational Master of the Baghdad School",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

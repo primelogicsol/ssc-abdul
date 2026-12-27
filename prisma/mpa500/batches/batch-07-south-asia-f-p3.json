@@ -1,0 +1,415 @@
+[
+  {
+    "alternateNames": [
+      "K. A. Nizami",
+      "Khaliq Ahmad Nizami Amrohawi"
+    ],
+    "archiveId": "SSC-MPA-0379",
+    "biography": "Aligarh-based historian who pioneered critical source methodology for South Asian Sufi malfuzat and institutional analysis of Chishti and Suhrawardi khanqahs across medieval North India.",
+    "birthPlace": "Amroha, United Provinces (Uttar Pradesh, India)",
+    "birthYear": 1925,
+    "birthYearApprox": false,
+    "burialLocation": "Aligarh Muslim University Graveyard, Aligarh, Uttar Pradesh, India",
+    "chronologyNote": "1925–1997 CE; active at Aligarh Muslim University from the late 1940s through 1997, with diplomatic service in Syria (1975–1977).",
+    "civilizationalImpacts": [
+      "Established academic standards for distinguishing authentic Indo-Persian malfuzat from later apocrypha.",
+      "Reconstructed the social and ethical operations of medieval Chishti khanqahs in the Delhi Sultanate.",
+      "Authored the multi-volume Tarikh-i Mashaikh-i Chisht, a foundational Urdu reference on Indian Sufism."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1997,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Critical source methodology of malfuzat",
+      "Khanqah socio-spiritual institutionalism",
+      "Chishti autonomy from sultanate court politics",
+      "Comparative history of South Asian Sufi orders"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Authored Work",
+          "genre": "Multi-volume Historical Monograph",
+          "note": "Comprehensive Urdu institutional and biographical history of the Chishti order in South Asia.",
+          "originalTitle": "تاريخ مشائخ چشت",
+          "title": "Tarikh-i Mashaikh-i Chisht"
+        },
+        {
+          "attributionStatus": "Verified Authored Work",
+          "genre": "Historical Monograph",
+          "note": "Foundational English study of thirteenth-century Delhi Sultanate politics, khanqahs, and Sufi orders.",
+          "originalTitle": null,
+          "title": "Some Aspects of Religion and Politics in India During the Thirteenth Century"
+        },
+        {
+          "attributionStatus": "Verified Critical Edition",
+          "genre": "Critical Persian Text Edition",
+          "note": "Critical edition of Hamid Qalandar's fourteenth-century malfuzat of Nasir al-Din Chiragh-i Dihli.",
+          "originalTitle": "خير المجالس",
+          "title": "Khair-u'l-Majalis (ed. Khaliq Ahmad Nizami)"
+        }
+      ],
+      "civilizationalInfluence": "Nizami shaped modern South Asian Sufi studies across English, Urdu, and Persian scholarship. By treating khanqahs, jama'at-khanas, and malfuzat compilations as primary socio-historical archives rather than mere folklore, he created an enduring bridge between traditional Indo-Muslim textual erudition and modern university historiography at Aligarh and internationally, including his tenure as Fellow at the Oxford Centre for Islamic Studies.",
+      "contemporaryRelevance": "His philological benchmarks for authenticating malfuzat and maktubat remain indispensable to historians of medieval South Asia, while his nuanced portrait of Chishti pluralism and social service continues to inform contemporary debates on Indo-Islamic cultural history and institutional ethics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Academic Mentorship Record",
+          "name": "Iqtidar Husain Siddiqui",
+          "relationship": "Colleague and Junior Aligarh Historian of Indo-Persian Sufi Sources",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later historians such as Simon Digby, Carl Ernst, and Muzaffar Alam questioned whether Nizami's sharp contrast between politically aloof early Chishti masters and state-aligned Suhrawardi shaykhs overstated Chishti detachment from sultanate patronage and idealized Chishti egalitarianism.",
+        "historicalEvidence": "University archives, published critical editions, diplomatic records, and a vast corpus of English and Urdu monographs confirm Nizami's academic career at Aligarh Muslim University and his role in editing foundational Indo-Persian Sufi texts.",
+        "philosophicalCommentary": "Nizami approached Sufism primarily as an ethical and social force within Islamic civilization, emphasizing moral discipline, service to humanity (khidmat-i khalq), and institutional organization over abstract metaphysical speculation.",
+        "traditionalNarrative": "Within Urdu scholarly and Chishti-sympathetic circles, Nizami is remembered not merely as a secular university professor but as an empathetic custodian of Chishti cultural memory whose family roots in Amroha imbued him with deep reverence for the mashayikh."
+      },
+      "extendedBiography": "Born in Amroha into a learned family with Chishti affinities, Khaliq Ahmad Nizami spent his academic career at Aligarh Muslim University, studying under the historian Mohammad Habib. Serving as professor of history, vice-chancellor, and ambassador to Syria, he transformed the study of South Asian Sufism into rigorous institutional and social historiography.\n\nBuilding on Habib's source criticism, Nizami established philological criteria for evaluating Indo-Persian malfuzat, maktubat, and tazkiras. Through monographs on Baba Farid and Nizam al-Din Awliya, his critical edition of Khair-u'l-Majalis, and the multi-volume Urdu Tarikh-i Mashaikh-i Chisht, he demonstrated how medieval khanqahs operated as autonomous centers of moral discipline and public welfare.",
+      "historicalControversies": "Later revisionist historians critiqued aspects of the 'Aligarh School' framework articulated by Habib and Nizami, arguing that Nizami occasionally projected modern nationalist or humanist categories onto medieval Chishti khanqahs and drew overly rigid boundaries between orthodox Sufi orders, court politics, and later shrine cults.",
+      "majorTeachings": [
+        "Authentic recorded conversations (malfuzat) such as Fawa'id al-Fu'ad and Khair al-Majalis must be rigorously separated from fabricated Delhi Sultanate apocrypha.",
+        "Medieval Chishti jama'at-khanas functioned as egalitarian social spaces providing spiritual counsel and material relief across caste and confessional lines.",
+        "Contrasting attitudes toward state stipends (futuh versus jagir) differentiated early Chishti and Suhrawardi institutional cultures in North India."
+      ],
+      "manuscriptsTextualHeritage": "Nizami cataloged, collated, and edited numerous rare Persian manuscripts housed at the Maulana Azad Library in Aligarh and collections across India and Britain, notably producing the standard printed Persian edition of Hamid Qalandar's Khair-u'l-Majalis (1959) and critical studies of Shah Waliullah's political letters.",
+      "philosophicalContributions": [
+        "Formulated an institutional sociology of the South Asian khanqah grounded in primary Persian administrative and mystical texts.",
+        "Demonstrated that recorded oral discourses (malfuzat) constitute a distinct historiographical genre registering subaltern and everyday life absent from court chronicles."
+      ],
+      "primarySources": [
+        {
+          "citation": "Khaliq Ahmad Nizami, Tarikh-i Mashaikh-i Chisht, multiple vols. (Delhi: Nadwat al-Musannifin / Idarah-i Adabiyat-i Delli, 1953–1985).",
+          "note": "Primary Urdu historiographical synthesis drawing extensively on manuscript tazkiras and maktubat.",
+          "sourceType": "Authored Monograph Series"
+        },
+        {
+          "citation": "Hamid Qalandar, Khair-u'l-Majalis, ed. Khaliq Ahmad Nizami (Aligarh: Department of History, Aligarh Muslim University, 1959).",
+          "note": "Critical Persian edition with extensive historical introduction establishing malfuzat textual criticism.",
+          "sourceType": "Critical Text Edition"
+        },
+        {
+          "citation": "Khaliq Ahmad Nizami, Some Aspects of Religion and Politics in India During the Thirteenth Century (Aligarh: Department of History, AMU, 1961).",
+          "note": "Seminal analysis of Delhi Sultanate governance, ulama, and Chishti-Suhrawardi khanqah institutions.",
+          "sourceType": "Authored Monograph"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "University of South Carolina Press",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "Raziuddin Aquil",
+          "publication": "Oxford University Press",
+          "title": "Sufism, Culture, and Politics: Afghans and Islam in Medieval North India",
+          "year": "2007"
+        },
+        {
+          "author": "Farhan Ahmad Nizami",
+          "publication": "Journal of Islamic Studies 9, no. 2",
+          "title": "Khaliq Ahmad Nizami (1925–1997): Obituary and Bibliographical Notice",
+          "year": "1998"
+        }
+      ],
+      "spiritualPractices": [
+        "Archival preservation and critical textual study approached as scholarly stewardship of Sufi ethical heritage.",
+        "Historical reconstruction of Chishti khanqah disciplines, including futuh reliance, langar hospitality, and regulated sama."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Academic Mentorship Record",
+          "name": "Mohammad Habib",
+          "relationship": "Principal Academic Mentor in Medieval Indo-Islamic and Malfuzat Source Criticism at Aligarh",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Aligarh historiographical and Chishti textual scholarship transmitted from Mohammad Habib to Khaliq Ahmad Nizami alongside ancestral Chishti-Nizami family affinity in Amroha.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishti Textual and Historiographical Heritage"
+        }
+      ]
+    },
+    "historicalClassification": "modern_mystical_intellectual",
+    "honorificTitle": "Muʾarrikh-i Mashāʾikh-i Chisht",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Affiliated by familial Chishti-Nizami heritage and lifelong archival custodianship rather than documented formal shaykh-khalifa investiture; hence formal initiatic status is treated with caution.",
+        "isDisputed": true,
+        "role": "Modern Archival Historian and Cultural Custodian",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Khaliq Ahmad Nizami",
+    "originalScriptName": "خلیق احمد نظامی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Tarikh-i Mashaikh-i Chisht (multi-volume Urdu history)",
+      "Some Aspects of Religion and Politics in India",
+      "The Life and Times of Shaikh Farid-u'd-din Ganj-i-Shakar",
+      "Khair-u'l-Majalis (critical Persian edition, ed. Nizami)"
+    ],
+    "regionSlug": "north-india",
+    "residenceCenters": [
+      "Amroha",
+      "Aligarh",
+      "Damascus",
+      "Oxford"
+    ],
+    "shortSummary": "Preeminent twentieth-century South Asian historian of medieval Chishti and Suhrawardi khanqahs and malfuzat literature.",
+    "slug": "khaliq-ahmad-nizami",
+    "teachingCenters": [
+      "Aligarh Muslim University (Aligarh)",
+      "Oxford Centre for Islamic Studies (Oxford)"
+    ],
+    "themes": [
+      "khanaqah-ribat-institutions",
+      "institutional-orders",
+      "education-knowledge-preservation",
+      "political-mysticism",
+      "social-reform-justice"
+    ],
+    "transmissionNotes": [
+      "Trained under Mohammad Habib at Aligarh, bridging traditional Urdu scholarship and history.",
+      "Preserved Chishti archival heritage through critical editions of Persian malfuzat texts."
+    ],
+    "transmissionRoleLabel": "Institutional Historian of South Asian Sufism",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Abul Hasan Ali Nadwi",
+      "Ali Miyan Nadwi",
+      "Abu al-Hasan Ali al-Hasani al-Nadwi"
+    ],
+    "archiveId": "SSC-MPA-0380",
+    "biography": "Rector of Dar al-Ulum Nadwat al-Ulama in Lucknow and initiated Naqshbandi-Mujaddidi thinker whose Tarikh-i Dawat wa Azimat framed Sufi masters as engines of moral and civilizational renewal.",
+    "birthPlace": "Takia Kalan, Raebareli, United Provinces (Uttar Pradesh, India)",
+    "birthYear": 1914,
+    "birthYearApprox": false,
+    "burialLocation": "Takia Kalan, Raebareli, Uttar Pradesh, India",
+    "chronologyNote": "1914–1999 CE (1333–1420 AH); served as Secretary-General and Rector of Dar al-Ulum Nadwat al-Ulama from 1961 until his death in 1999.",
+    "civilizationalImpacts": [
+      "Authored Tarikh-i Dawat wa Azimat, situating Rumi, Sirhindi, and Shah Waliullah in Islamic reform history.",
+      "Bridged Arabic and South Asian Urdu scholarship through classical prose read widely across the Middle East.",
+      "Guided Nadwat al-Ulama in Lucknow as an institutional hub integrating madrasa sciences and tazkiyah."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1999,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tazkiyah and ihsan as ethical renewal",
+      "Synthesis of hadith learning and Sufi suluk",
+      "Dawat wa azimat (prophetic call and resolve)",
+      "Mujaddidi critique of materialism and syncretism"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Authored Work",
+          "genre": "Multi-volume Historical and Biographical Study",
+          "note": "Five-volume Urdu study of Islamic spiritual reformers culminating in extended volumes on Ahmad Sirhindi, Shah Waliullah, and Sayyid Ahmad Shahid.",
+          "originalTitle": "تاريخ دعوت و عزيمت",
+          "title": "Tarikh-i Dawat wa Azimat (Saviours of Islamic Spirit)"
+        },
+        {
+          "attributionStatus": "Verified Authored Work",
+          "genre": "Doctrinal and Spiritual Treatise",
+          "note": "Arabic exposition defending authentic Sufi heart-purification under the Quranic rubric of tazkiyah and rabbaniyya rather than monasticism.",
+          "originalTitle": "ربانية لا رهبانية",
+          "title": "Rabbaniyya la Rahbaniyya"
+        },
+        {
+          "attributionStatus": "Verified Authored Work",
+          "genre": "Spiritual Biography",
+          "note": "Urdu biography documenting the Naqshbandi-Mujaddidi khanqah life and spiritual pedagogy of his master Shah Abdul Qadir Raipuri.",
+          "originalTitle": "سوانح حضرت مولانا عبد القادر رائپوری",
+          "title": "Sawanih Hazrat Mawlana Abdul Qadir Raipuri"
+        }
+      ],
+      "civilizationalInfluence": "Uniquely fluent in elevated literary Arabic as well as Urdu, Nadwi exercised rare transnational authority spanning Indian Deobandi-Nadwi madrasas, Arab intellectual centers, and founding global institutions including the Muslim World League and the Oxford Centre for Islamic Studies. His works introduced Arab readers to South Asian Naqshbandi-Mujaddidi thinkers such as Ahmad Sirhindi and Shah Waliullah Dihlawi.",
+      "contemporaryRelevance": "Nadwi's strategic reframing of Sufism through the Quranic and Hadith categories of tazkiyah (purification) and ihsan (spiritual excellence) remains a central reference point for modern scholars seeking to reconcile classical tariqa spirituality with scriptural reformism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical and Institutional Record",
+          "name": "Sayyid Muhammad Rabi Hasani Nadwi",
+          "relationship": "Nephew, Literary Successor, and Rector of Nadwat al-Ulama",
+          "slug": null
+        },
+        {
+          "evidenceType": "Initiatic and Biographical Record",
+          "name": "Muhammad Zakariyya Kandhlawi",
+          "relationship": "Close Spiritual Associate and Co-custodian of Raipuri-Chishti-Naqshbandi Networks",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Academic analysts such as Jan-Peter Hartung and Muhammad Qasim Zaman examine how Nadwi's selective reframing of Sufism as activist 'tazkiyah' downplayed ecstatic and metaphysical Wahdat al-Wujud traditions in order to maintain dialogue with Arab Salafi and Islamist audiences.",
+        "historicalEvidence": "Extensive published Arabic and Urdu treatises, autobiographical memoirs (Karwan-i Zindagi), correspondence, and institutional archives at Nadwat al-Ulama and Raipur thoroughly document Nadwi's initiations, scholarly career, and global networks.",
+        "philosophicalCommentary": "Nadwi privileged Ahmad Sirhindi's Mujaddidi subordination of mystical ecstasy (sukr) to prophetic law and ethical sobriety (sahw), interpreting Sufi interiority as the moral engine necessary to resist modern philosophical materialism.",
+        "traditionalNarrative": "Within Nadwi and Raipuri spiritual circles, 'Ali Miyan' is revered as a saintly scholar-reformer (rabbani alim) whose ancestral sanctuary at Takia Kalan preserved the living baraka of Shah Alamullah Naqshbandi and Sayyid Ahmad Shahid."
+      },
+      "extendedBiography": "Born in Raebareli into a scholarly Hasani Sayyid family linked to the movement of Sayyid Ahmad Shahid, Abu al-Hasan Ali Nadwi studied Arabic literature, hadith, and theology in Lucknow, Lahore, and Deoband. Alongside hadith study under Husayn Ahmad Madani, he underwent Naqshbandi-Mujaddidi training under Shah Abdul Qadir Raipuri and later served as rector of Nadwat al-Ulama in Lucknow.\n\nWriting fluently in Arabic and Urdu, Nadwi articulated Sufi spirituality through the Quranic terms tazkiyah and rabbaniyya to engage both madrasa circles and Arab reformist audiences. His five-volume Tarikh-i Dawat wa Azimat portrayed masters including Abd al-Qadir al-Jilani, Rumi, Ahmad Sirhindi, and Shah Waliullah as models uniting inward heart-purification with civilizational renewal.",
+      "historicalControversies": "Nadwi navigated delicate ideological fault lines: while defending Sufi masters and shrine-free khanqah discipline against Wahhabi and Salafi polemics in the Arab world, he simultaneously criticized popular South Asian shrine festivities and broke publicly with Abu al-A'la Mawdudi over what he viewed as an overly politicized, state-centric reduction of Islamic spirituality.",
+      "majorTeachings": [
+        "Authentic Sufism corresponds to Quranic tazkiyah and prophetic ihsan, cultivating godly engagement (rabbaniyya) rather than world-fleeing monasticism (rahbaniyya).",
+        "True civilizational reform requires uniting outward fidelity to the Sunnah with inward heart-purification exemplified by Sirhindi and Shah Waliullah.",
+        "Moral and spiritual regeneration must precede political power lest religious movements devolve into dry ideological partisanship."
+      ],
+      "manuscriptsTextualHeritage": "Nadwi's vast literary estate is preserved in printed Arabic and Urdu editions published from Lucknow, Beirut, Cairo, and Damascus, alongside extensive archival correspondence and family manuscripts preserved at Dar al-Ulum Nadwat al-Ulama and the Shah Alamullah library in Takia Kalan, Raebareli.",
+      "philosophicalContributions": [
+        "Synthesized the Mujaddidi-Waliullahi reformist heritage into a modern philosophy of Islamic history centered on recurring spiritual renewal (tajdid).",
+        "Developed a cross-regional Arabic lexicon translating South Asian khanqah psychology into scriptural terms intelligible to modern global Muslim discourse."
+      ],
+      "primarySources": [
+        {
+          "citation": "Sayyid Abu al-Hasan Ali Nadwi, Tarikh-i Dawat wa Azimat, 5 vols. (Lucknow: Majlis-i Tahqiqat wa Nashriyat-i Islam, 1955–1984).",
+          "note": "Monumental Urdu history of spiritual renewal movements and Naqshbandi-Mujaddidi masters.",
+          "sourceType": "Authored Monograph Series"
+        },
+        {
+          "citation": "Abu al-Hasan Ali al-Hasani al-Nadwi, Rabbaniyya la Rahbaniyya (Beirut: Mu'assasat al-Risala, 1966).",
+          "note": "Primary Arabic defense and rearticulation of Sufi tazkiyah and ihsan.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Sayyid Abu al-Hasan Ali Nadwi, Karwan-i Zindagi, 7 vols. (Lucknow: Maktaba-yi Islam, 1983–1999).",
+          "note": "Autobiographical memoirs recording his spiritual training under Ghulam Ali Khan and Shah Abdul Qadir Raipuri.",
+          "sourceType": "Autobiographical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jan-Peter Hartung",
+          "publication": "Ergon Verlag",
+          "title": "Viele Wege und ein Ziel: Leben und Werk von Sayyid Abu l-Hasan Ali al-Hasani Nadwi (1914–1999)",
+          "year": "2004"
+        },
+        {
+          "author": "Muhammad Qasim Zaman",
+          "publication": "Princeton University Press",
+          "title": "The Ulama in Contemporary Islam: Custodians of Change",
+          "year": "2002"
+        },
+        {
+          "author": "Marc Gaborieau",
+          "publication": "Brill, Encyclopaedia of Islam, THREE",
+          "title": "Nadwi, Abu l-Hasan Ali",
+          "year": "2012"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent Naqshbandi-Mujaddidi dhikr of the subtle centers (lata'if) and meditative vigilance (muraqabah) transmitted in the Raipuri circle.",
+        "Periodic spiritual retreat at the ancestral khanqah of Takia Kalan combined with prophetic litanies (awrad) and suhbah (spiritual companionship)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical and Initiatic Record",
+          "name": "Shah Abdul Qadir Raipuri",
+          "relationship": "Principal Naqshbandi-Mujaddidi Shaykh Providing Khilafa and Spiritual Direction",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical Record",
+          "name": "Husayn Ahmad Madani",
+          "relationship": "Hadith Teacher at Deoband and Chishti-Sabiri Spiritual Mentor",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical Record",
+          "name": "Khalifa Ghulam Ali Khan Mujaddidi",
+          "relationship": "First Initiating Naqshbandi-Mujaddidi Guide in Lahore (1931)",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Naqshbandi-Mujaddidi silsila descending from Shaykh Ahmad Sirhindi through Shah Alamullah Naqshbandi of Raebareli and the Raipuri line via Shah Abdul Rahim Raipuri and Shah Abdul Qadir Raipuri to Abu al-Hasan Ali Nadwi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Mujaddidiyya (Raipuri-Takia Kalan Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Mufakkir-i Islām",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated into the Naqshbandi path in 1931 under Ghulam Ali Khan and granted spiritual authorization (ijaza wa khilafa) by Shah Abdul Qadir Raipuri.",
+        "isDisputed": false,
+        "role": "Initiated Master and Reformist Scholar",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Descendant of the Takia Kalan Mujaddidi family of Shah Alamullah and leading twentieth-century interpreter of Shaykh Ahmad Sirhindi's Mujaddidi renewal tradition.",
+        "isDisputed": false,
+        "role": "Authorized Khalifa and Intellectual Interpreter",
+        "slug": "mujaddidiyya"
+      }
+    ],
+    "name": "Sayyid Abu al-Hasan ʿAli Hasani Nadwi",
+    "originalScriptName": "سید ابو الحسن علی حسنی ندوی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Tarikh-i Dawat wa Azimat (5-volume Urdu history)",
+      "Rabbaniyya la Rahbaniyya (Arabic treatise on tazkiyah)",
+      "Sawanih Hazrat Mawlana Abdul Qadir Raipuri",
+      "Karwan-i Zindagi (autobiographical memoirs)"
+    ],
+    "regionSlug": "north-india",
+    "residenceCenters": [
+      "Raebareli (Takia Kalan)",
+      "Lucknow"
+    ],
+    "shortSummary": "Twentieth-century Indian Islamic scholar, rector of Nadwat al-Ulama, and Naqshbandi-Mujaddidi historian of spiritual renewal.",
+    "slug": "abu-al-hasan-ali-nadwi",
+    "teachingCenters": [
+      "Dar al-Ulum Nadwat al-Ulama (Lucknow)",
+      "Khanqah-i Alamia Takia Kalan (Raebareli)"
+    ],
+    "themes": [
+      "tazkiyah-purification",
+      "ihsan-spiritual-excellence",
+      "reform-renewal",
+      "hadith-prophetic-piety",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Initiated in the Naqshbandi-Mujaddidi path by Ghulam Ali Khan and Abdul Qadir Raipuri.",
+      "Transmitted Chishti-Sabiri and Qadiri-Naqshbandi spiritual pedagogy across South Asia."
+    ],
+    "transmissionRoleLabel": "Naqshbandi-Mujaddidi Scholar & Historian of Spiritual Renewal",
+    "verificationStatus": "verified"
+  }
+]

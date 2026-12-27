@@ -1,0 +1,1276 @@
+[
+  {
+    "alternateNames": [
+      "Qazi Sanaullah Panipati",
+      "Thana Allah al-Uthmani al-Panipati",
+      "Shaykh Thanaʾullah Usmani"
+    ],
+    "archiveId": "SSC-MPA-0360",
+    "biography": "North Indian Hanafi jurist, exegete, and Naqshbandi-Mujaddidi master who synthesized Shah Waliullah's hadith scholarship with Mirza Mazhar Jan-i-Janan's contemplative discipline.",
+    "birthPlace": "Panipat, Mughal India",
+    "birthYear": 1730,
+    "birthYearApprox": true,
+    "burialLocation": "Panipat, Haryana, India",
+    "chronologyNote": "Born c. 1143 AH / 1730 CE in Panipat; died 1 Rajab 1225 AH / August 1810 CE in Panipat.",
+    "civilizationalImpacts": [
+      "Authored Tafsir al-Mazhari, integrating Hanafi jurisprudence, hadith criticism, and Mujaddidi exegesis.",
+      "Codified accessible Hanafi fiqh in Ma La Budda Minhu, widely taught across South Asian madrasas.",
+      "Systematized Naqshbandi-Mujaddidi subtle centers (lata'if) and ethical pedagogy in Irshad al-Talibin."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1810,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of Hanafi fiqh and Mujaddidi suluk",
+      "Purification of the ten subtle centers (lata'if)",
+      "Sunna-aligned silent remembrance",
+      "Exegetical harmony of law and gnosis"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Quranic Exegesis (Tafsir)",
+          "note": "Multi-volume Arabic commentary named in honor of Mirza Mazhar Jan-i-Janan.",
+          "originalTitle": "التفسير المظهري",
+          "title": "al-Tafsir al-Mazhari"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Sufi Manual",
+          "note": "Persian treatise detailing Naqshbandi-Mujaddidi spiritual wayfaring and contemplations.",
+          "originalTitle": "ارشاد الطالبین",
+          "title": "Irshad al-Talibin"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Jurisprudence & Ethics",
+          "note": "Concise Persian compendium of essential Hanafi legal and devotional obligations.",
+          "originalTitle": "ما لا بد منه",
+          "title": "Ma La Budda Minhu"
+        }
+      ],
+      "civilizationalInfluence": "Qazi Thanaʾullah's legal, exegetical, and mystical writings bridged the Delhi hadith circle of Shah Waliullah and the khanaqah circle of Mirza Mazhar Jan-i-Janan. His Tafsir al-Mazhari gained lasting recognition across South Asia and the Ottoman-Arab lands, while Ma La Budda Minhu became a standard primer in Indo-Persian religious education.",
+      "contemporaryRelevance": "His works remain standard references in South Asian Sunni seminaries and Naqshbandi-Mujaddidi circles for demonstrating rigorous harmony between scriptural jurisprudence and contemplative psychology.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical & Epistolary Record",
+          "name": "Maulvi Ahmadullah Panipati",
+          "relationship": "Disciple and scholarly transmitter in Panipat",
+          "slug": null
+        },
+        {
+          "evidenceType": "Shared Khanaqah Circle",
+          "name": "Shah Ghulam ʿAli Dehlawi",
+          "relationship": "Close spiritual peer and co-disciple who recorded his spiritual rank",
+          "slug": "shah-ghulam-ali-dehlawi"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later reformist and traditionalist currents in South Asia both claimed his legal-mystical synthesis to support their respective emphases on juristic rigor and saintly mediation.",
+        "historicalEvidence": "His career as qazi of Panipat, correspondence with Mirza Mazhar Jan-i-Janan, and surviving early manuscripts of his Arabic and Persian works are thoroughly documented in eighteenth-century Indo-Persian archives.",
+        "philosophicalCommentary": "Followed Ahmad Sirhindi and Mirza Mazhar in privileging testimonial unity (wahdat al-shuhud) and strict prophetic conformity over speculative monism.",
+        "traditionalNarrative": "Mujaddidi hagiographies remember him as 'Bayhaqi-yi Waqt' (the Bayhaqi of the Age), an honorific bestowed by Shah ʿAbd al-ʿAziz Dehlawi for his mastery of hadith and jurisprudence alongside saintly realization."
+      },
+      "extendedBiography": "Born into an Usmani scholarly family descending from Shaykh Jalal al-Din Kabir al-Awliya in Panipat, Qazi Thanaʾullah traveled to Delhi in youth to study hadith under Shah Waliullah Dehlawi. Seeking contemplative training, he studied with Shaykh Muhammad ʿAbid Sunami before becoming a senior khalifa of the Naqshbandi-Mujaddidi master Mirza Mazhar Jan-i-Janan. Returning to Panipat, he served as civic qazi, issuing fatwas, teaching jurisprudence, and guiding seekers in silent remembrance.\\n\\nAcross a prolific career, he composed the multi-volume Arabic Quranic commentary al-Tafsir al-Mazhari alongside Persian treatises on Sufi wayfaring (Irshad al-Talibin) and Hanafi law (Ma La Budda Minhu). Revered by Shah ʿAbd al-ʿAziz Dehlawi as the 'Bayhaqi of the Age', he exemplified the late Mughal synthesis of scriptural scholarship and Mujaddidi interiority until his death in 1810.",
+      "historicalControversies": "Engaged in measured theological polemics regarding Sunni-Shi'i debates in Sayf al-Maslul and addressed legal debates over grave visitation and devotional customs without endorsing sectarian extremism.",
+      "majorTeachings": [
+        "Inseparability of outward adherence to the prophetic Sunna and inward purification of the subtle faculties.",
+        "Graduated silent dhikr and muraqaba across the Mujaddidi circles of wilaya under a qualified shaykh.",
+        "Integration of authenticated hadith scholarship within Hanafi legal reasoning and Quranic exegesis."
+      ],
+      "manuscriptsTextualHeritage": "Manuscripts of al-Tafsir al-Mazhari, Ma La Budda Minhu, Irshad al-Talibin, and Tadhkirat al-Mawta wa-l-Qubur survive in Rampur, Patna (Khuda Bakhsh), Aligarh, and Lahore collections, alongside nineteenth-century lithographs and modern critical editions.",
+      "philosophicalContributions": [
+        "Harmonized Mujaddidi experiential cosmology with classical Sunni tafsir bi-l-ma'thur in al-Tafsir al-Mazhari.",
+        "Clarified the ontological distinction between Divine Essence and contingent manifestation in pedagogical Persian prose."
+      ],
+      "primarySources": [
+        {
+          "citation": "Qazi Thanaʾullah Panipati, al-Tafsir al-Mazhari (Arabic Quranic commentary, 10 vols.)",
+          "note": "Primary exegetical and legal-mystical magnum opus.",
+          "sourceType": "Authored Text"
+        },
+        {
+          "citation": "Shah Ghulam ʿAli Dehlawi, Maqamat-i Mazhari (Persian biography of Mirza Mazhar and his khalifas)",
+          "note": "Contains firsthand notices of Thanaʾullah's training and spiritual stature.",
+          "sourceType": "Contemporary Tabaqat"
+        },
+        {
+          "citation": "Mirza Mazhar Jan-i-Janan, Kalimat-i Tayyibat / Makatib-i Mirza Mazhar",
+          "note": "Preserves letters of spiritual instruction addressed to Qazi Thanaʾullah.",
+          "sourceType": "Epistolary Collection"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "Shah Wali-Allah and His Times",
+          "year": "1980"
+        },
+        {
+          "author": "Arthur F. Buehler",
+          "publication": "University of South Carolina Press",
+          "title": "Sufi Heirs of the Prophet: The Indian Naqshbandiyya and the Rise of the Mediating Sufi Shaykh",
+          "year": "1998"
+        },
+        {
+          "author": "Muhammad Ishaq Bhatti",
+          "publication": "Idara-i Thaqafat-i Islamiyya",
+          "title": "Fuqaha-yi Hind",
+          "year": "1978"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent remembrance of the heart (dhikr-i khafi) across the Mujaddidi lata'if.",
+        "Meditative vigilance (muraqaba) paired with strict observance of Hanafi devotional law."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary Biographical & Epistolary Record",
+          "name": "Mirza Mazhar Jan-i-Janan",
+          "relationship": "Principal Naqshbandi-Mujaddidi initiating master and spiritual preceptor",
+          "slug": "mirza-mazhar-jan-i-janan"
+        },
+        {
+          "evidenceType": "Academic & Ijaza Record",
+          "name": "Shah Waliullah Dehlawi",
+          "relationship": "Master in hadith sciences and scriptural hermeneutics in Delhi",
+          "slug": "shah-waliullah-dehlawi"
+        },
+        {
+          "evidenceType": "Biographical Tabaqat Record",
+          "name": "Shaykh Muhammad ʿAbid Sunami",
+          "relationship": "Early Naqshbandi guide prior to advanced training under Mirza Mazhar",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad Sirhindi -> Muhammad Maʿsum -> Sayf al-Din Sirhindi -> Nur Muhammad Badaʾuni -> Mirza Mazhar Jan-i-Janan -> Qazi Thanaʾullah Panipati",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Mujaddidiyya (Shamsiyya-Mazhariyya)"
+        },
+        {
+          "chainSummary": "Shah Waliullah Dehlawi -> Qazi Thanaʾullah Panipati (Hadith and Tafsir transmission)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Delhi Hadith & Exegetical Lineage"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Bayhaqi-yi Waqt (The Bayhaqi of the Age)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal khalifa of Mirza Mazhar Jan-i-Janan in Panipat.",
+        "isDisputed": false,
+        "role": "Initiated Master & Scholar-Khalifa",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Expositor of Mujaddidi subtle psychology and jurisprudence.",
+        "isDisputed": false,
+        "role": "Principal Scholarly Expositor",
+        "slug": "mujaddidiyya"
+      }
+    ],
+    "name": "Qazi Thanaʾullah Panipati",
+    "originalScriptName": "قاضی ثناء اللہ پانی پتی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "al-Tafsir al-Mazhari (Arabic Quranic commentary)",
+      "Irshad al-Talibin (Persian Naqshbandi-Mujaddidi manual)",
+      "Ma La Budda Minhu (Persian Hanafi legal compendium)"
+    ],
+    "regionSlug": "punjab",
+    "residenceCenters": [
+      "Panipat",
+      "Delhi"
+    ],
+    "shortSummary": "Eighteenth-century Hanafi jurist, Quranic exegete, and Naqshbandi-Mujaddidi khalifa of Mirza Mazhar Jan-i-Janan in Panipat.",
+    "slug": "sanaullah-panipati",
+    "teachingCenters": [
+      "Panipat"
+    ],
+    "themes": [
+      "quranic-esoteric-exegesis",
+      "jurisprudence-fiqh",
+      "hadith-prophetic-piety",
+      "muraqabah-meditative-vigilance",
+      "wahdat-al-shuhud"
+    ],
+    "transmissionNotes": [
+      "Authorized in the Naqshbandi-Mujaddidi path by Mirza Mazhar Jan-i-Janan in Delhi.",
+      "Trained directly in hadith sciences under Shah Waliullah Dehlawi at Madrasa Rahimiyya."
+    ],
+    "transmissionRoleLabel": "Jurist-Exegete & Naqshbandi-Mujaddidi Master",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shah Abdul Aziz Dehlawi",
+      "Siraj al-Hind",
+      "ʿAbd al-ʿAziz ibn Wali Allah al-Dihlawi"
+    ],
+    "archiveId": "SSC-MPA-0361",
+    "biography": "Eldest son and principal successor of Shah Waliullah Dehlawi, serving for six decades in Delhi as the premier South Asian authority in hadith, tafsir, legal responsa, and multi-order Sufi pedagogy.",
+    "birthPlace": "Delhi, Mughal India",
+    "birthYear": 1746,
+    "birthYearApprox": false,
+    "burialLocation": "Mehndiyan Graveyard, Old Delhi, India",
+    "chronologyNote": "Born 25 Ramadan 1159 AH / 11 October 1746 CE in Delhi; died 7 Shawwal 1239 AH / 5 June 1824 CE in Delhi.",
+    "civilizationalImpacts": [
+      "Directed Madrasa Rahimiyya in Delhi, training generations of South Asian hadith scholars and Sufi masters.",
+      "Issued landmark Fatawa-yi ʿAzizi navigating Muslim legal life under early British East India Company rule.",
+      "Consolidated the Waliullahi synthesis of Naqshbandi, Qadiri, and Chishti initiations with hadith scholarship."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      }
+    ],
+    "deathYear": 1824,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Waliullahi synthesis of hadith and tasawwuf",
+      "Multi-order initiatic transmission (Naqshbandi-Qadiri)",
+      "Pragmatic jurisprudence in transitional polity",
+      "Scriptural authentication of mystical discipline"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Quranic Exegesis (Tafsir)",
+          "note": "Surviving volumes of his Persian Quranic commentary covering early and concluding chapters.",
+          "originalTitle": "تفسیر فتح العزیز",
+          "title": "Fath al-ʿAziz (Tafsir-i ʿAzizi)"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Hadith Historiography",
+          "note": "Influential Persian history of hadith collections, compilers, and juristic schools.",
+          "originalTitle": "بستان المحدثین",
+          "title": "Bustan al-Muhaddithin"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Legal & Mystical Responsa",
+          "note": "Collected Persian legal opinions and doctrinal letters addressing law, creed, and Sufi metaphysics.",
+          "originalTitle": "فتاویٰ عزیزی",
+          "title": "Fatawa-yi ʿAzizi"
+        }
+      ],
+      "civilizationalInfluence": "Known across the subcontinent as Siraj al-Hind (Lamp of India), Shah ʿAbd al-ʿAziz stood at the apex of virtually every major nineteenth-century North Indian Sunni scholarly chain (isnad). Deobandi, Barelvi, and Ahl-i Hadith hadith lineages, as well as reformist Naqshbandi circles, trace their scriptural transmissions directly through his classroom in Delhi.",
+      "contemporaryRelevance": "His legal responsa on coexistence, economic engagement, and religious autonomy under non-Muslim administration, alongside his subtle defenses of Sufi metaphysics in Fatawa-yi ʿAzizi, remain central subjects in modern Islamic legal and intellectual history.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Familial & Academic Ijaza Record",
+          "name": "Shah Muhammad Ishaq Dehlawi",
+          "relationship": "Maternal grandson and chief successor in hadith teaching in Delhi and Mecca",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary Biographical Record",
+          "name": "Sayyid Ahmad Barelvi",
+          "relationship": "Student and Sufi initiate who later led a major North Indian reformist movement",
+          "slug": null
+        },
+        {
+          "evidenceType": "Academic & Biographical Record",
+          "name": "Mufti Sadr al-Din Azurda",
+          "relationship": "Prominent Delhi jurist and student in rational and transmitted sciences",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians debate the political scope of his Dar al-Harb fatwa on British-controlled Delhi, noting that while clarifying commercial rulings, he permitted learning English and serving in civil administration.",
+        "historicalEvidence": "Extensively attested through contemporary memoirs (Malfuzat-i ʿAzizi), British administrative records in Delhi, dated ijaza certificates, and extant Persian and Arabic manuscripts from his lifetime.",
+        "philosophicalCommentary": "Maintained Shah Waliullah's reconciliation between Ibn ʿArabi's wahdat al-wujud and Sirhindi's wahdat al-shuhud, counseling spiritual discretion while upholding classical Sufi stations in Fatawa-yi ʿAzizi.",
+        "traditionalNarrative": "Revered in Indo-Muslim biographical memory for dictating encyclopedic exegesis and hadith histories from memory despite chronic illness and blindness in later years."
+      },
+      "extendedBiography": "Born in Delhi in 1746 as the eldest son of Shah Waliullah Dehlawi, Shah ʿAbd al-ʿAziz was sixteen when his father died in 1762. Completing his studies under his father's senior disciples, including Shaykh Muhammad ʿAshiq Phulti and Khwaja Muhammad Amin, he assumed leadership of Madrasa Rahimiyya despite chronic illness and later blindness. For over sixty years, he taught the canonical hadith corpus, delivered Persian lectures on Quranic exegesis, and initiated disciples into the combined Naqshbandi-Mujaddidi, Qadiri, and Chishti lineages inherited from his father.\\n\\nLiving through Mughal decline and the British occupation of Delhi in 1803, he authored Fath al-ʿAziz, Bustan al-Muhaddithin, Tuhfa-yi Ithna ʿAshariyya, and Fatawa-yi ʿAzizi. Through his grandson Shah Muhammad Ishaq and scores of scholars, his isnad became the primary conduit of Sunni hadith learning in modern South Asia.",
+      "historicalControversies": "His Persian polemical work Tuhfa-yi Ithna ʿAshariyya sparked sustained Sunni-Shi'i theological debates across North India and Awadh, eliciting multi-volume rebuttals from Imami scholars such as Dildar ʿAli Nasirabadi.",
+      "majorTeachings": [
+        "Centrality of authenticated prophetic hadith as the criterion governing jurisprudence and spiritual wayfaring.",
+        "Harmonization of Naqshbandi, Qadiri, and Chishti contemplative methods within the Waliullahi curriculum.",
+        "Measured juristic adaptation to political transformation without abandoning communal scholarly institutions."
+      ],
+      "manuscriptsTextualHeritage": "Although portions of Fath al-ʿAziz perished in 1857, surviving volumes alongside Bustan al-Muhaddithin, ʿUjalah Nafiʿah, Malfuzat-i ʿAzizi, and Fatawa-yi ʿAzizi survive in Delhi, Rampur, and London manuscripts and nineteenth-century lithographs.",
+      "philosophicalContributions": [
+        "Defended Shah Waliullah's reconciliation of existential unity (wujud) and testimonial unity (shuhud) in accessible responsa.",
+        "Systematized the historiography of hadith literature in Persian through Bustan al-Muhaddithin and ʿUjalah Nafiʿah."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shah ʿAbd al-ʿAziz Dehlawi, Fatawa-yi ʿAzizi (Persian responsa on fiqh, kalam, and tasawwuf)",
+          "note": "Primary record of his legal and mystical rulings.",
+          "sourceType": "Authored Text"
+        },
+        {
+          "citation": "Shah ʿAbd al-ʿAziz Dehlawi, Malfuzat-i Shah ʿAbd al-ʿAziz (Recorded table-talk)",
+          "note": "Firsthand oral teachings and historical observations in Delhi.",
+          "sourceType": "Recorded Discourses (Malfuzat)"
+        },
+        {
+          "citation": "Shah ʿAbd al-ʿAziz Dehlawi, Bustan al-Muhaddithin (Persian history of hadith)",
+          "note": "Demonstrates his isnad mastery and historiography.",
+          "sourceType": "Authored Text"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "Shah ʿAbd al-ʿAziz: Puritanism, Sectarian Polemics and Jihad",
+          "year": "1982"
+        },
+        {
+          "author": "Barbara Daly Metcalf",
+          "publication": "Princeton University Press",
+          "title": "Islamic Revival in British India: Deoband, 1860–1900",
+          "year": "1982"
+        },
+        {
+          "author": "Mushirul Haq",
+          "publication": "Maktaba Jamia",
+          "title": "Shah ʿAbd al-ʿAziz: His Life and Time",
+          "year": "1995"
+        }
+      ],
+      "spiritualPractices": [
+        "Combined Naqshbandi silent contemplation and Qadiri heart remembrance taught in the Waliullahi silsila.",
+        "Regular public assemblies of Quranic exegesis (dars-i tafsir) and prophetic hadith recitation as spiritual discipline."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Familial & Written Ijaza Record",
+          "name": "Shah Waliullah Dehlawi",
+          "relationship": "Father, primary hadith master, and multi-order Sufi initiator",
+          "slug": "shah-waliullah-dehlawi"
+        },
+        {
+          "evidenceType": "Academic & Biographical Record",
+          "name": "Shaykh Muhammad ʿAshiq Phulti",
+          "relationship": "Senior disciple of Shah Waliullah who completed his training after 1762",
+          "slug": null
+        },
+        {
+          "evidenceType": "Academic & Biographical Record",
+          "name": "Khwaja Muhammad Amin Waliullahi",
+          "relationship": "Mentor in Waliullahi mystical philosophy and hadith sciences",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Adam Banuri / Abu Tahir al-Kurani -> ʿAbd al-Rahim Dehlawi -> Shah Waliullah Dehlawi -> Shah ʿAbd al-ʿAziz Dehlawi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Waliullahi Naqshbandi-Mujaddidi & Qadiri Synthesis"
+        },
+        {
+          "chainSummary": "Abu Tahir al-Kurani (Medina) -> Shah Waliullah Dehlawi -> Shah ʿAbd al-ʿAziz Dehlawi -> Shah Muhammad Ishaq Dehlawi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Principal South Asian Hadith Isnad"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Siraj al-Hind (Lamp of India)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Inherited and transmitted his father's combined Naqshbandi-Qadiri-Chishti ijazas.",
+        "isDisputed": false,
+        "role": "Lineage Successor & Master",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Transmitted Mujaddidi contemplations through the Waliullahi family line.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "mujaddidiyya"
+      },
+      {
+        "affiliationNote": "Active Qadiri preceptor documented in Fatawa-yi ʿAzizi and family ijazas.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Shah ʿAbd al-ʿAziz Muhaddith Dehlawi",
+    "originalScriptName": "شاہ عبد العزیز محدث دہلوی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Fath al-ʿAziz / Tafsir-i ʿAzizi (Persian Quranic exegesis)",
+      "Bustan al-Muhaddithin (History of hadith literature)",
+      "Fatawa-yi ʿAzizi (Legal and mystical responsa)",
+      "Malfuzat-i Shah ʿAbd al-ʿAziz (Recorded discourses)"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Delhi"
+    ],
+    "shortSummary": "Eldest son and successor of Shah Waliullah in Delhi, celebrated as Siraj al-Hind for his mastery of hadith, tafsir, and Sufi pedagogy.",
+    "slug": "shah-abdul-aziz-dehlawi",
+    "teachingCenters": [
+      "Delhi"
+    ],
+    "themes": [
+      "hadith-prophetic-piety",
+      "quranic-esoteric-exegesis",
+      "jurisprudence-fiqh",
+      "silsila-lineage-transmission",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Succeeded Shah Waliullah at Madrasa Rahimiyya in Delhi at age sixteen in 1762.",
+      "Principal pivot of modern South Asian Sunni hadith chains and Waliullahi Sufi ijazas."
+    ],
+    "transmissionRoleLabel": "Premier Muhaddith & Waliullahi Lineage Successor",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shah Abdullah Dehlawi",
+      "Shah Ghulam Ali Mujaddidi",
+      "ʿAbd Allah ibn ʿAbd al-Latif al-Dihlawi"
+    ],
+    "archiveId": "SSC-MPA-0362",
+    "biography": "Chief successor of Mirza Mazhar Jan-i-Janan in Delhi whose cosmopolitan Khanqah-i Mazhariyya became the transregional hub exporting the Naqshbandi-Mujaddidi order across the Ottoman Empire and Central Asia.",
+    "birthPlace": "Batala, Punjab, Mughal India",
+    "birthYear": 1743,
+    "birthYearApprox": false,
+    "burialLocation": "Khanqah Shah Abu al-Khayr (Chitli Qabar), Old Delhi, India",
+    "chronologyNote": "Born 1156 AH / 1743 CE in Batala, Punjab; died 22 Safar 1240 AH / 16 October 1824 CE in Delhi.",
+    "civilizationalImpacts": [
+      "Trained Mawlana Khalid al-Baghdadi in Delhi, catalyzing the global Naqshbandiyya-Khalidiyya movement.",
+      "Transformed Delhi's Khanqah-i Mazhariyya into a transregional center drawing seekers from Syria to Bukhara.",
+      "Preserved the Mujaddidi-Mazhari biographical and methodological archive in Maqamat-i Mazhari."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1824,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Transregional Mujaddidi khanaqah discipline",
+      "Spiritual absorption through master-bond (rabita)",
+      "Strict emulation of the prophetic Sunna",
+      "Silent contemplation of Mujaddidi subtle circles"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Hagiography & Spiritual Manual",
+          "note": "Definitive Persian biography and doctrinal record of Mirza Mazhar Jan-i-Janan and his khalifas.",
+          "originalTitle": "مقامات مظہری",
+          "title": "Maqamat-i Mazhari"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Epistolary Collection",
+          "note": "Persian and Arabic letters of spiritual direction sent to disciples across India, Iraq, Syria, and Central Asia.",
+          "originalTitle": "مکاتیب شریفہ",
+          "title": "Makatib-i Sharifa"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Sufi Treatise",
+          "note": "Concise Persian exposition of the Naqshbandi-Mujaddidi path and subtle contemplations.",
+          "originalTitle": "ایضاح الطریقہ",
+          "title": "Idah al-Tariqa"
+        }
+      ],
+      "civilizationalInfluence": "By initiating and authorizing Mawlana Khalid al-Baghdadi in 1810 alongside khalifas from Transoxiana, Afghanistan, Anatolia, and the Hijaz, Shah Ghulam ʿAli turned early nineteenth-century Delhi into the fountainhead of the modern global Naqshbandi revival across the Ottoman Empire, Kurdistan, the Caucasus, and Southeast Asia.",
+      "contemporaryRelevance": "Virtually all living Khalidiyya and Mujaddidiyya-Mazhariyya branches across Turkey, the Levant, Iraq, Indonesia, and South Asia revere Shah Ghulam ʿAli (known in Arabic and Turkish sources as Shah ʿAbdullah al-Dihlawi) as the decisive link connecting Ahmad Sirhindi to the modern world.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary Biographical & Epistolary Record",
+          "name": "Mawlana Khalid al-Baghdadi",
+          "relationship": "Kurdish khalifa trained in Delhi (1809–1810) who founded the Naqshbandiyya-Khalidiyya",
+          "slug": "khalid-al-baghdadi"
+        },
+        {
+          "evidenceType": "Primary Khanaqah & Biographical Record",
+          "name": "Shah Abu Saʿid Mujaddidi",
+          "relationship": "Principal Indian successor at Khanqah-i Mazhariyya in Delhi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Recorded Discourses Record",
+          "name": "Raʾuf Ahmad Mujaddidi",
+          "relationship": "Close khalifa and compiler of his discourses (Durr al-Maʿarif) and letters",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars examine how his khanaqah maintained strict autonomy from British colonial patronage in post-1803 Delhi while emphasizing interior discipline and transregional training over armed revolt.",
+        "historicalEvidence": "Richly documented through dated Persian and Arabic letters (Makatib-i Sharifa), Raʾuf Ahmad's contemporary malfuzat (Durr al-Maʿarif), Maqamat-i Mazhari, and Ottoman-Kurdish accounts of Khalid al-Baghdadi's stay in Delhi.",
+        "philosophicalCommentary": "Upheld Ahmad Sirhindi's Maktubat as the supreme guide to post-prophetic spiritual stations while emphasizing humility, ascetic detachment (faqr), and ethical sobriety over abstract disputation.",
+        "traditionalNarrative": "Remembered in Naqshbandi lore for having his Qadiri-rooted birth name ('Ghulam ʿAli') supplemented by Mirza Mazhar with 'ʿAbdullah', and for feeding hundreds of destitute seekers daily while declining gifts from rulers and British officials."
+      },
+      "extendedBiography": "Born in Batala in the Punjab into a Qadiri-affiliated family, Ghulam ʿAli—named ʿAbdullah by his master—arrived in Delhi in youth and pledged allegiance to the Naqshbandi-Mujaddidi shaykh Mirza Mazhar Jan-i-Janan. After fifteen years of asceticism and contemplative training across the Mujaddidi circles, he succeeded Mirza Mazhar upon the latter's assassination in 1781 as head of the Khanqah-i Mazhariyya near Chitli Qabar in Old Delhi.\\n\\nOver four decades of leadership (1781–1824), he transformed the Delhi khanaqah into an international academy of contemplative training, housing and instructing disciples from Bukhara, Kabul, Baghdad, Damascus, and Medina without accepting state stipends. His authorization of Mawlana Khalid al-Baghdadi in 1810 and Shah Abu Saʿid Mujaddidi secured the global expansion of the Mujaddidi tradition across the Ottoman lands and South Asia.",
+      "historicalControversies": "Firmly declined financial grants or courtly deference toward British East India Company residents such as Charles Metcalfe and reprimanded visitors who breached prophetic etiquette inside the khanaqah.",
+      "majorTeachings": [
+        "Rigorous daily study of Ahmad Sirhindi's Maktubat paired with silent dhikr and master-focused spiritual connection (rabita).",
+        "Uncompromising financial independence (istighna) from political rulers and worldly patronage.",
+        "Integration of Qadiri devotional warmth within strict Naqshbandi-Mujaddidi adherence to the prophetic Sunna."
+      ],
+      "manuscriptsTextualHeritage": "Maqamat-i Mazhari, Makatib-i Sharifa, Idah al-Tariqa, and Raʾuf Ahmad's compilation Durr al-Maʿarif survive in Delhi and Istanbul manuscripts and nineteenth-century lithographs, serving as primary textual bridges between Indian and Ottoman Naqshbandis.",
+      "philosophicalContributions": [
+        "Codified the pedagogical methodology of the Shamsiyya-Mazhariyya branch of the Mujaddidiyya in Maqamat-i Mazhari.",
+        "Articulated the practical phenomenology of spiritual focus (tawajjuh) and affinity (nisbat) across transregional epistolary networks."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shah Ghulam ʿAli Dehlawi, Maqamat-i Mazhari (Persian biography and teachings of Mirza Mazhar)",
+          "note": "Primary textual monument of the Mazhariyya khanaqah.",
+          "sourceType": "Authored Text"
+        },
+        {
+          "citation": "Raʾuf Ahmad Mujaddidi (comp.), Durr al-Maʿarif (Persian malfuzat of Shah Ghulam ʿAli Dehlawi)",
+          "note": "Day-by-day record of his Delhi khanaqah assemblies and teachings.",
+          "sourceType": "Recorded Discourses (Malfuzat)"
+        },
+        {
+          "citation": "Shah Ghulam ʿAli Dehlawi, Makatib-i Sharifa (Collected Persian and Arabic letters)",
+          "note": "Includes letters to Khalid al-Baghdadi and international khalifas.",
+          "sourceType": "Epistolary Collection"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Arthur F. Buehler",
+          "publication": "University of South Carolina Press",
+          "title": "Sufi Heirs of the Prophet: The Indian Naqshbandiyya and the Rise of the Mediating Sufi Shaykh",
+          "year": "1998"
+        },
+        {
+          "author": "Butrus Abu-Manneh",
+          "publication": "International Journal of Middle East Studies 14(2)",
+          "title": "The Naqshbandiyya-Mujaddidiyya in the Ottoman Lands in the Early 19th Century",
+          "year": "1982"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India (Vol. 2)",
+          "year": "1983"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent contemplation (muraqaba) across the Mujaddidi circles accompanied by spiritual transmission (tawajjuh) of the shaykh.",
+        "Collective daily reading of hadith and the Maktubat of Imam Rabbani alongside ascetic communal service."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary Biographical & Autograph Record",
+          "name": "Mirza Mazhar Jan-i-Janan",
+          "relationship": "Principal Naqshbandi-Mujaddidi master whom he served for fifteen years and succeeded in 1781",
+          "slug": "mirza-mazhar-jan-i-janan"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad Sirhindi -> Muhammad Maʿsum -> Sayf al-Din -> Nur Muhammad Badaʾuni -> Mirza Mazhar Jan-i-Janan -> Shah Ghulam ʿAli Dehlawi -> Khalid al-Baghdadi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Mujaddidiyya-Khalidiyya"
+        },
+        {
+          "chainSummary": "Mirza Mazhar Jan-i-Janan -> Shah Ghulam ʿAli Dehlawi -> Shah Abu Saʿid Mujaddidi -> Shah Ahmad Saʿid Mujaddidi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Indian Mujaddidiyya-Mazhariyya (Delhi Khanqah)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Qutb al-Aqtab / Hazrat Shah ʿAbdullah Dehlawi",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Head of Khanqah-i Mazhariyya in Delhi (1781–1824) and global transmitter of the order.",
+        "isDisputed": false,
+        "role": "Supreme Lineage Custodian & Preceptor",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Chief successor of Mirza Mazhar Jan-i-Janan and initiator of Khalid al-Baghdadi.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "mujaddidiyya"
+      }
+    ],
+    "name": "Shah Ghulam ʿAli (ʿAbdullah) Dehlawi",
+    "originalScriptName": "شاہ غلام علی عبد اللہ دہلوی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Maqamat-i Mazhari (Biography of Mirza Mazhar Jan-i-Janan)",
+      "Makatib-i Sharifa (Epistles to Indian and Ottoman disciples)",
+      "Durr al-Maʿarif (Recorded discourses compiled by Raʾuf Ahmad)"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Batala",
+      "Delhi"
+    ],
+    "shortSummary": "Successor of Mirza Mazhar Jan-i-Janan whose Delhi khanaqah trained disciples from across Asia, including Khalid al-Baghdadi.",
+    "slug": "shah-ghulam-ali-dehlawi",
+    "teachingCenters": [
+      "Delhi"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "khanaqah-ribat-institutions",
+      "muraqabah-meditative-vigilance",
+      "spiritual-authority-shaykhhood",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Succeeded Mirza Mazhar Jan-i-Janan at Delhi's Khanqah-i Mazhariyya in 1781.",
+      "Initiated Mawlana Khalid al-Baghdadi in 1810, launching the Ottoman Khalidiyya branch."
+    ],
+    "transmissionRoleLabel": "Cosmopolitan Mujaddidi Preceptor & Lineage Custodian",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sachal Sarmast",
+      "ʿAbd al-Wahhab ibn Salah al-Din Faruqi",
+      "Haft-Zaban Shaʿir (Poet of Seven Languages)",
+      "Ashikar"
+    ],
+    "archiveId": "SSC-MPA-0363",
+    "biography": "Ecstatic Sindhi Sufi poet of Daraza Sharif who composed uncompromising mystical verse across seven languages proclaiming existential unity (wahdat al-wujud) and transcending outward religious formalism.",
+    "birthPlace": "Daraza, Khairpur, Sindh",
+    "birthYear": 1739,
+    "birthYearApprox": false,
+    "burialLocation": "Daraza Sharif, Khairpur District, Sindh, Pakistan",
+    "chronologyNote": "Born 1152 AH / 1739 CE in Daraza, Sindh; died 14 Ramadan 1242 AH / 11 April 1827 CE in Daraza Sharif.",
+    "civilizationalImpacts": [
+      "Elevated Sindhi and Seraiki kafis alongside Persian masnavis into major vehicles of Wujudi metaphysics.",
+      "Established an enduring ethos of intercommunal harmony across Muslim and Hindu seekers in Upper Sindh.",
+      "Ranked alongside Shah ʿAbd al-Latif Bhittai as a defining pillar of Sindhi literary and musical culture."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1827,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Uncompromising existential unity (wahdat al-wujud)",
+      "Hallajian ecstatic self-annihilation (Mansuri spirit)",
+      "Transcendence of sectarian and ritual formalism",
+      "Multilingual vernacular-Persian poetic gnosis"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Mystical Poetry (Persian)",
+          "note": "Includes Diwan-i Ashikar and Persian masnavis such as Raz-nama, Gudaz-nama, and Tar-nama.",
+          "originalTitle": "دیوان آشکار و مثنویات سچل",
+          "title": "Diwan-i Ashikar and Persian Masnavis (Raz-nama, Gudaz-nama)"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Vernacular Mystical Poetry",
+          "note": "Celebrated kafi and wai compositions in Sindhi, Seraiki, Urdu, and Punjabi preserved in shrine recensions.",
+          "originalTitle": "رسالو سچل سرمست",
+          "title": "Risalo of Sachal Sarmast (Sindhi & Seraiki Kalam)"
+        }
+      ],
+      "civilizationalInfluence": "Known as Shaʿir-i Haft Zaban (Poet of Seven Languages—Sindhi, Seraiki, Persian, Urdu, Arabic, Punjabi, and Hindi), Sachal Sarmast complemented Shah ʿAbd al-Latif Bhittai's subtle folk allegories with direct, unveiled Hallajian proclamations of Divine Unity, deeply shaping Sindhi and Seraiki mystical music, literature, and pluralist social ethics.",
+      "contemporaryRelevance": "His annual urs at Daraza Sharif and sung kafis remain vital cultural forces in Sindh and Punjab, invoked by scholars and musicians as indigenous testimonies to spiritual universalism, human dignity, and anti-dogmatic inwardness.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Regional Biographical & Poetic Record",
+          "name": "Yusuf Faqir",
+          "relationship": "Devoted Sindhi-Seraiki poet-disciple at Daraza Sharif",
+          "slug": null
+        },
+        {
+          "evidenceType": "Regional Biographical & Shrine Record",
+          "name": "Nanak Yusuf",
+          "relationship": "Prominent Hindu-background Sufi poet and disciple in the Daraza tradition",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While popular reception portrays him purely as an intoxicated rebel against religious law, textual scholars note his mastery of Arabic, Quranic learning, and classical Persian Akbari-Attarian metaphysics evident in Raz-nama and Diwan-i Ashikar.",
+        "historicalEvidence": "Attested through Talpur-era Sindhi historical records (Talpur rulers patronized his shrine in Daraza), early nineteenth-century Persian masnavi manuscripts, and continuous oral-musical transmission at Daraza Sharif.",
+        "philosophicalCommentary": "His verse radicalizes Ibn ʿArabi's ontology through the ecstatic lexicon of Mansur al-Hallaj and Farid al-Din ʿAttar, collapsing the veil between lover and Beloved so that contingent egohood (nafs) is exposed as illusion.",
+        "traditionalNarrative": "Sindhi tradition recounts that when Shah ʿAbd al-Latif Bhittai visited Daraza and saw the young ʿAbd al-Wahhab, he declared: 'We have prepared a cauldron of gnosis and kept its lid covered; this youth will lift the lid straight off.'"
+      },
+      "extendedBiography": "Born ʿAbd al-Wahhab into a Faruqi family settled in Daraza near Khairpur in Upper Sindh, he lost his father Salah al-Din in childhood and was raised and initiated into the Qadiri lineage by his paternal uncle and father-in-law, Khwaja ʿAbd al-Haqq Faruqi. Adopting the pen-names 'Sachal' (the Truthful) in Sindhi and Seraiki and 'Ashikar' (the Manifest) in Persian, he lived an austere, celibate life after his wife's early death, absorbed in music (samaʿ), solitude, and ecstatic contemplation.\\n\\nUnder Talpur rule in Sindh, Sachal composed thousands of Sindhi and Seraiki kafis alongside learned Persian masnavis such as Raz-nama and Diwan-i Ashikar, earning renown as the 'Poet of Seven Languages'. Fearlessly invoking Mansur al-Hallaj to proclaim wahdat al-wujud and critique clerical hypocrisy, he drew Muslim and Hindu disciples to Daraza until his death in 1827.",
+      "historicalControversies": "His bold Hallajian verses challenging literalist jurists provoked accusations of heresy from conservative scholars in Sindh, though the Talpur rulers of Khairpur respected and protected his sanctuary at Daraza.",
+      "majorTeachings": [
+        "Realization of absolute Divine Unity (wahdat al-wujud) demands the annihilation of egoic duality and social pride.",
+        "Outward religious labels and clerical pedantry remain veils without experiential love (ʿishq) and self-knowledge.",
+        "Sacred music and vernacular song awaken the heart directly to the omnipresent Beloved."
+      ],
+      "manuscriptsTextualHeritage": "Early nineteenth-century manuscripts of his Persian masnavis (Raz-nama, Gudaz-nama, Rahbar-nama, Diwan-i Ashikar) and compiled notebooks (bayaz) of his Sindhi, Seraiki, and Urdu kafis survive in Khairpur, Hyderabad, and Karachi collections, published in critical editions by ʿUthman ʿAli Ansari and Rashid Ahmad Lashari.",
+      "philosophicalContributions": [
+        "Translated classical Persian Akbari and Attarian metaphysics into direct, popular Sindhi and Seraiki poetic idioms.",
+        "Articulated an indigenous Indus Valley poetics of non-dual spiritual humanism transcending communal boundaries."
+      ],
+      "primarySources": [
+        {
+          "citation": "Sachal Sarmast, Diwan-i Ashikar & Persian Masnaviyat (Raz-nama, Gudaz-nama, Tar-nama)",
+          "note": "Demonstrates his formal Persian metaphysical and poetic training.",
+          "sourceType": "Authored Text"
+        },
+        {
+          "citation": "Sachal Sarmast, Risalo-yi Sachal Sarmast (Sindhi and Seraiki Kalam, ed. ʿUthman ʿAli Ansari)",
+          "note": "Canonical corpus of his vernacular kafis and wais.",
+          "sourceType": "Authored Poetic Corpus"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "E. J. Brill",
+          "title": "Pain and Grace: A Study of Two Mystical Writers of Eighteenth-Century Muslim India",
+          "year": "1976"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "Otto Harrassowitz",
+          "title": "Sindhi Literature (A History of Indian Literature, Vol. 8, Fasc. 4)",
+          "year": "1974"
+        },
+        {
+          "author": "Christopher Shackle",
+          "publication": "Brill",
+          "title": "Sachal Sarmast (Encyclopaedia of Islam, Second Edition)",
+          "year": "1995"
+        }
+      ],
+      "spiritualPractices": [
+        "Ecstatic musical audition (samaʿ) featuring sung Sindhi and Seraiki kafi poetry accompanied by string and percussion instruments.",
+        "Solitary meditative withdrawal, fasting, and continuous remembrance within the Daraza Qadiri sanctuary."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Familial & Shrine Silsila Record",
+          "name": "Khwaja ʿAbd al-Haqq Faruqi Darazi",
+          "relationship": "Paternal uncle, guardian, and initiating Qadiri master at Daraza Sharif",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Sindhi-Uch Qadiri Masters -> Miyan Sahibdino Faruqi -> Khwaja ʿAbd al-Haqq Faruqi -> Sachal Sarmast (ʿAbd al-Wahhab) -> Sakhi Qabul Muhammad",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Qadiriyya-Daraziyya (Upper Sindh)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Sartaj al-Shuʿara / Haft-Zaban Shaʿir (Poet of Seven Languages)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated in the Qadiri family shrine lineage of Daraza Sharif in Khairpur.",
+        "isDisputed": false,
+        "role": "Mystical Poet & Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "ʿAbd al-Wahhab Faruqi (Sachal Sarmast)",
+    "originalScriptName": "عبد الوہاب فاروقی سچل سرمست",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Risalo of Sachal Sarmast (Sindhi & Seraiki mystical kafi corpus)",
+      "Diwan-i Ashikar (Persian mystical ghazals)",
+      "Raz-nama and Gudaz-nama (Persian Wujudi masnavis)"
+    ],
+    "regionSlug": "sindh",
+    "residenceCenters": [
+      "Daraza Sharif, Khairpur"
+    ],
+    "shortSummary": "Multilingual Sindhi Qadiri poet of Daraza Sharif renowned for ecstatic seven-language verse on Wahdat al-Wujud and inner truth.",
+    "slug": "sachal-sarmast",
+    "teachingCenters": [
+      "Daraza Sharif, Khairpur"
+    ],
+    "themes": [
+      "unity-of-being",
+      "poetry-artistic-expression",
+      "vernacular-mystical-literature",
+      "divine-love-devotion",
+      "sama-sacred-music"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Qadiri silsila at Daraza by his uncle Khwaja ʿAbd al-Haqq Faruqi.",
+      "His Darazi shrine lineage continued through his nephew-disciple Sakhi Qabul Muhammad."
+    ],
+    "transmissionRoleLabel": "Multilingual Wujudi Mystical Poet of Sindh",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shah Niyaz Barelvi",
+      "Niyaz Ahmad ibn Hakim Rahmatullah Sirhindi",
+      "Qutb-i ʿAlam Shah Niyaz Ahmad"
+    ],
+    "archiveId": "SSC-MPA-0364",
+    "biography": "North Indian Chishti-Nizami and Qadiri master trained in Delhi under Shah Fakhr al-Din Dehlawi, celebrated as founder of the Niyazi branch in Bareilly and author of enduring Persian and Urdu mystical ghazals.",
+    "birthPlace": "Sirhind, Punjab, Mughal India",
+    "birthYear": 1742,
+    "birthYearApprox": false,
+    "burialLocation": "Khanqah-i Niyaziyya, Bareilly, Uttar Pradesh, India",
+    "chronologyNote": "Born 1155 AH / 1742 CE in Sirhind; died 6 Jumada al-Thani 1250 AH / 10 October 1834 CE in Bareilly.",
+    "civilizationalImpacts": [
+      "Founded the Khanqah-i Niyaziyya in Bareilly, uniting Chishti-Nizami and Qadiri initiatic disciplines.",
+      "Composed classic Persian, Urdu, and Hindavi ghazals central to the South Asian qawwali repertoire.",
+      "Extended Shah Fakhr al-Din Dehlawi's late Mughal Chishti revival across Rohilkhand, Awadh, and the Deccan."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1834,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Chishti-Nizami and Qadiri initiatic synthesis",
+      "Experiential realization of Wahdat al-Wujud",
+      "Devotional samaʿ and vernacular-Persian poetics",
+      "Harmonization of madrasa sciences and gnosis"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Mystical Poetry",
+          "note": "Celebrated collection of Persian, Urdu, and Hindavi ghazals and rubaʿiyat widely sung in samaʿ assemblies.",
+          "originalTitle": "دیوان نیاز",
+          "title": "Diwan-i Niyaz"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Sufi Metaphysics & Practice",
+          "note": "Short Persian and Arabic treatises elucidating existential unity (tawhid) and contemplative method.",
+          "originalTitle": "رسالہ توحیدیہ و رسائل نیازیہ",
+          "title": "Risala-yi Tawhidiyya (and Niyazi Epistles)"
+        }
+      ],
+      "civilizationalInfluence": "Shah Niyaz Ahmad's Khanqah-i Niyaziyya in Bareilly became one of North India's foremost centers of urban Sufi culture, attracting Rohilla nobles, poets, scholars, and non-Muslim devotees alike. His lyrics—such as 'Yar ko ham ne ja-ba-ja dekha'—became foundational classics of Indo-Muslim qawwali from Delhi and Bareilly to Hyderabad and Karachi.",
+      "contemporaryRelevance": "The Niyazi silsila remains active across India, Pakistan, and the global diaspora centered on Khanqah-i Niyaziyya in Bareilly, preserving classical Chishti adab, samaʿ aesthetics, and pluralist hospitality.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Lineage & Shrine Archive Record",
+          "name": "Shah Nizam al-Din Husayn Niyazi",
+          "relationship": "Son and principal spiritual successor (sajjada-nashin) at Bareilly",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Tabaqat Record",
+          "name": "Khwaja Muhammad Saʿid & Rohilkhand Khalifas",
+          "relationship": "Authorized regional khalifas across Rohilkhand, Rampur, Awadh, and the Deccan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later sectarian polemics in Bareilly occasionally sought to align his memory with narrower denominational camps, whereas his own Diwan and khanaqah practice upheld classic Chishti Wujudi inclusivity alongside rigorous madrasa training.",
+        "historicalEvidence": "Well documented through Delhi madrasa records under Fakhr al-Din Dehlawi, Rohilkhand regional histories, dated Persian and Urdu manuscripts of Diwan-i Niyaz, and the archival heritage of Khanqah-i Niyaziyya in Bareilly.",
+        "philosophicalCommentary": "Articulated a lucid Chishti-Nizami defense of Ibn ʿArabi's wahdat al-wujud inherited through Kalimullah Jahanabadi and Fakhr al-Din Dehlawi, expressing ontological non-duality with lyrical clarity in Urdu and Persian verse.",
+        "traditionalNarrative": "Chishti biographies recount that upon completing rational and transmitted sciences in Delhi at age seventeen, his metaphysical inquiry led him to Shah Fakhr al-Din Dehlawi, who recognized his spiritual rank and later directed him to settle in Bareilly."
+      },
+      "extendedBiography": "Born in Sirhind in 1742 into an Alawi scholarly family with maternal Husayni lineage, Shah Niyaz Ahmad moved to Delhi in youth to study hadith, jurisprudence, and rational sciences at the seminary of Mawlana Fakhr al-Din Dehlawi. Captivated by Fakhr al-Din's spiritual presence, he entered his Chishti-Nizami discipline, mastered exoteric scholarship and esoteric training, taught in his master's circle, and received Qadiri authorization.\\n\\nActing on his master's counsel, he settled in Bareilly in Rohilkhand around 1785, establishing the Khanqah-i Niyaziyya, where he guided seekers for nearly half a century until his death in 1834. Uniting Chishti-Nizami and Qadiri methods into the Niyazi branch, he composed the celebrated Diwan-i Niyaz in Persian and Urdu, embedding Wujudi metaphysics inside luminous lyrics that remain staples of South Asian samaʿ.",
+      "historicalControversies": "Defended regulated Chishti musical audition (samaʿ) and existential unity (wahdat al-wujud) with scriptural and philosophical arguments against literalist critics in late eighteenth- and early nineteenth-century North India.",
+      "majorTeachings": [
+        "Perceiving the single Divine Beloved manifest across every locus of creation without compromising prophetic ethics.",
+        "Uniting Chishti ecstatic love and regulated samaʿ with Qadiri steadiness and madrasa scholarship.",
+        "Cultivating humility (niyaz), service to creation, and open hospitality inside the khanaqah."
+      ],
+      "manuscriptsTextualHeritage": "Manuscripts and early lithographs of Diwan-i Niyaz (Persian and Urdu sections) and his prose treatises on tawhid and suluk are preserved in Bareilly (Khanqah-i Niyaziyya library), Rampur Raza Library, and British Library collections.",
+      "philosophicalContributions": [
+        "Synthesized Akbari ontology into classic Urdu (Rekhta) and Persian ghazals during the formative era of North Indian vernacular poetics.",
+        "Integrated Chishti-Kalimi-Fakhri contemplative pedagogy with Qadiri initiatic transmission in the Niyazi rule."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shah Niyaz Ahmad Barelvi, Diwan-i Niyaz (Persian, Urdu, and Hindavi mystical poetry)",
+          "note": "Primary poetic and doctrinal legacy of the Niyazi silsila.",
+          "sourceType": "Authored Text"
+        },
+        {
+          "citation": "ʿImad al-Mulk Ghazi al-Din Khan, Manaqib-i Fakhriyya (Persian biography of Fakhr al-Din Dehlawi)",
+          "note": "Documents the Delhi Chishti circle in which Shah Niyaz was trained and authorized.",
+          "sourceType": "Contemporary Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Idarah-i Adabiyat-i Delli",
+          "title": "Tarikh-i Mashaʾikh-i Chisht (Vol. 5)",
+          "year": "1985"
+        },
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India (Vol. 2)",
+          "year": "1983"
+        }
+      ],
+      "spiritualPractices": [
+        "Regulated Chishti musical audition (samaʿ / qawwali) governed by strict etiquette of time, place, and qualified participants.",
+        "Combined Chishti breath-centered dhikr (pas-i anfas) and Qadiri litanies under master-disciple companionship."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary Biographical & Lineage Record",
+          "name": "Shah Fakhr al-Din Dehlawi",
+          "relationship": "Principal Chishti-Nizami master and madrasa mentor in Delhi",
+          "slug": "fakhruddin-dehlawi"
+        },
+        {
+          "evidenceType": "Biographical Tazkira Record",
+          "name": "Sayyid ʿAbdullah Baghdadi",
+          "relationship": "Qadiri master conferring Qadiri authorization integrated into the Niyazi synthesis",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Nizam al-Din Awliya -> Nasir al-Din Chiragh-i Dehli -> Kalimullah Jahanabadi -> Nizam al-Din Awrangabadi -> Fakhr al-Din Dehlawi -> Shah Niyaz Ahmad Barelvi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya-Fakhriyya-Niyaziyya"
+        },
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Qadiri Masters -> Shah Niyaz Ahmad Barelvi -> Shah Nizam al-Din Husayn Niyazi",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Qadiriyya-Niyaziyya Synthesis"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Qutb-i ʿAlam / Bani-yi Silsila-yi Niyaziyya",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the Chishti-Niyazi sub-branch in Bareilly.",
+        "isDisputed": false,
+        "role": "Sub-order Founder & Master",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Principal khalifa of Shah Fakhr al-Din Dehlawi in the Nizami-Kalimi revival.",
+        "isDisputed": false,
+        "role": "Principal Khalifa & Niyazi Founder",
+        "slug": "nizamiyya"
+      },
+      {
+        "affiliationNote": "Integrated Qadiri bayʿa and litanies alongside Chishti training in Bareilly.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Shah Niyaz Ahmad Barelvi",
+    "originalScriptName": "شاہ نیاز احمد بریلوی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Diwan-i Niyaz (Persian, Urdu, and Hindavi mystical poetry)",
+      "Risala-yi Tawhidiyya (Treatise on existential unity and tasawwuf)",
+      "Manaqib-i Fakhriyya (Record of Fakhr al-Din Dehlawi's circle)"
+    ],
+    "regionSlug": "north-india",
+    "residenceCenters": [
+      "Sirhind",
+      "Delhi",
+      "Bareilly"
+    ],
+    "shortSummary": "Khalifa of Fakhruddin Dehlawi who founded the Chishti-Qadiri Niyaziyya in Bareilly and composed classic Persian-Urdu mystical verse.",
+    "slug": "shah-niyaz-ahmad-barelvi",
+    "teachingCenters": [
+      "Delhi",
+      "Bareilly"
+    ],
+    "themes": [
+      "unity-of-being",
+      "sama-sacred-music",
+      "poetry-artistic-expression",
+      "silsila-lineage-transmission",
+      "divine-love-devotion"
+    ],
+    "transmissionNotes": [
+      "Authorized in Delhi by Chishti-Nizami revivalist master Shah Fakhr al-Din Dehlawi.",
+      "Established Khanqah-i Niyaziyya in Bareilly uniting Chishti and Qadiri transmissions."
+    ],
+    "transmissionRoleLabel": "Founder of the Niyazi Branch & Mystical Poet",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shah Abdul Ghani Mujaddidi",
+      "ʿAbd al-Ghani ibn Abi Saʿid al-Umari al-Dihlawi al-Madani",
+      "Shaykh ʿAbd al-Ghani Dehlawi"
+    ],
+    "archiveId": "SSC-MPA-0365",
+    "biography": "Nineteenth-century Naqshbandi-Mujaddidi master and muhaddith of Delhi and Medina who bridged the Shah Ghulam ʿAli khanaqah lineage and the Shah Waliullah hadith tradition for global scholars in the Hijaz.",
+    "birthPlace": "Delhi, Mughal-British India",
+    "birthYear": 1820,
+    "birthYearApprox": false,
+    "burialLocation": "Jannat al-Baqiʿ, Medina, Hijaz",
+    "chronologyNote": "Born Shaʿban 1235 AH / May–June 1820 CE in Delhi; died 6 Muharram 1296 AH / 31 December 1878 (often cited 1879 CE) in Medina.",
+    "civilizationalImpacts": [
+      "Transmitted the Waliullahi-Dehlawi hadith isnad from Delhi to international scholars in Ottoman Medina.",
+      "Trained foundational South Asian scholars including Qasim Nanautawi and Rashid Ahmad Gangohi in hadith.",
+      "Linked the Sirhindi-Mazhari Mujaddidi family khanaqah directly to Hijazi, Turkish, and Arab scholarly networks."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1879,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Confluence of Mujaddidi suluk and hadith isnad",
+      "Hijazi-Indian transregional scholarly transmission",
+      "Sunna-centered Naqshbandi contemplative rigor",
+      "Preservation of the Waliullahi canonical corpus"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Hadith Commentary",
+          "note": "Concise Arabic scholia on Sunan Ibn Majah defending its canonical rank within the Six Books.",
+          "originalTitle": "إنجاح الحاجة في شرح سنن ابن ماجه",
+          "title": "Injah al-Hajah fi Sharh Sunan Ibn Majah"
+        }
+      ],
+      "civilizationalInfluence": "As son of Shah Abu Saʿid Mujaddidi and brother of Shah Ahmad Saʿid Mujaddidi, Shah ʿAbd al-Ghani taught hadith first in Delhi—where future founders of Deoband studied under him—and after migrating following 1857, spent over two decades in Medina instructing scholars from Damascus, Egypt, Anatolia, North Africa, and India.",
+      "contemporaryRelevance": "His name appears in the primary hadith ijazas (asanid) of modern Sunni seminaries across South Asia, the Arab Middle East, and Turkey as a pivotal nineteenth-century link between Delhi and Medina.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Academic Ijaza & Biographical Record",
+          "name": "Rashid Ahmad Gangohi",
+          "relationship": "Prominent Indian hadith student in Delhi prior to 1857",
+          "slug": null
+        },
+        {
+          "evidenceType": "Academic Ijaza & Biographical Record",
+          "name": "Muhammad Qasim Nanautawi",
+          "relationship": "Studied canonical hadith collections under him in Delhi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Hijazi Ijaza & Biographical Record",
+          "name": "Sayyid Ahmad Barzanji & Medinan Hadith Circle",
+          "relationship": "Transmitted Indian hadith chains and Mujaddidi ijazas to leading scholars in Medina",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later South Asian reformist schools emphasized different facets of his legacy—Deobandi historians foregrounding his Delhi hadith instruction and Barelvi or Ottoman Mujaddidi writers foregrounding his Medinan saintly practice and devotion at the Prophet's Mosque.",
+        "historicalEvidence": "Thoroughly documented through signed nineteenth-century Arabic hadith ijazas issued in Delhi and Medina, Ottoman Hijaz biographical dictionaries, and printed marginalia on Sunan Ibn Majah.",
+        "philosophicalCommentary": "Embodied the classical Sirhindi-Dehlawi conviction that rigorous textual fidelity to the prophetic hadith and silent Naqshbandi heart-vigilance constitute a single indivisible discipline.",
+        "traditionalNarrative": "Biographical accounts recall his austere devotion in Medina after the destruction of Mughal Delhi in 1857, spending his final decades fasting, teaching the Six Books in Masjid al-Nabawi, and resting in Jannat al-Baqiʿ alongside his brother Shah Ahmad Saʿid."
+      },
+      "extendedBiography": "Born in Delhi in 1820 into the direct genealogical lineage of Shaykh Ahmad Sirhindi, Shah ʿAbd al-Ghani was the younger son of Shah Abu Saʿid Mujaddidi—chief successor of Shah Ghulam ʿAli Dehlawi—and studied hadith under his father, his elder brother Shah Ahmad Saʿid, Shah Muhammad Ishaq Dehlawi, and Mamluk ʿAli Nanautawi. Teaching in Delhi during the 1840s and 1850s, he instructed leading young scholars including Rashid Ahmad Gangohi and Muhammad Qasim Nanautawi in the canonical hadith collections.\\n\\nFollowing the upheaval of 1857 in Delhi, he emigrated permanently to Medina alongside his brother Shah Ahmad Saʿid. Settling beside the Prophet's Mosque for more than twenty years until his death in Muharram 1296 AH (December 1878 / 1879 CE), he authored Injah al-Hajah on Sunan Ibn Majah and transmitted the Waliullahi hadith chains and Naqshbandi-Mujaddidi path to scholars across the Islamic world.",
+      "historicalControversies": "Navigated the post-1857 colonial dismantling of Delhi's scholarly institutions by relocating his family's teaching circle to Ottoman-governed Medina, preserving Indian hadith and Mujaddidi networks beyond British jurisdiction.",
+      "majorTeachings": [
+        "Inseparability of exact prophetic hadith transmission (riwaya) and Naqshbandi contemplative realization (diraya and suluk).",
+        "Defense of Sunan Ibn Majah within the canonical architecture of Sunni hadith jurisprudence.",
+        "Steadfast ascetic devotion and service to international students in the sanctuary of Medina."
+      ],
+      "manuscriptsTextualHeritage": "His Arabic commentary Injah al-Hajah was printed on the margins of nineteenth- and twentieth-century Indian lithograph editions of Sunan Ibn Majah, while his recorded hadith certificates (thabat/ijazat) survive in Hijazi, Syrian, and Indian archives.",
+      "philosophicalContributions": [
+        "Reinforced the epistemological convergence of Waliullahi hadith criticism and Mujaddidi contemplative orthodoxy.",
+        "Internationalized the nineteenth-century Delhi hadith school across Arab and Ottoman scholarly networks in Medina."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shah ʿAbd al-Ghani Mujaddidi, Injah al-Hajah fi Sharh Sunan Ibn Majah (Arabic marginal commentary)",
+          "note": "His principal published contribution to hadith scholarship.",
+          "sourceType": "Authored Text"
+        },
+        {
+          "citation": "ʿAbd al-Hayy al-Hasani, Nuzhat al-Khawatir wa-Bahjat al-Masamiʿ wa-l-Nawazir (Vol. 7)",
+          "note": "Authoritative Arabic biographical notice of his life, teachers, and Medinan circle.",
+          "sourceType": "Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Barbara Daly Metcalf",
+          "publication": "Princeton University Press",
+          "title": "Islamic Revival in British India: Deoband, 1860–1900",
+          "year": "1982"
+        },
+        {
+          "author": "Arthur F. Buehler",
+          "publication": "University of South Carolina Press",
+          "title": "Sufi Heirs of the Prophet: The Indian Naqshbandiyya and the Rise of the Mediating Sufi Shaykh",
+          "year": "1998"
+        },
+        {
+          "author": "Itzchak Weismann",
+          "publication": "Routledge",
+          "title": "The Naqshbandiyya: Orthodoxy and Activism in a Worldwide Sufi Tradition",
+          "year": "2007"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent Naqshbandi-Mujaddidi dhikr and muraqaba transmitted through the Abu Saʿid family khanaqah.",
+        "Continuous teaching and audible transmission of the canonical hadith corpus inside Masjid al-Nabawi in Medina."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Familial & Primary Khanaqah Record",
+          "name": "Shah Abu Saʿid Mujaddidi",
+          "relationship": "Father and initiating Naqshbandi-Mujaddidi master in Delhi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Familial & Primary Biographical Record",
+          "name": "Shah Ahmad Saʿid Mujaddidi",
+          "relationship": "Elder brother, hadith teacher, and senior Mujaddidi preceptor in Delhi and Medina",
+          "slug": null
+        },
+        {
+          "evidenceType": "Academic Ijaza Record",
+          "name": "Shah Muhammad Ishaq Dehlawi",
+          "relationship": "Principal master in the Waliullahi-ʿAzizi hadith chain in Delhi and the Hijaz",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mirza Mazhar Jan-i-Janan -> Shah Ghulam ʿAli Dehlawi -> Shah Abu Saʿid Mujaddidi -> Shah Ahmad Saʿid & Shah ʿAbd al-Ghani Mujaddidi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Mujaddidiyya (Mazhariyya-Saʿidiyya)"
+        },
+        {
+          "chainSummary": "Shah Waliullah Dehlawi -> Shah ʿAbd al-ʿAziz Dehlawi -> Shah Muhammad Ishaq Dehlawi -> Shah ʿAbd al-Ghani Mujaddidi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Dehlawi-Madani Hadith Isnad"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Shaykh al-Muhaddithin fi al-Madinah al-Munawwarah",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Descendant of Ahmad Sirhindi and custodian of the Delhi-Medina Mujaddidi khanaqah tradition.",
+        "isDisputed": false,
+        "role": "Lineage Custodian & Muhaddith",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Son of Shah Abu Saʿid Mujaddidi and transmitter of the Mazhariyya-Saʿidiyya line in Medina.",
+        "isDisputed": false,
+        "role": "Principal Hijazi Transmitter",
+        "slug": "mujaddidiyya"
+      }
+    ],
+    "name": "Shah ʿAbd al-Ghani Mujaddidi",
+    "originalScriptName": "شاہ عبد الغنی مجددی دہلوی مدنی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Injah al-Hajah fi Sharh Sunan Ibn Majah (Arabic hadith commentary)",
+      "Nuzhat al-Khawatir by ʿAbd al-Hayy al-Hasani (Biographical notice)"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Delhi",
+      "Medina"
+    ],
+    "shortSummary": "Naqshbandi-Mujaddidi master and hadith authority of Delhi who migrated after 1857 to teach international scholars in Medina.",
+    "slug": "shah-abdul-ghani-mujadidi",
+    "teachingCenters": [
+      "Delhi",
+      "Medina"
+    ],
+    "themes": [
+      "hadith-prophetic-piety",
+      "silsila-lineage-transmission",
+      "education-knowledge-preservation",
+      "muraqabah-meditative-vigilance",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Trained in hadith under Shah Muhammad Ishaq and in tasawwuf under his father Shah Abu Saʿid.",
+      "Taught the Delhi hadith corpus in Delhi and after 1857 in Medina to global Sunni scholars."
+    ],
+    "transmissionRoleLabel": "Delhi-Medina Hadith Master & Mujaddidi Custodian",
+    "verificationStatus": "verified"
+  }
+]

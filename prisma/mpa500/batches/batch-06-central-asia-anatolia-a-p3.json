@@ -1,0 +1,386 @@
+[
+  {
+    "alternateNames": [
+      "Ahmad Aflaki",
+      "Shams al-Din Aflaki",
+      "Aflaki al-Arifi"
+    ],
+    "archiveId": "SSC-MPA-0299",
+    "biography": "Shams al-Din Ahmad Aflaki was a Konya-based Mevlevi scholar and disciple of Ulu Arif Celebi. His Persian Manaqib al-Arifin is the foremost early biographical chronicle of Rumi's spiritual lineage.",
+    "birthPlace": "Unrecorded (likely Kipchak Steppe or Saray)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Mevlana Dargah Complex, Konya, Turkey",
+    "chronologyNote": "Birth date unrecorded; settled in Konya c. 1291 CE and died there in June 1360 CE (Rajab 761 AH).",
+    "civilizationalImpacts": [
+      "Preserved indispensable prosopographical and social history of Ilkhanid and Beylik-era Anatolian urban Sufism.",
+      "Codified the early institutional memory, ritual sama protocols, and sacred topography of the Mevlevi order."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1360,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Hagiographical memorialization of wilayah",
+      "Hereditary and initiatic Celebi authority",
+      "Sama as liturgical vehicle of spiritual ecstasy",
+      "Adab of discipleship in the Mevlevi dargah"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Persian Sufi Hagiography and Prosopographical Chronicle",
+          "note": "Begun in 1318 CE at the request of Ulu Arif Celebi and completed in its expanded ten-chapter recension in 1353 CE.",
+          "originalTitle": "مناقب العارفين ومراتب الكاشفين",
+          "title": "Manaqib al-Arifin (The Feats of the Knowers of God)"
+        }
+      ],
+      "civilizationalInfluence": "Manaqib al-Arifin shaped virtually all subsequent Ottoman, Persian, and modern historiography of Jalal al-Din Rumi, Shams-i Tabrizi, and the early Mevleviyya. Beyond devotional hagiography, it remains a primary documentary witness to interreligious relations, Mongol-Seljuk politics, women disciples, and urban craft guilds in thirteenth- and fourteenth-century Anatolia.",
+      "contemporaryRelevance": "Modern historians of medieval Anatolia and Rumi studies rely continuously on Aflaki's chronicle, applying source-critical methods to balance his miracle narratives against his remarkably accurate chronological, architectural, and genealogical data.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Mevlevi Biographical Tradition",
+          "name": "Amir Adil Celebi Circle Chroniclers",
+          "relationship": "Transmitted early Mevlevi archival memory to subsequent Konya dargah scribes under Amir Adil Celebi",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars such as Tahsin Yazıcı and Franklin Lewis caution against reading Aflaki's miraculous embellishments uncritically, contrasting his exuberant thaumaturgy with the earlier, more sober Risala of Faridun Sipahsalar.",
+        "historicalEvidence": "Aflaki's dates of service (1318–1353 CE), eyewitness travel itineraries across Anatolia and Tabriz with Ulu Arif Celebi, dated obituaries, and Konya endowment references are corroborated by epigraphic and waqf records.",
+        "philosophicalCommentary": "Through narrative episodes rather than abstract treatises, Aflaki frames wilayah as an active cosmic vicegerency centered on the Mevlevi qutb, uniting ecstatic love (ishq) with communal reverence.",
+        "traditionalNarrative": "Mevlevi tradition honors Aflaki Dede as the faithful scribe chosen by Ulu Arif Celebi after a visionary endorsement to safeguard the spiritual secrets and karamat of Mawlana's family."
+      },
+      "extendedBiography": "Arriving in Konya around 1291 CE after studying astronomy—from which his sobriquet Aflaki derives—Shams al-Din Ahmad entered the inner circle of the fledgling Mevlevi community under Ulu Arif Celebi, grandson of Jalal al-Din Rumi. He served as Arif Celebi's devoted companion across Anatolia and Azerbaijan, absorbing oral traditions from surviving contemporaries of Rumi, Sultan Walad, and Husam al-Din Celebi.\n\nCommissioned by Ulu Arif Celebi in 1318, Aflaki spent thirty-five years compiling his monumental Persian chronicle Manaqib al-Arifin, completing its final recension in 1353. Blending vivid social detail of Seljuk and Ilkhanid Anatolia with miracle accounts, the work established the canonical memory of early Mevlevi ritual and lineage before Aflaki's death in Konya in 1360.",
+      "historicalControversies": "Critics within both medieval ulama circles and modern positivist historiography scrutinized Aflaki's attribution of sweeping thaumaturgical powers (karamat) to Rumi and Ulu Arif Celebi, as well as partisan anecdotes elevating Mevlevi masters above rival Anatolian shaykhs and Mongol rulers.",
+      "majorTeachings": [
+        "Veneration of the Mevlevi family lineage (Celebiyan) as custodians of Rumi's spiritual baraka and initiatic authority.",
+        "Defense of musical audition and whirling (sama) as a transformative liturgical practice leading to experiential gnosis.",
+        "Cultivation of total sincerity, humility, and service (khidma) within the communal discipline of the dargah."
+      ],
+      "manuscriptsTextualHeritage": "Manaqib al-Arifin survives in numerous early Persian manuscripts in Konya, Istanbul, and European collections; it was translated into Ottoman Turkish—most famously abridged and adapted by Abdülbaki Dede and Thaqib Dede—and critically edited in two volumes by Tahsin Yazıcı (1959–1961).",
+      "philosophicalContributions": [
+        "Articulated a narrative theology of sainthood (wilayah) in which poetic inspiration, sama, and miraculous intervention manifest divine presence in everyday urban life.",
+        "Documented the transition of Rumi's charismatic circle from informal companionship (suhbah) into an institutionalized hereditary-initiatic Sufi order."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shams al-Din Ahmad Aflaki, Manaqib al-Arifin, ed. Tahsin Yazıcı, 2 vols. (Ankara: Türk Tarih Kurumu, 1959–1961).",
+          "note": "Critical Persian edition based on fourteenth- and fifteenth-century Anatolian manuscripts.",
+          "sourceType": "Authored Primary Chronicle"
+        },
+        {
+          "citation": "Faridun ibn Ahmad Sipahsalar, Risala-yi Faridun ibn Ahmad Sipahsalar dar Ahwal-i Mawlana Jalal al-Din Mawlawi.",
+          "note": "Earlier Konya biographical treatise heavily utilized and expanded by Aflaki.",
+          "sourceType": "Predecessor Hagiography"
+        },
+        {
+          "citation": "Thaqib Mustafa Dede, Safina-yi Nafisa-yi Mawlawiyan (Cairo: Matba'at Wahbiyya, 1283 AH / 1866 CE).",
+          "note": "Ottoman Mevlevi biographical compendium preserving Aflaki's tomb tradition and legacy in Konya.",
+          "sourceType": "Mevlevi Tabaqat Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "John O'Kane",
+          "publication": "Brill",
+          "title": "The Feats of the Knowers of God (Manaqeb al-'arefin)",
+          "year": "2002"
+        },
+        {
+          "author": "Tahsin Yazıcı",
+          "publication": "Encyclopaedia Iranica, Vol. I",
+          "title": "Aflākī, Šams-al-Dīn Aḥmad",
+          "year": "1984"
+        },
+        {
+          "author": "Franklin D. Lewis",
+          "publication": "Oneworld Publications",
+          "title": "Rumi: Past and Present, East and West",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Participation in Mevlevi sama ceremonies combining Persian mystical verse, reed-flute (nay) audition, and contemplative whirling.",
+        "Itinerant spiritual companionship (safar dar suhbah) alongside the presiding Mevlevi shaykh across Anatolian lodges."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Testimony in Manaqib al-Arifin",
+          "name": "Ulu Arif Celebi",
+          "relationship": "Initiating Mevlevi master, spiritual guide, and patron of Manaqib al-Arifin",
+          "slug": null
+        },
+        {
+          "evidenceType": "Chronicle Attestation",
+          "name": "Mas'ud ibn Siraj al-Din Armawi",
+          "relationship": "Teacher in astronomical and rational sciences in Konya prior to full Mevlevi immersion",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Jalal al-Din Rumi -> Sultan Walad -> Ulu Arif Celebi -> Shams al-Din Ahmad Aflaki",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Mevleviyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Mawlana Shams al-Din Aflaki Dede",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated disciple of Ulu Arif Celebi and compiler of the foundational early Mevlevi chronicle Manaqib al-Arifin.",
+        "isDisputed": false,
+        "role": "Initiated Chronicler and Disciple",
+        "slug": "mevleviyya"
+      }
+    ],
+    "name": "Shams al-Din Ahmad Aflaki",
+    "originalScriptName": "شمس الدين أحمد الأفلاكي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Ahmad Aflaki, Manaqib al-Arifin (completed 1353 CE)",
+      "Faridun ibn Ahmad Sipahsalar, Risala-yi Sipahsalar",
+      "Thaqib Mustafa Dede, Safina-yi Nafisa-yi Mawlawiyan"
+    ],
+    "regionSlug": "konya",
+    "residenceCenters": [
+      "Konya"
+    ],
+    "shortSummary": "Fourteenth-century Mevlevi chronicler in Konya whose Manaqib al-Arifin preserves foundational history of Rumi's spiritual circle.",
+    "slug": "shams-al-din-ahmad-aflaki",
+    "teachingCenters": [
+      "Konya"
+    ],
+    "themes": [
+      "wilayah-sainthood",
+      "sama-sacred-music",
+      "adab-spiritual-etiquette",
+      "silsila-lineage-transmission",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Initiated by Ulu Arif Celebi, Rumi's grandson, serving as his companion and chronicler.",
+      "Recorded oral traditions of early Mevlevi elders in Konya between 1318 and 1353 CE."
+    ],
+    "transmissionRoleLabel": "Mevlevi Hagiographer and Lineage Chronicler",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Numan bin Koyunluca Ahmed",
+      "Hajji Bayram Wali",
+      "Haci Bayram-i Veli"
+    ],
+    "archiveId": "SSC-MPA-0300",
+    "biography": "Born Numan near Ankara, Hacı Bayram-ı Veli left his madrasa post to follow Somuncu Baba. Founding the Bayramiyya order, he united Khalwati retreat, Malamati ethics, and communal agriculture.",
+    "birthPlace": "Solfasol (Zülfazl), Ankara, Anatolia",
+    "birthYear": 1352,
+    "birthYearApprox": true,
+    "burialLocation": "Hacı Bayram Veli Mosque and Tomb Complex, Ankara, Turkey",
+    "chronologyNote": "Born c. 1352 CE (753 AH) near Ankara; died 1430 CE (833 AH) in Ankara during the reign of Ottoman Sultan Murad II.",
+    "civilizationalImpacts": [
+      "Established the first indigenous Anatolian-Turkish Sufi order rooted in Ankara's agrarian and guild economy.",
+      "Shaped early Ottoman state spirituality through his khalifa Aksemseddin, mentor to Sultan Mehmed II.",
+      "Composed early Anatolian Turkish ilahi hymns that shaped vernacular Ottoman devotional poetry."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1430,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of sacred labor and contemplative dhikr",
+      "Malamati humility and concealment of spiritual state",
+      "Metaphors of the spiritual city within the heart",
+      "Unity of madrasa jurisprudence and tariqa discipline"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed Core Corpus",
+          "genre": "Vernacular Anatolian Turkish Mystical Poetry (Ilahi)",
+          "note": "Only three to five surviving Turkish hymns—most famously 'Çalabım bir şar yaratmış'—are securely attributed to him in early Bayramî mecmuas.",
+          "originalTitle": "إلهيات حاجي بيرام ولي",
+          "title": "Ilahiler (Turkish Devotional Hymns)"
+        }
+      ],
+      "civilizationalInfluence": "Hacı Bayram-ı Veli forged a distinctly Anatolian synthesis of madrasa learning, Akhi guild solidarity, agrarian cooperative charity, and contemplative mysticism. His lodge adjacent to the Temple of Augustus in Ankara anchored central Anatolian civic life, while his two principal branches—the Shamsiyya-Bayramiyya and Malamiyya-Bayramiyya—profoundly influenced Ottoman court culture, urban artisans, and later Celveti masters such as Aziz Mahmud Hüdayi.",
+      "contemporaryRelevance": "Venerated across Turkey as Ankara's patron saint and a pioneer of vernacular Turkish spirituality, Hacı Bayram-ı Veli offers an enduring historical model of integrating contemplative inwardness with self-sustaining labor and communal social welfare.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Ottoman Biographical and Waqf Consensus",
+          "name": "Akşemseddin (Shams al-Din Muhammad ibn Hamza)",
+          "relationship": "Principal khalifa and founder of the Shamsiyya-Bayramiyya branch; spiritual mentor of Mehmed II",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat and Bayramî Chronicles",
+          "name": "Dede Ömer Sikkinî",
+          "relationship": "Senior khalifa and founder of the Malamiyya-Bayramiyya (Bayramî Melâmî) branch",
+          "slug": null
+        },
+        {
+          "evidenceType": "Ottoman Literary and Biographical Sources",
+          "name": "Eşrefoğlu Rûmî",
+          "relationship": "Son-in-law and early disciple in Ankara prior to his subsequent Qadiri initiation in Hama",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historiographical debate persists regarding the theological divergence immediately after his death between Akşemseddin's sharia-aligned institutional Shamsiyya branch and Ömer Sikkinî's antinomian-leaning Malamiyya branch, each claiming fidelity to Hacı Bayram's core method.",
+        "historicalEvidence": "Ottoman imperial decrees (fermans) granting tax exemptions by Sultan Murad II to Hacı Bayram's disciples, early Ankara waqf deeds, and fifteen- and sixteenth-century biographical notices in Tashköprüzade confirm his madrasa career, Ankara zawiya, and royal summons to Edirne.",
+        "philosophicalCommentary": "His celebrated poem 'Çalabım bir şar yaratmış iki cihan arasında' maps the human spiritual heart (qalb) as a divinely constructed city built between two worlds, condensing Akbarian microcosmic anthropology into accessible Anatolian Turkish verse.",
+        "traditionalNarrative": "Hagiographical accounts recount how Sultan Murad II summoned Hacı Bayram in chains to Edirne out of fear of rebellion after the Shaykh Bedreddin revolt, only to become his ardent admirer upon witnessing his humility and spiritual discernment."
+      },
+      "extendedBiography": "Born Numan in Solfasol near Ankara around 1352 CE, Hacı Bayram mastered jurisprudence and theology before serving as mudarris at Ankara's Kara Medrese. Summoned to Kayseri by Hamid al-Din Aksarayi (Somuncu Baba) during an Eid festival—whence the title Bayram—he relinquished academic rank and accompanied his master through Bursa, Damascus, and the Hijaz, receiving full khilafa before Aksarayi's death in 1412.\n\nReturning to Ankara, he founded the Bayramiyya order, uniting Safavid-Khalwati dhikr and chilla retreats with Malamati self-effacement, communal harvesting, and guild charity. Cleared of political suspicion by Sultan Murad II in Edirne, he composed enduring Turkish ilahis and trained Aksemseddin and Dede Ömer Sikkinî before his death in Ankara in 1430.",
+      "historicalControversies": "Rapid growth of Hacı Bayram's tax-exempt agrarian following in central Anatolia shortly after the 1416 Shaykh Bedreddin uprising alarmed Ottoman provincial officials, prompting Sultan Murad II to summon him to Edirne for investigation; following his exoneration, excessive exemptions later led Murad II to ask him to report the true number of dedicated dervishes, which Hacı Bayram famously demonstrated to be only one and a half souls.",
+      "majorTeachings": [
+        "Purification of the lower self (tazkiyat al-nafs) through earning one's livelihood by manual and agricultural labor rather than mendicancy.",
+        "Synthesis of vocal and silent remembrance of God (dhikr-i jali and dhikr-i khafi) paired with forty-day spiritual retreats (arbain/chilla).",
+        "Malamati concealment of spiritual stations through outward ordinariness, civic charity, and service to the poor."
+      ],
+      "manuscriptsTextualHeritage": "Hacı Bayram wrote no formal prose treatises, transmitting his teachings orally and through Turkish devotional hymns preserved in fifteenth- and sixteenth-century poetic miscellanies (mecmuas), alongside Ottoman imperial tax-exemption registers and Bayramî silsilanames preserved in Ankara archives.",
+      "philosophicalContributions": [
+        "Translated high Persian and Arabic Sufi metaphysics of the heart (qalb) and Perfect Human microcosm into idiomatic Anatolian Turkish syllabic poetry.",
+        "Harmonized the ascetic retreat discipline of the Ardabili-Khalwati heritage with Khurasani-Anatolian Malamati social ethics and Akhi communal labor."
+      ],
+      "primarySources": [
+        {
+          "citation": "Tashköprüzade Ahmad Efendi, al-Shaqa'iq al-Nu'maniyya fi Ulama al-Dawla al-'Uthmaniyya (mid-16th century).",
+          "note": "Foundational Ottoman biographical notice detailing Hacı Bayram's madrasa career, initiation under Aksarayi, and disciples.",
+          "sourceType": "Ottoman Biographical Compendium"
+        },
+        {
+          "citation": "Sarı Abdullah Efendi, Semeratü'l-Fuad fi'l-Mebde ve'l-Mead (Istanbul, 1288 AH / 1871 CE).",
+          "note": "Major seventeenth-century Bayramî-Melâmî source preserving Hacı Bayram's silsila, sayings, and branch divergences.",
+          "sourceType": "Sufi Lineage and Doctrinal Chronicle"
+        },
+        {
+          "citation": "Ottoman Imperial Fermans of Murad II and Mehmed II for the Hacı Bayram Waqf (Vakıflar Genel Müdürlüğü Archives, Ankara).",
+          "note": "Archival decrees confirming tax immunities and institutional continuity of his Ankara lodge.",
+          "sourceType": "Archival Waqf and Chancery Documents"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Fuat Bayramoğlu",
+          "publication": "Türk Tarih Kurumu",
+          "title": "Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı",
+          "year": "1983"
+        },
+        {
+          "author": "V. L. Ménage",
+          "publication": "Encyclopaedia of Islam, Second Edition, Brill",
+          "title": "Ḥādjdjī Bayrām Walī",
+          "year": "1965"
+        },
+        {
+          "author": "Abdülbaki Gölpınarlı",
+          "publication": "Devlet Matbaası",
+          "title": "Melâmîlik ve Melâmîler",
+          "year": "1931"
+        }
+      ],
+      "spiritualPractices": [
+        "Forty-day secluded retreat (chilla/khalwah) combined with rhythmic vocal and silent invocation of divine names.",
+        "Communal agricultural harvesting (burçak imecesi) and collective charity funds supporting indigent families and students."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Ottoman Tabaqat and Archival Consensus",
+          "name": "Hamid al-Din Aksarayi (Somuncu Baba)",
+          "relationship": "Initiating Sufi master who conferred full spiritual succession (khilafa) in Aksaray c. 1412 CE",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Safi al-Din Ardabili -> Sadr al-Din Musa -> Khwaja Ali Safawi -> Hamid al-Din Aksarayi (Somuncu Baba) -> Hacı Bayram-ı Veli",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Bayramiyya (via Safavid-Khalwati Line)"
+        },
+        {
+          "chainSummary": "Hacı Bayram-ı Veli -> Akşemseddin (Shamsiyya-Bayramiyya) and Dede Ömer Sikkinî (Malamiyya-Bayramiyya)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Bayramiyya"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Qutb al-Arifin Hacı Bayram-ı Veli",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founded the Bayramiyya order in Ankara after 1412 CE, uniting contemplative retreat with Malamati humility and communal agriculture.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "bayramiyya"
+      },
+      {
+        "affiliationNote": "Received the Ardabili-Khalwati spiritual transmission and chilla retreat discipline through Hamid al-Din Aksarayi.",
+        "isDisputed": false,
+        "role": "Initiated Transmitter via Ardabili Line",
+        "slug": "khalwatiyya"
+      }
+    ],
+    "name": "Hacı Bayram-ı Veli",
+    "originalScriptName": "حاجي بيرام ولي",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Hacı Bayram-ı Veli, Turkish Ilahis (Devotional Hymns)",
+      "Tashköprüzade, al-Shaqa'iq al-Nu'maniyya",
+      "Sarı Abdullah Efendi, Semeratü'l-Fuad"
+    ],
+    "regionSlug": "ankara-central-anatolia",
+    "residenceCenters": [
+      "Ankara",
+      "Bursa",
+      "Aksaray"
+    ],
+    "shortSummary": "Anatolian scholar and founder of the Bayramiyya order uniting communal labor, charity, and contemplative dhikr in Ankara.",
+    "slug": "haci-bayram-veli",
+    "teachingCenters": [
+      "Ankara"
+    ],
+    "themes": [
+      "institutional-orders",
+      "malamati-self-effacement",
+      "contemplation-dhikr",
+      "khalwah-spiritual-retreat",
+      "vernacular-mystical-literature"
+    ],
+    "transmissionNotes": [
+      "Initiated by Hamid al-Din Aksarayi (Somuncu Baba), inheriting his Safavid-Khalwati lineage.",
+      "Through Aksemseddin and Ömer Sikkinî, his order branched into the Shamsiyya and Malamiyya."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Bayramiyya Order",
+    "verificationStatus": "verified"
+  }
+]

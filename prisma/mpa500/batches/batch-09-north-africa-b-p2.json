@@ -1,0 +1,1217 @@
+[
+  {
+    "alternateNames": [
+      "Moulay Larbi Derkaoui",
+      "Abu ʿAbd Allah Muhammad al-ʿArabi ibn Ahmad al-Darqawi",
+      "Shaykh al-Darqawi"
+    ],
+    "archiveId": "SSC-MPA-0434",
+    "biography": "Mawlay Muhammad al-ʿArabi al-Darqawi founded the Darqawiyya branch of the Shadhiliyya in northern Morocco, revitalizing voluntary poverty, ego-effacement, and epistolary spiritual guidance.",
+    "birthPlace": "Beni Zeroual, Morocco",
+    "birthYear": 1737,
+    "birthYearApprox": false,
+    "burialLocation": "Bou Berih, Beni Zeroual, Morocco",
+    "chronologyNote": "1150–1239 AH / 1737–1823 CE",
+    "civilizationalImpacts": [
+      "Catalyzed a major nineteenth-century Shadhili revival spanning Morocco, Algeria, Libya, and the Levant.",
+      "Bridged rural tribal communities and urban Qarawiyyin scholars within a unified spiritual brotherhood."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1823,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tajrid and radical detachment from worldly reliance",
+      "Hiss and maʿna (sensory form and spiritual meaning)",
+      "Malamati-inspired breaking of the lower ego",
+      "Constant invocation of the Supreme Divine Name"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Verified Epistolary Corpus",
+          "genre": "Spiritual Epistles",
+          "note": "Over two hundred letters offering practical instruction on detachment, dhikr, and spiritual states.",
+          "originalTitle": "رسائل مولاي العربي الدرقاوي",
+          "title": "Rasaʾil Mawlay al-ʿArabi al-Darqawi"
+        },
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Autobiographical Hagiography & Spiritual Counsel",
+          "note": "Account of his teachers, spiritual formation under ʿAli al-Jamal, and principles of the path.",
+          "originalTitle": "شور الطرف على من أراد الوصول إلى الشرف",
+          "title": "Shur al-Taraf (or Rasaʾil Autobiographical Notices)"
+        }
+      ],
+      "civilizationalInfluence": "The Darqawiyya rapidly became one of the most dynamic Sufi movements of modern North Africa, generating major sub-orders including the Harraqiyya, Buzidiyya, ʿAlawiyya, Madaniyya, and Kattaniyya across the Maghrib and Ottoman Mashriq.",
+      "contemporaryRelevance": "Al-Darqawi's letters remain foundational manuals of practical Sufi psychology and contemplative discipline studied globally in both Arabic and Western translations.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autobiographical & Archival Consensus",
+          "name": "Ahmad ibn ʿAjiba",
+          "relationship": "Senior disciple, Quranic commentator, and northern Moroccan deputy",
+          "slug": "ahmad-ibn-ajiba"
+        },
+        {
+          "evidenceType": "Historical & Literary Consensus",
+          "name": "Sidi Muhammad al-Harraq",
+          "relationship": "Initiated deputy and founder of the Tetouan Harraqi zawiya",
+          "slug": "muhammad-al-harraq"
+        },
+        {
+          "evidenceType": "Silsila & Biographical Consensus",
+          "name": "Muhammad al-Buzidi al-Ghumari",
+          "relationship": "Principal disciple transmitting the lineage toward western Algeria",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians debate the extent to which al-Darqawi endorsed anti-Ottoman rebellions led by Algerian Darqawi deputies such as ʿAbd al-Qadir ibn al-Sharif, versus maintaining primarily spiritual counsel.",
+        "historicalEvidence": "Richly attested through Moroccan royal correspondence under Sultan Mawlay Sulayman, his surviving Arabic letters, and contemporary memoirs by his disciple Ahmad ibn ʿAjiba.",
+        "philosophicalCommentary": "Al-Darqawi translated high Shadhili-Zarruqi metaphysics into experiential polarities such as sensory distraction (hiss) and spiritual reality (maʿna), making non-dual contemplation accessible beyond elite madrasa circles.",
+        "traditionalNarrative": "Revered in Maghribi hagiography as the great pole (qutb) and reviver of the Shadhili way who humbled proud jurists through patched garments and public ego-breaking exercises."
+      },
+      "extendedBiography": "Born among the Beni Zeroual tribes of northern Morocco, Mawlay Muhammad al-ʿArabi al-Darqawi studied in Fez before meeting Sidi ʿAli al-Jamal al-ʿImrani around 1768. An uncompromising Shadhili-Zarruqi master, al-Jamal trained him through rigorous public asceticism aimed at shattering social pride. After his master's death in 1780, al-Darqawi returned to Beni Zeroual and established his central zawiya at Bou Berih.\n\nFrom this rural center, the Darqawiyya expanded across the Maghrib, drawing both rural tribesmen and urban scholars such as Ahmad ibn ʿAjiba and Muhammad al-Harraq. Despite brief detention under Sultan Mawlay Sulayman amid political unrest in Algeria, al-Darqawi bequeathed a widely copied collection of spiritual epistles that anchored modern Shadhili renewal.",
+      "historicalControversies": "His disciples' public wearing of patched cloaks (muraqqaʿa), wearing of large wooden rosaries, and ecstatic mendicancy drew criticism from certain Maliki jurists in Fez and temporary suspicion from Sultan Mawlay Sulayman during Algerian border revolts.",
+      "majorTeachings": [
+        "Breaking attachment to social prestige (jah) and convention through deliberate humility and voluntary poverty.",
+        "Balancing outward prophetic law with inward absorption in spiritual meaning (maʿna) over sensory veilings (hiss).",
+        "Continuous remembrance of God centered on visualization and invocation of the Divine Name Allah."
+      ],
+      "manuscriptsTextualHeritage": "Manuscripts of Rasaʾil al-Darqawi proliferated across Fez, Tetouan, Rabat, and Tlemcen libraries before early lithograph editions in Fez (1318 AH / 1900 CE) standardized the epistolary corpus.",
+      "philosophicalContributions": [
+        "Rearticulated Zarruqian and Ibn ʿAtaʾillah's aphoristic wisdom into direct phenomenological guidance on the fluctuations of contraction (qabd) and expansion (bast).",
+        "Integrated Malamati ego-critique within institutionalized communal tariqa fellowship without abandoning normative Maliki orthopraxy."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mawlay al-ʿArabi al-Darqawi, Majmuʿat Rasaʾil Mawlay al-ʿArabi al-Darqawi (Fez lithograph, 1318 AH / 1900 CE).",
+          "note": "Primary epistolary corpus compiled by his disciples.",
+          "sourceType": "Authored Epistolary Collection"
+        },
+        {
+          "citation": "Ahmad ibn ʿAjiba, al-Fahrasa (Autobiography), ed. ʿAbd al-Hamid Salih Hamdan (Cairo, 1990).",
+          "note": "Eyewitness account of al-Darqawi's teaching methods in northern Morocco.",
+          "sourceType": "Contemporary Disciple Memoir"
+        },
+        {
+          "citation": "Muhammad ibn Jaʿfar al-Kattani, Salwat al-Anfas wa-Muhadathat al-Akyas (Fez, 1898).",
+          "note": "Biographical notices on al-Darqawi's Fez lineage and Sidi ʿAli al-Jamal.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Titus Burckhardt",
+          "publication": "Perennial Books / Fons Vitae",
+          "title": "Letters of a Sufi Master: The Shaikh al-ʿArabi ad-Darqawi",
+          "year": "1969"
+        },
+        {
+          "author": "Jean-Louis Michon",
+          "publication": "Archè / Fons Vitae",
+          "title": "The Autobiography (Fahrasa) of a Moroccan Soufi: Ahmad ibn ʿAjiba (1747–1809)",
+          "year": "1999"
+        },
+        {
+          "author": "Mohamed El Mansour",
+          "publication": "Middle East & North African Studies Press",
+          "title": "Morocco in the Reign of Mawlay Sulayman",
+          "year": "1990"
+        }
+      ],
+      "spiritualPractices": [
+        "Wearing of the patched garment and carrying the visible rosary as disciplines against social vanity.",
+        "Communal choral dhikr (hadra) paired with solitary meditation on the Supreme Name."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary Epistolary & Biographical Consensus",
+          "name": "Sidi ʿAli al-Jamal al-ʿImrani al-Fasi",
+          "relationship": "Initiating Shadhili-Zarruqi master in Fez",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Hasan al-Shadhili -> Ahmad Zarruq -> al-ʿArabi al-Fasi -> Muhammad ibn ʿAbd Allah Maʿn -> Ahmad al-Yamani -> ʿAli al-Jamal -> Muhammad al-ʿArabi al-Darqawi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-Darqawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Mawlay al-ʿArabi",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Reviver of the Moroccan Zarruqi-Fasi Shadhili stream",
+        "isDisputed": false,
+        "role": "Reviver Master",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Founder of the Darqawi order centered at Bou Berih",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "darqawiyya"
+      }
+    ],
+    "name": "Mawlay Muhammad al-ʿArabi al-Darqawi",
+    "originalScriptName": "مولاي محمد العربي الدرقاوي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Rasaʾil Mawlay al-ʿArabi al-Darqawi (Collected Epistles)",
+      "Ahmad ibn ʿAjiba, Fahrasa (Autobiographical Chronicle)",
+      "Muhammad ibn Jaʿfar al-Kattani, Salwat al-Anfas"
+    ],
+    "regionSlug": "morocco",
+    "residenceCenters": [
+      "Beni Zeroual",
+      "Fez"
+    ],
+    "shortSummary": "Moroccan Shadhili reviver and founder of the Darqawiyya order whose epistles reshaped North African ascetic Sufism.",
+    "slug": "muhammad-al-arabi-al-darqawi",
+    "teachingCenters": [
+      "Bou Berih (Beni Zeroual)",
+      "Fez"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "contemplation-dhikr",
+      "malamati-self-effacement",
+      "institutional-orders",
+      "tazkiyah-purification"
+    ],
+    "transmissionNotes": [
+      "Initiated in Fez by the ecstatic Shadhili master Sidi ʿAli al-Jamal al-ʿImrani.",
+      "Transmitted the Darqawi-Shadhili path across Morocco and Western Algeria."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the Darqawiyya-Shadhiliyya",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu ʿAbd Allah Muhammad ibn Muhammad al-Harraq al-Hasani",
+      "Shaykh al-Harraq"
+    ],
+    "archiveId": "SSC-MPA-0435",
+    "biography": "Sidi Muhammad al-Harraq was a distinguished Moroccan scholar and deputy of Mawlay al-ʿArabi al-Darqawi in Tetouan whose lyrical diwan revitalized classical Arabic mystical poetry and Maghribi samaʿ.",
+    "birthPlace": "Chefchaouen, Morocco",
+    "birthYear": 1772,
+    "birthYearApprox": false,
+    "burialLocation": "Zawiya al-Harraqiyya, Tetouan, Morocco",
+    "chronologyNote": "1186–1261 AH / 1772–1845 CE",
+    "civilizationalImpacts": [
+      "Composed the most widely chanted nineteenth-century Arabic Sufi diwan across Moroccan liturgical gatherings.",
+      "Harmonized Andalusi-Moroccan musical aesthetics with Shadhili spiritual pedagogy in northern Morocco."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1845,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Epiphanic beauty of Divine Unity in creation",
+      "Intoxicated mystical love governed by legal sobriety",
+      "Auditory contemplation through sacred choral samaʿ"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Autograph & Manuscript Tradition",
+          "genre": "Mystical Poetry (Diwan)",
+          "note": "Collection of classical qasidas, muwashshahat, and zajals celebrating divine unity and prophetic devotion.",
+          "originalTitle": "ديوان الحراق (بغية المشتاق لأصول العشاق)",
+          "title": "Diwan al-Harraq (Bughyat al-Mushtaq)"
+        },
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Spiritual Epistles & Litanies",
+          "note": "Letters of spiritual counsel and congregational hizb litanies preserved in Tetouan manuscripts.",
+          "originalTitle": "رسائل وأحزاب سيدي محمد الحراق",
+          "title": "Rasaʾil wa-Ahzab al-Harraq"
+        }
+      ],
+      "civilizationalInfluence": "The Harraqiyya zawiya in Tetouan became a premier cultural nexus of northern Morocco, preserving Andalusi vocal repertoires and inspiring Sufi choirs from Tangier and Fez to Tlemcen and Damascus.",
+      "contemporaryRelevance": "Al-Harraq's odes—especially A-tatlubu Layla wa-hiya fika tajallat—remain cornerstones of Moroccan samaʿ festivals and living liturgical performance across the Maghrib.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Regional Biographical Consensus",
+          "name": "ʿAbd al-Salam ibn Raysun",
+          "relationship": "Scholarly disciple and transmitter of the Harraqi-Darqawi way in northern Morocco",
+          "slug": null
+        },
+        {
+          "evidenceType": "Archival & Local Historical Consensus",
+          "name": "Muhammad al-Bakkali & Tetouan Harraqi Circle",
+          "relationship": "Liturgical and spiritual transmitters of the Harraqiyya zawiya in Tetouan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Strict literalist critics occasionally questioned the prominence of musical modes and wine metaphors in Harraqi samaʿ, which al-Harraq defended through classical Shadhili and Akbari hermeneutics.",
+        "historicalEvidence": "Documented through Tetouan municipal and waqf archives, Qarawiyyin scholarly ijaza registers, and early manuscripts and Tunisian/Moroccan printings of his Diwan.",
+        "philosophicalCommentary": "His poetry translates Ibn ʿArabi's metaphysics of perpetual self-disclosure (tajalli) into immediate lyrical paradoxes in which the seeker discovers the Beloved as the very ground of seeking.",
+        "traditionalNarrative": "Celebrated in Moroccan memory as the refined scholar whose meeting with al-Darqawi transformed outward juristic mastery into overflowing poetic illumination."
+      },
+      "extendedBiography": "Born into an Idrisid sharifian family in Chefchaouen, Sidi Muhammad al-Harraq completed advanced legal and literary studies at the Qarawiyyin in Fez, earning teaching appointments under Sultan Mawlay Sulayman. Drawn to Mawlay Muhammad al-ʿArabi al-Darqawi, he renounced academic prestige for spiritual poverty and became al-Darqawi's principal deputy in Tetouan.\n\nAt his Tetouan zawiya, al-Harraq shaped the Harraqiyya branch, noted for disciplined sessions of sacred audition (samaʿ) set to Andalusi-Moroccan musical modes. His celebrated Diwan, inspired by Ibn al-Farid and al-Shushtari, synthesized Akbari metaphysics of divine manifestation with classical Arabic lyricism.",
+      "historicalControversies": "Unlike rural Darqawi branches emphasizing stark mendicancy, al-Harraq cultivated an urban aesthetic integrating refined attire and structured musical samaʿ, sparking debate among austere ascetics while winning broad urban scholarly support.",
+      "majorTeachings": [
+        "Recognition of Divine Unity shining behind all phenomenal multiplicities without compromising legal boundaries.",
+        "Sacred poetry and audition (samaʿ) as disciplined catalysts for awakening spiritual yearning (shawq).",
+        "Integration of sharifian scholarly erudition with inward humility and service to seekers."
+      ],
+      "manuscriptsTextualHeritage": "Copied widely across Morocco during his lifetime, Diwan al-Harraq was printed in Tunis (1331 AH) and Fez lithographs, alongside rich manuscript holdings in the General Library of Tetouan and Royal Library of Rabat.",
+      "philosophicalContributions": [
+        "Revitalized the Ibn al-Farid and Shushtari poetic idiom in nineteenth-century Arabic literature through accessible strophic muwashshah forms.",
+        "Articulated an aesthetic phenomenology in which sonic harmony mirrors cosmic equilibrium and awakens primordial remembrance."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad al-Harraq, Diwan Sidi Muhammad al-Harraq (Tunis, 1331 AH; Casablanca critical ed.).",
+          "note": "Collected mystical poems in classical and Andalusi strophic meters.",
+          "sourceType": "Authored Poetic Corpus"
+        },
+        {
+          "citation": "Muhammad Dawud, Tarikh Titwan (Tetouan, 1959–1970).",
+          "note": "Extensive archival documentation on al-Harraq's life, family, and Tetouan zawiya.",
+          "sourceType": "Archival Local Chronicle"
+        },
+        {
+          "citation": "Ahmad al-Rahuni, ʿUmdat al-Rawin fi Tarikh Titawin (Tetouan).",
+          "note": "Biographical and institutional record of the Harraqiyya order in Tetouan.",
+          "sourceType": "Regional Historical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mohamed El Mansour",
+          "publication": "Middle East & North African Studies Press",
+          "title": "Morocco in the Reign of Mawlay Sulayman",
+          "year": "1990"
+        },
+        {
+          "author": "ʿAbbas al-Jirari",
+          "publication": "Maktabat al-Talib / Rabat",
+          "title": "al-Zajal fi al-Maghrib: al-Qasida",
+          "year": "1970"
+        },
+        {
+          "author": "Jean-Louis Michon",
+          "publication": "World Wisdom",
+          "title": "Autobiography of a Moroccan Sufi: Ahmad ibn ʿAjiba (Contextual Notes on Darqawi Deputies)",
+          "year": "1999"
+        }
+      ],
+      "spiritualPractices": [
+        "Weekly congregational hadra and samaʿ chanting classical mystical odes in Andalusi modes.",
+        "Recitation of Shadhili-Darqawi litanies combined with meditative invocation of the Divine Name."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct Initiation & Epistolary Record",
+          "name": "Mawlay Muhammad al-ʿArabi al-Darqawi",
+          "relationship": "Initiating Sufi master who appointed him deputy over Tetouan",
+          "slug": "muhammad-al-arabi-al-darqawi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAli al-Jamal -> Mawlay Muhammad al-ʿArabi al-Darqawi -> Sidi Muhammad al-Harraq (Harraqiyya-Darqawiyya branch of Tetouan)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-Darqawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Sidi Muhammad al-Harraq",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Urban scholarly master of the Moroccan Shadhili stream",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Principal Tetouan deputy and founder of the Harraqiyya sub-branch",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "darqawiyya"
+      }
+    ],
+    "name": "Sidi Muhammad al-Harraq",
+    "originalScriptName": "سيدي محمد الحراق",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Diwan al-Harraq (Bughyat al-Mushtaq li-Usul al-ʿUshshaq)",
+      "Ahmad al-Rahuni, ʿUmdat al-Rawin fi Tarikh Titawin",
+      "Muhammad Dawud, Tarikh Titwan (Tetouan Archival Notices)"
+    ],
+    "regionSlug": "morocco",
+    "residenceCenters": [
+      "Chefchaouen",
+      "Fez",
+      "Tetouan"
+    ],
+    "shortSummary": "Qarawiyyin-trained Moroccan Sufi master and premier nineteenth-century Arabic mystical poet of the Darqawi-Shadhili tradition.",
+    "slug": "muhammad-al-harraq",
+    "teachingCenters": [
+      "Tetouan",
+      "Fez"
+    ],
+    "themes": [
+      "poetry-artistic-expression",
+      "sama-sacred-music",
+      "divine-love-devotion",
+      "unity-of-being"
+    ],
+    "transmissionNotes": [
+      "Authorized by Mawlay al-ʿArabi al-Darqawi to lead the Darqawi zawiya of Tetouan.",
+      "Established the Harraqiyya branch integrating Andalusi musical modes into dhikr."
+    ],
+    "transmissionRoleLabel": "Darqawi Deputy and Mystical Poet of Tetouan",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "ʿAbd al-Qadir ibn Muhyi al-Din al-Hasani al-Jazaʾiri",
+      "Emir Abdelkader",
+      "al-Amir ʿAbd al-Qadir"
+    ],
+    "archiveId": "SSC-MPA-0436",
+    "biography": "Emir ʿAbd al-Qadir al-Jazaʾiri led Algerian resistance to French conquest before devoting his Damascene exile to teaching Ibn ʿArabi's metaphysics, composing Kitab al-Mawaqif, and defending minorities.",
+    "birthPlace": "El Guetna, near Mascara, Algeria",
+    "birthYear": 1808,
+    "birthYearApprox": false,
+    "burialLocation": "Salihiyya near Ibn ʿArabi, Damascus (reinterred at El Alia, Algiers, 1966)",
+    "chronologyNote": "1223–1300 AH / 1808–1883 CE",
+    "civilizationalImpacts": [
+      "Protected thousands of Damascene Christians during the 1860 riots, earning international moral recognition.",
+      "Sponsored the first critical print edition of Ibn ʿArabi's al-Futuhat al-Makkiyya and renewed Akbari thought."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1883,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Perpetual renewal of Divine theophanic manifestation",
+      "Akbari metaphysics of the Muhammadan Reality",
+      "Harmony of prophetic revelation and intellect",
+      "Ethical chivalry (futuwwa) and universal mercy"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Autograph & Early Print Tradition",
+          "genre": "Esoteric Exegesis & Metaphysics",
+          "note": "Three-volume collection of 372 spiritual stoppings (mawaqif) expounding Quranic verses and Akbari ontology.",
+          "originalTitle": "كتاب المواقف في بعض إشارات القرآن إلى الأسرار والمعارف",
+          "title": "Kitab al-Mawaqif"
+        },
+        {
+          "attributionStatus": "Verified Autograph & French Translation (1858)",
+          "genre": "Philosophical & Civilizational Treatise",
+          "note": "Epistle sent to the Société Asiatique in Paris on intellect, prophetic knowledge, and scriptural civilization.",
+          "originalTitle": "ذكرى العاقل وتنبيه الغافل",
+          "title": "Dhikra al-ʿAqil wa-Tanbih al-Ghafil"
+        },
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Military Ethics & Poetry",
+          "note": "Includes Washah al-Kataʾib on military regulation and humane treatment of captives alongside his Diwan.",
+          "originalTitle": "ديوان الأمير عبد القادر ووشاح الكتائب",
+          "title": "Diwan al-Amir ʿAbd al-Qadir & Washah al-Kataʾib"
+        }
+      ],
+      "civilizationalInfluence": "He bridged Maghribi resistance heritage, Ottoman Syrian intellectual reform, and European diplomatic humanism, directly inspiring the early Salafi-reformist circle of Damascus (al-Bitar, al-Qasimi, al-Jazaʾiri) through rational and Akbari hermeneutics.",
+      "contemporaryRelevance": "Studied worldwide both as an early codifier of humanitarian rules of war and interreligious protection and as the foremost nineteenth-century interpreter of Ibn ʿArabi.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Damascene Biographical Consensus",
+          "name": "ʿAbd al-Razzaq al-Bitar",
+          "relationship": "Close Damascene scholar-disciple and chronicler of his Akbari circle",
+          "slug": null
+        },
+        {
+          "evidenceType": "Manuscript Colophon & Biographical Record",
+          "name": "Muhammad al-Khani al-Saghir",
+          "relationship": "Naqshbandi-Khalidi master and attendee of his Futuhat study circle in Damascus",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern nationalist historiography in Algeria often emphasized his state-building and anti-colonial warfare while downplaying his pervasive Akbari mysticism, whereas European admirers sometimes misread his humanitarianism as secular liberalism rather than Akbari metaphysics.",
+        "historicalEvidence": "Extensively documented in French, Ottoman, British, and Algerian state archives, autograph manuscripts of Kitab al-Mawaqif in Damascus and Algiers, and his son Muhammad's biography Tuhfat al-Zaʾir.",
+        "philosophicalCommentary": "Following Ibn ʿArabi, ʿAbd al-Qadir grounded religious tolerance and ethical chivalry in ontic mercy: every form of worship reflects a specific divine self-disclosure while prophetic law preserves cosmic order and justice.",
+        "traditionalNarrative": "Venerated among Akbari and Qadiri circles as the true spiritual heir of Ibn ʿArabi, adjacent to whose tomb in Salihiyya he was buried by consensus of Damascene scholars in 1883."
+      },
+      "extendedBiography": "Born near Mascara into a Qadiri sharifian family, ʿAbd al-Qadir ibn Muhyi al-Din studied jurisprudence and Sufism, receiving Naqshbandi initiation from Shaykh Khalid al-Baghdadi in Damascus in 1827. Proclaimed Emir in 1832, he led Algerian resistance against French conquest until 1847. After captivity in France and residence in Bursa, he settled in Damascus in 1855.\n\nIn Damascus, he intervened during the 1860 sectarian crisis to shelter thousands of Christian civilians. Following an intensive spiritual retreat in Mecca under Muhammad al-Fasi, he taught Hadith and Ibn ʿArabi's corpus in Damascus and composed Kitab al-Mawaqif, a major modern work of Akbari Quranic metaphysics.",
+      "historicalControversies": "His 1847 honorable surrender after fifteen years of war and his subsequent dialogue with French intellectuals and Freemasons (briefly explored in 1864 on humanitarian grounds before distancing himself) generated debate among both anti-colonial militants and conservative anti-Akbari jurists.",
+      "majorTeachings": [
+        "Divine Unity manifests continuously in non-repeating theophanies (tajalliyat) across all levels of existence.",
+        "Authentic mystical unveiling (kashf) never abrogates prophetic law (shariʿa) and honors rational inquiry.",
+        "Universal compassion and protection of the vulnerable flow directly from realizing Divine Mercy."
+      ],
+      "manuscriptsTextualHeritage": "Autograph and dictated manuscripts of Kitab al-Mawaqif were preserved by his family and Damascene disciples before its first Cairo printing (1911), while he personally funded scholars to collate Konya autographs for Ibn ʿArabi's Futuhat.",
+      "philosophicalContributions": [
+        "Formulated a modern epistemology reconciling revealed prophetic wisdom, demonstrative reason, and Akbari contemplative unveiling against nineteenth-century materialism.",
+        "Developed an original theory of divine immanence and non-duality through direct meditative pauses (mawaqif) triggered by Quranic syntax."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Qadir al-Jazaʾiri, Kitab al-Mawaqif fi baʿd Isharat al-Qurʾan ila al-Asrar wa-l-Maʿarif, 3 vols. (Cairo, 1911; Damascus, 1966).",
+          "note": "Masterwork of Akbari esoteric commentary and metaphysics.",
+          "sourceType": "Authored Metaphysical Treatise"
+        },
+        {
+          "citation": "Muhammad ibn ʿAbd al-Qadir al-Jazaʾiri, Tuhfat al-Zaʾir fi Maʾathir al-Amir ʿAbd al-Qadir wa-Akhbar al-Jazaʾir (Alexandria, 1903).",
+          "note": "Primary biography and documentary archive compiled by his son.",
+          "sourceType": "Filial Chronicle & Archival Compilation"
+        },
+        {
+          "citation": "ʿAbd al-Razzaq al-Bitar, Hilyat al-Bashar fi Tarikh al-Qarn al-Thalith ʿAshar (Damascus, 1961–1963).",
+          "note": "Firsthand Damascene biographical record by his close disciple.",
+          "sourceType": "Contemporary Biographical Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Michel Chodkiewicz",
+          "publication": "SUNY Press",
+          "title": "The Spiritual Writings of Amir ʿAbd al-Kader",
+          "year": "1995"
+        },
+        {
+          "author": "Itzchak Weismann",
+          "publication": "Brill",
+          "title": "Taste of Modernity: Sufism, Salafiyya, and Arabism in Late Ottoman Damascus",
+          "year": "2001"
+        },
+        {
+          "author": "Tom Woerner-Powell",
+          "publication": "De Gruyter",
+          "title": "Another Road to Damascus: An Integrative Approach to ʿAbd al-Qadir al-Jazaʾiri (1808–1883)",
+          "year": "2017"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended forty-day solitary retreats (khalwah) in Mecca and at the Cave of Hira practicing silent dhikr.",
+        "Public and private teaching sessions on Sahih al-Bukhari and Ibn ʿArabi's al-Futuhat al-Makkiyya."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Familial & Historical Consensus",
+          "name": "Shaykh Muhyi al-Din ibn Mustafa al-Hasani",
+          "relationship": "Father and initiating Qadiri master in western Algeria",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Archival Consensus",
+          "name": "Mawlana Khalid al-Baghdadi",
+          "relationship": "Conferred Naqshbandi-Khalidi initiation in Damascus in 1827",
+          "slug": "khalid-al-baghdadi"
+        },
+        {
+          "evidenceType": "Autograph Mawaqif Testimony",
+          "name": "Shaykh Muhammad al-Fasi al-Shadhili",
+          "relationship": "Guided his transformative Meccan khalwah in 1862–1863",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Algerian Qadiri-Hasani family chain -> Muhyi al-Din al-Hasani -> Emir ʿAbd al-Qadir al-Jazaʾiri",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya"
+        },
+        {
+          "chainSummary": "Ibn ʿArabi (Akbari khirqa and Futuhat transmission) & Muhammad al-Fasi al-Shadhili -> Emir ʿAbd al-Qadir -> Damascene Akbari circle",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Al-Amir al-Kabir",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Hereditary Qadiri master of the Mascara zawiya",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      },
+      {
+        "affiliationNote": "Principal nineteenth-century reviver and editor of Ibn ʿArabi's corpus in Damascus",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "akbariyya"
+      },
+      {
+        "affiliationNote": "Initiated in Damascus in 1827 by Shaykh Khalid al-Baghdadi",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Emir ʿAbd al-Qadir al-Jazaʾiri",
+    "originalScriptName": "الأمير عبد القادر الجزائري",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Kitab al-Mawaqif fi baʿd Isharat al-Qurʾan wa-l-Asrar",
+      "Dhikra al-ʿAqil wa-Tanbih al-Ghafil (Philosophical Treatise)",
+      "Muhammad ibn ʿAbd al-Qadir, Tuhfat al-Zaʾir fi Tarikh al-Jazaʾir"
+    ],
+    "regionSlug": "algeria",
+    "residenceCenters": [
+      "Mascara",
+      "Bursa",
+      "Damascus"
+    ],
+    "shortSummary": "Algerian anti-colonial leader, humanitarian protector in Damascus, and major nineteenth-century Akbari metaphysical exegete.",
+    "slug": "emir-abd-al-qadir-al-jazairi",
+    "teachingCenters": [
+      "Damascus",
+      "Mascara"
+    ],
+    "themes": [
+      "unity-of-being",
+      "quranic-esoteric-exegesis",
+      "ontology-metaphysics",
+      "interfaith-dialogue",
+      "political-mysticism"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Qadiriyya by his father Muhyi al-Din and Naqshbandiyya by Shaykh Khalid.",
+      "Revived Akbari manuscript editing and teaching in late Ottoman Damascus."
+    ],
+    "transmissionRoleLabel": "Akbari Metaphysician and Qadiri-Naqshbandi Master",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Lalla Zaynab al-Qasimiyya",
+      "Lalla Zaynab of El Hamel",
+      "Zaynab bint Muhammad ibn Abi al-Qasim al-Hamili"
+    ],
+    "archiveId": "SSC-MPA-0437",
+    "biography": "Lalla Zaynab bint Muhammad al-Qasimiyya was a celibate Algerian Sufi scholar and Rahmani-Khalwati spiritual guide who led the major zawiya, hospice, and manuscript library of El Hamel from 1897 to 1904.",
+    "birthPlace": "El Hamel, near Bou Saâda, Algeria",
+    "birthYear": 1850,
+    "birthYearApprox": true,
+    "burialLocation": "Mausoleum of Shaykh Muhammad ibn Abi al-Qasim, El Hamel, Algeria",
+    "chronologyNote": "c. 1266–1322 AH / c. 1850–1904 CE",
+    "civilizationalImpacts": [
+      "Defended the institutional autonomy of the El Hamel zawiya against both male claimants and colonial intrusion.",
+      "Sustained one of colonial Algeria's premier Arabic manuscript libraries, schools, and charitable hospices."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1904,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Rahmani-Khalwati discipline of invocatory retreat",
+      "Female spiritual stewardship and celibate devotion",
+      "Charitable sanctuary (khidma) as contemplative service"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Lalla Zaynab provided a rare, extensively documented modern model of a Muslim woman directing a major male and female Sufi educational complex, preserving Arabic Islamic scholarship in the Algerian pre-Sahara during intensive French colonial rule.",
+      "contemporaryRelevance": "Her career is a benchmark case in modern scholarship on gender, Islamic legal agency, manuscript preservation, and non-violent institutional resistance under colonialism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Zawiya Archival & Colonial Administrative Record",
+          "name": "Sidi Muhammad ibn al-Hajj Muhammad",
+          "relationship": "Reconciled cousin/nephew who succeeded to administrative stewardship of El Hamel in 1904",
+          "slug": null
+        },
+        {
+          "evidenceType": "Firsthand Literary Memoirs",
+          "name": "Isabelle Eberhardt",
+          "relationship": "Francophone seeker who visited El Hamel repeatedly and received Lalla Zaynab's counsel",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "French colonial observers alternated between viewing her as an anomalous saintly figure and suspecting her quietist autonomy of shielding anti-colonial networks, whereas local Rahmani sources treat her authority as a natural extension of sharifian learning and baraka.",
+        "historicalEvidence": "Thoroughly attested in French military archives (Archives Nationales d'Outre-Mer, Aix-en-Provence), preserved Arabic legal petitions signed by Lalla Zaynab, and firsthand eyewitness reports by contemporaries including Isabelle Eberhardt and Muhammad al-Hafnawi.",
+        "philosophicalCommentary": "Her leadership embodied the Rahmani-Khalwati synthesis of inward ascetic detachment (zuhd) and outward institutional hospitality, proving that spiritual authority (wilaya) transcended patriarchal customary succession.",
+        "traditionalNarrative": "Venerated throughout the Bou Saâda region as a living waliya whose ascetic purity, miraculous discernment, and charitable generosity sustained the poor during famine years."
+      },
+      "extendedBiography": "Born around 1850 at El Hamel near Bou Saâda, Lalla Zaynab was educated by her father, Shaykh Muhammad ibn Abi al-Qasim, founder of a premier Algerian Rahmaniyya-Khalwatiyya center. Trained in Islamic jurisprudence, grammar, and Khalwati contemplative discipline while managing zawiya endowments, she embraced lifelong celibacy devoted to learning and worship.\n\nUpon her father's death in 1897, a male cousin contested her succession with backing from local French officials. Marshaling legal expertise and broad popular allegiance among Rahmani disciples, Lalla Zaynab governed El Hamel until 1904, instructing seekers, directing charitable hospitality, and safeguarding its renowned manuscript library.",
+      "historicalControversies": "In 1897 French colonial administrators backed her cousin's bid to seize control of the wealthy El Hamel zawiya on grounds that a woman could not head a major Sufi order; Lalla Zaynab defeated the intervention through French and Islamic property law petitions and unified muqaddam support.",
+      "majorTeachings": [
+        "Spiritual authority rests on realized piety, scholarly mastery, and service to the community rather than worldly power.",
+        "Methodical graduation through the Khalwati seven-names dhikr purifies the soul from egoic ambition.",
+        "Preserving sacred scholarship and feeding travelers constitute integral acts of contemplative devotion."
+      ],
+      "manuscriptsTextualHeritage": "Lalla Zaynab authored no independent printed books; her teachings and governance survive through oral instruction, legal and administrative Arabic correspondence in colonial and zawiya archives, and her curation of El Hamel's vast manuscript library.",
+      "philosophicalContributions": [
+        "Demonstrated within Maliki and Sufi institutional frameworks the legal and spiritual legitimacy of female headship over a trans-regional zawiya endowment.",
+        "Cultivated quietist educational resilience (\"politics of non-confrontational preservation\") that protected indigenous Arabic epistemology under colonial domination."
+      ],
+      "primarySources": [
+        {
+          "citation": "Archives Nationales d'Outre-Mer (ANOM), Fonds du Gouvernement Général de l'Algérie, Dossiers El Hamel (1897–1904).",
+          "note": "Contains Lalla Zaynab's translated and Arabic letters and succession petitions.",
+          "sourceType": "Archival Correspondence & Legal Dossiers"
+        },
+        {
+          "citation": "Abu al-Qasim Muhammad al-Hafnawi, Taʿrif al-Khalaf bi-Rijal al-Salaf (Algiers, 1906).",
+          "note": "Contemporary Algerian biographical compendium documenting Shaykh Muhammad ibn Abi al-Qasim and El Hamel.",
+          "sourceType": "Biographical Dictionary"
+        },
+        {
+          "citation": "Isabelle Eberhardt, Notes de route: Maroc-Algérie-Tunisie (Paris, 1908).",
+          "note": "Firsthand descriptions of Lalla Zaynab's daily governance and spiritual presence at El Hamel.",
+          "sourceType": "Eyewitness Travelogue"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Julia A. Clancy-Smith",
+          "publication": "University of California Press",
+          "title": "Rebel and Saint: Muslim Notables, Populist Protest, Colonial Encounters (Algeria and Tunisia, 1800–1904)",
+          "year": "1994"
+        },
+        {
+          "author": "Julia A. Clancy-Smith",
+          "publication": "University of California Press (in Edmund Burke III, ed., Struggle and Survival in the Modern Middle East)",
+          "title": "The House of Zainab: Female Authority and Saintly Succession in Colonial Algeria",
+          "year": "1993"
+        },
+        {
+          "author": "Knut S. Vikør / EI3 Contributors",
+          "publication": "Brill",
+          "title": "Encyclopaedia of Islam, THREE: Lalla Zaynab / Rahmaniyya Entries",
+          "year": "2019"
+        }
+      ],
+      "spiritualPractices": [
+        "Instruction of female initiates and visiting pilgrims in Rahmani-Khalwati litanies and seven-stage dhikr.",
+        "Daily supervision of zawiya Quranic instruction, manuscript copying, and free hospice meals for travelers and the indigent."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Archival & Biographical Consensus",
+          "name": "Shaykh Muhammad ibn Abi al-Qasim al-Hamili",
+          "relationship": "Father, scholarly mentor, and initiating Rahmani-Khalwati master",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Muhammad ibn ʿAbd al-Rahman al-Azhari (founder of Rahmaniyya-Khalwatiyya) -> regional Algerian Rahmani masters -> Muhammad ibn Abi al-Qasim -> Lalla Zaynab al-Qasimiyya",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khalwatiyya (Rahmaniyya)"
+        }
+      ]
+    },
+    "historicalClassification": "woman_mystic_teacher",
+    "honorificTitle": "Al-Sayyida al-Saliha Lalla Zaynab",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Head of the El Hamel zawiya of the Algerian Rahmaniyya branch of the Khalwatiyya",
+        "isDisputed": false,
+        "role": "Lineage Custodian & Shaykha",
+        "slug": "khalwatiyya"
+      }
+    ],
+    "name": "Lalla Zaynab bint Muhammad al-Qasimiyya",
+    "originalScriptName": "لالة زينب بنت محمد القاسمية",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Archival Correspondence of the Zawiya of El Hamel (1897–1904)",
+      "Muhammad al-Hafnawi, Taʿrif al-Khalaf bi-Rijal al-Salaf",
+      "Isabelle Eberhardt, Notes de route (El Hamel Accounts)"
+    ],
+    "regionSlug": "algeria",
+    "residenceCenters": [
+      "El Hamel (Bou Saâda)"
+    ],
+    "shortSummary": "Erudite Algerian Rahmani-Khalwati woman shaykha who governed the influential zawiya and library of El Hamel under French rule.",
+    "slug": "lalla-zaynab-al-qadiriyya",
+    "teachingCenters": [
+      "El Hamel (Bou Saâda)"
+    ],
+    "themes": [
+      "gender-spirituality",
+      "khanaqah-ribat-institutions",
+      "khalwah-spiritual-retreat",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Trained directly by her father Shaykh Muhammad ibn Abi al-Qasim in Khalwati doctrine.",
+      "Recognized by Rahmani muqaddams as legitimate spiritual head of El Hamel in 1897."
+    ],
+    "transmissionRoleLabel": "Rahmani-Khalwati Shaykha of El Hamel",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu ʿAbd Allah Muhammad ibn Jaʿfar ibn Idris al-Kattani al-Hasani al-Fasi",
+      "Ibn Jaʿfar al-Kattani"
+    ],
+    "archiveId": "SSC-MPA-0438",
+    "biography": "Muhammad ibn Jaʿfar al-Kattani was a prominent Moroccan hadith scholar and Shadhili-affiliated historian whose monumental Salwat al-Anfas cataloged over a thousand saints, jurists, and shrines across Fez.",
+    "birthPlace": "Fez, Morocco",
+    "birthYear": 1858,
+    "birthYearApprox": false,
+    "burialLocation": "Cemetery of Bab al-Futuh, Fez, Morocco",
+    "chronologyNote": "1274–1345 AH / 1858–1927 CE",
+    "civilizationalImpacts": [
+      "Produced the definitive three-volume sacred topography and biographical archive of pre-colonial Fez.",
+      "Strengthened scholarly networks linking Moroccan Qarawiyyin learning with the Haramayn and Ottoman Syria."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1927,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Sacred topography and hagiographic memory of baraka",
+      "Convergence of hadith verification and Sufi wilayah",
+      "Moral reform and defense of Islamic civic integrity"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Autograph & 1898 Fez Lithograph",
+          "genre": "Hagiographical Topography & Biographical Dictionary",
+          "note": "Three-volume survey organized spatially by graveyards and quarters of Fez documenting over 1,000 saints and scholars.",
+          "originalTitle": "سلوة الأنفاس ومحادثة الأكياس بمن أقبر من العلماء والصلحاء بفاس",
+          "title": "Salwat al-Anfas wa-Muhadathat al-Akyas"
+        },
+        {
+          "attributionStatus": "Verified Print & Manuscript Consensus",
+          "genre": "Hadith Bibliography & Historiography",
+          "note": "Comprehensive reference manual classifying approximately 1,400 classical hadith collections across the Islamic world.",
+          "originalTitle": "الرسالة المستطرفة لبيان مشهور كتب السنة المشرفة",
+          "title": "al-Risala al-Mustatrafa li-Bayan Mashhur Kutub al-Sunna al-Musharrafa"
+        },
+        {
+          "attributionStatus": "Verified Print Consensus",
+          "genre": "Hadith Methodology & Reformist Counsel",
+          "note": "Critical study of mass-transmitted (mutawatir) prophetic traditions; also authored Nasihat Ahl al-Islam (1908).",
+          "originalTitle": "نظم المتناثر من الحديث المتواتر",
+          "title": "Nazm al-Mutanathir min al-Hadith al-Mutawatir"
+        }
+      ],
+      "civilizationalInfluence": "Salwat al-Anfas remains an indispensable primary source for all modern historians of Moroccan Sufism, urban architecture, and sharifian social history, while al-Risala al-Mustatrafa became a standard reference in modern Arabic hadith academies from Cairo to Damascus and India.",
+      "contemporaryRelevance": "His works exemplify the pre-colonial synthesis of rigorous hadith criticism and reverent Sufi historiography before twentieth-century ideological polarization divided those disciplines.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Filial & Bibliographical Consensus",
+          "name": "Muhammad al-Zamzami ibn Muhammad ibn Jaʿfar al-Kattani",
+          "relationship": "Son, biographer, and principal transmitter of his Damascene and Medinan works",
+          "slug": null
+        },
+        {
+          "evidenceType": "Ijaza & Scholarly Consensus",
+          "name": "ʿAbd al-Hayy ibn ʿAbd al-Kabir al-Kattani",
+          "relationship": "Younger Kattani cousin and premier Moroccan historian of isnads (Fihris al-Faharis)",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars note the contrast between Muhammad ibn Jaʿfar's sober, hadith-centered traditionalism and the politically militant Kattaniyya zawiya led by his cousin Muhammad ibn ʿAbd al-Kabir al-Kattani (d. 1909), though both shared deep anti-colonial convictions.",
+        "historicalEvidence": "Attested through the 1898 Fez lithograph of Salwat al-Anfas, extensive ijaza registers in Fez, Medina, and Damascus, and modern critical editions based on family manuscripts.",
+        "philosophicalCommentary": "By structuring Salwat al-Anfas spatially along walking routes through Fez's sanctuaries and cemeteries, al-Kattani transformed urban geography into a living pedagogical archive of prophetic inheritance and saintly baraka.",
+        "traditionalNarrative": "Remembered in Fez and Damascus as an austere muhaddith-ascetic whose prodigious memory and devotion to the Prophet united outward textual precision with inward reverence for the awliyaʾ."
+      },
+      "extendedBiography": "Born into the Idrisid Kattani scholarly lineage of Fez, Muhammad ibn Jaʿfar studied jurisprudence, hadith, and Sufism under his father Jaʿfar ibn Idris al-Kattani and Qarawiyyin masters. After fifteen years of archival and field research, he published Salwat al-Anfas in 1898, documenting the graves, lineages, and teachings of over a thousand saints and scholars of Fez.\n\nOpposing European colonial encroachment in Morocco, he composed Nasihat Ahl al-Islam and emigrated to Medina in 1907 before moving to Damascus during World War I. Celebrated in the Mashriq for his bibliographic hadith scholarship in al-Risala al-Mustatrafa, he returned to Fez shortly before his death in 1927.",
+      "historicalControversies": "His 1908 treatise Nasihat Ahl al-Islam sharply critiqued domestic moral decline and European commercial and military penetration on the eve of the 1912 French Protectorate, prompting his voluntary hijra to the Ottoman Mashriq.",
+      "majorTeachings": [
+        "Preserving verified chains of hadith and saintly biographies safeguards the spiritual memory of the Muslim community.",
+        "Authentic sainthood (wilaya) in Fez historically united Maliki legal integrity, prophetic sunna, and Shadhili spiritual purification.",
+        "Civic survival against foreign domination requires ethical self-reform and fidelity to prophetic norms."
+      ],
+      "manuscriptsTextualHeritage": "Salwat al-Anfas was first published in a three-volume Fez lithograph in 1316 AH / 1898 CE and edited critically in Casablanca (2004) from family manuscripts; al-Risala al-Mustatrafa was first printed in Damascus in 1914.",
+      "philosophicalContributions": [
+        "Pioneered a spatial-topographical method of hagiographic historiography that cross-referenced oral shrine traditions against manuscript wafayat and waqf deeds.",
+        "Systematized the global taxonomy of Sunni hadith literature in the modern era while defending Sufi epistemic complementarity."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad ibn Jaʿfar al-Kattani, Salwat al-Anfas wa-Muhadathat al-Akyas, 3 vols. (Fez lithograph, 1898; critical ed. Casablanca: Dar al-Thaqafa, 2004).",
+          "note": "Primary biographical and topographical encyclopedia of Fez.",
+          "sourceType": "Authored Biographical Compendium"
+        },
+        {
+          "citation": "Muhammad ibn Jaʿfar al-Kattani, al-Risala al-Mustatrafa li-Bayan Mashhur Kutub al-Sunna al-Musharrafa (Damascus, 1914; Beirut, 1986).",
+          "note": "Master bibliography of hadith literature.",
+          "sourceType": "Authored Hadith Bibliography"
+        },
+        {
+          "citation": "ʿAbd al-Hayy al-Kattani, Fihris al-Faharis wa-l-Athbat, 3 vols. (Beirut, 1982).",
+          "note": "Documents Kattani family transmissions and scholarly chains in Fez and the Mashriq.",
+          "sourceType": "Contemporary Isnad Dictionary"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Sahar Bazzaz",
+          "publication": "Harvard University Press",
+          "title": "Forgotten Saints: History, Power, and Politics in the Making of Modern Morocco",
+          "year": "2010"
+        },
+        {
+          "author": "Évariste Lévi-Provençal",
+          "publication": "Émile Larose (Paris)",
+          "title": "Les historiens des Chorfa: Essai sur la littérature historique et biographique au Maroc du XVIe au XXe siècle",
+          "year": "1922"
+        },
+        {
+          "author": "Henry Munson Jr.",
+          "publication": "Yale University Press",
+          "title": "Religion and Power in Morocco",
+          "year": "1993"
+        }
+      ],
+      "spiritualPractices": [
+        "Structured visitation (ziyara) of saintly tombs as meditative remembrance of pious exemplars and supplication.",
+        "Daily transmission of prophetic hadith paired with Shadhili litanies and invocations."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Filial & Isnad Consensus",
+          "name": "Jaʿfar ibn Idris al-Kattani",
+          "relationship": "Father, leading Fez jurist-muhaddith, and Shadhili transmitter",
+          "slug": null
+        },
+        {
+          "evidenceType": "Qarawiyyin Ijaza Record",
+          "name": "Ahmad ibn Ahmad al-Bannani al-Fasi",
+          "relationship": "Senior Fez scholar of jurisprudence and prophetic tradition",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Moroccan Shadhili-Fasi and Darqawi masters -> Jaʿfar ibn Idris al-Kattani -> Muhammad ibn Jaʿfar al-Kattani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Al-Muhaddith al-Hafiz",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated into the Moroccan Shadhili-Fasi and Darqawi streams and chronicler of Fez's Shadhili saints",
+        "isDisputed": false,
+        "role": "Scholarly Transmitter & Chronicler",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "Muhammad ibn Jaʿfar al-Kattani",
+    "originalScriptName": "محمد بن جعفر الكتاني",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Salwat al-Anfas wa-Muhadathat al-Akyas (Fez, 1898)",
+      "al-Risala al-Mustatrafa li-Bayan Mashhur Kutub al-Sunna",
+      "Nazm al-Mutanathir min al-Hadith al-Mutawatir"
+    ],
+    "regionSlug": "fez",
+    "residenceCenters": [
+      "Fez",
+      "Medina",
+      "Damascus"
+    ],
+    "shortSummary": "Moroccan hadith master and sacred topographer whose Salwat al-Anfas preserved the biographical heritage of Fez's Sufi saints.",
+    "slug": "muhammad-ibn-jafar-al-kattani",
+    "teachingCenters": [
+      "Fez",
+      "Medina",
+      "Damascus"
+    ],
+    "themes": [
+      "hadith-prophetic-piety",
+      "wilayah-sainthood",
+      "education-knowledge-preservation",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Received Shadhili-Darqawi and Qadiri authorizations through his father Jaʿfar al-Kattani.",
+      "Transmitted Moroccan hadith chains across Medina and Damascus between 1907 and 1926."
+    ],
+    "transmissionRoleLabel": "Hadith Master and Sacred Biographer of Fez",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu al-ʿAbbas Ahmad ibn Mustafa al-ʿAlawi al-Mustaghanimi",
+      "Shaykh Benalioua",
+      "Ahmad al-ʿAlawi"
+    ],
+    "archiveId": "SSC-MPA-0439",
+    "biography": "Shaykh Ahmad ibn Mustafa al-ʿAlawi founded the ʿAlawiyya-Darqawiyya order in Mostaganem, combining classical Akbari-Shadhili contemplative retreats with reformist journalism and interfaith dialogue.",
+    "birthPlace": "Mostaganem, Algeria",
+    "birthYear": 1869,
+    "birthYearApprox": false,
+    "burialLocation": "Zawiya al-ʿAlawiyya, Tigditt, Mostaganem, Algeria",
+    "chronologyNote": "1286–1353 AH / 1869–1934 CE",
+    "civilizationalImpacts": [
+      "Established one of the largest twentieth-century Sufi networks reaching North African migrants in Europe.",
+      "Attended the 1926 inauguration of the Paris Mosque and fostered early Muslim-Christian spiritual dialogue."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      }
+    ],
+    "deathYear": 1934,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Khalwah retreat with invocation of the Supreme Name",
+      "Four-layered esoteric hierarchy of Quranic exegesis",
+      "Wahdat al-wujud articulated for modern spirituality",
+      "Interreligious fellowship grounded in divine unity"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Print & Autograph Tradition",
+          "genre": "Four-Level Quranic Exegesis",
+          "note": "Commentary interpreting early surahs across literal (tafsir), legal/allusive, mystical, and purely unitive levels.",
+          "originalTitle": "البحر المسجور في تفسير القرآن بمحض النور",
+          "title": "al-Bahr al-Masjur fi Tafsir al-Qurʾan bi-Mahd al-Nur"
+        },
+        {
+          "attributionStatus": "Verified Print Tradition (Mostaganem / Tunis)",
+          "genre": "Sufi Commentary on Maliki Catechism",
+          "note": "Esoteric exposition of Ibn ʿAshir's al-Murshid al-Muʿin integrating theology, ritual law, and gnosis.",
+          "originalTitle": "المنح القدوسية في شرح المرشد المعين بطريق الصوفية",
+          "title": "al-Minah al-Quddusiyya fi Sharh al-Murshid al-Muʿin"
+        },
+        {
+          "attributionStatus": "Verified Print Tradition",
+          "genre": "Mystical Poetry & Metaphysics",
+          "note": "Celebrated Arabic Diwan alongside treatises such as al-Unmudhaj al-Farid on the spiritual symbolism of letters.",
+          "originalTitle": "ديوان الشيخ أحمد العلوي والأنموذج الفريد",
+          "title": "Diwan al-Shaykh Ahmad al-ʿAlawi & al-Unmudhaj al-Farid"
+        }
+      ],
+      "civilizationalInfluence": "The ʿAlawiyya spread across Algeria, Morocco, Tunisia, Palestine, Syria, Yemen, and European industrial ports (France, Wales, Netherlands), while also becoming a primary gateway through which twentieth-century European intellectuals encountered living Islamic mysticism.",
+      "contemporaryRelevance": "His legacy endures globally through the contemporary ʿAlawiyya order's civic peace and interfaith initiatives as well as Martin Lings's classic biographical study A Sufi Saint of the Twentieth Century.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Institutional & Archival Consensus",
+          "name": "Shaykh Adda Bentounès",
+          "relationship": "Close disciple and direct successor as head of the Mostaganem zawiya in 1934",
+          "slug": null
+        },
+        {
+          "evidenceType": "Tunisian Biographical Consensus",
+          "name": "Shaykh Muhammad al-Madani",
+          "relationship": "Tunisian deputy who established the Madaniyya-ʿAlawiyya branch in Tunisia",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical & Archival Record",
+          "name": "Frithjof Schuon (ʿIsa Nur al-Din)",
+          "relationship": "Swiss metaphysician initiated at Mostaganem in 1932 who introduced the lineage in Europe",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Algerian Salafi polemicists around Ibn Badis attacked al-ʿAlawi's Akbari metaphysics and Sufi organization, while Western Traditionalist writers occasionally emphasized universalist perennialism more heavily than his strict Maliki legal observance in Mostaganem.",
+        "historicalEvidence": "Richly documented through his own Mostaganem printing press newspapers (Lisan al-Din and al-Balagh al-Jazaʾiri), photographs, French physician Marcel Carret's memoirs, and surviving audio/archival records.",
+        "philosophicalCommentary": "In al-Bahr al-Masjur and al-Unmudhaj al-Farid, al-ʿAlawi demonstrated that classical Akbari metaphysics of letter symbolism and divine self-disclosure remained generative tools for engaging modern scientific cosmology and interreligious ethics.",
+        "traditionalNarrative": "Revered by disciples across the Maghrib and Levant as the twentieth-century mujaddid of the Shadhili path whose gaze and khalwah discipline awakened direct gnosis (maʿrifa) of the Supreme Name."
+      },
+      "extendedBiography": "Born in Mostaganem in western Algeria, Ahmad ibn Mustafa al-ʿAlawi entered the discipleship of Darqawi master Muhammad al-Buzidi in 1894, mastering intensive retreat and invocation of the Supreme Name. After al-Buzidi's death in 1909, al-ʿAlawi established the independent Shadhiliyya-Darqawiyya-ʿAlawiyya order in Mostaganem in 1914.\n\nFrom his central zawiya, he published reformist Sufi newspapers, authored esoteric Quranic commentaries and Akbari treatises, and initiated thousands across North Africa, Syria, and Yemen. Attending the 1926 inauguration of the Paris Mosque and receiving European seekers, he pioneered transnational Sufi outreach and interreligious dialogue in the West.",
+      "historicalControversies": "During the 1920s and early 1930s, al-ʿAlawi engaged in vigorous journalistic debates with the Algerian Association of Reformist ʿUlamaʾ (led by ʿAbd al-Hamid ibn Badis), defending Sufi epistemology against literalist attacks while simultaneously condemning superstitious abuses among decadent marabouts.",
+      "majorTeachings": [
+        "Methodical solitary retreat (khalwah) centered on the Divine Name Allah leads to direct experiential realization (tahqiq) of Divine Unity.",
+        "Every Quranic verse encompasses harmonized literal, legal, ethical, and unitive metaphysical meanings without contradiction.",
+        "Muslims and sincere Christians share common monotheistic imperatives to resist modern atheistic materialism through spiritual fraternity."
+      ],
+      "manuscriptsTextualHeritage": "Establishing his own Arabic printing press (al-Matbaʿa al-ʿAlawiyya) in Mostaganem in the 1920s, al-ʿAlawi published over fifteen authored treatises, his Diwan, and the periodicals Lisan al-Din (1923) and al-Balagh al-Jazaʾiri (1926).",
+      "philosophicalContributions": [
+        "Systematized a fourfold hermeneutic ladder in al-Bahr al-Masjur linking exoteric philology to Akbari ontology of pure light.",
+        "Articulated a modern apologetic for Sufism that embraced print journalism, civic education, and interreligious dialogue without diluting contemplative metaphysics."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad ibn Mustafa al-ʿAlawi, al-Minah al-Quddusiyya fi Sharh al-Murshid al-Muʿin (Mostaganem: al-Matbaʿa al-ʿAlawiyya, 1926).",
+          "note": "Comprehensive exposition of Sufi doctrine mapped onto Maliki fundamentals.",
+          "sourceType": "Authored Doctrinal Commentary"
+        },
+        {
+          "citation": "Ahmad ibn Mustafa al-ʿAlawi, al-Rawda al-Saniyya & Articles in al-Balagh al-Jazaʾiri (Mostaganem, 1926–1934).",
+          "note": "Primary journalistic, biographical, and reformist writings.",
+          "sourceType": "Authored Periodical & Biographical Archive"
+        },
+        {
+          "citation": "Marcel Carret, Souvenirs sur le Cheikh El-Alaoui (Mostaganem archival memoir, 1942).",
+          "note": "Intimate eyewitness portrait by the French physician who attended him from 1920 to 1934.",
+          "sourceType": "Contemporary Eyewitness Memoir"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Martin Lings",
+          "publication": "George Allen & Unwin / Islamic Texts Society",
+          "title": "A Sufi Saint of the Twentieth Century: Shaikh Ahmad al-ʿAlawi, His Spiritual Heritage and Legacy",
+          "year": "1971"
+        },
+        {
+          "author": "Augustin Berque",
+          "publication": "Revue Africaine (vol. 79)",
+          "title": "Un mystique moderniste: le Cheikh Benalioua",
+          "year": "1936"
+        },
+        {
+          "author": "Mark Sedgwick",
+          "publication": "Oxford University Press",
+          "title": "Against the Modern World: Traditionalism and the Secret Intellectual History of the Twentieth Century",
+          "year": "2004"
+        }
+      ],
+      "spiritualPractices": [
+        "Supervised solitary khalwah retreats featuring progressive silent and vocal concentration on the Name Allah.",
+        "Congregational rhythmic hadra and chanting of the ʿAlawi Diwan combined with strict adherence to prophetic sunna."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical & Institutional Consensus",
+          "name": "Shaykh Muhammad ibn al-Habib al-Buzidi",
+          "relationship": "Initiating Darqawi master in Mostaganem for fifteen years (1894–1909)",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mawlay al-ʿArabi al-Darqawi -> Muhammad al-Buzidi al-Ghumari -> Muhammad ibn Qaddur al-Wakili -> Muhammad ibn al-Habib al-Buzidi -> Ahmad ibn Mustafa al-ʿAlawi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-Darqawiyya-ʿAlawiyya"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Al-Shaykh al-ʿArif bi-Llah",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Twentieth-century renewer of the Maghribi Shadhili contemplative tradition",
+        "isDisputed": false,
+        "role": "Reviver Master",
+        "slug": "shadhiliyya"
+      },
+      {
+        "affiliationNote": "Trained and authorized within the Algerian Buzidi-Darqawi line",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "darqawiyya"
+      },
+      {
+        "affiliationNote": "Founded the independent ʿAlawiyya-Darqawiyya order at Mostaganem in 1914",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "alawiyya-darqawiyya"
+      }
+    ],
+    "name": "Shaykh Ahmad ibn Mustafa al-ʿAlawi",
+    "originalScriptName": "الشيخ أحمد بن مصطفى العلوي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "al-Bahr al-Masjur fi Tafsir al-Qurʾan bi-Mahd al-Nur",
+      "al-Minah al-Quddusiyya fi Sharh al-Murshid al-Muʿin",
+      "Diwan al-Shaykh Ahmad al-ʿAlawi (Mystical Poetry)"
+    ],
+    "regionSlug": "algeria",
+    "residenceCenters": [
+      "Mostaganem"
+    ],
+    "shortSummary": "Algerian founder of the Shadhiliyya-Darqawiyya-ʿAlawiyya order, esoteric Quranic commentator, and pioneer of European outreach.",
+    "slug": "ahmad-al-alawi",
+    "teachingCenters": [
+      "Mostaganem"
+    ],
+    "themes": [
+      "khalwah-spiritual-retreat",
+      "quranic-esoteric-exegesis",
+      "unity-of-being",
+      "interfaith-dialogue",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Trained for fifteen years in Mostaganem by Darqawi master Muhammad al-Buzidi.",
+      "Transmitted the ʿAlawi-Darqawi lineage across the Maghrib, Mashriq, and Western Europe."
+    ],
+    "transmissionRoleLabel": "Eponymous Founder of the ʿAlawiyya-Darqawiyya Order",
+    "verificationStatus": "verified"
+  }
+]

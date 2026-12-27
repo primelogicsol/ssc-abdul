@@ -1,0 +1,389 @@
+[
+  {
+    "alternateNames": [
+      "Hazrat ʿAzizan",
+      "Pir-i Nassaj",
+      "ʿAli al-Ramitani"
+    ],
+    "archiveId": "SSC-MPA-0271",
+    "biography": "Khwaja ʿAli Ramitani, known as Hazrat ʿAzizan, was a pivotal Khwajagan master and weaver who transmitted contemplative remembrance across Bukhara and Khwarazm during the post-Mongol era.",
+    "birthPlace": "Ramitan, near Bukhara (Transoxiana, modern Uzbekistan)",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Kunya-Urgench (Old Urgench), Khwarazm (modern Turkmenistan)",
+    "chronologyNote": "Exact birth year unrecorded (critical historians estimate c. 1230s CE, whereas Rashahat hagiography attributes ~130 lunar years from c. 1195 CE); died 715/1315 or 721/1321 CE.",
+    "civilizationalImpacts": [
+      "Integrated craft labor (weaving) with contemplative discipline across post-Mongol Transoxiana.",
+      "Expanded Khwajagan spiritual networks from the Bukhara oasis into Khwarazm (Kunya-Urgench).",
+      "Authored Risala-yi ʿAzizan, one of the earliest surviving Persian doctrinal tracts of the Khwajagan."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1321,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Dhikr-i khafi (silent remembrance of the heart)",
+      "Kasb-i halal (artisan livelihood and self-reliance)",
+      "Suhbah (transformative spiritual companionship)",
+      "Hush dar dam (mindful awareness in every breath)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Persian Doctrinal Epistles and Verse",
+          "note": "Concise Persian mystical treatise preserving early Khwajagan ethical counsel, rules of remembrance, and spiritual aphorisms; manuscripts survive in Central Asian and Turkish collections.",
+          "originalTitle": "رساله عزیزان",
+          "title": "Risala-yi ʿAzizan"
+        }
+      ],
+      "civilizationalInfluence": "By relocating from Bukhara to Kunya-Urgench, Ramitani broadened the geographic horizon of the Khwajagan beyond rural Bukharan villages into a major Khwarazmian urban center while modeling the artisan-mystic ideal (Pir-i Nassaj) that became foundational to Naqshbandi social ethics across Central Asia.",
+      "contemporaryRelevance": "Studied in modern scholarship on Central Asian Islam for his synthesis of everyday craft labor with interior meditative vigilance and for supplying rare pre-Timurid written testimony to Khwajagan doctrine through the Risala-yi ʿAzizan.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Khwaja Muhammad Baba Samasi",
+          "relationship": "Principal spiritual successor (khalifa) in the main Khwajagan-Naqshbandi chain",
+          "slug": "muhammad-baba-samasi"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Khwaja Ibrahim Ramitani (Khwaja Khurd)",
+          "relationship": "Younger son, scholar, and designated successor in Khwarazm",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Khwaja Muhammad Khwarazmi (Khwaja Kalan)",
+          "relationship": "Elder son and trained disciple in the Khwarazmian circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Primary hagiographies record variant death years (715/1315 vs. 721/1321 CE) and attribute an extraordinary lifespan of roughly 130 years, which modern historians treat cautiously as hagiographical veneration; historians also debate the balance between vocal (jahri) and silent (khafi) dhikr in his circle prior to Bahauddin Naqshband's strict reform.",
+        "historicalEvidence": "Attested through surviving manuscripts of the Risala-yi ʿAzizan, his shrine complex in Kunya-Urgench, and convergent Timurid-era biographical notices by Jami and Fakhr al-Din ʿAli Safi documenting his migration from Ramitan to Khwarazm.",
+        "philosophicalCommentary": "His aphorisms link divine remembrance directly to mindful presence at every breath and humble social invisibility, anticipating the codified eleven Rashahat principles of the Naqshbandiyya.",
+        "traditionalNarrative": "Naqshbandi hagiography celebrates him as Hazrat ʿAzizan, recounting miraculous encounters with Khizr, spiritual correspondence with contemporaries such as Rukn al-Din ʿAlaʾ al-Dawla Simnani, and humble subsistence as a weaver."
+      },
+      "extendedBiography": "Born in Ramitan near Bukhara, Khwaja ʿAli Ramitani—known as Hazrat ʿAzizan and Pir-i Nassaj ('the Master Weaver')—earned his livelihood at the loom while serving as principal successor to Mahmud Anjir Faghnawi. Amid post-Mongol political upheaval in Transoxiana, he migrated to Khwarazm (Kunya-Urgench), establishing an influential Khwajagan circle there until his death around 721/1321.\n\nUnusually among early Khwajagan masters, Ramitani left written Persian instruction, notably the Risala-yi ʿAzizan. Emphasizing inward vigilance, ethical humility, and lawful craft labor alongside disciplined remembrance, he appointed Muhammad Baba Samasi as his chief deputy, securing the silsila leading to Bahauddin Naqshband.",
+      "historicalControversies": "Following Mahmud Anjir Faghnawi's permission for vocal dhikr (dhikr-i ʿalaniyya) to awaken heedless seekers, Ramitani defended conditional vocal remembrance on the basis of prophetic traditions concerning the dying person's final breath—an allowance later re-evaluated when Bahauddin Naqshband restored strict silent dhikr. Epistolary exchanges attributed to him and ʿAlaʾ al-Dawla Simnani also reflect fourteenth-century debates over method and lineage practice.",
+      "majorTeachings": [
+        "Continuous presence of the heart so that every breath functions as a conscious final breath in divine remembrance.",
+        "Integration of lawful manual craft (kasb-i halal) with inward detachment from worldly status and ostentation.",
+        "Pedagogical flexibility in dhikr combined with strict inner vigilance and service to spiritual companions."
+      ],
+      "manuscriptsTextualHeritage": "Manuscript copies of the Risala-yi ʿAzizan (along with scattered Persian quatrains and epistles attributed to him, including correspondence with ʿAlaʾ al-Dawla Simnani) survive in Tashkent, Istanbul, and Iranian collections, and were edited in modern Persian scholarship alongside extensive citations in Fakhr al-Din ʿAli Safi's Rashahat ʿayn al-hayat.",
+      "philosophicalContributions": [
+        "Articulated an ethics of everyday labor in which external economic activity masks unbroken interior contemplation (khalwat dar anjuman).",
+        "Clarified the epistemological priority of heart-presence (hudur-i qalb) over outward ascetic display in early Khwajagan thought."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAli Ramitani, Risala-yi ʿAzizan (Persian mystical treatise preserved in Central Asian and Anatolian manuscript codices)",
+          "note": "Primary doctrinal composition attributed directly to Hazrat ʿAzizan.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-uns min hadarat al-quds (comp. 883/1478)",
+          "note": "Contains early Timurid biographical notice and sayings of Khwaja ʿAli Ramitani.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Fakhr al-Din ʿAli Safi Kashifi, Rashahat ʿayn al-hayat (comp. 909/1503–04)",
+          "note": "Detailed Khwajagan-Naqshbandi hagiographical account of his life in Ramitan and Khwarazm, disciples, and death date variants.",
+          "sourceType": "Hagiographical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hamid Algar",
+          "publication": "Islamic Studies 15/2 (1976), and EI2 / Encyclopaedia Iranica entries on early Naqshbandiyya",
+          "title": "The Naqshbandi Order: A Preliminary Survey of Its History and Significance",
+          "year": "1976"
+        },
+        {
+          "author": "Jürgen Paul",
+          "publication": "Franz Steiner Verlag, Stuttgart",
+          "title": "Doctrine and Organization: The Khwajagan/Naqshbandiya in the First Generation after Baha'uddin",
+          "year": "1998"
+        },
+        {
+          "author": "Dina Le Gall",
+          "publication": "State University of New York Press",
+          "title": "A Culture of Sufism: Naqshbandis in the Ottoman World, 1450–1700",
+          "year": "2005"
+        }
+      ],
+      "spiritualPractices": [
+        "Mindful breathing and continuous interior remembrance while engaged in weaving and daily toil.",
+        "Conditional pedagogical practice of vocal dhikr alongside foundational Khwajagan silent heart-remembrance."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Khwaja Mahmud Anjir Faghnawi",
+          "relationship": "Initiating Khwajagan master and predecessor in Bukhara",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Khaliq Ghijduwani -> ʿArif Riwgari -> Mahmud Anjir Faghnawi -> ʿAli Ramitani -> Muhammad Baba Samasi",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Khwajagan / Golden Chain (Silsilat al-Dhahab)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Hazrat ʿAzizan / Pir-i Nassaj",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Central fourteenth-century master who expanded the Bukharan Khwajagan into Khwarazm and authored Risala-yi ʿAzizan.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "khwajagan"
+      },
+      {
+        "affiliationNote": "Venerated as a link in the pre-Bahauddin Naqshbandi Golden Chain (Silsilat al-Dhahab).",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Khwaja ʿAli Ramitani (Hazrat ʿAzizan)",
+    "originalScriptName": "خواجه علی رامیتنی (حضرت عزیزان)",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "ʿAli Ramitani, Risala-yi ʿAzizan (Persian treatise)",
+      "Fakhr al-Din ʿAli Safi, Rashahat ʿayn al-hayat",
+      "ʿAbd al-Rahman Jami, Nafahat al-uns min hadarat al-quds"
+    ],
+    "regionSlug": "bukhara",
+    "residenceCenters": [
+      "Ramitan (Bukhara Oasis)",
+      "Bukhara",
+      "Kunya-Urgench (Khwarazm)"
+    ],
+    "shortSummary": "Central Asian Khwajagan master, artisan weaver, and author of Risala-yi ʿAzizan in Bukhara and Khwarazm.",
+    "slug": "ali-ramitani",
+    "teachingCenters": [
+      "Ramitan (Bukhara Oasis)",
+      "Kunya-Urgench (Khwarazm)"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "silsila-lineage-transmission",
+      "qalb-spiritual-heart",
+      "suhbah-spiritual-companionship",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Initiated by Khwaja Mahmud Anjir Faghnawi in the Bukharan Khwajagan lineage.",
+      "Trained Khwaja Muhammad Baba Samasi, bridging early Khwajagan and Bahauddin Naqshband."
+    ],
+    "transmissionRoleLabel": "Khwajagan Master Weaver & Pre-Naqshbandi Silsila Custodian",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Baba Samasi",
+      "Khwaja Muhammad Samasi",
+      "Hazrat Baba Samasi"
+    ],
+    "archiveId": "SSC-MPA-0272",
+    "biography": "Khwaja Muhammad Baba Samasi was a fourteenth-century Khwajagan shaykh near Bukhara who succeeded ʿAli Ramitani, spiritually adopted the infant Bahauddin Naqshband, and entrusted his training to Amir Kulal.",
+    "birthPlace": "Samas (near Ramitan), Bukhara Oasis (modern Uzbekistan)",
+    "birthYear": 1259,
+    "birthYearApprox": true,
+    "burialLocation": "Samas, Romitan District, Bukhara Province (modern Uzbekistan)",
+    "chronologyNote": "Death date generally recorded as 10 Jumada II 755 AH / 1354 CE in Rashahat ʿayn al-hayat (with minor manuscript variants around 740/1340); birth c. 1259 CE is approximate.",
+    "civilizationalImpacts": [
+      "Re-centered Khwajagan leadership in the Bukhara oasis after ʿAli Ramitani's tenure in Khwarazm.",
+      "Cultivated rural artisan and agrarian Sufi networks around Samas, Ramitan, and Qasr-i Hinduvan.",
+      "Forged the direct pedagogical bridge between the early Khwajagan and the classical Naqshbandiyya."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1354,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Nazar bar qadam (vigilant attention to one's step)",
+      "Tawajjuh (focused spiritual orientation of heart)",
+      "Suhbah and adab (disciplined master-disciple bond)",
+      "Firasah (intuitive spiritual discernment)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By returning from Khwarazm to Samas and nurturing a tightly knit rural network of Bukharan deputies—above all Sayyid Amir Kulal and the young Bahauddin Naqshband—Samasi anchored the organizational nucleus from which the transregional Naqshbandi order emerged in late fourteenth-century Transoxiana.",
+      "contemporaryRelevance": "His mausoleum and garden complex at Samas near Bukhara remain an active pilgrimage site within Uzbekistan's sacred geography, while historians study his circle to understand pre-institutional master-disciple succession in Chaghatayid Central Asia.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Sayyid Amir Kulal",
+          "relationship": "Principal successor (khalifa) entrusted with training Bahauddin Naqshband",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Bahaʾ al-Din Naqshband",
+          "relationship": "Spiritually adopted as an infant and blessed in youth prior to formal training under Amir Kulal",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Khwaja Mahmud Samasi & Maulana Danismand ʿAli",
+          "relationship": "Senior deputies among Baba Samasi's four attested khalifas in Bukhara",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Minor chronological discrepancies exist in later Persian manuals regarding his death year (740/1340 vs. 755/1354 CE), though 755/1354 aligns better with early anecdotes of young Bahauddin Naqshband (b. 718/1318) receiving Samasi's blessing at the time of Naqshband's marriage.",
+        "historicalEvidence": "Documented very early in Salah ibn Mubarak Bukhari's Anis al-talibin (composed within a generation of Bahauddin Naqshband's death in 1389), reporting firsthand recollections by Naqshband of his youthful encounters with Baba Samasi, alongside Samasi's preserved tomb in Samas.",
+        "philosophicalCommentary": "Represents the classic Khwajagan paradigm of transmission without written texts, wherein spiritual realization is conveyed through face-to-face companionship (suhbah), silent heart-focus (tawajjuh), and agrarian modesty.",
+        "traditionalNarrative": "Celebrated in Naqshbandi memory for repeatedly pausing at Qasr-i Hinduvan ('Castle of the Hindus') to declare that he perceived the fragrance of a great spiritual hero soon to be born there—renaming the village Qasr-i ʿArifan ('Castle of the Gnostics') upon Bahauddin Naqshband's birth."
+      },
+      "extendedBiography": "Born in the village of Samas near Ramitan in the Bukhara oasis, Khwaja Muhammad Baba Samasi cultivated smallholdings while studying under Khwaja ʿAli Ramitani. Accompanying his master to Khwarazm, he was designated principal successor upon Ramitani's death and subsequently returned to Samas, restoring the institutional center of the Khwajagan lineage to rural Bukhara until his passing in 755/1354.\n\nLeaving no authored treatises, Samasi transmitted Khwajagan contemplative discipline orally through suhbah to four principal deputies, foremost among them Sayyid Amir Kulal. Passing repeatedly through Qasr-i Hinduvan (later Qasr-i ʿArifan), he famously recognized and spiritually adopted the newborn Bahauddin Naqshband, charging Amir Kulal with his formal initiation and formation.",
+      "historicalControversies": "Like his immediate predecessors Faghnawi and Ramitani, Samasi presided over a transitional Bukharan Khwajagan milieu in which vocal remembrance (dhikr-i jahri) was still practiced in communal gatherings—a practice that his spiritual grandson Bahauddin Naqshband subsequently declined to join in Amir Kulal's circle in favor of Ghijduwani's strict silent dhikr.",
+      "majorTeachings": [
+        "Primacy of direct spiritual companionship (suhbah) and reverent etiquette (adab) as the vehicle of inward transformation.",
+        "Humble agrarian self-sufficiency and avoidance of ostentatious institutional patronage.",
+        "Watchful preservation of inward spiritual states through vigilant humility and service to seekers."
+      ],
+      "manuscriptsTextualHeritage": "Baba Samasi left no written works; his oral teachings, biographical episodes, and succession directives were recorded within decades of his lifetime in Salah ibn Mubarak Bukhari's Anis al-talibin and Muhammad Parsa's treatises, and later codified in Jami's Nafahat al-uns and Safi's Rashahat ʿayn al-hayat.",
+      "philosophicalContributions": [
+        "Exemplified pre-literary charismatic discernment (firasah) and spiritual adoption (qabul-i farzandi) as mechanisms of lineage continuity in Central Asian Sufism.",
+        "Reinforced the Khwajagan ethic integrating rural agricultural labor with uninterrupted interior orientation toward God (tawajjuh)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Salah ibn Mubarak Bukhari, Anis al-talibin wa ʿuddat al-salikin (comp. c. 785–791/1383–1389)",
+          "note": "Earliest biographical source preserving Bahauddin Naqshband's own recollections of Baba Samasi's adoption and blessings.",
+          "sourceType": "Early Hagiographical Malfuzat/Biography"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-uns min hadarat al-quds (comp. 883/1478)",
+          "note": "Concise Timurid biographical entry situating Baba Samasi between Ramitani and Amir Kulal.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Fakhr al-Din ʿAli Safi Kashifi, Rashahat ʿayn al-hayat (comp. 909/1503–04)",
+          "note": "Standard Naqshbandi chronicle detailing Samasi's succession in Khwarazm, his four khalifas, and his death in 755/1354.",
+          "sourceType": "Hagiographical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jürgen Paul",
+          "publication": "Franz Steiner Verlag, Stuttgart",
+          "title": "Die politische und soziale Bedeutung der Naqšbandiyya in Mittelasien im 15. Jahrhundert",
+          "year": "1991"
+        },
+        {
+          "author": "Itzchak Weismann",
+          "publication": "Routledge, London & New York",
+          "title": "The Naqshbandiyya: Orthodoxy and Activism in a Worldwide Sufi Tradition",
+          "year": "2007"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Nakshbandiyya / Bahaʾ al-Din Nakshband",
+          "year": "1993"
+        }
+      ],
+      "spiritualPractices": [
+        "Focused heart-to-heart spiritual transmission (tawajjuh) within small rural gatherings of disciples.",
+        "Communal companionship (suhbah) paired with remembrance and strict observance of Prophetic sunna."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Khwaja ʿAli Ramitani (Hazrat ʿAzizan)",
+          "relationship": "Initiating Khwajagan master whom Samasi served in Bukhara and Khwarazm",
+          "slug": "ali-ramitani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mahmud Anjir Faghnawi -> ʿAli Ramitani -> Muhammad Baba Samasi -> Sayyid Amir Kulal -> Bahaʾ al-Din Naqshband",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khwajagan / Naqshbandiyya Golden Chain"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Hazrat Khwaja Baba Samasi",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Returned the principal Khwajagan seat from Khwarazm to the Bukhara oasis and trained Sayyid Amir Kulal.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "khwajagan"
+      },
+      {
+        "affiliationNote": "Venerated in the Naqshbandi Golden Chain as the master who spiritually adopted infant Bahauddin Naqshband.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Khwaja Muhammad Baba Samasi",
+    "originalScriptName": "خواجه محمد بابای سماسی",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Salah ibn Mubarak Bukhari, Anis al-talibin wa ʿuddat al-salikin",
+      "Fakhr al-Din ʿAli Safi, Rashahat ʿayn al-hayat",
+      "ʿAbd al-Rahman Jami, Nafahat al-uns min hadarat al-quds"
+    ],
+    "regionSlug": "bukhara",
+    "residenceCenters": [
+      "Samas (Bukhara Oasis)",
+      "Kunya-Urgench (Khwarazm)"
+    ],
+    "shortSummary": "Bukharan Khwajagan master of Samas who trained Amir Kulal and foresaw the spiritual destiny of Bahauddin Naqshband.",
+    "slug": "muhammad-baba-samasi",
+    "teachingCenters": [
+      "Samas (Bukhara Oasis)",
+      "Ramitan & Qasr-i ʿArifan (Bukhara Oasis)"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "suhbah-spiritual-companionship",
+      "spiritual-authority-shaykhhood",
+      "adab-spiritual-etiquette",
+      "contemplation-dhikr"
+    ],
+    "transmissionNotes": [
+      "Appointed principal khalifa by Khwaja ʿAli Ramitani prior to the latter's death in Khwarazm.",
+      "Spiritually adopted Bahauddin Naqshband and entrusted his training to Sayyid Amir Kulal."
+    ],
+    "transmissionRoleLabel": "Bukharan Khwajagan Shaykh & Spiritual Godfather of Bahauddin Naqshband",
+    "verificationStatus": "verified"
+  }
+]

@@ -1,0 +1,1007 @@
+[
+  {
+    "alternateNames": [
+      "Jamal al-Din al-Kumukhi",
+      "Jamaluddin al-Ghazi-Ghumuqi al-Daghistani",
+      "Sayyid Jamal al-Din Kazikumukhsky"
+    ],
+    "archiveId": "SSC-MPA-0408",
+    "biography": "Sayyid Jamal al-Din al-Ghazi-Ghumuqi was a premier Khalidi-Naqshbandi shaykh of nineteenth-century Dagestan who prioritized inward moral purification over militant politics before emigrating to Istanbul.",
+    "birthPlace": "Kumukh, Dagestan",
+    "birthYear": 1788,
+    "birthYearApprox": false,
+    "burialLocation": "Karacaahmet Cemetery, Üsküdar, Istanbul",
+    "chronologyNote": "1788–1866 CE (1202–1283 AH)",
+    "civilizationalImpacts": [
+      "Codified Caucasian Naqshbandi ritual etiquette in al-Adab al-Mardiyya, printed and studied across Dagestan.",
+      "Preserved non-militant contemplative pedagogy alongside the political crises of the Caucasian Imamate."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1866,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Adab of spiritual companionship (suhbah)",
+      "Silent recollection of the heart (dhikr khafi)",
+      "Contemplative bond with the master (rabita)",
+      "Primacy of inward purification (tazkiya)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Sufi Manual on Etiquette and Method",
+          "note": "Completed in Arabic and printed in Temir-Khan-Shura (1905, 1908); remains a foundational Dagestani Khalidi manual.",
+          "originalTitle": "الآداب المرضية في الطريقة النقشبندية",
+          "title": "Al-Adab al-Mardiyya fi al-Tariqa al-Naqshbandiyya"
+        }
+      ],
+      "civilizationalInfluence": "Through al-Adab al-Mardiyya and his circle of disciples, Sayyid Jamal al-Din established the normative liturgical and ethical architecture of Khalidi-Naqshbandi practice in Dagestan, ensuring the survival of disciplined contemplative Sufism beyond the military defeat of the Caucasian Imamate.",
+      "contemporaryRelevance": "His distinction between inner spiritual purification (tazkiya) and political violence remains central to academic historiography of Caucasian Islam and contemporary Dagestani Naqshbandi pedagogy.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary Biographical & Epistolary Record",
+          "name": "Abd al-Rahman al-Sughuri",
+          "relationship": "Senior Khalidi khalifa who continued his teaching lineage in Dagestan",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical Chronicle & Family Record",
+          "name": "Imam Shamil of Gimry",
+          "relationship": "Disciple in tariqa discipline and son-in-law",
+          "slug": "imam-shamil-dagestani"
+        },
+        {
+          "evidenceType": "Dagestani Tabaqat Literature",
+          "name": "Mamadibir al-Rochi",
+          "relationship": "Authorized Khalidi deputy in Avaria",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Nineteenth-century Russian colonial writers grouped him under militant 'Muridism,' whereas Arabic primary texts by his son Abd al-Rahman and modern historians demonstrate his consistent opposition to conflating tariqa guidance with armed warfare.",
+        "historicalEvidence": "Attested through his extant Arabic manual al-Adab al-Mardiyya, correspondence with Imam Shamil, the memoir of his son Abd al-Rahman al-Ghazi-Ghumuqi, Ottoman muhajir records, and his inscribed tomb in Karacaahmet Cemetery, Istanbul.",
+        "philosophicalCommentary": "His manual adapts Mawlana Khalid al-Baghdadi's silent dhikr, rabita, and khatm-i khwajagan rules to Shafi'i legal scrupulousness in mountain Dagestan.",
+        "traditionalNarrative": "Revered in Dagestani tabaqat as a Husayni sayyid of luminous humility whose counsel tempered the severity of wartime rulers and safeguarded the prophetic etiquette of the path."
+      },
+      "extendedBiography": "Born in Kumukh in central Dagestan, Sayyid Jamal al-Din mastered Shafi'i jurisprudence and Arabic sciences before leaving service under Aslan Khan for ascetic life. He received Khalidi-Naqshbandi initiation from Muhammad al-Yaraghi, through whom Isma'il al-Kurdamiri's Shirvani transmission entered the Northeast Caucasus.\n\nWhile advising Imam Shamil—who married his daughter Zahida—Jamal al-Din prioritized inward moral rectification (tazkiya), silent dhikr, and strict legal observance over armed militancy. His treatise al-Adab al-Mardiyya became the standard manual of Dagestani Khalidi practice. After the Imamate fell, he emigrated to Ottoman Istanbul in 1861, dying there in 1866 with burial at Karacaahmet Cemetery.",
+      "historicalControversies": "Tensions periodically arose between Jamal al-Din's insistence that tariqa masters refrain from temporal warfare and Ghazi Muhammad's and Shamil's mobilization for armed resistance, though mutual reverence preserved unity.",
+      "majorTeachings": [
+        "Strict subordination of mystical states to Shafi'i legal observance and prophetic sunna.",
+        "Primacy of inward struggle against egoic pride (jihad al-nafs) over political power.",
+        "Structured etiquette linking disciple, master, and brethren in spiritual companionship."
+      ],
+      "manuscriptsTextualHeritage": "Manuscript copies of al-Adab al-Mardiyya circulated widely across Dagestani madrasas before early twentieth-century lithograph printings at Mavraev's press in Temir-Khan-Shura, preserved today in the Institute of History, Archaeology and Ethnography in Makhachkala.",
+      "philosophicalContributions": [
+        "Systematized Khalidi-Naqshbandi psychology of subtle centers (lata'if) and rabita in clear Arabic prose accessible to Caucasian jurists.",
+        "Articulated an ethical separation of contemplative authority (irshad) from coercive political rule (imama)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Jamal al-Din al-Ghazi-Ghumuqi, al-Adab al-Mardiyya fi al-Tariqa al-Naqshbandiyya (Temir-Khan-Shura: Matba'at Muhammad Mirza Mavraev, 1905).",
+          "note": "Authoritative Arabic handbook on Naqshbandi dhikr, rabita, and khatm.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "Abd al-Rahman al-Ghazi-Ghumuqi, Kitab al-Tadhkira fi Bayan Ahwal Dagestan wa-Shishani (composed 1869 in Kaluga/Tiflis).",
+          "note": "Eyewitness historical memoir written by Jamal al-Din's son and Shamil's son-in-law.",
+          "sourceType": "Biographical Chronicle"
+        },
+        {
+          "citation": "Shu'ayb b. Idris al-Bagini, Tabaqat al-Khwajagan al-Naqshbandiyya wa-Sadat al-Mashayikh al-Khalidiyya al-Mahmudiyya (Damascus, 1996).",
+          "note": "Classical Dagestani Arabic biographical compendium of Naqshbandi masters.",
+          "sourceType": "Tabaqat Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Michael Kemper",
+          "publication": "Brill",
+          "title": "Herrschaft, Recht und Islam in Daghestan: Von den Khanaten und Gemeindebünden zum ğihād-Staat",
+          "year": "2005"
+        },
+        {
+          "author": "Moshe Gammer",
+          "publication": "Frank Cass",
+          "title": "Muslim Resistance to the Tsar: Shamil and the Conquest of Chechnia and Daghestan",
+          "year": "1994"
+        },
+        {
+          "author": "Anna Zelkina",
+          "publication": "Hurst & Company",
+          "title": "In Quest for God and Freedom: The Sufi Response to the Russian Advance in the North Caucasus",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent heart remembrance (dhikr al-qalb) paired with breath awareness (wuquf adadi).",
+        "Communal Khatm al-Khwajagan recitation and contemplative heart-focus (rabita) upon the initiating master."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Attested Ijaza & Tabaqat Consensus",
+          "name": "Muhammad al-Yaraghi",
+          "relationship": "Primary initiating master in the Khalidi-Naqshbandi order",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mawlana Khalid al-Baghdadi → Isma'il al-Kurdamiri → Khass Muhammad al-Shirwani → Muhammad al-Yaraghi → Sayyid Jamal al-Din al-Ghazi-Ghumuqi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khalidi-Naqshbandiyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Al-Sayyid al-Shaykh",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal Dagestani codifier of Naqshbandi contemplative etiquette.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Direct Caucasian link via Muhammad al-Yaraghi and Isma'il al-Kurdamiri to Khalid al-Baghdadi.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "khalidiyya"
+      }
+    ],
+    "name": "Sayyid Jamal al-Din al-Ghazi-Ghumuqi",
+    "originalScriptName": "السيد جمال الدين الغازيغموقي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Al-Adab al-Mardiyya fi al-Tariqa al-Naqshbandiyya",
+      "Abd al-Rahman al-Ghazi-Ghumuqi, Kitab al-Tadhkira",
+      "Shu'ayb al-Bagini, Tabaqat al-Khwajagan al-Naqshbandiyya"
+    ],
+    "regionSlug": "caucasus",
+    "residenceCenters": [
+      "Kumukh",
+      "Tsudakhar",
+      "Istanbul"
+    ],
+    "shortSummary": "Dagestani Khalidi-Naqshbandi master whose treatise al-Adab al-Mardiyya codified contemplative adab in the Caucasus.",
+    "slug": "jamaluddin-ghazi-ghumuki",
+    "teachingCenters": [
+      "Kumukh",
+      "Istanbul"
+    ],
+    "themes": [
+      "adab-spiritual-etiquette",
+      "tazkiyah-purification",
+      "contemplation-dhikr",
+      "suhbah-spiritual-companionship",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Khalidi-Naqshbandiyya by Shaykh Muhammad al-Yaraghi in Dagestan.",
+      "Trained both Imam Shamil and Abd al-Rahman al-Sughuri in Naqshbandi contemplative adab."
+    ],
+    "transmissionRoleLabel": "Caucasian Khalidi-Naqshbandi Master & Codifier of Adab",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Kunta-Hajji ibn Kishi al-Ilskhani",
+      "Shaykh Kunta-Khadzhi Kishiev",
+      "Eliskhan-Yurtlu Kunta-Hajji"
+    ],
+    "archiveId": "SSC-MPA-0409",
+    "biography": "Shaykh Kunta-Hajji Kishiev introduced a popular Qadiri movement in Chechnya centered on pacifism, mutual aid for widows and orphans, and vocal circular dhikr before his Tsarist exile to Ustyuzhna.",
+    "birthPlace": "Melchkhi / Ilskhan-Yurt, Chechnya",
+    "birthYear": 1830,
+    "birthYearApprox": true,
+    "burialLocation": "Ustyuzhna, Novgorod Governorate (now Vologda Oblast, Russia)",
+    "chronologyNote": "c. 1830–1867 CE; exiled to Ustyuzhna in 1864",
+    "civilizationalImpacts": [
+      "Established the Qadiriya across Chechnya and Ingushetia as an enduring framework of social resilience.",
+      "Formulated an ethic of nonviolent spiritual survival that preserved Chechen communal life after 1859."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1867,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Vocal circular remembrance (dhikr jahri)",
+      "Principled nonviolence and patient endurance",
+      "Communal solidarity with orphans and the poor"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Kunta-Hajji's Qadiri brotherhood (known locally as Zikrists or Haji-Murids) reshaped the religious landscape of Chechnya, Ingushetia, and northern Dagestan, sustaining communal cohesion through Tsarist rule and twentieth-century Soviet deportations.",
+      "contemporaryRelevance": "His teachings on nonviolent moral endurance, fraternal aid, and communal vocal dhikr remain foundational to Qadiri religious identity across the contemporary Northeast Caucasus.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Archival & Oral-Biographical Consensus",
+          "name": "Bammat-Giray-Hajji Mitaev",
+          "relationship": "Authorized deputy (wakil) who founded the Bammat-Giray-Hajji Qadiri branch in Avtury",
+          "slug": null
+        },
+        {
+          "evidenceType": "Archival & Hagiographical Record",
+          "name": "Batal-Hajji Belkhoroev",
+          "relationship": "Ingush disciple and leader of the Batal-Hajji Qadiri branch",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary Manuscript Compiler",
+          "name": "Abd al-Salam Tutuev",
+          "relationship": "Disciple who recorded Kunta-Hajji's Arabic discourses and maxims",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Birth year varies in sources between c. 1812 and c. 1830; Tsarist intelligence suspected him of preparing a secret uprising, whereas his recorded sermons and letters consistently forbade taking up arms.",
+        "historicalEvidence": "Documented in Russian military administration files from Vladikavkaz and Tiflis (1863–1867), police surveillance records in Ustyuzhna verifying his death on May 19, 1867, his surviving Arabic letters from exile, and Abd al-Salam Tutuev's manuscript compilation.",
+        "philosophicalCommentary": "Kunta-Hajji reframed renunciation of armed struggle not as capitulation, but as preservation of inner faith and community survival when warfare threatened biological and moral annihilation.",
+        "traditionalNarrative": "Popular Chechen and Ingush hagiography venerates him as a compassionate Hidden Saint (ustaz) whose return was long awaited by grieving followers refused knowledge of his northern grave."
+      },
+      "extendedBiography": "Raised in Ilskhan-Yurt in Chechnya during the Caucasian War, Kunta-Hajji Kishiev traveled on pilgrimage to Mecca and visited Qadiri circles in Baghdad, returning permanently around 1861. Seeing Chechen society devastated by decades of conflict, he rejected armed insurrection and taught inward repentance, ascetic simplicity, and mutual charity toward widows and orphans.\n\nHis followers performed rhythmic vocal and circular remembrance (zikr), rapidly drawing thousands across Chechnya and Ingushetia. Alarmed by his mass following, Tsarist officials arrested him in January 1864—precipitating the Shali protest of his disciples—and exiled him to Ustyuzhna in northern Russia, where he died in custody in May 1867.",
+      "historicalControversies": "Some Naqshbandi jurists initially criticized his loud circular dhikr as a liturgical innovation, while Tsarist commanders misread his rapid popular mobilization as sedition, leading to his arrest and the deadly suppression of unarmed followers at Shali in January 1864.",
+      "majorTeachings": [
+        "Renunciation of bloodshed and patient endurance (sabr) to preserve faith and community after catastrophic war.",
+        "Mandatory fraternal sharing of harvests, livestock, and labor with war widows, orphans, and the destitute.",
+        "Frequent vocal remembrance of God (la ilaha illa Allah) to soften hardened hearts."
+      ],
+      "manuscriptsTextualHeritage": "Kunta-Hajji wrote no formal books; his oral homilies and ethical directives were recorded in Arabic by disciples—chiefly Abd al-Salam Tutuev's Tarikh Kunta-Hajji (Kalimat)—alongside authentic Arabic letters sent from Ustyuzhna prison.",
+      "philosophicalContributions": [
+        "Developed a Sufi ethic of nonviolent communal self-preservation under imperial occupation.",
+        "Democratized contemplative participation through accessible collective vocal dhikr across rural mountain communities."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abd al-Salam Tutuev, Tarikh Kunta-Hajji / Kalimat Kunta-Hajji (nineteenth-century Arabic manuscript copies, Dagestan & Chechnya).",
+          "note": "Earliest disciple compilation of Kunta-Hajji's spiritual counsels and ritual instructions.",
+          "sourceType": "Disciple Compilation"
+        },
+        {
+          "citation": "Arabic exile correspondence of Shaykh Kunta-Hajji from Novgorod and Ustyuzhna (1864–1867), Central State Historical Archive of Georgia, Tbilisi.",
+          "note": "Autograph and dictated letters counseling patience and forbidding violent retaliation.",
+          "sourceType": "Epistolary Archive"
+        },
+        {
+          "citation": "A. P. Ippolitov, 'Uchenie Zikr i ego posledovateli v Chechne i Argunskom okruge,' Sbornik svedenii o kavkazskikh gortsakh 2 (1869): 1–17.",
+          "note": "Contemporary nineteenth-century Russian administrative-ethnographic account of his movement.",
+          "sourceType": "Archival Report"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Michael Kemper & Shamil Shikhaliev",
+          "publication": "Die Welt des Islams 55",
+          "title": "Qadiri and Shadhili Sufism in Daghestan and Chechnya",
+          "year": "2015"
+        },
+        {
+          "author": "Moshe Gammer",
+          "publication": "Hurst & Company",
+          "title": "The Lone Wolf and the Bear: Three Centuries of Chechen Defiance of Russian Rule",
+          "year": "2006"
+        },
+        {
+          "author": "Alexandre Bennigsen & S. Enders Wimbush",
+          "publication": "Hurst & Company",
+          "title": "Mystics and Commissars: Sufism in the Soviet Union",
+          "year": "1985"
+        }
+      ],
+      "spiritualPractices": [
+        "Collective vocal and rhythmic circular remembrance (zikr-i jahr).",
+        "Daily individual recitation of istighfar, salawat, and tahlil combined with almsgiving and communal mutual aid."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Traditional Silsila & Biographical Testimony",
+          "name": "Qadiri Mashayikh of Baghdad",
+          "relationship": "Initiating Qadiri authorities at the shrine precinct of Abd al-Qadir al-Jilani during his pilgrimage",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shaykh Abd al-Qadir al-Jilani → Baghdad Qadiri custodians → Shaykh Kunta-Hajji Kishiev → Caucasian Qadiri branches (Bammat-Giray-Hajji, Batal-Hajji, Chim-Mirza)",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Qadiriyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Al-Shaykh al-Hajj",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Introduced and popularized the Qadiriya across Chechnya, Ingushetia, and northern Dagestan.",
+        "isDisputed": false,
+        "role": "Regional Introducer & Reformer",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Shaykh Kunta-Hajji Kishiev",
+    "originalScriptName": "الشيخ كنتا حاجي كيشييف",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Abd al-Salam Tutuev, Tarikh Kunta-Hajji (Kalimat)",
+      "Exile letters of Kunta-Hajji from Ustyuzhna (1864–1867)",
+      "Russian Imperial Caucasus archival dossiers (1864)"
+    ],
+    "regionSlug": "caucasus",
+    "residenceCenters": [
+      "Ilskhan-Yurt",
+      "Ustyuzhna"
+    ],
+    "shortSummary": "Chechen Qadiri master who preached nonviolence, communal charity, and vocal dhikr amid the devastation of the Caucasian War.",
+    "slug": "kunta-hajji-kishiev",
+    "teachingCenters": [
+      "Ilskhan-Yurt",
+      "Shali"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "social-reform-justice",
+      "asceticism-renunciation",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Received Qadiri initiation during pilgrimage to Baghdad and the Hijaz in the 1850s.",
+      "His movement branched into distinctive Caucasian Qadiri wirds led by his senior deputies."
+    ],
+    "transmissionRoleLabel": "Caucasian Qadiri Master & Nonviolent Spiritual Reformer",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shamil b. Dengaw al-Gimrawi",
+      "Al-Imam Shamil al-Daghistani",
+      "Şeyh Şamil"
+    ],
+    "archiveId": "SSC-MPA-0410",
+    "biography": "Trained in Shafi'i law and Khalidi-Naqshbandi discipline under Jamal al-Din al-Ghazi-Ghumuqi, Imam Shamil led Caucasian resistance for twenty-five years before his final contemplative years in Medina.",
+    "birthPlace": "Gimry, Dagestan",
+    "birthYear": 1797,
+    "birthYearApprox": false,
+    "burialLocation": "Jannat al-Baqi, Medina",
+    "chronologyNote": "1797–1871 CE (1212–1287 AH); third Imam of Dagestan and Chechnya (1834–1859)",
+    "civilizationalImpacts": [
+      "Unified diverse Dagestani and Chechen mountain communities through Shafi'i legal institutions.",
+      "Became an enduring transregional symbol of ethical resilience across the Ottoman and Arab worlds."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1871,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Integration of Sharia governance and adab",
+      "Moral discipline of the struggling soul (jihad)",
+      "Deference to the spiritual master (murshid)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Shamil reshaped Northeast Caucasian legal culture by institutionalizing Shafi'i courts over customary adat codes, while his dignified exile in Russia and final pilgrimage through Istanbul, Cairo, Mecca, and Medina elevated him into a pan-Islamic figure of piety and moral fortitude.",
+      "contemporaryRelevance": "Modern scholarship examines Shamil's career to clarify the precise boundary between Khalidi-Naqshbandi spiritual authority and Sharia-based political leadership in nineteenth-century anti-colonial movements.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical Chronicle & Family Record",
+          "name": "Ghazi Muhammad (Kazi-Magoma) b. Shamil",
+          "relationship": "Son and companion trained under Shamil's legal-ethical supervision",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary Court Chronicle",
+          "name": "Muhammad Tahir al-Qarakhi",
+          "relationship": "Court secretary, jurist, and Arabic chronicler of Shamil's governance and teachings",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Russian imperial literature portrayed Shamil as a reigning Sufi 'Muridist' grand master, whereas Arabic Dagestani sources edited by Michael Kemper prove that Shamil never acted as an initiating tariqa shaykh, governing instead through Sharia jurisprudence while acknowledging Jamal al-Din as his murshid.",
+        "historicalEvidence": "Extensively documented through Arabic state correspondence, the Nizam legal code, Muhammad Tahir al-Qarakhi's chronicle dictated with Shamil's participation, Russian captivity records in Kaluga, and Hijazi burial records in Medina (1871).",
+        "philosophicalCommentary": "His trajectory from active legal-military stewardship in Dagestan to quiet contemplative preparation for death in Kaluga and Medina reflects classical Naqshbandi balance between outward duty and inward detachment.",
+        "traditionalNarrative": "Across Caucasian, Ottoman, and Arab memory, Shamil is celebrated as the warrior-scholar of the mountains whose miraculous survival at Gimry in 1832 marked his providential vocation and whose burial in al-Baqi sealed a life of devotion."
+      },
+      "extendedBiography": "Born in the Avar village of Gimry, Shamil mastered Arabic sciences and Shafi'i law under Sa'id al-Harakani before entering the Khalidi-Naqshbandi circle of Muhammad al-Yaraghi and Sayyid Jamal al-Din al-Ghazi-Ghumuqi. Elected third Imam of Dagestan and Chechnya in 1834, he established Sharia courts and administrative ordinances (nizam) to supersede customary mountain feuds.\n\nRecent scholarship shows that Shamil governed primarily as a legal-political Imam while deferring in mystical authority to his shaykh Jamal al-Din. After surrendering at Gunib in 1859, he lived in honorable exile in Kaluga until permitted to perform Hajj in 1869; welcomed across Istanbul and Mecca, he died in Medina in 1871 and was buried in Jannat al-Baqi.",
+      "historicalControversies": "Debates surrounded both his stern enforcement of Sharia ordinances over local adat elders during wartime and his pragmatic decision at Gunib in 1859 to end further bloodshed by negotiating surrender, a choice defended by Jamal al-Din.",
+      "majorTeachings": [
+        "Replacement of clan vengeance and customary adat feuds with impartial Shafi'i legal adjudication.",
+        "Personal ascetic austerity, regular vigil prayer, and moral accountability in public leadership.",
+        "Respectful separation between the political office of Imam and the initiatic office of Sufi murshid."
+      ],
+      "manuscriptsTextualHeritage": "Shamil authored no standalone mystical treatise; his Arabic textual legacy comprises hundreds of chancery letters, his codified Nizam administrative ordinances, and oral recollections recorded by Muhammad Tahir al-Qarakhi and Abd al-Rahman al-Ghazi-Ghumuqi, preserved in Makhachkala, Tbilisi, and Moscow archives.",
+      "philosophicalContributions": [
+        "Demonstrated a constitutional distinction between Shafi'i public governance (imama) and Khalidi spiritual direction (irshad).",
+        "Codified public administrative ordinances (nizam) harmonizing Islamic legal norms with crisis governance."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad Tahir al-Qarakhi, Bariqat al-Suyuf al-Jabaliyya fi Ba'd al-Ghazawat al-Shamiliyya, ed. A. M. Barabanov & I. Yu. Krachkovsky (Moscow–Leningrad, 1946).",
+          "note": "Principal Arabic chronicle compiled by Shamil's secretary and checked with Shamil in Kaluga.",
+          "sourceType": "Historical Chronicle"
+        },
+        {
+          "citation": "Abd al-Rahman al-Ghazi-Ghumuqi, Kitab al-Tadhkira (1869), Russian trans. Kniga vospominanii sayyida Abdurakhmana (Makhachkala, 1997).",
+          "note": "Detailed firsthand account by Shamil's son-in-law and Jamal al-Din's son.",
+          "sourceType": "Memoir"
+        },
+        {
+          "citation": "Kh. A. Omarov (ed.), 100 pisem Shamilya (Makhachkala: Dagestan Scientific Center RAS, 1997).",
+          "note": "Critical edition of one hundred Arabic letters from Shamil's chancery.",
+          "sourceType": "Epistolary Archive"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Moshe Gammer",
+          "publication": "Frank Cass",
+          "title": "Muslim Resistance to the Tsar: Shamil and the Conquest of Chechnia and Daghestan",
+          "year": "1994"
+        },
+        {
+          "author": "Michael Kemper",
+          "publication": "Die Welt des Islams 42/1",
+          "title": "Khalidiyya Networks in Daghestan and the Question of Jihad",
+          "year": "2002"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "Journal of the Royal Asiatic Society 12/2",
+          "title": "Sufism as an Explanatory Paradigm: The Issue of the Motivations of Sufi Resistance Movements in Western and Russian Scholarship",
+          "year": "2002"
+        }
+      ],
+      "spiritualPractices": [
+        "Naqshbandi silent dhikr, nocturnal tahajjud prayer, and periodic solitary retreat (khalwa) during Ramadan.",
+        "Devotional study of Qur'anic exegesis and prophetic hadith during his final contemplative years in Kaluga and Medina."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary Biographical & Epistolary Record",
+          "name": "Sayyid Jamal al-Din al-Ghazi-Ghumuqi",
+          "relationship": "Initiating Khalidi-Naqshbandi murshid and lifelong spiritual counselor",
+          "slug": "jamaluddin-ghazi-ghumuki"
+        },
+        {
+          "evidenceType": "Dagestani Tabaqat Consensus",
+          "name": "Muhammad al-Yaraghi",
+          "relationship": "Senior Khalidi master who blessed and counseled Shamil's early circle",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mawlana Khalid al-Baghdadi → Isma'il al-Kurdamiri → Muhammad al-Yaraghi → Sayyid Jamal al-Din al-Ghazi-Ghumuqi → Imam Shamil (as initiated disciple)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khalidi-Naqshbandiyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Al-Imam al-Mujahid",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated disciple under Jamal al-Din al-Ghazi-Ghumuqi; did not claim independent shaykhhood.",
+        "isDisputed": false,
+        "role": "Initiated Disciple & Reformer",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Trained within the early Dagestani Khalidi scholarly network, though political role was distinct from irshad.",
+        "isDisputed": true,
+        "role": "Affiliated Reformer",
+        "slug": "khalidiyya"
+      }
+    ],
+    "name": "Imam Shamil of Gimry",
+    "originalScriptName": "الإمام شامل الداغستاني",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Muhammad Tahir al-Qarakhi, Bariqat al-Suyuf al-Jabaliyya",
+      "Abd al-Rahman al-Ghazi-Ghumuqi, Kitab al-Tadhkira",
+      "Arabic Nizam ordinances and letters of Imam Shamil"
+    ],
+    "regionSlug": "caucasus",
+    "residenceCenters": [
+      "Gimry",
+      "Dargo",
+      "Vedeno",
+      "Kaluga",
+      "Medina"
+    ],
+    "shortSummary": "Avar scholar and third Imam of Dagestan and Chechnya trained in Khalidi-Naqshbandi discipline who spent his final days in Medina.",
+    "slug": "imam-shamil-dagestani",
+    "teachingCenters": [
+      "Vedeno",
+      "Kaluga"
+    ],
+    "themes": [
+      "jurisprudence-fiqh",
+      "political-mysticism",
+      "reform-renewal",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Trained in Khalidi-Naqshbandi discipline by Sayyid Jamal al-Din al-Ghazi-Ghumuqi.",
+      "Never claimed independent shaykhhood, deferring in tariqa authority to Jamal al-Din."
+    ],
+    "transmissionRoleLabel": "Khalidi-Trained Caucasian Scholar-Imam & Legal Reformer",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Sayfullah b. Husayn al-Nitsovkrawi al-Ghazi-Ghumuqi",
+      "Khalid Sayfullah Bashlarov",
+      "Sayfulla-Kadi Bashlarov"
+    ],
+    "archiveId": "SSC-MPA-0411",
+    "biography": "Sayfulla-Qadi Bashlarov of Nitsovkra was a Lak physician, jurist, and Sufi master who integrated Volga-Ural Khalidi-Naqshbandi and Shadhili methods to renew contemplative pedagogy in modern Dagestan.",
+    "birthPlace": "Nitsovkra, Dagestan",
+    "birthYear": 1853,
+    "birthYearApprox": false,
+    "burialLocation": "Verkhnee Kazanishche (Upper Kazanishche), Buynaksk District, Dagestan",
+    "chronologyNote": "1853–1919 CE (1269–1337 AH)",
+    "civilizationalImpacts": [
+      "Bridged Volga-Ural and Dagestani scholarly networks through his exile correspondence and teaching.",
+      "Established the dual Naqshbandi-Shadhili transmission that became dominant in modern Dagestan."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1919,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of Naqshbandi and Shadhili suluk",
+      "Graduated pedagogy according to murid capacity",
+      "Heart vigilance (muraqaba) and silent dhikr",
+      "Harmony of prophetic medicine and soul-healing"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Epistolary Sufi Compendium",
+          "note": "Collection of Arabic spiritual letters compiled with his disciple Hasan Hilmi al-Qahi and printed in Damascus as Kanz al-Ma'arif.",
+          "originalTitle": "مكتوبات خالد سيف الله (كنز المعارف)",
+          "title": "Maktubat Khalid Sayfullah (Kanz al-Ma'arif)"
+        }
+      ],
+      "civilizationalInfluence": "By uniting the Volga-Ural Mahmudiyya-Khalidiyya branch with the Shadhiliyya-Madaniyya and Qadiriyya, Bashlarov reconfigured Dagestani Sufism for the twentieth century; the vast majority of surviving Naqshbandi-Shadhili lineages in contemporary Dagestan trace their silsila directly through him and his successor Hasan Hilmi al-Qahi.",
+      "contemporaryRelevance": "His diagnostic approach—comparing the murshid to a skilled physician adapting contemplative remedies to each seeker's psychological constitution—remains active across Dagestan's contemporary Islamic universities and Sufi circles.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Attested Written Ijaza & Published Correspondence",
+          "name": "Hasan Hilmi al-Qahi",
+          "relationship": "Principal successor (khalifa) who preserved and transmitted his Naqshbandi-Shadhili-Qadiri lineage",
+          "slug": null
+        },
+        {
+          "evidenceType": "Dagestani Biographical Record",
+          "name": "Muhammad b. Abd al-Rahman al-Asali",
+          "relationship": "Disciple and scholarly associate in central Dagestan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Disputes persisted in twentieth-century Dagestan between rival Khalidi branches (the Mahmudiyya line via Bashlarov vs. the Sughuriyya line) over whether rabita and vocal Shadhili litanies could be combined with Naqshbandi silent method.",
+        "historicalEvidence": "Verified through his Arabic epistles (Maktubat Khalid Sayfullah), Russian administrative records of his exile to Saratov and service as qadi in Temir-Khan-Shura, medical notebooks, and the extensive Arabic works of his khalifa Hasan Hilmi al-Qahi.",
+        "philosophicalCommentary": "Drawing on his medical profession, Bashlarov argued that modern seekers distracted by worldly anxieties often benefited from vocal Shadhili dhikr to awaken the heart before advancing to subtle Naqshbandi muraqaba.",
+        "traditionalNarrative": "Venerated in Dagestan as both healer of bodies and physician of hearts who bore his spiritual surname 'Khalid Sayfullah' from his Volga master Muhammad Dhakir al-Chistawi."
+      },
+      "extendedBiography": "Born in Nitsovkra in central Dagestan, Sayfulla-Qadi Bashlarov mastered Shafi'i law and classical medicine alongside Arabic, Russian, and Turkish. Exiled by Tsarist authorities to Saratov and Astrakhan, he entered Volga-Ural scholarly circles and received Khalidi-Naqshbandi authorization from the Tatar master Muhammad Dhakir al-Chistawi.\n\nAlso holding Shadhili-Madani authorization through Salih al-Ismaili and Qadiri ijaza, Bashlarov adapted suluk to each disciple's temperament, pairing accessible Shadhili litanies with advanced Naqshbandi silent contemplation. Serving in Temir-Khan-Shura until his death in 1919, he authored Maktubat Khalid Sayfullah and transmitted his dual Naqshbandi-Shadhili lineage to Hasan Hilmi al-Qahi.",
+      "historicalControversies": "Engaged in scholarly polemics with partisans of narrower single-order exclusivity in Dagestan, defending multiple tariqa affiliations and the pedagogical pairing of Shadhili and Naqshbandi exercises through classical hadith and Sufi precedents.",
+      "majorTeachings": [
+        "Individualized spiritual prescription matching Shadhili or Naqshbandi litanies to the seeker's spiritual readiness.",
+        "Integration of medical science, Shafi'i jurisprudence, and inward heart-vigilance (muraqaba).",
+        "Mutual respect among authentic Sufi orders as complementary therapies leading to one divine reality."
+      ],
+      "manuscriptsTextualHeritage": "Bashlarov's Arabic letters, ijazas, and medical notes survived Soviet anti-religious campaigns in private Dagestani collections assembled by Hasan Hilmi al-Qahi's circle and were published in Damascus in the late twentieth century.",
+      "philosophicalContributions": [
+        "Articulated a therapeutic model of multi-tariqa pedagogy grounded in classical humoral and spiritual psychology.",
+        "Synthesized Volga-Ural Tatar Khalidi reformism with Caucasian Shafi'i scholasticism and Shadhili devotion."
+      ],
+      "primarySources": [
+        {
+          "citation": "Sayfullah-Qadi Bashlarov, Maktubat Khalid Sayfullah / Kanz al-Ma'arif fi Maktubat Sayfullah al-Qadi, compiled by Hasan Hilmi al-Qahi (Damascus, 1998).",
+          "note": "Primary Arabic epistolary collection detailing his doctrinal synthesis and spiritual method.",
+          "sourceType": "Authored Letters"
+        },
+        {
+          "citation": "Hasan Hilmi al-Qahi, Siraj al-Sa'ada fi Siyar Sadat al-Naqshbandiyya wa-l-Shadhiliyya (Damascus, 1996).",
+          "note": "Authoritative Arabic biographical record of Bashlarov and his teachers by his foremost successor.",
+          "sourceType": "Tabaqat Biography"
+        },
+        {
+          "citation": "Shu'ayb b. Idris al-Bagini, Tabaqat al-Khwajagan al-Naqshbandiyya wa-Sadat al-Mashayikh al-Khalidiyya al-Mahmudiyya (Damascus, 1996).",
+          "note": "Documents the Mahmudiyya-Khalidiyya silsila connecting the Caucasus and Volga-Ural region.",
+          "sourceType": "Tabaqat Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Shamil Shikhaliev & Michael Kemper",
+          "publication": "Die Welt des Islams 55",
+          "title": "Qadiri and Shadhili Sufism in Daghestan and Chechnya",
+          "year": "2015"
+        },
+        {
+          "author": "Shamil Shikhaliev",
+          "publication": "Routledge",
+          "title": "Sufi Practices and Muslim Networks in Twentieth-Century Daghestan (in Allah's Kolkhoz)",
+          "year": "2010"
+        },
+        {
+          "author": "Vladimir Bobrovnikov, Amir Navruzov & Shamil Shikhaliev",
+          "publication": "Brill",
+          "title": "Islamic Education in Soviet and Post-Soviet Daghestan",
+          "year": "2010"
+        }
+      ],
+      "spiritualPractices": [
+        "Preliminary Shadhili vocal dhikr and wird recitation for beginners to kindle heartfelt presence.",
+        "Advanced Khalidi-Naqshbandi silent dhikr across the subtle centers (lata'if), muraqaba, and rabita."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Attested Written Ijaza & Epistolary Record",
+          "name": "Muhammad Dhakir al-Chistawi",
+          "relationship": "Volga-Ural Khalidi-Mahmudi master who granted him full Naqshbandi authorization",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Silsila Record",
+          "name": "Salih b. Abd al-Khaliq al-Ismaili",
+          "relationship": "Master through whom he received Shadhili-Madani authorization",
+          "slug": null
+        },
+        {
+          "evidenceType": "Dagestani Tabaqat Record",
+          "name": "Abd al-Rahman al-Sughuri",
+          "relationship": "Early Dagestani Naqshbandi teacher under whom he studied in his youth",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mawlana Khalid al-Baghdadi → Abdullah al-Arzinjani → Mahmud al-Daghistani → Muhammad Dhakir al-Chistawi → Sayfulla-Qadi Bashlarov → Hasan Hilmi al-Qahi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khalidi-Mahmudi Naqshbandiyya"
+        },
+        {
+          "chainSummary": "Ali al-Yashruti / Muhammad Zafir al-Madani → Salih al-Ismaili → Sayfulla-Qadi Bashlarov → Hasan Hilmi al-Qahi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shadhiliyya-Madaniyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Al-Shaykh al-Qadi al-Tabib",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Transmitted the Mahmudiyya-Khalidiyya branch from Volga-Ural master Muhammad Dhakir al-Chistawi into Dagestan.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Bearer of the title 'Khalid Sayfullah' in the Khalidi-Mahmudi chain.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "khalidiyya"
+      },
+      {
+        "affiliationNote": "Introduced active Shadhili pedagogy alongside Naqshbandi training in Dagestan.",
+        "isDisputed": false,
+        "role": "Regional Introducer & Master",
+        "slug": "shadhiliyya"
+      }
+    ],
+    "name": "Sayfulla-Qadi Bashlarov",
+    "originalScriptName": "سيف الله القاضي باشلاروف",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Maktubat Khalid Sayfullah (Kanz al-Ma'arif)",
+      "Hasan Hilmi al-Qahi, Maktubat al-Qahi",
+      "Hasan Hilmi al-Qahi, Siraj al-Sa'ada"
+    ],
+    "regionSlug": "caucasus",
+    "residenceCenters": [
+      "Nitsovkra",
+      "Saratov",
+      "Astrakhan",
+      "Temir-Khan-Shura (Buynaksk)"
+    ],
+    "shortSummary": "Dagestani physician-scholar who synthesized Khalidi-Naqshbandi, Shadhili, and Qadiri paths into an enduring Caucasian lineage.",
+    "slug": "sayfulla-qadi-bashlarov",
+    "teachingCenters": [
+      "Astrakhan",
+      "Temir-Khan-Shura (Buynaksk)",
+      "Verkhnee Kazanishche"
+    ],
+    "themes": [
+      "tariqah-contemplative-method",
+      "muraqabah-meditative-vigilance",
+      "silsila-lineage-transmission",
+      "spiritual-psychology"
+    ],
+    "transmissionNotes": [
+      "Initiated into Khalidi-Naqshbandiyya by Muhammad Dhakir al-Chistawi in the Volga region.",
+      "Transmitted combined Naqshbandi-Shadhili-Qadiri ijaza to Shaykh Hasan Hilmi al-Qahi."
+    ],
+    "transmissionRoleLabel": "Synthesizer of Dagestani Naqshbandi, Shadhili & Qadiri Lineages",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Ken'ân er-Rifâî",
+      "Kenan Büyükaksoy",
+      "Seyyid Kenan Rifâî"
+    ],
+    "archiveId": "SSC-MPA-0412",
+    "biography": "Born in Salonika and raised in Plovdiv, Kenan Rifâî combined Ottoman educational service with Rifa'i and Mevlevi contemplation at Istanbul's Ümmü Kenan Dergah, authoring a Turkish Masnavi commentary.",
+    "birthPlace": "Salonika (Thessaloniki)",
+    "birthYear": 1867,
+    "birthYearApprox": false,
+    "burialLocation": "Merkezefendi Cemetery, Zeytinburnu, Istanbul",
+    "chronologyNote": "1867–1950 CE; led Ümmü Kenan Dergah (1908–1925) and conversational circles (1925–1950)",
+    "civilizationalImpacts": [
+      "Adapted Ottoman Sufi spiritual conversation (sohbet) to Republican Turkey's non-institutional cultural milieu.",
+      "Mentored prominent twentieth-century Turkish women writers including Samiha Ayverdi and Safiye Erol."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1950,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Unity of witnessing in everyday ethical service",
+      "Aesthetic refinement through Masnavi exegesis",
+      "Submission to divine decree with compassion",
+      "Integration of Rifa'i fervor and Mevlevi adab"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Mystical Commentary",
+          "note": "Comprehensive Turkish exposition of Volume I of Jalal al-Din Rumi's Masnavi delivered in post-1925 instructional circles and published posthumously.",
+          "originalTitle": "Şerhli Mesnevî-i Şerîf",
+          "title": "Şerhli Mesnevî-i Şerîf"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Devotional Poetry & Hymns (Ilahi)",
+          "note": "Collection of mystical hymns and musical compositions sung in Ottoman makam traditions.",
+          "originalTitle": "İlâhiyât-ı Ken'ân",
+          "title": "İlâhiyât-ı Ken'ân"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Sufi Ethical Treatise",
+          "note": "Concise guide for spiritual wayfarers on character refinement and Rifa'i adab.",
+          "originalTitle": "Rehber-i Sâlikîn",
+          "title": "Rehber-i Sâlikîn"
+        }
+      ],
+      "civilizationalInfluence": "Kenan Rifâî pioneered a modern Turkish mode of non-cloistered mystical intellectualism after 1925, preserving classical Ottoman music, Persian-Turkish Masnavi hermeneutics, and Sufi ethics through literary salons and women's intellectual leadership.",
+      "contemporaryRelevance": "His works and spiritual lineage continue to inspire Turkish and international academic-cultural foundations—most notably TÜRKKAD and university chairs in Islamic mysticism—highlighting women's leadership and Rumi studies.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Published Memoirs & Direct Literary Corpus",
+          "name": "Samiha Ayverdi",
+          "relationship": "Foremost literary disciple and transmitter of his spiritual conversations",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Literary Record",
+          "name": "Safiye Erol",
+          "relationship": "Novelist, philosopher, and close disciple in his Istanbul sohbet circle",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Archival Record",
+          "name": "Semiha Cemal",
+          "relationship": "Senior early disciple and educator in his circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Secularist critics occasionally viewed post-1925 literary-mystical circles with suspicion, whereas historians note Kenan Rifâî's scrupulous compliance with Law 677, viewing the closure of physical lodges as a providential shift from outer ritualism to inward ethical realization.",
+        "historicalEvidence": "Documented through Ottoman Ministry of Education personnel files, architectural and endowment records of the Ümmü Kenan Dergah in Fatih (opened 1908), his published hymns and Masnavi lectures, and extensive eyewitness accounts by Samiha Ayverdi, Nezihe Araz, Safiye Erol, and Sofi Huri.",
+        "philosophicalCommentary": "Drawing on Ibn Arabi and Rumi, he interpreted divine unity (tawhid) as active loving service to all creatures, famously remarking that true lodges exist within purified human hearts rather than stone buildings.",
+        "traditionalNarrative": "Remembered in Istanbul Sufi memory alongside his spiritually gifted mother Hatice Cenan Hanım—after whom the Ümmü Kenan Dergah was named—as an exemplar of courtesy, musical refinement, and luminous serenity."
+      },
+      "extendedBiography": "Born in Salonika to a family from Plovdiv, Kenan Rifâî graduated from Galatasaray Mekteb-i Sultani and served as an Ottoman educational administrator across the Balkans, Anatolia, and Medina. Guided early by Filibeli Edhem Efendi, he received full Rifa'i authorization in Medina from Sayyid Hamza al-Rifa'i and opened the Ümmü Kenan Dergah in Fatih, Istanbul, in 1908.\n\nAccomplished in Ottoman music and Persian literature, he united Rifa'i devotion with Mevlevi aesthetics. After Law 677 closed Sufi lodges in 1925, he complied with state regulations while continuing ethical mentorship through private conversations (sohbet) and exegesis of Rumi's Masnavi, nurturing prominent Turkish thinkers and women writers until his death in 1950.",
+      "historicalControversies": "Following the 1925 abolition of dervish lodges in Turkey, he declined underground institutional activity, persuading traditionalist followers that authentic Sufism required no institutional title or ceremonial vestment to survive in modern society.",
+      "majorTeachings": [
+        "Realization of divine unity through compassionate service to humanity and acceptance of divine providence.",
+        "Primacy of inward character transformation and spiritual conversation (sohbet) over institutional formalism.",
+        "Reading Rumi's Masnavi as a living psychological mirror for cultivating humility and love in modern life."
+      ],
+      "manuscriptsTextualHeritage": "His Masnavi lectures, hymns (İlâhiyât-ı Ken'ân), and discourses (Sohbetler) were stenographically recorded by disciples including Samiha Ayverdi and Nihat Sami Banarlı, preserved in the Kubbealtı and TÜRKKAD archives in Istanbul, and published in critical Turkish editions.",
+      "philosophicalContributions": [
+        "Rearticulated Akbarian-Mevlevi metaphysics of unity in accessible modern Turkish ethical and literary prose.",
+        "Elevated women intellectuals as primary custodians of mystical authorship and spiritual transmission in modern Turkey."
+      ],
+      "primarySources": [
+        {
+          "citation": "Kenan Rifâî, Şerhli Mesnevî-i Şerîf (Istanbul: Hülbe / Kubbealtı Neşriyat, first complete edition 1973).",
+          "note": "Authoritative Turkish commentary on Book I of Rumi's Masnavi.",
+          "sourceType": "Authored Commentary"
+        },
+        {
+          "citation": "Kenan Rifâî, Sohbetler (Istanbul: Kubbealtı Neşriyat, 1992).",
+          "note": "Transcribed spiritual discourses delivered in his Istanbul circle.",
+          "sourceType": "Recorded Discourses"
+        },
+        {
+          "citation": "Samiha Ayverdi, Nezihe Araz, Safiye Erol & Sofi Huri, Ken'ân Rifâî ve Yirminci Asrın Işığında Müslümanlık (Istanbul, 1951).",
+          "note": "Foundational collective biography and doctrinal study written by his four closest disciples.",
+          "sourceType": "Biographical Monograph"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mustafa Tahralı",
+          "publication": "TDV İslâm Ansiklopedisi, Vol. 25",
+          "title": "Kenan Rifâî",
+          "year": "2002"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "University of North Carolina Press",
+          "title": "Mystical Dimensions of Islam",
+          "year": "1975"
+        },
+        {
+          "author": "Thierry Zarcone",
+          "publication": "Brill (Encyclopaedia of Islam, THREE)",
+          "title": "Rifa'iyya in the Ottoman Empire and Modern Turkey",
+          "year": "2018"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative spiritual conversation (sohbet) centered on line-by-line exegesis of Rumi's Masnavi.",
+        "Devotional composition and audition of Ottoman mystical hymns (ilahi) and pre-1925 Rifa'i-Mevlevi dhikr."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical & Silsila Consensus",
+          "name": "Filibeli Edhem Efendi (Ethem Şah)",
+          "relationship": "First Qadiri-Rifa'i spiritual guide from Plovdiv who directed his formative training",
+          "slug": null
+        },
+        {
+          "evidenceType": "Attested Written Ijaza & Biographical Record",
+          "name": "Sayyid Hamza al-Rifa'i of Medina",
+          "relationship": "Medinan Rifa'i shaykh who conferred his formal khilafa authorization",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Sayyid Ahmad al-Rifa'i → Medinan Rifa'i custodians → Sayyid Hamza al-Rifa'i → Kenan Rifâî Büyükaksoy → Samiha Ayverdi & Istanbul sohbet lineage",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Rifa'iyya"
+        },
+        {
+          "chainSummary": "Ottoman Mevlevi mesnevîhan tradition (Bahariye & Yenikapı Mevlevihanesi affiliations) → Kenan Rifâî Büyükaksoy",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Mevleviyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Seyyid Şeyh & Mesnevîhan",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Shaykh of the Ümmü Kenan Rifa'i Dergah in Fatih, Istanbul, authorized in Medina by Hamza al-Rifa'i.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "rifaiyya"
+      },
+      {
+        "affiliationNote": "Initiated affiliate and authoritative Mesnevîhan integrating Mevlevi musical and literary culture.",
+        "isDisputed": false,
+        "role": "Mesnevihan & Affiliated Master",
+        "slug": "mevleviyya"
+      }
+    ],
+    "name": "Kenan Rifâî Büyükaksoy",
+    "originalScriptName": "كنعان الرفاعي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Kenan Rifâî, Şerhli Mesnevî-i Şerîf",
+      "Kenan Rifâî, İlâhiyât-ı Ken'ân",
+      "Samiha Ayverdi et al., Ken'ân Rifâî (1951)"
+    ],
+    "regionSlug": "balkans",
+    "residenceCenters": [
+      "Salonika",
+      "Plovdiv (Filibe)",
+      "Skopje",
+      "Medina",
+      "Istanbul"
+    ],
+    "shortSummary": "Balkan-born Ottoman educator and Rifa'i master of Istanbul whose Masnavi commentary bridged classical Sufism and modern life.",
+    "slug": "kenan-rifai-balkan-istanbul",
+    "teachingCenters": [
+      "Medina",
+      "Istanbul"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "poetry-artistic-expression",
+      "sama-sacred-music",
+      "suhbah-spiritual-companionship",
+      "gender-spirituality"
+    ],
+    "transmissionNotes": [
+      "Trained first by Filibeli Edhem Efendi and granted Rifa'i ijaza by Hamza al-Rifa'i in Medina.",
+      "Continued conversational irshad in Istanbul intellectual circles after the 1925 tekke closure."
+    ],
+    "transmissionRoleLabel": "Ottoman-Turkish Rifa'i Master, Educator & Masnavi Commentator",
+    "verificationStatus": "verified"
+  }
+]

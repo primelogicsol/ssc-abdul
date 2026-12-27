@@ -1,0 +1,1270 @@
+[
+  {
+    "alternateNames": [
+      "Haji Imdadullah Faruqi",
+      "Imdad Allah al-Muhajir al-Makki",
+      "Shaykh al-Mashayikh Imdadullah"
+    ],
+    "archiveId": "SSC-MPA-0367",
+    "biography": "North Indian Chishti-Sabiri shaykh who emigrated to Mecca after 1857, mentoring foundational Deobandi scholars while mediating ritual disputes through balanced Sufi jurisprudence.",
+    "birthPlace": "Nanauta, Saharanpur District, North India",
+    "birthYear": 1817,
+    "birthYearApprox": false,
+    "burialLocation": "Jannat al-Mu'alla Cemetery, Mecca",
+    "chronologyNote": "1817-1899 CE (1233-1317 AH); migrated from Thana Bhawan to Mecca after the 1857 uprising.",
+    "civilizationalImpacts": [
+      "Mentored foundational Deobandi scholars while preserving Chishti-Sabiri contemplative pedagogy.",
+      "Authored Faisla-yi Haft Mas'ala to reconcile intra-Sunni disputes over devotional ritual practice.",
+      "Connected South Asian Sufi networks to cosmopolitan Hijazi scholarly circles in nineteenth-century Mecca."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      }
+    ],
+    "deathYear": 1899,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Chishti-Sabiri dhikr and meditative pedagogy",
+      "Irenic reconciliation of Sunni ritual disputes",
+      "Synthesis of wahdat al-wujud and Sharia ethics",
+      "Heart illumination via spiritual companionship"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Manual of Contemplative Practice",
+          "note": "Persian treatise detailing Chishti-Sabiri and Qadiri dhikr, breath discipline, and muraqabah methods.",
+          "originalTitle": "ضیاء القلوب",
+          "title": "Ziya al-Qulub"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Juridical-Sufi Conciliatory Tract",
+          "note": "Urdu epistle adjudicating seven contested devotional practices including mawlid, urs, and fatiha offerings.",
+          "originalTitle": "فیصلہ ہفت مسئلہ",
+          "title": "Faisla-yi Haft Masala"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Mystical Ethics and Metaphysics",
+          "note": "Exposition of Sufi ontology, devotional etiquette, and spiritual realization collected in Kulliyat-i Imdadiyya.",
+          "originalTitle": "شمائم امدادیہ",
+          "title": "Shamaim-i Imdadiyya"
+        }
+      ],
+      "civilizationalInfluence": "Imdadullah served as the pivotal spiritual bridge across late nineteenth-century North Indian Sunni currents, initiating leading Deobandi scholars while maintaining cordial intellectual ties with custom-defending Sufi circles and Hijazi ulama in Mecca.",
+      "contemporaryRelevance": "His conciliatory hermeneutics in Faisla-yi Haft Masala remain widely studied as an authoritative model for mediating sectarian disputes over Sufi ritual practice within South Asian Islam.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical and Epistolary Records",
+          "name": "Mawlana Rashid Ahmad Gangohi",
+          "relationship": "Senior Chishti-Sabiri khalifa and co-founder of Dar al-Ulum Deoband",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical and Epistolary Records",
+          "name": "Mawlana Muhammad Qasim Nanautawi",
+          "relationship": "Initiated disciple and principal founder of Dar al-Ulum Deoband",
+          "slug": null
+        },
+        {
+          "evidenceType": "Extensive Malfuzat and Epistolary Corpus",
+          "name": "Mawlana Ashraf Ali Thanwi",
+          "relationship": "Chishti-Sabiri khalifa and revivalist guide at Thana Bhawan",
+          "slug": "ashraf-ali-thanwi"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "His exact role in the armed resistance at Thana Bhawan in 1857 and differing Deobandi versus Barelwi readings of Faisla-yi Haft Masala continue to generate historiographical debate.",
+        "historicalEvidence": "Extensively documented through his printed Kulliyat-i Imdadiyya, dated correspondence from Mecca, British colonial records from 1857, and contemporaneous biographical notices by his disciples.",
+        "philosophicalCommentary": "Articulated an accessible Sabiri reading of wahdat al-wujud emphasizing experiential humility and strict prophetic emulation rather than speculative antinomianism.",
+        "traditionalNarrative": "Venerated across Chishti-Sabiri silsilas as Shaykh al-Mashayikh whose sanctuary in Mecca radiated spiritual guidance to pilgrims arriving from across British India."
+      },
+      "extendedBiography": "Born in Nanauta into a scholarly Faruqi family, Haji Imdadullah studied Arabic and Persian sciences in Delhi before receiving Naqshbandi instruction from Mawlana Nasiruddin Dihlawi and completing Chishti-Sabiri training under Miyanji Nur Muhammad Jhanjhanawi. Establishing his khanqah at Thana Bhawan, he revived classical Sabiri contemplation and guided young scholars who later founded the Deoband movement.\\n\\nFollowing the 1857 uprising in Muzaffarnagar, Imdadullah emigrated to Mecca, where he taught South Asian pilgrims and Hijazi residents for four decades until his death in 1899. From Mecca he composed Ziya al-Qulub to codify Sufi meditative disciplines and Faisla-yi Haft Masala to mediate bitter polemics over mawlid and shrine rituals, distinguishing permissible devotional intent from juridically blameworthy innovation.",
+      "historicalControversies": "While revered across reformist and traditionalist lines, his conditional permission for mawlid gatherings and vocal sama differed from the stricter juridical fatwas issued by some of his senior Deobandi khalifas, notably Rashid Ahmad Gangohi.",
+      "majorTeachings": [
+        "Valid devotional intention must be distinguished from obligatory ritual law in contested Sufi customs.",
+        "Methodical progression through loud and silent dhikr awakens the subtle centers of the spiritual heart.",
+        "Outward Sharia observance remains inseparable from the inward annihilation of egoic pretension."
+      ],
+      "manuscriptsTextualHeritage": "His Persian and Urdu treatises, didactic masnavis, and letters were compiled into Kulliyat-i Imdadiyya, alongside extensive malfuzat and correspondence collections such as Marqoomat-i Imdadiyya preserved by Ashraf Ali Thanwi.",
+      "philosophicalContributions": [
+        "Formulated a mediating epistemology reconciling Shah Waliullah's reformist metaphysics with vernacular Chishti devotional aesthetics.",
+        "Clarified ethical criteria for evaluating customary religious practices through intention and social consequence rather than blanket polemical condemnation."
+      ],
+      "primarySources": [
+        {
+          "citation": "Haji Imdadullah Muhajir Makki, Kulliyat-i Imdadiyya (Kanpur and Karachi printed editions).",
+          "note": "Collected Persian and Urdu treatises including Ziya al-Qulub, Faisla-yi Haft Masala, and mystical verse.",
+          "sourceType": "Authored Collected Works"
+        },
+        {
+          "citation": "Ashraf Ali Thanwi, Imdad al-Mushtaq ila Ashraf al-Akhlaq.",
+          "note": "Authenticated biographical anecdotes and oral discourses of Haji Imdadullah.",
+          "sourceType": "Malfuzat and Biography"
+        },
+        {
+          "citation": "Ashraf Ali Thanwi (ed.), Marqoomat-i Imdadiyya.",
+          "note": "Annotated spiritual letters sent by Haji Imdadullah from Mecca to his Indian disciples.",
+          "sourceType": "Epistolary Collection"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Barbara Daly Metcalf",
+          "publication": "Princeton University Press",
+          "title": "Islamic Revival in British India, Deoband, 1860-1900",
+          "year": "1982"
+        },
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love, The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "SherAli Tareen",
+          "publication": "University of Notre Dame Press",
+          "title": "Defending Muhammad in Modernity",
+          "year": "2020"
+        }
+      ],
+      "spiritualPractices": [
+        "Breath-synchronized remembrance (pas-i anfas) and loud rhythmic invocation (dhikr-i jahr) in the Sabiri discipline.",
+        "Structured meditative vigilance (muraqabah) codified in Ziya al-Qulub for heart purification."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical and Silsila Documentation",
+          "name": "Miyanji Nur Muhammad Jhanjhanawi",
+          "relationship": "Principal Chishti-Sabiri initiating master and grantor of khilafat",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical and Silsila Records",
+          "name": "Mawlana Muhammad Nasiruddin Dihlawi",
+          "relationship": "Early Naqshbandi-Mujaddidi teacher in Delhi",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ala al-Din Ali Ahmad Sabir Kaliyari -> Abd al-Quddus Gangohi -> Shah Muhibbullah Ilahabadi -> Miyanji Nur Muhammad Jhanjhanawi -> Haji Imdadullah Muhajir Makki.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Sabiriyya"
+        },
+        {
+          "chainSummary": "Haji Imdadullah Muhajir Makki -> Rashid Ahmad Gangohi, Muhammad Qasim Nanautawi, and Ashraf Ali Thanwi across North Indian reformist khanaqahs.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Sabiriyya (Imdadiyya Network)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shaykh al-Mashayikh",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal nineteenth-century transmitter reviving the Chishti order across North India and the Hijaz.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Custodian of the Sabiri branch whose khalifas shaped modern South Asian khanqah networks.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "sabiriyya"
+      }
+    ],
+    "name": "Haji Imdadullah Muhajir Makki",
+    "originalScriptName": "حاجی امداد اللہ مہاجر مکی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Ziya al-Qulub (Persian manual of Chishti-Sabiri practice)",
+      "Faisla-yi Haft Masala (Conciliatory juridical-Sufi treatise)",
+      "Kulliyat-i Imdadiyya (Collected treatises and mystical verse)"
+    ],
+    "regionSlug": "north-india",
+    "residenceCenters": [
+      "Thana Bhawan",
+      "Mecca"
+    ],
+    "shortSummary": "Chishti-Sabiri master in Mecca whose irenic treatises shaped modern South Asian Sufi reform and Deobandi spirituality.",
+    "slug": "haji-imdadullah-muhajir-makki",
+    "teachingCenters": [
+      "Thana Bhawan",
+      "Mecca"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "tariqah-contemplative-method",
+      "silsila-lineage-transmission",
+      "reform-renewal",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Chishti-Sabiri lineage by Miyanji Nur Muhammad Jhanjhanawi.",
+      "Granted khilafat to Rashid Ahmad Gangohi, Qasim Nanautawi, and Ashraf Ali Thanwi."
+    ],
+    "transmissionRoleLabel": "Chishti-Sabiri Master and Conciliatory Guide in Mecca",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mian Muhammad Bakhsh Jhelumi",
+      "Rumi-yi Kashmir",
+      "Sahib-i Saiful Muluk"
+    ],
+    "archiveId": "SSC-MPA-0368",
+    "biography": "Nineteenth-century Qadiri mystic and ascetic poet of Mirpur whose Punjabi-Pahari epic Safar al-Ishq (Saiful Muluk) transmits classical Sufi ethics and spiritual psychology across vernacular culture.",
+    "birthPlace": "Chak Thakra near Khari Sharif, Mirpur",
+    "birthYear": 1830,
+    "birthYearApprox": true,
+    "burialLocation": "Shrine Precinct of Khari Sharif, Mirpur",
+    "chronologyNote": "c. 1830-1907 CE (1246-1324 AH); completed his masterwork Safar al-Ishq (Saiful Muluk) in 1279 AH (1863 CE).",
+    "civilizationalImpacts": [
+      "Composed Safar al-Ishq (Saiful Muluk), an enduring spiritual classic recited across Punjab and Kashmir.",
+      "Translated Persianate Qadiri metaphysics and ethical psychology into accessible Pahari-Punjabi verse."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1907,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Transformative ordeal of divine love (ishq)",
+      "Ethical endurance (sabr) and self-effacement",
+      "Allegorical quest of the soul toward gnosis",
+      "Reliance on the spiritual guide (pir-o-murshid)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Allegorical Mystical Masnavi",
+          "note": "Over 9,000 Punjabi-Pahari couplets completed in 1863 CE recasting a prince's quest as the soul's journey through trials of love.",
+          "originalTitle": "سفر العشق (سیف الملوک)",
+          "title": "Safar al-Ishq (Saiful Muluk)"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Didactic Religious Verse",
+          "note": "Vernacular poetic exposition of Islamic creed, ethical conduct, and inward sincerity.",
+          "originalTitle": "ہدایت المسلمین",
+          "title": "Hidayat al-Muslimin"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Mystical Romance Masnavi",
+          "note": "Punjabi poetic retelling of the Sohni-Mahiwal narrative interpreted through Sufi sacrifice and longing.",
+          "originalTitle": "سوہنی مہینوال",
+          "title": "Sohni Mahiwal"
+        }
+      ],
+      "civilizationalInfluence": "His verse became an oral and textual cornerstone of Punjabi, Pahari-Pothwari, and Kashmiri devotional culture, recited melodically in rural gatherings, Sufi shrines, and literary circles as moral wisdom literature.",
+      "contemporaryRelevance": "Mian Muhammad Bakhsh's aphoristic couplets on humility, social compassion, and inner resilience continue to circulate widely across South Asian and diaspora communities as living ethical pedagogy.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Regional Shrine and Literary Transmission",
+          "name": "Mian Haidar Bakhsh",
+          "relationship": "Familial custodian and early transmitter of the Khari Sharif poetic manuscripts",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Minor variations exist regarding his exact birth year (variously dated between 1829 and 1833 CE) and the textual boundaries of shorter folk lyrics attributed to him.",
+        "historicalEvidence": "Firmly anchored by the internal Hijri colophon of Safar al-Ishq (1279 AH / 1863 CE), his explicit autobiographical passages naming his family and Qadiri elders at Khari Sharif, and nineteenth-century lithograph editions.",
+        "philosophicalCommentary": "Synthesizes Jami's and Rumi's Persian masnavi aesthetics with indigenous Punjabi qissa narrative, treating earthly tribulation as the alchemy that refines the lower nafs.",
+        "traditionalNarrative": "Revered in regional memory as a lifelong celibate ascetic who dwelt beside the shrine of Pir Shah-i Ghazi Qalandar in austere service and nocturnal composition."
+      },
+      "extendedBiography": "Born around 1830 near Khari Sharif in Mirpur into a family serving the Qadiri shrine of Pir Shah-i Ghazi Qalandar (Damri Wali Sarkar), Mian Muhammad Bakhsh studied Persian classics, hadith, and Sufi literature at nearby madrasas in Samwal Sharif. Choosing lifelong celibacy and austere simplicity, he received Qadiri spiritual initiation from Sain Ghulam Muhammad while immersing himself in Rumi's Masnavi, Jami's romances, and Waris Shah's Punjabi verse.\\n\\nAt age thirty-three in 1863, he completed Safar al-Ishq, universally celebrated as Saiful Muluk, transforming the tale of Prince Saiful Muluk and Badi al-Jamal into an encyclopedic allegory of spiritual psychology, moral perseverance, and the seeker's reliance on a true guide. Authoring more than a dozen Punjabi and Persian poetic works before his death in 1907, he shaped the devotional idiom of northern Punjab and Kashmir.",
+      "historicalControversies": "Remaining aloof from court patronage and sectarian polemics, Mian Muhammad Bakhsh used his vernacular poetry to critique ostentatious religious formalism, worldly greed, and moral hypocrisy among elite claimants to piety.",
+      "majorTeachings": [
+        "Genuine love (ishq) demands patient endurance through affliction rather than ostentatious outward display.",
+        "The realized spiritual guide serves as physician and navigator across the perilous sea of the ego.",
+        "Gentle speech, humility, and service to broken hearts surpass dry asceticism devoid of compassion."
+      ],
+      "manuscriptsTextualHeritage": "Late nineteenth- and early twentieth-century Punjabi lithographs in Shahmukhi script, alongside manuscripts preserved around Mirpur and Jhelum, transmit Safar al-Ishq and over a dozen shorter masnavis and si-harfi lyrics.",
+      "philosophicalContributions": [
+        "Adapted classical Persian masnavi allegory into a Pahari-Punjabi vernacular phenomenology of suffering, hope, and moral agency.",
+        "Articulated an everyday Sufi ethic linking metaphysical tawhid directly to humility, honest labor, and human solidarity."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mian Muhammad Bakhsh, Safar al-Ishq maruf bih Saiful Muluk (critical Shahmukhi editions, Lahore).",
+          "note": "Contains autobiographical notices and Qadiri silsila eulogies in its opening and closing sections.",
+          "sourceType": "Authored Poetic Text"
+        },
+        {
+          "citation": "Mian Muhammad Bakhsh, Tazkirah-yi Muqimi.",
+          "note": "Hagiographical masnavi honoring the Qadiri saint Pir Shah-i Ghazi Qalandar of Khari Sharif.",
+          "sourceType": "Hagiographical Masnavi"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Christopher Shackle",
+          "publication": "Oxford University Press",
+          "title": "Panjabi Sufi Poetry from Farid to Farid (in Punjab Reconsidered)",
+          "year": "2012"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "E.J. Brill",
+          "title": "Islam in the Indian Subcontinent",
+          "year": "1980"
+        },
+        {
+          "author": "Denis Matringe",
+          "publication": "Teraedre",
+          "title": "Un Islam non arabe, Horizons indiens et pakistanais",
+          "year": "2005"
+        }
+      ],
+      "spiritualPractices": [
+        "Melodic recitation (khwani) of didactic masnavi verse as communal ethical contemplation.",
+        "Austere khanaqah vigil, solitude, and Qadiri dhikr beside the sanctuary of Khari Sharif."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Eulogies in Safar al-Ishq",
+          "name": "Sain Ghulam Muhammad",
+          "relationship": "Qadiri initiating spiritual master (pir-o-murshid)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Shrine Lineage and Hagiographical Verse",
+          "name": "Pir Shah-i Ghazi Qalandar (Damri Wali Sarkar)",
+          "relationship": "Foundational Qadiri saint of Khari Sharif and spiritual exemplar",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abd al-Qadir al-Jilani -> regional Punjabi Qadiri-Qalandari masters of Khari Sharif (Pir Shah-i Ghazi Qalandar and Sain Ghulam Muhammad) -> Mian Muhammad Bakhsh.",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Qadiriyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Arif-i Khari Sharif",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated into the Qadiri-Qalandari lineage centered at Khari Sharif, Mirpur.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Mian Muhammad Bakhsh",
+    "originalScriptName": "میاں محمد بخش",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Safar al-Ishq / Saiful Muluk (Punjabi allegorical masnavi, 1863)",
+      "Hidayat al-Muslimin (Didactic Punjabi religious verse)",
+      "Tazkirah-yi Muqimi (Qadiri shrine hagiography of Khari Sharif)"
+    ],
+    "regionSlug": "punjab",
+    "residenceCenters": [
+      "Khari Sharif (Mirpur)"
+    ],
+    "shortSummary": "Qadiri ascetic poet of Khari Sharif whose Punjabi masnavi Saiful Muluk encodes Sufi psychology and ethical perseverance.",
+    "slug": "mian-muhammad-bakhsh",
+    "teachingCenters": [
+      "Khari Sharif (Mirpur)"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "poetry-artistic-expression",
+      "vernacular-mystical-literature",
+      "spiritual-psychology",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Qadiriyya through the Khari Sharif lineage of Pir Shah-i Ghazi Qalandar.",
+      "Transmitted Qadiri devotional teaching through vernacular Punjabi-Pahari masnavi recitation."
+    ],
+    "transmissionRoleLabel": "Qadiri Ascetic Poet of the Punjabi-Pahari Tradition",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Qiyam al-Din Muhammad Abd al-Bari",
+      "Abd al-Bari Lakhnawi",
+      "Mawlana Abdul Bari of Firangi Mahal"
+    ],
+    "archiveId": "SSC-MPA-0369",
+    "biography": "Leading Lucknow scholar of the Firangi Mahal tradition and Qadiri-Chishti shaykh who integrated Dars-i Nizami rationalist pedagogy, Sufi adab, and early twentieth-century anticolonial leadership.",
+    "birthPlace": "Lucknow, North India",
+    "birthYear": 1878,
+    "birthYearApprox": false,
+    "burialLocation": "Bagh Mawlana Anwar, Lucknow",
+    "chronologyNote": "1878-1926 CE (1295-1344 AH); founded Madrasa-yi Nizamiyya at Firangi Mahal in 1905.",
+    "civilizationalImpacts": [
+      "Founded Madrasa-yi Nizamiyya in Lucknow to renew the Firangi Mahal Dars-i Nizami curriculum.",
+      "Guided anticolonial Muslim public mobilization through Anjuman-i Khuddam-i Kaba and Khilafat leadership.",
+      "Preserved the Qadiri-Razzaqi synthesis of rationalist scholarship and shrine-based Sufi devotion."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      }
+    ],
+    "deathYear": 1926,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Harmony of rational sciences and Sufi kashf",
+      "Qadiri-Chishti spiritual etiquette (adab)",
+      "Custodianship of the sacred Haramayn sanctuaries",
+      "Juridical defense of saintly veneration and urs"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Scholastic Commentaries and Glosses",
+          "note": "Arabic marginalia and curricular notes on logic, theology, and jurisprudence taught at Madrasa-yi Nizamiyya.",
+          "originalTitle": "حواشی علی الکتب الدرسیہ",
+          "title": "Hawashi ala al-Kutub al-Darsiyya"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Juridical and Spiritual Correspondence",
+          "note": "Extensive Urdu and Arabic fatwas, public epistles, and letters preserved in the Firangi Mahal archive.",
+          "originalTitle": "فتاویٰ و مکتوبات عبد الباری فرنگی محلی",
+          "title": "Fatawa wa Maktubat-i Abd al-Bari Firangi Mahalli"
+        }
+      ],
+      "civilizationalInfluence": "Standing at the apex of the centuries-old Firangi Mahal scholarly house, Abd al-Bari demonstrated how traditional madrasa rationalism and Sufi pir-murid ties could mobilize modern pan-Islamic and anticolonial civic institutions in British India.",
+      "contemporaryRelevance": "His career remains a foundational case study in modern South Asian Islamic history for bridging rationalist scholasticism, devotional Sufism, and intercommunal anticolonial politics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Epistolary and Biographical Documentation",
+          "name": "Mawlana Muhammad Ali Jauhar",
+          "relationship": "Initiated spiritual murid and Khilafat Movement leader",
+          "slug": null
+        },
+        {
+          "evidenceType": "Epistolary and Biographical Documentation",
+          "name": "Mawlana Shaukat Ali",
+          "relationship": "Initiated spiritual murid and co-founder of Anjuman-i Khuddam-i Kaba",
+          "slug": null
+        },
+        {
+          "evidenceType": "Institutional and Biographical Records at Firangi Mahal",
+          "name": "Mawlana Inayatullah Firangi Mahalli",
+          "relationship": "Younger kinsman, biographer, and curricular colleague at Madrasa-yi Nizamiyya",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians debate the tensions between his traditional pir authority, his fiery temperament in public politics, and Mahatma Gandhi's nonviolent strategy during the 1919-1922 Khilafat alliance.",
+        "historicalEvidence": "Richly documented through private family papers and diaries at Firangi Mahal, colonial United Provinces intelligence reports, Urdu press records, and correspondence with the Ali brothers and Gandhi.",
+        "philosophicalCommentary": "Upheld the classic Firangi Mahal conviction, rooted in Mulla Nizam al-Din and Shah Abd al-Razzaq Bansawi, that rigorous training in logic and fiqh safeguards ecstatic Sufi insight from error.",
+        "traditionalNarrative": "Remembered within Firangi Mahal and Qadiri-Razzaqi circles as an uncompromising defender of prophetic honor, saintly shrines, and the sanctity of Mecca and Medina."
+      },
+      "extendedBiography": "Born in Lucknow in 1878 into the celebrated Ansari scholarly family of Firangi Mahal, Qiyam al-Din Muhammad Abd al-Bari mastered the rational and transmitted sciences under Mawlana Abd al-Baqi and family elders while residing in Medina and visiting Istanbul and Damascus. Returning to Lucknow, he founded Madrasa-yi Nizamiyya in 1905 to revitalize the Dars-i Nizami syllabus alongside the Qadiri-Chishti spiritual heritage of Shah Abd al-Razzaq Bansawi.\\n\\nAs spiritual pir to Western-educated leaders including Muhammad Ali and Shaukat Ali, Abd al-Bari co-founded the Anjuman-i Khuddam-i Kaba in 1913 and helped inaugurate both the Khilafat Movement and Jamiat Ulama-i Hind in 1919. Until his death in 1926, he defended Sufi devotional customs against Najdi iconoclasm in the Hijaz while sustaining Firangi Mahal's synthesis of scholastic intellect and mystical adab.",
+      "historicalControversies": "In his final years between 1924 and 1926, he broke sharply with Saudi-backed Najdi governance over the demolition of saintly tombs in Medina and Mecca, fracturing the Indian Khilafat coalition over Hijaz policy.",
+      "majorTeachings": [
+        "Dars-i Nizami rational inquiry (maqulat) and experiential Sufi realization reinforce one another.",
+        "Ulama and Sufi shaykhs bear a public moral duty to defend sacred sanctuaries and communal dignity.",
+        "Fidelity to the Qadiri-Razzaqi path unites prophetic reverence, ethical sama, and generous hospitality."
+      ],
+      "manuscriptsTextualHeritage": "Over a hundred short treatises, fatwas, marginalia on classical madrasa texts, and personal diaries survive in manuscript and early lithograph form within the Firangi Mahal family archives in Lucknow.",
+      "philosophicalContributions": [
+        "Maintained an institutional model uniting Avicennan-Islamic logic and Hanafi jurisprudence with Qadiri-Chishti contemplative practice in colonial modernity.",
+        "Articulated a Sufi-grounded political theology of sacred geography centered on the inviolability of the Haramayn and saintly heritage."
+      ],
+      "primarySources": [
+        {
+          "citation": "Firangi Mahal Archive, Lucknow, Private Papers, Diaries, and Maktubat of Mawlana Abd al-Bari.",
+          "note": "Primary manuscript correspondence with disciples, ulama, and anticolonial leaders.",
+          "sourceType": "Archival Manuscript Collection"
+        },
+        {
+          "citation": "Mawlana Inayatullah Firangi Mahalli, Tazkirah-yi Ulama-yi Firangi Mahal (Lucknow, 1930).",
+          "note": "Authoritative biographical compendium of the Firangi Mahal scholars including Abd al-Bari.",
+          "sourceType": "Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Francis Robinson",
+          "publication": "Permanent Black / C. Hurst & Co.",
+          "title": "The Ulama of Farangi Mahall and Islamic Culture in South Asia",
+          "year": "2001"
+        },
+        {
+          "author": "Gail Minault",
+          "publication": "Columbia University Press",
+          "title": "The Khilafat Movement, Religious Symbolism and Political Mobilization in India",
+          "year": "1982"
+        },
+        {
+          "author": "Francis Robinson",
+          "publication": "Cambridge University Press",
+          "title": "Separatism Among Indian Muslims, The Politics of the United Provinces Muslims, 1860-1923",
+          "year": "1974"
+        }
+      ],
+      "spiritualPractices": [
+        "Qadiri-Razzaqi dhikr circles and annual urs commemoration of Shah Abd al-Razzaq Bansawi at Bansa Sharif.",
+        "Suhbah and epistolary spiritual counsel guiding lay professionals and madrasa scholars alike."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Firangi Mahal Family and Silsila Records",
+          "name": "Mawlana Abd al-Wahhab Firangi Mahalli",
+          "relationship": "Father and initiating transmitter of the family Qadiri-Razzaqi-Chishti lineage",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Tabaqat (Tazkirah-yi Ulama-yi Firangi Mahal)",
+          "name": "Mawlana Abd al-Baqi Firangi Mahalli",
+          "relationship": "Principal master in rational and transmitted Dars-i Nizami sciences",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abd al-Qadir al-Jilani -> Shah Abd al-Razzaq Bansawi -> Mulla Nizam al-Din Sihalwi and Firangi Mahal elders -> Abd al-Wahhab Firangi Mahalli -> Abd al-Bari Firangi Mahalli.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya-Razzaqiyya and Chishtiyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Qutb-i Firangi Mahal",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Custodian of the Qadiri-Razzaqi lineage descending from Shah Abd al-Razzaq Bansawi.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      },
+      {
+        "affiliationNote": "Held concurrent Chishti ijaza transmitted within the Firangi Mahal scholarly house.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Mawlana ʿAbd al-Bari Firangi Mahalli",
+    "originalScriptName": "مولانا عبد الباری فرنگی محلی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Tazkirah-yi Ulama-yi Firangi Mahal (Lucknow biographical source, 1930)",
+      "Fatawa wa Maktubat-i Abd al-Bari (Firangi Mahal archival corpus)",
+      "Hawashi ala al-Kutub al-Darsiyya (Scholastic Dars-i Nizami glosses)"
+    ],
+    "regionSlug": "north-india",
+    "residenceCenters": [
+      "Lucknow",
+      "Medina"
+    ],
+    "shortSummary": "Firangi Mahal scholar and Qadiri-Chishti master of Lucknow uniting Dars-i Nizami rational sciences with Sufi adab.",
+    "slug": "abdul-bari-firangi-mahalli",
+    "teachingCenters": [
+      "Lucknow"
+    ],
+    "themes": [
+      "education-knowledge-preservation",
+      "jurisprudence-fiqh",
+      "political-mysticism",
+      "adab-spiritual-etiquette",
+      "spiritual-authority-shaykhhood"
+    ],
+    "transmissionNotes": [
+      "Inherited the Qadiri-Chishti spiritual lineage of Shah Abd al-Razzaq Bansawi at Firangi Mahal.",
+      "Initiated prominent modern Muslim public figures including Muhammad Ali and Shaukat Ali."
+    ],
+    "transmissionRoleLabel": "Firangi Mahal Scholar and Qadiri-Chishti Shaykh",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sayyid Mehr Ali Shah Gilani",
+      "Pir-i Golra Sharif",
+      "Tajdar-i Golra"
+    ],
+    "archiveId": "SSC-MPA-0370",
+    "biography": "Eminent Punjabi Chishti-Nizami shaykh and scholar of Golra Sharif who synthesized Ibn Arabi's ontology with hadith scholarship and composed celebrated Punjabi mystical verse.",
+    "birthPlace": "Golra Sharif near Rawalpindi, Punjab",
+    "birthYear": 1859,
+    "birthYearApprox": false,
+    "burialLocation": "Shrine Complex of Golra Sharif, Islamabad",
+    "chronologyNote": "1859-1937 CE (1275-1356 AH); active at Golra Sharif as Chishti-Nizami master and Akbari metaphysician.",
+    "civilizationalImpacts": [
+      "Transformed Golra Sharif into a major Punjabi center of Chishti-Nizami instruction and hospitality.",
+      "Authored Tahqiq al-Haqq fi Kalimat al-Haqq defending Ibn Arabi's ontology within Sunni orthodoxy.",
+      "Enriched Punjabi mystical literature and qawwali repertoire with enduring devotional lyrics."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1937,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Rigorous Akbari ontology of wahdat al-wujud",
+      "Chishti-Nizami sama within juridical discipline",
+      "Finality of prophethood (khatm-i nubuwwat)",
+      "Devotional longing in vernacular Punjabi kafi"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Metaphysical Treatise",
+          "note": "Philosophical defense and clarification of Ibn Arabi's wahdat al-wujud against literalist and pantheistic misreadings.",
+          "originalTitle": "تحقیق الحق فی کلمۃ الحق",
+          "title": "Tahqiq al-Haqq fi Kalimat al-Haqq"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Theological-Exegetical Treatise",
+          "note": "Exegetical work upholding mainstream Sunni prophetology and christology against Mirza Ghulam Ahmad's claims.",
+          "originalTitle": "شمس الہدایہ فی اثبات حیات المسیح",
+          "title": "Shams al-Hidayah fi Ithbat Hayat al-Masih"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Polemical Rejoinder",
+          "note": "Detailed scholarly refutation of Ahmadiyya prophetic claims in colonial Punjab.",
+          "originalTitle": "سیف چشتیائی",
+          "title": "Sayf-i Chishtiyai"
+        }
+      ],
+      "civilizationalInfluence": "Pir Mehr Ali Shah bridged high Arabic-Persian Akbari metaphysics, North Indian hadith scholarship, and rural Punjabi shrine culture, uniting ulama and Chishti networks across early twentieth-century Punjab.",
+      "contemporaryRelevance": "His metaphysical writings on Ibn Arabi remain studied in South Asian traditional seminaries, while his Punjabi lyric Aj Sik Mitran Di Wadheri Aye is among the most celebrated pieces in modern qawwali.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Institutional Succession and Biographical Records",
+          "name": "Pir Sayyid Ghulam Muhyi al-Din Gilani (Babuji)",
+          "relationship": "Son, spiritual khalifa, and sajjada-nishin of Golra Sharif",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Compendium Author (Mihr-i Munir)",
+          "name": "Mawlana Faiz Ahmad",
+          "relationship": "Devoted scholar-disciple and chronicler of the Golra Sharif circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later sectarian polemicists sometimes claimed him exclusively for rigid partisan camps, whereas historians highlight his cross-school scholarly training under Ahmad Ali Saharanpuri and cordial Hijazi meeting with Haji Imdadullah.",
+        "historicalEvidence": "Attested by his published Arabic, Persian, and Urdu works during his lifetime, colonial Punjab press records of his 1900 Lahore debate challenge, and authenticated letters (Maktubat-i Tayyibat).",
+        "philosophicalCommentary": "In Tahqiq al-Haqq, he distinguished Ibn Arabi's unity of being from substantial incarnation or union (ittihad and hulul), grounding divine transcendence and manifestation in classical kalam and Akbari precision.",
+        "traditionalNarrative": "Venerated across Punjab as a Hasani-Husayni Gilani saint whose immersion in Ibn Arabi's Futuhat al-Makkiyya was matched by ceaseless langar hospitality and nocturnal vigil."
+      },
+      "extendedBiography": "Born in 1859 at Golra near Rawalpindi into a Sayyid family tracing descent to Abd al-Qadir al-Jilani, Pir Mehr Ali Shah mastered rational sciences under Mawlana Lutfullah Aligarhi and hadith under Mawlana Ahmad Ali Saharanpuri. Initiated into the Chishti-Nizami order by Khwaja Shams al-Din Sialwi, and further blessed during his 1890 pilgrimage to Mecca by Haji Imdadullah, he established Golra Sharif as an influential nexus of Sufi pedagogy and higher Islamic learning.\\n\\nA formidable metaphysician, he lectured extensively on Ibn Arabi's Fusus al-Hikam and Futuhat al-Makkiyya, authoring Tahqiq al-Haqq fi Kalimat al-Haqq to reconcile wahdat al-wujud with Sunni theology. Simultaneously, he gained subcontinental renown around 1900 for his theological treatises refuting Mirza Ghulam Ahmad of Qadian and composed poignant Punjabi lyrics celebrating prophetic love until his death in 1937.",
+      "historicalControversies": "His public theological confrontation with Mirza Ghulam Ahmad in 1900 placed him at the center of colonial Punjab's prophetological debates, while within Chishti circles he enforced strict juridical conditions prohibiting musical instruments in sama.",
+      "majorTeachings": [
+        "True wahdat al-wujud affirms that real existence belongs solely to God without equating contingent beings with the Divine Essence.",
+        "Mystical unveilings and spiritual states remain strictly subordinate to Muhammadan revelation and Sharia law.",
+        "Vernacular poetic longing awakens the spiritual heart toward prophetic beauty and ethical humility."
+      ],
+      "manuscriptsTextualHeritage": "His printed monographs, fatwas (Fatawa-yi Mihriyya), letters (Maktubat-i Tayyibat), oral discourses (Malfuzat-i Mihriyya), and Persian-Punjabi poetry (Mirat al-Irfan) are preserved in the Golra Sharif library and Lahore editions.",
+      "philosophicalContributions": [
+        "Rehabilitated rigorous Akbari ontology in colonial Punjab through precise semantic analysis of absolute Being (wujud) versus determinate phenomena.",
+        "Demonstrated an integrative Chishti methodology combining Saharanpur-trained hadith textualism with classical Persianate metaphysics."
+      ],
+      "primarySources": [
+        {
+          "citation": "Pir Mehr Ali Shah Golrawi, Tahqiq al-Haqq fi Kalimat al-Haqq (Golra Sharif and Lahore editions).",
+          "note": "Principal metaphysical treatise on Ibn Arabi's doctrine of wahdat al-wujud.",
+          "sourceType": "Authored Philosophical Treatise"
+        },
+        {
+          "citation": "Pir Mehr Ali Shah Golrawi, Mirat al-Irfan.",
+          "note": "Collected Urdu, Persian, and Punjabi mystical poetry.",
+          "sourceType": "Authored Poetic Divan"
+        },
+        {
+          "citation": "Mawlana Faiz Ahmad, Mihr-i Munir (Golra Sharif).",
+          "note": "Comprehensive Urdu biography drawing on archival letters, malfuzat, and eyewitness accounts.",
+          "sourceType": "Biographical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "David Gilmartin",
+          "publication": "University of California Press",
+          "title": "Empire and Islam, Punjab and the Making of Pakistan",
+          "year": "1988"
+        },
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love, The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "Muhammad Qasim Zaman",
+          "publication": "Princeton University Press",
+          "title": "Islam in Pakistan, A History",
+          "year": "2018"
+        }
+      ],
+      "spiritualPractices": [
+        "Regulated Chishti-Nizami vocal sama without musical instruments, paired with continuous public langar service.",
+        "Contemplative teaching seminars on Ibn Arabi's Futuhat al-Makkiyya alongside daily litanies (awrad)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Silsila Khilafat and Biographical Records",
+          "name": "Khwaja Shams al-Din Sialwi",
+          "relationship": "Initiating Chishti-Nizami master and grantor of khilafat",
+          "slug": null
+        },
+        {
+          "evidenceType": "Academic Ijaza Documentation",
+          "name": "Mawlana Lutfullah Aligarhi",
+          "relationship": "Master in rational sciences (maqulat) and Akbari metaphysics",
+          "slug": null
+        },
+        {
+          "evidenceType": "Hadith Sanad Records",
+          "name": "Mawlana Ahmad Ali Saharanpuri",
+          "relationship": "Master in the six canonical hadith collections",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Nizam al-Din Awliya -> Nasir al-Din Chiragh Dihlawi -> Khwaja Nur Muhammad Maharwi -> Khwaja Suleman Taunswi -> Khwaja Shams al-Din Sialwi -> Pir Mehr Ali Shah Golrawi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Qutb-i Golra Sharif",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Senior Punjabi master of the Chishti revivalist network descending from Taunsa and Sial Sharif.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Initiated khalifa of Khwaja Shams al-Din Sialwi in the Chishti-Nizami branch.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "nizamiyya"
+      },
+      {
+        "affiliationNote": "Authoritative modern South Asian commentator and defender of Ibn Arabi's metaphysical school.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Pir Mehr ʿAli Shah Golrawi",
+    "originalScriptName": "پیر مہر علی شاہ گولڑوی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Tahqiq al-Haqq fi Kalimat al-Haqq (Defense of wahdat al-wujud)",
+      "Shams al-Hidayah (Exegetical treatise on prophetology)",
+      "Mirat al-Irfan (Collected Persian, Urdu, and Punjabi mystical verse)"
+    ],
+    "regionSlug": "punjab",
+    "residenceCenters": [
+      "Golra Sharif"
+    ],
+    "shortSummary": "Chishti-Nizami master of Golra Sharif renowned for his Akbari metaphysics, theological scholarship, and Punjabi lyrics.",
+    "slug": "pir-mehr-ali-shah-golrawi",
+    "teachingCenters": [
+      "Golra Sharif"
+    ],
+    "themes": [
+      "unity-of-being",
+      "prophecy-revelation",
+      "sama-sacred-music",
+      "hadith-prophetic-piety",
+      "vernacular-mystical-literature"
+    ],
+    "transmissionNotes": [
+      "Received Chishti-Nizami khilafat from Khwaja Shams al-Din Sialwi of Sial Sharif.",
+      "Transmitted Akbari metaphysics and Chishti spiritual authority through the Golra Sharif sanctuary."
+    ],
+    "transmissionRoleLabel": "Chishti-Nizami Shaykh and Akbari Metaphysician of Punjab",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sir Muhammad Iqbal",
+      "Shaykh Muhammad Iqbal Lahori",
+      "Shair-i Mashriq (Poet of the East)"
+    ],
+    "archiveId": "SSC-MPA-0371",
+    "biography": "Modern South Asian philosopher-poet educated in Lahore, Cambridge, and Munich whose Persian and Urdu verse and English lectures reconstructed Sufi selfhood (khudi) and spiritual dynamism.",
+    "birthPlace": "Sialkot, Punjab",
+    "birthYear": 1877,
+    "birthYearApprox": false,
+    "burialLocation": "Hazuri Bagh Mausoleum beside Badshahi Mosque, Lahore",
+    "chronologyNote": "1877-1938 CE; doctoral dissertation on Persian metaphysics submitted at Munich in 1907.",
+    "civilizationalImpacts": [
+      "Reimagined classical Persianate Sufi poetry through the modern philosophy of khudi (self-realization).",
+      "Authored The Reconstruction of Religious Thought in Islam engaging modern science and Sufi epistemology.",
+      "Shaped modern Muslim intellectual, aesthetic, and political thought from South Asia to Iran and beyond."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1938,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Khudi (creative spiritual individuation)",
+      "Transformative love (ishq) over dry intellect",
+      "Critique of world-negating quietist mysticism",
+      "Rumi as guide of dynamic spiritual ascension"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Philosophical Persian Masnavi",
+          "note": "Published in 1915, articulating his foundational metaphysics of khudi and critiquing passive self-negation.",
+          "originalTitle": "اسرارِ خودی",
+          "title": "Asrar-i Khudi"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Visionary Ascension Epic",
+          "note": "Published in 1932, a Persian celestial journey guided by Jalal al-Din Rumi across spiritual and historical spheres.",
+          "originalTitle": "جاوید نامہ",
+          "title": "Javid Nama"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Philosophical Lectures",
+          "note": "Seven English lectures (1930; expanded 1934) examining religious experience, time, egohood, and ijtihad in dialogue with Sufi and Western thought.",
+          "originalTitle": "The Reconstruction of Religious Thought in Islam",
+          "title": "The Reconstruction of Religious Thought in Islam"
+        }
+      ],
+      "civilizationalInfluence": "Iqbal revitalized Persian and Urdu philosophical poetry across the twentieth-century Muslim world, deeply influencing anticolonial self-conception in South Asia, modern Iranian religious intellectuals, and global Islamic philosophy of religion.",
+      "contemporaryRelevance": "His synthesis of Ahmad Sirhindi's affirmative spirituality, Rumi's evolutionary love, and modern phenomenology remains central to contemporary debates on Islamic modernity, human agency, and mystical epistemology.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Epistolary and Literary Records",
+          "name": "Sayyid Nazir Niazi",
+          "relationship": "Close intellectual companion, translator, and chronicler of Iqbal's late Lahore circle",
+          "slug": null
+        },
+        {
+          "evidenceType": "Philosophical Correspondence and Scholarship",
+          "name": "Khalifa Abd al-Hakim",
+          "relationship": "Philosophical interlocutor and interpreter of Iqbal's Sufi-modernist metaphysics",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate whether Iqbal rejected Sufism as such or sought to reclaim activist prophetic Sufism (Rumi, Hallaj, Sirhindi) against fatalistic shrine quietism and Neoplatonic self-erasure.",
+        "historicalEvidence": "Copiously documented in first-edition Persian, Urdu, and English publications, his 1907 Munich thesis, autograph manuscripts at the Iqbal Academy in Lahore, and thousands of dated letters.",
+        "philosophicalCommentary": "Reinterpreted fana and baqa not as ontological dissolution of finite consciousness into an undifferentiated Absolute, but as the finite ego's moral fortification through loving alignment with the Ultimate Ego.",
+        "traditionalNarrative": "Honored across South Asia as Hakim al-Ummat and spiritual disciple of Rumi who awakened Muslim civilization through prophetic devotion and visionary verse."
+      },
+      "extendedBiography": "Born in Sialkot in 1877 to a devout family steeped in Sufi piety, Muhammad Iqbal studied Arabic and Persian literature under Sayyid Mir Hasan before reading philosophy under Sir Thomas Arnold in Lahore, followed by advanced study at Trinity College, Cambridge, and a 1907 doctorate at Munich on metaphysics in Persia. Initiated into the Qadiriyya in youth, he returned to Lahore to practice law while composing transformative Persian and Urdu poetry.\\n\\nConfronting colonial subjugation and what he diagnosed as fatalistic quietism in decadent khanqah culture, Iqbal published Asrar-i Khudi (1915), Javid Nama (1932), and The Reconstruction of Religious Thought in Islam (1930-1934). Drawing centrally on Jalal al-Din Rumi, al-Hallaj, and Shaykh Ahmad Sirhindi, he recast spiritual realization as the intensification of khudi, the creative moral self acting as God's vicegerent in history, until his death in Lahore in 1938.",
+      "historicalControversies": "His sharp critique of Hafiz of Shiraz and pantheistic self-effacement in the 1915 first edition of Asrar-i Khudi sparked intense protest from traditional Sufi writers including Khwaja Hasan Nizami, prompting Iqbal to revise passages and clarify his fidelity to prophetic Sufism.",
+      "majorTeachings": [
+        "Spiritual realization strengthens rather than extinguishes individual moral consciousness (khudi) before God.",
+        "Mystical experience constitutes a cognitive, empirically meaningful dimension of human consciousness alongside scientific inquiry.",
+        "Continuous creative striving, ethical action, and prophetic love overcome civilizational stagnation and fatalism."
+      ],
+      "manuscriptsTextualHeritage": "Autograph poetic notebooks, extensive correspondence (Iqbal Nama), English lecture drafts, and early Lahore editions of his Persian and Urdu poetic collections are archived at the Iqbal Museum and Iqbal Academy in Lahore.",
+      "philosophicalContributions": [
+        "Constructed a modern Islamic process-personalist metaphysics bridging Rumi and Ahmad Sirhindi with critical engagement of Bergson, Whitehead, and Kant.",
+        "Defended religious and mystical consciousness in The Reconstruction of Religious Thought in Islam as an objective epistemic mode (\"Higher Sufism\") grounded in lived temporality."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad Iqbal, The Reconstruction of Religious Thought in Islam (London, Oxford University Press, 1934).",
+          "note": "Definitive seven-lecture philosophical exposition of religious experience, egohood, and Islamic renewal.",
+          "sourceType": "Authored Philosophical Text"
+        },
+        {
+          "citation": "Muhammad Iqbal, Kulliyat-i Iqbal Farsi (Lahore critical editions).",
+          "note": "Complete Persian poetic works including Asrar-i Khudi, Rumuz-i Bekhudi, Payam-i Mashriq, and Javid Nama.",
+          "sourceType": "Authored Poetic Corpus"
+        },
+        {
+          "citation": "Shaykh Ataullah (ed.), Iqbal Nama, Majmua-yi Makatib-i Iqbal (Lahore).",
+          "note": "Collected Urdu letters detailing his views on Ibn Arabi, Sirhindi, Rumi, and Sufi reform.",
+          "sourceType": "Epistolary Collection"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "E.J. Brill",
+          "title": "Gabriel's Wing, A Study into the Religious Ideas of Sir Muhammad Iqbal",
+          "year": "1963"
+        },
+        {
+          "author": "Javed Majeed",
+          "publication": "Routledge",
+          "title": "Muhammad Iqbal, Islam, Aesthetics and Postcolonialism",
+          "year": "2009"
+        },
+        {
+          "author": "Souleymane Bachir Diagne",
+          "publication": "CODESRIA",
+          "title": "Islam and Open Society, Fidelity and Movement in the Philosophy of Muhammad Iqbal",
+          "year": "2010"
+        }
+      ],
+      "spiritualPractices": [
+        "Dialogical poetic meditation (nazira) on Rumi's Masnavi as transformative spiritual and ethical pedagogy.",
+        "Pre-dawn Quranic recitation and prophetic praise (nat) cultivating inward presence (hudur)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical and Familial Letters",
+          "name": "Shaykh Nur Muhammad",
+          "relationship": "Father, early Sufi mentor, and Qadiri initiator in Sialkot",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical and Poetic Acknowledgements",
+          "name": "Shams al-Ulama Sayyid Mir Hasan Sialkoti",
+          "relationship": "Formative master in Arabic, Persian literature, and Islamic humanities",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Familial Qadiri initiation in Sialkot via Shaykh Nur Muhammad, combined with explicit transhistorical literary-spiritual discipleship to Jalal al-Din Rumi (Pir-i Rumi, Murid-i Hindi).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya and Rumi Literary-Mystical Reception"
+        }
+      ]
+    },
+    "historicalClassification": "modern_mystical_intellectual",
+    "honorificTitle": "Hakim al-Ummat wa Shair-i Mashriq",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Formally initiated into the Qadiriyya in youth, while operating as an independent philosopher-poet rather than a khanqah shaykh.",
+        "isDisputed": false,
+        "role": "Initiated Affiliate",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "ʿAllama Muhammad Iqbal",
+    "originalScriptName": "علامہ محمد اقبال",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Asrar-i Khudi (Persian philosophical masnavi on selfhood, 1915)",
+      "Javid Nama (Persian visionary epic guided by Rumi, 1932)",
+      "The Reconstruction of Religious Thought in Islam (Lectures, 1934)"
+    ],
+    "regionSlug": "lahore",
+    "residenceCenters": [
+      "Sialkot",
+      "Cambridge",
+      "Munich",
+      "Lahore"
+    ],
+    "shortSummary": "Philosopher-poet of Lahore who rearticulated Rumi, Sirhindi, and Sufi selfhood into a dynamic modern Islamic metaphysics.",
+    "slug": "allama-muhammad-iqbal",
+    "teachingCenters": [
+      "Lahore"
+    ],
+    "themes": [
+      "khudi-self-realization",
+      "philosophy-mystical-thought",
+      "poetry-artistic-expression",
+      "sufi-epistemology",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Qadiri lineage in youth and mentored in Islamic humanities by Mir Hasan.",
+      "Rearticulated Jalal al-Din Rumi and Ahmad Sirhindi for modern Islamic philosophy in Lahore."
+    ],
+    "transmissionRoleLabel": "Modern Philosopher-Poet of Sufi Selfhood (Khudi)",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Hakim al-Ummat Ashraf Ali Thanwi",
+      "Mujaddid al-Millat Thanwi",
+      "Shaykh Ashraf Ali Faruqi"
+    ],
+    "archiveId": "SSC-MPA-0372",
+    "biography": "Prolific Deobandi jurist and Chishti-Sabiri spiritual reformer at Khanqah Imdadiyya in Thana Bhawan who codified Sharia-grounded Sufi psychology across hundreds of treatises and discourses.",
+    "birthPlace": "Thana Bhawan, Muzaffarnagar District, North India",
+    "birthYear": 1863,
+    "birthYearApprox": false,
+    "burialLocation": "Ishq-i Bazan Graveyard, Thana Bhawan, North India",
+    "chronologyNote": "1863-1943 CE (1280-1362 AH); presided over Khanqah Imdadiyya in Thana Bhawan from 1897 until 1943.",
+    "civilizationalImpacts": [
+      "Systematized Deobandi Chishti-Sabiri spiritual pedagogy and moral therapeutics at Khanqah Imdadiyya.",
+      "Authored Shariat wa Tariqat and Bawadir al-Nawadir integrating Hanafi jurisprudence with Sufi psychology.",
+      "Reshaped modern South Asian Muslim domestic and devotional reform through widely printed Urdu manuals."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1943,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Inseparability of Sharia law and Tariqa ethics",
+      "Diagnostic spiritual psychology (islah-i batin)",
+      "Distinction of volitional states from emotions",
+      "Purification of social customs from innovation"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Juridical-Sufi Treatise",
+          "note": "Comprehensive Urdu exposition demonstrating that every authentic station of tasawwuf derives from Quranic, prophetic, and fiqh norms.",
+          "originalTitle": "شریعت و طریقت",
+          "title": "Shariat wa Tariqat"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Encyclopedic Mystical-Exegetical Compendium",
+          "note": "Advanced collection of subtle theological, juridical, and Akbari-Sabiri metaphysical inquiries.",
+          "originalTitle": "بوادر النوادر",
+          "title": "Bawadir al-Nawadir"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Manual of Spiritual Therapeutics",
+          "note": "Practical handbook derived from al-Ghazali for diagnosing virtues, vices, and remedies of the lower self.",
+          "originalTitle": "تعلیم الدین و قصد السبیل",
+          "title": "Talim al-Din and Qasd al-Sabil"
+        }
+      ],
+      "civilizationalInfluence": "Arguably the most prolific Sufi author of twentieth-century South Asia, Thanwi institutionalized print-era khanqah reform, training scores of khalifas who established Chishti-Sabiri centers across India, Pakistan, Bangladesh, and global diaspora communities.",
+      "contemporaryRelevance": "His clinical epistolary method of spiritual diagnosis (islah) and distinction between involuntary emotional states and voluntary moral obedience remain foundational in contemporary Deobandi Sufi networks worldwide.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Khilafat Registers and Published Malfuzat",
+          "name": "Mawlana Zafar Ahmad Usmani",
+          "relationship": "Nephew, senior Chishti-Sabiri khalifa, and hadith jurist",
+          "slug": null
+        },
+        {
+          "evidenceType": "Khilafat Registers and Biographical Works",
+          "name": "Mufti Muhammad Shafi Usmani",
+          "relationship": "Initiated khalifa, former Deoband mufti, and founder of Dar al-Ulum Karachi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Khilafat Registers and Epistolary Records",
+          "name": "Khwaja Aziz al-Hasan Majdhub Ghouri",
+          "relationship": "Chishti-Sabiri khalifa, mystical poet, and author of Ashraf al-Sawanih",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars examine the tension between his rigorous defense of Ibn Arabi and Rumi in elite texts and his strict prohibition of popular shrine festivals, music-accompanied sama, and unscripted devotional customs.",
+        "historicalEvidence": "Exceptionally well documented through over 800 printed books, multivolume stenographically recorded sermons and malfuzat, dated registers of discipleship correspondence (Tarbiyat al-Salikin), and colonial publishing records.",
+        "philosophicalCommentary": "Reconciled Ibn Arabi's ontology and Rumi's Masnavi (in his multi-volume commentary Kalid-i Masnavi) with strict Hanafi legal orthopraxy by framing tasawwuf as the interiorization of moral obligation (ihsan).",
+        "traditionalNarrative": "Revered across Deobandi silsilas as Hakim al-Ummat (Physician of the Community) whose disciplined sanctuary at Thana Bhawan revived the pristine sunna of the early Chishti-Sabiri elders."
+      },
+      "extendedBiography": "Born in Thana Bhawan in 1863, Ashraf Ali Thanwi graduated from Dar al-Ulum Deoband in 1883 after studying under Mawlana Muhammad Yaqub Nanautawi and Rashid Ahmad Gangohi. Initiated by correspondence and during pilgrimage in Mecca by Haji Imdadullah Muhajir Makki, he taught for fourteen years at Kanpur before returning in 1897 to revitalize his master's Khanqah Imdadiyya in Thana Bhawan.\\n\\nOver the next forty-six years until his death in 1943, Thanwi authored and dictated hundreds of works including Bayan al-Quran, Bihishti Zewar, Shariat wa Tariqat, Bawadir al-Nawadir, and the monumental Rumi commentary Kalid-i Masnavi. Recasting tasawwuf as clinical moral therapeutics (tibb-i ruhani), he insisted that spiritual perfection lies not in ecstatic anomalies or shrine festivities, but in purifying intention and fulfilling every juridical and ethical duty.",
+      "historicalControversies": "His strict fatwas against customary mawlid and urs ceremonies drew sharp polemics from Barelwi scholars, while in late colonial politics he supported the All-India Muslim League against the pro-Congress stance of fellow Deobandi leader Husayn Ahmad Madani.",
+      "majorTeachings": [
+        "Tasawwuf is identical with inward Sharia ethics (fiqh al-batin), governing sincerity, humility, and divine remembrance.",
+        "True spiritual states reside in voluntary moral obedience rather than involuntary ecstasies, visions, or miracles.",
+        "Systematic disclosure of inner spiritual ailments to a qualified shaykh enables targeted ethical transformation."
+      ],
+      "manuscriptsTextualHeritage": "His vast corpus of treatises, multi-volume malfuzat (Malfoozat-i Hakim al-Ummat), sermons, and diagnostic correspondence (Tarbiyat al-Salikin) was systematically transcribed, reviewed by Thanwi himself, and printed at Thana Bhawan and Deoband presses.",
+      "philosophicalContributions": [
+        "Formulated a volitional Sufi psychology distinguishing natural psychological impulses from morally accountable acts of the will.",
+        "Synthesized Akbari metaphysics and Rumi's poetics with Hanafi legal theory across Bawadir al-Nawadir and Kalid-i Masnavi."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ashraf Ali Thanwi, Shariat wa Tariqat (Thana Bhawan and Karachi editions).",
+          "note": "Systematic treatise proving the juridical foundations of Sufi psychology and spiritual stations.",
+          "sourceType": "Authored Sufi-Juridical Treatise"
+        },
+        {
+          "citation": "Ashraf Ali Thanwi, Bawadir al-Nawadir (Lahore and Karachi editions).",
+          "note": "Compendium of subtle metaphysical, exegetical, and Sufi inquiries.",
+          "sourceType": "Authored Philosophical-Sufi Compendium"
+        },
+        {
+          "citation": "Khwaja Aziz al-Hasan Ghouri, Ashraf al-Sawanih (4 vols., Thana Bhawan).",
+          "note": "Authoritative contemporary biography compiled by his close Chishti-Sabiri khalifa.",
+          "sourceType": "Biographical Source"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Muhammad Qasim Zaman",
+          "publication": "Oneworld Publications",
+          "title": "Ashraf Ali Thanawi, Islam in Modern South Asia",
+          "year": "2008"
+        },
+        {
+          "author": "Barbara Daly Metcalf",
+          "publication": "University of California Press",
+          "title": "Perfecting Women, Maulana Ashraf Ali Thanawi's Bihishti Zewar",
+          "year": "1990"
+        },
+        {
+          "author": "Ali Altaf Mian",
+          "publication": "University of Michigan Press",
+          "title": "Surviving Modernity, Ashraf Ali Thanvi and the Genres of Muslim World-Making",
+          "year": "2023"
+        }
+      ],
+      "spiritualPractices": [
+        "Epistolary self-accounting (islahi khat-o-kitabat) and structured suhbah at Khanqah Imdadiyya.",
+        "Regulated Chishti-Sabiri twelve-phrase dhikr and silent muraqabah stripped of non-juridical customs."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Epistolary Khilafat and Malfuzat Records",
+          "name": "Haji Imdadullah Muhajir Makki",
+          "relationship": "Initiating Chishti-Sabiri shaykh and grantor of khilafat in Mecca",
+          "slug": "haji-imdadullah-muhajir-makki"
+        },
+        {
+          "evidenceType": "Academic and Spiritual Biographical Records",
+          "name": "Mawlana Rashid Ahmad Gangohi",
+          "relationship": "Senior Deobandi mentor in hadith, fiqh, and Sabiri spiritual discipline",
+          "slug": null
+        },
+        {
+          "evidenceType": "Deoband Seminary Records",
+          "name": "Mawlana Muhammad Yaqub Nanautawi",
+          "relationship": "Formative teacher at Dar al-Ulum Deoband transmitting Chishti teachings",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Miyanji Nur Muhammad Jhanjhanawi -> Haji Imdadullah Muhajir Makki -> Mawlana Ashraf Ali Thanwi -> modern Chishti-Sabiri-Imdadi khalifas across South Asia.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Sabiriyya (Imdadiyya-Ashrafiyya)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Hakim al-Ummat",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal twentieth-century reformist codifier of Chishti khanqah pedagogy in North India.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Senior khalifa of Haji Imdadullah presiding over Khanqah Imdadiyya at Thana Bhawan.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "sabiriyya"
+      }
+    ],
+    "name": "Mawlana Ashraf ʿAli Thanwi",
+    "originalScriptName": "مولانا اشرف علی تھانوی",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Shariat wa Tariqat (Treatise uniting Hanafi fiqh and tasawwuf)",
+      "Bawadir al-Nawadir (Compendium of metaphysical and Sufi inquiries)",
+      "Tarbiyat al-Salikin (Diagnostic correspondence on Sufi psychology)"
+    ],
+    "regionSlug": "north-india",
+    "residenceCenters": [
+      "Deoband",
+      "Kanpur",
+      "Thana Bhawan"
+    ],
+    "shortSummary": "Chishti-Sabiri deputy of Haji Imdadullah at Thana Bhawan who codified Sharia-grounded Sufi psychology and moral reform.",
+    "slug": "ashraf-ali-thanwi",
+    "teachingCenters": [
+      "Kanpur",
+      "Thana Bhawan"
+    ],
+    "themes": [
+      "spiritual-psychology",
+      "tazkiyah-purification",
+      "jurisprudence-fiqh",
+      "reform-renewal",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Received Chishti-Sabiri khilafat from Haji Imdadullah Muhajir Makki in Mecca.",
+      "Directed Khanqah Imdadiyya at Thana Bhawan and authorized numerous twentieth-century khalifas."
+    ],
+    "transmissionRoleLabel": "Chishti-Sabiri Spiritual Reformer and Codifier of Sufi Therapeutics",
+    "verificationStatus": "verified"
+  }
+]

@@ -1,0 +1,1076 @@
+[
+  {
+    "alternateNames": [
+      "Shaykh Jalal al-Din Mujarrad Kunyawi",
+      "Shah Jalal al-Yamani",
+      "Shah Jalal of Sylhet"
+    ],
+    "archiveId": "SSC-MPA-0315",
+    "biography": "Hazrat Shah Jalal Mujarrad settled in Sylhet in the early fourteenth century, establishing a frontier hospice celebrated for ascetic service and visited by the Moroccan traveler Ibn Battuta in 1345.",
+    "birthPlace": "Konya or Yemen (disputed across early epigraphic and tazkira traditions)",
+    "birthYear": 1271,
+    "birthYearApprox": true,
+    "burialLocation": "Dargah of Hazrat Shah Jalal, Sylhet, Bangladesh",
+    "chronologyNote": "Visited firsthand in Sylhet by Ibn Battuta in 1345 CE; regional epigraphic and historical traditions place his death in 746 AH / 1346 CE.",
+    "civilizationalImpacts": [
+      "Catalyzed agrarian settlement and gradual Islamization across the Surma Valley in eastern Bengal.",
+      "Established Sylhet's premier shrine institution, shaping Bengali devotional memory for seven centuries."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1346,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tajarrud (celibate ascetic detachment)",
+      "Khidmah and frontier hospitality",
+      "Zuhd (rigorous material renunciation)",
+      "Tawakkul (complete reliance on God)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Shah Jalal Mujarrad's hospice in Sylhet became the foundational spiritual institution of eastern Bengal, integrating rural communities into Islamic devotional life while establishing an enduring model of frontier khanaqah hospitality and social arbitration across Assam and Bangladesh.",
+      "contemporaryRelevance": "His dargah in Sylhet remains one of South Asia's most active pilgrimage centers, studied by historians of Islamization such as Richard Eaton as a primary case of Sufi charisma interacting with agrarian frontier transformation.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Regional Epigraphic and Shrine Tradition",
+          "name": "Hazrat Shah Paran",
+          "relationship": "Nephew and prominent companion-disciple in the Sylhet mission",
+          "slug": null
+        },
+        {
+          "evidenceType": "Regional Shrine Tradition",
+          "name": "Haydar Ghazi",
+          "relationship": "Companion-disciple associated with early Sultanate administration in Sylhet and Sonargaon",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Ibn Battuta later conflated aspects of Shah Jalal of Sylhet with Jalaluddin Tabrizi of Pandua in memory, while early sources diverge between a Konya/Turkistan origin (1505 inscription and Gulzar-i Abrar) and a Hadrami-Yemeni origin (nineteenth-century Suhayl-i Yaman).",
+        "historicalEvidence": "Attested directly by Ibn Battuta's 1345 eyewitness account in the Rihla, early sixteenth-century Bengal Sultanate Arabic inscriptions naming Shaykh Jalal Mujarrad Kunyawi, and Muhammad Ghawthi Shattari's Gulzar-i Abrar (1613).",
+        "philosophicalCommentary": "Embodies practical frontier Sufism centered on embodied asceticism (tajarrud), radical hospitality, and moral presence rather than speculative metaphysical treatise writing.",
+        "traditionalNarrative": "Bengali hagiography portrays him arriving with 360 awliya bearing sacred soil from his uncle Sayyid Ahmad Kabir to aid Sikandar Khan Ghazi's 1303 conquest of Raja Gaur Govinda's Sylhet kingdom."
+      },
+      "extendedBiography": "Hazrat Shah Jalal Mujarrad emerged in the early fourteenth century as the foremost Sufi pioneer of Sylhet in eastern Bengal. Sultanate epigraphy of 1505 styles him Shaykh Jalal Mujarrad Kunyawi, while Muhammad Ghawthi Shattari's Gulzar-i Abrar (1613) connects his training to Central Asian masters prior to his migration into Bengal around the 1303 conquest of Sylhet.\n\nIn 1345 the Moroccan traveler Ibn Battuta visited his hill hospice, describing his lean frame, decades of continuous ten-day fasts, and generous distribution of gifts to visitors. Through ascetic discipline and frontier hospitality, his community anchored Muslim settlement in the Surma Valley, and after his death in 1346 his Sylhet dargah became Bengal's premier shrine.",
+      "historicalControversies": "Modern historians debate the chronological layering of his biography, distinguishing the ascetic mystic observed by Ibn Battuta and named Kunyawi in Sultanate epigraphy from the martial motifs amplified in Nasiruddin Haydar's 1860 Persian hagiography Suhayl-i Yaman.",
+      "majorTeachings": [
+        "Lifelong celibate detachment (tajarrud) dedicated wholly to divine remembrance and service",
+        "Redistribution of all votive offerings to travelers, the indigent, and frontier settlers",
+        "Disciplined bodily austerity harmonizing solitary devotion with communal guidance"
+      ],
+      "manuscriptsTextualHeritage": "Shah Jalal left no authored treatises; textual knowledge of his life survives through Ibn Battuta's Arabic travelogue, Sultanate stone inscriptions from Sylhet, Mughal-era biographical compendia such as Gulzar-i Abrar, and later Bengali and Persian shrine chronicles.",
+      "philosophicalContributions": [
+        "Exemplified action-oriented khanaqah ethics as a vehicle of cultural integration on the Bengal frontier",
+        "Modeled absolute material non-possession within an institutional hospice economy"
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn Battuta, Tuhfat al-Nuzzar fi Ghara'ib al-Amsar wa Aja'ib al-Asfar (Rihla), account of 1345 visit to Sylhet",
+          "note": "Earliest eyewitness portrait of Shah Jalal's ascetic regimen and hospice in the Bengal hills.",
+          "sourceType": "Travelogue / Eyewitness Account"
+        },
+        {
+          "citation": "Sylhet Sultanate Arabic Inscription of Reign of Alauddin Husayn Shah (911 AH / 1505 CE)",
+          "note": "Epigraphic record explicitly styling him Shaykh Jalal Mujarrad Kunyawi.",
+          "sourceType": "Epigraphic Inscription"
+        },
+        {
+          "citation": "Muhammad Ghawthi Shattari, Gulzar-i Abrar (compiled 1613 CE)",
+          "note": "Mughal-era Sufi biographical dictionary preserving early Central Asian and Bengali transmission accounts.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Richard M. Eaton",
+          "publication": "University of California Press",
+          "title": "The Rise of Islam and the Bengal Frontier, 1204–1760",
+          "year": "1993"
+        },
+        {
+          "author": "Abdul Karim",
+          "publication": "Asiatic Society of Pakistan / Bangladesh",
+          "title": "Social History of the Muslims in Bengal (Down to A.D. 1538)",
+          "year": "1959"
+        },
+        {
+          "author": "N. Hanif",
+          "publication": "Sarup & Sons / Encyclopaedia of Sufism",
+          "title": "Biographical Encyclopaedia of Sufis: South Asia",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Continuous ten-day fasting cycles broken minimally with cow's milk, as witnessed by Ibn Battuta",
+        "Nocturnal vigil (tahajjud) and solitary remembrance within a hilltop hospice setting"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Late Hagiographical Tradition (Suhayl-i Yaman)",
+          "name": "Sayyid Ahmad Kabir Suhrawardi",
+          "relationship": "Maternal uncle and Suhrawardi spiritual mentor in traditional Bengali accounts",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Suhrawardi and Central Asian Yasawi affiliations linking Sayyid Ahmad Kabir or Turkistani khwajagan masters to Shah Jalal Mujarrad in Sylhet",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Suhrawardiyya / Central Asian Frontier Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Mujarrad (The Celibate Ascetic)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Associated in South Asian tazkiras with Suhrawardi and Central Asian initiatic lineages",
+        "isDisputed": true,
+        "role": "Regional Pioneer",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "Hazrat Shah Jalal Mujarrad",
+    "originalScriptName": "شاہ جلال مجرد",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Ibn Battuta, Rihla (Tuhfat al-Nuzzar)",
+      "Sylhet Arabic Inscription of Kunyawi (1505 CE)",
+      "Muhammad Ghawthi Shattari, Gulzar-i Abrar (1613)"
+    ],
+    "regionSlug": "bengal",
+    "residenceCenters": [
+      "Sylhet"
+    ],
+    "shortSummary": "Fourteenth-century Sufi pioneer of Sylhet whose ascetic hospice in eastern Bengal was described firsthand by Ibn Battuta.",
+    "slug": "shah-jalal-mujarrad-sylheti",
+    "teachingCenters": [
+      "Sylhet"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "khanaqah-ribat-institutions",
+      "contemplation-dhikr",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Linked in Mughal-era tazkiras to Central Asian Yasawi and Suhrawardi initiatic lineages.",
+      "Firsthand hospice life in Sylhet recorded by Ibn Battuta following his 1345 visit."
+    ],
+    "transmissionRoleLabel": "Sufi Pioneer of Eastern Bengal",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Nasir al-Din Mahmud Awadhi",
+      "Chiragh-i-Dehli",
+      "Roshan Chiragh-i-Dehli"
+    ],
+    "archiveId": "SSC-MPA-0316",
+    "biography": "Shaykh Nasiruddin Mahmud Chiragh-i-Dehli led the Delhi Chishti center during Muhammad bin Tughluq's reign, articulating a Sunnah-grounded mystical ethic preserved in the malfuzat Khayr al-Majalis.",
+    "birthPlace": "Ayodhya (Awadh), North India",
+    "birthYear": 1274,
+    "birthYearApprox": false,
+    "burialLocation": "Dargah Chiragh-i-Dehli, New Delhi, India",
+    "chronologyNote": "Born c. 675 AH / 1274–1276 CE in Awadh; died 18 Ramadan 757 AH / 14 September 1356 CE in Delhi.",
+    "civilizationalImpacts": [
+      "Preserved Chishti institutional continuity in Delhi after Tughluq forced migrations to Daulatabad.",
+      "Reoriented North Indian Chishti pedagogy toward explicit scriptural and juristic alignment."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1356,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ittiba-i Sunnah (prophetic conformity)",
+      "Sabr amid political trials in Delhi",
+      "Sama regulated by legal-ethical norms",
+      "Habs-i dam (breath control in dhikr)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "As the last unified supreme Chishti master of Sultanate Delhi, Nasiruddin preserved the order's moral autonomy during Tughluq centralization and fostered the provincial dispersion of Chishti scholarship across the Deccan, Gujarat, and Jaunpur.",
+      "contemporaryRelevance": "His recorded assemblies in Khayr al-Majalis remain foundational for studying the interplay of Hanafi jurisprudence, Sufi contemplative discipline, and urban social welfare in medieval India.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary Malfuzat and Tabaqat Consensus",
+          "name": "Sayyid Muhammad al-Husayni Gesudaraz",
+          "relationship": "Foremost khalifa who carried the Chishti-Nizami lineage from Delhi to Gulbarga",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary Malfuzat Authorship",
+          "name": "Hamid Qalandar",
+          "relationship": "Disciple and compiler of Nasiruddin's hundred assemblies in Khayr al-Majalis",
+          "slug": "hamid-qalandar"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Kamaluddin Allama",
+          "relationship": "Nephew and scholarly khalifa active in Delhi and Gujarat",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians debate the extent of Sultan Muhammad bin Tughluq's alleged physical mistreatment of Nasiruddin, noting that early Chishti sources emphasize quiet forbearance whereas later court and hagiographical writers dramatized the confrontation.",
+        "historicalEvidence": "Extensively documented in contemporary Delhi sources including Hamid Qalandar's Khayr al-Majalis (reviewed by Nasiruddin himself), Amir Khurd's Siyar al-Awliya, and Ziyauddin Barani's Tarikh-i Firuz Shahi.",
+        "philosophicalCommentary": "Demonstrates how fourteenth-century Chishti masters responded to ulama critique and Tughluq legalism by anchoring mystical interiority explicitly in prophetic Sunnah without abandoning sama or world-renouncing poverty.",
+        "traditionalNarrative": "Venerated as the 'Lamp of Delhi' whose prayers sustained the desolate capital when other saints departed for the Deccan, and who survived an assault by an unstable Qalandar named Turab with serene forgiveness."
+      },
+      "extendedBiography": "Born in Awadh, Shaykh Nasiruddin Mahmud embraced asceticism at twenty-five and migrated to Delhi in middle age to enter the circle of Shaykh Nizamuddin Auliya. Designated Nizamuddin's principal Delhi successor before 1325, he steadfastly maintained the capital's Chishti hospice despite Sultan Muhammad bin Tughluq's forced deportations to Daulatabad and state pressures on independent mystics.\n\nRecorded in Khayr al-Majalis, his pedagogy aligned Chishti interior discipline strictly with prophetic Sunnah, disallowing instrumental music in sama and prostration to masters. Before his death in 1356, he ordered Nizamuddin's sacred relics buried with him, decentralizing Chishti authority while his khalifa Gesudaraz carried the lineage to the Deccan.",
+      "historicalControversies": "Nasiruddin navigated intense debates in Delhi over the legality of musical instruments in sama and the permissibility of reverential prostration (sajda-yi tahiyyat), forbidding both to bring Chishti practice into strict accord with Hanafi fiqh.",
+      "majorTeachings": [
+        "Strict conformity of Sufi ritual and personal conduct to the prophetic Sunnah and Hanafi law",
+        "Patient endurance of worldly affliction and service to distressed urban populations without royal patronage",
+        "Regulation of sama without musical instruments and prohibition of prostration before spiritual masters"
+      ],
+      "manuscriptsTextualHeritage": "Nasiruddin's oral teachings survive primarily in Hamid Qalandar's verified Persian malfuzat Khayr al-Majalis (edited by K. A. Nizami, Aligarh, 1959); later minor tracts such as Saha'if al-Suluk were attributed to his circle in manuscript collections.",
+      "philosophicalContributions": [
+        "Harmonized classical Chishti love-mysticism with rigorous juristic and hadith-based ethical norms",
+        "Redefined Chishti khilafat away from centralized Delhi monarchy by burying Nizamuddin's succession insignia"
+      ],
+      "primarySources": [
+        {
+          "citation": "Hamid Qalandar, Khayr al-Majalis, ed. Khaliq Ahmad Nizami (Aligarh Muslim University, 1959)",
+          "note": "One hundred teaching sessions recorded directly from Nasiruddin in Delhi starting in 1353 CE.",
+          "sourceType": "Malfuzat (Recorded Discourses)"
+        },
+        {
+          "citation": "Sayyid Muhammad ibn Mubarak Kirmani (Amir Khurd), Siyar al-Awliya (compiled c. 1351–1382 CE)",
+          "note": "Contemporary Chishti biographical chronicle by a fellow disciple of Nizamuddin's circle.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Shaykh Abd al-Haqq Muhaddith Dehlavi, Akhbar al-Akhyar fi Asrar al-Abrar",
+          "note": "Authoritative Mughal-era critical biography of Indian Sufi masters.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Idarah-i Adabiyat-i Delli",
+          "title": "The Life and Times of Shaikh Nasir-u'd-din Chiragh-i-Dehli",
+          "year": "1991"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. 1",
+          "year": "1978"
+        },
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        }
+      ],
+      "spiritualPractices": [
+        "Breath regulation (pas-i anfas / habs-i dam) during silent meditative remembrance in seclusion",
+        "Vocal sama assemblies conducted under strict conditions of ethical purity and non-instrumental recitation"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary Malfuzat and Tabaqat Consensus",
+          "name": "Shaykh Nizamuddin Auliya",
+          "relationship": "Initiating Chishti master who invested him with primary khilafat for Delhi",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Muinuddin Chishti -> Qutbuddin Bakhtiyar Kaki -> Fariduddin Ganjshakar -> Nizamuddin Auliya -> Nasiruddin Mahmud Chiragh-i-Dehli",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Chiragh-i-Dehli (Lamp of Delhi)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal fourth-generation custodian of the main Indian Chishti center in Delhi",
+        "isDisputed": false,
+        "role": "Lineage Custodian",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Chief Delhi successor of Shaykh Nizamuddin Auliya",
+        "isDisputed": false,
+        "role": "Principal Successor",
+        "slug": "nizamiyya"
+      }
+    ],
+    "name": "Shaykh Nasiruddin Mahmud Chiragh-i-Dehli",
+    "originalScriptName": "شیخ نصیر الدین محمود چراغ دہلی",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Hamid Qalandar, Khayr al-Majalis (malfuzat)",
+      "Amir Khurd, Siyar al-Awliya",
+      "Abd al-Haqq Muhaddith Dehlavi, Akhbar al-Akhyar"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Awadh",
+      "Delhi"
+    ],
+    "shortSummary": "Principal Delhi successor of Nizamuddin Auliya who harmonized Chishti contemplative pedagogy with strict prophetic Sunnah.",
+    "slug": "nasiruddin-chiragh-dehlavi",
+    "teachingCenters": [
+      "Delhi"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "hadith-prophetic-piety",
+      "jurisprudence-fiqh",
+      "contemplation-dhikr",
+      "sama-sacred-music"
+    ],
+    "transmissionNotes": [
+      "Received Nizamuddin Auliya's khilafat cloak and led the central Delhi Chishti hospice.",
+      "Initiated Sayyid Muhammad Gesudaraz, transmitting the Nizami line to the Deccan."
+    ],
+    "transmissionRoleLabel": "Principal Chishti Custodial Master of Delhi",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Akhi Siraj",
+      "Siraj al-Din Uthman",
+      "Aina-yi Hind"
+    ],
+    "archiveId": "SSC-MPA-0317",
+    "biography": "Trained in Delhi under Shaykh Nizamuddin Auliya and Fakhruddin Zarradi, Shaykh Akhi Sirajuddin Uthman returned to Lakhnauti and Pandua, founding the earliest organized Chishti khanaqah network in Bengal.",
+    "birthPlace": "Gaur (Lakhnauti), Bengal",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Pirana Pir Dargah, Sadullapur, Gaur (Malda), West Bengal, India",
+    "chronologyNote": "Educated and invested with khilafat in Delhi prior to 1325 CE; active in Gaur and Pandua until his death in 758 AH / 1357 CE.",
+    "civilizationalImpacts": [
+      "Transplanted Delhi's Chishti library culture and langar hospitality to the Bengal Sultanate capitals.",
+      "Founded the Gaur-Pandua Chishti network that educated generations of Bengali scholars and rulers."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1357,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of ilm and Chishti suluk",
+      "Suhbah and charitable public kitchens",
+      "Adab of spiritual service in Bengal"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Akhi Siraj transplanted the intellectual and institutional synthesis of Nizamuddin Auliya's Delhi hospice into the newly independent Ilyas Shahi Bengal Sultanate, creating the Gaur-Pandua spiritual dynasty of Alaul Haq and Nur Qutb Alam.",
+      "contemporaryRelevance": "Studied by historians of medieval South Asia as the decisive bridge connecting North Indian Indo-Persian Chishti textual culture with regional Bengali Islamic institutions.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Shaykh Alaul Haq Pandawi",
+          "relationship": "Principal successor in Pandua who humbled his aristocratic status by carrying Akhi Siraj's hot cauldron",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Minor biographical variations exist regarding whether his family originally hailed from Badayun before settling in Gaur, though all early Chishti sources agree his mother resided in Bengal and his mission centered on Lakhnauti and Pandua.",
+        "historicalEvidence": "Attested by his contemporary fellow-disciple Amir Khurd in Siyar al-Awliya, Abd al-Haqq Muhaddith Dehlavi's Akhbar al-Akhyar, and Sultanate epigraphic and historical records in Gaur and Pandua.",
+        "philosophicalCommentary": "Illustrates Nizamuddin Auliya's insistence that regional Chishti deputies unite rigorous formal learning (ilm-i zahir) with interior purification before assuming independent spiritual authority.",
+        "traditionalNarrative": "Celebrated for burying the sacred robes received from Nizamuddin at Sadullapur and training the wealthy nobleman Alaul Haq by having him walk barefoot before his palanquin carrying a blazing stove pot on his head to dissolve aristocratic pride."
+      },
+      "extendedBiography": "Shaykh Akhi Sirajuddin Uthman travelled in youth from eastern India to Delhi to join the khanaqah of Shaykh Nizamuddin Auliya. Observing that the devoted young seeker lacked formal scholastic grounding, Nizamuddin entrusted him to Mawlana Fakhruddin Zarradi, under whom Sirajuddin mastered Arabic grammar and jurisprudence within six months before receiving Chishti khilafat and the honorific Aina-e-Hind ('Mirror of India').\n\nFollowing Nizamuddin's death in 1325 and a period of fellowship with Nasiruddin Chiragh-i-Dehli, Akhi Siraj returned to Bengal carrying manuscripts from his master's Delhi library. Operating across Lakhnauti (Gaur) and Pandua, he instituted public langar kitchens, attracted Sultanate elites and commoners alike, and initiated Shaykh Alaul Haq Pandawi before his death in 1357.",
+      "historicalControversies": "No doctrinal controversies attach to Akhi Siraj; his career exemplifies Nizamuddin Auliya's deliberate refusal to confer khilafat until a mystic acquired solid competence in Arabic grammar and Islamic jurisprudence.",
+      "majorTeachings": [
+        "Indispensability of formal religious scholarship alongside contemplative Sufi training",
+        "Eradication of social and aristocratic pride through humble physical service to the poor",
+        "Open public hospitality through mobile and hospice langar kitchens across Bengal"
+      ],
+      "manuscriptsTextualHeritage": "Although Akhi Siraj left no independent authored treatise, Amir Khurd records that he transferred prized books from Nizamuddin Auliya's personal waqf library in Delhi to Lakhnauti, seeding Chishti textual transmission in Bengal; Fakhruddin Zarradi composed concise grammatical texts such as Tasrif-i Zarradi specifically for his instruction.",
+      "philosophicalContributions": [
+        "Institutionalized Nizamuddin Auliya's union of scholastic literacy and mystical service in eastern India",
+        "Established non-sectarian charitable kitchens (langar) as central civic anchors in Sultanate Bengal"
+      ],
+      "primarySources": [
+        {
+          "citation": "Amir Khurd, Siyar al-Awliya (compiled c. 1351–1382 CE)",
+          "note": "Eyewitness-generation Delhi account of Akhi Siraj's education under Zarradi and investiture as Aina-e-Hind.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Shaykh Abd al-Haqq Muhaddith Dehlavi, Akhbar al-Akhyar fi Asrar al-Abrar",
+          "note": "Standard Mughal-era notice detailing his Bengal mission and training of Alaul Haq Pandawi.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Ghulam Husayn Salim, Riyaz al-Salatin (1788 CE)",
+          "note": "Regional Persian chronicle documenting his shrine and enduring influence in Gaur and Pandua.",
+          "sourceType": "Regional Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Abdul Karim",
+          "publication": "Asiatic Society of Pakistan",
+          "title": "Social History of the Muslims in Bengal (Down to A.D. 1538)",
+          "year": "1959"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. 1",
+          "year": "1978"
+        },
+        {
+          "author": "Richard M. Eaton",
+          "publication": "University of California Press",
+          "title": "The Rise of Islam and the Bengal Frontier, 1204–1760",
+          "year": "1993"
+        }
+      ],
+      "spiritualPractices": [
+        "Humbling the ego (nafs) through menial domestic and kitchen labor in the hospice",
+        "Itinerant spiritual companionship accompanied by continuous public food distribution"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Contemporary Tabaqat (Siyar al-Awliya)",
+          "name": "Shaykh Nizamuddin Auliya",
+          "relationship": "Initiating Chishti master who conferred khilafat and the title Aina-e-Hind",
+          "slug": null
+        },
+        {
+          "evidenceType": "Contemporary Tabaqat (Siyar al-Awliya)",
+          "name": "Mawlana Fakhruddin Zarradi",
+          "relationship": "Senior Chishti scholar in Delhi who instructed him in Arabic grammar and fiqh",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Fariduddin Ganjshakar -> Nizamuddin Auliya -> Akhi Sirajuddin Uthman (Aina-e-Hind) -> Alaul Haq Pandawi -> Nur Qutb Alam",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya (Bengal Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Aina-e-Hind (Mirror of India)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the organized Chishti khanaqah network in Bengal",
+        "isDisputed": false,
+        "role": "Regional Founder",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Invested deputy of Nizamuddin Auliya assigned to Bengal",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "nizamiyya"
+      }
+    ],
+    "name": "Shaykh Akhi Sirajuddin ʿUthman (Aina-e-Hind)",
+    "originalScriptName": "شیخ اخی سراج الدین عثمان آئینہ ہند",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Amir Khurd, Siyar al-Awliya",
+      "Abd al-Haqq Muhaddith Dehlavi, Akhbar al-Akhyar",
+      "Ghulam Husayn Salim, Riyaz al-Salatin"
+    ],
+    "regionSlug": "bengal",
+    "residenceCenters": [
+      "Delhi",
+      "Gaur (Lakhnauti)",
+      "Pandua"
+    ],
+    "shortSummary": "Scholar-disciple of Nizamuddin Auliya honored as Aina-e-Hind who established the Chishti-Nizami spiritual lineage in Bengal.",
+    "slug": "akhi-siraj-ainae-hind",
+    "teachingCenters": [
+      "Gaur (Lakhnauti)",
+      "Pandua"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "education-knowledge-preservation",
+      "khanaqah-ribat-institutions",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Authorized by Nizamuddin Auliya after completing advanced Arabic studies in Delhi.",
+      "Initiated Alaul Haq Pandawi, establishing the primary Chishti lineage of Bengal."
+    ],
+    "transmissionRoleLabel": "Founder of the Bengal Chishti-Nizami Branch",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mawlana Hamid Qalandar",
+      "Hamid al-Din Qalandar"
+    ],
+    "archiveId": "SSC-MPA-0318",
+    "biography": "Associated in youth with Nizamuddin Auliya and later trained under Nasiruddin Chiragh-i-Dehli, Hamid Qalandar compiled Khayr al-Majalis, a foundational Persian malfuzat of fourteenth-century Delhi Sufism.",
+    "birthPlace": "Delhi region, North India",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Delhi, India",
+    "chronologyNote": "Blessed in youth by Nizamuddin Auliya (d. 1325); began compiling Khayr al-Majalis in Delhi in 754 AH / 1353 CE; died c. 768 AH / 1366 CE.",
+    "civilizationalImpacts": [
+      "Preserved crucial social and economic history of Tughluq Delhi through the dialogues of Khayr al-Majalis.",
+      "Documented the doctrinal transition between Nizamuddin Auliya's era and mid-fourteenth-century Sufism."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      }
+    ],
+    "deathYear": 1366,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Malfuzat fidelity as spiritual archive",
+      "Qalandari detachment tempered by adab",
+      "Persian mystical lyricism in service"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified",
+          "genre": "Malfuzat (Recorded Spiritual Discourses)",
+          "note": "One hundred assemblies of Shaykh Nasiruddin Chiragh-i-Dehli recorded from 1353 CE with an appended biographical supplement; critically edited by K. A. Nizami (1959).",
+          "originalTitle": "خیر المجالس",
+          "title": "Khayr al-Majalis"
+        }
+      ],
+      "civilizationalInfluence": "Through Khayr al-Majalis, Hamid Qalandar established the second great pillar of authentic Delhi Chishti malfuzat literature after Amir Hasan Sajzi's Fawa'id al-Fu'ad, preserving priceless eyewitness evidence on market prices, public charity, and mystical pedagogy under the Khalji and Tughluq sultans.",
+      "contemporaryRelevance": "Modern historians of medieval India rely extensively on Hamid Qalandar's prose records to reconstruct non-courtly social history, ethical thought, and oral teaching methods in fourteenth-century Delhi.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Classical critics such as Amir Khurd disparaged Hamid's skill as a Persian poet while acknowledging his sincerity; modern scholars value his straightforward, unembellished prose precisely for its documentary reliability in recording Nasiruddin's voice.",
+        "historicalEvidence": "Directly attested through his own autobiographical remarks in Khayr al-Majalis, contemporary commentary by Amir Khurd in Siyar al-Awliya, and Abd al-Haqq Muhaddith Dehlavi's Akhbar al-Akhyar.",
+        "philosophicalCommentary": "Exemplifies the domestication of Qalandari antinomian temperament within law-abiding Chishti companionship (suhbah) and disciplined literary stewardship.",
+        "traditionalNarrative": "Remembered as the youth whom Nizamuddin Auliya playfully foresaw becoming a Qalandar when sharing broken bread with his father, and who later found spiritual shelter recording the words of Nasiruddin Chiragh-i-Dehli."
+      },
+      "extendedBiography": "Hamid Qalandar entered the devotional circle of Shaykh Nizamuddin Auliya in youth, when the master foretold his Qalandari temperament. Despite adopting outward Qalandari dress, Hamid adhered to sober Chishti norms, residing briefly in Deogir during Tughluq migrations before returning to Delhi as an intimate attendant of Shaykh Nasiruddin Mahmud Chiragh-i-Dehli.\n\nStarting in 1353, Hamid recorded one hundred assemblies of Nasiruddin in Khayr al-Majalis, submitting drafts for his master's review and appending a biographical notice after 1356. While biographers noted his lost Persian verse, his malfuzat ranks beside Fawa'id al-Fu'ad as a primary monument of fourteenth-century South Asian Sufi literature.",
+      "historicalControversies": "Amir Khurd remarked sharply on the modest literary quality of Hamid's ghazals and noted his outward Qalandari habit of shaving facial hair, yet Nasiruddin Chiragh-i-Dehli personally reviewed and approved Hamid's compilation of Khayr al-Majalis.",
+      "majorTeachings": [
+        "Scrupulous textual honesty in recording a spiritual master's spoken counsel without fabrication",
+        "Reconciliation of Qalandari world-renunciation with shariah-observant Chishti etiquette",
+        "Devotional companionship (suhbah) as transformative pedagogy for seekers of varied temperaments"
+      ],
+      "manuscriptsTextualHeritage": "Khayr al-Majalis survives in multiple Indian and European Persian manuscripts and was critically edited by Khaliq Ahmad Nizami at Aligarh in 1959; Hamid's independent Persian poetic compositions mentioned by Amir Khurd and Abd al-Haqq Dehlavi are no longer extant as a separate diwan.",
+      "philosophicalContributions": [
+        "Advanced the South Asian malfuzat genre by appending a structured biographical supplement (takmila) to oral dialogues",
+        "Demonstrated how non-elite urban voices and socio-economic realities entered Indo-Persian mystical historiography"
+      ],
+      "primarySources": [
+        {
+          "citation": "Hamid Qalandar, Khayr al-Majalis, ed. Khaliq Ahmad Nizami (Aligarh, 1959)",
+          "note": "Contains Hamid's firsthand dialogues with Nasiruddin and autobiographical notices of his youth in Delhi and Deogir.",
+          "sourceType": "Authored Malfuzat"
+        },
+        {
+          "citation": "Amir Khurd, Siyar al-Awliya (compiled c. 1351–1382 CE)",
+          "note": "Contemporary biographical notice assessing Hamid's Qalandari affiliation and poetic output.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Shaykh Abd al-Haqq Muhaddith Dehlavi, Akhbar al-Akhyar fi Asrar al-Abrar",
+          "note": "Mughal-era critical summary of Hamid Qalandar's relationship with Nizamuddin and Nasiruddin.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Aligarh Muslim University Department of History",
+          "title": "Introduction to Khair-u'l-Majalis: Conversations of Shaikh Nasir-u'd-din Chiragh of Delhi",
+          "year": "1959"
+        },
+        {
+          "author": "Bruce B. Lawrence",
+          "publication": "Imperial Iranian Academy of Philosophy",
+          "title": "Notes from a Distant Flute: The Extant Literature of Pre-Mughal Indian Sufism",
+          "year": "1978"
+        },
+        {
+          "author": "Carl W. Ernst",
+          "publication": "SUNY Press",
+          "title": "Eternal Garden: Mysticism, History, and Politics at a South Asian Sufi Center",
+          "year": "1992"
+        }
+      ],
+      "spiritualPractices": [
+        "Attentive presence in the master's teaching circle (majlis) combined with immediate written transcription",
+        "Voluntary poverty and Qalandari detachment subordinated to Chishti rules of prayer and conduct"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Testimony in Khayr al-Majalis",
+          "name": "Shaykh Nizamuddin Auliya",
+          "relationship": "Early spiritual benefactor in Delhi who blessed him in youth",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary Malfuzat Authorship",
+          "name": "Shaykh Nasiruddin Mahmud Chiragh-i-Dehli",
+          "relationship": "Guiding Chishti master whose hundred assemblies Hamid recorded in Delhi",
+          "slug": "nasiruddin-chiragh-dehlavi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Nizamuddin Auliya -> Nasiruddin Mahmud Chiragh-i-Dehli -> Hamid Qalandar (literary transmitter and disciple)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Compiler of Khayr al-Majalis",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Devoted disciple and malfuzat compiler in the Delhi Chishti khanaqah",
+        "isDisputed": false,
+        "role": "Literary Transmitter",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Trained directly under Nizamuddin Auliya's circle and Nasiruddin Chiragh-i-Dehli",
+        "isDisputed": false,
+        "role": "Initiated Disciple",
+        "slug": "nizamiyya"
+      }
+    ],
+    "name": "Hamid Qalandar",
+    "originalScriptName": "حمید قلندر",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Hamid Qalandar, Khayr al-Majalis",
+      "Amir Khurd, Siyar al-Awliya",
+      "Abd al-Haqq Muhaddith Dehlavi, Akhbar al-Akhyar"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Delhi",
+      "Deogir (Daulatabad)"
+    ],
+    "shortSummary": "Chishti poet-disciple of Delhi who compiled Khayr al-Majalis, preserving one hundred assemblies of Nasiruddin Chiragh-i-Dehli.",
+    "slug": "hamid-qalandar",
+    "teachingCenters": [
+      "Delhi"
+    ],
+    "themes": [
+      "poetry-artistic-expression",
+      "suhbah-spiritual-companionship",
+      "education-knowledge-preservation",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Blessed in youth by Nizamuddin Auliya and trained in Delhi by Nasiruddin Chiragh.",
+      "Compiled Khayr al-Majalis from 1353 CE, personally reviewed by Nasiruddin Chiragh."
+    ],
+    "transmissionRoleLabel": "Chishti Malfuzat Recorder and Mystical Poet",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Khwaja Jalal al-Din Mahmud Panipati",
+      "Kabir al-Awliya"
+    ],
+    "archiveId": "SSC-MPA-0319",
+    "biography": "Initiated by Shamsuddin Turk Panipati, Shaykh Jalaluddin Kabir-ul-Auliya anchored the Chishti-Sabiri branch at Panipat and transmitted its rigorous interior discipline to Ahmad Abdul Haqq Rudaulawi.",
+    "birthPlace": "Panipat, North India",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Dargah Kabir-ul-Auliya, Panipat, Haryana, India",
+    "chronologyNote": "Active in Panipat across the early and mid-fourteenth century; died 13 Dhu al-Hijjah 765 AH / September 1364 CE.",
+    "civilizationalImpacts": [
+      "Sustained the Chishti-Sabiri branch during its quietist fourteenth-century phase in upper North India.",
+      "Made Panipat a lasting center of Sabiri pilgrimage and contemplative training across Punjab and Haryana."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1364,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Sabiri jalali contemplative intensity",
+      "Khalwah (prolonged solitary retreat)",
+      "Fana and interior annihilation of ego"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Jalaluddin Kabir-ul-Auliya ensured the institutional survival of the Chishti-Sabiri sub-order at a time when the Nizami branch dominated urban historiography, bridging the early Kaliyar-Panipat ascetics with the major fifteenth- and sixteenth-century Sabiri revival in Rudauli and Gangoh.",
+      "contemporaryRelevance": "His shrine in Panipat remains a central link in the living Chishti-Sabiri silsila practiced across South Asia and modern Deobandi-affiliated Sufi networks descending from Abdul Quddus Gangohi and Imdadullah Muhajir Makki.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Shaykh Ahmad Abdul Haqq Rudaulawi",
+          "relationship": "Chief spiritual successor who expanded the Chishti-Sabiri order from Panipat into Awadh",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later Sabiri hagiographies such as Siyar al-Aqtab assign him an exceptionally long lifespan exceeding a century and elaborate miraculous encounters with Bu Ali Shah Qalandar, details treated cautiously by critical historians due to the scarcity of fourteenth-century Sabiri malfuzat.",
+        "historicalEvidence": "Attested in Abd al-Haqq Muhaddith Dehlavi's Akhbar al-Akhyar, Abdul Quddus Gangohi's Anwar al-Uyun biographical tradition on Ahmad Abdul Haqq Rudaulawi, and Allah Diya Chishti's Siyar al-Aqtab.",
+        "philosophicalCommentary": "Represents the quietist Sabiri counterpoint to metropolitan Delhi Sufism, prioritizing intense solitary absorption (jazba) and strict renunciation over courtly literary production.",
+        "traditionalNarrative": "Portrayed as a wealthy landowner's heir in Panipat who renounced his estate after meeting Bu Ali Qalandar and Shamsuddin Turk, inheriting Shamsuddin's spiritual trust and guiding forty eminent disciples in deep seclusion."
+      },
+      "extendedBiography": "Shaykh Jalaluddin Mahmud, venerated as Kabir-ul-Auliya, spent his life in Panipat during the fourteenth century as the pivotal custodian of the Chishti-Sabiri lineage founded by Alauddin Ali Ahmad Sabir of Kaliyar. Initiated and trained by Sabir's foremost successor, Shaykh Shamsuddin Turk Panipati, Jalaluddin inherited leadership of the Panipat hospice after his teacher moved away from military service under the Delhi Sultanate.\n\nDistinct from the urban Nizami circle in Delhi, Jalaluddin upheld the Sabiri ethos of prolonged seclusion, austere fasting, and ecstatic absorption tempered by juristic fidelity. His Panipat sanctuary sustained Sabiri meditative pedagogy across the fourteenth century, passing the silsila onward to Shaykh Ahmad Abdul Haqq Rudaulawi.",
+      "historicalControversies": "Because early Sabiri masters avoided compiling court-circulated malfuzat prior to the fifteenth century, historians note chronological compression in later tazkiras connecting Shamsuddin Turk (d. c. 1316–1318), Jalaluddin Panipati (d. 1364), and Ahmad Abdul Haqq Rudaulawi (d. 1434).",
+      "majorTeachings": [
+        "Single-minded meditative absorption (istighraq) stripping away attachment to property and status",
+        "Preservation of interior spiritual states through silence, seclusion, and avoidance of public acclaim",
+        "Unwavering fidelity to prophetic law alongside ecstatic Sabiri contemplative exercises"
+      ],
+      "manuscriptsTextualHeritage": "Shaykh Jalaluddin left no written treatises; his biographical memory and oral teachings were preserved through the Rudauli-Gangoh Sabiri textual line, notably Abdul Quddus Gangohi's Anwar al-Uyun, Akhbar al-Akhyar, and Allah Diya Chishti's Siyar al-Aqtab (1647).",
+      "philosophicalContributions": [
+        "Stabilized the Sabiri synthesis of ecstatic absorption (jazba) and sober legal observance (suluk)",
+        "Preserved non-metropolitan Chishti asceticism in Panipat as an alternative to Sultanate capital centers"
+      ],
+      "primarySources": [
+        {
+          "citation": "Shaykh Abdul Quddus Gangohi, Anwar al-Uyun (early 16th century)",
+          "note": "Early Sabiri biographical account recording the Panipat-to-Rudauli transmission to Ahmad Abdul Haqq.",
+          "sourceType": "Biographical Treatise"
+        },
+        {
+          "citation": "Shaykh Abd al-Haqq Muhaddith Dehlavi, Akhbar al-Akhyar fi Asrar al-Abrar",
+          "note": "Mughal-era critical notice verifying his place in the Panipat Sabiri lineage.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Allah Diya Chishti, Siyar al-Aqtab (completed 1647 CE)",
+          "note": "Dedicated Chishti-Sabiri hagiographical chronicle detailing his Panipat khanaqah and miracles.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. 1",
+          "year": "1978"
+        },
+        {
+          "author": "Simon Digby",
+          "publication": "Medieval India: A Miscellany, Vol. 3 (Aligarh Muslim University)",
+          "title": "Abd al-Quddus Gangohi (1456–1537 A.D.): The Personality and Attitudes of a Medieval Indian Sufi",
+          "year": "1975"
+        },
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended forty-day solitary retreats (chilla) and nocturnal vigils in the Panipat hospice",
+        "Intensive silent and breath-regulated Sabiri dhikr aimed at ego-annihilation (fana)"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Shaykh Shamsuddin Turk Panipati",
+          "relationship": "Initiating Chishti-Sabiri master and sole chief successor of Alauddin Sabir Kaliyari",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Fariduddin Ganjshakar -> Alauddin Ali Ahmad Sabir Kaliyari -> Shamsuddin Turk Panipati -> Jalaluddin Kabir-ul-Auliya Panipati -> Ahmad Abdul Haqq Rudaulawi",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Chishtiyya-Sabiriyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Kabir-ul-Auliya (Great One of the Saints)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Fourteenth-century custodian of the Panipat Chishti tradition",
+        "isDisputed": false,
+        "role": "Lineage Custodian",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Third-generation pillar of the Sabiri branch after Sabir Kaliyari and Shamsuddin Turk",
+        "isDisputed": false,
+        "role": "Principal Custodian",
+        "slug": "sabiriyya"
+      }
+    ],
+    "name": "Shaykh Jalaluddin Kabir-ul-Auliya Panipati",
+    "originalScriptName": "شیخ جلال الدین کبیر الاولیاء پانی پتی",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Abdul Quddus Gangohi, Anwar al-Uyun",
+      "Allah Diya Chishti, Siyar al-Aqtab",
+      "Abd al-Haqq Muhaddith Dehlavi, Akhbar al-Akhyar"
+    ],
+    "regionSlug": "punjab",
+    "residenceCenters": [
+      "Panipat"
+    ],
+    "shortSummary": "Fourteenth-century Chishti-Sabiri master of Panipat who preserved Alauddin Sabir's contemplative lineage in northern India.",
+    "slug": "jalaluddin-kabir-ul-auliya-panipati",
+    "teachingCenters": [
+      "Panipat"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "khalwah-spiritual-retreat",
+      "fana-baqa",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Received primary Chishti-Sabiri khilafat in Panipat from Shamsuddin Turk Panipati.",
+      "Transmitted the Sabiri lineage to Shaykh Ahmad Abdul Haqq Rudaulawi via Panipat."
+    ],
+    "transmissionRoleLabel": "Principal Custodian of the Chishti-Sabiri Silsila",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Mawlana Zain al-Din Dawud",
+      "Zainuddin Khuldabadi",
+      "Baisdeha"
+    ],
+    "archiveId": "SSC-MPA-0320",
+    "biography": "Migrating from Shiraz via Delhi to Daulatabad, Shaykh Zainuddin Dawud succeeded Burhanuddin Gharib at Khuldabad, guiding Deccan rulers and seekers while upholding merit-based Chishti succession.",
+    "birthPlace": "Shiraz, Fars (Iran)",
+    "birthYear": 1302,
+    "birthYearApprox": false,
+    "burialLocation": "Dargah of Shaykh Zainuddin Shirazi, Khuldabad, Maharashtra, India",
+    "chronologyNote": "Born 701 AH / 1301–1302 CE in Shiraz; migrated via Delhi to Daulatabad in 1327–1328 CE; died 25 Rabi al-Awwal 771 AH / 1369 CE at Khuldabad.",
+    "civilizationalImpacts": [
+      "Consolidated Khuldabad as the sacred necropolis and spiritual anchor of the early Bahmani Sultanate.",
+      "Articulated independent Sufi moral counsel that moderated royal governance in the fourteenth-century Deccan."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1369,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Merit-based khilafah over heredity",
+      "Ethical counsel to Deccan sultans",
+      "Integration of shariah and tariqah",
+      "Sama and Chishti commemorative adab"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Zainuddin Shirazi anchored the first great Deccan Chishti center at Khuldabad, conferring moral legitimacy on early Bahmani rule only when paired with public justice, and shaping Khuldabad's enduring sacred geography where later rulers including Aurangzeb chose burial near his tomb.",
+      "contemporaryRelevance": "Extensively analyzed in Carl Ernst's scholarship on Khuldabad for his principled refusal to routinize charismatic authority through hereditary shrine succession and for his documented dialogues in Hidayat al-Qulub.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary Malfuzat Authorship",
+          "name": "Mir Muhammad Husayn",
+          "relationship": "Scholarly disciple who compiled Zainuddin's discourses in Hidayat al-Qulub between 1344 and 1367 CE",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later court chronicles such as Firishta dramatized Zainuddin's political confrontation with Bahmani Sultan Muhammad Shah I over wine-drinking and public morality, whereas contemporary Khuldabad malfuzat reflect a subtler balance of Chishti aloofness and pastoral admonition.",
+        "historicalEvidence": "Exceptionally well attested in contemporary Khuldabad Persian manuscripts, especially Mir Muhammad Husayn's malfuzat Hidayat al-Qulub wa Inayat Allam al-Ghuyub, Ruknuddin Kashani's Shama'il al-Atqiya, and Azad Bilgrami's Rawzat al-Awliya.",
+        "philosophicalCommentary": "Demonstrates classic Chishti charismatic ethics in refusing to appoint an unworthy successor, thereby preventing familial monopolization of spiritual authority at the cost of closing Burhanuddin Gharib's direct initiatic branch.",
+        "traditionalNarrative": "Revered at Khuldabad as Baisdeha ('Lord of Twenty-Two Villages' later endowed to his shrine) who converted from juristic skepticism of sama upon witnessing Burhanuddin Gharib's spiritual insight and later compelled Sultan Muhammad Shah Bahmani to close wine shops before receiving his blessing."
+      },
+      "extendedBiography": "Born in Shiraz in 1302, Shaykh Zainuddin Dawud studied external sciences in Delhi under Mawlana Kamaluddin Samana before migrating south to Daulatabad in 1327–1328. Initially cautious toward Sufi audition, he joined Shaykh Burhanuddin Gharib's circle at Khuldabad, underwent profound interior transformation, and became Burhanuddin's chief successor upon his master's death in 1337.\n\nOver three decades his Khuldabad teachings were recorded by Mir Muhammad Husayn in Hidayat al-Qulub. Zainuddin offered candid moral counsel to early Bahmani sultans while refusing royal stipends, and before dying in 1369 he declined to name a successor, concluding Burhanuddin Gharib's direct initiatic line rather than compromise merit.",
+      "historicalControversies": "Zainuddin famously refused Sultan Muhammad Shah I Bahmani's demand for allegiance until the ruler enforced shariah ethics and closed public taverns, and at the end of his life declined petitions to designate a formal khalifa, insisting that spiritual deputyship could not be conferred casually.",
+      "majorTeachings": [
+        "Spiritual succession (khilafat) depends strictly on realized interior qualification rather than kinship or institutional expediency",
+        "Rulers warrant Sufi prayer and moral recognition only insofar as they uphold justice and prophetic law",
+        "Harmonious union of formal juristic scholarship with Chishti audition (sama) and shrine commemoration"
+      ],
+      "manuscriptsTextualHeritage": "Zainuddin's spoken assemblies from 1344 to 1367 survive in Mir Muhammad Husayn's unpublished Persian malfuzat Hidayat al-Qulub wa Inayat Allam al-Ghuyub preserved in Khuldabad and Hyderabad manuscript collections, alongside Zainuddin's earlier contributions to recording Burhanuddin Gharib's circle.",
+      "philosophicalContributions": [
+        "Upheld charismatic meritocracy in Sufi leadership by deliberately terminating formal succession rather than lowering spiritual standards",
+        "Formulated a principled Deccan Chishti ethic of critical moral distance toward Sultanate power"
+      ],
+      "primarySources": [
+        {
+          "citation": "Mir Muhammad Husayn, Hidayat al-Qulub wa Inayat Allam al-Ghuyub (recorded 1344–1367 CE)",
+          "note": "Primary eyewitness malfuzat of Shaykh Zainuddin Shirazi's teaching sessions at Khuldabad.",
+          "sourceType": "Malfuzat Manuscript"
+        },
+        {
+          "citation": "Ruknuddin ibn Imaduddin Dabir Kashani, Shama'il al-Atqiya",
+          "note": "Encyclopedic Chishti doctrinal compendium produced within the fourteenth-century Khuldabad circle.",
+          "sourceType": "Doctrinal Compendium"
+        },
+        {
+          "citation": "Ghulam Ali Azad Bilgrami, Rawzat al-Awliya (1748 CE)",
+          "note": "Authoritative biographical history of the saints of Khuldabad drawing on local shrine archives.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Carl W. Ernst",
+          "publication": "SUNY Press",
+          "title": "Eternal Garden: Mysticism, History, and Politics at a South Asian Sufi Center",
+          "year": "1992"
+        },
+        {
+          "author": "Richard M. Eaton",
+          "publication": "Cambridge University Press",
+          "title": "A Social History of the Deccan, 1300–1761: Eight Indian Lives",
+          "year": "2005"
+        },
+        {
+          "author": "Muhammad Suleman Siddiqi",
+          "publication": "Idarah-i Adabiyat-i Delli",
+          "title": "The Bahmani Sufis",
+          "year": "1989"
+        }
+      ],
+      "spiritualPractices": [
+        "Regulated Chishti sama assemblies and annual urs commemorations at Burhanuddin Gharib's Khuldabad tomb",
+        "Daily instructional majalis combining Qur'anic exegesis, juristic precision, and contemplative dhikr"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Primary Malfuzat Consensus",
+          "name": "Shaykh Burhanuddin Gharib",
+          "relationship": "Initiating Chishti master at Daulatabad/Khuldabad who appointed Zainuddin his chief successor",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary Malfuzat Consensus",
+          "name": "Mawlana Kamaluddin Samana",
+          "relationship": "Teacher of external religious and rational sciences during Zainuddin's studies in Delhi",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Fariduddin Ganjshakar -> Nizamuddin Auliya -> Burhanuddin Gharib -> Zainuddin Dawud Shirazi (terminal direct khalifa of Khuldabad line)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya (Deccan Khuldabad Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Chief Khalifa of Khuldabad",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Custodian of the premier early Chishti hospice complex in the Deccan at Khuldabad",
+        "isDisputed": false,
+        "role": "Lineage Custodian",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Chief successor of Shaykh Burhanuddin Gharib in the Nizami line",
+        "isDisputed": false,
+        "role": "Principal Successor",
+        "slug": "nizamiyya"
+      }
+    ],
+    "name": "Shaykh Zainuddin Dawud Shirazi",
+    "originalScriptName": "شیخ زین الدین داؤد شیرازی",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Mir Muhammad Husayn, Hidayat al-Qulub (malfuzat)",
+      "Ruknuddin Dabir Kashani, Shama'il al-Atqiya",
+      "Azad Bilgrami, Rawzat al-Awliya"
+    ],
+    "regionSlug": "deccan-gulbarga",
+    "residenceCenters": [
+      "Shiraz",
+      "Delhi",
+      "Daulatabad",
+      "Khuldabad"
+    ],
+    "shortSummary": "Shiraz-born chief successor of Burhanuddin Gharib in Khuldabad who consolidated Chishti institutional authority in the Deccan.",
+    "slug": "zainuddin-shirazi-khuldabadi",
+    "teachingCenters": [
+      "Khuldabad"
+    ],
+    "themes": [
+      "spiritual-authority-shaykhhood",
+      "silsila-lineage-transmission",
+      "political-mysticism",
+      "sama-sacred-music",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Designated chief khalifa of Shaykh Burhanuddin Gharib at Khuldabad in 1337 CE.",
+      "Appointed no formal khalifa, bringing Burhanuddin Gharib's direct line to closure."
+    ],
+    "transmissionRoleLabel": "Custodian of the Deccan Chishti Center at Khuldabad",
+    "verificationStatus": "verified"
+  }
+]

@@ -1,0 +1,404 @@
+[
+  {
+    "alternateNames": [
+      "Taj al-Din Ibrahim Gilani",
+      "Ibrahim ibn Rushan Amir al-Kurdi al-Sanjani",
+      "Shaykh Ibrahim Zahid"
+    ],
+    "archiveId": "SSC-MPA-0214",
+    "biography": "Shaykh Zahid Gilani (1216–1301) led the Suhrawardi-affiliated Zahidiyya confraternity along the Caspian littoral and designated his son-in-law Safi al-Din Ardabili as his successor.",
+    "birthPlace": "Siyavarrud, Gilan, Iran",
+    "birthYear": 1216,
+    "birthYearApprox": false,
+    "burialLocation": "Shaykhanvar (near Lahijan), Gilan, Iran",
+    "chronologyNote": "612–700 AH / 1216–1301 CE; active across Gilan, Talish, and Shirvan during the Ilkhanid period.",
+    "civilizationalImpacts": [
+      "Consolidated Sufi khanaqah networks across Gilan, Talish, and eastern Azerbaijan under Ilkhanid rule.",
+      "Laid the institutional and charismatic foundation from which the Safaviyya Sufi order emerged in Ardabil."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1301,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ascetic discipline and scrupulous piety (zuhd)",
+      "Vocal and silent remembrance (dhikr)",
+      "Forty-day secluded retreat (chilla-nishini)",
+      "Master-disciple spiritual guidance (irshad)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Shaykh Zahid Gilani transformed regional Caspian asceticism into a disciplined network of rural and town hospices linking Gilan, Talish, Shirvan, and Azerbaijan. By appointing Safi al-Din Ardabili rather than his biological son Jamal al-Din Ali as principal successor, he enabled the transfer of his spiritual charisma and organizational model to Ardabil, laying the historical groundwork for the Safaviyya order.",
+      "contemporaryRelevance": "Examined in contemporary scholarship as a pivotal case study in how thirteenth-century Persianate Sufi networks navigated Mongol-Ilkhanid rule, agrarian patronage, and charismatic succession prior to the politicization of the later Safavid movement.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Primary hagiographical chronicle (Safwat al-safa) and historical consensus",
+          "name": "Shaykh Safi al-Din Ishaq Ardabili",
+          "relationship": "Principal successor (khalifa) and son-in-law",
+          "slug": "safi-al-din-ardabili"
+        },
+        {
+          "evidenceType": "Attested in Safwat al-safa and regional Caspian chronicles",
+          "name": "Jamal al-Din Ali Zahidi",
+          "relationship": "Son and leader of the Gilani branch of the Zahidiyya",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later Safavid court redactions of Safwat al-safa sought to subordinate Zahid Gilani's independent stature to dynastic Alid and Shi'i teleology, whereas fourteenth-century manuscripts depict a Sunni-affiliated Suhrawardi master.",
+        "historicalEvidence": "Well documented in fourteenth-century Persian historiography (Hamdallah Mustawfi) and the earliest pre-dynastic recensions of Ibn Bazzaz's Safwat al-safa (completed c. 1358), alongside his surviving shrine complex near Lahijan.",
+        "philosophicalCommentary": "Rather than speculative metaphysics, Zahid Gilani represented practical Suhrawardi institutional Sufism centered on ethical purification, agrarian self-reliance, and strict retreat discipline.",
+        "traditionalNarrative": "Revered in Caspian and Safavid memory as a miracle-working ascetic whose spiritual gaze and visionary guidance completed the twenty-five-year training of Safi al-Din Ardabili."
+      },
+      "extendedBiography": "Taj al-Din Ibrahim ibn Rushan Amir, known as Shaykh Zahid Gilani (1216–1301), was born on the Caspian coast of Gilan to a family from Sanjan in Khurasan. Initiated into a western Iranian Suhrawardi lineage by Sayyid Jamal al-Din Tabrizi, he established hospices in Hilyakaran and across Gilan, guiding disciples from Talish, Shirvan, and Azerbaijan under Ilkhanid rule.\n\nAround 1277, Safi al-Din Ishaq of Ardabil entered Shaykh Zahid's circle after seeking him across Iran. Serving his master for twenty-five years and marrying his daughter Bibi Fatima, Safi al-Din received formal succession before Zahid's death in 1301, transforming the Zahidiyya into the Safaviyya order of Ardabil.",
+      "historicalControversies": "Following Zahid Gilani's death in 1301, succession tension arose between his son Jamal al-Din Ali, who retained local followers in Gilan, and his son-in-law Safi al-Din Ardabili, who consolidated the main body of disciples in Ardabil. Later sixteenth-century Safavid editors also revised passages regarding Zahid's sectarian orientation and lineage.",
+      "majorTeachings": [
+        "Rigorous asceticism (zuhd) combined with lawful livelihood and hospitality within the khanaqah community.",
+        "Purification of the lower soul (tazkiyat al-nafs) through sustained solitary retreats and dietary restraint.",
+        "Unwavering ethical obedience and companionship (suhbah) between initiate and spiritual director."
+      ],
+      "manuscriptsTextualHeritage": "Shaykh Zahid Gilani left no independent authored treatises; his oral counsels, visionary directives, and biographical traditions survive primarily through early manuscripts of Ibn Bazzaz Ardabili's Safwat al-safa and later Persian tabaqat works such as Jami's Nafahat al-uns.",
+      "philosophicalContributions": [
+        "Articulated a practical psychology of visionary unveiling (waqiʿa) interpreted exclusively under a master's supervision.",
+        "Adapted Suhrawardi rules of communal adab to multi-ethnic Caspian, Kurdish, Turkic, and Persian constituencies."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ibn Bazzaz Ardabili, Safwat al-safa (Dar Mawahib-i Shaykh Safi al-Din Ardabili), c. 1358",
+          "note": "Primary biographical source detailing Zahid Gilani's life, retreats, and training of Safi al-Din.",
+          "sourceType": "Hagiographical biography"
+        },
+        {
+          "citation": "Hamdallah Mustawfi Qazwini, Tarikh-i Guzida (completed 1330)",
+          "note": "Early Ilkhanid historical notice attesting the connection between Zahid Gilani and Safi al-Din.",
+          "sourceType": "Historical chronicle"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-uns min hadarat al-quds (completed 1478)",
+          "note": "Classical Timurid Sufi biographical compendium recording Zahid Gilani's lineage and succession.",
+          "sourceType": "Tabaqat compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jean Aubin",
+          "publication": "Turcica 21–23: 39–53",
+          "title": "Shaykh Ibrahim Zahid Gilani (1218?–1301)",
+          "year": "1991"
+        },
+        {
+          "author": "Michel M. Mazzaoui",
+          "publication": "Franz Steiner Verlag",
+          "title": "The Origins of the Safawids: Šīʿism, Ṣūfism, and the Ġulāt",
+          "year": "1972"
+        },
+        {
+          "author": "Roger M. Savory",
+          "publication": "Cambridge University Press",
+          "title": "Iran Under the Safavids",
+          "year": "1980"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended forty-day secluded retreats (chilla) marked by fasting and night vigils along the Caspian coast.",
+        "Collective vocal dhikr and spiritual counsel conducted within rural khanaqah assemblies."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical tabaqat and Safwat al-safa silsila attestation",
+          "name": "Sayyid Jamal al-Din Tabrizi (Gili)",
+          "relationship": "Initiating Sufi master in the western Iranian Suhrawardi tradition",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Najib al-Suhrawardi -> Qutb al-Din al-Abhari -> Rukn al-Din al-Sujasi -> Shihab al-Din Mahmud al-Tabrizi -> Sayyid Jamal al-Din Tabrizi -> Shaykh Zahid Gilani -> Safi al-Din Ardabili",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Suhrawardiyya-Zahidiyya-Safaviyya Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Taj al-Din Shaykh Zahid",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Eponymous head of the Caspian Zahidiyya branch out of which the Ardabil Safaviyya crystallized.",
+        "isDisputed": false,
+        "role": "Precursor Master & Lineage Head",
+        "slug": "safaviyya"
+      },
+      {
+        "affiliationNote": "Trained through the Abhari-Sujasi western Iranian line deriving from Abu al-Najib al-Suhrawardi.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "Shaykh Zahid Gilani",
+    "originalScriptName": "شیخ زاهد گیلانی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Ibn Bazzaz Ardabili, Safwat al-safa",
+      "Hamdallah Mustawfi, Tarikh-i Guzida",
+      "ʿAbd al-Rahman Jami, Nafahat al-uns"
+    ],
+    "regionSlug": "tabriz-ardabil",
+    "residenceCenters": [
+      "Siyavarrud",
+      "Hilyakaran (Talish)",
+      "Lahijan"
+    ],
+    "shortSummary": "Thirteenth-century Sufi master of Gilan who headed the Zahidiyya order and initiated Safi al-Din Ardabili.",
+    "slug": "zahid-gilani",
+    "teachingCenters": [
+      "Hilyakaran",
+      "Lahijan",
+      "Gushtasfi (Shirvan littoral)"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "silsila-lineage-transmission",
+      "spiritual-authority-shaykhhood",
+      "khalwah-spiritual-retreat",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Initiated by Sayyid Jamal al-Din Tabrizi in a western Iranian Suhrawardi silsila.",
+      "Transmitted leadership of the Zahidiyya order directly to Safi al-Din Ardabili."
+    ],
+    "transmissionRoleLabel": "Head of the Zahidiyya Lineage & Master of Safi al-Din Ardabili",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Kamal al-Din ʿAbd al-Razzaq al-Qashani",
+      "ʿAbd al-Razzaq al-Kashi",
+      "Kamal al-Din Abu al-Ghanaʾim al-Kashani"
+    ],
+    "archiveId": "SSC-MPA-0215",
+    "biography": "Kamal al-Din ʿAbd al-Razzaq al-Kashani (d. c. 1330) systematized Ibn ʿArabi's metaphysics in Ilkhanid Iran through authoritative lexicons, esoteric Qur'anic exegesis, and philosophical commentaries.",
+    "birthPlace": "Kashan, Iran",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Kashan (or Tabriz, variously reported), Iran",
+    "chronologyNote": "Birth date unrecorded; died between 730 AH / 1329–1330 CE and 736 AH / 1335 CE during the late Ilkhanid period.",
+    "civilizationalImpacts": [
+      "Standardized technical Sufi terminology across the Arabic and Persianate worlds via Istilahat al-Sufiyya.",
+      "Bridged Avicennian ontology and Akbari metaphysics within Ilkhanid intellectual circles in Tabriz and Kashan."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1330,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Oneness of Pure Existence (wahdat al-wujud)",
+      "Immutable archetypes (al-aʿyan al-thabita)",
+      "Esoteric Qur'anic hermeneutics (taʾwil)",
+      "Degrees of divine self-disclosure (tajalli)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically authored",
+          "genre": "Mystical lexicon",
+          "note": "Foundational dictionary of Sufi technical vocabulary arranged to clarify Akbari and classical usage.",
+          "originalTitle": "إصطلاحات الصوفية",
+          "title": "Istilahat al-Sufiyya"
+        },
+        {
+          "attributionStatus": "Authentically authored",
+          "genre": "Metaphysical commentary",
+          "note": "Influential line-by-line philosophical commentary on Ibn ʿArabi's Fusus al-hikam.",
+          "originalTitle": "شرح فصوص الحكم",
+          "title": "Sharh Fusus al-hikam"
+        },
+        {
+          "attributionStatus": "Authentically authored (historically misprinted under Ibn ʿArabi's name)",
+          "genre": "Esoteric Qur'anic exegesis",
+          "note": "Mystical commentary reading Qur'anic verses through spiritual psychology and Akbari ontology.",
+          "originalTitle": "تأويلات القرآن",
+          "title": "Taʾwilat al-Qurʾan"
+        }
+      ],
+      "civilizationalInfluence": "Kashani gave the school of Ibn ʿArabi a clear, pedagogically ordered philosophical idiom that shaped mystical theology across Timurid Iran, Mughal India, and the Ottoman Empire. His commentary on Ansari's Manazil al-saʾirin integrated early Khurasani spiritual stations into Akbari ontology, while his pupil Dawud al-Qaysari carried his curriculum to the first Ottoman madrasa in Iznik.",
+      "contemporaryRelevance": "Remains essential in modern Islamic philosophy, Qur'anic hermeneutics, and comparative mysticism for demonstrating how mystical unveiling and rigorous ontological reasoning were synthesized in fourteenth-century Iran, and for his documented epistolary debate with ʿAlaʾ al-Dawla al-Simnani.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autograph study certificates and explicit citation in Qaysari's Muqaddima",
+          "name": "Dawud al-Qaysari",
+          "relationship": "Direct student in Kashan and foremost Ottoman transmitter of Akbari metaphysics",
+          "slug": "dawud-al-qaysari"
+        },
+        {
+          "evidenceType": "Biographical and manuscript attestation in fourteenth-century Persianate circles",
+          "name": "Baba Rukn al-Din Shirazi",
+          "relationship": "Disciple and Persian commentator on Kashani and Fusus al-hikam",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars debate Kashani's sectarian affiliation—whether he remained an esoteric Sunni within a Suhrawardi milieu or embraced Twelver Shi'i sympathies under Ilkhanid rule—as well as the exact year of his death between 1330 and 1335 CE.",
+        "historicalEvidence": "Firmly attested through dated manuscripts of his commentaries, his preserved correspondence with ʿAlaʾ al-Dawla al-Simnani, notices connected to Rashid al-Din's Rabʿ-i Rashidi in Tabriz, and Dawud al-Qaysari's direct testimony of studying with him in Kashan.",
+        "philosophicalCommentary": "Kashani interprets Existence (al-wujud al-haqq) in terms close to Avicennian modal ontology while maintaining that multiplicity consists entirely of determinate self-disclosures (taʿayyunat) of the One Undifferentiated Essence.",
+        "traditionalNarrative": "Remembered in Sufi intellectual history as a master who abandoned purely discursive logic after realizing its insufficiency and achieved direct experiential verification (tahqiq) under Suhrawardi spiritual training."
+      },
+      "extendedBiography": "Kamal al-Din ʿAbd al-Razzaq al-Kashani (d. c. 1330) studied logic and philosophy in central Iran before entering the Suhrawardi order under ʿAbd al-Samad al-Natanzi (d. 1299). He later worked in Shiraz, Baghdad, and Ilkhanid Tabriz, studying the Akbari tradition derived from Muʾayyid al-Din al-Jandi and engaging scholars at Rashid al-Din's Rabʿ-i Rashidi.\n\nIn Sharh Fusus al-hikam, Sharh Manazil al-saʾirin, Taʾwilat al-Qurʾan, and Istilahat al-Sufiyya, Kashani articulated Ibn ʿArabi's metaphysics in rigorous philosophical prose. He debated the Kubrawi master ʿAlaʾ al-Dawla al-Simnani in correspondence over wahdat al-wujud and trained Dawud al-Qaysari, transmitting Akbari thought to Ottoman Anatolia.",
+      "historicalControversies": "Kashani's famous epistolary exchange with the Kubrawi master ʿAlaʾ al-Dawla al-Simnani crystallized the classic Sufi debate over identifying God with Absolute Existence (al-wujud al-mutlaq), foreshadowing later Mughal debates between wahdat al-wujud and wahdat al-shuhud. Additionally, his Taʾwilat al-Qurʾan circulated in print for decades under a false attribution to Ibn ʿArabi before manuscript scholarship restored Kashani's authorship.",
+      "majorTeachings": [
+        "Absolute Reality is Pure Undifferentiated Existence, which manifests the cosmos through graduated self-determinations.",
+        "Qur'anic revelation possesses an intact outer legal meaning alongside inner symbolic correspondences (taʾwil) mirroring the microcosm of the human soul.",
+        "Discursive reason must be completed by contemplative purification and direct unveiling (kashf) to attain verified gnosis (tahqiq)."
+      ],
+      "manuscriptsTextualHeritage": "Dozens of fourteenth- and fifteenth-century Arabic and Persian manuscripts preserve Kashani's corpus across Istanbul, Tehran, Cairo, and European collections, including early copies of Sharh Manazil al-saʾirin, Istilahat al-Sufiyya, Tuhfat al-ikhwan, and al-Qadaʾ wa-l-qadar.",
+      "philosophicalContributions": [
+        "Systematized the five-fold hierarchy of Divine Presences (al-hadarat al-ilahiyya) and immutable archetypes in dialogue with Peripatetic ontology.",
+        "Formulated a philosophical defense of compatibilist divine decree and human moral agency in Risala fi al-qadaʾ wa-l-qadar."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Razzaq al-Kashani, Istilahat al-Sufiyya and Lataʾif al-iʿlam fi isharat ahl al-ilham",
+          "note": "Kashani's twin technical lexicons of Sufi and Akbari terminology, referencing his spiritual formation.",
+          "sourceType": "Authored mystical treatise"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-uns min hadarat al-quds (completed 1478)",
+          "note": "Preserves the biographical notice and the famous correspondence between Kashani and Simnani.",
+          "sourceType": "Tabaqat compendium"
+        },
+        {
+          "citation": "Dawud al-Qaysari, Matlaʿ khusus al-kilam fi maʿani Fusus al-hikam (completed c. 1332)",
+          "note": "Attests Qaysari's direct study of Fusus al-hikam under Kashani in Kashan.",
+          "sourceType": "Disciple commentary and attestation"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Pierre Lory",
+          "publication": "Les Deux Océans",
+          "title": "Les commentaires ésotériques du Coran d'après ʿAbd al-Razzâq al-Qâshânî",
+          "year": "1980"
+        },
+        {
+          "author": "Hermann Landolt",
+          "publication": "Der Islam 50: 29–81",
+          "title": "Der Briefwechsel zwischen Kāšānī und Simnānī über Waḥdat al-Wuǧūd",
+          "year": "1973"
+        },
+        {
+          "author": "William C. Chittick",
+          "publication": "History of Islamic Philosophy, ed. S. H. Nasr and O. Leaman (Routledge), pp. 510–523",
+          "title": "The School of Ibn ʿArabī",
+          "year": "1996"
+        }
+      ],
+      "spiritualPractices": [
+        "Secluded contemplative retreat (khalwah) and silent vigilance modeled on Suhrawardi khanaqah discipline, expounded in Tuhfat al-ikhwan.",
+        "Meditative recitation and interiorized esoteric contemplation (tadabbur and taʾwil) of the Qur'an."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Explicit autobiographical statement in Kashani's writings and tabaqat consensus",
+          "name": "ʿAbd al-Samad al-Natanzi",
+          "relationship": "Initiating Suhrawardi Sufi master in Natanz",
+          "slug": null
+        },
+        {
+          "evidenceType": "Intellectual transmission attested in Akbari commentary chains",
+          "name": "Muʾayyid al-Din al-Jandi (and circle)",
+          "relationship": "Akbari metaphysical precursor and teacher of Fusus transmission",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ibn ʿArabi -> Sadr al-Din al-Qunawi -> Muʾayyid al-Din al-Jandi -> ʿAbd al-Razzaq al-Kashani -> Dawud al-Qaysari",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya Metaphysical Commentary Transmission"
+        },
+        {
+          "chainSummary": "Shihab al-Din ʿUmar al-Suhrawardi -> Najib al-Din ʿAli ibn Buzghush al-Shirazi -> ʿAbd al-Samad al-Natanzi -> ʿAbd al-Razzaq al-Kashani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Persian Suhrawardiyya Khanaqah Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Kamal al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Third-generation systematizer of Ibn ʿArabi's school linking Qunawi and Jandi to Qaysari.",
+        "isDisputed": false,
+        "role": "Principal Systematizer & Commentator",
+        "slug": "akbariyya"
+      },
+      {
+        "affiliationNote": "Initiated into khanaqah practice by ʿAbd al-Samad al-Natanzi in the line of Ibn Buzghush al-Shirazi.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "ʿAbd al-Razzaq al-Kashani",
+    "originalScriptName": "عبدالرزاق کاشانی",
+    "periodSlug": "metaphysical-philosophical-expansion",
+    "primarySourcesBrief": [
+      "Istilahat al-Sufiyya (Lexicon of Sufi Technical Terms)",
+      "Sharh Fusus al-hikam (Commentary on Fusus al-hikam)",
+      "Taʾwilat al-Qurʾan (Esoteric Qur'anic Commentary)",
+      "Sharh Manazil al-saʾirin (Commentary on Ansari)"
+    ],
+    "regionSlug": "isfahan",
+    "residenceCenters": [
+      "Kashan",
+      "Natanz",
+      "Shiraz",
+      "Tabriz"
+    ],
+    "shortSummary": "Fourteenth-century Persian Akbari metaphysician celebrated for his Sufi lexicon and commentary on Ibn ʿArabi's Fusus al-hikam.",
+    "slug": "abd-al-razzaq-kashani",
+    "teachingCenters": [
+      "Kashan",
+      "Tabriz (Rabʿ-i Rashidi)"
+    ],
+    "themes": [
+      "unity-of-being",
+      "ontology-metaphysics",
+      "quranic-esoteric-exegesis",
+      "philosophy-mystical-thought",
+      "maqamat-ahwal"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Suhrawardi order by ʿAbd al-Samad al-Natanzi in Natanz.",
+      "Taught Dawud al-Qaysari, linking Persian Suhrawardi khanaqahs with Ottoman Akbari thought."
+    ],
+    "transmissionRoleLabel": "Persian Systematizer of Akbari Metaphysics & Suhrawardi Master",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

@@ -1,0 +1,1106 @@
+[
+  {
+    "alternateNames": [
+      "Ali ibn Uthman al-Jullabi al-Hujwiri",
+      "Data Ganj Bakhsh",
+      "Abu al-Hasan Ali al-Hujwiri"
+    ],
+    "archiveId": "SSC-MPA-0301",
+    "biography": "Born near Ghazni, Ali ibn Uthman al-Hujwiri settled in Ghaznavid Lahore, where he composed Kashf al-Mahjub, systematizing Sufi jurisprudence, epistemology, and twelve formative spiritual schools.",
+    "birthPlace": "Hujwir and Jullab, Ghazni (modern Afghanistan)",
+    "birthYear": 1009,
+    "birthYearApprox": true,
+    "burialLocation": "Data Darbar Shrine Complex, Lahore, Pakistan",
+    "chronologyNote": "Born ca. 1009 CE near Ghazni; died ca. 1072-1077 CE in Ghaznavid Lahore.",
+    "civilizationalImpacts": [
+      "Authored Kashf al-Mahjub, the earliest surviving comprehensive Sufi manual in Persian.",
+      "Anchored Persianate Sufi pedagogy and shrine culture in eleventh-century Ghaznavid Lahore.",
+      "Classified twelve classical Sufi doctrinal schools, shaping South Asian mystical curricula."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1072,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Kashf (spiritual unveiling of reality)",
+      "Sahw wa-sukr (sobriety and intoxication)",
+      "Twelve classical Sufi guruha (schools)",
+      "Harmony of sharia and haqiqa"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested (Extant)",
+          "genre": "Doctrinal & Biographical Treatise",
+          "note": "Earliest surviving Persian treatise on Sufism; translated by R. A. Nicholson (1911).",
+          "originalTitle": "کشف المحجوب",
+          "title": "Kashf al-Mahjub (Unveiling of the Veiled)"
+        },
+        {
+          "attributionStatus": "Attested by Author (Lost)",
+          "genre": "Theological Treatise & Poetic Diwan",
+          "note": "Cited by al-Hujwiri in Kashf al-Mahjub as lost or plagiarized during his lifetime.",
+          "originalTitle": "منهاج الدین",
+          "title": "Minhaj al-Din and Diwan (Lost Works)"
+        }
+      ],
+      "civilizationalInfluence": "Al-Hujwiri bridged Khurasani-Baghdadi classical Sufism and the Indo-Persian world. Kashf al-Mahjub became foundational reading across Chishti, Suhrawardi, and Qadiri circles—praised by Nizamuddin Auliya as a spiritual guide for the masterless—while his Lahore tomb became Data Darbar.",
+      "contemporaryRelevance": "Studied globally as a primary source on tenth- and eleventh-century Sufi psychology, ritual ethics, and doctrinal diversity, and venerated across South Asia as a model of hospitable spiritual pedagogy.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Textual Interlocutor in Kashf al-Mahjub",
+          "name": "Abu Said al-Hujwiri",
+          "relationship": "Fellow townsman and questioner for whom Kashf al-Mahjub was written",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Death dates vary between 465/1072 and 469/1077 CE; popular stories of a live meeting with Moinuddin Chishti reflect anachronism arising from the latter's chillah retreat at al-Hujwiri's tomb over a century later.",
+        "historicalEvidence": "Autobiographical statements in Kashf al-Mahjub confirm his Ghazni birth, Hanafi training, travels from Syria to Transoxiana, initiation under al-Khuttali, and involuntary stay in Lahore without his Ghazni library.",
+        "philosophicalCommentary": "Mediates between Junaydi sobriety (sahw) and Tayfuri intoxication (sukr), distinguishing discursive learning (ilm) from experiential gnosis (marifa).",
+        "traditionalNarrative": "Venerated as Data Ganj Bakhsh (Bestower of Treasures), whose Lahore sanctuary spiritually welcomed later Sufi lineages entering northern India."
+      },
+      "extendedBiography": "Born in Hujwir and Jullab near Ghazni, Ali ibn Uthman al-Hujwiri studied Hanafi jurisprudence, Sunni theology, and Sufi discipline across Khurasan, Transoxiana, Iraq, and Syria under Abu al-Fadl Muhammad ibn al-Hasan al-Khuttali. Settling in Lahore during the later Ghaznavid period despite involuntary relocation, he built a mosque and teaching circle that rooted Persianate mystical scholarship in northwestern South Asia.\n\nHis sole extant work, Kashf al-Mahjub, answered questions from Abu Said al-Hujwiri by codifying Sufi terminology, early biographies, twelve doctrinal schools (guruha), and ritual duties from purification to sama. Honored posthumously as Data Ganj Bakhsh, his Lahore shrine became a major pilgrimage center and his manual remained canonical across Chishti and Suhrawardi circles.",
+      "historicalControversies": "In Kashf al-Mahjub, al-Hujwiri refuted two rejected pseudo-Sufi currents—incarnationism (hulul) and antinomianism (ibaha)—while distinguishing Mansur al-Hallaj from heretical hululis and restricting sama auditions to disciplined initiates.",
+      "majorTeachings": [
+        "Inseparability of outward Prophetic law (sharia) and inward spiritual reality (haqiqa).",
+        "Critical typology of twelve classical Sufi schools (ten orthodox, two rejected) debating sobriety, fana, and blame.",
+        "Conditional validity of audition (sama) strictly for mature seekers bound by ethical etiquette."
+      ],
+      "manuscriptsTextualHeritage": "Kashf al-Mahjub survives in Persian manuscripts across Iran, Central Asia, India, and Europe; critically edited by Valentin Zhukovsky (1926) and Mahmud Abidi (2004), and translated by R. A. Nicholson (1911). Several other treatises cited by al-Hujwiri, including Minhaj al-Din, are lost.",
+      "philosophicalContributions": [
+        "Crafted the earliest systematic Persian philosophical lexicon contrasting discursive knowledge (ilm) with gnosis (marifa).",
+        "Classified psychological categories of station (maqam), transient state (hal), and stable realization (tamkin)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ali ibn Uthman al-Hujwiri, Kashf al-Mahjub, ed. V. Zhukovsky (Leningrad, 1926) / ed. M. Abidi (Tehran, 2004).",
+          "note": "Primary autobiographical and doctrinal treatise.",
+          "sourceType": "Authored Persian Treatise"
+        },
+        {
+          "citation": "Amir Hasan Sijzi, Fawaid al-Fuad (14th-century Delhi Chishti malfuzat praising Kashf al-Mahjub).",
+          "note": "Attests early Chishti reception in Delhi.",
+          "sourceType": "Malfuzat Discourse Record"
+        },
+        {
+          "citation": "Abd al-Rahman Jami, Nafahat al-Uns min Hadarat al-Quds (15th-century Sufi tabaqat).",
+          "note": "Classical Persian biographical entry.",
+          "sourceType": "Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Reynold A. Nicholson",
+          "publication": "E. J. W. Gibb Memorial Series 17, Brill / Luzac",
+          "title": "The Kashf al-Mahjub: The Oldest Persian Treatise on Sufism",
+          "year": "1911"
+        },
+        {
+          "author": "Jawid A. Mojaddedi",
+          "publication": "RoutledgeCurzon",
+          "title": "The Biographical Tradition in Sufism: The Tabaqat Genre from al-Sulami to Jami",
+          "year": "2001"
+        },
+        {
+          "author": "Gerhard Bowering",
+          "publication": "Encyclopaedia Iranica, Vol. XII, Fasc. 4, pp. 429-430",
+          "title": "Hojviri, Abu'l-Hasan Ali",
+          "year": "2004"
+        }
+      ],
+      "spiritualPractices": [
+        "Obligatory worship (salat, sawm, zakat, hajj) practiced as inward purification of the lower self (nafs).",
+        "Disciplined companionship (suhba) and forty-day meditative retreat (chillah) governed by adab."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Testimony in Kashf al-Mahjub",
+          "name": "Abu al-Fadl Muhammad ibn al-Hasan al-Khuttali",
+          "relationship": "Primary initiating Sufi master in the Junaydi lineage",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical Testimony in Kashf al-Mahjub",
+          "name": "Abu al-Abbas Ahmad ibn Muhammad al-Ashqani",
+          "relationship": "Teacher in Sufi sciences and Hanafi jurisprudence",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical Testimony in Kashf al-Mahjub",
+          "name": "Abu al-Qasim Abd al-Karim al-Qushayri",
+          "relationship": "Senior Khurasani master consulted directly during travels",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Junayd al-Baghdadi -> Jafar al-Khuldi -> Abu al-Hasan al-Husri -> Abu al-Fadl al-Khuttali -> Ali al-Hujwiri",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Formative Junaydi-Baghdadi Lineage"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Data Ganj Bakhsh",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated into the classical Junaydi chain via al-Khuttali prior to institutionalized tariqa orders.",
+        "isDisputed": false,
+        "role": "Classical Doctrinal Systematizer",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "ʿAli ibn ʿUthman al-Hujwiri (Data Ganj Bakhsh)",
+    "originalScriptName": "علی بن عثمان الهجویری (داتا گنج بخش)",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Kashf al-Mahjub (authored Persian Sufi treatise)",
+      "Fawaid al-Fuad by Amir Hasan Sijzi (Chishti reception)",
+      "Nafahat al-Uns by Abd al-Rahman Jami (tabaqat notice)"
+    ],
+    "regionSlug": "lahore",
+    "residenceCenters": [
+      "Ghazni",
+      "Damascus",
+      "Lahore"
+    ],
+    "shortSummary": "Eleventh-century Ghaznavid Sufi scholar in Lahore who authored Kashf al-Mahjub, the earliest surviving Persian Sufi manual.",
+    "slug": "ali-al-hujwiri",
+    "teachingCenters": [
+      "Lahore"
+    ],
+    "themes": [
+      "sufi-epistemology",
+      "maqamat-ahwal",
+      "spiritual-psychology",
+      "adab-spiritual-etiquette",
+      "jurisprudence-fiqh"
+    ],
+    "transmissionNotes": [
+      "Initiated in the Junaydi lineage by Abu al-Fadl Muhammad ibn al-Hasan al-Khuttali.",
+      "Transmitted Khurasani and Baghdadi Sufi theory into Indo-Persian literary culture."
+    ],
+    "transmissionRoleLabel": "Codifier of Persian Sufi Theory & Patron Saint of Lahore",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Qutb al-Din Bakhtiyar Kaki Ushshi",
+      "Khwaja Qutbuddin Bakhtiyar Awshi",
+      "Qutb al-Aqtab"
+    ],
+    "archiveId": "SSC-MPA-0302",
+    "biography": "Born in Ush in the Fergana Valley, Khwaja Qutbuddin Bakhtiar Kaki settled in Delhi under Sultan Iltutmish, founding the capital's Chishti sanctuary while refusing court posts and land grants.",
+    "birthPlace": "Ush, Fergana Valley (modern Kyrgyzstan)",
+    "birthYear": 1173,
+    "birthYearApprox": false,
+    "burialLocation": "Dargah of Qutbuddin Bakhtiar Kaki, Mehrauli, New Delhi, India",
+    "chronologyNote": "Born 1173 CE in Ush (Fergana); died 14 Rabi al-Awwal 633 AH / November 1235 CE in Delhi.",
+    "civilizationalImpacts": [
+      "Established the Chishti Sufi order in Sultanate Delhi as an autonomous spiritual sanctuary.",
+      "Mentored Baba Farid Ganj-e-Shakar, securing the principal pan-Indian Chishti lineage.",
+      "Institutionalized sama devotion in Delhi while refusing royal land grants and court offices."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1235,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Tark-i dunya (renunciation of worldly power)",
+      "Tawakkul and reliance on unasked futuh",
+      "Wajd (ecstatic absorption through sama)",
+      "Strict aloofness from royal appointments"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By planting the Chishti order in Mehrauli at the political center of the Delhi Sultanate while refusing state patronage, Qutbuddin Bakhtiar Kaki created an enduring sanctuary of public hospitality. His dargah became Delhi's premier sacred necropolis and anchors the interfaith Phool Walon Ki Sair festival.",
+      "contemporaryRelevance": "Exemplifies spiritual independence from state power, inter-order friendship between Chishti and Suhrawardi mystics, and the contemplative aesthetics of sama in South Asian Islam.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Chishti Malfuzat & Tabaqat Consensus",
+          "name": "Farid al-Din Masud Ganj-i Shakar (Baba Farid)",
+          "relationship": "Chief spiritual successor (khalifa) and heir to Chishti regalia",
+          "slug": "baba-farid-ganj-e-shakar"
+        },
+        {
+          "evidenceType": "Classical Chishti Tabaqat Consensus",
+          "name": "Shaykh Badr al-Din Ghaznawi",
+          "relationship": "Initiated disciple and Delhi khalifa",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Spurious market malfuzat circulated under his name, notably Fawaid al-Salikin, were explicitly rejected as fabrications by Nizamuddin Auliya in Fawaid al-Fuad and by Nasiruddin Chiragh Dehlavi.",
+        "historicalEvidence": "Fourteenth-century Chishti texts (Fawaid al-Fuad, Khayr al-Majalis, Siyar al-Awliya) attest his Ush origin, settlement in Iltutmish's Delhi, refusal of official posts amid Najmuddin Sughra's rivalry, bond with Qazi Hamiduddin Nagauri, and death in 633/1235.",
+        "philosophicalCommentary": "His spirituality centered on total submission (taslim) and vulnerability before divine love, culminating in his four-day ecstatic swoon upon hearing Ahmad-i Jam's verse on those slain by submission.",
+        "traditionalNarrative": "Hagiography links his epithet Kaki to small miraculous loaves (kak) sustaining his impoverished household after he resolved to stop borrowing food on credit."
+      },
+      "extendedBiography": "Born in Ush in the Fergana Valley, Qutbuddin Bakhtiar travelled southwest through Baghdad, where biographical tradition places his initiation under Moinuddin Chishti, before moving via Multan to Delhi during the reign of Sultan Shams al-Din Iltutmish. Living near Kilokhri and Mehrauli, he declined the state post of Shaykh al-Islam, maintaining Chishti aloofness from royal land grants and subsisting on unsolicited futuh offerings.\n\nHis Delhi circle united rigorous nocturnal vigils with sama auditions defended in juristic hearings alongside his close friend Qazi Hamiduddin Nagauri. Before dying in 1235 after four days of ecstatic absorption triggered by a Persian couplet of Ahmad-i Jam, he bequeathed his Chishti regalia to Baba Farid Ganj-e-Shakar, securing the primary Chishti transmission in India.",
+      "historicalControversies": "Confronted hostility from Delhi's Shaykh al-Islam, Najmuddin Sughra, and literalist jurists who challenged his public influence and sama assemblies before Sultan Iltutmish; later Chishti masters also repudiated forged malfuzat attributed to him.",
+      "majorTeachings": [
+        "Strict detachment from royal land grants (iqta) and court posts to preserve inward sincerity.",
+        "Perseverance in voluntary poverty, fasting, and supererogatory prayer sustained only by unasked offerings (futuh).",
+        "Transformative audition (sama) as a catalyst for ego-annihilation in divine submission (taslim)."
+      ],
+      "manuscriptsTextualHeritage": "Qutbuddin Bakhtiar Kaki left no authentic written works; genuine teachings survive orally through Amir Hasan Sijzi's Fawaid al-Fuad, Hamid Qalandar's Khayr al-Majalis, and Amir Khurd's Siyar al-Awliya, which reject spurious compilations like Fawaid al-Salikin.",
+      "philosophicalContributions": [
+        "Embodied an existential ethic of radical submission (taslim) equating mystical life with continual dying-to-self before God.",
+        "Fostered inter-tariqa pluralism in early Delhi through close contemplative fellowship across Chishti and Suhrawardi lines."
+      ],
+      "primarySources": [
+        {
+          "citation": "Amir Hasan Sijzi, Fawaid al-Fuad (conversations of Nizamuddin Auliya, recorded 1308-1322 CE).",
+          "note": "Earliest reliable Chishti testimonies and rejection of Fawaid al-Salikin.",
+          "sourceType": "Malfuzat Discourse Record"
+        },
+        {
+          "citation": "Mir Khwurd, Siyar al-Awliya (compiled ca. 1351-1382 CE in Delhi).",
+          "note": "Principal early Chishti biography of Qutbuddin and his disciples.",
+          "sourceType": "Biographical Tabaqat"
+        },
+        {
+          "citation": "Abd al-Haqq Muhaddith Dihlawi, Akhbar al-Akhyar fi Asrar al-Abrar (late 16th century).",
+          "note": "Critical Mughal-era synthesis of Sultanate Sufi notices.",
+          "sourceType": "Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Idarah-i Adabiyat-i Delli",
+          "title": "Some Aspects of Religion and Politics in India During the Thirteenth Century",
+          "year": "1961"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. 1",
+          "year": "1978"
+        }
+      ],
+      "spiritualPractices": [
+        "Daily recitation of blessings upon the Prophet joined with all-night prayer vigils and continuous fasting.",
+        "Contemplative audition of Persian mystical verse (sama) conducted under strict ethical discipline."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Chishti Silsila & Tabaqat Consensus",
+          "name": "Khwaja Moinuddin Hasan Chishti Sijzi",
+          "relationship": "Initiating master (pir) in the Chishti order",
+          "slug": "moinuddin-chishti"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Uthman Harwani -> Moinuddin Chishti -> Qutbuddin Bakhtiar Kaki -> Baba Farid Ganj-e-Shakar -> Nizamuddin Auliya",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Chishtiyya Principal Indian Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Qutb al-Aqtab",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Chief successor of Moinuddin Chishti who established the Chishti order in Sultanate Delhi.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Khwaja Qutbuddin Bakhtiar Kaki",
+    "originalScriptName": "خواجہ قطب الدین بختیار کاکی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Fawaid al-Fuad by Amir Hasan Sijzi (early Chishti malfuzat)",
+      "Siyar al-Awliya by Amir Khurd (Chishti biographical chronicle)",
+      "Khayr al-Majalis by Hamid Qalandar (Chishti discourse record)"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Ush (Fergana)",
+      "Baghdad",
+      "Multan",
+      "Delhi (Mehrauli)"
+    ],
+    "shortSummary": "Chief successor of Moinuddin Chishti who established the Chishti order in early Sultanate Delhi and mentored Baba Farid.",
+    "slug": "qutbuddin-bakhtiar-kaki",
+    "teachingCenters": [
+      "Delhi (Mehrauli)"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "sama-sacred-music",
+      "asceticism-renunciation",
+      "divine-love-devotion",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Invested by Moinuddin Chishti to guide the Chishti community in Sultanate Delhi.",
+      "Transmitted the primary Chishti regalia and authority to Baba Farid Ganj-e-Shakar."
+    ],
+    "transmissionRoleLabel": "Custodian of the Delhi Chishti Lineage",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Hamid al-Din Muhammad Suwali Nagauri",
+      "Sultan al-Tarikin",
+      "Shaykh Hamiduddin Chishti"
+    ],
+    "archiveId": "SSC-MPA-0303",
+    "biography": "Initiated by Moinuddin Chishti, Shaykh Hamiduddin Suwali lived as a peasant cultivator in Nagaur, practicing strict vegetarianism, agrarian self-reliance, and complete non-involvement with royal courts.",
+    "birthPlace": "Delhi, India",
+    "birthYear": 1192,
+    "birthYearApprox": false,
+    "burialLocation": "Dargah of Tarkin Sahib, Nagaur, Rajasthan, India",
+    "chronologyNote": "Born 1192 CE in early post-conquest Delhi; died 29 Rabi al-Akhir 673 AH / November 1274 CE in Nagaur.",
+    "civilizationalImpacts": [
+      "Pioneered agrarian self-reliance in Indian Sufism by subsisting on a single plot of farmed land.",
+      "Fostered ethical coexistence in Rajasthan through strict vegetarianism and Hindavi vernacular speech.",
+      "Left authentic thirteenth-century Chishti letters and teachings preserved in Surur al-Sudur."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1274,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Sultan al-Tarikin (sovereign renunciation)",
+      "Kasb-i halal via peasant self-cultivation",
+      "Compassionate vegetarian frugality",
+      "Refusal of royal stipends and endowments"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested (Preserved in Surur al-Sudur & MSS)",
+          "genre": "Mystical Epistles & Short Treatises",
+          "note": "Includes letters debating poverty versus wealth with Bahauddin Zakariyya and meditations on divine love.",
+          "originalTitle": "مکتوبات و رسائل شیخ حمید الدین سوالی",
+          "title": "Maktubat wa Rasail (Epistles and Mystical Treatises)"
+        }
+      ],
+      "civilizationalInfluence": "Hamiduddin Suwali offered a rural counterpoint to metropolitan Sultanate Sufism. Living as a self-supporting Rajasthani villager, refusing land and cash from Sultanate officials, speaking Hindavi, and barring meat from his household and memorial rites, he modeled non-coercive Chishti ethical acculturation in western India.",
+      "contemporaryRelevance": "Examined in modern scholarship on Islamic ecological ethics, compassionate vegetarian diet, rural economic autonomy, and vernacular pluralism in medieval South Asia.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Surur al-Sudur & Tabaqat Consensus",
+          "name": "Shaykh Aziz al-Din Suwali Nagauri",
+          "relationship": "Son and trained spiritual disciple (predeceased his father)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Primary Malfuzat Transmission (Surur al-Sudur)",
+          "name": "Shaykh Farid al-Din Mahmud Nagauri",
+          "relationship": "Grandson, principal khalifa, and transmitter of his discourses",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Copyists and popular writers occasionally conflate him with his contemporary namesake Qazi Hamiduddin Nagauri (d. 1246), a Suhrawardi jurist-mystic of Delhi; critical scholarship strictly separates the Chishti farmer-ascetic of Suwal from the Suhrawardi qadi.",
+        "historicalEvidence": "Surur al-Sudur—compiled in the circle of his grandson Farid al-Din Mahmud—alongside Siyar al-Awliya and Akhbar al-Akhyar, confirms his Delhi birth, initiation under Moinuddin Chishti in Ajmer, peasant life at Suwal near Nagaur, debate with Bahauddin Zakariyya, and death in 673/1274.",
+        "philosophicalCommentary": "His exchange with Suhrawardi master Bahauddin Zakariyya contrasted voluntary Chishti poverty (faqr) with wealthy stewardship (ghina), arguing that material possessions tether consciousness to worldly calculation.",
+        "traditionalNarrative": "Chishti tradition recounts that when Moinuddin Chishti invited his companions to ask for any boon, Hamiduddin requested only self-effacement in God, receiving the title Sultan al-Tarikin (King of the Renunciants)."
+      },
+      "extendedBiography": "Born in Delhi soon after the Ghurid conquest, Hamiduddin Muhammad Suwali abandoned youthful affluence after meeting Moinuddin Chishti in Ajmer, who gave him the title Sultan al-Tarikin (King of the Renunciants). Settling in the village of Suwal near Nagaur in Rajasthan, he refused royal stipends and unsolicited gifts alike, supporting his household by tilling a single bigha of rain-fed land while his wife spun cotton.\n\nSensitive to the rural ethos of Rajasthan, he observed lifelong vegetarianism, forbade animal slaughter at his commemorative meals, and conversed in local Hindavi alongside Arabic and Persian. Through epistles and discourses preserved by his grandson in Surur al-Sudur, he articulated Chishti poverty, divine love, and strict independence from Sultanate courts.",
+      "historicalControversies": "Engaged in a famous epistolary debate with the affluent Suhrawardi master of Multan, Shaykh Bahauddin Zakariyya, defending voluntary destitution (faqr) over wealthy institutional leadership, and rebuffed land and cash offered by Nagaur governors and Delhi rulers.",
+      "majorTeachings": [
+        "Voluntary poverty (faqr) sustained through personal agricultural labor rather than state grants or passive mendicancy.",
+        "Compassion toward sentient creatures expressed through strict vegetarianism and meatless hospitality.",
+        "Interior unity of divine love (ishq) dissolving egoic calculation into remembrance of God."
+      ],
+      "manuscriptsTextualHeritage": "His sayings, letters, Arabic-Persian learning, and Hindavi verses survive chiefly in Surur al-Sudur, an early fourteenth-century malfuzat recording his grandson Farid al-Din Mahmud (MS Maulana Azad Library, Aligarh), supplemented by Siyar al-Awliya and Akhbar al-Akhyar.",
+      "philosophicalContributions": [
+        "Developed an economic ethic of spiritual freedom linking subsistence farming directly to independence from imperial coercion.",
+        "Bridged Khurasani Persian metaphysics of love (ishq) with Rajasthani Hindavi vernacular life."
+      ],
+      "primarySources": [
+        {
+          "citation": "Anonymous disciple of Farid al-Din Mahmud, Surur al-Sudur (early 14th-century malfuzat, MS Aligarh Muslim University).",
+          "note": "Primary family record of Hamiduddin Suwali's teachings and letters.",
+          "sourceType": "Malfuzat Discourse Record"
+        },
+        {
+          "citation": "Mir Khwurd, Siyar al-Awliya (14th-century Chishti biographical chronicle).",
+          "note": "Early Chishti notice on Sultan al-Tarikin.",
+          "sourceType": "Biographical Tabaqat"
+        },
+        {
+          "citation": "Abd al-Haqq Muhaddith Dihlawi, Akhbar al-Akhyar fi Asrar al-Abrar (late 16th century).",
+          "note": "Summarizes his letters, frugality, and distinction from Qazi Hamiduddin.",
+          "sourceType": "Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Islamic Culture 23 (1949): 163-192",
+          "title": "Early Indo-Muslim Mystics and Their Attitude Towards the State",
+          "year": "1949"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. 1",
+          "year": "1978"
+        },
+        {
+          "author": "Raziuddin Aquil",
+          "publication": "Oxford University Press",
+          "title": "Sufism, Culture, and Politics: Afghans and Islam in Medieval North India",
+          "year": "2007"
+        }
+      ],
+      "spiritualPractices": [
+        "Manual cultivation of a single bigha of land paired with household spinning to secure purely lawful sustenance.",
+        "Continuous dhikr, Quranic study, and vegetarian frugality practiced alongside his ascetic wife in Suwal."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Surur al-Sudur & Classical Chishti Tabaqat Consensus",
+          "name": "Khwaja Moinuddin Hasan Chishti Sijzi",
+          "relationship": "Initiating Chishti master in Ajmer who titled him Sultan al-Tarikin",
+          "slug": "moinuddin-chishti"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Moinuddin Chishti -> Hamiduddin Suwali Nagauri -> Farid al-Din Mahmud Nagauri",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya Nagaur Rural Branch"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Sultan al-Tarikin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Senior khalifa of Moinuddin Chishti who established the rural Rajasthani lineage at Suwal and Nagaur.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Shaykh Hamiduddin Suwali Nagauri",
+    "originalScriptName": "شیخ حمید الدین سوالی ناگوری",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Surur al-Sudur (fourteenth-century Nagauri Chishti malfuzat)",
+      "Siyar al-Awliya by Amir Khurd (biographical notice)",
+      "Akhbar al-Akhyar by Abd al-Haqq Muhaddith Dihlawi"
+    ],
+    "regionSlug": "ajmer",
+    "residenceCenters": [
+      "Delhi",
+      "Ajmer",
+      "Suwal & Nagaur (Rajasthan)"
+    ],
+    "shortSummary": "Chishti master in Nagaur famed as Sultan al-Tarikin for agrarian self-reliance, vegetarian frugality, and avoiding courts.",
+    "slug": "hamiduddin-nagauri",
+    "teachingCenters": [
+      "Suwal & Nagaur (Rajasthan)"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "ecological-ethical-stewardship",
+      "vernacular-mystical-literature",
+      "divine-love-devotion",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Initiated by Moinuddin Chishti in Ajmer and founded the rural Nagaur Chishti branch.",
+      "Teachings and letters transmitted by his grandson Farid al-Din Mahmud in Surur al-Sudur."
+    ],
+    "transmissionRoleLabel": "Rural Chishti Master of Rajasthan (Sultan al-Tarikin)",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Muhammad ibn Ata Nagauri",
+      "Qadi Hamid al-Din Nagauri"
+    ],
+    "archiveId": "SSC-MPA-0304",
+    "biography": "Educated in Bukhara and formerly qadi of Nagaur, Qazi Hamiduddin Nagauri took Suhrawardi initiation in Baghdad before becoming Delhi's leading metaphysical writer and juristic defender of sama.",
+    "birthPlace": "Bukhara (migrated to northern India in youth)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Mehrauli (beside the shrine of Qutbuddin Bakhtiar Kaki), New Delhi, India",
+    "chronologyNote": "Birth year unrecorded in Bukhara; died 5 Ramadan 644 AH / January 1246 CE in Delhi.",
+    "civilizationalImpacts": [
+      "Vindicated the legality of sama auditions before Sultan Iltutmish using Hanafi juristic reasoning.",
+      "Authored Lawaih and Tawali al-Shumus, introducing Khurasani love metaphysics to Sultanate Delhi.",
+      "Modeled inter-order fellowship uniting Suhrawardi initiation with Chishti devotional assemblies."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      }
+    ],
+    "deathYear": 1246,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Metaphysics of divine love (ishq)",
+      "Theophany of divine names centered on Huwa",
+      "Hanafi juridical legitimacy of sama",
+      "Convergence of Suhrawardi and Chishti circles"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested (Cited in Early Malfuzat)",
+          "genre": "Metaphysical Love Treatise",
+          "note": "Persian prose-and-verse meditation modeled on Ahmad Ghazali and Ayn al-Qudat; studied by Baba Farid and Nizamuddin Auliya.",
+          "originalTitle": "لوائح",
+          "title": "Lawaih (Flashes of Light)"
+        },
+        {
+          "attributionStatus": "Authentically Attested (Extant in Manuscript)",
+          "genre": "Theological & Mystical Compendium",
+          "note": "Two-volume Persian treatise on the divine names opening with the primordial pronoun Huwa (He).",
+          "originalTitle": "طوالع الشموس",
+          "title": "Tawali al-Shumus (Risings of the Suns)"
+        },
+        {
+          "attributionStatus": "Attributed in Classical Bibliographies",
+          "genre": "Treatises on Love & Audition",
+          "note": "Attributed in Indo-Persian catalogues, though scholars note occasional copyist overlap with Hamiduddin Suwali.",
+          "originalTitle": "رساله عشقیه و رساله سماع",
+          "title": "Risala-yi Ishqiyya and Risala-yi Sama"
+        }
+      ],
+      "civilizationalInfluence": "Qazi Hamiduddin Nagauri infused early Delhi Sultanate scholarship with the aphoristic Persian love-mysticism of Ahmad Ghazali and Ayn al-Qudat Hamadani while equipping Delhi's Chishti masters with rigorous Hanafi arguments defending sama. His Lawaih and Tawali al-Shumus served as advanced textbooks from Ajodhan to Delhi.",
+      "contemporaryRelevance": "Illustrates how premodern Muslim jurists harmonized authoritative Hanafi jurisprudence with ecstatic love metaphysics and sacred audition.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Notice (Akhbar al-Akhyar)",
+          "name": "Shaykh Nasih al-Din Nagauri",
+          "relationship": "Son and custodian of his scholarly heritage in Delhi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Tabaqat Notices (Siyar al-Awliya & Akhbar al-Akhyar)",
+          "name": "Shaykh Shadi Muqri & Maulana Ahmad Naharwani",
+          "relationship": "Associated reciters and scholars formed in his Delhi circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Strictly distinct from Shaykh Hamiduddin Suwali Nagauri (d. 1274), the Chishti ascetic of rural Nagaur; some manuscript catalogues conflate their treatises on ishq, and chronicles vary slightly between 641, 643, and 5 Ramadan 644 AH (1246 CE) for his death.",
+        "historicalEvidence": "Fawaid al-Fuad, Siyar al-Awliya, and Akhbar al-Akhyar confirm his migration from Bukhara with his father Ata, three-year tenure as qadi of Nagaur, journey to Baghdad and Mecca, khilafat under Shihab al-Din Umar al-Suhrawardi, companionship with Qutbuddin Bakhtiar Kaki, and burial beside him in Mehrauli.",
+        "philosophicalCommentary": "Tawali al-Shumus meditates on Huwa (He) as the supreme signifier of divine ipseity from which all attributes unfold, while Lawaih treats cosmic love (ishq) as the bond uniting lover and Beloved.",
+        "traditionalNarrative": "Sultanate malfuzat recount that when jurists petitioned Iltutmish to ban sama, Qazi Hamiduddin testified that those very scholars had attended sama in Baghdad, winning royal dismissal of the charges."
+      },
+      "extendedBiography": "Muhammad ibn Ata, known as Qazi Hamiduddin Nagauri, migrated with his father from Bukhara to northern India and served for three years as qadi of Nagaur before resigning judicial office for mystical travel. In Baghdad he received Suhrawardi initiation from Shihab al-Din Umar al-Suhrawardi and forged an enduring friendship with Qutbuddin Bakhtiar Kaki before settling in Sultanate Delhi.\n\nBridging Suhrawardi affiliation and Chishti fellowship, he deployed authoritative Hanafi jurisprudence before Sultan Iltutmish to defend sama auditions against literalist clerics. Through Persian works including Lawaih and Tawali al-Shumus, he introduced divine names theology and Khurasani love mysticism (ishq) into Indo-Persian intellectual life.",
+      "historicalControversies": "Repeatedly opposed anti-sama jurists in Delhi—including Qadi Sad, Qadi Imad, and scholars from Samarqand—who urged Sultan Iltutmish to prohibit Sufi musical assemblies; his enthusiasm for sama also differed from sober Suhrawardi practice in Multan.",
+      "majorTeachings": [
+        "Ontological primacy of divine ipseity signified by Huwa (He) manifesting through the divine names.",
+        "Necessity of ardent divine love (ishq) surpassing dry legal formalism while honoring prophetic law.",
+        "Hanafi juristic permissibility of sama for sincere listeners moved solely toward remembrance of God."
+      ],
+      "manuscriptsTextualHeritage": "Tawali al-Shumus survives in Persian manuscript collections in India and Europe (including Rampur, Aligarh, and the British Library), while key extracts from his largely lost Lawaih and Quranic exegesis survive in Fawaid al-Fuad, Siyar al-Awliya, and Akhbar al-Akhyar.",
+      "philosophicalContributions": [
+        "Transplanted Khurasani love metaphysics (Ahmad Ghazali and Ayn al-Qudat) into thirteenth-century Delhi philosophical prose.",
+        "Constructed an enduring Hanafi legal defense differentiating spiritual ecstasy (wajd) in sama from frivolous diversion."
+      ],
+      "primarySources": [
+        {
+          "citation": "Qazi Hamiduddin Nagauri, Tawali al-Shumus (13th-century Persian manuscript treatise on divine names).",
+          "note": "Extant authored metaphysical compendium.",
+          "sourceType": "Authored Persian Manuscript"
+        },
+        {
+          "citation": "Amir Hasan Sijzi, Fawaid al-Fuad (recorded 1308-1322 CE in Delhi).",
+          "note": "Preserves Nizamuddin Auliya's discussions of Lawaih and sama hearings.",
+          "sourceType": "Malfuzat Discourse Record"
+        },
+        {
+          "citation": "Abd al-Haqq Muhaddith Dihlawi, Akhbar al-Akhyar fi Asrar al-Abrar (late 16th century).",
+          "note": "Detailed scholarly notice quoting Tawali al-Shumus and Lawaih.",
+          "sourceType": "Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Bruce B. Lawrence",
+          "publication": "Manohar / American Institute of Indian Studies",
+          "title": "Notes from a Distant Flute: The Extant Literature of Pre-Mughal Indian Sufism",
+          "year": "1978"
+        },
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Idarah-i Adabiyat-i Delli",
+          "title": "Some Aspects of Religion and Politics in India During the Thirteenth Century",
+          "year": "1961"
+        }
+      ],
+      "spiritualPractices": [
+        "Participatory sama assemblies conducted alongside Qutbuddin Bakhtiar Kaki and Delhi's Chishti circle.",
+        "Contemplative dhikr and scriptural meditation centered on the divine names and the pronoun Huwa."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus (Fawaid al-Fuad & Akhbar al-Akhyar)",
+          "name": "Shaykh Shihab al-Din Abu Hafs Umar al-Suhrawardi",
+          "relationship": "Initiating Suhrawardi master in Baghdad",
+          "slug": "shihab-al-din-umar-suhrawardi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Najib al-Suhrawardi -> Shihab al-Din Umar al-Suhrawardi -> Qazi Hamiduddin Nagauri",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Suhrawardiyya Delhi Jurist-Mystic Line"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Qadi al-Muhaqqiqin",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated by Shihab al-Din Umar al-Suhrawardi in Baghdad while collaborating closely with Delhi's Chishti masters.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "Qazi Hamiduddin Nagauri",
+    "originalScriptName": "قاضی حمید الدین ناگوری",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Tawali al-Shumus (authored Persian treatise on divine names)",
+      "Lawaih (authored Persian treatise on love metaphysics)",
+      "Fawaid al-Fuad by Amir Hasan Sijzi (early Delhi malfuzat)"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Bukhara",
+      "Nagaur",
+      "Baghdad",
+      "Mecca & Medina",
+      "Delhi"
+    ],
+    "shortSummary": "Thirteenth-century Suhrawardi jurist-mystic of Delhi famed for authoring Lawaih and Tawali al-Shumus and defending sama.",
+    "slug": "qazi-hamiduddin-nagauri",
+    "teachingCenters": [
+      "Delhi"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "divine-names-attributes",
+      "sama-sacred-music",
+      "jurisprudence-fiqh",
+      "philosophy-mystical-thought"
+    ],
+    "transmissionNotes": [
+      "Received Suhrawardi khilafat in Baghdad from Shihab al-Din Umar al-Suhrawardi.",
+      "Introduced Lawaih and Khurasani love metaphysics into Chishti study circles in Delhi."
+    ],
+    "transmissionRoleLabel": "Suhrawardi Jurist-Mystic & Metaphysician of Delhi",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Bibi Fatima Sam of Delhi",
+      "Hazrat Bibi Fatima Sam"
+    ],
+    "archiveId": "SSC-MPA-0305",
+    "biography": "An accomplished thirteenth-century ascetic of Sultanate Delhi, Bibi Fatima Sam was revered as a spiritual sibling and elder by Baba Farid and Nizamuddin Auliya for her gnostic counsel and charity.",
+    "birthPlace": "Unknown (active in Sultanate Delhi)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Indrapat (Kaka Nagar, near Purana Qila), New Delhi, India",
+    "chronologyNote": "Birth year unrecorded; died mid-13th century (ca. 1245-1265 CE) in Delhi after meeting the young Nizamuddin Auliya.",
+    "civilizationalImpacts": [
+      "Recognized by early Chishti masters as an authoritative spiritual elder in thirteenth-century Delhi.",
+      "Articulated a Chishti ethic placing feeding the hungry above supererogatory ritual worship.",
+      "Inscribed female saintly authority at the center of canonical Indo-Persian malfuzat literature."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1245,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Khidma (feeding the hungry as supreme worship)",
+      "Gender-transcending wilayah (sainthood)",
+      "Chaste spiritual siblinghood among mystics",
+      "Steadfast nocturnal vigils and voluntary poverty"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Bibi Fatima Sam holds a singular place in Indo-Islamic history as a woman mystic publicly revered as an elder and spiritual peer by the foremost male authorities of the early Chishti order. Nizamuddin Auliya's visits to her in old age and retreats at her Indrapat grave embedded female sainthood within normative South Asian Sufi memory.",
+      "contemporaryRelevance": "Central to scholarship on gender and wilayah in medieval Islam, demonstrating how thirteenth-century Chishti circles honored women's contemplative mastery and social ethics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "First-Person Testimony in Fawaid al-Fuad",
+          "name": "Shaykh Nizam al-Din Awliya",
+          "relationship": "Junior Chishti master who sought her counsel and transmitted her sayings",
+          "slug": "nizamuddin-auliya"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Her death year is approximate (mid-13th century, ca. 1245-1265 CE, late enough for young Nizamuddin Auliya to visit her). Mughal texts such as Dara Shukoh's Safinat al-Awliya cite Persian couplets under her name, whereas earliest malfuzat preserve prose aphorisms.",
+        "historicalEvidence": "Verbatim recollections of Nizamuddin Auliya in Amir Hasan Sijzi's Fawaid al-Fuad, corroborated by Siyar al-Awliya and Akhbar al-Akhyar, attest her Delhi residence, chaste spiritual siblinghood with Baba Farid and Najibuddin Mutawakkil, ethical sayings, and Nizamuddin's prayer retreats at her Indrapat grave.",
+        "philosophicalCommentary": "Baba Farid's tribute calling her a man sent in a woman's form, paired with Nizamuddin Auliya's dictum that nobody asks whether a lion emerging from a jungle is male or female, reflects Sufi ontology placing wilaya above bodily sex.",
+        "traditionalNarrative": "Chishti memory celebrates her serene poverty beside Najibuddin Mutawakkil and the quiet baraka of her Indrapat sanctuary where Nizamuddin Auliya prayed during periods of trial."
+      },
+      "extendedBiography": "Active in thirteenth-century Delhi during the formative era of the Delhi Sultanate, Bibi Fatima Sam stood among the capital's recognized contemplative elders. In eyewitness discourses recorded in Fawaid al-Fuad and biographical notices in Siyar al-Awliya and Akhbar al-Akhyar, Baba Farid Ganj-e-Shakar and Nizamuddin Auliya spoke of her saintly authority with profound reverence.\n\nHonored as a chaste spiritual sister to Baba Farid and his brother Najibuddin Mutawakkil, she combined lifelong fasting and nocturnal vigils with social mercy, teaching that offering bread and water to the hungry outweighs thousands of voluntary fasts and prayers. Nizamuddin Auliya visited her in her old age, preserved her sayings, and regularly retreated in prayer at her tomb in Indrapat.",
+      "historicalControversies": "No doctrinal controversies surrounded her in her lifetime; modern historians examine how premodern Persian praise formulas ('a man in the form of a woman') simultaneously elevated and framed female sanctity within medieval literary conventions.",
+      "majorTeachings": [
+        "Primacy of relieving hunger—offering bread and water to the destitute surpasses thousands of voluntary fasts and prayers.",
+        "Ontological transcendence of gender in sainthood (wilaya), where sincerity and gnosis alone define spiritual rank.",
+        "Contentment in voluntary poverty (faqr) united with ceaseless remembrance of God."
+      ],
+      "manuscriptsTextualHeritage": "Bibi Fatima Sam left no written works; her oral teachings and biography survive through eyewitness accounts of Nizamuddin Auliya in Amir Hasan Sijzi's Fawaid al-Fuad (1308-1322), Amir Khurd's Siyar al-Awliya, Abd al-Haqq Dihlawi's Akhbar al-Akhyar (section on pious women), and Dara Shukoh's Safinat al-Awliya (1640).",
+      "philosophicalContributions": [
+        "Anchored ascetic devotion in compassionate social service (khidma), placing relief of human distress above private supererogatory ritual.",
+        "Provided lived proof in early Chishti discourse that saintly authority (wilaya) belongs to the purified spirit regardless of gender."
+      ],
+      "primarySources": [
+        {
+          "citation": "Amir Hasan Sijzi, Fawaid al-Fuad (conversations of Nizamuddin Auliya, recorded 1308-1322 CE).",
+          "note": "Primary eyewitness recollections of Bibi Fatima Sam and her aphorisms.",
+          "sourceType": "Malfuzat Discourse Record"
+        },
+        {
+          "citation": "Mir Khwurd, Siyar al-Awliya (14th-century Delhi Chishti biographical chronicle).",
+          "note": "Documents her spiritual siblinghood with Baba Farid and Najibuddin Mutawakkil.",
+          "sourceType": "Biographical Tabaqat"
+        },
+        {
+          "citation": "Abd al-Haqq Muhaddith Dihlawi, Akhbar al-Akhyar fi Asrar al-Abrar, section on Pious Women.",
+          "note": "Dedicated Mughal-era biographical notice on Bibi Fatima Sam.",
+          "sourceType": "Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "Crossroad / Continuum",
+          "title": "My Soul Is a Woman: The Feminine in Islam",
+          "year": "1997"
+        },
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Idarah-i Adabiyat-i Delli",
+          "title": "The Life and Times of Shaikh Nizam-u'd-din Auliya",
+          "year": "1991"
+        }
+      ],
+      "spiritualPractices": [
+        "Continuous supererogatory fasting and all-night prayer vigils maintained into advanced old age.",
+        "Direct distribution of bread and water to hungry seekers as a supreme contemplative act."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Fawaid al-Fuad & Siyar al-Awliya Peer Attestation",
+          "name": "Baba Farid Ganj-e-Shakar & Shaykh Najibuddin Mutawakkil",
+          "relationship": "Chishti spiritual brothers and contemplative peers in Delhi and Ajodhan",
+          "slug": "baba-farid-ganj-e-shakar"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Early Delhi Chishti Fellowship (Baba Farid & Najibuddin Mutawakkil) <-> Bibi Fatima Sam -> Nizamuddin Auliya (oral counsel)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya Delhi Spiritual Elderhood"
+        }
+      ]
+    },
+    "historicalClassification": "woman_mystic_teacher",
+    "honorificTitle": "Bibi Sahiba",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Revered spiritual sister of Baba Farid and Najibuddin Mutawakkil and honored counselor to Nizamuddin Auliya in Delhi.",
+        "isDisputed": false,
+        "role": "Venerated Spiritual Elder",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Bibi Fatima Sam",
+    "originalScriptName": "بی بی فاطمہ سام",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Fawaid al-Fuad by Amir Hasan Sijzi (eyewitness recollections)",
+      "Siyar al-Awliya by Amir Khurd (fourteenth-century Chishti notice)",
+      "Akhbar al-Akhyar by Abd al-Haqq Muhaddith Dihlawi"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Delhi (Indrapat)"
+    ],
+    "shortSummary": "Revered thirteenth-century woman Sufi of Delhi honored as a spiritual elder by Baba Farid and Nizamuddin Auliya in Fawaid al-Fuad.",
+    "slug": "bibi-fatima-sam",
+    "teachingCenters": [
+      "Delhi"
+    ],
+    "themes": [
+      "gender-spirituality",
+      "wilayah-sainthood",
+      "social-reform-justice",
+      "asceticism-renunciation",
+      "ihsan-spiritual-excellence"
+    ],
+    "transmissionNotes": [
+      "Honored as a chaste spiritual sister by Baba Farid and Shaykh Najibuddin Mutawakkil.",
+      "Transmitted oral ethical teachings directly to Nizamuddin Auliya as recorded in Fawaid al-Fuad."
+    ],
+    "transmissionRoleLabel": "Thirteenth-Century Woman Sufi Elder of Delhi",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Qarsum Bibi",
+      "Qursum Khatun",
+      "Bibi Zulekha of Kahtwal"
+    ],
+    "archiveId": "SSC-MPA-0306",
+    "biography": "Daughter of Wajihuddin Khojandi in Kahtwal near Multan, Bibi Zulekha (Qarsum Bibi) was a devout mystic whose nocturnal vigils and discipline shaped the contemplative formation of her son Baba Farid.",
+    "birthPlace": "Kahtwal (near Multan), Punjab (modern Pakistan)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Kahtwal (Multan / Pakpattan region), Punjab, Pakistan",
+    "chronologyNote": "Birth year unrecorded; active late 12th to mid-13th century, died ca. 1250 CE in Punjab.",
+    "civilizationalImpacts": [
+      "Guided the foundational ascetic and devotional formation of Baba Farid Ganj-e-Shakar in Kahtwal.",
+      "Shaped the pan-Indian Chishti lineage through maternal contemplative pedagogy and discipline.",
+      "Memorialized in Siyar al-Awliya as an exemplar of domestic sanctity and nocturnal tahajjud prayer."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1250,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Maternal tarbiya (contemplative pedagogy)",
+      "Tahajjud (unbroken nocturnal prayer vigils)",
+      "Tawakkul (complete reliance upon divine grace)",
+      "Domestic asceticism and ritual purity"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Through her early spiritual training of Farid al-Din Masud Ganj-e-Shakar and Najibuddin Mutawakkil in rural Kahtwal, Bibi Zulekha decisively shaped South Asian Chishti Sufism. Classical Chishti chronicles explicitly trace Baba Farid's extraordinary ascetic endurance and devotional sweetness to his mother's nocturnal prayer sanctuary.",
+      "contemporaryRelevance": "Illuminates the pivotal role of maternal pedagogy, household contemplative spaces, and women's transmission of piety in medieval Islamic civilization.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Chishti Malfuzat & Siyar al-Awliya Consensus",
+          "name": "Farid al-Din Masud Ganj-i Shakar (Baba Farid)",
+          "relationship": "Son and primary recipient of her early contemplative discipline",
+          "slug": "baba-farid-ganj-e-shakar"
+        },
+        {
+          "evidenceType": "Classical Chishti Tabaqat Consensus (Siyar al-Awliya)",
+          "name": "Shaykh Najib al-Din Mutawakkil",
+          "relationship": "Younger son nurtured under her ascetic guidance in Kahtwal",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Fourteenth- and sixteenth-century Persian sources (Siyar al-Awliya, Akhbar al-Akhyar) record her name primarily as Qarsum Bibi (Qursum Khatun), whereas later South Asian biographical memory widely calls her Bibi Zulekha; her death date around 1250 CE is approximate.",
+        "historicalEvidence": "Fawaid al-Fuad, Khayr al-Majalis, and Siyar al-Awliya attest her parentage as daughter of Mawlana Wajihuddin Khojandi, marriage to Qadi Shuayb of Kahtwal near Multan, rigorous nocturnal prayer vigils after her husband's death, and dispatch of young Baba Farid to Multan for higher studies.",
+        "philosophicalCommentary": "Chishti narratives frame her maternal pedagogy—gradually weaning young Masud from childhood sweets onto intrinsic sweetness of nocturnal dhikr—as an experiential model of gentle spiritual habituation (riyada).",
+        "traditionalNarrative": "Popular Chishti accounts credit her hidden placement of sugar (shakar) beneath young Farid's prayer mat during tahajjud with initiating the miraculous grace behind his title Ganj-e-Shakar (Treasury of Sugar), and recount a thief converted to repentance upon entering her illuminated prayer room."
+      },
+      "extendedBiography": "Born into an emigré scholarly family in Punjab as the daughter of Mawlana Wajihuddin Khojandi, Qarsum Bibi—widely celebrated in South Asian tradition as Bibi Zulekha—married Qadi Shuayb, the jurist of Kahtwal near Multan. Widowed while her sons were young, she transformed her household into a disciplined sanctuary of nocturnal tahajjud vigils, ritual purity, and trust in God (tawakkul).\n\nServing as the first spiritual teacher of Farid al-Din Masud (Baba Farid Ganj-e-Shakar) and his brother Najibuddin Mutawakkil, she cultivated young Masud's devotion to night prayer before sending him to Multan, where he met Qutbuddin Bakhtiar Kaki. Fourteenth-century Chishti chronicles, notably Siyar al-Awliya, honor her sanctity as the wellspring of Baba Farid's spiritual station.",
+      "historicalControversies": "No doctrinal controversies surrounded her life; historiographical discussion focuses on distinguishing early malfuzat records of Qarsum Bibi in Kahtwal from expanded hagiographical miracle cycles surrounding Baba Farid's epithet Ganj-e-Shakar.",
+      "majorTeachings": [
+        "Pedagogical cultivation of love for nocturnal prayer (tahajjud) through tenderness rather than harsh compulsion.",
+        "Unwavering reliance upon God (tawakkul) amid widowhood, material scarcity, and rural insecurity.",
+        "Continuous ritual purity and sincere domestic devotion as foundations for saintly realization (wilaya)."
+      ],
+      "manuscriptsTextualHeritage": "She left no authored texts; her biographical record survives through oral Chishti family and order memory compiled in Amir Hasan Sijzi's Fawaid al-Fuad, Hamid Qalandar's Khayr al-Majalis, Amir Khurd's Siyar al-Awliya, Abd al-Haqq Dihlawi's Akhbar al-Akhyar, and Dara Shukoh's Safinat al-Awliya.",
+      "philosophicalContributions": [
+        "Demonstrated a gentle Sufi psychology of habituation in which external incentives evolve into autonomous contemplative joy.",
+        "Established the domestic maternal hearth as a primary locus of spiritual initiation prior to formal khanaqah discipleship."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mir Khwurd, Siyar al-Awliya (14th-century Delhi Chishti biographical chronicle).",
+          "note": "Principal historical account of Qarsum Bibi and Baba Farid's upbringing in Kahtwal.",
+          "sourceType": "Biographical Tabaqat"
+        },
+        {
+          "citation": "Amir Hasan Sijzi, Fawaid al-Fuad (conversations of Nizamuddin Auliya, 1308-1322 CE).",
+          "note": "Earliest Chishti malfuzat anecdotes concerning Baba Farid's pious mother.",
+          "sourceType": "Malfuzat Discourse Record"
+        },
+        {
+          "citation": "Abd al-Haqq Muhaddith Dihlawi, Akhbar al-Akhyar fi Asrar al-Abrar, section on Pious Women.",
+          "note": "Mughal-era biographical entry on Qarsum Bibi.",
+          "sourceType": "Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Muslim University, Aligarh / Idarah-i Adabiyat-i Delli",
+          "title": "The Life and Times of Shaikh Farid-u'd-din Ganj-i-Shakar",
+          "year": "1955"
+        },
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "Crossroad / Continuum",
+          "title": "My Soul Is a Woman: The Feminine in Islam",
+          "year": "1997"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended all-night tahajjud prayer vigils and quiet supplication maintained throughout her adult life.",
+        "Pedagogical encouragement of childhood nocturnal prayer that grounded Baba Farid's lifelong asceticism."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Genealogical & Biographical Notice in Siyar al-Awliya",
+          "name": "Mawlana Wajihuddin Khojandi",
+          "relationship": "Father and scholarly religious educator in Punjab",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Wajihuddin Khojandi (familial piety) -> Bibi Zulekha (Qarsum Bibi) -> Baba Farid Ganj-e-Shakar & Najibuddin Mutawakkil",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Chishtiyya Maternal Formative Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "woman_mystic_teacher",
+    "honorificTitle": "Walida-yi Ganj-i Shakar",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Revered matriarch and first contemplative educator of Baba Farid Ganj-e-Shakar and Shaykh Najibuddin Mutawakkil.",
+        "isDisputed": false,
+        "role": "Matriarchal Spiritual Educator",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Bibi Zulekha (Qarsum Bibi)",
+    "originalScriptName": "بی بی زلیخا (قرصم بی بی)",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Siyar al-Awliya by Amir Khurd (principal Chishti biography)",
+      "Fawaid al-Fuad by Amir Hasan Sijzi (early Chishti malfuzat)",
+      "Akhbar al-Akhyar by Abd al-Haqq Muhaddith Dihlawi"
+    ],
+    "regionSlug": "punjab",
+    "residenceCenters": [
+      "Kahtwal (near Multan, Punjab)"
+    ],
+    "shortSummary": "Spiritually accomplished mother and first contemplative teacher of Baba Farid Ganj-e-Shakar documented in Siyar al-Awliya.",
+    "slug": "bibi-zulekha",
+    "teachingCenters": [
+      "Kahtwal (Punjab)"
+    ],
+    "themes": [
+      "gender-spirituality",
+      "tazkiyah-purification",
+      "wilayah-sainthood",
+      "asceticism-renunciation",
+      "contemplation-dhikr"
+    ],
+    "transmissionNotes": [
+      "Guided the foundational contemplative discipline of her son Baba Farid Ganj-e-Shakar.",
+      "Documented in Fawaid al-Fuad and Siyar al-Awliya as an exemplar of nocturnal prayer."
+    ],
+    "transmissionRoleLabel": "Maternal Educator of Baba Farid & Early Chishti Matriarch",
+    "verificationStatus": "verified"
+  }
+]

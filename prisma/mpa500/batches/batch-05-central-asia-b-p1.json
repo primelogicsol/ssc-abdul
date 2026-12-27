@@ -1,0 +1,1168 @@
+[
+  {
+    "alternateNames": [
+      "Arystan Bab",
+      "Arslan Bab",
+      "Bab Arslan"
+    ],
+    "archiveId": "SSC-MPA-0259",
+    "biography": "Arslan Baba was an early twelfth-century Turkic Sufi master active near Otrar who provided the initial spiritual training of Ahmad Yasawi before Yasawi studied under Yusuf Hamadani in Bukhara.",
+    "birthPlace": "Middle Syr Darya region (Turkestan)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Mausoleum of Arystan Bab, near ancient Otrar, Turkistan Region, Kazakhstan",
+    "chronologyNote": "Flourished in the early 12th century CE; died prior to Ahmad Yasawi's departure for Bukhara around 1130 CE, though popular hagiography assigns him a miraculous multi-century lifespan.",
+    "civilizationalImpacts": [
+      "Anchored early Islamic mystical pedagogy among nomadic and settled Turkic populations of the Syr Darya.",
+      "His Timurid-era mausoleum near Otrar became a premier pilgrimage center across Kazakh and Central Asian steppes."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      }
+    ],
+    "deathYear": 1130,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Amanat (prophetic trust transmission)",
+      "Vernacular Turkic ascetic pedagogy",
+      "Dhikr-i arra (vocal saw-like invocation)",
+      "Adab of steppe dervish initiation"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Arslan Baba stands at the threshold of Turkic-speaking Sufism in Transoxiana and the Qipchaq steppe. By serving as the vernacular spiritual initiator linking indigenous Turkic elderhood (baba/ata) with Islamic asceticism, he helped naturalize Sufi authority outside urban Persianate madrasas. His shrine near Otrar, reconstructed by Timur in the late fourteenth century, remains intimately tied in Central Asian pilgrimage ritual to visiting the sanctuary of Ahmad Yasawi in nearby Turkestan.",
+      "contemporaryRelevance": "In post-Soviet Kazakhstan and wider Central Asia, Arystan Bab is honored as a foundational cultural and spiritual ancestor whose restored mausoleum serves as a living site of pilgrimage, ethical memory, and study of early steppe Islamization.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Attested in Yasawi verse corpus and Rashahat Ayn al-Hayat",
+          "name": "Khwaja Ahmad Yasawi",
+          "relationship": "Youth mentee and spiritual heir of the prophetic amanat",
+          "slug": "ahmad-yasawi"
+        },
+        {
+          "evidenceType": "Mentioned in Central Asian Yasawi genealogical and hagiographical traditions",
+          "name": "Mansur Ata",
+          "relationship": "Son and first khalifa within the Yasawi family lineage",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate whether Arslan Baba belonged to an identifiable urban Khorasanian Sufi silsila or represented an indigenous Turkic islamized ascetic movement later harmonized with Yusuf Hamadani's Khwajagani network.",
+        "historicalEvidence": "Historically situated in the early twelfth century around Sayram and Otrar through early strata of the Diwan-i Hikmat tradition and fifteenth-to-sixteenth-century Naqshbandi-Yasawi sources (notably Safi's Rashahat Ayn al-Hayat and Hazini's Jawahir al-Abrar), which confirm his mentorship of the young Ahmad Yasawi.",
+        "philosophicalCommentary": "His hagiographical persona illustrates how Central Asian Sufism conceptualized prophetic continuity across time and geography through tangible symbolic trusts (amanat).",
+        "traditionalNarrative": "Popular Turkic hagiography identifies Arslan Baba as a companion of the Prophet Muhammad who lived for four or more centuries specifically to deliver a sacred date kernel entrusted by the Prophet into the mouth of the seven-year-old Ahmad Yasawi."
+      },
+      "extendedBiography": "Arslan Baba (known in Kazakh tradition as Arystan Bab) was an early twelfth-century Turkic mystic active in the middle Syr Darya basin around Otrar and Sayram. Historical knowledge of his life derives primarily from Yasawi and Naqshbandi sources, including verses in the Diwan-i Hikmat tradition and Ali Safi's Rashahat Ayn al-Hayat, which identify him as an elder shaykh of Turkestan who guided the orphaned youth Ahmad Yasawi and directed him toward formal study in Bukhara.\n\nIn Central Asian hagiography, Arslan Baba is portrayed as a centenarian saint who transmitted a prophetic trust (amanat) to Yasawi. Following his death around 1130, his tomb near Otrar became a major shrine, rebuilt under Timur in the late fourteenth century as a ritual gateway to Yasawi's sanctuary in Turkestan.",
+      "historicalControversies": "Later Naqshbandi and Yasawi chroniclers debated the precise relationship between Arslan Baba's vocal dhikr practices (such as dhikr-i arra) and the Bukharan scholastic lineage of Yusuf Hamadani, reflecting broader tensions between vocalized steppe Sufism and silent urban khwajagani recollection.",
+      "majorTeachings": [
+        "Transmission of prophetic spiritual trust (amanat) through direct master-disciple initiation.",
+        "Ascetic humility, service to frontier communities, and remembrance of death in vernacular Turkic idioms.",
+        "Preparation of the novice's heart through vocalized dhikr prior to formal madrasa scholarship."
+      ],
+      "manuscriptsTextualHeritage": "Arslan Baba left no authored treatises; his teachings and biographical memory were transmitted orally and preserved in Chaghatay Turkic hikmat poetry attributed to Ahmad Yasawi, Persian tabaqat such as Rashahat Ayn al-Hayat, Ottoman-Yasawi compilations like Hazini's Jawahir al-Abrar, and regional shrine genealogies (nasab-namas).",
+      "philosophicalContributions": [
+        "Integration of pre-existing Turkic patriarchal wisdom archetypes (ata/baba) into Islamic concepts of wilayah (sainthood).",
+        "Articulation of trans-historical prophetic presence reaching the eastern frontiers of the Dar al-Islam via spiritual trust."
+      ],
+      "primarySources": [
+        {
+          "citation": "Diwan-i Hikmat (Turkic verse corpus attributed to Khwaja Ahmad Yasawi, especially poems recounting Arslan Baba's death counsels)",
+          "note": "Preserves earliest vernacular poetic memory of Arslan Baba's mentorship at age seven.",
+          "sourceType": "Vernacular Sufi Poetry Corpus"
+        },
+        {
+          "citation": "Fakhr al-Din Ali ibn Husayn Wa'iz Kashifi (Safi), Rashahat Ayn al-Hayat (completed 1503–1504)",
+          "note": "Records Arslan Baba's role as Yasawi's initial teacher prior to Yusuf Hamadani.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Sultan Ahmad Hazini, Jawahir al-Abrar min Amwaj al-Bihar (composed 1593)",
+          "note": "Key sixteenth-century Yasawi doctrinal and hagiographical source detailing early Turkestani masters.",
+          "sourceType": "Sufi Hagiographical Treatise"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Devin DeWeese",
+          "publication": "Curzon Press / Routledge",
+          "title": "Sacred History and Sacred Geography: Spiritual Genealogies in Central Asia (and studies on the Yasavi tradition)",
+          "year": "2000"
+        },
+        {
+          "author": "Mehmed Fuad Köprülü (trans. Gary Leiser and Robert Dankoff)",
+          "publication": "Indiana University Press",
+          "title": "Early Mystics in Turkish Literature",
+          "year": "2006"
+        },
+        {
+          "author": "Thierry Zarcone",
+          "publication": "Encyclopaedia of Islam, Second/Three Studies on Yasawiyya",
+          "title": "Ahmad Yasawi and the Early Yasawiyya Shrine Network in Turkestan",
+          "year": "1999"
+        }
+      ],
+      "spiritualPractices": [
+        "Vocal rhythmic invocation (dhikr-i jahr / dhikr-i arra) suited to communal steppe gatherings.",
+        "Initiatic transmission of spiritual blessing (baraka) and ascetic discipline on the Syr Darya frontier."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Traditional Uwaysi/Companionship motif in Yasawi hagiography",
+          "name": "Prophet Muhammad (via traditional amanat narrative)",
+          "relationship": "Archetypal source of the prophetic trust in hagiographical memory",
+          "slug": "prophet-muhammad"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Arslan Baba -> Khwaja Ahmad Yasawi -> Mansur Ata and Sulayman Baqirgani (Hakim Ata)",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Early Turkestani / Yasawiyya Initiatic Pre-Bukharan Chain"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Sultan al-Salikin of Otrar / Arystan Bab",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Preceptor of the young Ahmad Yasawi and venerated ancestral initiator of the Yasawi spiritual line.",
+        "isDisputed": false,
+        "role": "Foundational Preceptor",
+        "slug": "yasawiyya"
+      }
+    ],
+    "name": "Arslan Baba (Arystan Bab)",
+    "originalScriptName": "ارسلان بابا",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Diwan-i Hikmat (verse references attributed to Ahmad Yasawi)",
+      "Fakhr al-Din Ali Safi, Rashahat Ayn al-Hayat",
+      "Hazinî, Jawahir al-Abrar min Amwaj al-Bihar"
+    ],
+    "regionSlug": "turkestan-fergana",
+    "residenceCenters": [
+      "Otrar",
+      "Sayram"
+    ],
+    "shortSummary": "Early Turkic Sufi elder of Otrar revered as the foundational mentor of the young Khwaja Ahmad Yasawi in Turkestan.",
+    "slug": "arslan-baba",
+    "teachingCenters": [
+      "Otrar",
+      "Sayram (Isfijab)"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "contemplation-dhikr",
+      "vernacular-mystical-literature",
+      "wilayah-sainthood"
+    ],
+    "transmissionNotes": [
+      "Initiated the young Ahmad Yasawi at Sayram and Otrar prior to Bukharan study.",
+      "Venerated in Yasawi hagiography as bearer of a prophetic trust (amanat)."
+    ],
+    "transmissionRoleLabel": "Early Turkestani Preceptor of Ahmad Yasawi",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Khwaja Abd al-Khaliq Ghijduwani",
+      "Khwaja-yi Jahan",
+      "Abd al-Khaliq ibn Abd al-Jamil al-Ghijduwani"
+    ],
+    "archiveId": "SSC-MPA-0260",
+    "biography": "Born in Ghijduwan near Bukhara and trained under Yusuf Hamadani, Abd al-Khaliq al-Ghijduwani established the Khwajagani contemplative rule centered on silent recollection and breath awareness.",
+    "birthPlace": "Ghijduwan, near Bukhara, Transoxiana (modern Uzbekistan)",
+    "birthYear": 1103,
+    "birthYearApprox": true,
+    "burialLocation": "Ghijduwan, Bukhara Region, Uzbekistan",
+    "chronologyNote": "Birth traditionally placed around 1103 CE; death well attested in 575 AH / 1179 CE (some late manuscripts give 1220 CE, rejected by critical scholarship in favor of 1179 CE).",
+    "civilizationalImpacts": [
+      "Formulated the eight foundational maxims that structured Naqshbandi contemplative discipline worldwide.",
+      "Grounded Central Asian Sufism in sober Sunni engagement with society rather than ostentatious asceticism."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1179,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Kalimat-i qudsiyya (eight sacred principles)",
+      "Dhikr-i khafi (silent heart recollection)",
+      "Hush dar dam (conscious awareness in breath)",
+      "Khalwat dar anjuman (solitude in the crowd)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Ethical and Spiritual Testament",
+          "note": "Addressed to his spiritual son Awliya-yi Kabir; foundational charter of Khwajagani-Naqshbandi adab and Sunna adherence.",
+          "originalTitle": "وصايا خواجه عبد الخالق غجدواني (وصيت نامه)",
+          "title": "Wasaya (Wasiyyat-nama)"
+        },
+        {
+          "attributionStatus": "Historically Attested (with later editorial strata)",
+          "genre": "Biographical and Doctrinal Treatise",
+          "note": "Account of the sayings, character, and spiritual method of his master Abu Yaqub Yusuf al-Hamadani.",
+          "originalTitle": "مقامات يوسف همداني (رساله صاحبيه)",
+          "title": "Maqamat-i Yusuf Hamadani (Risala-yi Sahibiyya)"
+        }
+      ],
+      "civilizationalInfluence": "As Khwaja-yi Jahan ('Master of the World'), Ghijduwani gave Transoxianan Sufism its distinctive institutional and psychological architecture. His preference for inward silent recollection combined with active livelihood inside society shaped the Naqshbandiyya into one of the most influential intellectual, reformist, and devotional networks across Central Asia, South Asia, the Ottoman Empire, and China.",
+      "contemporaryRelevance": "Ghijduwani's eight contemplative principles—particularly breath mindfulness (hush dar dam), watchfulness over one's steps (nazar bar qadam), and inward solitude amid social responsibility (khalwat dar anjuman)—remain central to living Naqshbandi practice and contemporary comparative studies of contemplative psychology.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Attested in Risala-yi Qudsiyya and Rashahat Ayn al-Hayat",
+          "name": "Khwaja Arif Riwgari",
+          "relationship": "Fourth khalifa and principal transmitter of the main Khwajagani chain",
+          "slug": "arif-riwgari"
+        },
+        {
+          "evidenceType": "Recipient of Ghijduwani's written ethical testament (Wasaya)",
+          "name": "Khwaja Awliya-yi Kabir",
+          "relationship": "Second khalifa and spiritual son in Bukhara",
+          "slug": null
+        },
+        {
+          "evidenceType": "Attested in classical Khwajagani tabaqat",
+          "name": "Khwaja Ahmad Siddiq and Khwaja Sulayman Karmini",
+          "relationship": "First and third designated khulafa in Transoxiana",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians examine the degree to which fourteenth-century Bukharan authors like Muhammad Parsa systematized Ghijduwani's eight maxims to distinguish the emerging Naqshbandiyya from rival vocal-dhikr Khwajagani and Yasawi branches.",
+        "historicalEvidence": "Firmly documented through his extant Persian Wasaya, the Risala-yi Sahibiyya on Yusuf Hamadani, Muhammad Parsa's Risala-yi Qudsiyya, Jami's Nafahat al-Uns, and Ali Safi's Rashahat Ayn al-Hayat, situating his career in twelfth-century Bukhara and Ghijduwan.",
+        "philosophicalCommentary": "His maxim khalwat dar anjuman resolved a perennial tension in Islamic ethics by locating mystical withdrawal inside consciousness rather than physical abandonment of civic and familial duties.",
+        "traditionalNarrative": "Naqshbandi hagiography recounts that the immortal prophet-guide Khidr promised his birth to his father Abd al-Jamil in Malatya and later instructed the young Abd al-Khaliq in submerged water-meditation and silent numerical dhikr (wuquf-i adadi)."
+      },
+      "extendedBiography": "Abd al-Khaliq al-Ghijduwani was born near Bukhara to a scholarly family with roots in Malatya. Educated in jurisprudence and exegesis in Bukhara, he joined the circle of Yusuf al-Hamadani during the master's stay in Transoxiana and became the chief organizer of the indigenous Bukharan Khwajagan.\n\nGhijduwani codified eight Persian contemplative principles (kalimat-i qudsiyya), notably conscious breathing (hush dar dam) and inward solitude within society (khalwat dar anjuman), while establishing silent heart-dhikr as normative practice. His ethical testament (Wasaya) enjoined strict adherence to the Sunna, avoidance of courtly patronage, and inner vigilance, forming the methodological core later inherited by Baha al-Din Naqshband.",
+      "historicalControversies": "Within later Khwajagani branches, disciples differed over whether vocal dhikr (practiced by Mahmud Anjir Faghnawi for public awakening) or strictly silent dhikr (instituted by Ghijduwani and revived via Uwaysi inspiration by Baha al-Din Naqshband) represented the normative path.",
+      "majorTeachings": [
+        "Practice of the eight sacred principles (kalimat-i qudsiyya) governing breath, attention, memory, and inward return.",
+        "Primacy of silent recollection of the heart (dhikr-i khafi) to safeguard sincerity against ostentation (riya).",
+        "Strict fidelity to Sunni jurisprudence and Prophetic Sunna paired with distance from rulers and formal khanaqah endowments."
+      ],
+      "manuscriptsTextualHeritage": "Manuscripts of Ghijduwani's Wasaya and Risala-yi Sahibiyya survive in major collections in Tashkent, Bukhara, Istanbul (Süleymaniye), and Tehran, alongside extensive commentary in Muhammad Parsa's Risala-yi Qudsiyya and Ali Safi's Rashahat Ayn al-Hayat. Critical editions of the Risala-yi Sahibiyya were published by Sa'id Nafisi.",
+      "philosophicalContributions": [
+        "Phenomenological codification of temporal awareness, linking respiratory mindfulness directly to ontological presence before God.",
+        "Integration of Malamati self-concealment into an accessible Rule of inward solitude within ordinary social activity."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abd al-Khaliq al-Ghijduwani, Wasaya (Wasiyyat-nama)",
+          "note": "Primary ethical and practical counsel addressed to Awliya-yi Kabir.",
+          "sourceType": "Authored Persian Treatise"
+        },
+        {
+          "citation": "Muhammad Parsa, Risala-yi Qudsiyya (early 15th century)",
+          "note": "Early Bukharan doctrinal exposition preserving Ghijduwani's kalimat-i qudsiyya.",
+          "sourceType": "Doctrinal Commentary"
+        },
+        {
+          "citation": "Fakhr al-Din Ali Safi, Rashahat Ayn al-Hayat (1503–1504)",
+          "note": "Comprehensive biographical record of the Khwajagan beginning with Ghijduwani and his deputies.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jürgen Paul",
+          "publication": "Franz Steiner Verlag",
+          "title": "Doctrine and Organization: The Khwajagan/Naqshbandiya in the First Generation after Baha'uddin",
+          "year": "1998"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Encyclopaedia Iranica",
+          "title": "Ḡejdovānī, ʿAbd-al-Ḵāleq",
+          "year": "2000"
+        },
+        {
+          "author": "Itzchak Weismann",
+          "publication": "Routledge",
+          "title": "The Naqshbandiyya: Orthodoxy and Activism in a Worldwide Sufi Tradition",
+          "year": "2007"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent breath-synchronized invocation (dhikr-i khafi with hush dar dam and baz gasht).",
+        "Constant watchfulness over incoming thoughts (nigah dasht) and continuous remembrance (yad dasht)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically attested in Risala-yi Sahibiyya and classical tabaqat",
+          "name": "Abu Yaqub Yusuf al-Hamadani",
+          "relationship": "Initiating Sufi master in Bukhara",
+          "slug": "yusuf-hamadani"
+        },
+        {
+          "evidenceType": "Attested in Bukharan biographical accounts",
+          "name": "Imam Sadr al-Din",
+          "relationship": "Teacher of Quranic exegesis (tafsir) in Bukhara",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Yusuf al-Hamadani -> Abd al-Khaliq al-Ghijduwani -> Arif Riwgari -> Mahmud Anjir Faghnawi -> Ali Ramitani -> Baba Samasi -> Amir Kulal -> Baha al-Din Naqshband",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Khwajagan / Naqshbandi Golden Chain (Silsilat al-Dhahab)"
+        },
+        {
+          "chainSummary": "Abd al-Khaliq al-Ghijduwani -> (Uwaysi spiritual initiation across two centuries) -> Baha al-Din Naqshband",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Naqshbandi Uwaysi Transmission of Silent Dhikr"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Khwaja-yi Jahan (Master of the World) / Sar-halqa-yi Khwajagan",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founding organizer of the Transoxianan Khwajagan lineage and codifier of its eight sacred principles.",
+        "isDisputed": false,
+        "role": "Founding Master",
+        "slug": "khwajagan"
+      },
+      {
+        "affiliationNote": "Revered foundational architect and Uwaysi master of Baha al-Din Naqshband in the Naqshbandi Golden Chain.",
+        "isDisputed": false,
+        "role": "Foundational Precursor",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "ʿAbd al-Khaliq al-Ghijduwani",
+    "originalScriptName": "عبد الخالق غجدواني",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Wasaya (Wasiyyat-nama, ethical counsels to Awliya-yi Kabir)",
+      "Maqamat-i Yusuf Hamadani (Risala-yi Sahibiyya)",
+      "Fakhr al-Din Ali Safi, Rashahat Ayn al-Hayat"
+    ],
+    "regionSlug": "bukhara",
+    "residenceCenters": [
+      "Ghijduwan",
+      "Bukhara"
+    ],
+    "shortSummary": "Twelfth-century Bukharan master who codified the eight contemplative principles and silent dhikr of the Khwajagan.",
+    "slug": "abd-al-khaliq-ghijduwani",
+    "teachingCenters": [
+      "Ghijduwan",
+      "Bukhara"
+    ],
+    "themes": [
+      "contemplation-dhikr",
+      "tariqah-contemplative-method",
+      "muraqabah-meditative-vigilance",
+      "malamati-self-effacement",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Principal Khwajagani deputy (khalifa) of Yusuf Hamadani in Transoxiana.",
+      "Credited with receiving silent breath-regulated dhikr via Khidr and Hamadani."
+    ],
+    "transmissionRoleLabel": "Founding Master of the Khwajagan & Codifier of the Eight Principles",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Hakim Ata",
+      "Khwaja Sulayman Baqirgani",
+      "Hakim Sulayman"
+    ],
+    "archiveId": "SSC-MPA-0261",
+    "biography": "Sulayman Baqirgani, revered as Hakim Ata, was a prominent disciple of Ahmad Yasawi who settled in Baqirgan in Khwarazm and composed vernacular Turkic poetry propagating Sufi ethics among steppe peoples.",
+    "birthPlace": "Turkestan / Syr Darya region (later settled in Baqirgan, Khwarazm)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Baqirgan (near Muynak / Kungrad in historical Khwarazm, modern Karakalpakstan, Uzbekistan)",
+    "chronologyNote": "Classical Central Asian chronologies place his death in 582 AH / 1186 CE during the late twelfth-century expansion of the Yasawiyya into Khwarazm.",
+    "civilizationalImpacts": [
+      "Established Chaghatay-Turkic devotional poetry through the Baqirgan Kitabi across Central Asia and the Volga.",
+      "Facilitated the Islamization of nomadic Qipchaq and Oghuz communities through accessible didactic verse."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1186,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Hikmat (vernacular Turkic wisdom poetry)",
+      "Tawba and moral accountability before death",
+      "Mahabba and prophetic Marian-Islamic devotion"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Attested Corpus (with collective anthology additions)",
+          "genre": "Vernacular Mystical Poetry Anthology",
+          "note": "Collection of Eastern Turkic devotional and ethical hikmat poems widely copied and later printed in nineteenth-century Kazan.",
+          "originalTitle": "باقرغان كتابي",
+          "title": "Baqirgan Kitabi"
+        },
+        {
+          "attributionStatus": "Traditional Attribution in Turkic Manuscript Corpus",
+          "genre": "Eschatological Didactic Poem",
+          "note": "Turkic verse treatise depicting signs of the Last Days, moral reckoning, and prophetic intercession.",
+          "originalTitle": "آخرزمان كتابي",
+          "title": "Akhirzaman Kitabi"
+        },
+        {
+          "attributionStatus": "Traditional Attribution in Turkic Manuscript Corpus",
+          "genre": "Devotional Narrative Poem",
+          "note": "Poetic meditation on Maryam and Isa within Islamic mystical piety, immensely popular among Volga Tatar and Central Asian women's circles.",
+          "originalTitle": "بيبي مريم كتابي",
+          "title": "Bibi Maryam Kitabi"
+        }
+      ],
+      "civilizationalInfluence": "Next to Ahmad Yasawi himself, Sulayman Baqirgani was the most influential literary voice of Turkic popular Sufism. His poems bridged oral steppe bardic culture and Islamic scriptural piety, serving for seven centuries as elementary educational primers from Khwarazm and Bukhara to Kazan, Astrakhan, and western Siberia.",
+      "contemporaryRelevance": "His lyric corpus remains foundational to Uzbek, Karakalpak, Kazakh, Turkmen, and Tatar literary history, studied both as an archive of twelfth-century Eastern Turkic philology and as an exemplar of vernacular religious pedagogy.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Attested in Rashahat Ayn al-Hayat and Hakim Ata Kitabi",
+          "name": "Zangi Ata (Aykhoja ibn Tajkhoja)",
+          "relationship": "Principal spiritual successor (khalifa) who carried the Yasawi line to Tashkent",
+          "slug": null
+        },
+        {
+          "evidenceType": "Attested in Central Asian Yasawi hagiography",
+          "name": "Muhammad Khwarazmi and Hubbi Khwaja",
+          "relationship": "Son and spiritual circle disciple in Khwarazm",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Philologists note that extant manuscripts and nineteenth-century Kazan lithographs of the Baqirgan Kitabi combine authentic twelfth-century compositions by Sulayman Baqirgani with later Chaghatay Yasawi-style poems interpolated over subsequent centuries.",
+        "historicalEvidence": "Attested in Ali Safi's Rashahat Ayn al-Hayat, Navai's Nasayim al-Mahabba, and Hazini's Jawahir al-Abrar as the third and foremost deputy of Ahmad Yasawi who established a flourishing Sufi center at Baqirgan in Khwarazm and trained Zangi Ata.",
+        "philosophicalCommentary": "Baqirgani's poetry demonstrates how apophatic longing and ethical asceticism could be communicated without dense Arabic scholastic terminology through vivid eschatological imagery and personal contrition.",
+        "traditionalNarrative": "The popular Turkic hagiography Hakim Ata Kitabi recounts his childhood piety in carrying the Quran upon his head before Ahmad Yasawi, his miraculous journey on a camel directed westward to Baqirgan, his marriage to Anbar Ana, and trials involving his saintly son Hubbi Khwaja."
+      },
+      "extendedBiography": "Sulayman Baqirgani, known across Turkic Eurasia as Hakim Ata, studied from youth under Ahmad Yasawi in Yasi before settling at Baqirgan in Khwarazm. As one of Yasawi's principal deputies, he extended the Yasawiyya from the Syr Darya frontier into the lower Amu Darya region and neighboring Qipchaq steppes before his death in 1186.\n\nBaqirgani was a formative architect of Turkic Sufi literature. Poems preserved in the Baqirgan Kitabi and Akhirzaman Kitabi rendered Quranic eschatology, prophetic narratives, and ascetic self-reckoning into syllabic verse accessible to steppe audiences. For centuries his compositions served as primer texts in schools from Khwarazm to the Volga-Ural basin, while his disciple Zangi Ata carried forward the Yasawi silsila.",
+      "historicalControversies": "Because his shrine near the lower Amu Darya was repeatedly flooded by shifts in the Oxus/Aral delta over centuries, local communities periodically relocated or rebuilt memorial cenotaphs, generating competing shrine claims in Karakalpakstan and Khwarazm.",
+      "majorTeachings": [
+        "Sincere repentance (tawba), weeping in nocturnal vigil, and constant mindfulness of mortality and divine judgment.",
+        "Reverence for the Quran, Prophetic Sunna, and spiritual elders expressed through vernacular Turkic wisdom (hikmat).",
+        "Cultivation of divine love (ishq) and humility over worldly pride and tribal status."
+      ],
+      "manuscriptsTextualHeritage": "Hundreds of Chaghatay and Volga-Turkic manuscripts of the Baqirgan Kitabi, Akhirzaman Kitabi, Bibi Maryam Kitabi, and the anonymous prose hagiography Hakim Ata Kitabi survive in Tashkent, St. Petersburg, Kazan, and Istanbul. First printed in Kazan in 1846 (and edited by K. G. Zaleman in 1898), these texts circulated throughout Eurasia.",
+      "philosophicalContributions": [
+        "Vernacularization of Islamic mystical ethics and eschatology into Eastern Turkic poetic idioms.",
+        "Harmonization of ascetic self-effacement (faqr) with communal moral instruction for frontier and pastoral societies."
+      ],
+      "primarySources": [
+        {
+          "citation": "Sulayman Baqirgani, Baqirgan Kitabi (manuscript copies in Tashkent Institute of Oriental Studies and Kazan editions)",
+          "note": "Primary anthology of Turkic mystical poems attributed to Hakim Ata.",
+          "sourceType": "Authored Poetic Anthology"
+        },
+        {
+          "citation": "Ali Shir Navai, Nasayim al-Mahabba min Shamayim al-Futuwwa (1495–1496)",
+          "note": "Chaghatay expansion of Jami's Nafahat al-Uns incorporating detailed notices on Turkic Yasawi shaykhs including Hakim Ata.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Hakim Ata Kitabi (ed. K. G. Zaleman, Legenda pro Khakim-Ata, St. Petersburg, 1898)",
+          "note": "Central Asian Turkic prose hagiography preserving regional oral and shrine traditions.",
+          "sourceType": "Sufi Hagiography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mehmed Fuad Köprülü (trans. Gary Leiser and Robert Dankoff)",
+          "publication": "Indiana University Press",
+          "title": "Early Mystics in Turkish Literature",
+          "year": "2006"
+        },
+        {
+          "author": "Devin DeWeese",
+          "publication": "Pennsylvania State University Press",
+          "title": "Islamization and Native Religion in the Golden Horde (and studies on Hakim Ata and Zangi Ata)",
+          "year": "1994"
+        },
+        {
+          "author": "Allen J. Frank",
+          "publication": "Brill",
+          "title": "Islamic Historiography and 'Bulghar' Identity among the Tatars and Bashkirs of Russia (discussing Baqirgan Kitabi circulation)",
+          "year": "1998"
+        }
+      ],
+      "spiritualPractices": [
+        "Communal recitation of Turkic hikmat poetry paired with vocal dhikr (dhikr-i arra).",
+        "Nocturnal vigil, ascetic fasting, and hospitality to travelers at his Khwarazmian lodge."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Attested across Nasayim al-Mahabba, Rashahat Ayn al-Hayat, and Hakim Ata Kitabi",
+          "name": "Khwaja Ahmad Yasawi",
+          "relationship": "Initiating master in Yasi (Turkestan)",
+          "slug": "ahmad-yasawi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Yusuf al-Hamadani & Arslan Baba -> Ahmad Yasawi -> Sulayman Baqirgani (Hakim Ata) -> Zangi Ata -> Uzun Hasan Ata & Sayyid Ata",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Yasawiyya Principal Khwarazmian-Tashkent Chain"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Hakim Ata (The Wise Father)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Third and most prolific deputy (khalifa) of Ahmad Yasawi, spearheading the Yasawiyya in Khwarazm.",
+        "isDisputed": false,
+        "role": "Principal Successor",
+        "slug": "yasawiyya"
+      }
+    ],
+    "name": "Sulayman Baqirgani (Hakim Ata)",
+    "originalScriptName": "سليمان باقرغاني (حكيم آتا)",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Baqirgan Kitabi (anthology of Turkic mystical poems)",
+      "Akhirzaman Kitabi and Bibi Maryam Kitabi",
+      "Ali Shir Navai, Nasayim al-Mahabba"
+    ],
+    "regionSlug": "khwarazm",
+    "residenceCenters": [
+      "Yasi (Turkestan)",
+      "Baqirgan (Khwarazm)"
+    ],
+    "shortSummary": "Principal Khwarazmian successor of Ahmad Yasawi whose Turkic mystical verse shaped popular piety across Eurasia.",
+    "slug": "hakim-ata-sulayman-baqirgani",
+    "teachingCenters": [
+      "Baqirgan (Khwarazm)"
+    ],
+    "themes": [
+      "poetry-artistic-expression",
+      "vernacular-mystical-literature",
+      "asceticism-renunciation",
+      "divine-love-devotion",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Third and most influential khalifa of Khwaja Ahmad Yasawi in Khwarazm.",
+      "Mentored Zangi Ata, linking the Yasawi lineage to later Central Asian masters."
+    ],
+    "transmissionRoleLabel": "Principal Khwarazmian Successor of Ahmad Yasawi & Vernacular Poet",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu Sa'id Majd al-Din Sharaf ibn al-Mu'ayyad al-Baghdadi",
+      "Majd al-Din Khwarazmi"
+    ],
+    "archiveId": "SSC-MPA-0262",
+    "biography": "Born in Baghdadak in Khwarazm, Majd al-Din al-Baghdadi became Najm al-Din Kubra's leading deputy, composing foundational treatises on Sufi retreat and training masters such as Najm al-Din Razi Daya.",
+    "birthPlace": "Baghdadak, Khwarazm (Central Asia)",
+    "birthYear": 1159,
+    "birthYearApprox": true,
+    "burialLocation": "Martyred by drowning in the Oxus River (Amu Darya), near Gurganj, Khwarazm",
+    "chronologyNote": "Born c. 1159–1161 CE in Baghdadak (Khwarazm); executed on the orders of Khwarazmshah Muhammad II—dated to 616 AH / 1219 CE by Jami and late tabaqat, while earlier chronicles (Ibn al-Athir / Fritz Meier's reconstruction) place his execution c. 606 AH / 1209–1210 CE.",
+    "civilizationalImpacts": [
+      "Systematized Kubrawi retreat rules and visionary diagnostics in his Arabic treatise Tuhfat al-Barara.",
+      "Transmitted Kubrawi contemplative doctrine into Khorasan and Anatolia through his disciple Najm al-Din Razi."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1219,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Arba'iniyya (disciplined forty-day khalwa)",
+      "Visionary photisms and spiritual psychology",
+      "Rabitah and total sincerity to the shaykh"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Doctrinal Sufi Manual",
+          "note": "Structured around ten foundational questions covering purification, seclusion (khalwa), dream interpretation, dhikr, and companionship with the shaykh.",
+          "originalTitle": "تحفة البررة في المسائل العشرة",
+          "title": "Tuhfat al-Barara fi al-Masa'il al-Ashara"
+        },
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Mystical Epistle",
+          "note": "Concise treatise examining outer travel and inward spiritual wayfaring (suluk).",
+          "originalTitle": "رسالة في السفر",
+          "title": "Risala fi al-Safar"
+        }
+      ],
+      "civilizationalInfluence": "Majd al-Din al-Baghdadi played a decisive role in transforming Najm al-Din Kubra's experiential teachings into a transmissible textual and institutional system. Through his mentorship of Najm al-Din Razi Daya (author of Mirsad al-Ibad) and his contact with Farid al-Din Attar in Nishapur, Kubrawi contemplative psychology deeply permeated Persian literature and Anatolian, Iranian, and Indian Sufi orders.",
+      "contemporaryRelevance": "His Tuhfat al-Barara is studied by historians of religion and contemplative psychology as one of the clearest twelfth-century manuals analyzing dream typologies, subtle centers (lata'if), and colored light phenomena experienced during sensory retreat.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Explicitly attested by Razi himself in Mirsad al-Ibad",
+          "name": "Najm al-Din Razi Daya",
+          "relationship": "Direct initiate and foremost literary transmitter of the Kubrawi tradition",
+          "slug": "najm-al-din-razi-daya"
+        },
+        {
+          "evidenceType": "Attested in Jami's Nafahat al-Uns and classical Persian biographical tradition",
+          "name": "Farid al-Din Attar",
+          "relationship": "Spiritual associate and mentee during Baghdadi's stay in Nishapur",
+          "slug": "farid-al-din-attar"
+        },
+        {
+          "evidenceType": "Attested in Kubrawi silsila records",
+          "name": "Radi al-Din Ali Lala Ghaznawi",
+          "relationship": "Co-disciple under Kubra who also received khirqa and guidance via Baghdadi",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars led by Fritz Meier demonstrated from early historical chronicles that Baghdadi's execution likely occurred around 1209–1210 CE rather than 1219 CE, showing that later hagiographies telescoped his martyrdom immediately ahead of Chinggis Khan's invasion of Khwarazm as divine retribution.",
+        "historicalEvidence": "Directly attested in his surviving Arabic and Persian writings, in his disciple Najm al-Din Razi's Mirsad al-Ibad (completed 1223), and in medieval chronicles documenting his prominence in Gurganj and Nishapur and his execution by Khwarazmshah Ala al-Din Muhammad II.",
+        "philosophicalCommentary": "Baghdadi developed a rigorous epistemology distinguishing inspirations originating from the ego (nafs), angelic mediation, or direct divine manifestation through diagnostic analysis of dreams and photisms.",
+        "traditionalNarrative": "Sufi hagiographies (such as Jami's Nafahat al-Uns) relate that Khwarazmshah Muhammad ordered Baghdadi drowned in the Oxus during a fit of courtly intrigue involving the Queen Mother Turkan Khatun, prompting Najm al-Din Kubra to prophesy the destruction of the Khwarazmian empire by the Mongols."
+      },
+      "extendedBiography": "Majd al-Din Sharaf ibn al-Mu'ayyad al-Baghdadi hailed from Baghdadak in Khwarazm rather than Iraq. Leaving courtly connections behind, he entered the khanaqah of Najm al-Din Kubra in Gurganj and rose to direct the training of Kubra's advanced disciples across Khwarazm and Khorasan.\n\nIn his Arabic treatise Tuhfat al-Barara and Persian epistles, Baghdadi codified Kubrawi methods of seclusion (khalwa), dream diagnostics, and visionary photisms. He guided Farid al-Din Attar and trained Najm al-Din Razi Daya, who carried the lineage into Anatolia. Baghdadi was executed by drowning in the Oxus under Khwarazmshah Muhammad II—dated to 1219 in most Sufi tabaqat, though some modern scholars place it around 1209–1210.",
+      "historicalControversies": "His execution by Khwarazmshah Muhammad II exposed sharp political friction between the autonomous charismatic authority of popular Khwarazmian Sufi khanaqahs and an anxious royal court suspicious of elite allegiance—allegedly including the Queen Mother's devotion—to Baghdadi.",
+      "majorTeachings": [
+        "Strict observance of the conditions of forty-day retreat (khalwa), including continual ablution, fasting, silence, and negation of distracting thoughts via La ilaha illa Allah.",
+        "Diagnostic discernment of dreams (waqi'at) and colored visionary lights by an experienced directing shaykh.",
+        "Integration of outward Sharia compliance with heart-binding devotion (rabitah) to the spiritual master."
+      ],
+      "manuscriptsTextualHeritage": "Arabic manuscripts of Tuhfat al-Barara fi al-Masa'il al-Ashara and its medieval Persian translation by Muhammad Baqir Sabzawari survive in Istanbul, Tehran, and European libraries, alongside his Persian letters and Risala fi al-Safar, edited in modern Iranian and Western critical scholarship.",
+      "philosophicalContributions": [
+        "Systematic classification of visionary consciousness and dream phenomenology as empirical indicators of the soul's purification.",
+        "Theorization of spiritual companionship and heart-connection (rabitah) as transformative epistemic mirrors."
+      ],
+      "primarySources": [
+        {
+          "citation": "Majd al-Din al-Baghdadi, Tuhfat al-Barara fi al-Masa'il al-Ashara",
+          "note": "Foundational ten-part Arabic manual on Kubrawi spiritual method and retreat.",
+          "sourceType": "Authored Sufi Treatise"
+        },
+        {
+          "citation": "Najm al-Din Razi Daya, Mirsad al-Ibad min al-Mabda' ila al-Ma'ad (1223)",
+          "note": "Written by Baghdadi's direct disciple, preserving firsthand testimony of his mentorship and martyrdom.",
+          "sourceType": "Contemporary Sufi Treatise"
+        },
+        {
+          "citation": "Abd al-Rahman Jami, Nafahat al-Uns min Hadarat al-Quds (1478)",
+          "note": "Classical biographical notice detailing Baghdadi's training under Kubra, ties to Attar, and death in the Oxus.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Fritz Meier",
+          "publication": "Franz Steiner Verlag",
+          "title": "Die Fawa'ih al-gamal wa-fawatih al-galal des Nagm ad-din al-Kubra (including detailed study of Majd al-Din al-Baghdadi)",
+          "year": "1957"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Islamic Publications International / Mirsad al-Ibad Introduction",
+          "title": "The Path of God's Bondsmen from Origin to Return (Introduction on Kubra, Baghdadi, and Razi)",
+          "year": "1982"
+        },
+        {
+          "author": "Devin DeWeese",
+          "publication": "Journal of the American Oriental Society / Kubrawi Studies",
+          "title": "The Eclipse of the Kubraviyah in Central Asia",
+          "year": "1988"
+        }
+      ],
+      "spiritualPractices": [
+        "Forty-day sensory seclusion (arba'iniyya / khalwa) under continuous dream and thought supervision.",
+        "Formulaic dhikr of negation and affirmation (La ilaha illa Allah) synchronized with heart concentration."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Directly attested in Baghdadi's own works and Razi's Mirsad al-Ibad",
+          "name": "Najm al-Din Kubra",
+          "relationship": "Primary initiating master in Gurganj (Khwarazm)",
+          "slug": "najm-al-din-kubra"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ammar al-Bidlisi -> Najm al-Din Kubra -> Majd al-Din al-Baghdadi -> Najm al-Din Razi Daya & Radi al-Din Ali Lala -> Ala al-Dawla Simnani",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Kubrawiyya Central Khwarazmian-Khorasani Chain"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shaykh al-Shuyukh / Shahid-i Khwarazm",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Senior deputy of Najm al-Din Kubra and primary trainer of the first Kubrawi generation.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "kubrawiyya"
+      }
+    ],
+    "name": "Majd al-Din al-Baghdadi",
+    "originalScriptName": "مجد الدين البغدادي",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Tuhfat al-Barara fi al-Masa'il al-Ashara",
+      "Risala fi al-Safar (Treatise on Spiritual Journeying)",
+      "Najm al-Din Razi Daya, Mirsad al-Ibad"
+    ],
+    "regionSlug": "khwarazm",
+    "residenceCenters": [
+      "Baghdadak (Khwarazm)",
+      "Gurganj (Urgench)",
+      "Nishapur"
+    ],
+    "shortSummary": "Foremost Khwarazmian disciple of Najm al-Din Kubra, treatise author, and spiritual mentor of Attar and Razi Daya.",
+    "slug": "majd-al-din-baghdadi",
+    "teachingCenters": [
+      "Gurganj (Khwarazm)",
+      "Nishapur"
+    ],
+    "themes": [
+      "khalwah-spiritual-retreat",
+      "dreams-visions",
+      "spiritual-psychology",
+      "suhbah-spiritual-companionship",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Initiated by Najm al-Din Kubra in Khwarazm as his senior training deputy.",
+      "Trained Najm al-Din Razi Daya and guided Farid al-Din Attar in Nishapur."
+    ],
+    "transmissionRoleLabel": "Senior Deputy of Najm al-Din Kubra & Systematizer of Khalwa",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Khwaja Muhammad Arif Riwgari",
+      "Arif-i Riwgari",
+      "Hazrat Khwaja Arif Mohitoban"
+    ],
+    "archiveId": "SSC-MPA-0263",
+    "biography": "Born in Riwgar (modern Shafirkan) near Bukhara, Khwaja Arif Riwgari served for decades under Abd al-Khaliq al-Ghijduwani and succeeded him as the fourth khalifa directing the Transoxianan Khwajagan.",
+    "birthPlace": "Riwgar (present-day Shafirkan), Bukhara Region, Uzbekistan",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Shafirkan (historical Riwgar), Bukhara Region, Uzbekistan",
+    "chronologyNote": "Most critical chronologies place his death c. 616 AH / 1219 CE (or shortly thereafter in the 1220s–1230s), though some late Bukharan shrine traditions extend his death to 657 AH / 1259 CE or later to bridge generational gaps.",
+    "civilizationalImpacts": [
+      "Sustained the institutional continuity of the Bukharan Khwajagan across the turbulent pre-Mongol decades.",
+      "Preserved Ghijduwani's rule of silent heart-recollection while adapting spiritual guidance for rural Bukhara."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1219,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Preservation of dhikr-i khafi (silent dhikr)",
+      "Zuhd and detachment from worldly status",
+      "Marifah grounded in strict Sunni orthopraxy"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Attributed in Central Asian Manuscript Tradition",
+          "genre": "Persian Mystical and Ethical Treatise",
+          "note": "Short Persian prose work discussing gnosis (ma'rifa), asceticism, love, and ethical conduct, preserved in Bukharan manuscript collections (and published in modern Tashkent editions).",
+          "originalTitle": "عارف نامه",
+          "title": "Arifnama"
+        }
+      ],
+      "civilizationalInfluence": "Khwaja Arif Riwgari served as the indispensable generational bridge between the twelfth-century synthesis of Abd al-Khaliq al-Ghijduwani and the thirteenth-century rural Bukharan masters who rebuilt Transoxianan communal life during Mongol rule. His shrine at Shafirkan remains one of the venerated 'Seven Pirs' (Haft Pir) pilgrimage stations of Bukhara.",
+      "contemporaryRelevance": "Revered today as one of the Seven Pirs of Bukhara, Riwgari's restored sanctuary in Shafirkan is a major center of Central Asian spiritual heritage and study of early Khwajagani ethics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Attested in Rashahat Ayn al-Hayat and Nafahat al-Uns",
+          "name": "Khwaja Mahmud Anjir Faghnawi",
+          "relationship": "Designated spiritual successor (khalifa) in the central Khwajagani chain",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians note chronological variants concerning his death year (ranging between 1219 and 1259+ CE in late tadhkiras) and examine whether the surviving Arifnama manuscript reflects his direct twelfth/thirteenth-century dictation or later Bukharan redaction of his oral sayings.",
+        "historicalEvidence": "Consistently documented in the earliest Bukharan Naqshbandi genealogies—including Muhammad Parsa's Risala-yi Qudsiyya, Jami's Nafahat al-Uns, and Ali Safi's Rashahat Ayn al-Hayat—as Ghijduwani's fourth deputy from Riwgar and the initiating master of Mahmud Anjir Faghnawi.",
+        "philosophicalCommentary": "Riwgari exemplifies the Khwajagani ideal of the lineage custodian who prioritizes faithful preservation of inward contemplative method and local moral solidarity over speculative metaphysical innovation.",
+        "traditionalNarrative": "Bukharan hagiography portrays young Arif clinging tirelessly to the threshold of Abd al-Khaliq al-Ghijduwani from boyhood until his heart opened to illumination, earning the title Mohitoban ('Moon-radiant') and living to an advanced age before entrusting the order to Mahmud Anjir Faghnawi."
+      },
+      "extendedBiography": "Khwaja Muhammad Arif Riwgari was born in Riwgar (present-day Shafirkan) northwest of Bukhara. Entering the circle of Abd al-Khaliq al-Ghijduwani in youth, he served the master faithfully and succeeded senior deputies Ahmad Siddiq and Awliya-yi Kabir as chief custodian of the Khwajagan.\n\nGuiding the Bukharan community until his death around 1219 (though later hagiographies propose a longer lifespan), Riwgari safeguarded Ghijduwani's discipline of silent recollection (dhikr-i khafi) and strict Sunni sobriety. A short Persian mystical treatise, the Arifnama, is preserved under his name, and his training of Mahmud Anjir Faghnawi secured the unbroken proto-Naqshbandi Golden Chain.",
+      "historicalControversies": "Immediately after Riwgari's death, his successor Mahmud Anjir Faghnawi introduced vocal dhikr (dhikr-i alan / jahr) for communal gatherings to awaken heedless listeners—a methodological shift that later Naqshbandi chroniclers carefully contrasted with Riwgari's strict adherence to Ghijduwani's silent dhikr.",
+      "majorTeachings": [
+        "Unwavering fidelity to silent heart-recollection (dhikr-i khafi) and inward watchfulness taught by Ghijduwani.",
+        "Integration of gnosis (ma'rifa) with humble service, ethical livelihood, and strict observance of the Sunna.",
+        "Ascetic restraint toward wealth and worldly praise as prerequisites for spiritual sincerity."
+      ],
+      "manuscriptsTextualHeritage": "Riwgari's teachings survive primarily through biographical notices and sayings recorded in Muhammad Parsa's writings and Ali Safi's Rashahat Ayn al-Hayat, alongside a Bukharan Persian manuscript titled Arifnama (housed in Uzbekistan manuscript holdings and edited in Tashkent in 1994 by Sadriddin Salim Bukhari and colleagues).",
+      "philosophicalContributions": [
+        "Preservation of sober Malamati-Khwajagani interiority within rural Transoxianan craft and agrarian communities.",
+        "Articulation of gnosis (ma'rifa) as moral transformation and continuous awareness rather than ecstatic public display."
+      ],
+      "primarySources": [
+        {
+          "citation": "Fakhr al-Din Ali Safi, Rashahat Ayn al-Hayat (1503–1504)",
+          "note": "Primary classical biographical notice on Arif Riwgari's discipleship under Ghijduwani and transmission to Faghnawi.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Abd al-Rahman Jami, Nafahat al-Uns min Hadarat al-Quds (1478)",
+          "note": "Confirms his position in the early Khwajagani silsila of Bukhara.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Arifnama (attributed to Khwaja Arif Riwgari, Bukharan Persian MS / Tashkent edition)",
+          "note": "Concise didactic text summarizing ethical and gnostic counsels associated with Riwgari.",
+          "sourceType": "Attributed Persian Treatise"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jürgen Paul",
+          "publication": "Franz Steiner Verlag",
+          "title": "Die politische und soziale Bedeutung der Naqšbandiyya in Mittelasien im 15. Jahrhundert (and Khwajagan studies)",
+          "year": "1991"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Journal of Islamic Studies / Naqshbandi Studies",
+          "title": "A Brief History of the Naqshbandi Order",
+          "year": "1990"
+        },
+        {
+          "author": "Itzchak Weismann",
+          "publication": "Routledge",
+          "title": "The Naqshbandiyya: Orthodoxy and Activism in a Worldwide Sufi Tradition",
+          "year": "2007"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent heart-recollection (dhikr-i khafi) combined with continuous breath and thought vigilance.",
+        "Sober spiritual companionship (suhbah) in rural Bukharan study circles without musical audition (sama')."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Unanimously attested across all Khwajagani and Naqshbandi primary sources",
+          "name": "ʿAbd al-Khaliq al-Ghijduwani",
+          "relationship": "Initiating Sufi master in Ghijduwan and Bukhara",
+          "slug": "abd-al-khaliq-ghijduwani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Yusuf al-Hamadani -> Abd al-Khaliq al-Ghijduwani -> Khwaja Arif Riwgari -> Mahmud Anjir Faghnawi -> Ali Ramitani -> Baba Samasi -> Amir Kulal -> Baha al-Din Naqshband",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Khwajagan / Naqshbandi Golden Chain (Silsilat al-Dhahab)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Khwaja Arif / Hazrat Mohitoban (One of the Seven Pirs of Bukhara)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Fourth khalifa and immediate institutional successor of Abd al-Khaliq al-Ghijduwani.",
+        "isDisputed": false,
+        "role": "Lineage Custodian",
+        "slug": "khwajagan"
+      },
+      {
+        "affiliationNote": "Venerated link in the Naqshbandi Silsilat al-Dhahab and one of the Seven Pirs of Bukhara.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Khwaja ʿArif Riwgari",
+    "originalScriptName": "خواجه عارف ريوگري",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Arifnama (Persian mystical treatise attributed to Riwgari)",
+      "Fakhr al-Din Ali Safi, Rashahat Ayn al-Hayat",
+      "Abd al-Rahman Jami, Nafahat al-Uns"
+    ],
+    "regionSlug": "bukhara",
+    "residenceCenters": [
+      "Riwgar (Shafirkan)",
+      "Ghijduwan",
+      "Bukhara"
+    ],
+    "shortSummary": "Immediate Khwajagani successor of Abd al-Khaliq Ghijduwani near Bukhara and custodian of silent contemplative dhikr.",
+    "slug": "arif-riwgari",
+    "teachingCenters": [
+      "Riwgar (Shafirkan, near Bukhara)"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "contemplation-dhikr",
+      "asceticism-renunciation",
+      "marifah-gnosis"
+    ],
+    "transmissionNotes": [
+      "Fourth deputy and long-lived successor of Abd al-Khaliq al-Ghijduwani.",
+      "Transmitted the central Khwajagani chain to Mahmud Anjir Faghnawi."
+    ],
+    "transmissionRoleLabel": "Immediate Successor of Ghijduwani in the Khwajagan Chain",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Baha al-Din Muhammad ibn Husayn Khatibi Balkhi",
+      "Sultan al-Ulama",
+      "Baha-i Walad"
+    ],
+    "archiveId": "SSC-MPA-0264",
+    "biography": "Known as Sultan al-Ulama, Baha al-Din Walad was a preacher and mystic from Balkh and Wakhsh who migrated westward before the Mongol invasions, settling in Seljuk Konya and leaving the intimate Ma'arif.",
+    "birthPlace": "Balkh, Khorasan (modern northern Afghanistan)",
+    "birthYear": 1152,
+    "birthYearApprox": false,
+    "burialLocation": "Mevlana Museum (Green Dome Mausoleum), Konya, Turkey",
+    "chronologyNote": "Critical scholarship (Fritz Meier and Franklin Lewis) places his birth c. 1152 CE (rather than earlier hagiographical estimates of 1148), his residence in Wakhsh until c. 1216, and his attested death in Konya on 18 Rabi' II 628 AH / 23 February 1231 CE.",
+    "civilizationalImpacts": [
+      "Authored the Ma'arif, a remarkably candid Persian spiritual diary that shaped Jalal al-Din Rumi's imagery.",
+      "Transplanted Khorasani Hanafi-Sufi homiletic culture to Seljuk Anatolia, laying foundations for the Mevleviyya."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1231,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Mazaq and direct sensory-spiritual tasting",
+      "Intimate conversational communion with God",
+      "Integration of Hanafi preaching and ecstasy"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Attested",
+          "genre": "Spiritual Diary and Homiletic Meditations",
+          "note": "Four-book Persian collection of personal contemplative notes, Quranic meditations, and sermons edited critically by Badi' al-Zaman Furuzanfar.",
+          "originalTitle": "معارف بهاء ولد",
+          "title": "Ma'arif"
+        }
+      ],
+      "civilizationalInfluence": "Baha al-Din Walad's westward migration from Balkh and Wakhsh to Seljuk Konya proved momentous for Islamic literary and spiritual civilization. His Ma'arif served as the constant bedside companion of both his disciple Burhan al-Din Muhaqqiq and his young son Jalal al-Din Rumi, supplying key metaphors, bold experiential theology, and anti-rationalist fervor later transmuted into the Mathnawi and Diwan-i Shams.",
+      "contemporaryRelevance": "Since Furuzanfar's mid-twentieth-century edition and Fritz Meier's landmark monograph, Baha-i Walad's Ma'arif has gained recognition in its own right as one of medieval Islam's most psychologically candid, first-person mystical diaries.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Directly attested in Burhan al-Din's own Ma'arif and Sultan Walad's Ibtida-nama",
+          "name": "Sayyid Burhan al-Din Muhaqqiq Tirmidhi",
+          "relationship": "Foremost spiritual disciple in Balkh/Tirmidh who later mentored Jalal al-Din Rumi in Konya",
+          "slug": "burhan-al-din-muhaqqiq-tirmidhi"
+        },
+        {
+          "evidenceType": "Filial and foundational pedagogical transmission attested across all primary sources",
+          "name": "Jalal al-Din Muhammad Rumi",
+          "relationship": "Son, legal-homiletic successor in Konya, and lifelong reader of his Ma'arif",
+          "slug": "jalal-al-din-rumi"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Fritz Meier and Franklin Lewis demonstrated from internal references in the Ma'arif that Baha al-Din lived primarily in provincial Wakhsh (modern Tajikistan) before departing westward around 1216—correcting later hagiographies that portrayed him as fleeing Balkh in 1219 after dramatic public clashes with Fakhr al-Din al-Razi and Khwarazmshah Muhammad, or as a formal khalifa of Najm al-Din Kubra.",
+        "historicalEvidence": "Richly documented through his own dated and localized entries in the Persian Ma'arif, Burhan al-Din Muhaqqiq's discourses, his grandson Sultan Walad's verse chronicle Ibtida-nama (1291), and his preserved Seljuk tomb inscription in Konya dated 628 AH / 1231 CE.",
+        "philosophicalCommentary": "Unlike Neoplatonic or Akbarian systematizers, Baha al-Din articulated an embodied mysticism of 'tasting' (mazaq) in which sensory beauty—gardens, music, human affection, and Quranic speech—is experienced directly as God's living creative act without effacing Creature-Creator distinction.",
+        "traditionalNarrative": "Mevlevi hagiographies (Sepahsalar and Aflaki's Manaqib al-Arifin) depict him as a royal kinsman of the Khwarazmshahs honored directly by the Prophet in a dream as Sultan al-Ulama, linked either to Ahmad Ghazali or Najm al-Din Kubra, whose departure from Balkh followed philosophical disputes with Fakhr al-Din al-Razi and heralded the Mongol catastrophe."
+      },
+      "extendedBiography": "Baha al-Din Muhammad Walad, honored later as Sultan al-Ulama, was born in Balkh in 1152 and spent decades preaching and teaching Hanafi law in Wakhsh. Leaving Transoxiana shortly before the Mongol invasions, he journeyed through the Hijaz, Syria, and Anatolia before settling in Seljuk Konya at Sultan Ala al-Din Kayqubad's invitation around 1229.\n\nHis Persian Ma'arif preserves candid spiritual diaries recording experiential 'tasting' (mazaq) of divine presence in creation, critiques of Avicennan rationalism, and intimate colloquies with God. Though later hagiography linked him to Najm al-Din Kubra, modern scholarship views him as an independent mystic whose legacy passed through Burhan al-Din Muhaqqiq Tirmidhi to his son Jalal al-Din Rumi.",
+      "historicalControversies": "In his Ma'arif, Baha al-Din voiced sharp polemics against Peripatetic philosophers and Ash'ari speculative theologians—singling out Fakhr al-Din al-Razi and Khwarazmshah Muhammad II as 'innovators'—though later hagiography exaggerated these remarks into theatrical face-to-face court confrontations in Balkh.",
+      "majorTeachings": [
+        "Immediate experiential tasting (mazaq) of God's creative agency in both inward states and sensory creation.",
+        "Continuous intimate dialogue and love-play (ishq) with the living God grounded in Quranic meditation rather than Greek logic.",
+        "Integration of public Hanafi legal teaching and homiletic preaching (wa'z) with intensely personal mystical contemplation."
+      ],
+      "manuscriptsTextualHeritage": "Early Anatolian manuscripts of the Ma'arif—copied within Mevlevi circles in Konya and Istanbul during the thirteenth and fourteenth centuries—were critically edited in two volumes by Badi' al-Zaman Furuzanfar in Tehran (1955, 1959), revolutionizing modern historical research on Rumi's intellectual roots.",
+      "philosophicalContributions": [
+        "Development of an original phenomenological Diary-Mysticism integrating bodily sensation and spiritual vision without pantheistic monism.",
+        "Critique of scholastic kalam and Avicennan causality in favor of immediate divine voluntarism and experiential gnosis."
+      ],
+      "primarySources": [
+        {
+          "citation": "Baha al-Din Walad, Ma'arif (ed. Badi' al-Zaman Furuzanfar, 2 vols., Tehran, 1955–1959)",
+          "note": "Autobiographical spiritual meditations, sermons, and Quranic reflections recorded in Wakhsh, Balkh, and Anatolia.",
+          "sourceType": "Authored Spiritual Diary & Sermons"
+        },
+        {
+          "citation": "Sultan Walad, Ibtida-nama / Walad-nama (composed 1291)",
+          "note": "Earliest Mevlevi verse history written by Baha al-Din's grandson recounting his migration to Konya and mentorship of Burhan al-Din.",
+          "sourceType": "Family Historical Chronicle"
+        },
+        {
+          "citation": "Shams al-Din Ahmad Aflaki, Manaqib al-Arifin (completed 1353)",
+          "note": "Major fourteenth-century Mevlevi hagiography preserving Konya shrine traditions on Sultan al-Ulama.",
+          "sourceType": "Sufi Hagiography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Fritz Meier",
+          "publication": "Acta Iranica / Brill",
+          "title": "Bahāʾ-i Walad: Grundzüge seines Lebens und seiner Mystik",
+          "year": "1989"
+        },
+        {
+          "author": "Franklin D. Lewis",
+          "publication": "Oneworld Publications",
+          "title": "Rumi: Past and Present, East and West (Chapter 2: 'Baha al-Din Valad, Sultan al-Ulama')",
+          "year": "2000"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "Shambhala / SUNY Press",
+          "title": "The Triumphal Sun: A Study of the Works of Jalaloddin Rumi",
+          "year": "1978"
+        }
+      ],
+      "spiritualPractices": [
+        "Meditative dhikr and intimate first-person conversational prayer recorded in daily contemplative journaling.",
+        "Homiletic Quranic exegesis (majalis-i wa'z) combining legal instruction with ecstatic recollection of divine beauty."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Paternal scholarly lineage in Balkh attested in Ma'arif and Sultan Walad",
+          "name": "Husayn ibn Ahmad Khatibi",
+          "relationship": "Father and early Hanafi scholarly model in Balkh",
+          "slug": null
+        },
+        {
+          "evidenceType": "Attributed in later tabaqat (Jami); disputed by Meier and Lewis based on absence from Ma'arif",
+          "name": "Najm al-Din Kubra",
+          "relationship": "Traditionally claimed Kubrawi initiator in later hagiography",
+          "slug": "najm-al-din-kubra"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Baha al-Din Walad -> Sayyid Burhan al-Din Muhaqqiq Tirmidhi -> Jalal al-Din Rumi -> Sultan Walad & Husam al-Din Chalabi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Foundational Pre-Mevlevi Family and Pedagogical Chain"
+        },
+        {
+          "chainSummary": "Ahmad al-Ghazali (or Najm al-Din Kubra) -> Baha al-Din Walad -> Burhan al-Din Muhaqqiq -> Jalal al-Din Rumi",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Later Mevlevi-Kubrawi Retrospective Silsila"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Sultan al-Ulama (Sovereign of the Scholars)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Father of Jalal al-Din Rumi and teacher of Burhan al-Din Muhaqqiq, establishing the Konya scholarly-mystical circle from which the Mevleviyya emerged.",
+        "isDisputed": false,
+        "role": "Foundational Precursor",
+        "slug": "mevleviyya"
+      },
+      {
+        "affiliationNote": "Linked to Najm al-Din Kubra in fifteenth-century tabaqat (such as Jami), though Fritz Meier and Franklin Lewis note Kubra is never mentioned in Baha al-Din's Ma'arif.",
+        "isDisputed": true,
+        "role": "Retrospective Attribution",
+        "slug": "kubrawiyya"
+      }
+    ],
+    "name": "Bahaʾ al-Din Walad",
+    "originalScriptName": "بهاء الدين ولد",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Ma'arif (collected Persian spiritual meditations and sermons)",
+      "Sultan Walad, Ibtida-nama (Walad-nama)",
+      "Shams al-Din Ahmad Aflaki, Manaqib al-Arifin"
+    ],
+    "regionSlug": "balkh-tirmidh",
+    "residenceCenters": [
+      "Balkh",
+      "Wakhsh",
+      "Karaman (Laranda)",
+      "Konya"
+    ],
+    "shortSummary": "Balkhi Hanafi jurist-mystic, author of the contemplative diary Ma'arif, and father of Jalal al-Din Rumi.",
+    "slug": "baha-al-din-walad",
+    "teachingCenters": [
+      "Wakhsh",
+      "Balkh",
+      "Konya"
+    ],
+    "themes": [
+      "consciousness-phenomenology",
+      "divine-love-devotion",
+      "quranic-esoteric-exegesis",
+      "jurisprudence-fiqh",
+      "sufi-epistemology"
+    ],
+    "transmissionNotes": [
+      "Linked in later Mevlevi tradition to Ahmad Ghazali or Najm al-Din Kubra.",
+      "Mentored Burhan al-Din Muhaqqiq Tirmidhi, who later trained young Rumi."
+    ],
+    "transmissionRoleLabel": "Pre-Mevlevi Mystic-Preacher & Mentor of Burhan al-Din Tirmidhi",
+    "verificationStatus": "verified_with_disputed_elements"
+  }
+]

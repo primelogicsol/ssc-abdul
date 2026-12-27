@@ -1,0 +1,1221 @@
+[
+  {
+    "alternateNames": [
+      "ʿAbd al-Haqq ibn Sayf al-Din Dehlawi",
+      "Haqqi"
+    ],
+    "archiveId": "SSC-MPA-0341",
+    "biography": "Shaykh ʿAbd al-Haqq Dehlawi systematized hadith study in Mughal India while integrating Qadiri and Naqshbandi Sufism. His Akhbar al-Akhyar is a foundational biographical archive of South Asian saints.",
+    "birthPlace": "Delhi, Mughal Empire",
+    "birthYear": 1551,
+    "birthYearApprox": false,
+    "burialLocation": "Hauz-i Shamsi, Mehrauli, Delhi, India",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Established enduring institutional standards for hadith pedagogy across Mughal and post-Mughal North India.",
+      "Compiled Akhbar al-Akhyar, preserving verified biographical records of nearly three hundred Indian Sufis.",
+      "Authored major Arabic and Persian commentaries on Mishkat al-Masabih and Futuh al-Ghayb."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1642,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of hadith scholarship and tasawwuf",
+      "Shariʿa-grounded Qadiri sobriety",
+      "Balanced critique of speculative extremes",
+      "Hagiographical preservation of Indo-Sufi memory"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Biographical Tabaqat",
+          "note": "Completed c. 1591 and revised later; premier Persian biographical dictionary of South Asian Sufis.",
+          "originalTitle": "أخبار الأخيار في أسرار الأبرار",
+          "title": "Akhbar al-Akhyar fi Asrar al-Abrar"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Hadith Commentary",
+          "note": "Four-volume Persian commentary on Mishkat al-Masabih that standardized Mughal hadith instruction.",
+          "originalTitle": "أشعة اللمعات في شرح المشكاة",
+          "title": "Ashiʿʿat al-Lamaʿat fi Sharh al-Mishkat"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Sufi Treatise",
+          "note": "Treatise harmonizing scriptural law and mystical method across Qadiri and Naqshbandi paths.",
+          "originalTitle": "مرج البحرين في الجمع بين الطريقين",
+          "title": "Maraj al-Bahrayn fi al-Jamʿ bayn al-Tariqayn"
+        }
+      ],
+      "civilizationalInfluence": "ʿAbd al-Haqq Dehlawi's Delhi seminary laid the pedagogical foundation upon which Shah Waliullah and subsequent North Indian hadith lineages built. Simultaneously, Akhbar al-Akhyar established critical historiographical benchmarks for South Asian Sufi hagiography by sifting authentic treatises and letters from apocryphal malfuzat.",
+      "contemporaryRelevance": "His scholarship remains central to academic reconstructions of early modern Indo-Islamic intellectual history and serves as a classical model for integrating rigorous textual verification with contemplative Sufi ethics.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autobiographical, epistolary, and Mughal tabaqat attestation",
+          "name": "Shaykh Nur al-Haqq Mashriqi Dehlawi",
+          "relationship": "Son, scholarly successor at the Delhi madrasa, and continuator of his hadith commentary tradition",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical and pedagogical records in Delhi Sufi circles",
+          "name": "Khwaja Khurd (ʿAbdullah ibn Baqi Billah)",
+          "relationship": "Student in scriptural sciences and close interlocutor within Delhi's Naqshbandi-Qadiri circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians debate the extent of his theological reservations toward Shaykh Ahmad Sirhindi's bold self-claims in the Maktubat; while ʿAbd al-Haqq cautioned Sirhindi in a famous epistle regarding spiritual exuberance, later Mujaddidi accounts emphasize eventual reconciliation.",
+        "historicalEvidence": "Over sixty extant works, autograph-derived manuscript lineages, contemporary Mughal chronicles including Badshahnamah, and his autobiographical notice in Akhbar al-Akhyar firmly establish his Hijazi studies (1587–1592) and half-century teaching career in Delhi.",
+        "philosophicalCommentary": "Rather than rejecting Ibn ʿArabi outright, ʿAbd al-Haqq followed his Meccan teacher ʿAbd al-Wahhab Muttaqi in counselling deferential silence or sober shariʿa-compliant interpretation of complex wujudi metaphysics.",
+        "traditionalNarrative": "Qadiri devotional accounts highlight visionary guidance from Shaykh ʿAbd al-Qadir al-Jilani confirming his dual vocation as custodian of prophetic hadith and Qadiri spiritual transmission in Hindustan."
+      },
+      "extendedBiography": "Born in Delhi to a scholarly family, ʿAbd al-Haqq ibn Sayf al-Din Dehlawi received early training from his father and Qadiri initiation through Shaykh Musa Gilani. In 1587 he journeyed to the Hijaz, studying hadith and sober Sufism in Mecca under Shaykh ʿAbd al-Wahhab Muttaqi. Returning to Delhi in 1592, he founded a madrasa that revitalized systematic hadith scholarship across Mughal North India.\n\nIn Delhi he forged close spiritual ties with Khwaja Baqi Billah, receiving Naqshbandi transmission while upholding Qadiri equilibrium. Across dozens of Arabic and Persian works, notably his Mishkat commentaries, Maraj al-Bahrayn, and Akhbar al-Akhyar, he anchored Sufi realization in scriptural norms and compiled the foundational biographical archive of Indo-Muslim saints.",
+      "historicalControversies": "ʿAbd al-Haqq composed a candid epistle examining Shaykh Ahmad Sirhindi's extraordinary claims regarding cosmic spiritual ranks and subtle stations, warning against expressions appearing to elevate saintly realization above established theological etiquette while remaining respectful of Sirhindi's Naqshbandi lineage.",
+      "majorTeachings": [
+        "Inseparability of prophetic hadith transmission and authentic Sufi interior purification.",
+        "Primacy of Qadiri spiritual sobriety and juridical observance over ecstatic antinomianism.",
+        "Critical verification of Sufi biographical memory and rejection of fabricated malfuzat collections."
+      ],
+      "manuscriptsTextualHeritage": "Extensive manuscript holdings survive across Rampur Raza Library, Khuda Bakhsh Oriental Public Library (Patna), the British Library, and Delhi collections, including early seventeenth-century copies of Akhbar al-Akhyar, Ashiʿʿat al-Lamaʿat, Lamahat al-Tanqih, and Zad al-Muttaqin.",
+      "philosophicalContributions": [
+        "Formulated a balanced hermeneutic reconciling Hijazi hadith-centered reformism with Indo-Persian Sufi institutional pluralism.",
+        "Demonstrated methodological complementarity between Qadiri devotional focus and Naqshbandi silent contemplation in Maraj al-Bahrayn."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAbd al-Haqq Muhaddith Dehlawi, Akhbar al-Akhyar fi Asrar al-Abrar (Persian biographical compendium, completed c. 1591 with authorial additions)",
+          "note": "Includes his autobiographical appendix and notices on his teachers.",
+          "sourceType": "Authored Tabaqat & Autobiography"
+        },
+        {
+          "citation": "ʿAbd al-Haqq Muhaddith Dehlawi, Zad al-Muttaqin fi Suluk Tariq al-Yaqin (biographies of ʿAli al-Muttaqi and ʿAbd al-Wahhab Muttaqi)",
+          "note": "Primary witness to his training in Mecca and Hijazi Sufi-hadith synthesis.",
+          "sourceType": "Biographical Treatise"
+        },
+        {
+          "citation": "ʿAbd al-Hamid Lahori, Badshahnamah, ed. Kabir al-Din Ahmad and ʿAbd al-Rahim (Calcutta: Bibliotheca Indica, 1867–1868)",
+          "note": "Official Mughal court chronicle recording his stature under Shah Jahan.",
+          "sourceType": "Imperial Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Delhi: Idarah-i Adabiyat-i Delli",
+          "title": "Hayat-i Shaykh ʿAbd al-Haqq Muhaddith Dehlawi",
+          "year": "1964"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "New Delhi: Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. 2",
+          "year": "1983"
+        },
+        {
+          "author": "Scott Kugle",
+          "publication": "Journal of Islamic Studies 19, no. 2",
+          "title": "ʿAbd al-Haqq Dihlawi, an Accidental Revivalist: Knowledge and Power in the Passage from Mughal to Colonial India",
+          "year": "2008"
+        }
+      ],
+      "spiritualPractices": [
+        "Disciplined Qadiri invocation (dhikr) integrated with supererogatory prophetic litanies derived from verified hadith.",
+        "Naqshbandi silent heart-remembrance (dhikr-i khafi) and spiritual companionship (suhba) learned under Khwaja Baqi Billah."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical testimony in Akhbar al-Akhyar",
+          "name": "Shaykh Sayf al-Din Dehlawi",
+          "relationship": "Father and first guide in Sufi ethics and classical Islamic learning",
+          "slug": null
+        },
+        {
+          "evidenceType": "Documented initiation in Akhbar al-Akhyar and Zad al-Muttaqin",
+          "name": "Shaykh ʿAbd al-Wahhab Muttaqi",
+          "relationship": "Meccan master in hadith scholarship and Qadiri-Shadhili-Chishti sober Sufism",
+          "slug": null
+        },
+        {
+          "evidenceType": "Mutual correspondence and Delhi hagiographical records",
+          "name": "Khwaja Baqi Billah",
+          "relationship": "Naqshbandi master in Delhi who conferred Naqshbandi transmission upon him",
+          "slug": "khwaja-baqi-billah"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Multan-Uch Gilani Qadiri line -> Shaykh Musa Gilani & Shaykh ʿAbd al-Wahhab Muttaqi -> ʿAbd al-Haqq Muhaddith Dehlawi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya"
+        },
+        {
+          "chainSummary": "Bahaʾ al-Din Naqshband -> Khwaja Ahrar -> Khwaja Amkanagi -> Khwaja Baqi Billah -> ʿAbd al-Haqq Muhaddith Dehlawi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Muhaddith-i Dehlawi",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Primary initiatic affiliation through Shaykh Musa Gilani in India and Shaykh ʿAbd al-Wahhab Muttaqi in Mecca.",
+        "isDisputed": false,
+        "role": "Initiated Master & Commentator",
+        "slug": "qadiriyya"
+      },
+      {
+        "affiliationNote": "Received Naqshbandi transmission in Delhi from Khwaja Baqi Billah following his return from the Hijaz.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Shaykh ʿAbd al-Haqq Muhaddith Dehlawi",
+    "originalScriptName": "شیخ عبدالحق محدث دہلوی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Akhbar al-Akhyar fi Asrar al-Abrar (Persian)",
+      "Ashiʿʿat al-Lamaʿat (commentary on Mishkat)",
+      "Lamahat al-Tanqih (Arabic Mishkat commentary)",
+      "Maraj al-Bahrayn fi al-Jamʿ bayn al-Tariqayn"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Delhi",
+      "Mecca",
+      "Medina"
+    ],
+    "shortSummary": "Mughal-era hadith revivalist, Qadiri-Naqshbandi master, and author of the foundational South Asian Sufi biographical compendium.",
+    "slug": "abd-al-haqq-muhaddith-dehlawi",
+    "teachingCenters": [
+      "Delhi"
+    ],
+    "themes": [
+      "hadith-prophetic-piety",
+      "education-knowledge-preservation",
+      "silsila-lineage-transmission",
+      "jurisprudence-fiqh"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Qadiriyya by Musa Gilani and guided in Mecca by ʿAbd al-Wahhab Muttaqi.",
+      "Received Naqshbandi transmission in Delhi directly from Khwaja Baqi Billah."
+    ],
+    "transmissionRoleLabel": "Hadith Revivalist & Qadiri-Naqshbandi Biographer",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Bibi Jiu",
+      "Jamal Khatun of Sehwan"
+    ],
+    "archiveId": "SSC-MPA-0342",
+    "biography": "Bibi Jamal Khatun was a celebrated Qadiri mystic of Sehwan Sharif trained by her brother Mian Mir. Revered by Dara Shikoh and Jahanara Begum, she exemplified austere seclusion and ecstatic absorption.",
+    "birthPlace": "Sehwan Sharif, Sindh",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Sehwan Sharif, Sindh, Pakistan",
+    "chronologyNote": "Exact birth year unrecorded; born in Sehwan, Sindh, as sister of Shaykh Mian Mir (1550–1635) and died on 2 May 1647 (27 Rabiʿ I 1057 AH).",
+    "civilizationalImpacts": [
+      "Served as a living model of female Qadiri sainthood for Mughal royal mystics including Jahanara Begum.",
+      "Anchored Qadiri contemplative presence in Sehwan Sharif across the early seventeenth century."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1647,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Radical world-renunciation and solitude",
+      "Qadiri absorption in divine unity",
+      "Female sanctity (wilaya) in Mughal Sufism"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Bibi Jamal Khatun occupied a prominent place in seventeenth-century Indo-Muslim consciousness as proof that supreme Qadiri sanctity transcended gender, directly inspiring Mughal princess Jahanara Begum's own Qadiri initiation and hagiographical writing.",
+      "contemporaryRelevance": "Her documented life in Sakinat al-Awliya serves modern scholars of gender and Islamic mysticism as a rare contemporaneously attested portrait of a seventeenth-century South Asian female Sufi authority recorded during her own lifetime.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Attested in Risala-yi Sahibiyya and Mughal Qadiri court records",
+          "name": "Jahanara Begum",
+          "relationship": "Qadiri royal devotee and spiritual correspondent who revered her as a guiding female exemplar",
+          "slug": null
+        },
+        {
+          "evidenceType": "First-hand hagiographical attestation in Sakinat al-Awliya",
+          "name": "Muhammad Dara Shikoh",
+          "relationship": "Qadiri chronicler and spiritual beneficiary who documented her states during her lifetime",
+          "slug": "dara-shikoh"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholarly analysis focuses on how Mughal royal hagiographers framed her renunciation of marriage within classical tropes of Rabiʿa al-ʿAdawiyya while preserving concrete family memories passed through Mian Mir's circle.",
+        "historicalEvidence": "Dara Shikoh's Sakinat al-Awliya, written in 1642 while Bibi Jamal Khatun was still alive in Sehwan, provides direct contemporary testimony from Mian Mir's inner circle, supplemented by later notices documenting her death in 1647.",
+        "philosophicalCommentary": "Within the Mian Mir branch of the Qadiriyya, her states illustrated fanaʾ (annihilation of egoic consciousness) attained entirely through interior dhikr and ascetic seclusion rather than scholastic disputation.",
+        "traditionalNarrative": "Qadiri hagiography recounts numerous karamat (charismatic graces) in her solitary chamber at Sehwan and emphasizes Mian Mir's testimony regarding her elevated station among the hidden friends of God."
+      },
+      "extendedBiography": "Born in Sehwan Sharif, Sindh, Bibi Jamal Khatun was the daughter of Qadi Saʿi Ditta and Fatima, and the sister of the Qadiri master Mian Mir. Trained under her mother's early piety and Mian Mir's formal Qadiri direction, she withdrew from domestic life after six years of marriage to dedicate herself wholly to solitary prayer, fasting, and contemplative dhikr in her cell at Sehwan.\n\nThough she left no written works, her advanced mystical states and spiritual authority commanded deep veneration across the Mughal Qadiri circle. Prince Dara Shikoh devoted a prominent chapter of Sakinat al-Awliya (1642) to her sanctity, hailing her as the Rabiʿa of her era, while Princess Jahanara Begum honored her as a living exemplar of female Sufi realization.",
+      "historicalControversies": "No doctrinal controversies surrounded her life; her complete withdrawal from conjugal and social conventions after early marriage was legitimized within Qadiri circles by her recognized state of divine attraction (jadhba).",
+      "majorTeachings": [
+        "Total detachment from worldly attachments as a prerequisite for uninterrupted divine intimacy.",
+        "Attainment of advanced Qadiri spiritual stations by women on equal ontological footing with male masters.",
+        "Primacy of experiential absorption (istighraq) and silent vigil over public display."
+      ],
+      "manuscriptsTextualHeritage": "Bibi Jamal Khatun left no authored texts; knowledge of her teachings, spiritual exercises, and sayings survives through oral transmission recorded contemporaneously in manuscripts of Dara Shikoh's Sakinat al-Awliya and subsequent Indo-Persian tadhkiras such as Khazinat al-Asfiya.",
+      "philosophicalContributions": [
+        "Embodied the Qadiri principle that experiential gnosis (maʿrifa) arises through disciplined interiority independent of formal madrasa authorship.",
+        "Validated female spiritual authority (wilaya) within early modern Mughal Qadiri discourse."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad Dara Shikoh, Sakinat al-Awliya, ed. Tara Chand and Sayyid Muhammad Raza Jalali Naʾini (Tehran, 1965)",
+          "note": "Contains a dedicated contemporary biographical chapter on Bibi Jamal Khatun written five years before her death.",
+          "sourceType": "Contemporary Hagiography"
+        },
+        {
+          "citation": "Jahanara Begum, Risala-yi Sahibiyya, ed. Muhammad Aslam, Journal of the Research Society of Pakistan 16 (1979)",
+          "note": "Reflects female Qadiri spiritual ideals within the Mian Mir and Mulla Shah circle.",
+          "sourceType": "Sufi Autobiography"
+        },
+        {
+          "citation": "Ghulam Sarwar Lahori, Khazinat al-Asfiya (Kanpur: Nawal Kishore, 1894)",
+          "note": "Records her death date of 27 Rabiʿ I 1057 AH / May 1647 CE and summarizes Qadiri biographical memory.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "Albany: State University of New York Press",
+          "title": "My Soul Is a Woman: The Feminine in Islam",
+          "year": "1997"
+        },
+        {
+          "author": "Carl W. Ernst",
+          "publication": "Boston: Shambhala",
+          "title": "Teachings of Sufism",
+          "year": "1999"
+        },
+        {
+          "author": "Supriya Gandhi",
+          "publication": "Cambridge, MA: Harvard University Press",
+          "title": "The Emperor Who Never Was: Dara Shukoh in Mughal India",
+          "year": "2020"
+        }
+      ],
+      "spiritualPractices": [
+        "Prolonged solitary retreat (khalwa) in her chamber at Sehwan accompanied by continuous fasting and night vigils.",
+        "Qadiri breath-regulated remembrance (dhikr) and meditative concentration instilled by Mian Mir."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Attested in Dara Shikoh's Sakinat al-Awliya",
+          "name": "Bibi Fatima bint Qadi Qadan",
+          "relationship": "Mother and earliest guide in contemplative piety in Sehwan",
+          "slug": null
+        },
+        {
+          "evidenceType": "Attested in Dara Shikoh's Sakinat al-Awliya",
+          "name": "Shaykh Mian Mir",
+          "relationship": "Elder brother and initiating Qadiri spiritual master",
+          "slug": "mian-mir"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Shaykh Khidr Siwistani -> Shaykh Mian Mir -> Bibi Jamal Khatun",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya"
+        }
+      ]
+    },
+    "historicalClassification": "woman_mystic_teacher",
+    "honorificTitle": "Rabiʿa-yi Thani (The Second Rabiʿa)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Trained and initiated into the Qadiriyya by her brother Shaykh Mian Mir of Lahore and Sehwan.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Bibi Jamal Khatun",
+    "originalScriptName": "بی بی جمال خاتون",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Dara Shikoh, Sakinat al-Awliya (dedicated notice)",
+      "Jahanara Begum, Risala-yi Sahibiyya",
+      "Ghulam Sarwar Lahori, Khazinat al-Asfiya"
+    ],
+    "regionSlug": "sindh",
+    "residenceCenters": [
+      "Sehwan Sharif"
+    ],
+    "shortSummary": "Qadiri woman mystic of Sindh and sister of Mian Mir whose contemplative states were recorded by Mughal prince Dara Shikoh.",
+    "slug": "bibi-jamal-khatun",
+    "teachingCenters": [
+      "Sehwan Sharif"
+    ],
+    "themes": [
+      "gender-spirituality",
+      "asceticism-renunciation",
+      "khalwah-spiritual-retreat",
+      "contemplation-dhikr"
+    ],
+    "transmissionNotes": [
+      "Initiated into Qadiri contemplative discipline by her elder brother Shaykh Mian Mir.",
+      "Her spiritual states were documented by Prince Dara Shikoh in Sakinat al-Awliya."
+    ],
+    "transmissionRoleLabel": "Qadiri Woman Mystic & Ascetic Master of Sindh",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Muhibbullah Mubariz Ilahabadi",
+      "Shaykh Muhibbullah Sadarpuri"
+    ],
+    "archiveId": "SSC-MPA-0343",
+    "biography": "Shaykh Muhibbullah Ilahabadi was the foremost Mughal-era Indian exponent of Ibn ʿArabi's metaphysics. Based in Allahabad, he authored major commentaries on Fusus al-Hikam and the treatise al-Taswiyya.",
+    "birthPlace": "Sadarpur, Awadh, Mughal Empire",
+    "birthYear": 1587,
+    "birthYearApprox": false,
+    "burialLocation": "Allahabad (Prayagraj), Uttar Pradesh, India",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Systematized Akbarian metaphysics in South Asia against Mujaddidi critiques of wahdat al-wujud.",
+      "Shaped Mughal intellectual pluralism through metaphysical correspondence with Prince Dara Shikoh.",
+      "Produced authoritative Arabic and Persian commentaries on Fusus al-Hikam studied across North India."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      }
+    ],
+    "deathYear": 1648,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Uncompromising wahdat al-wujud ontology",
+      "Ontological equivalence in divine manifestation",
+      "Universal mercy encompassing all creation",
+      "Sabiri Chishti contemplative gnosis"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Metaphysical Treatise",
+          "note": "Concise Arabic treatise on ontological non-duality between the Absolute and contingent loci of manifestation.",
+          "originalTitle": "رسالة التسوية",
+          "title": "Risala-yi Taswiyya"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Mystical Philosophy",
+          "note": "Extensive Persian exposition of Akbarian metaphysics structured around spiritual disclosures and Fusus themes.",
+          "originalTitle": "أنفاس الخواص",
+          "title": "Anfas al-Khawass"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Philosophical Commentary",
+          "note": "Persian commentary elucidating Ibn ʿArabi's Fusus al-Hikam for advanced South Asian Sufi readers.",
+          "originalTitle": "مناظر أخص الخواص",
+          "title": "Manazir-i Akhass al-Khawass"
+        }
+      ],
+      "civilizationalInfluence": "Muhibbullah Ilahabadi established Allahabad as the premier seventeenth-century North Indian center for Akbarian studies, providing Chishti and Qadiri intellectuals with rigorous philosophical tools to defend wahdat al-wujud against Sirhindi's school and anchoring an inclusive ethic of Islamic governance.",
+      "contemporaryRelevance": "His letters to Dara Shikoh and commentaries on Ibn ʿArabi are widely studied in contemporary scholarship on early modern Islamic philosophy, religious pluralism, and intra-Sufi metaphysical debates between wujudiyya and shuhudiyya.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Direct Chishti initiatic and Mughal court attestation",
+          "name": "Shaykh Muhammad Muhsin",
+          "relationship": "Direct disciple summoned under Aurangzeb to explain the metaphysical intent of Risala-yi Taswiyya",
+          "slug": null
+        },
+        {
+          "evidenceType": "Direct Chishti initiatic and biographical attestation",
+          "name": "Mir Sayyid Muhammad Qannauji",
+          "relationship": "Prominent disciple who transmitted Muhibbullah's teachings in Mughal courtly and scholarly circles",
+          "slug": null
+        },
+        {
+          "evidenceType": "Preserved epistolary exchange in Maktubat-i Muhibbullah",
+          "name": "Muhammad Dara Shikoh",
+          "relationship": "Royal philosophical correspondent instructed via letters on Akbarian ontology and universal governance",
+          "slug": "dara-shikoh"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Orthodox critics accused al-Taswiyya of blurring the creator-creature distinction, whereas Muhibbullah's disciples and later commentators demonstrated that he strictly upheld Ibn ʿArabi's distinction between the unmanifest Essence (dhat) and graded manifestations (taʿayyunat).",
+        "historicalEvidence": "Sixteen extant Arabic and Persian treatises, his preserved Maktubat including letters to Dara Shikoh, Sabiri Chishti khanaqah records from Gangoh and Allahabad, and Mughal accounts of the posthumous controversy over al-Taswiyya securely document his career.",
+        "philosophicalCommentary": "Muhibbullah rejected Ahmad Sirhindi's claim that wahdat al-wujud is merely a preliminary intoxicated stage surpassed by wahdat al-shuhud, arguing instead that realized gnosis affirms the sole reality of Divine Being across all levels of manifestation.",
+        "traditionalNarrative": "Chishti biographical lore venerates him as Ibn ʿArabi-yi Thani whose move to Allahabad fulfilled his master Abu Saʿid Gangohi's spiritual directive to illuminate eastern Hindustan with Akbarian wisdom."
+      },
+      "extendedBiography": "Born in Sadarpur, Awadh, Muhibbullah Ilahabadi mastered classical rational and scriptural sciences before receiving Sabiri Chishti initiation from Shaykh Abu Saʿid Gangohi. Around 1628 he settled in Allahabad, spending two decades teaching Ibn ʿArabi's Futuhat al-Makkiyya and Fusus al-Hikam to scholars and initiates.\n\nCelebrated as the Ibn ʿArabi of India, he articulated a rigorous defense of wahdat al-wujud in al-Taswiyya, Anfas al-Khawass, and Haft Ahkam, countering Ahmad Sirhindi's wahdat al-shuhud. Answering Prince Dara Shikoh's inquiries, he argued that just governance must reflect universal prophetic mercy toward all subjects regardless of creed. Decades later, Emperor Aurangzeb sought to suppress al-Taswiyya for its bold ontological formulations.",
+      "historicalControversies": "Long after Muhibbullah's death in 1648, conservative ulama brought Risala-yi Taswiyya to Emperor Aurangzeb's attention, demanding its destruction. When summoned, his disciple Mir Sayyid Muhammad Qannauji declined to repudiate it, while Khwaja Khurd and later Chishti commentators composed glosses defending its orthodox Akbarian intent.",
+      "majorTeachings": [
+        "Absolute unity of Being (wahdat al-wujud) as the highest metaphysical truth rather than a transient psychological state.",
+        "Legitimacy of acquiring divine gnosis from qualified thinkers across traditions because truth derives from one divine source.",
+        "Obligation of Muslim rulers to exercise universal compassion toward non-Muslim and Muslim subjects alike in emulation of prophetic mercy."
+      ],
+      "manuscriptsTextualHeritage": "Numerous seventeenth- and eighteenth-century manuscripts of al-Taswiyya (in Arabic and his own Persian self-commentary), Anfas al-Khawass, Manazir-i Akhass al-Khawass, Ghayat al-Afkar, and his Maktubat survive in Allahabad, Rampur, Aligarh Muslim University, Patna, and British Library collections.",
+      "philosophicalContributions": [
+        "Refined Arabic-Persian ontological terminology for self-disclosure (tajalli) and entification (taʿayyun) in South Asian Akbarian thought.",
+        "Formulated a systematic Sabiri Chishti rebuttal to Mujaddidi critiques of Ibn ʿArabi's metaphysics."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhibbullah Ilahabadi, Risala-yi Taswiyya (Arabic text with Persian commentary manuscripts, Aligarh & Rampur collections)",
+          "note": "Core ontological statement that sparked seventeenth-century Mughal theological debate.",
+          "sourceType": "Philosophical Treatise"
+        },
+        {
+          "citation": "Muhibbullah Ilahabadi, Maktubat-i Shaykh Muhibbullah Ilahabadi (Aligarh Muslim University Maulana Azad Library MS)",
+          "note": "Contains his historically crucial metaphysical and political correspondence with Dara Shikoh.",
+          "sourceType": "Epistolary Collection"
+        },
+        {
+          "citation": "Rahman ʿAli, Tadhkira-yi ʿUlama-yi Hind (Lucknow: Nawal Kishore, 1914)",
+          "note": "Summarizes his life, Sabiri Chishti lineage, and corpus of authored works.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "New Delhi: Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. 2",
+          "year": "1983"
+        },
+        {
+          "author": "William C. Chittick",
+          "publication": "Journal of the Muhyiddin Ibn ʿArabi Society 12",
+          "title": "Notes on Ibn al-ʿArabi's Influence in the Subcontinent",
+          "year": "1992"
+        },
+        {
+          "author": "Muzaffar Alam",
+          "publication": "New Delhi: Permanent Black",
+          "title": "The Languages of Political Islam: India 1200–1800",
+          "year": "2004"
+        }
+      ],
+      "spiritualPractices": [
+        "Sabiri Chishti meditative recollection (dhikr) and contemplative reading of Fusus al-Hikam as spiritual realization.",
+        "Interior witnessing of divine names across phenomenal forms combined with Chishti spiritual companionship (suhba)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Attested across his treatises, letters, and Chishti silsila records",
+          "name": "Shaykh Abu Saʿid Gangohi",
+          "relationship": "Initiating Sabiri Chishti master and grandson of ʿAbd al-Quddus Gangohi",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAlaʾ al-Din ʿAli Ahmad Sabir Kaliyari -> ʿAbd al-Quddus Gangohi -> Nizam al-Din Balkhi -> Abu Saʿid Gangohi -> Muhibbullah Ilahabadi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Sabiriyya (Chishtiyya)"
+        },
+        {
+          "chainSummary": "Muhyi al-Din Ibn ʿArabi -> Textual-commentarial Akbarian transmission via Qunawi, Jandi, and Jami -> Muhibbullah Ilahabadi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Ibn ʿArabi-yi Thani (The Second Ibn ʿArabi)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated into the Chishti order through its Sabiri branch at Gangoh.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Direct disciple and authorized khalifa of Shaykh Abu Saʿid Gangohi in the Sabiri line.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "sabiriyya"
+      },
+      {
+        "affiliationNote": "Premier seventeenth-century South Asian commentator and defender of Ibn ʿArabi's Fusus and Futuhat.",
+        "isDisputed": false,
+        "role": "Philosophical Exponent",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Shaykh Muhibbullah Ilahabadi",
+    "originalScriptName": "شیخ محب اللہ الہ آبادی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Risala-yi Taswiyya (Arabic metaphysical treatise)",
+      "Anfas al-Khawass (Persian Akbarian synthesis)",
+      "Manazir-i Akhass al-Khawass",
+      "Maktubat-i Muhibbullah Ilahabadi"
+    ],
+    "regionSlug": "north-india",
+    "residenceCenters": [
+      "Sadarpur",
+      "Gangoh",
+      "Allahabad"
+    ],
+    "shortSummary": "Sabiri Chishti metaphysician of Allahabad famed as the Ibn ʿArabi of India for his Arabic-Persian works on wahdat al-wujud.",
+    "slug": "muhibbullah-ilahabadi",
+    "teachingCenters": [
+      "Allahabad"
+    ],
+    "themes": [
+      "unity-of-being",
+      "ontology-metaphysics",
+      "philosophy-mystical-thought",
+      "divine-names-attributes"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Sabiri Chishti lineage by Shaykh Abu Saʿid Gangohi.",
+      "Corresponded with Prince Dara Shikoh on Akbarian metaphysics and universal governance."
+    ],
+    "transmissionRoleLabel": "Sabiri Chishti Master & Premier Akbarian Metaphysician of Mughal India",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shah Buland Iqbal",
+      "Sultan Muhammad Dara Shikoh"
+    ],
+    "archiveId": "SSC-MPA-0344",
+    "biography": "Eldest son of Shah Jahan and Qadiri disciple of Mulla Shah Badakhshi, Dara Shikoh wrote major Sufi hagiographies and comparative treatises. His Sirr-i Akbar rendered fifty Upanishads into Persian.",
+    "birthPlace": "Sagar Tal, near Ajmer, Mughal Empire",
+    "birthYear": 1615,
+    "birthYearApprox": false,
+    "burialLocation": "Humayun's Tomb Complex, Delhi, India",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Produced Sirr-i Akbar (1657), transmitting fifty Upanishads into Persian and later European philosophy.",
+      "Authored Majmaʿ al-Bahrayn, establishing a landmark lexicon equating Sufi and Vedantic metaphysical terms.",
+      "Compiled Safinat al-Awliya and Sakinat al-Awliya, preserving Mughal Qadiri biographical traditions."
+    ],
+    "connectedModules": [
+      {
+        "href": "/dialogues",
+        "label": "Scholarly Dialogues"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      }
+    ],
+    "deathYear": 1659,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Confluence of Sufi tawhid and Vedantic non-dualism",
+      "Upanishads as ancient concealed monotheistic scripture",
+      "Qadiri interior dhikr and breath control (habs-i dam)",
+      "Universal esoteric unity beneath diverse sacred laws"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Comparative Metaphysics",
+          "note": "Completed in 1655; juxtaposes Sufi and Hindu Vedantic concepts of cosmology, subtle physiology, and liberation.",
+          "originalTitle": "مجمع البحرين",
+          "title": "Majmaʿ al-Bahrayn"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Scriptural Translation",
+          "note": "Completed in 1657 with Sanskrit pandits of Banaras; Persian translation of fifty Upanishads later rendered into Latin by Anquetil-Duperron.",
+          "originalTitle": "سر اکبر",
+          "title": "Sirr-i Akbar"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Biographical Hagiography",
+          "note": "Paired Persian hagiographies (1640 and 1642) chronicling universal Sufi orders and the Qadiri circle of Mian Mir and Mulla Shah.",
+          "originalTitle": "سفينة الأولياء و سكينة الأولياء",
+          "title": "Safinat al-Awliya & Sakinat al-Awliya"
+        }
+      ],
+      "civilizationalInfluence": "Dara Shikoh's comparative project bridged Sanskrit Vedantic philosophy and Perso-Islamic Sufism at the apex of the Mughal court. Through Anquetil-Duperron's Latin Oupnek'hat (1801–1802), translated directly from Sirr-i Akbar, Dara Shikoh's Persian Upanishads decisively shaped European Romanticism and Schopenhauer's philosophy.",
+      "contemporaryRelevance": "Widely studied across religious studies, South Asian history, and comparative philosophy, Dara Shikoh exemplifies indigenous Islamicate hermeneutics of interreligious dialogue grounded in Akbarian and Qadiri metaphysics rather than modern secularism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Attested in Risala-yi Sahibiyya and Qadiri court correspondence",
+          "name": "Jahanara Begum",
+          "relationship": "Elder sister whom he introduced to Mulla Shah Badakhshi's Qadiri tutelage and shared mystical discourse with",
+          "slug": null
+        },
+        {
+          "evidenceType": "Literary and court patronage records",
+          "name": "Chandar Bhan Brahman",
+          "relationship": "Court secretary, Persian poet, and transcriber of Dara Shikoh's comparative dialogues with Baba Lal Das",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Popular historiography often portrays a binary clash between a syncretic Dara and an orthodox Aurangzeb; recent scholarship shows Dara framed his project strictly through Quranic categories, identifying the Upanishads with Quran 56:78 (kitab maknun), alongside imperial claims to sacred sovereignty.",
+        "historicalEvidence": "Dated autograph manuscripts, imperial Mughal chronicles (Badshahnamah, ʿAlamgirnamah), European travelers' accounts (Bernier, Manucci), and his extensive surviving Persian corpus provide exceptional documentary precision for every stage of his life and 1659 trial.",
+        "philosophicalCommentary": "In Risala-yi Haqq-Numa and Majmaʿ al-Bahrayn, Dara harmonized Ibn ʿArabi's wahdat al-wujud and Qadiri subtle-body practices (heart-invocation and breath retention) with Advaita Vedanta's brahman-atman non-duality.",
+        "traditionalNarrative": "Qadiri hagiography remembers him as a princely gnostic blessed in childhood by Mian Mir and initiated under Mulla Shah Badakhshi in Kashmir, sacrificing an earthly throne for fidelity to esoteric tawhid."
+      },
+      "extendedBiography": "Born near Ajmer to Shah Jahan and Mumtaz Mahal, Muhammad Dara Shikoh combined his position as Mughal crown prince with ardent Sufi discipleship. Drawn early to Shaykh Mian Mir in Lahore, he was initiated into the Qadiriyya in 1640 by Mulla Shah Badakhshi, thereafter authoring Safinat al-Awliya, Sakinat al-Awliya, and the contemplative manual Risala-yi Haqq-Numa.\n\nTurning toward comparative metaphysics, he held dialogues with Baba Lal Das and composed Majmaʿ al-Bahrayn (1655) to align Sufi terminology with Advaita Vedanta. In 1657 he worked with Sanskrit pandits to render fifty Upanishads into Persian as Sirr-i Akbar. Defeated by his brother Aurangzeb in the war of succession, he was convicted of heresy and executed in Delhi in 1659.",
+      "historicalControversies": "Following his military defeat at Samugarh (1658) and Deorai (1659), Aurangzeb's council of jurists cited Majmaʿ al-Bahrayn, specifically its equation of Islamic and Hindu metaphysical truths, to convict Dara Shikoh of apostasy (ilhad), providing legal justification for his political execution in August 1659.",
+      "majorTeachings": [
+        "Essential unity of monotheistic realization (tawhid) underlying both Islamic Sufism and the Sanskrit Upanishads.",
+        "Identification of the Upanishads as the ancient hidden book (kitab maknun) elucidating Quranic esotericism.",
+        "Graduated Qadiri meditation progressing through physical, imaginal (mithali), and non-dual worlds as mapped in Risala-yi Haqq-Numa."
+      ],
+      "manuscriptsTextualHeritage": "Rich manuscript witnesses, including royal presentation copies and calligraphy specimens by Dara Shikoh himself, survive in the Victoria Memorial (Kolkata), National Museum (New Delhi), British Library, Bibliotheque nationale de France, and Bodleian Library, covering Sirr-i Akbar, Majmaʿ al-Bahrayn, Hasanat al-ʿArifin, and Diwan-i Iksir-i Aʿzam.",
+      "philosophicalContributions": [
+        "Created a systematic bilingual conceptual equivalence matrix linking Perso-Arabic Sufi metaphysics with Sanskrit Vedantic ontology.",
+        "Developed an Islamicate scriptural theology of comparative revelation integrating ancient Indic texts into prophetic sacred history."
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad Dara Shikoh, Majmaʿ al-Bahrayn, ed. and trans. M. Mahfuz-ul-Haq (Calcutta: Asiatic Society of Bengal, 1929)",
+          "note": "Critical edition and English translation of his 1655 comparative Sufi-Vedantic treatise.",
+          "sourceType": "Comparative Philosophical Treatise"
+        },
+        {
+          "citation": "Muhammad Dara Shikoh, Sirr-i Akbar, ed. Tara Chand and Sayyid Muhammad Raza Jalali Naʾini (Tehran: Taban, 1957)",
+          "note": "Critical Persian edition of his 1657 Upanishad translation project with authorial preface.",
+          "sourceType": "Authored Translation & Preface"
+        },
+        {
+          "citation": "Muhammad Kazim, ʿAlamgirnamah (Calcutta: Bibliotheca Indica, 1868)",
+          "note": "Official court chronicle of Aurangzeb's reign detailing the succession war, heresy charges, and Dara's execution.",
+          "sourceType": "Imperial Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Supriya Gandhi",
+          "publication": "Cambridge, MA: Harvard University Press",
+          "title": "The Emperor Who Never Was: Dara Shukoh in Mughal India",
+          "year": "2020"
+        },
+        {
+          "author": "Bikrama Jit Hasrat",
+          "publication": "New Delhi: Munshiram Manoharlal",
+          "title": "Dara Shikuh: Life and Works",
+          "year": "1982"
+        },
+        {
+          "author": "Carl W. Ernst",
+          "publication": "Journal of the American Oriental Society 123, no. 1",
+          "title": "Muslim Studies of Hinduism: A Reconsideration of Arabic and Persian Translations from Indian Languages",
+          "year": "2003"
+        }
+      ],
+      "spiritualPractices": [
+        "Qadiri breath restraint (habs-i dam) and silent heart-dhikr taught by Mulla Shah Badakhshi.",
+        "Listening to subtle interior cosmic sounds (awaz-i mutlaq / sultan al-adhkar) described in Risala-yi Haqq-Numa."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical testimony in Sakinat al-Awliya",
+          "name": "Shaykh Mian Mir",
+          "relationship": "Revered Qadiri elder of Lahore who blessed him in youth and inspired his path",
+          "slug": "mian-mir"
+        },
+        {
+          "evidenceType": "Direct initiatic account in Sakinat al-Awliya and Risala-yi Haqq-Numa",
+          "name": "Mulla Shah Badakhshi",
+          "relationship": "Initiating Qadiri pir who admitted him to the order in Kashmir in 1640",
+          "slug": "mulla-shah-badakhshi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAbd al-Qadir al-Jilani -> Shaykh Khidr Siwistani -> Shaykh Mian Mir -> Mulla Shah Badakhshi -> Muhammad Dara Shikoh",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Qadiriyya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Shah-i Buland Iqbal",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Formally initiated into the Mian Mir branch of the Qadiriyya by Mulla Shah Badakhshi in 1640.",
+        "isDisputed": false,
+        "role": "Initiated Disciple & Author",
+        "slug": "qadiriyya"
+      }
+    ],
+    "name": "Muhammad Dara Shikoh",
+    "originalScriptName": "محمد دارا شکوہ",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Majmaʿ al-Bahrayn (The Mingling of the Two Oceans)",
+      "Sirr-i Akbar (Persian translation of Upanishads)",
+      "Safinat al-Awliya & Sakinat al-Awliya",
+      "Risala-yi Haqq-Numa (Qadiri contemplative manual)"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Agra",
+      "Lahore",
+      "Srinagar",
+      "Delhi"
+    ],
+    "shortSummary": "Mughal crown prince, Qadiri mystic, and comparative thinker who translated the Upanishads into Persian and chronicled Sufi lineages.",
+    "slug": "dara-shikoh",
+    "teachingCenters": [
+      "Lahore",
+      "Delhi"
+    ],
+    "themes": [
+      "interfaith-dialogue",
+      "philosophy-mystical-thought",
+      "tawhid-divine-unity",
+      "contemplation-dhikr"
+    ],
+    "transmissionNotes": [
+      "Formally initiated into the Qadiriyya in 1640 by Mulla Shah Badakhshi, successor of Mian Mir.",
+      "Engaged in documented dialogues with Baba Lal Das, Muhibbullah Ilahabadi, and Banaras pandits."
+    ],
+    "transmissionRoleLabel": "Qadiri Initiate, Hagiographer & Comparative Mystical Translator",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sarmad Shahid",
+      "Saʿid Sarmad"
+    ],
+    "archiveId": "SSC-MPA-0345",
+    "biography": "Born into a Jewish family in Safavid Iran before embracing Islam and migrating to Sindh, Sarmad Kashani composed celebrated Persian quatrains. Close to Dara Shikoh, he was executed under Aurangzeb in Delhi.",
+    "birthPlace": "Kashan, Safavid Iran",
+    "birthYear": 1590,
+    "birthYearApprox": true,
+    "burialLocation": "Shrine beside Jama Masjid, Old Delhi, India",
+    "chronologyNote": "Born c. 1590 in Safavid Iran (traditionally Kashan); executed in Mughal Delhi in 1660 or 1661 CE (1071 AH).",
+    "civilizationalImpacts": [
+      "Composed over three hundred Persian rubaʿiyyat celebrated among classics of Indo-Persian mystical poetry.",
+      "Contributed Hebrew scriptural translations and testimony to the comparative chronicle Dabistan-i Madhahib.",
+      "Became an enduring symbol of spiritual conscience through his shrine beside Delhi's Jama Masjid."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1661,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Ecstatic divine love (ʿishq) beyond outward form",
+      "Radical self-naughting and antinomian candor",
+      "Trans-confessional testimony of divine unity"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Mystical Poetry",
+          "note": "Over three hundred epigrammatic Persian quatrains probing divine love, human frailty, bewilderment, and spiritual sincerity.",
+          "originalTitle": "رباعیات سرمد",
+          "title": "Rubaʿiyyat-i Sarmad"
+        }
+      ],
+      "civilizationalInfluence": "Sarmad's quatrains entered the canon of Indo-Persian mystical verse alongside Khayyam and Abu Saʿid-i Abu'l-Khayr, while his martyrdom in Delhi elevated him in thinkers such as Maulana Abul Kalam Azad to a perennial archetype of fearless spiritual integrity against politico-religious coercion.",
+      "contemporaryRelevance": "His life and verse remain central to scholarship on Persianate cosmopolitanism, Jewish-Muslim-Hindu intellectual encounters in Mughal India, and antinomian qalandari and malamati expressions of Sufism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Eyewitness contemporary account in Dabistan-i Madhahib",
+          "name": "Abhay Chand",
+          "relationship": "Hindu disciple and lifelong companion in Thatta and India who translated portions of Genesis into Persian under Sarmad's supervision",
+          "slug": null
+        },
+        {
+          "evidenceType": "Attested in Mughal tadhkiras (Mirʾat al-Khayal, Riyad al-Shuʿara) and Bernier's travelogue",
+          "name": "Muhammad Dara Shikoh",
+          "relationship": "Royal admirer and mystical interlocutor in Delhi",
+          "slug": "dara-shikoh"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Sources vary on whether Sarmad hailed from a Persian Jewish rabbinic family of Kashan (as attested by the contemporary Dabistan-i Madhahib, whose author met him personally in 1647) or an Armenian merchant background mentioned by European travelers, as well as the relative weight of loyalty to Dara Shikoh versus antinomianism in his execution.",
+        "historicalEvidence": "The author of Dabistan-i Madhahib met Sarmad in Hyderabad in 1647 and recorded first-hand biographical details and their shared scriptural work; Francois Bernier, Niccolao Manucci, and early Persian tadhkiras such as Shir Khan Lodi's Mirʾat al-Khayal (1690) independently attest his asceticism in Delhi and 1661 execution.",
+        "philosophicalCommentary": "Sarmad's refusal in tadhkira accounts to recite beyond La ilaha on grounds that he remained absorbed in negating false idols before affirming illa Allah encapsulates experiential wujudiyya sincerity unwilling to utter unrealized truth.",
+        "traditionalNarrative": "Delhi shrine traditions venerate him as Sarmad Shahid alongside Hare Bhare Shah, recounting Hallaj-like miracles at the scaffold beside Jama Masjid where his severed head allegedly completed the shahada in divine union."
+      },
+      "extendedBiography": "Born into a Persian-speaking Jewish family in Safavid Iran, Sarmad studied rabbinic scripture and Islamic philosophy under Mir Findiriski and Mulla Sadra before embracing Islam and sailing to Sindh around 1632. In Thatta, a transformative mystical rapture bound up with his companion Abhay Chand led him to abandon commerce and wander unclothed as an ecstatic dervish.\n\nWorking with Abhay Chand on Persian translations from Genesis cited in Dabistan-i Madhahib, Sarmad moved to Delhi around 1654, gaining the veneration of Prince Dara Shikoh. His terse Persian rubaʿiyyat celebrated divine love while piercing religious formalism. Following Aurangzeb's victory, court jurists condemned Sarmad for antinomian nudity and halting midway in the shahada, executing him in 1661.",
+      "historicalControversies": "Tried before Aurangzeb's chief qadi Mulla ʿAbd al-Qawi around 1660–1661, Sarmad refused orders to cover his body, questioned literalist understandings of the bodily nocturnal ascension (miʿraj) in his verse, and remained politically suspect for having predicted sovereignty for Dara Shikoh, leading to his capital sentence.",
+      "majorTeachings": [
+        "Primacy of experiential sincerity over outward ritual ostentation and clerical hypocrisy.",
+        "Divine love (ʿishq) manifested through human beauty as a bridge to absolute self-annihilation (fanaʾ).",
+        "Immanence of the Beloved within temple, mosque, and broken human heart alike."
+      ],
+      "manuscriptsTextualHeritage": "Early manuscript anthologies of Rubaʿiyyat-i Sarmad and occasional ghazals and letters survive in Indian, Iranian, and British collections, complemented by biographical notices in Dabistan-i Madhahib, Mirʾat al-Khayal (1690–1691), and Valeh Daghistani's Riyad al-Shuʿara (1748).",
+      "philosophicalContributions": [
+        "Synthesized Safavid Ishraqi-Sadrian philosophical training with Indo-Persian qalandari poetic aphorism.",
+        "Mediated Hebrew biblical textual knowledge into the Persianate comparative history of religions in Dabistan-i Madhahib."
+      ],
+      "primarySources": [
+        {
+          "citation": "Dabistan-i Madhahib, ed. Rahim Rezazada Malik (Tehran: Tahuri, 1983)",
+          "note": "Eyewitness account by an author who met Sarmad and Abhay Chand in 1647 and incorporated their Persian rendering of Genesis.",
+          "sourceType": "Contemporary Comparative Chronicle"
+        },
+        {
+          "citation": "Shir Khan Lodi, Mirʾat al-Khayal (composed 1690–1691; Bombay, 1906)",
+          "note": "Early Indo-Persian literary tadhkira documenting Sarmad's life, intimacy with Dara Shikoh, and execution.",
+          "sourceType": "Biographical Tadhkira"
+        },
+        {
+          "citation": "Sarmad Kashani, Rubaʿiyyat-i Sarmad, ed. Fazl Mahmud Asiri (Santiniketan: Visva-Bharati, 1950)",
+          "note": "Critical Persian edition and English translation of Sarmad's collected quatrains.",
+          "sourceType": "Authored Poetic Corpus"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "Chapel Hill: University of North Carolina Press",
+          "title": "Mystical Dimensions of Islam",
+          "year": "1975"
+        },
+        {
+          "author": "Nathan Katz",
+          "publication": "Journal of Indo-Judaic Studies 3",
+          "title": "The Identity of a Mystic: The Case of Saʿid Sarmad, a Jewish-Yogi-Sufi Courtier of the Mughals",
+          "year": "2000"
+        },
+        {
+          "author": "Walter J. Fischel",
+          "publication": "Journal of the American Oriental Society 68, no. 4",
+          "title": "Jews and Judaism at the Court of the Moghul Emperors in Medieval India",
+          "year": "1948"
+        }
+      ],
+      "spiritualPractices": [
+        "Radical qalandari world-renunciation, poverty, and ascetic nakedness symbolizing total stripping of egoic pretense.",
+        "Poetic contemplation through rubaʿi composition and ecstatic absorption (jadhba) in divine unity."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Attested directly in Dabistan-i Madhahib",
+          "name": "Mir Abu'l-Qasim Findiriski",
+          "relationship": "Teacher of peripatetic and mystical philosophy in Safavid Iran prior to Sarmad's voyage to India",
+          "slug": "mir-findiriski"
+        },
+        {
+          "evidenceType": "Attested directly in Dabistan-i Madhahib",
+          "name": "Sadr al-Din Shirazi (Mulla Sadra)",
+          "relationship": "Teacher of Islamic metaphysics in Safavid Iran prior to Sarmad's migration",
+          "slug": "mulla-sadra"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Non-institutional ecstatic awakening (jadhba) following philosophical training under Mir Findiriski and Mulla Sadra -> Sarmad Kashani (venerated within the Uwaysi-Malamati martyr tradition)",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Uwaysi Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Sarmad Shahid (Sarmad the Martyr)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Operated outside formal khanaqah investiture as an ecstatic malamati-qalandari mystic animated by direct interior attraction (jadhba).",
+        "isDisputed": false,
+        "role": "Ecstatic Master & Martyr",
+        "slug": "uwaysi-tradition"
+      }
+    ],
+    "name": "Muhammad Saʿid Sarmad Kashani",
+    "originalScriptName": "محمد سعید سرمد کاشانی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Rubaʿiyyat-i Sarmad (Persian mystical quatrains)",
+      "Dabistan-i Madhahib (contemporary notice on Sarmad)",
+      "Shir Khan Lodi, Mirʾat al-Khayal"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Kashan",
+      "Thatta",
+      "Hyderabad (Deccan)",
+      "Delhi"
+    ],
+    "shortSummary": "Persian-born ecstatic poet and antinomian mystic of Mughal Delhi famed for his rubaʿiyyat and martyrdom beside the Jama Masjid.",
+    "slug": "sarmad-kashani",
+    "teachingCenters": [
+      "Thatta",
+      "Delhi"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "poetry-artistic-expression",
+      "malamati-self-effacement",
+      "fana-baqa"
+    ],
+    "transmissionNotes": [
+      "Studied philosophy in Iran under Mir Findiriski and Mulla Sadra according to Dabistan-i Madhahib.",
+      "Guided Hindu disciple Abhay Chand in Thatta and mentored Prince Dara Shikoh in Delhi."
+    ],
+    "transmissionRoleLabel": "Ecstatic Persian Rubricist & Mystic Martyr of Mughal Delhi",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "ʿUrwat al-Wuthqa",
+      "Khwaja Maʿsum"
+    ],
+    "archiveId": "SSC-MPA-0346",
+    "biography": "Third son and principal successor of Shaykh Ahmad Sirhindi, Khwaja Muhammad Maʿsum transformed the Mujaddidiyya from a regional Punjabi circle into a transregional order reaching Central Asia and Mecca.",
+    "birthPlace": "Sirhind, Punjab, Mughal Empire",
+    "birthYear": 1599,
+    "birthYearApprox": false,
+    "burialLocation": "Rauza Sharif, Sirhind, Punjab, India",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Directed the transregional expansion of the Naqshbandiyya-Mujaddidiyya into Mecca, Anatolia, and Central Asia.",
+      "Authored the three-volume Maktubat-i Maʿsumiyya, codifying Mujaddidi contemplation and shariʿa discipline.",
+      "Trained hundreds of authorized khalifas and cultivated spiritual ties with Mughal prince Aurangzeb."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1668,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Institutionalization of wahdat al-shuhud",
+      "Mujaddidi subtle centers (lataʾif) meditation",
+      "Strict conformity of tariqa to prophetic sunna",
+      "Cosmic function of the qayyumiyya spiritual pole"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Epistolary Collection",
+          "note": "Three-volume collection of 652 Persian letters compiled by his disciples, systematically expounding Mujaddidi metaphysics, subtle psychology, and juridical ethics.",
+          "originalTitle": "مکتوبات معصومیہ",
+          "title": "Maktubat-i Maʿsumiyya"
+        },
+        {
+          "attributionStatus": "Undisputed",
+          "genre": "Hajj & Spiritual Diary",
+          "note": "Record of spiritual disclosures, prophetic visitations, and scholarly encounters during his 1657–1658 pilgrimage to Mecca and Medina, compiled as Hasanat al-Haramayn.",
+          "originalTitle": "حسنات الحرمين",
+          "title": "Hasanat al-Haramayn (recorded disclosures)"
+        }
+      ],
+      "civilizationalInfluence": "Khwaja Muhammad Maʿsum converted Ahmad Sirhindi's charismatic renewal into one of early modern Islam's largest institutional networks. By dispatching deputies such as Ahmad Jarullah Juri and Murad al-Bukhari's circle toward the Haramayn, Syria, and Transoxiana, he laid the groundwork for the eighteenth-century Mujaddidi and Khalidi global reach.",
+      "contemporaryRelevance": "His Maktubat-i Maʿsumiyya remains foundational in Naqshbandi-Mujaddidi curricula across South Asia, Turkey, and Central Asia, and provides historians with essential evidence for Mughal religious politics during the transition from Shah Jahan to Aurangzeb.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Epistolary correspondence in Maktubat-i Maʿsumiyya and Mujaddidi tabaqat",
+          "name": "Shaykh Sayf al-Din Sirhindi",
+          "relationship": "Son, prominent khalifa, and designated spiritual mentor to Emperor Aurangzeb",
+          "slug": null
+        },
+        {
+          "evidenceType": "Attested across Arabic, Ottoman, and Indo-Persian Naqshbandi silsilas",
+          "name": "Shaykh Muhammad Murad al-Bukhari",
+          "relationship": "Transregional Mujaddidi khalifa who propagated Maʿsum's lineage across Damascus, Mecca, and Istanbul",
+          "slug": "muhammad-murad-bukhari"
+        },
+        {
+          "evidenceType": "Preserved letters in Maktubat-i Maʿsumiyya and Mughal court records",
+          "name": "Muhi al-Din Muhammad Aurangzeb ʿAlamgir",
+          "relationship": "Mughal prince and emperor who received Mujaddidi contemplative instruction and epistolary counsel from Maʿsum and his son Sayf al-Din",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Earlier historians such as Nizami and Rizvi emphasized Maʿsum's direct ideological sway over Aurangzeb's state policies, whereas revisionist scholars such as Yohanan Friedmann and Muzaffar Alam caution that Aurangzeb acted primarily from pragmatic imperial calculation and later proscribed passages of Ahmad Sirhindi's Maktubat in 1679.",
+        "historicalEvidence": "The 652 dated and addressed letters of Maktubat-i Maʿsumiyya, contemporary travelogues from the Haramayn, Mughal chronicles, and physical shrine architecture at Sirhind provide rich primary documentation for his leadership from 1624 to 1668.",
+        "philosophicalCommentary": "Maʿsum consolidated Sirhindi's critique of wahdat al-wujud while moderating some of his father's most controversial vocabulary, clarifying how traversal of the five centers of the world of command (ʿalam-i amr) anchors contemplative sobriety within prophetic law.",
+        "traditionalNarrative": "Mujaddidi hagiography reveres him as the second Qayyum (cosmic spiritual sustainer) appointed directly by Ahmad Sirhindi in 1623, crediting his Sirhind khanaqah with initiating hundreds of thousands of disciples and dispatching nine hundred khalifas."
+      },
+      "extendedBiography": "Born in Sirhind, Punjab, Khwaja Muhammad Maʿsum was educated in hadith, jurisprudence, and Naqshbandi contemplation by his father, Shaykh Ahmad Sirhindi, who designated him principal spiritual successor before dying in 1624. Leading the central khanaqah at Sirhind for over four decades, Maʿsum systematized Mujaddidi training around the subtle centers of consciousness (lataʾif) and fidelity to the prophetic sunna.\n\nDuring his 1657–1658 pilgrimage to Mecca and Medina, he established enduring Mujaddidi teaching circles in the Haramayn while deploying deputies across Central Asia, Khurasan, and Ottoman lands. His 652 letters, preserved in three volumes as Maktubat-i Maʿsumiyya, guided scholars, provincial governors, and Mughal prince Aurangzeb, cementing the Mujaddidiyya as a premier transregional Sufi order.",
+      "historicalControversies": "Debates around Maʿsum centered on the high Mujaddidi doctrine of qayyumiyya (cosmic vicegerency attributed by disciples to Sirhindi and Maʿsum), which drew criticism from Hijazi and Indian ulama; a decade after Maʿsum's death, Aurangzeb himself ordered scrutiny of extravagant claims in Mujaddidi literature.",
+      "majorTeachings": [
+        "Primacy of silent Naqshbandi-Mujaddidi heart invocation ascending through the subtle centers (lataʾif-i khamsa).",
+        "Subordination of visionary states (kashf) and ontological speculation to verified prophetic sunna and shariʿa law.",
+        "Experiential superiority of witness-consciousness (wahdat al-shuhud) affirming divine transcendence beyond cosmic shadow-being."
+      ],
+      "manuscriptsTextualHeritage": "Early manuscripts of the three volumes of Maktubat-i Maʿsumiyya (compiled respectively by Muhammad Ashraf Kabuli, Khalis Haji Muhammad ʿAshur, and Muhammad Hanhari), alongside Arabic and Persian versions of Hasanat al-Haramayn and Yawaqit al-Haramayn, survive in Lahore, Rampur, Patna, Tashkent, and Istanbul libraries.",
+      "philosophicalContributions": [
+        "Codified the pedagogical architecture of Mujaddidi subtle psychology (ʿilm al-lataʾif) into a replicable transregional curriculum.",
+        "Defended and refined Sirhindi's ontology of zilliyyat (shadowhood of contingent existence) in correspondence with Indian and Hijazi scholars."
+      ],
+      "primarySources": [
+        {
+          "citation": "Khwaja Muhammad Maʿsum Sirhindi, Maktubat-i Maʿsumiyya, 3 vols., ed. Ghulam Mustafa Khan (Karachi, 1976–1977)",
+          "note": "Definitive three-volume Persian edition of his 652 epistles to disciples, scholars, and Mughal officials.",
+          "sourceType": "Authored Epistolary Corpus"
+        },
+        {
+          "citation": "Muhammad ʿUbaydullah Sirhindi, Hasanat al-Haramayn, ed. Muhammad Iqbal Mujaddidi (Lahore, 1981)",
+          "note": "First-hand record by his son of Maʿsum's spiritual disclosures and scholarly circles during the 1657–1658 Hajj.",
+          "sourceType": "Contemporary Hagiographical Diary"
+        },
+        {
+          "citation": "Badr al-Din Sirhindi, Hadarat al-Quds, ed. Mahbub Ilahi (Lahore: Mahkama-yi Awqaf, 1971)",
+          "note": "Early Mujaddidi hagiography by a fellow disciple of Ahmad Sirhindi documenting Maʿsum's succession.",
+          "sourceType": "Contemporary Hagiography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Yohanan Friedmann",
+          "publication": "Berkeley: University of California Press",
+          "title": "Shaykh Ahmad Sirhindi: An Outline of His Thought and a Study of His Image in the Eyes of Posterity",
+          "year": "1971"
+        },
+        {
+          "author": "Arthur F. Buehler",
+          "publication": "Columbia: University of South Carolina Press",
+          "title": "Sufi Heirs of the Prophet: The Indian Naqshbandiyya and the Rise of the Mediating Sufi Shaykh",
+          "year": "1998"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Istanbul and Paris: Editions Isis",
+          "title": "A Brief History of the Naqshbandi Order",
+          "year": "1990"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent invocation of the Supreme Name through the five subtle centers (qalb, ruh, sirr, khafi, akhfa) and nafs-i natiqa.",
+        "Meditative vigilance (muraqaba-yi ahadiyya and maʿiyya) paired with spiritual transmission through silent gaze (tawajjuh)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct filial, epistolary, and hagiographical attestation in Maktubat-i Imam-i Rabbani",
+          "name": "Shaykh Ahmad Sirhindi",
+          "relationship": "Father, initiating Naqshbandi master, and predecessor who appointed him principal successor in 1623",
+          "slug": "shaykh-ahmad-sirhindi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Bahaʾ al-Din Naqshband -> Khwaja Ahrar -> Khwaja Baqi Billah -> Shaykh Ahmad Sirhindi -> Khwaja Muhammad Maʿsum Sirhindi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Mujaddidiyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "ʿUrwat al-Wuthqa & Qayyum-i Thani",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal seventeenth-century custodian of the central Naqshbandi khanaqah at Sirhind.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Designated principal successor of his father Shaykh Ahmad Sirhindi and architect of the branch's transregional expansion.",
+        "isDisputed": false,
+        "role": "Lineage Custodian & Organizer",
+        "slug": "mujaddidiyya"
+      }
+    ],
+    "name": "Khwaja Muhammad Maʿsum Sirhindi",
+    "originalScriptName": "خواجہ محمد معصوم سرہندی",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Maktubat-i Maʿsumiyya (three-volume Persian letters)",
+      "Hasanat al-Haramayn (Meccan spiritual diary)",
+      "Badr al-Din Sirhindi, Hadarat al-Quds"
+    ],
+    "regionSlug": "punjab",
+    "residenceCenters": [
+      "Sirhind",
+      "Mecca",
+      "Medina"
+    ],
+    "shortSummary": "Third son and principal successor of Ahmad Sirhindi who spread the Mujaddidiyya across South Asia, Central Asia, and Mecca.",
+    "slug": "muhammad-masum-sirhindi",
+    "teachingCenters": [
+      "Sirhind",
+      "Mecca"
+    ],
+    "themes": [
+      "wahdat-al-shuhud",
+      "silsila-lineage-transmission",
+      "spiritual-psychology",
+      "muraqabah-meditative-vigilance",
+      "reform-renewal"
+    ],
+    "transmissionNotes": [
+      "Appointed principal successor at Sirhind by his father Shaykh Ahmad Sirhindi in 1623.",
+      "Dispatched Mujaddidi deputies to Mecca, Damascus, Anatolia, and Central Asia."
+    ],
+    "transmissionRoleLabel": "Principal Mujaddidi Custodian & Transregional Organizer",
+    "verificationStatus": "verified"
+  }
+]

@@ -1,0 +1,1163 @@
+[
+  {
+    "alternateNames": [
+      "ʿAbdallāh ibn Muḥammad al-Miyānajī",
+      "Abū al-Maʿālī ʿAyn al-Quḍāt",
+      "Ayn al-Qudat Hamadani"
+    ],
+    "archiveId": "SSC-MPA-0202",
+    "biography": "Born in Hamadan into a family of Shafiʿi judges, ʿAyn al-Qudat synthesized Avicennan inquiry with Ahmad Ghazali's mysticism of love before his execution under Seljuq political intrigue in 1131.",
+    "birthPlace": "Hamadan, Iran",
+    "birthYear": 1098,
+    "birthYearApprox": false,
+    "burialLocation": "Hamadan, Iran",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Shaped Persianate love-mysticism and paradoxical theology across Iran and South Asia for centuries.",
+      "Influenced Chishti, Suhrawardi, and Kubrawi contemplative literature through extensive Tamhidat commentaries."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1131,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Metaphysics of Muhammadan and Iblisi lights",
+      "Supra-rational eye of certainty (basirat)",
+      "Radical pedagogy of transformative love (ishq)",
+      "Hermeneutics of Quranic disconnected letters"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Securely Attested",
+          "genre": "Mystical Philosophy and Esoteric Discourse",
+          "note": "Composed in Persian in ten preludes (asl) around 1127; one of the supreme monuments of classical Persian Sufi prose.",
+          "originalTitle": "تمهیدات",
+          "title": "Tamhīdāt (Preludes)"
+        },
+        {
+          "attributionStatus": "Autograph / Securely Attested",
+          "genre": "Philosophical-Mystical Treatise",
+          "note": "Written in Arabic at age twenty-four (1122 CE), presenting supra-rational intuition beyond kalam and Avicennan philosophy.",
+          "originalTitle": "زبدة الحقائق",
+          "title": "Zubdat al-Ḥaqāʾiq (Cream of Realities)"
+        },
+        {
+          "attributionStatus": "Autograph / Securely Attested",
+          "genre": "Prison Apologia / Epistolary Defense",
+          "note": "Arabic apologia composed in prison in Baghdad shortly before his execution in 1131, defending his theological orthodoxy.",
+          "originalTitle": "شكوى الغريب عن الأوطان إلى علماء البلدان",
+          "title": "Shakwā al-Gharīb (Complaint of a Stranger)"
+        }
+      ],
+      "civilizationalInfluence": "ʿAyn al-Qudat's Tamhidat and epistles (Namaha) became foundational texts in Iran, Anatolia, and especially South Asia, where Chishti masters such as Gisudaraz authored Persian commentaries and invoked his aesthetics of love, infidelity-of-form versus reality-of-faith, and black light (nur-i siyah).",
+      "contemporaryRelevance": "Modern studies in comparative philosophy of religion, Islamic intellectual history, and Sufi hermeneutics examine ʿAyn al-Qudat as an incisive critic of purely discursive rationalism and an architect of vernacular Persian philosophical prose.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Epistolary Corpus (Namaha)",
+          "name": "Kamil al-Dawla wa al-Din",
+          "relationship": "Principal epistolary addressee and elite administrative disciple",
+          "slug": null
+        },
+        {
+          "evidenceType": "Epistolary Corpus (Namaha)",
+          "name": "ʿAziz al-Din Mustawfi",
+          "relationship": "Seljuq financial official, patron, and spiritual correspondent",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the relative weight of theological heresy charges—concerning divine knowledge of particulars, prophetology, and need for a spiritual master—versus Seljuq factional retaliation led by Vizier Abu al-Qasim Dargazini against ʿAziz al-Din Mustawfi's circle.",
+        "historicalEvidence": "His dated treatises (Zubdat al-Haqaʾiq, Tamhidat, Shakwa al-Gharib), over a hundred surviving Persian letters, and twelfth-century chronicles by ʿImad al-Din al-Isfahani and Ibn al-Samʿani establish his biography and execution in Hamadan in Jumada II 525 / May 1131 with exceptional precision.",
+        "philosophicalCommentary": "His epistemological critique of Avicenna reworks philosophical terminology to point toward an experiential faculty beyond the rational intellect (warāʾ طور العقل).",
+        "traditionalNarrative": "Later Sufi hagiographies pair him alongside Hallaj and Suhrawardi al-Maqtul as one of the archetypal martyrs of mystical love whose blood testified to esoteric truth."
+      },
+      "extendedBiography": "Abu al-Maʿali ʿAbdallah ibn Muhammad al-Miyanaji, titled ʿAyn al-Qudat, was born in Hamadan in 1098 into a family of Shafiʿi judges from Miyana. Excelling early in Arabic letters, Ashʿari kalam, and philosophy, he underwent a profound spiritual crisis resolved first through Abu Hamid al-Ghazali's Ihyaʾ and decisively through direct initiation under Ahmad al-Ghazali in Hamadan.\n\nIn the Arabic Zubdat al-Haqaʾiq, the Persian Tamhidat, and his pastoral letters (Namaha), he articulated an audacious metaphysics of love, supra-rational perception, and divine light and shadow. Targeted by the Seljuq vizier Dargazini amid political and theological intrigue, he wrote his prison defense Shakwa al-Gharib in Baghdad before his execution in Hamadan in May 1131.",
+      "historicalControversies": "Opponents charged ʿAyn al-Qudat with philosophical views on divine eternity, equating God with all-encompassing Being, and asserting the indispensability of an initiated spiritual guide—charges intensified by his fearless denunciations of corrupt Seljuq court officials.",
+      "majorTeachings": [
+        "Awakening of an inner supra-rational faculty beyond discursive reason through spiritual purification.",
+        "Complementary polarity of the guiding Light of Muhammad and the testing dark light of Iblis within divine majesty and beauty.",
+        "Transcendence of habitual, inherited religious convention (ʿadat-parasti) in favor of experiential realization of tawhid."
+      ],
+      "manuscriptsTextualHeritage": "Critical editions established by ʿAfif ʿUsayran (Zubdat al-Haqaʾiq, Tamhidat, Shakwa al-Gharib) and ʿAlinaqi Munzawi with ʿUsayran (Namaha, 3 vols.) rely on early Anatolian, Iranian, and Indian codices dating from the thirteenth century onward; the apocryphal Lawaʾih once attributed to him belongs to a later author.",
+      "philosophicalContributions": [
+        "Epistemological demarcation of a domain beyond the rational intellect accessible via taste (dhawq) and unveiling (kashf).",
+        "Reinterpretation of Avicennan ontology of Necessary Existence through relational divine love and self-disclosure."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAyn al-Quḍāt al-Hamadānī, Muṣannafāt (Zubdat al-Ḥaqāʾiq, Tamhīdāt, Shakwā al-Gharīb), ed. ʿAfīf ʿUsayrān (Tehran: Tehran University Press, 1962).",
+          "note": "Standard critical edition of his three principal treatises.",
+          "sourceType": "Critical Edition of Primary Works"
+        },
+        {
+          "citation": "ʿAyn al-Quḍāt al-Hamadānī, Nāmahā-yi ʿAyn al-Quḍāt Hamadānī, ed. ʿAlīnaqī Munzawī and ʿAfīf ʿUsayrān, 3 vols. (Tehran, 1969–1998).",
+          "note": "Collected pastoral and doctrinal letters in Persian.",
+          "sourceType": "Epistolary Primary Corpus"
+        },
+        {
+          "citation": "ʿImād al-Dīn al-Iṣfahānī, Kharīdat al-Qaṣr and Bundārī's Zubdat al-Nuṣra (12th-century Seljuq historical accounts).",
+          "note": "Near-contemporary historical testimony regarding Vizier Dargazini and ʿAyn al-Qudat's execution.",
+          "sourceType": "Contemporary Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mohammed Rustom",
+          "publication": "SUNY Press",
+          "title": "Inrushes of Spirit: The Mystical Theology of ʿAyn al-Quḍāt",
+          "year": "2022"
+        },
+        {
+          "author": "Hamid Dabashi",
+          "publication": "SUNY Press",
+          "title": "Truth and Narrative: The Untimely Thoughts of ʿAyn al-Quḍāt al-Hamadhānī",
+          "year": "1999"
+        },
+        {
+          "author": "Hermann Landolt",
+          "publication": "Encyclopaedia Iranica, Vol. III, pp. 140–143",
+          "title": "ʿAyn-al-Qożāt Hamadānī",
+          "year": "1987"
+        }
+      ],
+      "spiritualPractices": [
+        "Epistolary spiritual direction (maktubat) tailored to lay officials and jurists in the world.",
+        "Contemplative death-before-dying (mawt-i maʿnawi) and meditative remembrance of the heart."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Testimony & Epistles",
+          "name": "Ahmad al-Ghazali",
+          "relationship": "Primary initiating Sufi master and spiritual correspondent",
+          "slug": "ahmad-al-ghazali"
+        },
+        {
+          "evidenceType": "Tamhidat & Letters",
+          "name": "Shaykh Baraka Hamadani",
+          "relationship": "Unlettered local spiritual mentor in Hamadan",
+          "slug": null
+        },
+        {
+          "evidenceType": "Textual Discipleship (Shakwā & Zubda)",
+          "name": "Abu Hamid al-Ghazali",
+          "relationship": "Formative intellectual mentor via four years studying his corpus",
+          "slug": "abu-hamid-al-ghazali"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ahmad al-Ghazali -> ʿAyn al-Qudat al-Hamadani (Khurasani-Baghdadi synthesis of ecstatic love-mysticism prior to corporate tariqa institutionalization).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Formative Khurasani School of Love (Madhhab-i ʿIshq)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Sulṭān al-ʿUshshāq / Qāḍī-yi Hamadān",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Disciple of Ahmad al-Ghazali bridging pre-tariqa Khurasani love-mysticism and Persian philosophical Sufism.",
+        "isDisputed": false,
+        "role": "Initiated Master and Mystical Theorist",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "ʿAyn al-Qudat al-Hamadani",
+    "originalScriptName": "عين القضاة الهمداني",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Tamhidat (Preludes, in Persian)",
+      "Zubdat al-Haqaʾiq (Cream of Realities)",
+      "Shakwa al-Gharib (Complaint of a Stranger)",
+      "Namaha / Maktubat (Collected Persian Letters)"
+    ],
+    "regionSlug": "hamadan-rayy",
+    "residenceCenters": [
+      "Hamadan",
+      "Baghdad (imprisonment)"
+    ],
+    "shortSummary": "Persian jurist-mystic and disciple of Ahmad Ghazali, celebrated for his bold metaphysics of love in the Tamhidat.",
+    "slug": "ayn-al-qudat-hamadani",
+    "teachingCenters": [
+      "Hamadan"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "philosophy-mystical-thought",
+      "marifah-gnosis",
+      "sufi-epistemology",
+      "quranic-esoteric-exegesis"
+    ],
+    "transmissionNotes": [
+      "Initiated directly into the Khurasani school of love by Ahmad al-Ghazali in Hamadan.",
+      "Corresponded extensively with Seljuq notables and spiritual seekers via his Maktubat."
+    ],
+    "transmissionRoleLabel": "Jurist-Mystic & Theorist of Divine Love",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abū al-Majd Majdūd ibn Ādam Sanāʾī",
+      "Ḥakīm Sanāʾī of Ghazna",
+      "Majdud ibn Adam Sana'i"
+    ],
+    "archiveId": "SSC-MPA-0203",
+    "biography": "Beginning as a panegyrist at the late Ghaznavid court, Hakim Sanaʾi turned toward asceticism and homiletic mysticism in Khurasan, authoring Hadiqat al-Haqiqa and shaping Attar and Rumi.",
+    "birthPlace": "Ghazni (modern Afghanistan)",
+    "birthYear": 1080,
+    "birthYearApprox": true,
+    "burialLocation": "Ghazni, Afghanistan",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Established the didactic Persian masnavi as a primary literary medium for Sufi instruction across Asia.",
+      "Integrated qalandari motifs and ascetic homily into the classical Persian ghazal and qasida repertoire."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      }
+    ],
+    "deathYear": 1131,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Poetic transmutation of courtly tropes (qalandariyyat)",
+      "Ethical self-reckoning and renunciation of worldliness",
+      "Allegorical ascent of the soul in Sayr al-ʿIbad"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Securely Attested",
+          "genre": "Didactic Mystical Masnavi",
+          "note": "Monumental Persian poem of roughly 10,000 couplets dedicated to Ghaznavid Sultan Bahramshah around 1130–1131; transmitted in multiple early recensions including Fakhri-nama.",
+          "originalTitle": "حديقة الحقيقة وشريعة الطريقة",
+          "title": "Ḥadīqat al-Ḥaqīqa wa Sharīʿat al-Ṭarīqa (The Walled Garden of Truth)"
+        },
+        {
+          "attributionStatus": "Securely Attested",
+          "genre": "Allegorical Cosmological Masnavi",
+          "note": "Composed in Sarakhs in honor of his patron Muhammad ibn Mansur, tracing the soul's ascent through cosmic and psychological realms under the guidance of the Active Intellect.",
+          "originalTitle": "سير العباد إلى المعاد",
+          "title": "Sayr al-ʿIbād ilā al-Maʿād (Journey of the Servants to the Place of Return)"
+        },
+        {
+          "attributionStatus": "Securely Attested",
+          "genre": "Lyric, Homiletic, and Qalandari Verse",
+          "note": "Extensive collection of qasidas, ghazals, and quatrains pioneering Persian ascetic (zuhdiyyat) and antinomian-symbolic (qalandariyyat) poetics.",
+          "originalTitle": "دیوان حکیم سنایی غزنوی",
+          "title": "Dīwān-i Ḥakīm Sanāʾī Ghaznawī"
+        }
+      ],
+      "civilizationalInfluence": "Sanaʾi irreversibly transformed Persian belles-lettres into a sacred language of Islamic mysticism. Nizami Ganjavi modeled Makhzan al-Asrar on the Hadiqa, Khaqani emulated his homiletic qasidas, and Jalal al-Din Rumi honored him alongside ʿAttar as his direct spiritual forebear ('ʿAttar was the spirit, and Sanaʾi his two eyes').",
+      "contemporaryRelevance": "Literary historians and scholars of Sufism study Sanaʾi as the pivotal hinge between early courtly Khurasani poetry and the full-fledged mystical epic tradition of classical Persianate civilization.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Textual Colophon & Preface to Hadiqa",
+          "name": "Muhammad ibn ʿAli al-Raffaʾ",
+          "relationship": "Compiler and early redactor of Hadiqat al-Haqiqa shortly after Sanaʾi's death",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Several shorter masnavis traditionally printed with Sanaʾi's works—such as Tariq al-Tahqiq, ʿIshq-nama, and ʿAql-nama—have been shown by Bo Utas and J.T.P. de Bruijn to be later pseudepigrapha, while his authentic death date is placed around 525 AH / 1131 CE (with minor medieval variants extending to 529–545 AH).",
+        "historicalEvidence": "Internal dedications in his Diwan, Sayr al-ʿIbad, Kar-nama-yi Balkh, and the preface of Muhammad al-Raffaʾ to the Hadiqa securely anchor his patronage shifts from Ghazni to Balkh, Sarakhs, Herat, and back to Ghazni under Bahramshah.",
+        "philosophicalCommentary": "Sayr al-ʿIbad adapts Neoplatonic and Avicennan psychology of the soul's purification into vivid Persian narrative allegory.",
+        "traditionalNarrative": "Later hagiographies such as Jami's Nafahat al-Uns attribute Sanaʾi's spiritual conversion to a sudden rebuke by the ecstatic figure Lai-Khwar in Ghazni while Sultan Ibrahim or Masʿud marched toward India, and sometimes link him to Yusuf Hamadani."
+      },
+      "extendedBiography": "Abu al-Majd Majdud ibn Adam Sanaʾi was born in Ghazni around 1080 and began his career composing panegyrics for Ghaznavid patrons. Traveling through Balkh, Sarakhs, Marw, and Herat, he associated closely with Khurasani preachers and jurists—notably Muhammad ibn Mansur in Sarakhs—reorienting his poetic craft toward ascetic homily, prophetic devotion, and mystical allegory.\n\nReturning later to Ghazni during the reign of Sultan Bahramshah, he completed his monumental didactic masnavi Hadiqat al-Haqiqa wa Shariʿat al-Tariqa shortly before his death around 1131. Alongside the visionary journey poem Sayr al-ʿIbad ila al-Maʿad and his rich Diwan, Sanaʾi forged the poetic language inherited directly by Farid al-Din ʿAttar and Jalal al-Din Rumi.",
+      "historicalControversies": "Some Ghaznavid religious scholars objected to bold passages in the Hadiqa praising the Family of the Prophet and transcending sectarian partisanship, prompting an official attestation of orthodoxy from the caliphal circle in Baghdad for Sultan Bahramshah's redaction.",
+      "majorTeachings": [
+        "Subordination of worldly eloquence and courtly ambition to prophetic wisdom and self-purification.",
+        "Symbolic inversion of tavern and debauchery imagery (qalandariyyat) to unmask pious hypocrisy and self-regard.",
+        "Progressive ethical discipline leading the rational soul beyond animal passions toward spiritual illumination."
+      ],
+      "manuscriptsTextualHeritage": "Sanaʾi's Hadiqat al-Haqiqa survives in exceptionally old twelfth- and thirteenth-century codices (including the Baghdad Museum and Istanbul Veliyüddin manuscripts), displaying complex early recensional layers studied critically by Mudarris Razavi, Maryam Husayni, and J.T.P. de Bruijn.",
+      "philosophicalContributions": [
+        "Poetic synthesis of Avicennan cosmology and Sufi psychology in the allegorical microcosm of Sayr al-ʿIbad.",
+        "Creation of the encyclopedic homiletic masnavi combining aphorism, anecdote, Quranic allusion, and ethical philosophy."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ḥakīm Sanāʾī Ghaznawī, Ḥadīqat al-Ḥaqīqa wa Sharīʿat al-Ṭarīqa, ed. Muḥammad Taqī Mudarris Raḍawī (Tehran: Tehran University Press, 1950); early recension Fakhri-nāma ed. Maryam Ḥusaynī.",
+          "note": "Standard critical editions of his major didactic masnavi.",
+          "sourceType": "Critical Edition of Primary Text"
+        },
+        {
+          "citation": "Ḥakīm Sanāʾī Ghaznawī, Dīwān, ed. Muḥammad Taqī Mudarris Raḍawī (Tehran, 1962); Mathnawīhā-yi Ḥakīm Sanāʾī, ed. Mudarris Raḍawī (Tehran, 1969).",
+          "note": "Critical editions of his lyric verse and shorter masnavis including Sayr al-ʿIbad.",
+          "sourceType": "Critical Edition of Poetic Corpus"
+        },
+        {
+          "citation": "ʿAbd al-Raḥmān Jāmī, Nafaḥāt al-Uns min Ḥaḍarāt al-Quds, ed. Maḥmūd ʿĀbidī (Tehran, 1991).",
+          "note": "Classical Timurid Sufi biographical entry preserving traditional conversion narratives.",
+          "sourceType": "Classical Sufi Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "J.T.P. de Bruijn",
+          "publication": "E.J. Brill",
+          "title": "Of Piety and Poetry: The Interaction of Religion and Literature in the Life and Works of Ḥakīm Sanāʾī of Ghazna",
+          "year": "1983"
+        },
+        {
+          "author": "Franklin D. Lewis",
+          "publication": "Ph.D. dissertation, University of Chicago",
+          "title": "Reading, Writing and Recitation: Sanāʾī and the Origins of the Persian Ghazal",
+          "year": "1995"
+        },
+        {
+          "author": "Bo Utas",
+          "publication": "Scandinavian Institute of Asian Studies",
+          "title": "Ṭarīq ut-taḥqīq: A Sufi Mathnavi Ascribed to Ḥakīm Sanāʾī of Ghazna",
+          "year": "1973"
+        }
+      ],
+      "spiritualPractices": [
+        "Homiletic poetic meditation (mawʿiza) aimed at awakening heedless hearts to mortality and divine reckoning.",
+        "Malamati-inflected self-reproach dismantling ostentation in religious observance."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct Poetic Dedications in Sayr al-ʿIbad & Diwan",
+          "name": "Sayf al-Haqq Muhammad ibn Mansur al-Sarakhsi",
+          "relationship": "Hanafi jurist-preacher in Sarakhs and principal spiritual-intellectual mentor",
+          "slug": null
+        },
+        {
+          "evidenceType": "Traditional Tabaqat (Jami, Nafahat al-Uns)",
+          "name": "Yusuf al-Hamadani",
+          "relationship": "Khurasani Sufi master traditionally linked to Sanaʾi's circle in Marw and Herat",
+          "slug": "yusuf-hamadani"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Khurasani preaching and Sufi circles (Sarakhs, Balkh, Herat) -> Hakim Sanaʾi -> poetic-doctrinal inheritance by Farid al-Din ʿAttar and Jalal al-Din Rumi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Khurasani Homiletic and Poetic Sufi Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Ḥakīm al-Ghaznawī",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Pioneering architect of Persian Sufi poetry closely aligned with Khurasani ascetic and preaching circles.",
+        "isDisputed": false,
+        "role": "Foundational Mystical Poet",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Hakim Sanaʾi Ghaznavi",
+    "originalScriptName": "حکیم سنایی غزنوی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Hadiqat al-Haqiqa wa Shariʿat al-Tariqa",
+      "Sayr al-ʿIbad ila al-Maʿad",
+      "Diwan-i Hakim Sanaʾi Ghaznavi"
+    ],
+    "regionSlug": "herat",
+    "residenceCenters": [
+      "Ghazni",
+      "Balkh",
+      "Sarakhs",
+      "Herat"
+    ],
+    "shortSummary": "Pioneering Persian poet of Ghazni who transformed the masnavi and ghazal into major vehicles of Sufi ethics and mysticism.",
+    "slug": "sanai-ghaznavi",
+    "teachingCenters": [
+      "Sarakhs",
+      "Ghazni"
+    ],
+    "themes": [
+      "poetry-artistic-expression",
+      "asceticism-renunciation",
+      "spiritual-transformation",
+      "divine-love-devotion"
+    ],
+    "transmissionNotes": [
+      "Studied under Khurasani religious scholars and preachers in Balkh, Sarakhs, and Herat.",
+      "Revered by Rumi and ʿAttar as a foundational spiritual predecessor in Persian Sufi verse."
+    ],
+    "transmissionRoleLabel": "Pioneer of the Persian Sufi Masnavi & Ghazal",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abū al-Faḍl Rashīd al-Dīn Aḥmad ibn Abī Saʿd Muḥammad al-Maybudī",
+      "Rashid al-Din Maybudi"
+    ],
+    "archiveId": "SSC-MPA-0204",
+    "biography": "Active in Maybud near Yazd, Rashid al-Din al-Maybudi composed the ten-volume Kashf al-Asrar (begun 1126), uniting Shafiʿi Quranic exegesis with the mystical Persian meditations of Khwaja ʿAbdallah Ansari.",
+    "birthPlace": "Maybud (near Yazd), Iran",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Maybud, Yazd Province, Iran",
+    "chronologyNote": "Began his ten-volume Persian Quran commentary Kashf al-Asrar in 520 AH / 1126 CE in Maybud near Yazd",
+    "civilizationalImpacts": [
+      "Produced one of the supreme masterpieces of early classical Persian prose and Sufi Quranic exegesis.",
+      "Demonstrated structural harmony between philological jurisprudence and esoteric spiritual allusion."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1135,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Three-tiered scriptural hermeneutics (nawbat)",
+      "Integration of shariʿa exegesis and mystical isharat",
+      "Theology of divine intimacy and loving remembrance"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Securely Attested",
+          "genre": "Exoteric and Esoteric Persian Quran Commentary",
+          "note": "Begun in 520 AH / 1126 CE; structured into three nawbats (literal Persian translation, classical legal-philological tafsir, and Sufi mystical commentary expanding ʿAbdallah Ansari).",
+          "originalTitle": "كشف الأسرار وعدة الأبرار",
+          "title": "Kashf al-Asrār wa ʿUddat al-Abrār (The Unveiling of Mysteries and Provision of the Righteous)"
+        },
+        {
+          "attributionStatus": "Securely Attested in Manuscript",
+          "genre": "Hadith Compilation and Ethical Commentary",
+          "note": "Collection of forty prophetic traditions with commentary reflecting his traditionalist Shafiʿi and Sufi piety.",
+          "originalTitle": "الأربعون في الحديث / اربعین میبدی",
+          "title": "Kitāb al-Arbaʿīn (Forty Hadiths)"
+        }
+      ],
+      "civilizationalInfluence": "Kashf al-Asrar preserved the otherwise lost exegetical voice of Khwaja ʿAbdallah Ansari while standing alongside Qushayri's Lataʾif al-Isharat and Ruzbihan Baqli's ʿAraʾis al-Bayan as a pinnacle of classical Sufi scriptural interpretation and lyrical Persian prose.",
+      "contemporaryRelevance": "Widely studied today in Quranic hermeneutics, Persian literary studies, and comparative mystical theology for its balanced architecture uniting rigorous philology with contemplative spirituality.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Because medieval biographical dictionaries gave scant notice to scholars outside metropolitan imperial centers, scholars debate whether Maybudi studied directly with Ansari's immediate circle in Herat or received Ansari's commentary primarily via written and familial transmission in Yazd.",
+        "historicalEvidence": "Maybudi's own preface to Kashf al-Asrar explicitly records the date 520 AH (1126 CE) and his purpose in expanding Ansari's concise tafsir, while internal citations of Sanaʾi and echoes of Ahmad al-Ghazali's Sawanih confirm his active intellectual milieu in the 1120s–1130s.",
+        "philosophicalCommentary": "Rejecting dry rationalist reductionism while upholding Ashʿari-Shafiʿi Sunni creed, Maybudi treats love (mahabba/ʿishq) as the primordial bond inscribed into Adam's clay.",
+        "traditionalNarrative": "Local memory in Maybud and Yazd honors his family—especially his father Jamal al-Islam Abu Saʿd—as custodians of prophetic learning and ascetic devotion."
+      },
+      "extendedBiography": "Abu al-Fadl Rashid al-Din Ahmad ibn Abi Saʿd al-Maybudi flourished in Maybud near Yazd in the early twelfth century. Raised in a learned Shafiʿi family, he mastered Arabic philology, hadith, jurisprudence, and Persian Sufi literature, absorbing the spiritual legacy of Khwaja ʿAbdallah Ansari alongside the love-mysticism of Ahmad al-Ghazali and Sanaʾi.\n\nIn 520 AH (1126 CE), he began his monumental Kashf al-Asrar wa ʿUddat al-Abrar, structuring Quranic exegesis into three sequential 'turns' (nawbat): literal Persian translation, philological-legal commentary, and mystical allusions (isharat). Weaving Ansari's invocations with luminous Persian prose and verse, Maybudi crafted an enduring monument of Sufi scriptural hermeneutics.",
+      "historicalControversies": "Free of public political trials, Maybudi's work nonetheless navigated tensions between literalist traditionalism and ecstatic love-mysticism by carefully housing esoteric unveiling (Nawbat III) upon a firm foundation of philology and Shafiʿi law (Nawbat II).",
+      "majorTeachings": [
+        "Complementarity of outward scriptural law (zahir) and inward spiritual allusion (ishara) without abrogating legal obligations.",
+        "Primacy of divine love and merciful election in the creation and redemption of the human heart (Adam's clay).",
+        "Remembrance of God (dhikr) as both verbal obedience and the intimate unveiling of the Beloved within the secret heart (sirr)."
+      ],
+      "manuscriptsTextualHeritage": "Surviving in early Persian manuscripts dating from the thirteenth and fourteenth centuries, Kashf al-Asrar was critically edited in ten volumes by ʿAli Asghar Hikmat (Tehran, 1952–1960), sparking a major modern revival of scholarly engagement with Maybudi's prose.",
+      "philosophicalContributions": [
+        "Methodological tripartition of scriptural reading (translation, historical-legal exegesis, esoteric phenomenology) preserving disciplinary integrity across levels of meaning.",
+        "Integration of Khurasani school-of-love vocabulary (inspired by Ahmad Ghazali) into formal Sunni Quranic commentary."
+      ],
+      "primarySources": [
+        {
+          "citation": "Rashīd al-Dīn al-Maybudī, Kashf al-Asrār wa ʿUddat al-Abrār, ed. ʿAlī Aṣghar Ḥikmat, 10 vols. (Tehran: Tehran University Press, 1952–1960).",
+          "note": "Complete ten-volume critical edition of his Persian Quran commentary.",
+          "sourceType": "Critical Edition of Primary Text"
+        },
+        {
+          "citation": "William C. Chittick (trans.), The Unveiling of the Mysteries and the Provision of the Pious: Selections from the Kashf al-Asrār of Rashīd al-Dīn Maybudī (Louisville: Fons Vitae, 2015).",
+          "note": "Annotated academic translation of extensive selections from Nawbat III.",
+          "sourceType": "Translated Primary Text"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Annabel Keeler",
+          "publication": "Oxford University Press / Institute of Ismaili Studies",
+          "title": "Sufi Hermeneutics: The Qurʾan Commentary of Rashīd al-Dīn Maybudī",
+          "year": "2006"
+        },
+        {
+          "author": "Nasrollah Pourjavady",
+          "publication": "Nashr-i Danish / Iranian Institute of Philosophy",
+          "title": "Zabān-i Ḥāl dar ʿIrfān wa Adabiyyāt-i Pārsī (studies on Ghazali, Ansari, and Maybudi)",
+          "year": "2006"
+        },
+        {
+          "author": "Gerhard Böwering & Bilal Orfali",
+          "publication": "Encyclopaedia of Islam, THREE (Brill)",
+          "title": "al-Maybudī, Rashīd al-Dīn (and Sufi Qurʾānic Exegesis studies)",
+          "year": "2013"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative recitation and layered reflection (tadabbur) on Quranic verses from literal sense to inward allusion.",
+        "Intimate supplicatory colloquy (munajat) modeled on Khwaja ʿAbdallah Ansari's rhythmic invocations."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Textual Foundation of Kashf al-Asrar",
+          "name": "Khwaja ʿAbdallah al-Ansari al-Harawi",
+          "relationship": "Foundational spiritual and exegetical exemplar whose Persian tafsir Maybudi expanded",
+          "slug": "abdullah-ansari-harawi"
+        },
+        {
+          "evidenceType": "Familial Citations in Kashf al-Asrar",
+          "name": "Jamal al-Islam Abu Saʿd Muhammad al-Maybudi",
+          "relationship": "Father and primary teacher in hadith and traditionalist religious sciences",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Khwaja ʿAbdallah Ansari's Herati exegetical tradition -> transmitted to central Iran -> expanded by Rashid al-Din al-Maybudi in Kashf al-Asrar (begun 520 AH / 1126 CE).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Persian Sufi Exegetical Tradition of Ansari"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Imām al-Mufassirīn / Rashīd al-Dīn",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Custodian and expander of ʿAbdallah Ansari's mystical Quranic commentary united with Ahmad Ghazali's theology of love.",
+        "isDisputed": false,
+        "role": "Sufi Exegete and Scholarly Transmitter",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Rashid al-Din al-Maybudi",
+    "originalScriptName": "رشیدالدین ابوالفضل میبدی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Kashf al-Asrar wa ʿUddat al-Abrar (10 vols.)",
+      "Arbaʿin-i Maybudi (Forty Hadith Compilation)"
+    ],
+    "regionSlug": "isfahan",
+    "residenceCenters": [
+      "Maybud",
+      "Yazd"
+    ],
+    "shortSummary": "Twelfth-century Persian exegete whose monumental Kashf al-Asrar united classical tafsir with Ansari's mystical commentary.",
+    "slug": "rashid-al-din-maybudi",
+    "teachingCenters": [
+      "Maybud"
+    ],
+    "themes": [
+      "quranic-esoteric-exegesis",
+      "divine-love-devotion",
+      "jurisprudence-fiqh",
+      "marifah-gnosis"
+    ],
+    "transmissionNotes": [
+      "Expanded and preserved the oral-literary Quranic commentary tradition of ʿAbdallah Ansari.",
+      "Transmitted Shafiʿi hadith and exegesis within twelfth-century central Iranian circles."
+    ],
+    "transmissionRoleLabel": "Master of Persian Sufi Quranic Exegesis",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abū Naṣr Aḥmad ibn Abī al-Ḥasan al-Nāmaqī al-Jāmī",
+      "Zhanda Pīl (Colossal Elephant)",
+      "Shaykh al-Islām Aḥmad-i Jām"
+    ],
+    "archiveId": "SSC-MPA-0205",
+    "biography": "Born near Nishapur, Shaykh Ahmad-i Jam practiced eighteen years of mountain asceticism before settling in Jam, authoring major Persian Sufi works focused on repentance and prophetic law.",
+    "birthPlace": "Namaq (near Kashmar/Turshiz), Khurasan, Iran",
+    "birthYear": 1048,
+    "birthYearApprox": false,
+    "burialLocation": "Turbat-i Jam, Khurasan, Iran",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Authored foundational vernacular Persian manuals of practical Sufism accessible to broad Khurasani publics.",
+      "His Turbat-i Jam shrine became a major architectural and spiritual hub under Ilkhanid and Timurid patronage."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1141,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Transformative sincere repentance (tawba)",
+      "Strict adherence to Sunni prophetic law (shariʿa)",
+      "Transformative audition (samaʿ) under discipline",
+      "Merciful divine election and spiritual chivalry"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Securely Attested",
+          "genre": "Didactic Persian Sufi Treatise",
+          "note": "Composed by dictation in forty-five chapters addressing repentance, spiritual stations, samaʿ, and Sunni creed.",
+          "originalTitle": "أنس التائبين وصراط الله المبين",
+          "title": "Uns al-Tāʾibīn (Intimacy of the Repentant)"
+        },
+        {
+          "attributionStatus": "Securely Attested",
+          "genre": "Practical Mystical Manual",
+          "note": "Comprehensive Persian prose guide in seventy-five chapters written around 1119 CE on spiritual ethics and discipline of the ego.",
+          "originalTitle": "سراج السائرين",
+          "title": "Sirāj al-Sāʾirīn (Lamp of the Wayfarers)"
+        },
+        {
+          "attributionStatus": "Securely Attested",
+          "genre": "Late Mystical Treatise on Repentance and Salvation",
+          "note": "Dictated near the end of his life (522 AH / 1128 CE) summarizing the path of contrition, hope in divine mercy, and prophetic sunna.",
+          "originalTitle": "مفتاح النجاة",
+          "title": "Miftāḥ al-Najāt (Key of Salvation)"
+        }
+      ],
+      "civilizationalInfluence": "Ahmad-i Jam's descendants—known as the Shaykhs of Jam—formed one of eastern Iran's most enduring hereditary Sufi lineages, advising Kartid kings, Ilkhanid governors, and Timurid rulers (including Shahrukh and Humayun's maternal ancestors) while preserving a great shrine-khanaqah complex at Turbat-i Jam.",
+      "contemporaryRelevance": "Historians of Persian literature, shrine architecture, and social history study Ahmad-i Jam's corpus and the Maqamat-i Zhanda Pil as primary witnesses to vernacular Persian Sufism and saintly authority in Seljuq Khurasan.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Contemporary Hagiography (Maqamat-i Zhanda Pil)",
+          "name": "Sadid al-Din Muhammad Ghaznawi",
+          "relationship": "Direct disciple and compiler of the twelfth-century Maqamat-i Zhanda Pil",
+          "slug": null
+        },
+        {
+          "evidenceType": "Genealogical & Shrine Chronicles (Khulasat al-Maqamat)",
+          "name": "Zahir al-Din ʿIsa ibn Ahmad-i Jam",
+          "relationship": "Son, scholar, and early custodian of the Jam spiritual lineage",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "A Persian Diwan of ecstatic ghazals widely circulated under Ahmad-i Jam's name contains substantial later interpolations whose authenticity modern Persian textual scholars critically differentiate from his securely dated prose treatises.",
+        "historicalEvidence": "Dated internal colophons in Siraj al-Saʾirin (513 AH), Miftah al-Najat (522 AH), and Bihar al-Haqiqa (527 AH), his correspondence with Seljuq Sultan Sanjar, and Sadid al-Din Ghaznawi's twelfth-century biographical anecdotes firmly anchor his career (440–536 AH / 1048–1141 CE).",
+        "philosophicalCommentary": "Distrustful of esoteric elitism and speculative philosophy, Ahmad-i Jam articulated a populist, hope-centered mysticism grounded in Quranic mercy and concrete moral reform.",
+        "traditionalNarrative": "Hagiographical accounts celebrate his miraculous reception of a khirqa preserved for him by Abu Tahir ibn Abi Saʿid ibn Abi al-Khayr on his grandfather's deathbed prophecy, as well as dramatic contests with rural sectarians and recalcitrant officials."
+      },
+      "extendedBiography": "Abu Nasr Ahmad ibn Abi al-Hasan al-Namaqi al-Jami, titled Zhanda Pil ('Colossal Elephant'), was born in Namaq in Khurasan in 1048. Following a dramatic conversion at age twenty-two, he spent eighteen years in rigorous mountain retreat before emerging to teach and settling at Maʿdabad (modern Turbat-i Jam), where he attracted disciples from across Nishapur, Herat, and Sarakhs.\n\nDictating accessible Persian treatises—notably Uns al-Taʾibin, Siraj al-Saʾirin, Rawdat al-Mudhnibin, and Miftah al-Najat—he combined strict Sunni orthopraxy with compassionate theology centered on repentance and divine mercy. After his death in 1141, his descendants maintained an influential hereditary order at Turbat-i Jam under Kartid, Ilkhanid, and Timurid patronage.",
+      "historicalControversies": "His lack of formal youthful madrasa schooling drew skepticism from some urban jurists in Nishapur and Herat, which he countered through public theological disputations, vigorous anti-Ismaʿili polemics, and strict defense of Sunni shariʿa norms.",
+      "majorTeachings": [
+        "Door of sincere repentance (tawba) and divine forgiveness remains perpetually open to even the gravest sinners.",
+        "Authentic mystical realization (haqiqa) is inseparable from scrupulous observance of prophetic law (shariʿa).",
+        "Spiritual audition (samaʿ) is permissible only for spiritually mature hearts free of sensual self-indulgence."
+      ],
+      "manuscriptsTextualHeritage": "Early codices of Ahmad-i Jam's dictated prose works—including Rawdat al-Mudhnibin, Uns al-Taʾibin, Siraj al-Saʾirin, Kunuz al-Hikma, and Miftah al-Najat—have been critically edited in Tehran by ʿAli Fazil, alongside Sadid al-Din Ghaznawi's Maqamat-i Zhanda Pil (ed. Heshmat Moayyad).",
+      "philosophicalContributions": [
+        "Vernacularization of classical Sufi psychology of repentance, fear (khawf), and hope (rajaʾ) into direct, idiomatic twelfth-century Khurasani Persian.",
+        "Articulation of charismatic saintly intercession and pastoral guidance integrated within mainstream Sunni communal life."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shaykh Aḥmad-i Jām, Uns al-Tāʾibīn, ed. ʿAlī Fāḍil (Tehran, 1989); Rawḍat al-Mudhnibīn wa Jannat al-Mushtāqīn, ed. ʿAlī Fāḍil (Tehran, 1976); Miftāḥ al-Najāt, ed. ʿAlī Fāḍil (Tehran, 1968).",
+          "note": "Critical editions of his major dictated Persian Sufi treatises.",
+          "sourceType": "Critical Editions of Primary Texts"
+        },
+        {
+          "citation": "Sadīd al-Dīn Muḥammad Ghaznawī, Maqāmāt-i Zhanda Pīl, ed. Heshmat Moayyad (Tehran: Bungāh-i Tarjuma wa Nashr-i Kitāb, 1961).",
+          "note": "Twelfth-century biographical collection compiled by a direct companion.",
+          "sourceType": "Contemporary Hagiographical Primary Source"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Heshmat Moayyad & Franklin Lewis",
+          "publication": "Mazda Publishers",
+          "title": "The Colossal Elephant and His Spiritual Feats: Shaykh Ahmad-e Jām: The Life and Legend of a Popular Sufi Saint of 12th Century Iran",
+          "year": "2004"
+        },
+        {
+          "author": "Shivan Mahendrarajah",
+          "publication": "Cambridge University Press",
+          "title": "The Sufi Saint of Jam: History, Religion and Politics of a Sunni Shrine in Shi'i Iran",
+          "year": "2021"
+        },
+        {
+          "author": "Fritz Meier",
+          "publication": "ZDMG 97, pp. 47–89",
+          "title": "Zur Biographie Aḥmad-i Ǧām's und zur Geschichte seiner Schriften",
+          "year": "1943"
+        }
+      ],
+      "spiritualPractices": [
+        "Extended solitary ascetic vigil and fasting in mountain retreats (eighteen years in Namaq and Bayg).",
+        "Pastoral preaching assemblies calling laypeople, soldiers, and rulers to immediate repentance (tawba)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Hagiographical & Khirqa Investiture Tradition (Maqamat-i Zhanda Pil)",
+          "name": "Abu Tahir Saʿid ibn Abi Saʿid ibn Abi al-Khayr",
+          "relationship": "Transmitted the spiritual cloak (khirqa) of his father Abu Saʿid ibn Abi al-Khayr to Ahmad-i Jam",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Saʿid ibn Abi al-Khayr -> Abu Tahir ibn Abi Saʿid (investiture of khirqa) -> Shaykh Ahmad-i Jam -> Hereditary Shaykhs of Turbat-i Jam.",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Khirqa of Abu Saʿid and Hereditary Jam Lineage"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shaykh al-Islām / Zhanda Pīl",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Khurasani master invested with the cloak of Abu Saʿid ibn Abi al-Khayr; progenitor of the hereditary Jam Sufi lineage.",
+        "isDisputed": false,
+        "role": "Charismatic Master and Shrine Lineage Progenitor",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Shaykh Ahmad-i Jam (Zhanda Pil)",
+    "originalScriptName": "شیخ احمد جام (ژنده پیل)",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Uns al-Taʾibin (Intimacy of the Repentant)",
+      "Siraj al-Saʾirin (Lamp of the Wayfarers)",
+      "Miftah al-Najat (Key of Salvation)",
+      "Maqamat-i Zhanda Pil by Sadid al-Din Ghaznawi"
+    ],
+    "regionSlug": "herat",
+    "residenceCenters": [
+      "Namaq",
+      "Turbat-i Jam (Maʿdabad)"
+    ],
+    "shortSummary": "Charismatic Khurasani Sufi master and Persian prose author whose shrine at Turbat-i Jam anchored a centuries-long spiritual dynasty.",
+    "slug": "ahmad-jam-zhanda-pil",
+    "teachingCenters": [
+      "Turbat-i Jam",
+      "Nishapur",
+      "Herat"
+    ],
+    "themes": [
+      "tazkiyah-purification",
+      "spiritual-authority-shaykhhood",
+      "sama-sacred-music",
+      "asceticism-renunciation"
+    ],
+    "transmissionNotes": [
+      "Claimed spiritual investiture (khirqa) linked to the lineage of Abu Saʿid ibn Abi al-Khayr.",
+      "Founded a hereditary Sufi family network in Turbat-i Jam influential through the Timurid era."
+    ],
+    "transmissionRoleLabel": "Khurasani Spiritual Master & Persian Sufi Author",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shihāb al-Dīn Yaḥyā ibn Ḥabash ibn Amīrak al-Suhrawardī",
+      "Shaykh al-Ishrāq",
+      "al-Suhrawardī al-Maqtūl"
+    ],
+    "archiveId": "SSC-MPA-0206",
+    "biography": "Born in northwestern Iran, Yahya al-Suhrawardi—distinct from Baghdad's Abu Hafs ʿUmar al-Suhrawardi—founded the Illuminationist school (Ishraq) before his execution in Ayyubid Aleppo in 1191.",
+    "birthPlace": "Suhraward (near Zanjan), northwestern Iran",
+    "birthYear": 1154,
+    "birthYearApprox": false,
+    "burialLocation": "Aleppo, Syria",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Founded the Ishraqi philosophical school that reshaped Islamic metaphysics from Iran to Mughal India.",
+      "Formulated knowledge by presence and the imaginal realm, decisively influencing Mulla Sadra's Hikmat."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      }
+    ],
+    "deathYear": 1191,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Metaphysics of Light of Lights (Nur al-Anwar)",
+      "Knowledge by presence (al-ʿilm al-huduri)",
+      "Imaginal world of suspended forms (ʿalam al-mithal)",
+      "Synthesis of discursive inquiry and mystical taʾalluh"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Autograph / Securely Attested",
+          "genre": "Foundational Illuminationist Summa",
+          "note": "Completed in 582 AH / 1186 CE; replaces Peripatetic essentialist definitions and ontology with self-evident light, gradational intensity (tashkik), and visionary intuition.",
+          "originalTitle": "حكمة الإشراق",
+          "title": "Ḥikmat al-Ishrāq (The Philosophy of Illumination)"
+        },
+        {
+          "attributionStatus": "Autograph / Securely Attested",
+          "genre": "Philosophical Summa (Logic, Physics, Metaphysics)",
+          "note": "Concise Arabic philosophical compendium including the famous dream vision of Aristotle teaching self-awareness as knowledge by presence.",
+          "originalTitle": "كتاب التلويحات اللوحية والعرشية",
+          "title": "Kitāb al-Talwīḥāt (Book of Intimations)"
+        },
+        {
+          "attributionStatus": "Autograph / Securely Attested",
+          "genre": "Symbolic Visionary Recital in Persian",
+          "note": "One of his celebrated Persian recitals (alongside Awaz-i Par-i Jibraʾil and Qissa-yi Ghurbat al-Gharbiyya in Arabic) depicting the soul's liberation from cosmic exile.",
+          "originalTitle": "عقل سرخ",
+          "title": "ʿAql-i Surkh (The Red Intellect)"
+        }
+      ],
+      "civilizationalInfluence": "Through the monumental thirteenth-century commentaries of Shams al-Din al-Shahrazuri and Qutb al-Din al-Shirazi, Hikmat al-Ishraq became a permanent pillar of Islamic philosophy, deeply informing Ibn ʿArabi's later interpreters, the School of Isfahan (Mir Damad and Mulla Sadra), Ottoman commentators (Ismaʿil Ankaravi), and Mughal intellectual culture (Azar Kaywan and Dara Shukoh).",
+      "contemporaryRelevance": "Central to contemporary global scholarship in phenomenology, Islamic philosophy, aesthetics of the imaginal (mundus imaginalis), and non-representational epistemology (knowledge by presence).",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical Dictionary (Shahrazuri, Nuzhat al-Arwah)",
+          "name": "Shams al-Din Muhammad al-Shahrazuri",
+          "relationship": "Principal thirteenth-century transmitter, biographer, and commentator on Hikmat al-Ishraq (via intermediate circle)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Ayyubid Chronicles (Ibn Abi Usaybiʿa; Bahaʾ al-Din Ibn Shaddad)",
+          "name": "al-Malik al-Zahir Ghazi",
+          "relationship": "Ayyubid governor of Aleppo, royal patron, and devoted philosophical pupil",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholars debate the balance between Henry Corbin's emphasis on ancient Iranian visionary theosophy and Hossein Ziai's and John Walbridge's demonstration of Suhrawardi's rigorous logical and epistemological critique of Avicennan Peripateticism.",
+        "historicalEvidence": "Contemporary and near-contemporary Arabic biographical sources—including Bahaʾ al-Din Ibn Shaddad, ʿImad al-Din al-Isfahani, Yaqut al-Hamawi, Ibn Abi Usaybiʿa, and Shahrazuri's Nuzhat al-Arwah—securely document his studies, arrival in Aleppo (1183), and execution in late 587 AH / 1191 CE, strictly distinguishing him from Baghdad's Shaykh Abu Hafs ʿUmar al-Suhrawardi (1145–1234).",
+        "philosophicalCommentary": "Suhrawardi contends that the perfected sage must master both discursive philosophy (hikma bahthiyya) and contemplative deification/gnosis (hikma dhawqiyya / taʾalluh), designating such rare masters the invisible poles (qutb) of spiritual authority.",
+        "traditionalNarrative": "Known among admirers as al-Shaykh al-Maqtul ('the Slain Shaykh') and al-Shahid ('the Martyr'), accounts report that he chose starvation or suffocation inside Aleppo's citadel while calmly reciting mystical verses."
+      },
+      "extendedBiography": "Shihab al-Din Yahya ibn Habash al-Suhrawardi—known as Shaykh al-Ishraq and historically distinct from Baghdad's Sufi master Abu Hafs ʿUmar al-Suhrawardi—was born in Suhraward in northwestern Iran in 1154. After studying philosophy under Majd al-Din al-Jili in Maragha and Zahir al-Din al-Qari in Isfahan, he wandered as an ascetic across Anatolia and Syria before reaching Aleppo in 1183.\n\nSupported by Ayyubid prince al-Malik al-Zahir Ghazi, he authored Hikmat al-Ishraq, major Arabic philosophical treatises, and symbolic Persian recitals, interpreting reality as gradations of self-luminous being issuing from the Light of Lights. Denounced by Aleppo's jurists over political influence and prophetology, he was executed on Salah al-Din's order in 1191.",
+      "historicalControversies": "Aleppo's jurists charged Suhrawardi with claiming ongoing possibility of prophetic or quasi-prophetic divine inspiration, asserting divine omnipotence could create another prophet, and exercising dangerous esoteric sway over the young Ayyubid ruler al-Malik al-Zahir during the Third Crusade crisis, prompting Salah al-Din to demand his execution.",
+      "majorTeachings": [
+        "Reality consists of gradational intensities of immaterial, self-manifesting light emanating from the Light of Lights (Nur al-Anwar).",
+        "True cognition rests fundamentally on unmediated knowledge by presence (al-ʿilm al-huduri) prior to mental representation.",
+        "Visionary experiences, eschatological forms, and prophetic auditions occur objectively within the autonomous imaginal realm (ʿalam al-mithal)."
+      ],
+      "manuscriptsTextualHeritage": "Suhrawardi's corpus of roughly fifty Arabic and Persian works survives in early thirteenth-century manuscripts copied in Anatolia, Syria, and Iran; critical editions were pioneered by Henry Corbin, Seyyed Hossein Nasr, and Najafquli Habibi (Oeuvres philosophiques et mystiques, 4 vols.), with John Walbridge and Hossein Ziai editing and translating Hikmat al-Ishraq.",
+      "philosophicalContributions": [
+        "Critique of Peripatetic essentialist definition (hadd) and hylomorphism, replacing substance-accident ontology with a continuum of light and darkness.",
+        "Systematic integration of Platonic Ideas, Hermes/Agathodaimon, ancient Persian wisdom motifs (khwarrah/xvarənah), and Sufi asceticism (Bayazid, Hallaj, Sahl al-Tustari) into a unified perennial wisdom (al-hikma al-ʿatiqa)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Shihāb al-Dīn Yaḥyā al-Suhrawardī, Oeuvres philosophiques et mystiques (Majmūʿa-yi Muṣannafāt-i Shaykh-i Ishrāq), ed. Henry Corbin, Seyyed Hossein Nasr, and Najafqulī Ḥabībī, 4 vols. (Tehran, 1976–2001).",
+          "note": "Standard four-volume critical edition of his Arabic treatises and Persian recitals.",
+          "sourceType": "Critical Edition of Primary Corpus"
+        },
+        {
+          "citation": "Suhrawardī, The Philosophy of Illumination (Ḥikmat al-Ishrāq), ed. and trans. John Walbridge and Hossein Ziai (Provo: Brigham Young University Press, 1999).",
+          "note": "Bilingual critical Arabic text and academic English translation.",
+          "sourceType": "Bilingual Critical Edition"
+        },
+        {
+          "citation": "Shams al-Dīn Muḥammad al-Shahrazūrī, Nuzhat al-Arwāḥ wa Rawḍat al-Afrāḥ, ed. Khurshīd Aḥmad (Hyderabad, 1976).",
+          "note": "Primary thirteenth-century Ishraqi biographical account and bibliography of Suhrawardi.",
+          "sourceType": "Classical Philosophical Biography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hossein Ziai",
+          "publication": "Scholars Press / Brown Judaic Studies",
+          "title": "Knowledge and Illumination: A Study of Suhrawardī's Ḥikmat al-Ishrāq",
+          "year": "1990"
+        },
+        {
+          "author": "John Walbridge",
+          "publication": "SUNY Press",
+          "title": "The Leaven of the Ancients: Suhrawardī and the Heritage of the Greeks",
+          "year": "2000"
+        },
+        {
+          "author": "Henry Corbin",
+          "publication": "Gallimard (En Islam iranien, Vol. II: Sohrawardî et les Platoniciens de Perse)",
+          "title": "En Islam iranien: Aspects spirituels et philosophiques, Tome II",
+          "year": "1971"
+        }
+      ],
+      "spiritualPractices": [
+        "Forty-day ascetic retreat (arbaʿin), prolonged fasting, and sensory withdrawal required in Hikmat al-Ishraq before reading its esoteric doctrine.",
+        "Liturgical solar and luminous invocations (Waridat wa Taqdisat) orienting the soul toward the angelic hierarchy of lights."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historical Biographical Notice (Shahrazuri & Ibn Abi Usaybiʿa)",
+          "name": "Majd al-Din al-Jili",
+          "relationship": "Master of logic and Peripatetic philosophy in Maragha (also teacher of Fakhr al-Din al-Razi)",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical Biographical Notice (Shahrazuri, Nuzhat al-Arwah)",
+          "name": "Fakhr al-Din al-Mardini",
+          "relationship": "Philosophical mentor and companion in Anatolia/Diyarbakir who recognized his genius and warned of his boldness",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Suhrawardi's dual sapiential genealogy: Hermes -> Plato -> Dhu al-Nun al-Misri & Sahl al-Tustari (Mediterranean line) converging with Kay Khusraw -> Bayazid Bastami & Hallaj (Persian line) -> Shihab al-Din Yahya al-Suhrawardi -> Shahrazuri & Qutb al-Din Shirazi.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Ishraqiyya (Illuminationist Wisdom Lineage)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Shaykh al-Ishrāq / al-Shaykh al-Maqtūl",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the Illuminationist philosophical-mystical school (distinct from the Suhrawardiyya Sufi order of Abu Hafs ʿUmar al-Suhrawardi).",
+        "isDisputed": false,
+        "role": "Eponymous Founder of Hikmat al-Ishraq",
+        "slug": "ishraqiyya-hikmat"
+      }
+    ],
+    "name": "Shihab al-Din Yahya al-Suhrawardi (Shaykh al-Ishraq)",
+    "originalScriptName": "شهاب‌الدین یحیی سهروردی (شیخ اشراق)",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Hikmat al-Ishraq (Philosophy of Illumination)",
+      "Kitab al-Talwihat (Book of Intimations)",
+      "Kitab al-Mashariʿ wa al-Mutarahat",
+      "ʿAql-i Surkh (The Red Intellect, Persian recital)"
+    ],
+    "regionSlug": "hamadan-rayy",
+    "residenceCenters": [
+      "Suhraward",
+      "Maragha",
+      "Isfahan",
+      "Diyarbakir / Anatolia",
+      "Aleppo"
+    ],
+    "shortSummary": "Iranian founder of Illuminationist philosophy (Hikmat al-Ishraq), uniting discursive reason with direct visionary gnosis.",
+    "slug": "suhrawardi-al-maqtul",
+    "teachingCenters": [
+      "Aleppo"
+    ],
+    "themes": [
+      "ishraqi-illuminationism",
+      "philosophy-mystical-thought",
+      "ontology-metaphysics",
+      "sufi-epistemology",
+      "cosmology"
+    ],
+    "transmissionNotes": [
+      "Studied logic and philosophy in Maragha with Majd al-Din al-Jili alongside Fakhr al-Din Razi.",
+      "His corpus was systematized by Shams al-Din Shahrazuri and Qutb al-Din Shirazi."
+    ],
+    "transmissionRoleLabel": "Founder of Illuminationist Philosophy (Ḥikmat al-Ishrāq)",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Jamāl al-Dīn Abū Muḥammad Ilyās ibn Yūsuf ibn Zakī Niẓāmī",
+      "Ḥakīm Niẓāmī Ganjawī",
+      "Nizami of Ganja"
+    ],
+    "archiveId": "SSC-MPA-0207",
+    "biography": "Living in Ganja outside royal courts, Nizami Ganjavi composed the five masnavis of the Khamsa, transforming Persian narrative romance into a profound mirror of ascetic ethics and spiritual refinement.",
+    "birthPlace": "Ganja, Arran (modern Azerbaijan)",
+    "birthYear": 1141,
+    "birthYearApprox": true,
+    "burialLocation": "Ganja, Azerbaijan",
+    "chronologyNote": null,
+    "civilizationalImpacts": [
+      "Established the Khamsa pentad paradigm imitated by Amir Khusraw, Jami, and Navaʾi across Islamicate Asia.",
+      "Codified the Majnun archetype as a supreme emblem of ego-annihilating love in Sufi poetry and miniature art."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1209,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Ascetic discipline of the heart (khalwat-i dil)",
+      "Transmutation of human passion into spiritual love",
+      "Ethical kingship, justice, and cosmic harmony",
+      "Microcosmic symbolism in Haft Paykar allegory"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Securely Attested",
+          "genre": "Didactic Ethico-Mystical Masnavi",
+          "note": "First poem of the Khamsa (c. 1166 or 1176), dedicated to Mengujekid ruler Fakhr al-Din Bahramshah of Erzincan; structured into twenty discourses inspired by Sanaʾi's Hadiqa, opening with forty-day nocturnal heart-vigils.",
+          "originalTitle": "مخزن الأسرار",
+          "title": "Makhzan al-Asrār (Treasury of Mysteries)"
+        },
+        {
+          "attributionStatus": "Securely Attested",
+          "genre": "Mystical-Romantic Narrative Masnavi",
+          "note": "Composed in 1188 for Shirvanshah Akhsitan I; elevates the Bedouin legend of Qays/Majnun into an enduring allegory of self-effacing longing and inner contemplation.",
+          "originalTitle": "لیلی و مجنون",
+          "title": "Laylī o Majnūn"
+        },
+        {
+          "attributionStatus": "Securely Attested",
+          "genre": "Cosmological-Allegorical Masnavi",
+          "note": "Completed in 1197 for Ahmadili ruler ʿAlaʾ al-Din Korpe Arslan of Maragha; weaves seven planetary domes, colors, and tales tracing Bahram Gur's evolution from sensual rule to just cosmic wisdom.",
+          "originalTitle": "هفت پیکر",
+          "title": "Haft Paykar (The Seven Beauties)"
+        }
+      ],
+      "civilizationalInfluence": "Nizami's Panj Ganj (Khamsa)—comprising Makhzan al-Asrar, Khusraw o Shirin, Layli o Majnun, Haft Paykar, and Iskandarnama—inspired hundreds of poetic responses (naziras) across Persian, Chaghatay Turkic, Ottoman Turkish, Urdu, and Punjabi literature, notably by Amir Khusraw Dihlawi, ʿAbd al-Rahman Jami, ʿAli-Shir Navaʾi, and Fuzuli.",
+      "contemporaryRelevance": "Studied globally across comparative literature, Islamic art history, ethics, and Sufi aesthetics for his subtle psychological portraiture, elevation of female wisdom figures (Shirin, Nushaba, Fitna), and cosmological symbolism.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate whether Nizami was formally affiliated with an early Akhi/Futuwwa brotherhood or proto-order in Ganja; while later hagiographies portray him as an initiated Sufi shaykh, modern philologists emphasize his self-presentation as a devout, ascetic hakim (sage-poet) deeply steeped in Sufi retreats without institutional khanaqah leadership.",
+        "historicalEvidence": "Nearly all reliable biographical data derive from autobiographical passages, eulogies of his beloved Kipchak wife Afaq, counsels to his son Muhammad, and royal dedications embedded within the five dated masnavis composed in Ganja between the 1170s and early 1200s.",
+        "philosophicalCommentary": "In Iskandarnama (Sharafnama and Iqbalnama), Nizami portrays Alexander's progression from world-conqueror to philosopher-king conversing with Greek sages and ultimately to prophet-like spiritual seeker.",
+        "traditionalNarrative": "Timurid and Safavid tazkiras (such as Dawlatshah Samarqandi and Jami's Nafahat/Baharistan) recount miraculous anecdotes of rulers visiting Nizami's modest cell in Ganja and link him spiritually to Akhi Faraj Zanjani's circle."
+      },
+      "extendedBiography": "Jamal al-Din Abu Muhammad Ilyas ibn Yusuf Nizami was born around 1141 in Ganja in Arran, where he resided throughout his life while dedicating epics to Eldiguzid, Mengujekid, and Shirvanshah rulers without entering court service. Steeped in Quranic sciences, astronomy, philosophy, and Arabic-Persian literature, he maintained an independent life of ascetic piety and solitary vigil.\n\nAcross the five masnavis collected as the Panj Ganj or Khamsa—Makhzan al-Asrar (modeled on Sanaʾi's Hadiqa), Khusraw o Shirin, Layli o Majnun, Haft Paykar, and Iskandarnama—Nizami fused narrative artistry with ethical counsel, cosmological symbolism, and inner purification. Dying in Ganja around 1209, he decisively shaped Persianate Sufi romance from Anatolia to South Asia.",
+      "historicalControversies": "Living in frontier Arran amid Georgian-Seljuq border warfare and regional court rivalries, Nizami steadfastly declined invitations to join princely drinking assemblies, critiquing royal tyranny and greed within the very epics dedicated to regional monarchs.",
+      "majorTeachings": [
+        "Nocturnal seclusion of the spiritual heart (khalwat-i dil) unlocks prophetic wisdom and poetic inspiration beyond bookish learning.",
+        "Chaste, disciplined human love (as exemplified by Shirin's pedagogy and Majnun's detachment) refines the ego toward spiritual transcendence.",
+        "Just rulership mirrors microcosmic harmony when passion and wrath are governed by intellect and compassion for the oppressed."
+      ],
+      "manuscriptsTextualHeritage": "The Khamsa became one of the most copied and lavishly illustrated manuscript corpora in Islamic civilization from the fourteenth century onward; critical textual scholarship was established by Wahid Dastgirdi (Tehran, 1934–1939), Hellmut Ritter and Jan Rypka (Haft Paykar), and Bertels's Moscow academy editions.",
+      "philosophicalContributions": [
+        "Integration of Ptolemaic-Islamic cosmology, color symbolism, and ethical psychology into narrative architecture in Haft Paykar.",
+        "Synthesis of Greek philosophical inquiry (Aristotle, Plato, Socrates, Apollonius) and Islamic prophetic wisdom in the Iqbalnama section of Iskandarnama."
+      ],
+      "primarySources": [
+        {
+          "citation": "Niẓāmī Ganjawī, Kulliyyāt-i Khamsa-yi Ḥakīm Niẓāmī Ganjawī, ed. Waḥīd Dastgirdī, 7 vols. (Tehran, 1934–1939); Moscow critical editions ed. E.E. Bertels et al. (1947–1962).",
+          "note": "Foundational critical editions of the five masnavis and surviving lyric fragments.",
+          "sourceType": "Critical Editions of Primary Corpus"
+        },
+        {
+          "citation": "Niẓāmī Ganjawī, Haft Paykar, ed. Hellmut Ritter and Jan Rypka (Prague/Istanbul, 1934); trans. Julie Scott Meisami, The Haft Paykar: A Medieval Persian Romance (Oxford University Press, 1995).",
+          "note": "Critical edition and scholarly English translation of Haft Paykar.",
+          "sourceType": "Critical Edition & Translation"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Julie Scott Meisami",
+          "publication": "Princeton University Press",
+          "title": "Medieval Persian Court Poetry",
+          "year": "1987"
+        },
+        {
+          "author": "Kamran Talattof & Jerome W. Clinton (eds.)",
+          "publication": "Palgrave / St. Martin's Press",
+          "title": "The Poetry of Nizami Ganjavi: Knowledge, Love, and Rhetoric",
+          "year": "2000"
+        },
+        {
+          "author": "Peter J. Chelkowski",
+          "publication": "New York University Press",
+          "title": "Mirror of the Invisible World: Tales from the Khamseh of Nizami",
+          "year": "1975"
+        }
+      ],
+      "spiritualPractices": [
+        "Nocturnal forty-day contemplative retreats (khalwat / arbaʿin) vividly described in the opening discourses of Makhzan al-Asrar.",
+        "Strict abstention from wine, courtly sycophancy, and unlawful sustenance in pursuit of inner moral rectitude."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Explicit Literary Homage in Makhzan al-Asrar",
+          "name": "Hakim Sanaʾi Ghaznavi",
+          "relationship": "Poetic and homiletic predecessor emulated and surpassed in Makhzan al-Asrar",
+          "slug": "sanai-ghaznavi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hakim Sanaʾi (Hadiqat al-Haqiqa) -> Nizami Ganjavi (Makhzan al-Asrar & Khamsa) -> Amir Khusraw Dihlawi & ʿAbd al-Rahman Jami (Persianate Sufi Khamsa tradition).",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Persianate Ethico-Mystical Khamsa Tradition"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Ḥakīm-i Ganja / Jamāl al-Dīn",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Ascetic sage-poet of Ganja whose Makhzan al-Asrar and romances shaped Sufi poetic allegory across Islamicate civilization.",
+        "isDisputed": false,
+        "role": "Master of Contemplative Persian Romance",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Nizami Ganjavi",
+    "originalScriptName": "نظامی گنجوی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Makhzan al-Asrar (Treasury of Mysteries)",
+      "Layli o Majnun (Persian Masnavi)",
+      "Haft Paykar (Seven Beauties)",
+      "Iskandarnama (Book of Alexander)"
+    ],
+    "regionSlug": "tabriz-ardabil",
+    "residenceCenters": [
+      "Ganja"
+    ],
+    "shortSummary": "Master poet of Ganja whose Persian Khamsa fused courtly romance with ascetic ethics, soul-refinement, and contemplative allegory.",
+    "slug": "nizami-ganjavi",
+    "teachingCenters": [
+      "Ganja"
+    ],
+    "themes": [
+      "poetry-artistic-expression",
+      "divine-love-devotion",
+      "asceticism-renunciation",
+      "khalwah-spiritual-retreat"
+    ],
+    "transmissionNotes": [
+      "Modeled his inaugural masnavi Makhzan al-Asrar upon Hakim Sanaʾi's Hadiqat al-Haqiqa.",
+      "Revered in medieval tabaqat as an ascetic sage practicing solitary forty-day retreats."
+    ],
+    "transmissionRoleLabel": "Master of the Persian Khamsa & Contemplative Romance",
+    "verificationStatus": "verified"
+  }
+]

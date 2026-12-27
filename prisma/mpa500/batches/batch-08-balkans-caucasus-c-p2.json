@@ -1,0 +1,1181 @@
+[
+  {
+    "alternateNames": [
+      "Bâlî Efendi of Sofia",
+      "Molla Bâlî Efendi Usturumcavî",
+      "Shaykh Bali al-Sufawi"
+    ],
+    "archiveId": "SSC-MPA-0402",
+    "biography": "Born in Strumica and established in Sofia, Sofyalı Bâlî Efendi expanded the Khalwatiyya across the Balkans while authoring major Akbarian commentaries and legal-ethical epistles.",
+    "birthPlace": "Strumica (present-day North Macedonia)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Knyazhevo (Salihiyye), Sofia, Bulgaria",
+    "chronologyNote": "Birth year unrecorded in Ottoman tabaqat; died in 960 AH / 1553 CE near Sofia.",
+    "civilizationalImpacts": [
+      "Established the Knyazhevo Khalwati tekke near Sofia as a major center of Balkan Islamic learning and charity.",
+      "Defended cash waqf endowments in Ottoman jurisprudence, supporting urban welfare institutions in Rumelia.",
+      "Integrated Ibn ʿArabi's metaphysics into mainstream sixteenth-century Ottoman Sunni scholarly culture."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1553,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Seven stages of the soul (atwar-i sab'a)",
+      "Akbarian ontology of divine names",
+      "Harmony of Sunni jurisprudence and Sufi gnosis",
+      "Legitimacy of charitable cash endowments (waqf)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Metaphysical Commentary",
+          "note": "Widely copied Ottoman-era Arabic commentary elucidating Ibn ʿArabi's doctrine of sainthood and divine manifestation.",
+          "originalTitle": "شرح فصوص الحكم",
+          "title": "Sharh Fusus al-Hikam"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Spiritual Psychology Treatise",
+          "note": "Ottoman Turkish manual mapping the purification of the soul across seven ascending spiritual stations.",
+          "originalTitle": "رساله اطوار سبعه",
+          "title": "Risâle-i Etvâr-ı Sebʿa"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Juridical-Ethical Epistles",
+          "note": "Letters to Çivizâde, Rüstem Pasha, and Sultan Süleyman I defending cash waqfs and Sunni public order.",
+          "originalTitle": "رسائل بالى افندى في الوقف النقود",
+          "title": "Epistles on Cash Waqfs (Risâle fî Vakfi'n-Nukûd)"
+        }
+      ],
+      "civilizationalInfluence": "Sofyalı Bâlî Efendi anchored the Cemâliyye-Khalwatiyya across Bulgaria, Macedonia, and Thrace while bridging provincial Rumelian dervish lodges and the Ottoman imperial center. His robust defense of cash endowments helped preserve credit-funded mosques, soup kitchens, and schools throughout the Ottoman Balkans, and his Fusus commentary legitimized Akbarian metaphysics within orthodox Hanafi-Maturidi madrasa circles.",
+      "contemporaryRelevance": "Studied today in Ottoman legal history, Balkan Islamic studies, and Akbarian philosophy for demonstrating how Sufi metaphysics, philanthropic waqf economics, and Sunni jurisprudence reinforced one another in early modern southeastern Europe.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Biographical Tabaqat Consensus",
+          "name": "Filibeli Muslihuddin Nûreddinzâde (d. 1574)",
+          "relationship": "Principal Khalwati deputy who spread the lineage from Plovdiv and Sofia to Istanbul",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Tabaqat Consensus",
+          "name": "Kurt Mehmed Efendi (d. 1588)",
+          "relationship": "Successor at the Sofia lodge and author of mystical commentaries",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians debate the extent to which Bâlî Efendi's letters to Sultan Süleyman I advocating suppression of Dobruja and Deliorman heterodox groups reflected accurate theological observation versus sixteenth-century Ottoman confessionalization politics.",
+        "historicalEvidence": "Attested in contemporary Ottoman chancery correspondence, waqf registers for Salihiyye (Knyazhevo), extant dated manuscripts of his Arabic and Turkish works in Istanbul and Sofia libraries, and Taşköprüzâde's sixteenth-century biographical dictionary.",
+        "philosophicalCommentary": "His Fusus commentary interprets Ibn ʿArabi's ontology in strict consonance with prophetic law, framing metaphysical unity as a safeguard rather than an alternative to Shariʿa observance.",
+        "traditionalNarrative": "Balkan Sufi memory venerates Bâlî Efendi as the patron saint of Sofia whose prayers protected travelers crossing Mount Vitosha and whose tomb in Knyazhevo remained a shared site of reverence across centuries."
+      },
+      "extendedBiography": "Born in Strumica, Sofyalı Bâlî Efendi studied jurisprudence and theology in Sofia and Istanbul, where he entered the Cemâliyye branch of the Khalwatiyya under Kasım Çelebi. Returning to Rumelia, he founded a prominent khanaqah at Salihiyye (modern Knyazhevo) near Sofia. Through senior deputies such as Filibeli Nûreddinzâde, his circle established Khalwati lodges across the central Balkans and forged enduring ties with the Ottoman court.\n\nIntegrating Akbarian metaphysics with Sunni orthopraxy, Bâlî Efendi authored a respected Arabic commentary on Ibn ʿArabi's Fusus al-Hikam and a Turkish treatise on the soul's seven stages. He also advised Sultan Süleyman I, defending charitable cash waqfs against juristic critics and cautioning against antinomian movements in Rumelia.",
+      "historicalControversies": "Engaged in two major sixteenth-century Ottoman debates: first, his polemical defense of interest-bearing charitable cash waqfs against Chief Mufti Çivizâde Muhyiddin Mehmed Efendi; second, his stern epistles urging Ottoman authorities to curb antinomian Bedreddînî and Melâmî-Hamzavî tendencies in the Balkans.",
+      "majorTeachings": [
+        "Progressive purification of the nafs through seven spiritual stages culminating in the purified self (nafs-i safiyya)",
+        "Inseparability of outward Hanafi juristic observance from inward Akbarian gnosis",
+        "Moral obligation of scholars and Sufis to sustain communal welfare institutions and social order"
+      ],
+      "manuscriptsTextualHeritage": "Numerous sixteenth- and seventeenth-century manuscripts of Sharh Fusus al-Hikam (printed in Istanbul in 1309 AH / 1891 CE), Risâle-i Etvâr-ı Sebʿa, Risâle-i Kazâ ve Kader, and his cash-waqf letters survive in the Süleymaniye Library (Istanbul) and the SS. Cyril and Methodius National Library (Sofia).",
+      "philosophicalContributions": [
+        "Articulated a Shariʿa-compliant Ottoman synthesis of Ibn ʿArabi's metaphysics of divine names and cosmic manifestation",
+        "Developed a juristic-ethical argument grounding flexible philanthropic endowments in public welfare (maslaha) and customary practice"
+      ],
+      "primarySources": [
+        {
+          "citation": "Taşköprüzâde Ahmed Efendi, al-Shaqāʾiq al-Nuʿmāniyya fī ʿUlamāʾ al-Dawla al-ʿUthmāniyya (16th-century Ottoman biographical dictionary)",
+          "note": "Provides near-contemporary biographical notice of his training, Sofia lodge, and scholarly standing.",
+          "sourceType": "Biographical Tabaqat"
+        },
+        {
+          "citation": "Nevʿîzâde Atâî, Hadâʾiku'l-Hakâʾik fî Tekmileti'ş-Şakâʾik (Istanbul, 17th century)",
+          "note": "Details his disciples, court correspondence, and death in 960 AH / 1553 CE.",
+          "sourceType": "Biographical Tabaqat"
+        },
+        {
+          "citation": "Sofyalı Bâlî Efendi, Sharh Fusūs al-Hikam (Istanbul print, 1309 AH; multiple Süleymaniye MSS)",
+          "note": "Primary textual witness to his Akbarian metaphysics.",
+          "sourceType": "Authored Manuscript & Printed Edition"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Nathalie Clayer",
+          "publication": "Istanbul: Éditions Isis",
+          "title": "Mystiques, État et société: Les Halvetis dans l'aire balkanique de la fin du XVe siècle à nos jours",
+          "year": "1994"
+        },
+        {
+          "author": "Mustafa Kara",
+          "publication": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi, vol. 5",
+          "title": "Bâlî Efendi, Sofyalı",
+          "year": "1992"
+        },
+        {
+          "author": "Jon E. Mandaville",
+          "publication": "International Journal of Middle East Studies 10/3",
+          "title": "Usurious Piety: The Cash Waqf Controversy in the Ottoman Empire",
+          "year": "1979"
+        }
+      ],
+      "spiritualPractices": [
+        "Graduated vocal invocation of the seven divine names corresponding to the seven stages of the soul",
+        "Periodic forty-day cellular retreat (khalwa) paired with dream interpretation under the shaykh's supervision"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical Tabaqat Consensus",
+          "name": "Kasım Çelebi (d. 1519/1520)",
+          "relationship": "Initiating Khalwati master in Istanbul and successor to Çelebi Halîfe Cemâleddin Aksarâyî",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Çelebi Halîfe Cemâleddin Aksarâyî -> Kasım Çelebi -> Sofyalı Bâlî Efendi -> Filibeli Muslihuddin Nûreddinzâde",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Cemâliyye-Khalwatiyya Balkan Chain"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Kutbü'l-Ârifîn Sofyalı Şeyh Bâlî Efendi",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal Balkan consolidator of the Cemâliyye branch of the Khalwatiyya centered in Sofia.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "khalwatiyya"
+      },
+      {
+        "affiliationNote": "Author of a widely studied Arabic commentary on Ibn ʿArabi's Fusus al-Hikam.",
+        "isDisputed": false,
+        "role": "Philosophical Commentator",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Sofyalı Bâlî Efendi",
+    "originalScriptName": "صوفيه‌لى بالى افندى",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Sharh Fusus al-Hikam (Arabic commentary on Ibn ʿArabi)",
+      "Risale-i Etvar-ı Seb'a (Treatise on the Seven Stages)",
+      "Taşköprüzâde, al-Shaqa'iq al-Nu'maniyya"
+    ],
+    "regionSlug": "balkans",
+    "residenceCenters": [
+      "Strumica",
+      "Istanbul",
+      "Sofia"
+    ],
+    "shortSummary": "Sixteenth-century Balkan Khalwati master, founder of the Sofia tekke, and Ottoman commentator on Ibn ʿArabi's Fusus al-Hikam.",
+    "slug": "bali-efendi-sofia",
+    "teachingCenters": [
+      "Sofia (Salihiyye / Knyazhevo)"
+    ],
+    "themes": [
+      "unity-of-being",
+      "spiritual-psychology",
+      "khalwah-spiritual-retreat",
+      "jurisprudence-fiqh",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Initiated in Istanbul by Kasım Çelebi within the Cemâliyye branch of the Khalwatiyya.",
+      "Trained Filibeli Nûreddinzâde, anchoring Khalwati networks across Bulgaria and Thrace."
+    ],
+    "transmissionRoleLabel": "Balkan Khalwati Master & Akbarian Jurist-Commentator",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abdullah Efendi el-Bosnevî",
+      "Şârihü'l-Fusûs Abdullah Bosnevî",
+      "ʿAbd Allāh Rūmī Bosnawī"
+    ],
+    "archiveId": "SSC-MPA-0403",
+    "biography": "Trained in Bosnia, Istanbul, and Bursa, ʿAbdullah Bosnevî became a premier Ottoman interpreter of Ibn ʿArabi, authoring landmark Turkish and Arabic commentaries in Konya.",
+    "birthPlace": "Bosnia (exact town unrecorded in early registers)",
+    "birthYear": 1584,
+    "birthYearApprox": false,
+    "burialLocation": "Beside the Shrine of Sadr al-Din al-Qunawi, Konya, Turkey",
+    "chronologyNote": "Born 992 AH / 1584 CE in Bosnia; died 1054 AH / 1644 CE in Konya.",
+    "civilizationalImpacts": [
+      "Authored the most influential Ottoman Turkish commentary on Fusus al-Hikam, earning the title Sarihu'l-Fusus.",
+      "Transmitted Akbarian philosophical Sufism between Bosnia, Anatolia, Syria, and Egypt in both Arabic and Turkish."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1644,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Gradations of existence (maratib al-wujud)",
+      "Muhammadan Reality and universal sainthood",
+      "Unity of being (wahdat al-wujud) hermeneutics",
+      "Melami inwardness without institutional ostentation"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Metaphysical Commentary",
+          "note": "Monumental Ottoman Turkish commentary on Ibn ʿArabi's Fusus al-Hikam preceded by a twelve-chapter ontological introduction.",
+          "originalTitle": "تجليات عرائس النصوص في منصات حكم الفصوص",
+          "title": "Tecelliyât-ı Arâisü'n-Nusûs fî Manassâti Hikemi'l-Fusûs"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Metaphysical Treatise",
+          "note": "Expanded Arabic translation of the twelve-chapter metaphysical introduction to his Fusus commentary.",
+          "originalTitle": "مفتاح الغيب والوجود (مقدمة شرح الفصوص بالعربية)",
+          "title": "Sharh Muqaddimat al-Fusūs (Arabic Ontological Prolegomenon)"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Esoteric Exegesis & Metaphysics",
+          "note": "Arabic treatise on spiritual unveiling and divine proximity inspired by Quranic theophany at Sinai.",
+          "originalTitle": "كتاب خلع النعلين في الوصول إلى حضرة الجمعين",
+          "title": "Kitāb Khalʿ al-Naʿlayn fī al-Wusūl ilā Hadrat al-Jamʿayn"
+        }
+      ],
+      "civilizationalInfluence": "Known throughout Ottoman lands simply as Şârihü'l-Fusûs ('Commentator of the Fusus'), ʿAbdullah Bosnevî elevated Ottoman Turkish into a sophisticated vehicle for technical Akbarian metaphysics while writing equally fluent Arabic treatises read in Damascus, Cairo, and the Haramayn. His synthesis of Qunawi's ontological rigor with Bayrami-Melami inwardness shaped Bosnian, Anatolian, and Arab Akbarian scholarship down to the twentieth century.",
+      "contemporaryRelevance": "Central to contemporary academic study of post-classical Islamic philosophy and Ottoman intellectual history, showing the sustained vitality and conceptual precision of the Akbarian school in the seventeenth century.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Manuscript & Biographical Attestation",
+          "name": "Konya and Bursa Akbarian Reading Circles",
+          "relationship": "Auditors and copyists who transmitted his Fusus lectures without formal tekke succession in keeping with Melami custom",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Unlike later antinomian branches of the Hamzavî-Melâmîs accused of neglecting ritual obligations, Bosnevî's extant corpus consistently upholds strict observance of the Shariʿa alongside radical metaphysical unity.",
+        "historicalEvidence": "Extensively documented by his near-contemporary Kâtip Çelebi, by his preserved tombstone inscription and burial record beside Sadr al-Din al-Qunawi in Konya, and by dozens of autograph and seventeenth-century manuscripts across Istanbul and Sarajevo collections.",
+        "philosophicalCommentary": "His twelve-chapter prolegomenon systematizes the Qunawi-Jandi-Qaysari commentary tradition around the five divine presences (al-hadarat al-ilahiya al-khams) and the mediating station of the Perfect Human.",
+        "traditionalNarrative": "Ottoman biographical lore recounts that Bosnevî requested burial strictly beside Sadr al-Din al-Qunawi in Konya out of spiritual kinship with Ibn ʿArabi's foremost direct heir."
+      },
+      "extendedBiography": "Born in Bosnia in 1584, ʿAbdullah Bosnevî pursued advanced scholarship in Istanbul and Bursa, where Shaykh Hasan Kabâdûz initiated him into the Bayrami-Melami path. Combining Melami inwardness with rigorous textual study, he traveled through Cairo, Mecca, and Damascus—residing near Ibn ʿArabi's shrine—before making Konya his permanent home.\n\nHonored across Ottoman scholarly circles as Şârihü'l-Fusûs, Bosnevî authored a monumental Turkish commentary on Ibn ʿArabi's Fusus al-Hikam prefaced by a systematic twelve-chapter introduction on ontology and sainthood, later adapted into Arabic. Author of dozens of metaphysical epistles, he died in 1644 and was buried beside Sadr al-Din al-Qunawi.",
+      "historicalControversies": "Writing during the height of the Kadızâdeli puritanical movement in seventeenth-century Ottoman cities, Bosnevî robustly defended Ibn ʿArabi's orthodoxy, the spiritual status of Pharaoh's faith debate within classical textual bounds, and the reality of post-prophetic sainthood against literalist detractors.",
+      "majorTeachings": [
+        "Systematic articulation of the gradations of Being (maratib al-wujud) from absolute non-manifestation to cosmic multiplicity",
+        "Centrality of the Muhammadan Reality as the ontological prism of divine self-disclosure and sainthood",
+        "Melami cultivation of sincere servanthood free of institutional rank, distinctive garb, or public acclaim"
+      ],
+      "manuscriptsTextualHeritage": "Over sixty Arabic and Ottoman Turkish treatises are preserved in the Süleymaniye, Beyazıt, Konya Yusuf Ağa, and Sarajevo Gazi Husrev-beg libraries; his Turkish Sharh-i Fusus was printed in Istanbul (Matbaa-i Âmire, 1290 AH / 1873 CE) and edited in modern Turkish academic editions.",
+      "philosophicalContributions": [
+        "Forged a precise Ottoman Turkish philosophical vocabulary capable of rendering Qunawi's and Qaysari's Arabic ontological terminology",
+        "Synthesized Bayrami-Melami experiential gnosis with the classical scholastic architecture of the Akbarian commentary tradition"
+      ],
+      "primarySources": [
+        {
+          "citation": "Kâtip Çelebi, Kashf al-Zunūn ʿan Asāmī al-Kutub wa-l-Funūn & Fezleke (17th century)",
+          "note": "Contemporary bibliographic and biographical attestation of Bosnevî's Fusus commentary and death in 1054 AH.",
+          "sourceType": "Bibliographical & Historical Chronicle"
+        },
+        {
+          "citation": "ʿAbdullah Bosnevî, Tecelliyât-ı Arâisü'n-Nusûs (Istanbul: Matbaa-i Âmire, 1290 AH; critical MSS in Süleymaniye)",
+          "note": "His magnum opus on Akbarian metaphysics.",
+          "sourceType": "Authored Text"
+        },
+        {
+          "citation": "Bursalı Mehmed Tâhir, Osmanlı Müellifleri, vol. 1 (Istanbul, 1333 AH)",
+          "note": "Catalogues Bosnevî's extensive corpus of over sixty metaphysical and exegetical treatises.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Džemal Ćehajić",
+          "publication": "Sarajevo: Orijentalni institut u Sarajevu",
+          "title": "Derviški redovi u jugoslovenskim zemljama sa posebnim osvrtom na Bosnu i Hercegovinu",
+          "year": "1986"
+        },
+        {
+          "author": "Abdullah Kartal",
+          "publication": "Istanbul: Marmara Üniversitesi İlahiyat Fakültesi Vakfı Yayınları",
+          "title": "Abdullah Bosnevî ve Merâtib-i Vücûd",
+          "year": "2003"
+        },
+        {
+          "author": "Mustafa Kara",
+          "publication": "Türkiye Diyanet Vakfı İslâm Ansiklopedisi, vol. 6",
+          "title": "Bosnevî, Abdullah",
+          "year": "1992"
+        }
+      ],
+      "spiritualPractices": [
+        "Intimate spiritual companionship (suhba) and silent heart contemplation characteristic of the Bayrami-Melami way",
+        "Contemplative textual meditation upon Quranic verses and Ibn ʿArabi's Fusus as mirrors of theophanic unveiling"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Biographical & Manuscript Attestation",
+          "name": "Shaykh Hasan Kabâdûz of Bursa (d. 1601)",
+          "relationship": "Initiating master in the Bayrami-Melami lineage in Bursa",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Hacı Bayram-ı Velî -> Ömer Dede Sikkînî -> Bünyâmin-i Ayâşî -> Pîr Ali Aksarâyî -> İsmâil Maʿşûkî -> Ahmed Sârbân -> Hasan Kabâdûz -> ʿAbdullah Bosnevî",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Bayramî-Melâmî Spiritual Chain"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Şârihü'l-Fusûs (Commentator of the Bezels of Wisdom)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Foremost seventeenth-century Ottoman Turkish and Arabic commentator on Ibn ʿArabi.",
+        "isDisputed": false,
+        "role": "Authoritative Commentator",
+        "slug": "akbariyya"
+      },
+      {
+        "affiliationNote": "Initiated in Bursa into the Melami branch descending from Hacı Bayram-ı Velî.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "bayramiyya"
+      },
+      {
+        "affiliationNote": "Adhered to the second-phase Ottoman Bayrami-Melami ethos eschewing formal tekke hierarchy.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "malamatiyya"
+      }
+    ],
+    "name": "ʿAbdullah Bosnevî (Şârihü'l-Fusûs)",
+    "originalScriptName": "عبد الله البوسنوي شارح الفصوص",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Tecelliyat-ı Araisü'n-Nusus (Turkish Fusus commentary)",
+      "Kitab Khal' al-Na'layn (Arabic metaphysical treatise)",
+      "Kâtip Çelebi, Kashf al-Zunun and Fezleke"
+    ],
+    "regionSlug": "balkans",
+    "residenceCenters": [
+      "Bosnia",
+      "Istanbul",
+      "Bursa",
+      "Cairo",
+      "Damascus",
+      "Konya"
+    ],
+    "shortSummary": "Bosnian Bayrami-Melami metaphysician renowned across the Ottoman world for his authoritative commentaries on Ibn ʿArabi's Fusus.",
+    "slug": "abdullah-bosnevi",
+    "teachingCenters": [
+      "Bursa",
+      "Damascus",
+      "Konya"
+    ],
+    "themes": [
+      "unity-of-being",
+      "ontology-metaphysics",
+      "al-insan-al-kamil",
+      "wilayah-sainthood",
+      "malamati-self-effacement"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Bayrami-Melami lineage in Bursa by Shaykh Hasan Kabâdûz.",
+      "Bridged Balkan Melami spirituality with the Qunawi Akbarian school in Konya."
+    ],
+    "transmissionRoleLabel": "Ottoman Akbarian Metaphysician & Bayrami-Melami Sage",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Hasan Kâimî Efendi",
+      "Šejh Hasan Kaimija Zrinović",
+      "Kâimî Baba Bosnevî"
+    ],
+    "archiveId": "SSC-MPA-0404",
+    "biography": "Shaykh of Sarajevo's Sinan Tekke, Hasan Kâimî Baba composed mystical poetry in Ottoman Turkish and Bosnian aljamiado and defended the urban poor during the 1682 famine before his exile to Zvornik.",
+    "birthPlace": "Sarajevo, Bosnia",
+    "birthYear": 1630,
+    "birthYearApprox": true,
+    "burialLocation": "Kula Grad Shrine (Turbe of Šejh Hasan Kaimija), Zvornik, Bosnia and Herzegovina",
+    "chronologyNote": "Born ca. 1625–1635 CE in Sarajevo; died 1103 AH / 1691 CE in Zvornik.",
+    "civilizationalImpacts": [
+      "Cultivated Bosnian aljamiado didactic verse alongside Ottoman Turkish mystical poetry in Sarajevo.",
+      "Embodied Sufi civic conscience by defending famine-stricken Sarajevo residents against grain hoarding in 1682."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1691,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Prophetic social ethics and solidarity with the poor",
+      "Vocal remembrance (dhikr-i jahri) and heart awakening",
+      "Vernacular moral instruction in Bosnian aljamiado"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Mystical Divan Poetry",
+          "note": "Collection of Ottoman Turkish ghazals, ilahis, and qasidas celebrating Qadiri devotion and spiritual poverty.",
+          "originalTitle": "ديوان قائمي",
+          "title": "Dîvân-ı Kâimî"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Esoteric Didactic Verse",
+          "note": "Long Ottoman Turkish qasidas drawing on letter symbolism (ilm-i cifr) and reflections on Ottoman frontier crises.",
+          "originalTitle": "واردات قائمي",
+          "title": "Vâridât-ı Kâimî"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Vernacular Aljamiado Poetry",
+          "note": "Didactic and moral poems written in the Bosnian language using Arabic script, including his famous counsel against tobacco.",
+          "originalTitle": "قصائد بوسنوي قائمي",
+          "title": "Bosnian Aljamiado Qasidas"
+        }
+      ],
+      "civilizationalInfluence": "Şeyh Hasan Kâimî Baba holds an enduring place in Bosnian cultural history both as a master of bilingual Ottoman-Bosnian Sufi verse and as an exemplar of spiritual solidarity with the oppressed. His shrine overlooking the Drina River at Kula Grad near Zvornik became one of Bosnia's premier annual Sufi and literary gathering centers (Dani Hasana Kaimije).",
+      "contemporaryRelevance": "Examined in Balkan literary and social history for his pioneering Bosnian aljamiado verse and for demonstrating the civic role of urban Sufi lodges in mediating socio-economic grievances in Ottoman cities.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Local Waqf & Tekke Tradition",
+          "name": "Sarajevo Sinan Tekke and Zvornik Qadiri Dervishes",
+          "relationship": "Initiates who preserved his Divan manuscripts and maintained ritual dhikr in Sarajevo and Zvornik",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate whether Kâimî personally led the 1682 assault on Sarajevo's courthouse or acted primarily as moral spokesman for hungry townspeople against wealthy grain speculators, though his resulting exile to Zvornik is historically certain.",
+        "historicalEvidence": "Attested in Bosnian waqf deeds (converting his Sarajevo house by the Ćumurija/Latinluk bridge into a tekke in 1664), multiple dated Sarajevo manuscripts of his Divan and Varidat, and Ottoman provincial chronicles of the 1682 Sarajevo unrest.",
+        "philosophicalCommentary": "His poetry blends Qadiri praise of ʿAbd al-Qadir al-Jilani with Khalwati purification of the soul and direct ethical admonition addressed to common artisans and villagers.",
+        "traditionalNarrative": "Bosnian hagiography credits Kâimî Baba with miraculous foresight in his Varidat poems and miraculous karamat during his crossing into exile at Zvornik."
+      },
+      "extendedBiography": "Born in Sarajevo around 1630, Hasan Kâimî studied in Sofia under the Khalwati scholar Muslihuddin Užičanin and also received Qadiri authorization. Returning to Sarajevo, he directed the prominent Haci Sinan Tekke and established his own lodge near the Latinluk bridge, emerging as a leading dual-lineage shaykh and bilingual poet.\n\nDuring Sarajevo's 1682 famine, Kâimî Baba defended impoverished residents protesting grain hoarding, leading authorities to exile him to Zvornik. He spent his final years guiding disciples and composing an Ottoman Turkish Divan, esoteric Varidat odes, and Bosnian aljamiado poems until his death in 1691, where his shrine at Kula Grad endures.",
+      "historicalControversies": "Exiled from Sarajevo to Zvornik by Ottoman provincial officials after siding with destitute townspeople during the 1682 bread and grain-hoarding riots; additionally, his esoteric Varidat verses employing cifr (on Venetian-Ottoman wars) drew scrutiny from cautious jurists while enjoying wide popular circulation.",
+      "majorTeachings": [
+        "Devotion to spiritual poverty (faqr) paired with active defense of social justice and fair treatment of the poor",
+        "Heart awakening through communal vocal dhikr and veneration of the Prophetic household and ʿAbd al-Qadir al-Jilani",
+        "Accessible moral discipline and temperance taught in the vernacular language of ordinary believers"
+      ],
+      "manuscriptsTextualHeritage": "Multiple seventeenth- through nineteenth-century manuscripts of Dîvân-ı Kâimî, Vâridât, and his Bosnian aljamiado poems are preserved in the Gazi Husrev-beg Library and Oriental Institute archives in Sarajevo, as well as libraries in Istanbul and Zagreb.",
+      "philosophicalContributions": [
+        "Adapted Ottoman Sufi poetic idioms into Slavic Bosnian aljamiado prosody to bridge learned tekke culture and popular piety",
+        "Articulated an engaged urban Sufi ethic linking inward spiritual uprightness (istiqama, echoed in his pen-name Kâimî) to public accountability"
+      ],
+      "primarySources": [
+        {
+          "citation": "Hasan Kâimî Baba, Dîvân-ı Kâimî & Vâridât (MSS in Gazi Husrev-beg Library, Sarajevo)",
+          "note": "Primary corpus of his Ottoman Turkish mystical and predictive poetry.",
+          "sourceType": "Authored Manuscript Corpus"
+        },
+        {
+          "citation": "Sarajevo Waqfiyya Charter of Şeyh Hasan Kâimî (dated 1074 AH / 1664 CE)",
+          "note": "Legal endowment deed establishing his Sarajevo family house beside the Miljacka River as a Sufi tekke.",
+          "sourceType": "Archival Waqf Document"
+        },
+        {
+          "citation": "Mula Mustafa Bašeskija & Sarajevo Mecmûa Chronicles (18th century, Sarajevo)",
+          "note": "Preserves local historical memory and manuscript transmissions of Kâimî's verses in Sarajevo.",
+          "sourceType": "Local Historical Chronicle & Anthology"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jasna Šamić",
+          "publication": "Paris: Éditions Recherche sur les Civilisations (ADPF)",
+          "title": "Dîvân de Kâ'imî: Vie et oeuvre d'un poète bosniaque du XVIIe siècle",
+          "year": "1986"
+        },
+        {
+          "author": "Džemal Ćehajić",
+          "publication": "Sarajevo: Orijentalni institut u Sarajevu",
+          "title": "Derviški redovi u jugoslovenskim zemljama sa posebnim osvrtom na Bosnu i Hercegovinu",
+          "year": "1986"
+        },
+        {
+          "author": "Alexandre Popovic",
+          "publication": "Istanbul: Éditions Isis",
+          "title": "Les derviches balkaniques hier et aujourd'hui",
+          "year": "1994"
+        }
+      ],
+      "spiritualPractices": [
+        "Communal Qadiri and Khalwati vocal dhikr circles (devrân and ilahi recitation) at Haci Sinan Tekke",
+        "Didactic recitation of Turkish and Bosnian devotional hymns for ethical formation of urban disciples"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Manuscript & Biographical Consensus",
+          "name": "Shaykh Muslihuddin Užičanin of Sofia (d. 1642)",
+          "relationship": "Bosnian-born Khalwati master and scholar under whom Kâimî studied in Sofia",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Muslihuddin Užičanin (Sofia Khalwati circle) & Ottoman Qadiri masters -> Şeyh Hasan Kâimî Baba -> Sarajevo Sinan Tekke & Zvornik Qadiri-Khalwati lodges",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Bosnian Qadiri-Khalwati Dual Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Şeyh Hasan Kâimî Baba Bosnevî",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Presided as Qadiri shaykh of Sarajevo's famed Haci Sinan Tekke and praised ʿAbd al-Qadir al-Jilani across his Divan.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "qadiriyya"
+      },
+      {
+        "affiliationNote": "Completed early spiritual and scholarly formation in Sofia under Khalwati master Muslihuddin Užičanin.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "khalwatiyya"
+      }
+    ],
+    "name": "Şeyh Hasan Kâimî Baba",
+    "originalScriptName": "شيخ حسن قائمي بابا",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Divan-ı Kâimî (Ottoman Turkish mystical poetry)",
+      "Varidat-ı Kâimî (Esoteric qasidas in Sarajevo MSS)",
+      "Bosnian aljamiado qasidas (Gazi Husrev-beg Library)"
+    ],
+    "regionSlug": "balkans",
+    "residenceCenters": [
+      "Sarajevo",
+      "Sofia",
+      "Zvornik"
+    ],
+    "shortSummary": "Seventeenth-century Bosnian Qadiri-Khalwati shaykh, Turkish and aljamiado poet, and defender of Sarajevo's urban poor.",
+    "slug": "hasan-kaimi-baba-sarajevo",
+    "teachingCenters": [
+      "Sarajevo",
+      "Zvornik"
+    ],
+    "themes": [
+      "poetry-artistic-expression",
+      "vernacular-mystical-literature",
+      "social-reform-justice",
+      "contemplation-dhikr",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Trained in Sofia under Khalwati master Muslihuddin Užičanin and led Sarajevo's Qadiriyya.",
+      "Directed Sarajevo's Haci Sinan Tekke and maintained an active lodge in exile at Zvornik."
+    ],
+    "transmissionRoleLabel": "Sarajevo Qadiri-Khalwati Shaykh & Aljamiado Poet",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Šejh Fevzija Mostarac",
+      "Fevzî-i Mostarî",
+      "Shaykh Fawzī al-Mustārī"
+    ],
+    "archiveId": "SSC-MPA-0405",
+    "biography": "Trained at Istanbul's Galata Mevlevihanesi, Şeyh Fevzî Mostarî taught Rumi's Mathnawi in Mostar and authored Bulbulistan (1739), Bosnia's landmark Persian mystical prose-and-verse classic.",
+    "birthPlace": "Blagaj near Mostar, Herzegovina",
+    "birthYear": 1675,
+    "birthYearApprox": true,
+    "burialLocation": "Mostar, Bosnia and Herzegovina",
+    "chronologyNote": "Born ca. 1670–1677 CE in Blagaj; completed Bülbülistân in 1152 AH / 1739 CE; died 1160 AH / 1747 CE in Mostar.",
+    "civilizationalImpacts": [
+      "Composed Bulbulistan (1739), the major classical Persian prose-and-verse work authored in Ottoman Bosnia.",
+      "Anchored Mevlevi literary culture and Rumi's Mathnawi pedagogy within Herzegovina's urban madrasa network."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1747,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Mevlevi aesthetics of divine love ('ishq)",
+      "Moral pedagogy through allegorical storytelling",
+      "Transience of worldly power and spiritual contentment"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Persian Mystical Didactic Prose & Verse",
+          "note": "Completed in 1739 in six chapters modeled on Saʿdi's Gulistan and Jami's Baharistan, blending Sufi parables and ethical wisdom.",
+          "originalTitle": "بلبلستان",
+          "title": "Bülbülistân"
+        },
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Lyrical Mystical Poetry",
+          "note": "Approximately twenty extant ghazals and chronograms in Ottoman Turkish and Persian preserved in Bosnian mecmuas.",
+          "originalTitle": "اشعار وغزليات فوزي موستاري",
+          "title": "Ottoman Turkish and Persian Ghazals"
+        }
+      ],
+      "civilizationalInfluence": "Şeyh Fevzî Mostarî exemplifies the remarkable western reach of the Persianate-Mevlevi cosmopolis into the Adriatic hinterland. By composing Bülbülistân in Mostar while presiding over Mathnawi instruction, he cultivated refined trilingual (Arabic, Persian, Ottoman Turkish) humanistic learning in eighteenth-century Herzegovina during an era of intense frontier warfare.",
+      "contemporaryRelevance": "Celebrated in comparative Persianate and Balkan studies as proof of Bosnia's active creative participation in classical Persian mystical literature, and studied for his reflections on resilience after the 1737 Battle of Banja Luka.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Local Biographical & Manuscript Record",
+          "name": "Mostar Mathnawi Circle & Madrasa Students",
+          "relationship": "Herzegovinian scholars and dervishes who copied Bülbülistân and attended his Mathnawi lectures in Mostar and Blagaj",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Earlier twentieth-century sketches debated whether Fevzî led an independent Mevlevihane building in Mostar or taught Mevlevi liturgy within existing Blagaj/Mostar zawiya and madrasa spaces; archival research favors the latter institutional flexibility.",
+        "historicalEvidence": "Firmly dated through internal autobiographical notices in Bülbülistân (completed 1152 AH / 1739 CE, citing the 1737 Bosnian defense at Banja Luka), surviving eighteenth-century manuscripts in Sarajevo, Zagreb, and Paris, and Bosnian biographical records recording his death in 1747.",
+        "philosophicalCommentary": "Bülbülistân frames Rumi's metaphysics of longing and ethical courtesy (adab) within concise narrative parables designed to refine the character of rulers, scholars, and seekers alike.",
+        "traditionalNarrative": "Herzegovinian scholarly memory remembered Şeyh Fevzî as the 'Nightingale of Mostar' whose mastery of Persian rivaled the poets of Shiraz and Herat despite living on the westernmost frontier of Ottoman Rumelia."
+      },
+      "extendedBiography": "Born in Blagaj near Mostar around 1675, Fevzî Mostarî studied Islamic sciences in Herzegovina before traveling to Istanbul, where he completed Mevlevi initiation and Mathnawi training at the Galata Mevlevihanesi. Returning to Mostar, he taught in local madrasas and guided Mevlevi contemplative and literary circles in Mostar and Blagaj until his death in 1747.\n\nIn 1739 Fevzî completed Bülbülistân ('The Land of Nightingales'), modeled on Saʿdi's Gulistan and Jami's Baharistan. Combining Sufi parables, ethical counsel, and allusions to Bosnian frontier hardships, it stands as the foremost Persian mystical prose work composed in Ottoman Bosnia, alongside his polished ghazals in Ottoman Turkish and Persian.",
+      "historicalControversies": "No doctrinal controversies surrounded Fevzî Mostarî; rather, his Bülbülistân offers candid moral critique of corrupt officials, hypocritical ascetics, and the human toll of eighteenth-century Habsburg-Ottoman frontier wars upon Bosnian society.",
+      "majorTeachings": [
+        "Transformative power of divine love (ʿishq) and spiritual longing as expounded in Rumi's Mathnawi",
+        "Cultivation of generosity, humility, and adab over outward scholarly arrogance or political ambition",
+        "Steadfast contentment (qanaʿa) and trust in divine providence amidst geopolitical upheaval"
+      ],
+      "manuscriptsTextualHeritage": "Eighteenth- and nineteenth-century manuscripts of Bülbülistân survive in the Gazi Husrev-beg Library (Sarajevo), the Croatian Academy of Sciences and Arts (Zagreb), the Bibliothèque nationale de France (Paris), and Istanbul collections; critically studied and translated into Bosnian by Džemal Ćehajić and later published in Persian critical edition in Tehran.",
+      "philosophicalContributions": [
+        "Synthesized the classical Persian andarznama/gulistan genre with lived eighteenth-century Balkan historical experience",
+        "Demonstrated the pedagogical integration of Mevlevi poetic aesthetics with Sunni madrasa ethics in Ottoman Herzegovina"
+      ],
+      "primarySources": [
+        {
+          "citation": "Fevzî Mostarî, Bülbülistân (dated 1152 AH / 1739 CE; MSS in Gazi Husrev-beg Library, Sarajevo & BnF Paris)",
+          "note": "Contains autobiographical data, historical allusions to 18th-century Bosnia, and his complete six-chapter mystical text.",
+          "sourceType": "Authored Manuscript"
+        },
+        {
+          "citation": "Safvet-beg Bašagić, Bošnjaci i Hercegovci u islamskoj književnosti (Sarajevo, 1912)",
+          "note": "Foundational Bosnian literary-biographical notice preserving early local records of Fevzî's life and verse.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hamid Algar",
+          "publication": "Journal of Islamic Studies 5/2",
+          "title": "Persian Literature in Bosnia-Herzegovina",
+          "year": "1994"
+        },
+        {
+          "author": "Džemal Ćehajić",
+          "publication": "Sarajevo: Svjetlost",
+          "title": "Šejh Fevzi Mostarac: Bulbulistan (Introduction & Critical Study)",
+          "year": "1973"
+        },
+        {
+          "author": "Fehim Nametak",
+          "publication": "Sarajevo: Orijentalni institut u Sarajevu",
+          "title": "Pregled književnog stvaranja bosansko-hercegovačkih muslimana na turskom jeziku",
+          "year": "1989"
+        }
+      ],
+      "spiritualPractices": [
+        "Didactic recitation and commentary upon Jalal al-Din Rumi's Mathnawi-yi Maʿnawi",
+        "Mevlevi contemplative dhikr and cultivation of spiritual courtesy (adab) formed at Galata Mevlevihanesi"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical & Biographical Attestation",
+          "name": "Shaykhs of the Galata Mevlevihanesi (early 18th-century Istanbul)",
+          "relationship": "Mevlevi masters who supervised his novitiate (çile) and Mathnawi authorization in Istanbul",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Konya & Galata Mevlevihanesi Masters (Istanbul) -> Şeyh Fevzî Mostarî -> Mostar and Blagaj Mathnawi Circles",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Mevleviyya Herzegovinian Literary-Spiritual Line"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Şeyh-i Mevlevî Fevzî-i Mostarî",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Trained at Galata Mevlevihanesi in Istanbul and presided over Mevlevi Mathnawi teaching in Mostar.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "mevleviyya"
+      }
+    ],
+    "name": "Şeyh Fevzî Mostarî",
+    "originalScriptName": "شيخ فوزي موستاري",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Bülbülistân (Persian prose-verse work, 1739)",
+      "Ottoman Turkish and Persian Ghazals (Sarajevo MSS)",
+      "Bašagić, Bošnjaci i Hercegovci u islamskoj književnosti"
+    ],
+    "regionSlug": "balkans",
+    "residenceCenters": [
+      "Blagaj",
+      "Istanbul",
+      "Mostar"
+    ],
+    "shortSummary": "Eighteenth-century Herzegovinian Mevlevi master and trilingual poet who authored Bulbulistan in classical Persian.",
+    "slug": "fawzi-mostari",
+    "teachingCenters": [
+      "Mostar",
+      "Blagaj"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "poetry-artistic-expression",
+      "adab-spiritual-etiquette",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Completed Mevlevi novitiate at Galata Mevlevihanesi in Istanbul before teaching in Mostar.",
+      "Conducted formal Mathnawi commentary and Mevlevi dhikr circles in Mostar and Blagaj."
+    ],
+    "transmissionRoleLabel": "Herzegovinian Mevlevi Master & Persianate Author",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Molla Muhammad al-Yaraghī al-Kūrawī",
+      "Magomed Yaragsky",
+      "Muhammad Efendi al-Yaraghi al-Daghistani"
+    ],
+    "archiveId": "SSC-MPA-0406",
+    "biography": "A prominent Lezgin madrasa scholar of southern Dagestan, Shaykh Muhammad al-Yaraghi introduced the Khalidi-Naqshbandi order to the North Caucasus, pairing heart contemplation with Shariʿa renewal.",
+    "birthPlace": "Vinikh-Yarag (Yaraglar), Kura District, Southern Dagestan",
+    "birthYear": 1771,
+    "birthYearApprox": false,
+    "burialLocation": "Sogratl (Sughratl), Gunib District, Dagestan",
+    "chronologyNote": "Born 1185 AH / 1771 CE in Yaraglar; died 1254 AH / 1838 CE in Sogratl, Dagestan.",
+    "civilizationalImpacts": [
+      "Established the Khalidi-Naqshbandi brotherhood as the preeminent spiritual network across Dagestan and Chechnya.",
+      "Catalyzed nineteenth-century Caucasian legal and ethical reform by subordinating tribal custom to Islamic law."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1838,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Primacy of Shari'a over customary law ('adat)",
+      "Silent remembrance of the heart (dhikr-i khafi)",
+      "Spiritual bonding with the master (rabita)",
+      "Moral self-accountability and social renewal"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Spiritual Counsel, Letters & Arabic Verse",
+          "note": "Compiled by his son Ismaʿil and printed at Temir-Khan-Shura in 1910, preserving his Arabic discourses, letters, and poems.",
+          "originalTitle": "آثار اليراغي",
+          "title": "Āthār al-Yarāghī"
+        }
+      ],
+      "civilizationalInfluence": "Shaykh Muhammad al-Yaraghi reshaped the religious and social landscape of the North Caucasus by introducing the Khalidi-Naqshbandi tariqa into Dagestan's indigenous network of Arabic-language highland madrasas. By uniting Lezgin, Lak, Avar, and Chechen scholars within a trans-tribal spiritual fellowship committed to Shariʿa reform and inner discipline, his teaching laid the moral and institutional foundation for both Caucasian Naqshbandi spirituality and the nineteenth-century Caucasian Imamate.",
+      "contemporaryRelevance": "Widely studied in Caucasian and Islamic reform scholarship for clarifying the complex relationship between Khalidi-Naqshbandi contemplative pedagogy, indigenous Dagestani Arabic scholasticism, and anti-colonial mobilization.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Biographical Consensus",
+          "name": "Shaykh Jamal al-Din al-Ghazi-Ghumuqi (d. 1866)",
+          "relationship": "Son-in-law and foremost Khalidi-Naqshbandi spiritual deputy who authored al-Adab al-Mardiyya",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical Chronicle Consensus",
+          "name": "Imam Ghazi Muhammad al-Gimrawi (d. 1832)",
+          "relationship": "Student and first Imam of Dagestan who married al-Yaraghi's daughter Hafsa",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical Chronicle Consensus",
+          "name": "Imam Shamil (1797–1871)",
+          "relationship": "Disciple within the Yaraghi-Ghazi-Ghumuqi Khalidi circle and third Imam of the North Caucasus",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Russian imperial officials labeled al-Yaraghi the ideological founder of military 'Muridism,' whereas modern historians (such as Michael Kemper and Moshe Gammer) show from Arabic sources that al-Yaraghi initially focused on moral purification, silent dhikr, and hijra from Russian rule before endorsing Ghazi Muhammad's armed defense.",
+        "historicalEvidence": "Thoroughly documented in nineteenth-century Dagestani Arabic chronicles (such as al-Qarakhi), Russian Caucasus military archives recording his 1825 arrest and escape from Quba/Kurakh, and his own Arabic letters and treatises published in Āthār al-Yarāghī.",
+        "philosophicalCommentary": "Al-Yaraghi adapted Mawlana Khalid al-Baghdadi's Mujaddidi-Khalidi emphasis on strict Sunna compliance and intense rabita to the communal legal realities of autonomous Caucasian mountain societies.",
+        "traditionalNarrative": "Dagestani Sufi tradition reveres al-Yaraghi as the luminous reviver (mujaddid) of the Caucasus whose tears of repentance during his first encounter with Khalidi masters in Shirvan awakened spiritual renewal across the mountains."
+      },
+      "extendedBiography": "Born in 1771 in Yaraglar in southern Dagestan, Muhammad al-Yaraghi gained wide recognition as a Lezgin madrasa scholar of Arabic sciences and Sunni jurisprudence. In the early 1820s he traveled to Shirvan, receiving initiation and deputyship in the Khalidi-Naqshbandi order through Khas Muhammad al-Shirwani and Ismaʿil al-Kurdamiri, successor to Mawlana Khalid al-Baghdadi.\n\nTransforming his Yaraglar madrasa into the cradle of North Caucasian Khalidi Sufism, he taught silent heart dhikr, strict adherence to Shariʿa over tribal custom, and moral renewal. Displaced northward during Russian imperial advances, he trained pivotal successors—most notably Jamal al-Din al-Ghazi-Ghumuqi, Ghazi Muhammad, and Shamil—before his death in Sogratl in 1838.",
+      "historicalControversies": "Faced early opposition from local Dagestani khans threatened by his critique of customary taxation and from conservative village scholars suspicious of Khalidi rabita practice, as well as arrest orders from Russian General Yermolov in 1825, prompting his escape into Avaria in the interior highlands.",
+      "majorTeachings": [
+        "Replacement of un-Islamic tribal customary practices (ʿadat), blood feuds, and illicit levies with equitable Shariʿa norms",
+        "Purification of the spiritual heart through silent Naqshbandi remembrance (dhikr-i khafi) and rabita",
+        "Duty of Muslim scholars to embody ascetic integrity and migrate (hijra) rather than submit to unjust domination"
+      ],
+      "manuscriptsTextualHeritage": "Arabic manuscripts of his sermons, correspondence, and poetry circulated across Dagestani highland libraries and were edited by his son Ismaʿil al-Yaraghi in Āthār al-Yarāghī (Temir-Khan-Shura: Mavraev Press, 1910), alongside teachings preserved in Jamal al-Din al-Ghazi-Ghumuqi's al-Ādāb al-Mardiyya.",
+      "philosophicalContributions": [
+        "Integrated Khalidi-Naqshbandi contemplative psychology into Dagestan's Shafiʿi scholastic curriculum",
+        "Formulated an indigenous Caucasian theology of moral autonomy, hijra, and communal solidarity under Shariʿa law"
+      ],
+      "primarySources": [
+        {
+          "citation": "Muhammad al-Yaraghi, Āthār al-Yarāghī (Temir-Khan-Shura: Matbaʿat Muhammad Mīrzā Mavrāyev, 1910)",
+          "note": "Primary Arabic collection of his discourses, biographical notices, epistles, and verse.",
+          "sourceType": "Printed Primary Compilation"
+        },
+        {
+          "citation": "Jamal al-Din al-Ghazi-Ghumuqi, al-Ādāb al-Mardiyya fī al-Tarīqa al-Naqshbandiyya (Petrovsk/Temir-Khan-Shura, 1905)",
+          "note": "Manual of Khalidi practice composed by his chief spiritual deputy and son-in-law.",
+          "sourceType": "Sufi Manual"
+        },
+        {
+          "citation": "Muhammad Tahir al-Qarakhi, Bāriqat al-Suyūf al-Jabaliyya fī Baʿd al-Ghazawāt al-Shāmiliyya (19th-century Dagestani Arabic chronicle)",
+          "note": "Records al-Yaraghi's role among the early scholars and imams of Dagestan.",
+          "sourceType": "Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Michael Kemper",
+          "publication": "Wiesbaden: Reichert Verlag",
+          "title": "Herrschaft, Recht und Islam in Daghestan: Von den Khanaten und Gemeindebünden zum ǧihād-Staat",
+          "year": "2005"
+        },
+        {
+          "author": "Moshe Gammer",
+          "publication": "London: Frank Cass",
+          "title": "Muslim Resistance to the Tsar: Shamil and the Conquest of Chechnia and Daghestan",
+          "year": "1994"
+        },
+        {
+          "author": "Anna Zelkina",
+          "publication": "London: Hurst & Company",
+          "title": "In Quest for God and Freedom: The Sufi Response to the Russian Advance in the North Caucasus",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent Naqshbandi heart invocation (dhikr-i khafi) performed individually and in disciplined khamush circles",
+        "Contemplative heart-concentration upon the spiritual master (rabita) and rigorous observance of Prophetic sunna"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historical & Silsila Consensus",
+          "name": "Shaykh Khas Muhammad al-Shirwani (19th c.)",
+          "relationship": "Immediate Khalidi initiator who introduced al-Yaraghi to the Shirvan Khalidi circle",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Silsila Consensus",
+          "name": "Shaykh Ismaʿil al-Kurdamiri al-Shirwani (d. 1848)",
+          "relationship": "Senior Caucasian deputy of Mawlana Khalid al-Baghdadi who confirmed al-Yaraghi's full khilafa",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mawlana Khalid al-Baghdadi -> Ismaʿil al-Kurdamiri -> Khas Muhammad al-Shirwani -> Muhammad al-Yaraghi -> Jamal al-Din al-Ghazi-Ghumuqi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "North Caucasian Khalidi-Naqshbandi Chain"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "al-Murshid al-Kāmil Shaykh Muhammad al-Yarāghī",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Founding transmitter of the Naqshbandi tariqa into Dagestan and Chechnya.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Authorized directly within the Shirvan line of Mawlana Khalid al-Baghdadi's deputies.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "khalidiyya"
+      }
+    ],
+    "name": "Shaykh Muhammad al-Yaraghi",
+    "originalScriptName": "الشيخ محمد اليراغي الداغستاني",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Athar al-Yaraghi (Arabic discourses and verse, 1910)",
+      "Jamal al-Din al-Ghazi-Ghumuqi, al-Adab al-Mardiyya",
+      "al-Qarakhi, Bariqat al-Suyuf al-Jabaliyya"
+    ],
+    "regionSlug": "caucasus",
+    "residenceCenters": [
+      "Yaraglar (Kura)",
+      "Tabasaran",
+      "Balakhani & Igali (Avaria)",
+      "Sogratl"
+    ],
+    "shortSummary": "Dagestani scholar and spiritual reformer who introduced the Khalidi-Naqshbandi Sufi order into the North Caucasus.",
+    "slug": "muhammad-al-yaraghi",
+    "teachingCenters": [
+      "Yaraglar",
+      "Igali",
+      "Sogratl"
+    ],
+    "themes": [
+      "reform-renewal",
+      "jurisprudence-fiqh",
+      "contemplation-dhikr",
+      "tazkiyah-purification",
+      "political-mysticism"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Khalidi-Naqshbandiyya via Khas Muhammad al-Shirwani and al-Kurdamiri.",
+      "Invested Jamal al-Din al-Ghazi-Ghumuqi and mentored early Caucasian Naqshbandi leaders."
+    ],
+    "transmissionRoleLabel": "Founder of the North Caucasian Khalidi-Naqshbandi Lineage",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Šejh Abdurrahman Sirrija Sikirić",
+      "Abdurrahman Sirrî-i Foyniçevî",
+      "Sirrî Baba of Oglavak"
+    ],
+    "archiveId": "SSC-MPA-0407",
+    "biography": "Initiated by Hüseyin Baba Zukić, Şeyh Abdurrahman Sirrî Baba founded the Oglavak Naqshbandi tekke near Fojnica in 1798, shaping Bosnian spirituality and composing widely sung Turkish and Bosnian hymns.",
+    "birthPlace": "Fojnica, Bosnia",
+    "birthYear": 1775,
+    "birthYearApprox": false,
+    "burialLocation": "Turbe of Sirrî Baba, Oglavak Tekke near Fojnica, Bosnia and Herzegovina",
+    "chronologyNote": "Born 1189 AH / 1775 CE in Fojnica; founded Oglavak Tekke in 1213 AH / 1798 CE; died 1263 AH / 1847 CE at Oglavak.",
+    "civilizationalImpacts": [
+      "Made Oglavak Tekke the spiritual hub of nineteenth-century Bosnia, honored by Sultan Mahmud II's 1835 firman.",
+      "Enriched Balkan devotional culture with Turkish and Bosnian ilahis still recited across Bosnian tekkes."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1847,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Naqshbandi vigilance of the heart (wuquf-i qalbi)",
+      "Solitude within society (khalwat dar anjuman)",
+      "Devotional hymnody (ilahi) in Turkish and Bosnian"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attested",
+          "genre": "Bilingual Mystical Hymns (Ilahiyyat)",
+          "note": "Corpus of roughly twenty-four mystical poems (twenty-one in Ottoman Turkish and three in Bosnian) preserved in Bosnian tekke mecmuas.",
+          "originalTitle": "الهيات سري بابا فوينچوي",
+          "title": "Ilâhiyyât of Şeyh Abdurrahman Sirrî Baba"
+        }
+      ],
+      "civilizationalInfluence": "By founding the Oglavak Tekke in 1798, Şeyh Abdurrahman Sirrî Baba established the anchor institution of nineteenth- and twentieth-century Bosnian Naqshbandi Sufism. Together with the neighboring Vukeljići (Živčići) lodge, Oglavak sustained Sunni orthodoxy, rural hospitality, and bilingual Turkish-Bosnian liturgical poetry across central Bosnia from the late Ottoman period through Austro-Hungarian and Yugoslav rule to the present day.",
+      "contemporaryRelevance": "Recognized in Balkan religious studies as the model of rural-urban Naqshbandi institutional resilience in Bosnia, with his rebuilt Oglavak shrine and vernacular Bosnian ilahis remaining vital to contemporary Bosniak spiritual heritage.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Archival & Family Tekke Record",
+          "name": "Shaykh Abdüllatif Efendi Sikirić (d. 1883)",
+          "relationship": "Eldest son and immediate Naqshbandi successor as shaykh of Oglavak Tekke",
+          "slug": null
+        },
+        {
+          "evidenceType": "Archival & Family Tekke Record",
+          "name": "Shaykh Şakir Efendi Sikirić (d. 1889)",
+          "relationship": "Son and initiated scholar who transmitted Oglavak's Naqshbandi teachings and library",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Attestation",
+          "name": "Mehmed Meylî Baba & Bosnian Provincial Governors",
+          "relationship": "Ottoman viziers—including Mehmed Vedžihi Pasha and Kamil Pasha—and scholars affiliated with his circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While Oglavak's Naqshbandi rule prioritized silent contemplation, Bosnian Naqshbandi lodges in Sirrî Baba's line distinctively incorporated communal khatm-i khwajagan paired with melodious recitation of Turkish and Bosnian ilahis.",
+        "historicalEvidence": "Documented by Sultan Mahmud II's original 1835 imperial tax-exemption firman, Ottoman vizierial endowments (including the turbe built by Bosnian governor Kamil Pasha and restored under Rizvanbegović patronage), epigraphic chronograms at Oglavak, and autograph/family mecmua manuscripts studied by his descendant and orientalist Šaćir Sikirić.",
+        "philosophicalCommentary": "His pen-name Sirrî ('pertaining to the inmost secret consciousness, sirr') reflects his Naqshbandi focus on guarding the subtle heart-center amidst worldly responsibilities.",
+        "traditionalNarrative": "Bosnian tradition recalls that Shaykh Hüseyin Baba Zukić conferred the spiritual name 'Sirrî' upon the young Fojnica madrasa student and pointed out the exact hillock at Oglavak where travelers and viziers alike would seek spiritual counsel."
+      },
+      "extendedBiography": "Born in Fojnica in 1775 to local qadi Mehmed Efendi, Abdurrahman Sirrî received madrasa training before entering the Naqshbandi order under Shaykh Hüseyin Baba Zukić at nearby Vukeljići. Acting on his master's direction in 1798, he established a Naqshbandi tekke on his estate at Oglavak overlooking the Fojnica valley, guiding seekers from across Bosnia, including scholars, artisans, and Ottoman provincial governors.\n\nRecognizing Oglavak's hospitality and spiritual stature, Sultan Mahmud II issued an imperial firman in 1835 exempting Sirrî Baba's lodge from taxation. Alongside strict Naqshbandi discipline and charitable service, Sirrî Baba composed contemplative ilahis in Ottoman Turkish and vernacular Bosnian that became staples of Balkan Sufi devotion before his death at Oglavak in 1847.",
+      "historicalControversies": "Maintained supra-factional moral authority during the turbulent Bosnian ayan autonomy crisis of Husein-kapetan Gradaščević (1831–1832) and subsequent Tanzimat centralization, earning respect from both local Bosnian notables and Ottoman reformist governors without entanglement in partisan violence.",
+      "majorTeachings": [
+        "Constant inward vigilance over the heart (wuquf-i qalbi) while fulfilling family, agricultural, and civic duties",
+        "Hospitality and service (khidma) at the rural tekke as a school of humility for officials and commoners alike",
+        "Devotional remembrance of God and love for the Prophet expressed in both classical Turkish and native Bosnian verse"
+      ],
+      "manuscriptsTextualHeritage": "Sirrî Baba's Turkish and Bosnian ilahis and the Oglavak Tekke chronicles were preserved in the Sikirić family archive and the Gazi Husrev-beg Library in Sarajevo; although Oglavak Tekke and its historic collection suffered destruction in 1993, surviving copies in Sarajevo and Šaćir Sikirić's pre-war editions preserved his textual corpus.",
+      "philosophicalContributions": [
+        "Domesticated the Naqshbandi contemplative vocabulary of heart-vigilance and sirr into accessible Bosnian vernacular poetry",
+        "Exemplified the synthesis of Mujaddidi-Ottoman Naqshbandi sobriety with Balkan communal hymnody (ilahi)"
+      ],
+      "primarySources": [
+        {
+          "citation": "Imperial Firman of Sultan Mahmud II for Oglavak Tekke and Şeyh Abdurrahman Sirrî (1250 AH / 1835 CE)",
+          "note": "Grants fiscal exemption in recognition of Oglavak Tekke's spiritual and charitable service.",
+          "sourceType": "Ottoman Imperial Archival Document"
+        },
+        {
+          "citation": "Mecmûa Manuscripts of Oglavak Tekke & Gazi Husrev-beg Library (19th century, Sarajevo)",
+          "note": "Primary textual witnesses for Sirrî Baba's twenty-four Ottoman Turkish and Bosnian ilahis.",
+          "sourceType": "Manuscript Anthology"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Šaćir Sikirić",
+          "publication": "Glasnik Islamske vjerske zajednice IX/10–12 (Sarajevo)",
+          "title": "Šejh Abdurrahman Sirrija",
+          "year": "1941"
+        },
+        {
+          "author": "Džemal Ćehajić",
+          "publication": "Sarajevo: Orijentalni institut u Sarajevu",
+          "title": "Derviški redovi u jugoslovenskim zemljama sa posebnim osvrtom na Bosnu i Hercegovinu",
+          "year": "1986"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Islamic Studies 10/2",
+          "title": "Some Notes on the Naqshbandi Tariqat in Bosnia",
+          "year": "1971"
+        }
+      ],
+      "spiritualPractices": [
+        "Recitation of the Naqshbandi Khatm-i Khwajagan and silent heart-vigilance (muraqaba and wuquf-i qalbi)",
+        "Chanting of Turkish and Bosnian ilahis following communal prayers and spiritual gatherings at Oglavak"
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historical & Epigraphic Attestation",
+          "name": "Shaykh Hüseyin Baba Zukić of Vukeljići (d. ca. 1799/1800)",
+          "relationship": "Initiating Naqshbandi master trained in Konya and Istanbul who ordered the founding of Oglavak Tekke",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Konya & Istanbul Naqshbandi Masters (Hafız Mehmed Hisârî circle) -> Hüseyin Baba Zukić (Vukeljići) -> Abdurrahman Sirrî Baba (Oglavak) -> Abdüllatif & Şakir Sikirić",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Central Bosnian Naqshbandi Chain (Vukeljići–Oglavak)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Kutbü'l-Ârifîn Şeyh Abdurrahman Sirrî Baba",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the Oglavak Naqshbandi tekke (1798) and chief custodian of Bosnia's central Naqshbandi silsila.",
+        "isDisputed": false,
+        "role": "Lineage Custodian & Tekke Founder",
+        "slug": "naqshbandiyya"
+      }
+    ],
+    "name": "Şeyh Abdurrahman Sirrî Baba",
+    "originalScriptName": "شيخ عبد الرحمن سري بابا فوينچوي",
+    "periodSlug": "reform-renewal-modern-rearticulation",
+    "primarySourcesBrief": [
+      "Ilahis of Sirrî Baba (Oglavak & Sarajevo mecmua MSS)",
+      "Firman of Sultan Mahmud II for Oglavak Tekke (1835)",
+      "Epigraphic chronograms of Oglavak Tekke and Turbe"
+    ],
+    "regionSlug": "balkans",
+    "residenceCenters": [
+      "Fojnica",
+      "Oglavak"
+    ],
+    "shortSummary": "Founder of the Oglavak Naqshbandi tekke and foremost nineteenth-century Sufi master and bilingual poet of Bosnia.",
+    "slug": "abdurrahman-sirri-foynitsavi",
+    "teachingCenters": [
+      "Oglavak (Fojnica)"
+    ],
+    "themes": [
+      "silsila-lineage-transmission",
+      "qalb-spiritual-heart",
+      "muraqabah-meditative-vigilance",
+      "vernacular-mystical-literature",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Authorized by Shaykh Hüseyin Baba Zukić of Vukeljići to establish the Oglavak tekke in 1798.",
+      "Transmitted the central Bosnian Naqshbandi lineage through his sons Abdüllatif and Şakir."
+    ],
+    "transmissionRoleLabel": "Founder of Oglavak Naqshbandi Tekke & Bosnian Bilingual Poet",
+    "verificationStatus": "verified"
+  }
+]

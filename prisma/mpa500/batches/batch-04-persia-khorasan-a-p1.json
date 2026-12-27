@@ -1,0 +1,1097 @@
+[
+  {
+    "alternateNames": [
+      "Abu Uthman al-Hiri",
+      "Sa'id ibn Isma'il al-Hiri al-Naysaburi",
+      "Abu ʿUthman Saʿid ibn Ismaʿil al-Razi"
+    ],
+    "archiveId": "SSC-MPA-0187",
+    "biography": "Born in Rayy and settled in Nishapur as successor to Abu Hafs al-Haddad, Abu ʿUthman al-Hiri integrated Khurasani Malamati psychology with the sober doctrinal framework of Baghdad Sufism.",
+    "birthPlace": "Rayy, Jibal (Persia)",
+    "birthYear": 845,
+    "birthYearApprox": true,
+    "burialLocation": "Nishapur, Khurasan (Iran)",
+    "chronologyNote": "Born c. 230 AH / 845 CE in Rayy; died 298 AH / 910 CE in Nishapur.",
+    "civilizationalImpacts": [
+      "Established Nishapur as a premier center of Sunni ethical and psychological mysticism in Khurasan.",
+      "Bridged indigenous Khurasani ascetic traditions with the Iraqi terminology of Junayd's circle."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 910,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Malamati vigilance over egoic complacency",
+      "Synthesis of fear (khawf) and hope (raja')",
+      "Adab as outward mirror of inward sincerity",
+      "Compassion toward creation despite self-reproach"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Al-Hiri transformed the Nishapuri Malamatiyya from an insular artisan movement into an intellectually articulated mystical tradition aligned with Sunni jurisprudence and hadith scholarship, paving the way for al-Sulami and al-Qushayri.",
+      "contemporaryRelevance": "His psychological critique of spiritual narcissism and subtle self-congratulation remains foundational to contemporary studies of Sufi moral psychology and ethical self-scrutiny.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Mahfuz ibn Mahmud al-Naysaburi",
+          "relationship": "Senior Khurasani disciple and successor in Nishapur",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu Muhammad al-Murtaʿish",
+          "relationship": "Disciple who carried Nishapuri teachings to Baghdad",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "ʿAʾisha bint Abi ʿUthman al-Hiri",
+          "relationship": "Daughter and transmitter of his spiritual counsel in Nishapur",
+          "slug": "aisha-bint-abi-uthman-al-hiri"
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern historians debate whether al-Hiri softened early Malamati anti-institutionalism by adopting public preaching and Sufi technical vocabulary, or preserved its core psychology intact within a broader Sunni synthesis.",
+        "historicalEvidence": "Extensively attested in fourth/tenth- and fifth/eleventh-century Nishapuri sources, notably Abu ʿAbd al-Rahman al-Sulami's Tabaqat al-Sufiyya and Risalat al-Malamatiyya, as well as regional histories of Nishapur.",
+        "philosophicalCommentary": "His teachings treat prophetic etiquette (adab) not merely as external formalism, but as an objective discipline that prevents inward states from degenerating into egoic illusion.",
+        "traditionalNarrative": "Classical Sufi biographies portray him as one of the three incomparable luminaries of his era alongside al-Junayd in Baghdad and Abu ʿAbdullah ibn al-Jallaʾ in Syria."
+      },
+      "extendedBiography": "Born in Rayy around 845 CE, Abu ʿUthman Saʿid ibn Ismaʿil al-Hiri studied early with Yahya ibn Muʿadh al-Razi and Shah Shujaʿ al-Kirmani before moving to Nishapur's Hira quarter. There he became the chief disciple and son-in-law of Abu Hafs al-Haddad, succeeding him as the leading spiritual authority of Nishapur until his death in 910 CE (298 AH).\n\nAl-Hiri mediated decisively between the Khurasani Malamatiyya—defined by rigorous suspicion of the lower self (nafs) and concealment of spiritual states—and the Iraqi Sufi lexicon of Junayd's Baghdad circle. Through public teaching and correspondence, he integrated Malamati psychological vigilance with prophetic etiquette (adab) and Sunni communal piety.",
+      "historicalControversies": "Within Nishapur, al-Hiri navigated tensions between populist Karrami ascetics who favored demonstrative austerity and Malamati masters who rejected ostentatious displays of piety as spiritual hypocrisy (riyaʾ).",
+      "majorTeachings": [
+        "True sincerity requires suspecting the lower self (nafs) even within acts of obedience and devotion.",
+        "Spiritual maturity balances relentless self-reproach with mercy and forbearance toward fellow human beings.",
+        "Outward adherence to Prophetic Sunna and adab safeguards inward realization from delusion."
+      ],
+      "manuscriptsTextualHeritage": "Al-Hiri left no independent extant treatises; his oral discourses, epistles to fellow masters, and ethical aphorisms were preserved in Nishapur's archival memory and codified by al-Sulami, al-Sarraj, and al-Qushayri.",
+      "philosophicalContributions": [
+        "Formulated a balanced moral psychology uniting Yahya ibn Muʿadh's theology of hope with Abu Hafs al-Haddad's strict ego-critique.",
+        "Harmonized Malamati suspicion of spiritual claims with Baghdad's phenomenology of mystical states (ahwal)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Tabaqat al-Sufiyya, ed. Johannes Pedersen (Leiden: Brill, 1960)",
+          "note": "Primary Khurasani biographical entry preserving al-Hiri's sayings and lineage.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Risalat al-Malamatiyya, in al-Malamatiyya wa-l-Sufiyya wa-Ahl al-Futuwwa, ed. Abu al-ʿAla ʿAfifi (Cairo, 1945)",
+          "note": "Principal primary source on Nishapuri Malamati method and al-Hiri's circle.",
+          "sourceType": "Doctrinal Epistle"
+        },
+        {
+          "citation": "Abu al-Qasim al-Qushayri, al-Risala al-Qushayriyya (Cairo, 1966)",
+          "note": "Preserves biographical notice and ethical dicta transmitted in Nishapur.",
+          "sourceType": "Classical Sufi Manual"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Sara Sviri",
+          "publication": "The Heritage of Sufism, Vol. I: Classical Persian Sufism from its Origins to Rumi, ed. Leonard Lewisohn (Oneworld)",
+          "title": "Hakim Tirmidhi and the Malamati Movement in Early Sufism",
+          "year": "1999"
+        },
+        {
+          "author": "Jacqueline Chabbi",
+          "publication": "Studia Islamica 46",
+          "title": "Remarques sur le développement historique des mouvements ascétiques et mystiques au Khurasan",
+          "year": "1977"
+        },
+        {
+          "author": "Alexander Knysh",
+          "publication": "Brill",
+          "title": "Islamic Mysticism: A Short History",
+          "year": "2000"
+        }
+      ],
+      "spiritualPractices": [
+        "Continuous muhasaba (self-examination) to detect hidden pride within devotional acts.",
+        "Cultivation of futuwwa (chivalrous service) and strict prophetic adab in daily social conduct."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu Hafs ʿAmr ibn Salama al-Haddad",
+          "relationship": "Primary Malamati master and father-in-law in Nishapur",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Yahya ibn Muʿadh al-Razi",
+          "relationship": "Early spiritual teacher in Rayy",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Shah Shujaʿ al-Kirmani",
+          "relationship": "Teacher in chivalry (futuwwa) and ascetic discipline prior to Nishapur",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Hafs al-Haddad -> Abu ʿUthman Saʿid al-Hiri -> Mahfuz ibn Mahmud & Abu Muhammad al-Murtaʿish -> Nishapur & Baghdad circles",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Nishapur Malamati-Sufi Synthesis"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "Shaykh of Khurasan",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal second-generation architect of the Nishapur Malamati tradition.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "malamatiyya"
+      },
+      {
+        "affiliationNote": "Key bridge between Khurasani asceticism and Baghdad Sufism.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu ʿUthman Saʿid al-Hiri",
+    "originalScriptName": "أبو عثمان سعيد الحيري",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "al-Sulami, Tabaqat al-Sufiyya",
+      "al-Sulami, Risalat al-Malamatiyya",
+      "al-Qushayri, al-Risala al-Qushayriyya"
+    ],
+    "regionSlug": "nishapur",
+    "residenceCenters": [
+      "Rayy",
+      "Kirman",
+      "Nishapur"
+    ],
+    "shortSummary": "Khurasani Malamati master in Nishapur who synthesized inward self-critique with Baghdad's sober mystical tradition.",
+    "slug": "abu-uthman-al-hiri",
+    "teachingCenters": [
+      "Nishapur"
+    ],
+    "themes": [
+      "malamati-self-effacement",
+      "nafs-selfhood",
+      "adab-spiritual-etiquette",
+      "spiritual-psychology"
+    ],
+    "transmissionNotes": [
+      "Principal successor to Abu Hafs al-Haddad in the Nishapur Malamati circle.",
+      "Facilitated doctrinal convergence between Khurasani Malamatiyya and Baghdad Sufism."
+    ],
+    "transmissionRoleLabel": "Architect of the Nishapur Malamati-Sufi Synthesis",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Khwaja Abu Ishaq Shami",
+      "Abu Ishaq al-Shami al-Chishti"
+    ],
+    "archiveId": "SSC-MPA-0188",
+    "biography": "Trained under Mimshad al-Dinawari in Iraq, Abu Ishaq Shami settled in the town of Chisht near Herat, founding the Khurasani spiritual circle that later expanded into the Chishti order.",
+    "birthPlace": "Syria (al-Sham)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Mount Qasiyun, Damascus (also commemorated at Chisht-i Sharif, Herat)",
+    "chronologyNote": "Birth year unrecorded; died c. 329 AH / 940 CE according to standard Chishti tabaqat.",
+    "civilizationalImpacts": [
+      "Planted the eponymous Chishti spiritual nucleus in the Herat valley of tenth-century Khurasan.",
+      "Shaped an ethic of open hospitality, ascetic poverty, and devotional audition later carried to South Asia."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 940,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Radical poverty (faqr) and detachment",
+      "Generosity and hospitality to wayfarers",
+      "Audition (sama') as contemplative catalyst",
+      "Service to humanity as spiritual duty"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By anchoring an Iraqi-Levantine ascetic lineage in the village of Chisht near Herat, Abu Ishaq initiated the spiritual family of the Khwajagan-i Chisht, whose thirteenth-century transplantation to Ajmer and Delhi reshaped South Asian Muslim culture.",
+      "contemporaryRelevance": "Remembered across global Chishti communities as the eponymous progenitor whose emphasis on open-door hospitality, charitable service, and devotional audition defines the order's living ethos.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Traditional Silsila",
+          "name": "Abu Ahmad Abdal Chishti",
+          "relationship": "Designated khalifa and custodian of the Chisht sanctuary near Herat",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Critical historians note a chronological gap in early silsila reconstructions linking Mimshad al-Dinawari (d. 911) through four Chisht masters down to Maudud Chishti (d. 1133), suggesting condensed regional memory in later Indo-Persian manuals.",
+        "historicalEvidence": "Attested in classical Persian and Indo-Persian Sufi compendia, notably Jami's Nafahat al-Uns and Amir Khurd's Siyar al-Awliyaʾ, alongside physical shrine traditions in Chisht-i Sharif and Damascus.",
+        "philosophicalCommentary": "His recorded counsel frames spiritual realization around ethical self-emptying—combining hunger, detachment from wealth, and compassionate generosity toward all visitors.",
+        "traditionalNarrative": "Chishti hagiography recounts that Mimshad al-Dinawari prophetically named him Chishti before sending him to Khurasan, and that late in life Abu Ishaq returned to Damascus where he was buried near Ibn ʿArabi's later resting place on Mount Qasiyun."
+      },
+      "extendedBiography": "Originating in Syria (al-Sham), Abu Ishaq Shami traveled to Iraq to train under Mimshad al-Dinawari. According to classical tabaqat traditions, his master directed him eastward to the mountain town of Chisht near Herat, bestowing the spiritual nisba Chishti and tasking him with establishing a center of guidance in Khurasan.\n\nIn Chisht, Abu Ishaq cultivated a community rooted in voluntary poverty, open hospitality, service to the destitute, and contemplative audition (sama'). Before returning late in life to Damascus—where tradition places his burial on Mount Qasiyun around 940 CE—he appointed Abu Ahmad Abdal Chishti as his successor, securing the Khurasani lineage later carried to South Asia by Muʿin al-Din Chishti.",
+      "historicalControversies": "Dual funerary traditions claim his resting place both at Mount Qasiyun in Damascus and at a commemorative shrine in Chisht-i Sharif in Afghanistan, reflecting the lineage's geographic arc between the Levant and Khurasan.",
+      "majorTeachings": [
+        "Detachment from material possessions (faqr) liberates the heart for undivided remembrance of God.",
+        "Unconditional hospitality and feeding the poor constitute primary expressions of divine love.",
+        "Regulated spiritual audition (samaʿ) softens the ego and awakens contemplative longing."
+      ],
+      "manuscriptsTextualHeritage": "Abu Ishaq Shami left no written treatises; his biographical memory, initiatic investiture, and ethical maxims were transmitted orally through the masters of Chisht and codified in fourteenth- and fifteenth-century Persian tazkiras.",
+      "philosophicalContributions": [
+        "Articulated an embodied practical mysticism centered on charitable service (khidma) rather than speculative metaphysics.",
+        "Established contemplative audition (samaʿ) as a legitimate pedagogical practice within the nascent Chishti circle."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mir Khwurd (Amir Khurd), Siyar al-Awliyaʾ (Delhi, 1885)",
+          "note": "Earliest comprehensive Indo-Persian Chishti biographical compendium recording his investiture.",
+          "sourceType": "Order Tabaqat / Tazkira"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-Uns min Hadarat al-Quds, ed. Mahmud ʿAbidi (Tehran, 1991)",
+          "note": "Timurid Herati biographical notice documenting the early masters of Chisht.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Dara Shikoh, Safinat al-Awliyaʾ (Kanpur, 1900)",
+          "note": "Preserves standard Mughal-era Chishti chronology and Damascus burial notice.",
+          "sourceType": "Hagiographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Carl W. Ernst and Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. I",
+          "year": "1978"
+        },
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Čishtiyya",
+          "year": "1965"
+        }
+      ],
+      "spiritualPractices": [
+        "Sustained ascetic fasting paired with generous feeding of travelers and the poor.",
+        "Contemplative listening (samaʿ) accompanied by prolonged nocturnal vigil and dhikr."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Traditional Silsila",
+          "name": "Mimshad ʿUluww al-Dinawari",
+          "relationship": "Initiating master in Iraq who directed him to Chisht",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mimshad al-Dinawari -> Abu Ishaq Shami -> Abu Ahmad Abdal Chishti -> Abu Muhammad Chishti -> Abu Yusuf Chishti -> Maudud Chishti",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Early Khurasani Chishtiyya"
+        }
+      ]
+    },
+    "historicalClassification": "order_founder",
+    "honorificTitle": "Progenitor of the Masters of Chisht",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Founder of the foundational Khurasani circle at Chisht from which the Chishti tariqa takes its name.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Abu Ishaq Shami of Chisht",
+    "originalScriptName": "أبو إسحاق الشامي الجشتي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Amir Khurd, Siyar al-Awliyaʾ",
+      "ʿAbd al-Rahman Jami, Nafahat al-Uns",
+      "Dara Shikoh, Safinat al-Awliyaʾ"
+    ],
+    "regionSlug": "herat",
+    "residenceCenters": [
+      "Damascus",
+      "Baghdad",
+      "Chisht (Herat)"
+    ],
+    "shortSummary": "Syrian-born Sufi master who settled in Chisht near Herat and established the foundational Khurasani Chishti lineage.",
+    "slug": "abu-ishaq-shami",
+    "teachingCenters": [
+      "Chisht (Herat)"
+    ],
+    "themes": [
+      "institutional-orders",
+      "asceticism-renunciation",
+      "sama-sacred-music",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Initiated by Mimshad al-Dinawari and instructed to adopt the nisba of Chisht.",
+      "Transmitted the early Chishti mantle to Abu Ahmad Abdal Chishti in Khurasan."
+    ],
+    "transmissionRoleLabel": "Founder of the Khurasani Chishti Circle",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "A'isha al-Hiriyya al-Naysaburiyya",
+      "ʿAʾisha bint Saʿid ibn Ismaʿil al-Hiri"
+    ],
+    "archiveId": "SSC-MPA-0189",
+    "biography": "Daughter of Abu ʿUthman al-Hiri in Nishapur, ʿAʾisha bint Abi ʿUthman was a respected Khurasani ascetic and spiritual adviser whose aphorisms on gratitude and inward sincerity are preserved by al-Sulami.",
+    "birthPlace": "Nishapur, Khurasan (Iran)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Nishapur, Khurasan (Iran)",
+    "chronologyNote": "Birth year unrecorded; died 346 AH / 957 CE in Nishapur.",
+    "civilizationalImpacts": [
+      "Exemplified female spiritual authority and public ethical counsel in tenth-century Khurasan.",
+      "Sustained intergenerational transmission of Nishapuri Malamati piety across scholarly families."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 957,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Contentment (rida) amidst material deprivation",
+      "Gratitude toward God in trial and ease",
+      "Concealment of spiritual states from praise"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Her career illustrates the prominent role of learned women within tenth-century Nishapur's Sufi-scholarly networks, bridging household spiritual pedagogy and wider communal mentorship.",
+      "contemporaryRelevance": "Recovered through Abu ʿAbd al-Rahman al-Sulami's biographical archive, her teachings provide vital primary documentation of women's doctrinal voice in formative Khurasani mysticism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Umm al-Husayn Jumʿa bint Ahmad al-Mahmiyyi",
+          "relationship": "Nishapuri woman mystic in the next generation of al-Hiri's circle documented by al-Sulami",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern scholarship highlights her record to refute older historiographical assumptions that classical Malamati chivalry (futuwwa) excluded women from recognized moral authority.",
+        "historicalEvidence": "Directly documented by fellow Nishapuri scholar Abu ʿAbd al-Rahman al-Sulami (b. 937 CE), whose maternal grandfather Ibn Nujayd belonged to Abu ʿUthman al-Hiri's immediate circle.",
+        "philosophicalCommentary": "Her aphorisms recast poverty not as passive privation, but as active fidelity to divine providence that frees the believer from complaining to creatures.",
+        "traditionalNarrative": "Remembered in Khurasani biographical literature as an exemplar of filial spiritual continuity, ascetic dignity, and lucid counsel sought by Nishapur's pious elite."
+      },
+      "extendedBiography": "Raised in Nishapur within the household of her father, the celebrated Khurasani master Abu ʿUthman Saʿid al-Hiri, ʿAʾisha bint Abi ʿUthman absorbed the ethical rigor and inward self-effacement of the Malamatiyya from childhood. Renowned across Khurasan for steadfast devotion, ascetic discipline, and penetrating spiritual counsel, she advised both male and female seekers in Nishapur until her death in 957 CE (346 AH).\n\nHer sayings, preserved by fellow Nishapuri historian Abu ʿAbd al-Rahman al-Sulami in his biographical compendium of Sufi women, center on radical contentment (rida), refusing complaint in poverty, and finding delight in divine servanthood. Her career demonstrates how elite Khurasani scholarly households integrated women as authoritative custodians of mystical ethics and prophetic etiquette.",
+      "historicalControversies": "No doctrinal controversies surround her career; later abridgments of Sufi tabaqat frequently omitted female notices until modern editions restored al-Sulami's Dhikr al-Niswa to prominence.",
+      "majorTeachings": [
+        "Genuine shame before God precludes complaining of poverty or affliction to fellow creatures.",
+        "Spiritual nobility resides in joyful contentment with divine allotment rather than outward display.",
+        "Constant inward gratitude transforms material hardship into an occasion of intimacy with God."
+      ],
+      "manuscriptsTextualHeritage": "ʿAʾisha left no written compositions; her oral exhortations and biographical record survive primarily through the Riyadh manuscript of al-Sulami's Dhikr al-Niswa al-Mutaʿabbidat al-Sufiyyat and notices in Ibn al-Jawzi's Sifat al-Safwa.",
+      "philosophicalContributions": [
+        "Articulated a Malamati ethic of silent endurance that conceals deprivation behind outward composure.",
+        "Integrated futuwwa (spiritual chivalry) and divine contentment into household and communal spiritual counsel."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu ʿAbd al-Rahman al-Sulami, Dhikr al-Niswa al-Mutaʿabbidat al-Sufiyyat, ed. and trans. Rkia Elaroui Cornell (Louisville: Fons Vitae, 1999)",
+          "note": "Primary Nishapuri source preserving her biography, death date (346 AH), and sayings.",
+          "sourceType": "Biographical Compendium (Tabaqat)"
+        },
+        {
+          "citation": "Ibn al-Jawzi, Sifat al-Safwa (Beirut: Dar al-Maʿrifa, 1979)",
+          "note": "Preserves notices on Nishapuri ascetic women drawn from earlier Khurasani transmissions.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Rkia Elaroui Cornell",
+          "publication": "Fons Vitae",
+          "title": "Early Sufi Women: Dhikr an-Niswa al-Muta'abbidat as-Sufiyyat by Abu 'Abd ar-Rahman as-Sulami",
+          "year": "1999"
+        },
+        {
+          "author": "Margaret Malamud",
+          "publication": "Journal of the American Academy of Religion 64/1",
+          "title": "Gender and Spiritual Self-Fashioning: The Master-Disciple Relationship in Classical Sufism",
+          "year": "1996"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "Continuum",
+          "title": "My Soul Is a Woman: The Feminine in Islam",
+          "year": "1997"
+        }
+      ],
+      "spiritualPractices": [
+        "Concealment of material need and avoidance of public complaint during hardship.",
+        "Sustained night prayer and spiritual counsel (nasiha) for Nishapuri seekers."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu ʿUthman Saʿid al-Hiri",
+          "relationship": "Father and primary spiritual educator in Nishapur",
+          "slug": "abu-uthman-al-hiri"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Hafs al-Haddad -> Abu ʿUthman Saʿid al-Hiri -> ʿAʾisha bint Abi ʿUthman al-Hiri -> Nishapur circle recorded by al-Sulami",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Nishapur Malamati Household Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "woman_mystic_teacher",
+    "honorificTitle": "Ascetic Counsellor of Nishapur",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Second-generation Nishapuri transmitter of her father's Malamati discipline.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "malamatiyya"
+      },
+      {
+        "affiliationNote": "Documented in al-Sulami's canon of early Sufi women.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "ʿAʾisha bint Abi ʿUthman al-Hiri",
+    "originalScriptName": "عائشة بنت أبي عثمان الحيري",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "al-Sulami, Dhikr al-Niswa al-Mutaʿabbidat al-Sufiyyat",
+      "Ibn al-Jawzi, Sifat al-Safwa"
+    ],
+    "regionSlug": "nishapur",
+    "residenceCenters": [
+      "Nishapur"
+    ],
+    "shortSummary": "Tenth-century Nishapuri woman mystic and spiritual counsellor who transmitted her father Abu ʿUthman al-Hiri's Malamati ethos.",
+    "slug": "aisha-bint-abi-uthman-al-hiri",
+    "teachingCenters": [
+      "Nishapur"
+    ],
+    "themes": [
+      "gender-spirituality",
+      "malamati-self-effacement",
+      "asceticism-renunciation",
+      "adab-spiritual-etiquette"
+    ],
+    "transmissionNotes": [
+      "Educated directly within the household of her father Abu ʿUthman al-Hiri in Nishapur.",
+      "Documented directly by Abu ʿAbd al-Rahman al-Sulami in Dhikr al-Niswa."
+    ],
+    "transmissionRoleLabel": "Custodian of Nishapuri Female Spiritual Counsel",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Ibn Khafif",
+      "Abu ʿAbdullah Muhammad ibn Khafif al-Dabbi al-Shirazi",
+      "al-Shaykh al-Kabir"
+    ],
+    "archiveId": "SSC-MPA-0190",
+    "biography": "Revered in Fars as al-Shaykh al-Kabir, Abu ʿAbdullah Ibn Khafif al-Shirazi united Shafiʿi jurisprudence and Ashʿari theology with Baghdad-trained Sufism, founding the mystical tradition of Shiraz.",
+    "birthPlace": "Shiraz, Fars (Iran)",
+    "birthYear": 882,
+    "birthYearApprox": true,
+    "burialLocation": "Shiraz, Fars (Iran)",
+    "chronologyNote": "Born c. 268 AH / 882 CE in Shiraz; died Ramadan 371 AH / March 982 CE in Shiraz at nearly a century of age.",
+    "civilizationalImpacts": [
+      "Anchored Sunni Shafiʿi-Ashʿari Sufism in Shiraz under Buyid rule, shaping the spiritual culture of Fars.",
+      "Laid the institutional and doctrinal foundation for Abu Ishaq al-Kazaruni and Ruzbihan Baqli."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      }
+    ],
+    "deathYear": 982,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Harmony of Ashʿari creed and Sufi realization",
+      "Strict adherence to Sunna in ascetic discipline",
+      "Ghayba (absence from self) and hudur (presence)",
+      "Futuwwa and scrupulous legal rectitude (waraʿ)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Extant",
+          "genre": "Novice Training Manual",
+          "note": "Edited and analyzed by Florian Sobieroj (1998); outlines ethical rules for Sufi novices.",
+          "originalTitle": "كتاب الاقتصاد",
+          "title": "Kitab al-Iqtisad"
+        },
+        {
+          "attributionStatus": "Verified Extant",
+          "genre": "Theological-Mystical Creed",
+          "note": "Synthesizes Ashʿari-traditionalist Sunni dogmatics with Sufi principles.",
+          "originalTitle": "المعتقد الكبير والصغير",
+          "title": "al-Muʿtaqad al-Kabir wa-l-Saghir"
+        }
+      ],
+      "civilizationalInfluence": "Ibn Khafif made Shiraz a major intellectual pole of Persian Sufism, establishing a ribat culture whose influence radiated through the Kazaruniyya order, Ruzbihan Baqli, and the literary memory of Saʿdi and Hafiz.",
+      "contemporaryRelevance": "His extant manuals and first-person biographical dossier offer historians an unparalleled window into how tenth-century Sufis fused Ashʿari dogmatics, hadith transmission, and contemplative training.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Hasan ʿAli ibn Muhammad al-Daylami",
+          "relationship": "Close disciple, philosopher-mystic of love, and author of Ibn Khafif's biography",
+          "slug": null
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Husayn Akkar",
+          "relationship": "Shirazi disciple who transmitted Ibn Khafif's cloak toward Abu Ishaq al-Kazaruni",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars examine tension in his thought between his deep personal admiration for the martyred al-Hallaj—whom he called a true monotheist (ʿalim rabbani)—and his cautious, legally disciplined pedagogy in Kitab al-Iqtisad.",
+        "historicalEvidence": "Exceptionally well documented through his own surviving Arabic treatises, classical tabaqat (al-Sulami, al-Dhahabi, al-Subki), and the contemporary biography compiled by his direct pupil al-Daylami.",
+        "philosophicalCommentary": "Al-Hujwiri highlights Ibn Khafif's nuanced doctrine of hudur (presence) and ghayba (absence), arguing that absence from created things corresponds strictly to conscious presence before God.",
+        "traditionalNarrative": "Shirazi hagiography celebrates his extreme lifelong fasting, numerous brief marriages cited in varied anecdotes, and universal veneration across Fars under Ziyarid and Buyid rulers."
+      },
+      "extendedBiography": "Born in Shiraz around 882 CE to a noble family of Iranian military background, Abu ʿAbdullah Muhammad ibn Khafif renounced worldly privilege for ascetic discipline and extensive study across Iraq, the Hijaz, and the Levant. In Baghdad and Basra he mastered Shafiʿi jurisprudence, engaged Ashʿari theology, trained with Ruwaym ibn Ahmad and Ibn ʿAtaʾ, and visited al-Hallaj during his imprisonment.\n\nReturning to Shiraz, where he taught until 982 CE (371 AH), Ibn Khafif—known across Fars as al-Shaykh al-Kabir—established a ribat that anchored Sunni mysticism in southern Persia. Through his doctrinal writings and the intimate biography compiled by his disciple Abu al-Hasan al-Daylami, he forged an influential synthesis of legal rectitude, Ashʿari creed, and contemplative interiority.",
+      "historicalControversies": "Living under Shiʿi Buyid governance in Fars while opposing Muʿtazili rationalism and anthropomorphic literalism alike, Ibn Khafif defended Ashʿari-Shafiʿi orthodoxy while maintaining discreet reverence for al-Hallaj despite Baghdad's condemnation.",
+      "majorTeachings": [
+        "Mystical states are authentic only when governed by prophetic law (shariʿa) and sound Sunni creed.",
+        "Novices require moderate, sustained discipline (iqtisad) rather than theatrical ascetic excesses.",
+        "Absence from egoic distraction (ghayba) is valuable only insofar as it yields presence with God (hudur)."
+      ],
+      "manuscriptsTextualHeritage": "His Kitab al-Iqtisad and creedal treatises survive in Arabic manuscripts, while al-Daylami's lost Arabic biography survives through the fourteenth-century Persian translation of Rukn al-Din Yahya ibn Junayd al-Shirazi.",
+      "philosophicalContributions": [
+        "Pioneered the systematic alignment of Ashʿari kalam theology with Sufi spiritual pedagogy prior to al-Qushayri.",
+        "Developed the dialectic of ghayba (absence) and hudur (presence) later analyzed in Hujwiri's Kashf al-Mahjub."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu al-Hasan al-Daylami, Sirat-i Abu ʿAbdallah Ibn al-Khafif al-Shirazi, Persian trans. Yahya ibn Junayd al-Shirazi, ed. Annemarie Schimmel (Ankara, 1955)",
+          "note": "Eyewitness biography compiled by his close disciple.",
+          "sourceType": "Primary Hagiographical Biography (Sira)"
+        },
+        {
+          "citation": "Ibn Khafif al-Shirazi, Kitab al-Iqtisad, ed. Florian Sobieroj (Stuttgart: Franz Steiner, 1998)",
+          "note": "Authentic treatise on novice conduct and Sufi ethics.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "ʿAli ibn ʿUthman al-Hujwiri, Kashf al-Mahjub, trans. R. A. Nicholson (Leiden: Brill, 1911)",
+          "note": "Analyzes Ibn Khafif's doctrinal school (Khafifiyya) on presence and absence.",
+          "sourceType": "Classical Sufi Manual"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Florian Sobieroj",
+          "publication": "Franz Steiner Verlag",
+          "title": "Ibn Hafif as-Sirazi und seine Schrift zur Novizenerziehung (Kitab al-Iqtisad)",
+          "year": "1998"
+        },
+        {
+          "author": "Annemarie Schimmel",
+          "publication": "Türk Tarih Kurumu Basımevi",
+          "title": "Sirat-i Ibn-i Hafif as-Sirazi",
+          "year": "1955"
+        },
+        {
+          "author": "Jean-Claude Vadet",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "Ibn Khafif",
+          "year": "1971"
+        }
+      ],
+      "spiritualPractices": [
+        "Rigorous supererogatory fasting, nocturnal prayer vigils, and scrupulous dietary abstinence (waraʿ).",
+        "Rule-bound communal ribat life combining hadith recitation with silent and vocal dhikr."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Ruwaym ibn Ahmad al-Baghdadi",
+          "relationship": "Baghdad Sufi master and jurist under whom Ibn Khafif trained",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-ʿAbbas Ahmad ibn ʿAtaʾ al-Adami",
+          "relationship": "Baghdad master and friend of al-Hallaj associated with Ibn Khafif",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-ʿAbbas ibn Surayj",
+          "relationship": "Leading Shafiʿi jurist in Baghdad with whom he studied law",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Ruwaym ibn Ahmad & Baghdad circle -> Ibn Khafif al-Shirazi -> Abu al-Hasan al-Daylami & Husayn Akkar -> Shiraz and Kazaruni traditions",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Shiraz Contemplative School (Khafifiyya)"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "al-Shaykh al-Kabir of Shiraz",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Eponym of the Khafifiyya doctrinal group recorded by Hujwiri and founder of the Shiraz Sufi school.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu ʿAbdullah Ibn Khafif al-Shirazi",
+    "originalScriptName": "أبو عبد الله ابن خفيف الشيرازي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "Ibn Khafif, Kitab al-Iqtisad",
+      "al-Daylami, Sirat-i Shaykh-i Kabir Ibn Khafif",
+      "al-Sulami, Tabaqat al-Sufiyya"
+    ],
+    "regionSlug": "shiraz",
+    "residenceCenters": [
+      "Shiraz",
+      "Baghdad"
+    ],
+    "shortSummary": "Shafiʿi-Ashʿari scholar-mystic who founded the contemplative school of Shiraz and harmonized Sunni theology with ascetic piety.",
+    "slug": "ibn-khafif-al-shirazi",
+    "teachingCenters": [
+      "Shiraz"
+    ],
+    "themes": [
+      "theology-kalam",
+      "jurisprudence-fiqh",
+      "asceticism-renunciation",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Trained with Baghdad masters Ruwaym ibn Ahmad and Ibn ʿAtaʾ and visited al-Hallaj.",
+      "Life and teachings recorded firsthand by his disciple Abu al-Hasan al-Daylami."
+    ],
+    "transmissionRoleLabel": "Founder of the Shiraz School of Sunni Sufism",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu Nasr ʿAbdullah ibn ʿAli al-Sarraj al-Tusi",
+      "Taʾus al-Fuqaraʾ"
+    ],
+    "archiveId": "SSC-MPA-0191",
+    "biography": "Honored as Taʾus al-Fuqaraʾ in Tus, Abu Nasr al-Sarraj authored Kitab al-Lumaʿ fi al-Tasawwuf, demonstrating Sufism's grounding in Qurʾanic revelation, Prophetic Sunna, and early Companion piety.",
+    "birthPlace": "Tus, Khurasan (Iran)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Tus, Khurasan (Iran)",
+    "chronologyNote": "Birth year unrecorded; died Rajab 378 AH / October–November 988 CE in Tus.",
+    "civilizationalImpacts": [
+      "Codified classical Sufi technical terminology, setting the structural template for Qushayri and Hujwiri.",
+      "Preserved early ecstatic sayings of Bistami and Shibli within a sober, legally defensible Sunni framework."
+    ],
+    "connectedModules": [
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 988,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Taxonomy of stations (maqamat) and states (ahwal)",
+      "Sufism as interior realization of Qur'an and Sunna",
+      "Hermeneutics of ecstatic utterances (shathiyat)",
+      "Tripartite hierarchy of Islamic religious sciences"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Verified Extant",
+          "genre": "Encyclopedic Sufi Treatise",
+          "note": "Critically edited by R. A. Nicholson (1914) with missing folios supplemented by A. J. Arberry (1947).",
+          "originalTitle": "كتاب اللمع في التصوف",
+          "title": "Kitab al-Lumaʿ fi al-Tasawwuf"
+        }
+      ],
+      "civilizationalInfluence": "Kitab al-Lumaʿ established the canonical architecture of the Arabic Sufi handbook, legitimizing Sufism alongside hadith and jurisprudence as the third pillar of Islamic religious scholarship focused on inward moral excellence (ihsan).",
+      "contemporaryRelevance": "Indispensable to modern historians of Islam as one of the earliest surviving primary repositories of authentic ninth- and tenth-century Sufi correspondence, technical lexicons, and hermeneutics of shath.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Abu al-Fadl Muhammad ibn al-Hasan al-Sarakhsi",
+          "relationship": "Principal Khurasani disciple and spiritual master of Abu Saʿid ibn Abi al-Khayr",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "While some modern scholars read Kitab al-Lumaʿ as conservative apologetics domesticating ecstatic Sufism, others emphasize how boldly al-Sarraj defended controversial figures like Abu Yazid al-Bistami through charitable grammatical and spiritual exegesis.",
+        "historicalEvidence": "Directly attested through the surviving manuscript tradition of Kitab al-Lumaʿ (including his firsthand travel notices in Baghdad, Basra, Damascus, and Cairo) and notices in Hujwiri, Qushayri, and al-Dhahabi.",
+        "philosophicalCommentary": "Al-Sarraj distinguished rigorously between earned stations (maqamat) achieved through ethical effort and gratuitous states (ahwal) descending directly upon the heart from divine grace.",
+        "traditionalNarrative": "Later Persian narratives such as ʿAttar's notices and Ibn Munawwar's Asrar al-Tawhid celebrate his austere nobility in Tus as Taʾus al-Fuqaraʾ (Peacock of the Poor) and report ecstatic absorption during winter vigils."
+      },
+      "extendedBiography": "Native to Tus in Khurasan and titled Taʾus al-Fuqaraʾ (Peacock of the Poor), Abu Nasr ʿAbdullah ibn ʿAli al-Sarraj traveled across Iraq, Syria, and Egypt to collect oral and written teachings from direct heirs of Baghdad and Basran Sufism. His foremost teachers included Jaʿfar al-Khuldi, custodian of Junayd's circle, and transmitters of Sahl al-Tustari's Basran school.\n\nBefore his death in Tus in 988 CE (378 AH), al-Sarraj authored Kitab al-Lumaʿ fi al-Tasawwuf, one of the earliest extant systematic treatises on Islamic mysticism. By organizing spiritual stations (maqamat), states (ahwal), audition (samaʿ), and ecstatic utterances (shathiyat) within Qurʾanic and Prophetic proofs, he established a foundational reference for Sunni Sufi apologetics.",
+      "historicalControversies": "Al-Sarraj devoted an entire book of Kitab al-Lumaʿ to diagnosing doctrinal errors among pseudo-Sufis—such as antinomianism (ibaha) and incarnationism (hulul)—distinguishing authentic mystical realization from heretical deviation.",
+      "majorTeachings": [
+        "Sufis represent the true inward heirs of the Prophet alongside traditionists (ahl al-hadith) and jurists (fuqahaʾ).",
+        "Stations (maqamat) require sequential moral striving, whereas states (ahwal) are transient gifts of divine grace.",
+        "Ecstatic utterances (shathiyat) arise from overwhelming spiritual overflow and must be interpreted charitably rather than literally condemned."
+      ],
+      "manuscriptsTextualHeritage": "Kitab al-Lumaʿ survives in key manuscripts in London (British Library) and Bankipore (Patna), edited by R. A. Nicholson (1914) and supplemented by A. J. Arberry's Pages from the Kitab al-Lumaʿ (1947).",
+      "philosophicalContributions": [
+        "Formulated one of the earliest systematic epistemologies situating Sufism within the hierarchy of Sunni religious sciences.",
+        "Developed a technical linguistic theory of shath (ecstatic paradox) grounded in Arabic rhetoric and mystical psychology."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu Nasr al-Sarraj al-Tusi, Kitab al-Lumaʿ fi al-Tasawwuf, ed. Reynold A. Nicholson (Leiden and London: Brill / Luzac, 1914)",
+          "note": "Foundational tenth-century Arabic manual of Sufi doctrine, terminology, and apologetics.",
+          "sourceType": "Authored Treatise"
+        },
+        {
+          "citation": "A. J. Arberry (ed.), Pages from the Kitab al-Lumaʿ of Abu Nasr al-Sarraj (London: Luzac, 1947)",
+          "note": "Restores omitted folios from the Bankipore manuscript including biographical notices.",
+          "sourceType": "Authored Treatise Supplement"
+        },
+        {
+          "citation": "Ibn Munawwar, Asrar al-Tawhid fi Maqamat al-Shaykh Abi Saʿid, ed. Muhammad Rida Shafiʿi-Kadkani (Tehran, 1987)",
+          "note": "Documents al-Sarraj's Khurasani transmission through Abu al-Fadl al-Sarakhsi to Abu Saʿid.",
+          "sourceType": "Hagiographical Biography"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Reynold A. Nicholson",
+          "publication": "E. J. W. Gibb Memorial Series XXII (Brill / Luzac)",
+          "title": "The Kitab al-Luma' fi 'l-Tasawwuf of Abu Nasr 'Abdallah b. 'Ali al-Sarraj al-Tusi",
+          "year": "1914"
+        },
+        {
+          "author": "Ahmet T. Karamustafa",
+          "publication": "Edinburgh University Press",
+          "title": "Sufism: The Formative Period",
+          "year": "2007"
+        },
+        {
+          "author": "Pierre Lory",
+          "publication": "Encyclopaedia of Islam, Second Edition (Brill)",
+          "title": "al-Sarradj",
+          "year": "1997"
+        }
+      ],
+      "spiritualPractices": [
+        "Disciplined progression through repentance, abstinence, poverty, patience, trust, and contentment.",
+        "Juridically regulated spiritual audition (samaʿ) bounded by strict conditions of time, place, and company."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Jaʿfar al-Khuldi",
+          "relationship": "Baghdad master and custodian of Junayd's textual heritage consulted by al-Sarraj",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu Muhammad al-Murtaʿish",
+          "relationship": "Nishapuri-born Baghdad master transmitted in Kitab al-Lumaʿ",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Ahmad ibn Muhammad ibn Salim al-Basri",
+          "relationship": "Head of the Basran Salimiyya transmitting Sahl al-Tustari's teachings",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "al-Junayd -> Jaʿfar al-Khuldi -> Abu Nasr al-Sarraj al-Tusi -> Abu al-Fadl al-Sarakhsi -> Abu Saʿid ibn Abi al-Khayr",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Baghdad-to-Khurasan Textual and Initiatic Line"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Taʾus al-Fuqaraʾ (Peacock of the Poor)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal tenth-century codifier linking Baghdad and Basran traditions with Khurasan.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu Nasr al-Sarraj al-Tusi",
+    "originalScriptName": "أبو نصر السراج الطوسي",
+    "periodSlug": "classical-theoretical-consolidation",
+    "primarySourcesBrief": [
+      "al-Sarraj, Kitab al-Lumaʿ fi al-Tasawwuf",
+      "al-Hujwiri, Kashf al-Mahjub",
+      "Ibn Munawwar, Asrar al-Tawhid"
+    ],
+    "regionSlug": "nishapur",
+    "residenceCenters": [
+      "Tus",
+      "Baghdad",
+      "Damascus"
+    ],
+    "shortSummary": "Khurasani scholar-mystic of Tus whose Kitab al-Lumaʿ provided one of the earliest systematic Arabic apologies for Sunni Sufism.",
+    "slug": "abu-nasr-al-sarraj",
+    "teachingCenters": [
+      "Tus"
+    ],
+    "themes": [
+      "maqamat-ahwal",
+      "sufi-epistemology",
+      "hadith-prophetic-piety",
+      "sama-sacred-music"
+    ],
+    "transmissionNotes": [
+      "Transmitted Junaydi and Tustari teachings via Jaʿfar al-Khuldi and the Salimi circle.",
+      "Trained Abu al-Fadl al-Sarakhsi, linking early Iraqi Sufism to Khurasani khanaqah culture."
+    ],
+    "transmissionRoleLabel": "Codifier of Formative Sunni Sufi Epistemology",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu ʿAli al-Hasan ibn ʿAli al-Daqqaq al-Naysaburi",
+      "Ustadh Abu ʿAli al-Daqqaq"
+    ],
+    "archiveId": "SSC-MPA-0192",
+    "biography": "Trained under Abu al-Qasim al-Nasrabadhi, Abu ʿAli al-Daqqaq led a Sufi madrasa in Nishapur, mentoring his son-in-law al-Qushayri and fusing Ashʿari theology with disciplined spiritual instruction.",
+    "birthPlace": "Nishapur, Khurasan (Iran)",
+    "birthYear": null,
+    "birthYearApprox": false,
+    "burialLocation": "Nishapur, Khurasan (Iran)",
+    "chronologyNote": "Birth year unrecorded; died Dhu al-Hijja 405 AH / May–June 1015 CE in Nishapur (variant notices give 406 or 412 AH).",
+    "civilizationalImpacts": [
+      "Founded a Nishapur madrasa-khanaqah that institutionalized joint theological and Sufi education.",
+      "Shaped the doctrinal architecture of Qushayri's Risala through hundreds of transmitted oral dicta."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/periods",
+        "label": "Historical Periods"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      }
+    ],
+    "deathYear": 1015,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Triad of shariʿa, tariqa, and haqiqa",
+      "Servitude (ʿubudiyya) as highest human station",
+      "Presence of heart in dhikr and ritual prayer",
+      "Integration of Ashʿari kalam and mystical taste"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By founding his Nishapur madrasa in 1001 CE and training al-Qushayri to master Ashʿari theology under Ibn Furak and al-Isfarayini, al-Daqqaq helped forge the Shafiʿi-Ashʿari-Sufi institutional alliance that later shaped the Seljuq Nizamiyya system.",
+      "contemporaryRelevance": "His crisp pedagogical aphorisms—such as comparing a tree untouched by inner effort to wild growth without a grafting master—remain widely cited in classical and contemporary discussions of spiritual mentorship (suhba).",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Qasim ʿAbd al-Karim al-Qushayri",
+          "relationship": "Chief disciple, son-in-law, institutional successor, and textual preserver of his teachings",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Fatima bint Abi ʿAli al-Daqqaq",
+          "relationship": "Daughter, hadith scholar, mystic, and wife of Abu al-Qasim al-Qushayri in Nishapur",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians examine how al-Daqqaq transformed the personal master-disciple bond (shaykh al-tarbiya) from informal companionship into structured institutional authority centered on the Nishapuri madrasa-khanaqah.",
+        "historicalEvidence": "Abundantly attested through verbatim first-person citations (\"I heard Ustadh Abu ʿAli al-Daqqaq say...\") across Qushayri's Risala and Lataʾif al-Isharat, alongside ʿAbd al-Ghafir al-Farisi's municipal history of Nishapur.",
+        "philosophicalCommentary": "Al-Daqqaq famously analogized shariʿa and haqiqa as mutually inseparable: outward law unilluminated by inward reality is empty formalism, while claimed inward reality detached from revealed law is invalid heresy.",
+        "traditionalNarrative": "Khurasani hagiography celebrates him as \"the tongue of his age\" (lisan waqtihi), whose public homilies (majalis al-tadhkir) moved scholars and ordinary townspeople alike to repentance."
+      },
+      "extendedBiography": "Active in Nishapur and Merv around the turn of the eleventh century, Abu ʿAli al-Hasan ibn ʿAli al-Daqqaq studied Shafiʿi law and Ashʿari theology before entering the Sufi path under Abu al-Qasim al-Nasrabadhi, an heir to the Baghdad school of al-Shibli and Junayd. Celebrated across Khurasan for incisive public homilies uniting Qurʾanic exegesis with spiritual psychology, he founded a madrasa in Nishapur in 1001 CE.\n\nAl-Daqqaq's enduring legacy was mentoring his chief disciple and son-in-law, Abu al-Qasim al-Qushayri, whom he urged to combine contemplative discipline with formal Ashʿari scholarship. Though he died in 1015 CE (405 AH) without leaving authored treatises, Qushayri preserved hundreds of his dicta across al-Risala and Lataʾif al-Isharat.",
+      "historicalControversies": "Operating within Nishapur's intense sectarian rivalries among Hanafi-Muʿtazilis, Karramis, and Shafiʿi-Ashʿaris, al-Daqqaq championed Ashʿari-Sufi solidarity against Karrami anthropomorphism and populist asceticism.",
+      "majorTeachings": [
+        "Revealed law (shariʿa) and spiritual reality (haqiqa) are mutually required dimensions of authentic servanthood.",
+        "A seeker without an experienced directing master (ustadh) resembles a wild tree that bears no cultivated fruit.",
+        "Servitude (ʿubudiyya) is more complete than worship (ʿibada), advancing from seekers of reward to intimates of the Real."
+      ],
+      "manuscriptsTextualHeritage": "Although later bibliographies occasionally attribute homiletic notes to him, no independent authored book survives; his oral teachings and Qurʾanic allusions survive massively through Qushayri's al-Risala, Lataʾif al-Isharat, and Tahbir fi al-Tadhkir.",
+      "philosophicalContributions": [
+        "Systematized the pedagogical authority of the directing master (shaykh al-tarbiya) within early eleventh-century Khurasan.",
+        "Articulated subtle gradations of mystical psychology—such as muhadara, mukashafa, and mushahada—adopted by Qushayri."
+      ],
+      "primarySources": [
+        {
+          "citation": "Abu al-Qasim al-Qushayri, al-Risala al-Qushayriyya, ed. ʿAbd al-Halim Mahmud and Mahmud ibn al-Sharif (Cairo, 1966)",
+          "note": "Quotes al-Daqqaq directly across nearly every doctrinal chapter.",
+          "sourceType": "Classical Sufi Manual"
+        },
+        {
+          "citation": "Abu al-Qasim al-Qushayri, Lataʾif al-Isharat, ed. Ibrahim Basyuni (Cairo, 1981)",
+          "note": "Preserves al-Daqqaq's esoteric Qurʾanic exegesis and homiletic insights.",
+          "sourceType": "Sufi Qurʾanic Commentary"
+        },
+        {
+          "citation": "ʿAbd al-Ghafir al-Farisi, al-Muntakhab min al-Siyaq li-Tarikh Naysabur, ed. Richard N. Frye (London, 1965)",
+          "note": "Local Nishapuri biographical chronicle documenting his madrasa and death date.",
+          "sourceType": "Regional Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Martin Nguyen",
+          "publication": "Oxford University Press",
+          "title": "Sufi Master and Qur'an Scholar: Abu'l-Qasim al-Qushayri and the Lata'if al-Isharat",
+          "year": "2012"
+        },
+        {
+          "author": "Alexander D. Knysh",
+          "publication": "Garnet Publishing",
+          "title": "Al-Qushayri's Epistle on Sufism",
+          "year": "2007"
+        },
+        {
+          "author": "Margaret Malamud",
+          "publication": "International Journal of Middle East Studies 26/3",
+          "title": "Sufi Organizations and Structures of Authority in Medieval Nishapur",
+          "year": "1994"
+        }
+      ],
+      "spiritualPractices": [
+        "Public assemblies of remembrance and admonition (majalis al-tadhkir) governed by strict adab.",
+        "Progressive novice training from fasting, vigil, and silence to continuous heart-remembrance under an ustadh."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Abu al-Qasim Ibrahim al-Nasrabadhi",
+          "relationship": "Initiating Sufi master transmitting the Baghdad lineage of Abu Bakr al-Shibli",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "al-Junayd -> Abu Bakr al-Shibli -> Abu al-Qasim al-Nasrabadhi -> Abu ʿAli al-Daqqaq -> Abu al-Qasim al-Qushayri",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Nishapur Ashʿari-Sufi Line"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_master",
+    "honorificTitle": "al-Ustadh / Tongue of His Age",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Key eleventh-century Nishapur master bridging al-Nasrabadhi and al-Qushayri.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "formative-sufi-era"
+      }
+    ],
+    "name": "Abu ʿAli al-Daqqaq",
+    "originalScriptName": "أبو علي الدقاق النيسابوري",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "al-Qushayri, al-Risala al-Qushayriyya",
+      "al-Qushayri, Lataʾif al-Isharat",
+      "ʿAbd al-Ghafir al-Farisi, al-Siyaq li-Tarikh Naysabur"
+    ],
+    "regionSlug": "nishapur",
+    "residenceCenters": [
+      "Nishapur",
+      "Merv"
+    ],
+    "shortSummary": "Nishapuri Ashʿari-Sufi master and homilist who mentored al-Qushayri and united theological rigor with contemplative pedagogy.",
+    "slug": "abu-ali-al-daqqaq",
+    "teachingCenters": [
+      "Nishapur",
+      "Merv"
+    ],
+    "themes": [
+      "theology-kalam",
+      "quranic-esoteric-exegesis",
+      "spiritual-authority-shaykhhood",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Initiated by Abu al-Qasim al-Nasrabadhi in the Baghdad lineage of Abu Bakr al-Shibli.",
+      "Primary spiritual master and father-in-law of Abu al-Qasim al-Qushayri in Nishapur."
+    ],
+    "transmissionRoleLabel": "Mentor of al-Qushayri and Nishapuri Madrasa Master",
+    "verificationStatus": "verified"
+  }
+]

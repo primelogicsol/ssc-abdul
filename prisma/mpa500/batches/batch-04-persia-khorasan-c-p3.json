@@ -1,0 +1,431 @@
+[
+  {
+    "alternateNames": [
+      "Shaykh Bahaʾi",
+      "Muhammad ibn Husayn al-ʿAmili",
+      "Shaykh Bahaʾ al-Din Muhammad al-ʿAmili",
+      "Bahaʾi"
+    ],
+    "archiveId": "SSC-MPA-0228",
+    "biography": "Born near Baalbek and raised in Safavid Iran, Shaykh Bahaʾi served Shah ʿAbbas I as Shaykh al-Islam of Isfahan while composing influential Persian Sufi masnavis alongside legal and mathematical treatises.",
+    "birthPlace": "Baalbek, Jabal ʿAmil (modern Lebanon)",
+    "birthYear": 1547,
+    "birthYearApprox": false,
+    "burialLocation": "Shrine of Imam ʿAli al-Rida, Mashhad, Iran",
+    "chronologyNote": "Born 953 AH / 1547 CE near Baalbek; migrated to Safavid Iran in childhood; died 1030 AH / 1621 CE in Isfahan and interred in Mashhad.",
+    "civilizationalImpacts": [
+      "Composed Nan wa Halwa and Shir wa Shakar, Persian Sufi masnavis widely read across Iran and South Asia.",
+      "Anchored mathematical, architectural, and jurisprudential scholarship in Shah ʿAbbas I's capital of Isfahan.",
+      "Harmonized Twelver Shiʿi clerical authority with classical Persian Sufi ethics and poetic expression."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1621,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Synthesis of Imami fiqh and Sufi gnosis (ʿirfan)",
+      "Critique of worldly legalism vs. inner devotion",
+      "Ascetic detachment (zuhd) and spiritual poverty",
+      "Divine love (ʿishq) as higher than discursive reason"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Mystical Masnavi Poetry",
+          "note": "Didactic Persian Sufi poem modeled on Rumi's Masnavi, contrasting worldly ambition and formalist scholasticism with ascetic devotion.",
+          "originalTitle": "نان و حلوا",
+          "title": "Nan wa Halwa (Bread and Halva)"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Mystical Masnavi Poetry",
+          "note": "Persian mystical poem composed in the ramal meter examining spiritual awakening, detachment, and ecstatic divine love.",
+          "originalTitle": "شیر و شکر",
+          "title": "Shir wa Shakar (Milk and Sugar)"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Literary-Mystical Anthology",
+          "note": "Celebrated Arabic and Persian commonplace book compiling Sufi aphorisms, poetry, philosophical notes, and scientific reflections gathered during his travels.",
+          "originalTitle": "الكشكول",
+          "title": "Al-Kashkul (The Beggar's Bowl)"
+        }
+      ],
+      "civilizationalInfluence": "Shaykh Bahaʾi helped establish the cosmopolitan intellectual culture of Safavid Isfahan, demonstrating that the office of Shaykh al-Islam could coexist with classical Persian Sufi sensibility, Illuminationist philosophy, and mathematical science. His masnavis and al-Kashkul circulated widely across Iran, Ottoman lands, and Mughal India, shaping early modern Perso-Islamic belles-lettres and ethical pedagogy.",
+      "contemporaryRelevance": "Studied today as an exemplar of holistic Islamic scholarship bridging jurisprudence, exact sciences, urban design, and Sufi poetics, his corpus remains central to debates on the relationship between Twelver Shiʿi orthodoxy and mystical gnosis (ʿirfan).",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Textual Attestation",
+          "name": "Sadr al-Din Muhammad Shirazi (Mulla Sadra)",
+          "relationship": "Principal Student in Hadith, Jurisprudence, and Gnosis",
+          "slug": "mulla-sadra"
+        },
+        {
+          "evidenceType": "Biographical & Ijaza Records",
+          "name": "Muhammad Taqi Majlisi",
+          "relationship": "Student in Hadith and Mystical Ethics",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Textual Attestation",
+          "name": "Muhsin Fayd Kashani",
+          "relationship": "Student in Religious Sciences and Gnosis",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later anti-Sufi Shiʿi polemicists attempted to downplay Shaykh Bahaʾi's Sufi commitments as mere literary convention, whereas Nurbakhshi and Dhahabi Sufi historiographies claimed him as a formal initiate; modern scholarship situates him within non-institutional Safavid ʿirfan and Malamati-inflected asceticism.",
+        "historicalEvidence": "Autograph manuscripts, legal responsa, ijazat, architectural-scientific treatises, and contemporaneous Safavid court chronicles such as Iskandar Beg Munshi's Tarikh-i ʿAlam-ara-yi ʿAbbasi firmly establish his career, travels, and authorship.",
+        "philosophicalCommentary": "His writings bridge practical ethico-mystical self-purification and the emerging metaphysical synthesis of the School of Isfahan, preparing the ground for Mulla Sadra's integration of scripture, gnosis, and demonstrative philosophy.",
+        "traditionalNarrative": "Popular Iranian lore credits Shaykh Bahaʾi with wondrous architectural and alchemical feats, such as an ever-burning bathhouse candle in Isfahan, alongside accounts of anonymous dervish wanderings throughout West Asia."
+      },
+      "extendedBiography": "Muhammad b. Husayn al-ʿAmili, known as Shaykh Bahaʾi, was born near Baalbek in 1547 and moved in youth with his father, Husayn b. ʿAbd al-Samad, to Safavid Iran. Trained in jurisprudence, hadith, mathematics, and astronomy, he served Shah ʿAbbas I as Shaykh al-Islam of Isfahan while periodically resigning court privilege to travel in dervish attire across Iraq, Syria, and Egypt.\n\nAlongside legal and scientific works, he authored the celebrated Persian Sufi masnavis Nan wa Halwa and Shir wa Shakar and the anthology al-Kashkul, critiquing pedantic scholasticism in favor of inner purification and divine love. His synthesis of Shiʿi law, gnostic spirituality, and philosophy formatively influenced his student Mulla Sadra. He died in Isfahan in 1621 and was buried in Mashhad.",
+      "historicalControversies": "Shaykh Bahaʾi's open association with dervishes, admiration for Rumi, Ibn ʿArabi, and Iraqi-Egyptian Sufi masters, and poetic denunciations of careerist jurists provoked periodic suspicion from literalist clerics in the later Safavid period, even as his unassailable juridical stature protected his legacy within the Twelver seminary curriculum.",
+      "majorTeachings": [
+        "External religious learning without purification of the heart becomes a veil of pride and worldly ambition.",
+        "Divine love (ʿishq) and contemplative poverty unlock experiential gnosis beyond formalist disputation.",
+        "Shariʿa observance and esoteric spiritual realization form complementary dimensions of prophetic guidance."
+      ],
+      "manuscriptsTextualHeritage": "Hundreds of manuscripts of al-Kashkul, Miftah al-Falah, Nan wa Halwa, Shir wa Shakar, and Khulasat al-Hisab survive in collections in Tehran, Mashhad, Qom, Istanbul, Cairo, London, and Rampur, reflecting continuous copying across Shiʿi and Sunni scholarly networks from the seventeenth century onward.",
+      "philosophicalContributions": [
+        "Integrated classical Sufi moral psychology and poetic pedagogy into the Imami juridical-theological milieu of Safavid Isfahan.",
+        "Mediated Peripatetic mathematical sciences, Illuminationist motifs, and scriptural exegesis for the generation of Mulla Sadra."
+      ],
+      "primarySources": [
+        {
+          "citation": "Bahaʾ al-Din al-ʿAmili, Al-Kashkul, 2 vols. (Beirut / Cairo critical printings based on 17th-century manuscripts).",
+          "note": "Primary literary-mystical compilation documenting his Sufi readings, travel reflections, and poetic citations.",
+          "sourceType": "Authored Anthology"
+        },
+        {
+          "citation": "Bahaʾ al-Din al-ʿAmili, Kulliyyat-i Ashʿar wa Masnaviyyat-i Farsi (containing Nan wa Halwa, Shir wa Shakar, and ghazals).",
+          "note": "Collected Persian mystical poetry and didactic masnavis.",
+          "sourceType": "Poetic Divan & Masnavis"
+        },
+        {
+          "citation": "Iskandar Beg Munshi, Tarikh-i ʿAlam-ara-yi ʿAbbasi (composed 1616–1629).",
+          "note": "Contemporaneous Safavid court chronicle detailing Shaykh Bahaʾi's tenure as Shaykh al-Islam, travels, and funeral.",
+          "sourceType": "Court Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Etan Kohlberg",
+          "publication": "Encyclopaedia Iranica, Vol. III, Fasc. 4",
+          "title": "Bahaʾ-al-Din ʿAmeli",
+          "year": "1988"
+        },
+        {
+          "author": "Devin J. Stewart",
+          "publication": "Iranian Studies 31, no. 2",
+          "title": "The Lost Biography of Bahaʾ al-Din al-ʿAmili and the Practice of Taqiyyah in the Ottoman Empire",
+          "year": "1998"
+        },
+        {
+          "author": "Seyyed Hossein Nasr",
+          "publication": "The Cambridge History of Iran, Vol. 6: The Timurid and Safavid Periods",
+          "title": "Spiritual Movements, Philosophy and Theology in the Safavid Period",
+          "year": "1986"
+        }
+      ],
+      "spiritualPractices": [
+        "Itinerant dervish travel (siyaha) in poverty and anonymity to curb clerical ego and cultivate humility.",
+        "Regimented daily litanies, nocturnal vigil, and supplicatory dhikr systematized in his manual Miftah al-Falah."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historical & Ijaza Attestation",
+          "name": "Shaykh Husayn ibn ʿAbd al-Samad al-ʿAmili",
+          "relationship": "Father and Primary Master in Jurisprudence and Hadith",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical Chronicle Attestation",
+          "name": "Mulla ʿAbd Allah Yazdi",
+          "relationship": "Teacher in Logic, Theology, and Philosophy in Qazvin",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Jabal ʿAmil Imami scholarly transmission via Husayn b. ʿAbd al-Samad fused in Safavid Iran with Kubrawi-Nurbakhshi and Illuminationist gnostic currents, transmitted onward to Mulla Sadra and Muhsin Fayd Kashani.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "School of Isfahan (Ishraqiyya-Hikmat & Imami ʿIrfan)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Shaykh al-Islam Bahaʾ al-Milla wa-l-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Co-architect with Mir Damad of the Safavid Isfahan intellectual-mystical synthesis combining Imami scholarship, Sufi poetics, and hikmat.",
+        "isDisputed": false,
+        "role": "Principal Master & Poetic Expositor",
+        "slug": "ishraqiyya-hikmat"
+      }
+    ],
+    "name": "Bahaʾ al-Din al-ʿAmili (Shaykh Bahaʾi)",
+    "originalScriptName": "بهاء الدين العاملي (شيخ بهائي)",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Al-ʿAmili, Nan wa Halwa (Bread and Halva)",
+      "Al-ʿAmili, Al-Kashkul (The Beggar's Bowl)",
+      "Iskandar Beg Munshi, Tarikh-i ʿAlam-ara-yi ʿAbbasi"
+    ],
+    "regionSlug": "isfahan",
+    "residenceCenters": [
+      "Baalbek",
+      "Qazvin",
+      "Herat",
+      "Isfahan"
+    ],
+    "shortSummary": "Safavid polymath, Shaykh al-Islam of Isfahan, and mystical poet who synthesized Shiʿi jurisprudence with Persian Sufi gnosis.",
+    "slug": "baha-al-din-amili",
+    "teachingCenters": [
+      "Isfahan",
+      "Qazvin",
+      "Mashhad"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "poetry-artistic-expression",
+      "asceticism-renunciation",
+      "jurisprudence-fiqh",
+      "philosophy-mystical-thought"
+    ],
+    "transmissionNotes": [
+      "Studied jurisprudence and religious sciences under his father Husayn b. ʿAbd al-Samad.",
+      "Taught Mulla Sadra and shaped the mystical-philosophical ethos of the School of Isfahan."
+    ],
+    "transmissionRoleLabel": "Safavid Polymath, Jurist & Sufi Masnavi Poet",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Sayyid Muhammad Baqir Astarabadi",
+      "Mir Muhammad Baqir Husayni Damad",
+      "Muʿallim-i Thalith (The Third Teacher)",
+      "Ishraq"
+    ],
+    "archiveId": "SSC-MPA-0229",
+    "biography": "Sayyid Muhammad Baqir Astarabadi, known as Mir Damad, led philosophical instruction in Safavid Isfahan, formulating perpetual creation (huduth dahri) and mentoring Mulla Sadra in Illuminationist metaphysics.",
+    "birthPlace": "Astarabad (Gorgan) or Mashhad, Iran",
+    "birthYear": 1561,
+    "birthYearApprox": true,
+    "burialLocation": "Shrine of Imam ʿAli, Najaf, Iraq",
+    "chronologyNote": "Born ca. 969 AH / 1561–1562 CE into an Astarabadi Husayni sayyid family; taught in Qazvin and Isfahan; died 1041 AH / 1631 CE between Karbala and Najaf.",
+    "civilizationalImpacts": [
+      "Founded the School of Isfahan, integrating Avicennism, Suhrawardian Illuminationism, and Twelver gnosis.",
+      "Formulated huduth-i dahri to reconcile philosophical cosmic eternity with theological temporal creation.",
+      "Trained a generation of Safavid metaphysicians led by Mulla Sadra, Sayyid Ahmad ʿAlawi, and Qutb al-Din Ashkevari."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1631,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Perpetual creation (huduth-i dahri)",
+      "Triadic hierarchy of sarmad, dahr, and zaman",
+      "Yemeni wisdom (al-hikma al-yamaniyya)",
+      "Synthesis of Peripatetic and Illuminationist gnosis"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Metaphysical Treatise",
+          "note": "Mir Damad's Arabic magnum opus establishing his doctrine of meta-temporal perpetual origination (huduth dahri) and reconciling Avicennan ontology with revealed creation.",
+          "originalTitle": "كتاب القبسات",
+          "title": "Kitab al-Qabasat (Book of Blazing Brands)"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Mystical-Philosophical Treatise",
+          "note": "Persian treatise exploring Illuminationist cosmology, the esoteric science of letters (jafr), and gnostic angelic hierarchies.",
+          "originalTitle": "جذوات و مواقيت",
+          "title": "Al-Jadhawat wa-l-Mawaqit (Sparks of Fire and Appointed Times)"
+        },
+        {
+          "attributionStatus": "Authentically Attributed",
+          "genre": "Metaphysical Treatise",
+          "note": "Foundational Arabic philosophical work analyzing essence, existence, divine attributes, and the relation between eternal reality and contingent order.",
+          "originalTitle": "الأفق المبين",
+          "title": "Al-Ufuq al-Mubin (The Clear Horizon)"
+        }
+      ],
+      "civilizationalInfluence": "As founder of the School of Isfahan, Mir Damad legitimized higher metaphysical inquiry within the Twelver Shiʿi religious establishment of Safavid Iran, forging an enduring synthesis of Ibn Sina, Suhrawardi, and visionary gnosis that nourished Iranian hikmat from Mulla Sadra down to contemporary Qom and Tehran.",
+      "contemporaryRelevance": "Mir Damad's ontology of time and meta-time (zaman, dahr, sarmad) and his synthesis of demonstrative reasoning with contemplative unveiling remain active subjects of inquiry in comparative metaphysics, phenomenology of time, and Islamic philosophical studies.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical & Autograph Textual Attestation",
+          "name": "Sadr al-Din Muhammad Shirazi (Mulla Sadra)",
+          "relationship": "Preeminent Disciple in Metaphysics and Illuminationist Hikmat",
+          "slug": "mulla-sadra"
+        },
+        {
+          "evidenceType": "Historical & Textual Attestation",
+          "name": "Sayyid Ahmad ʿAlawi ʿAmili",
+          "relationship": "Nephew, Son-in-Law, and Principal Commentator on al-Qabasat",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Biographical Attestation",
+          "name": "Qutb al-Din Muhammad Ashkevari",
+          "relationship": "Disciple and Author of Mahbub al-Qulub",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Philosophical historians debate the extent of Mir Damad's essentialism (asalat al-mahiyya) versus Mulla Sadra's existential turn (asalat al-wujud), as well as whether his abstruse Arabic prose served partly as precautionary concealment against anti-philosophical jurists.",
+        "historicalEvidence": "Dated autograph manuscripts, recorded visionary diaries (such as his documented spiritual vision in Qom in 1011 AH / 1602 CE and in Isfahan in 1023 AH / 1614 CE), court chronicles, and extensive commentaries by direct disciples securely anchor his life and thought.",
+        "philosophicalCommentary": "By interposing meta-time (dahr) as the relational domain linking immutable divine eternity (sarmad) to fluxional physical time (zaman), Mir Damad resolved the classical deadlock between al-Ghazali and the falasifa over cosmic origination while maintaining essentialist ontology.",
+        "traditionalNarrative": "Hagiographical anecdotes celebrate his intense ascetic vigils, friendship and scholarly camaraderie with Shaykh Bahaʾi at Shah ʿAbbas's court, and luminous visionary experiences under his poetic persona Ishraq."
+      },
+      "extendedBiography": "Sayyid Muhammad Baqir Astarabadi, known as Mir Damad through his father's marriage into the family of the jurist Muhaqqiq al-Karaki, was born around 1561 and trained in Mashhad in jurisprudence, Avicennan philosophy, and Illuminationism. Settling in Safavid Isfahan under Shah ʿAbbas I alongside Shaykh Bahaʾi, he became the capital's leading metaphysician, honored as the Third Teacher after Aristotle and al-Farabi.\n\nIn dense works such as Kitab al-Qabasat and al-Jadhawat, he advanced 'Yemeni wisdom' (hikma yamaniyya) uniting demonstrative proof with visionary illumination, and formulated meta-temporal perpetual creation (huduth dahri). Writing mystical poetry as Ishraq and mentoring Mulla Sadra, he shaped the School of Isfahan until his death en route to Najaf in 1631.",
+      "historicalControversies": "Aware of hostility toward philosophy and Sufism among literalist jurists, Mir Damad deliberately crafted an intricate technical vocabulary that restricted his metaphysical and lettrist treatises to trained initiates, while subsequent Sadrian philosophers critiqued his adherence to the primacy of quiddity (asalat al-mahiyya).",
+      "majorTeachings": [
+        "The cosmos originates neither in physical time alone nor as a co-eternal rival to God, but through perpetual meta-temporal creation (huduth dahri) preceded by real non-existence.",
+        "True wisdom unites Peripatetic demonstration ('Greek philosophy') with prophetic unveiling and Illuminationist gnosis ('Yemeni wisdom').",
+        "Reality unfolds across three ontological horizons of duration: sarmad (Divine-to-Divine), dahr (Immutable-to-Changing), and zaman (Changing-to-Changing)."
+      ],
+      "manuscriptsTextualHeritage": "Early Safavid manuscripts of Kitab al-Qabasat, al-Ufuq al-Mubin, al-Sirat al-Mustaqim, Taqwim al-Iman, al-Jadhawat, and his Divan-i Ishraq—many bearing glosses by Sayyid Ahmad ʿAlawi and fellow students—are preserved in the Majlis, Malik, Marʿashi Najafi, and Astan-i Quds libraries in Iran as well as major European collections.",
+      "philosophicalContributions": [
+        "Formulated the theory of huduth dahri (perpetual meta-temporal origination) across the hierarchy of sarmad, dahr, and zaman.",
+        "Systematized the institutional and epistemological convergence of Avicennan metaphysics, Suhrawardian ishraq, and Shiʿi esoteric gnosis in the School of Isfahan."
+      ],
+      "primarySources": [
+        {
+          "citation": "Mir Damad, Kitab al-Qabasat, ed. Mahdi Mohaghegh, Toshihiko Izutsu, Sayyid ʿAli Musawi Behbahani, and Ibrahim Dibaji (Tehran: Tehran University Press, 1977).",
+          "note": "Critical edition of his principal metaphysical treatise on perpetual creation.",
+          "sourceType": "Philosophical Treatise"
+        },
+        {
+          "citation": "Mir Damad, Musannafat-i Mir Damad, ed. ʿAbd Allah Nurani (Tehran: Anjuman-i Athar wa Mafakhir-i Farhangi, 2003).",
+          "note": "Collected Arabic and Persian treatises including al-Jadhawat and shorter mystical-philosophical epistles.",
+          "sourceType": "Collected Works"
+        },
+        {
+          "citation": "Qutb al-Din Ashkevari, Mahbub al-Qulub (17th-century philosophical-biographical compendium).",
+          "note": "Firsthand biographical and intellectual portrait of Mir Damad by one of his direct disciples.",
+          "sourceType": "Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Henry Corbin",
+          "publication": "En Islam iranien: Aspects spirituels et philosophiques, Vol. 4: L'École d'Ispahan (Paris: Gallimard)",
+          "title": "Mir Damad et l'École d'Ispahan",
+          "year": "1972"
+        },
+        {
+          "author": "Sajjad H. Rizvi",
+          "publication": "Journal of Islamic Studies 17, no. 2",
+          "title": "Between Time and Eternity: Mir Damad on God's Creative Agency",
+          "year": "2006"
+        },
+        {
+          "author": "Hamid Dabashi",
+          "publication": "History of Islamic Philosophy, ed. Seyyed Hossein Nasr and Oliver Leaman (Routledge)",
+          "title": "Mir Damad and the Founding of the 'School of Isfahan'",
+          "year": "1996"
+        }
+      ],
+      "spiritualPractices": [
+        "Contemplative dhikr of the Divine Names Ya Ghani and Ya Mughni, linked to his recorded ecstatic visions of luminous unveiling in 1602 and 1614.",
+        "Ascetic nocturnal vigil, lettrist meditation (jafr), and composition of Persian and Arabic mystical poetry under the takhallus Ishraq."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historical & Biographical Attestation",
+          "name": "Shaykh ʿAbd al-ʿAli ibn ʿAli al-Karaki",
+          "relationship": "Maternal Uncle and Teacher in Jurisprudence and Hadith",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historical & Biographical Attestation",
+          "name": "Mir Fakhr al-Din Muhammad Sammaki Astarabadi",
+          "relationship": "Master in Avicennan and Illuminationist Philosophy in Mashhad",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shiraz philosophical lineage (Dashtaki school via Fakhr al-Din Sammaki) joined with Karaki Imami scholarship in Mashhad and Isfahan, transmitted directly by Mir Damad to Mulla Sadra, Sayyid Ahmad ʿAlawi, and Qutb al-Din Ashkevari.",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "School of Isfahan (Ishraqiyya-Hikmat)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Al-Muʿallim al-Thalith Sayyid al-Hukamaʾ",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Recognized founder of the School of Isfahan uniting Avicennan ontology, Suhrawardian Illuminationism, and visionary Shiʿi gnosis.",
+        "isDisputed": false,
+        "role": "School Founder & Master Metaphysician",
+        "slug": "ishraqiyya-hikmat"
+      }
+    ],
+    "name": "Mir Damad",
+    "originalScriptName": "مير داماد (سيد محمد باقر استرآبادي)",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Mir Damad, Kitab al-Qabasat (Book of Blazing Brands)",
+      "Mir Damad, Al-Jadhawat (Sparks of Fire)",
+      "Iskandar Beg Munshi, Tarikh-i ʿAlam-ara-yi ʿAbbasi"
+    ],
+    "regionSlug": "isfahan",
+    "residenceCenters": [
+      "Mashhad",
+      "Qazvin",
+      "Kashan",
+      "Isfahan"
+    ],
+    "shortSummary": "Principal architect of the Safavid School of Isfahan who unified Avicennan metaphysics, Illuminationism, and mystical gnosis.",
+    "slug": "mir-damad",
+    "teachingCenters": [
+      "Isfahan",
+      "Qazvin"
+    ],
+    "themes": [
+      "ishraqi-illuminationism",
+      "ontology-metaphysics",
+      "philosophy-mystical-thought",
+      "cosmology",
+      "dreams-visions"
+    ],
+    "transmissionNotes": [
+      "Studied in Mashhad under his maternal uncle ʿAbd al-ʿAli al-Karaki and Fakhr al-Din Sammaki.",
+      "Served as the primary philosophical and mystical master of Sadr al-Din Shirazi (Mulla Sadra)."
+    ],
+    "transmissionRoleLabel": "Founder of the School of Isfahan & Master of Mulla Sadra",
+    "verificationStatus": "verified"
+  }
+]

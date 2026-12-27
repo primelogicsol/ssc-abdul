@@ -1,0 +1,1220 @@
+[
+  {
+    "alternateNames": [
+      "Hamid al-Din Ahmad ibn Abi al-Fakhr Kirmani",
+      "Hamid ibn Abi al-Fakhr al-Kirmani",
+      "Shaykh Awhad al-Din Kirmani"
+    ],
+    "archiveId": "SSC-MPA-0208",
+    "biography": "Born in Kirman and active across Anatolia and Baghdad, Awhad al-Din al-Kirmani combined Suhrawardi institutional discipline with contemplative Persian poetry and close fellowship with Ibn al-ʿArabi.",
+    "birthPlace": "Kirman, Persia",
+    "birthYear": 1164,
+    "birthYearApprox": true,
+    "burialLocation": "Baghdad, Iraq",
+    "chronologyNote": "Born ca. 560 AH / 1164 CE in Kirman; died in Shaʿban 635 AH / March 1238 CE in Baghdad.",
+    "civilizationalImpacts": [
+      "Shaped the Persian mystical rubaʿi tradition across Seljuk Anatolia, Iraq, and western Iran.",
+      "Linked Suhrawardi ribat culture in Baghdad with the emerging Akbari metaphysical circle of Konya.",
+      "Catalyzed classical Sufi debates over aesthetic contemplation of divine beauty in manifest forms."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1238,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Witnessing divine beauty in manifest form",
+      "Theophanic aesthetics in musical audition",
+      "Mirror-nature of the purified heart",
+      "Chivalric discipline within ribat life"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Mystical Quatrains (Rubaʿiyyat)",
+          "note": "Large corpus of Persian mystical quatrains preserved in early Anatolian and Persian collections.",
+          "originalTitle": "دیوان رباعیات اوحدالدین کرمانی",
+          "title": "Diwan-i Rubaʿiyyat"
+        },
+        {
+          "attributionStatus": "Disputed",
+          "genre": "Allegorical Masnavi",
+          "note": "Traditionally linked to Kirmani in older catalogues, though modern philology assigns authorship to Shams al-Din Muhammad Bardasiri Kirmani.",
+          "originalTitle": "مصباح الارواح",
+          "title": "Misbah al-Arwah"
+        }
+      ],
+      "civilizationalInfluence": "Awhad al-Din al-Kirmani served as a vital cultural bridge between Persian mystical poetry, Abbasid caliphal ribat patronage in Baghdad, and the Arabo-Persian intellectual milieu of Seljuk Anatolia. His aesthetic spirituality influenced later poets including Fakhr al-Din ʿIraqi and Awhadi Maraghahi, who adopted his poetic sobriquet in homage to his legacy.",
+      "contemporaryRelevance": "Modern studies of Islamic aesthetics, samaʿ performance, and medieval Persianate sociability examine Kirmani as a central figure in debates over embodied contemplation, sensory perception, and ethical boundaries in Sufi ritual life.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Classical Biographical & Akbari Testimony",
+          "name": "Sadr al-Din al-Qunawi",
+          "relationship": "Entrusted by Ibn al-ʿArabi to Kirmani for nearly two years of spiritual companionship and training in youth",
+          "slug": "sadr-al-din-qunawi"
+        },
+        {
+          "evidenceType": "Hagiographical & Initiatic Record",
+          "name": "Zayn al-Din Sadaqa",
+          "relationship": "Close disciple and successor within Kirmani's Baghdad and Anatolian circle",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Contemporaries including Shams-i Tabrizi and Abu Hafs ʿUmar al-Suhrawardi criticized his practice of gazing upon youthful beauty (shahid-bazi) during samaʿ, whereas Ibn al-ʿArabi and Jami defended his personal probity and contemplative intent.",
+        "historicalEvidence": "His appointment by Caliph al-Mustansir to head the Marzubaniyya ribat in Baghdad in 1234, his documented friendship with Ibn al-ʿArabi in Anatolia and Syria, and early manuscript collections of his quatrains provide firm historical grounding.",
+        "philosophicalCommentary": "Within Akbari and Persianate hermeneutics, his practice was interpreted as witnessing Absolute Beauty refracted through contingent loci of manifestation (mazahir) without collapsing Creator into creature.",
+        "traditionalNarrative": "The anonymous thirteenth-century Manaqib-i Awhad al-Din Kirmani portrays him as a charismatic miracle-worker honored by Seljuk sultans, Abbasid officials, and wandering dervishes across Anatolia and Iraq."
+      },
+      "extendedBiography": "Born in Kirman around 1164, Hamid ibn Abi al-Fakhr Awhad al-Din al-Kirmani traveled to Baghdad and entered the Sufi path under Rukn al-Din al-Sujasi within the Suhrawardi-Abhari initiatic line. Across extensive travels in Azerbaijan, Syria, and Seljuk Anatolia, he forged a close friendship with Ibn al-ʿArabi, who entrusted the young Sadr al-Din al-Qunawi to his spiritual tutelage.\\n\\nIn 1234 Caliph al-Mustansir appointed him shaykh of the Marzubaniyya ribat in Baghdad, where he taught until his death in 1238. Celebrated for his Persian quatrains and contemplation of divine beauty in manifest forms (shahid-bazi) during samaʿ, he drew critique from figures like Shams-i Tabrizi while leaving an enduring mark on Persianate mystical aesthetics.",
+      "historicalControversies": "Kirmani stood at the center of thirteenth-century controversies regarding samaʿ (musical audition) accompanied by shahid-bazi (contemplating human beauty as a locus of divine radiance). Critics such as Shams-i Tabrizi condemned the practice as spiritually perilous, while defenders maintained that Kirmani upheld strict ascetic celibacy and chivalric adab.",
+      "majorTeachings": [
+        "Phenomenal beauty serves as a polished mirror disclosing the radiance of Absolute Beauty to the purified heart.",
+        "Authentic musical audition (samaʿ) awakens ontological yearning when governed by inward sobriety and ethical restraint.",
+        "Companionship (suhba) and service within the ribat refine egoic attachments into selfless spiritual chivalry."
+      ],
+      "manuscriptsTextualHeritage": "Kirmani's literary heritage survives primarily in thirteenth- and fourteenth-century collections of Persian rubaʿiyyat arranged thematically, alongside the anonymous thirteenth-century Persian hagiography Manaqib-i Awhad al-Din Hamid ibn Abi al-Fakhr Kirmani, edited by Badiʿ al-Zaman Furuzanfar from unique Anatolian manuscript witnesses.",
+      "philosophicalContributions": [
+        "Articulated a theophanic aesthetics linking sensory form (surat) and supra-sensory meaning (maʿna) in Persian lyric idiom.",
+        "Provided an experiential counterpart in Persian verse to Ibn al-ʿArabi's doctrine of divine self-disclosure (tajalli) in concrete forms."
+      ],
+      "primarySources": [
+        {
+          "citation": "Anonymous (13th c.), Manaqib-i Awhad al-Din Hamid ibn Abi al-Fakhr Kirmani, ed. Badiʿ al-Zaman Furuzanfar (Tehran, 1969)",
+          "note": "Primary thirteenth-century Persian biographical source compiled by a disciple circle in Anatolia.",
+          "sourceType": "Hagiographical Biography"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-Uns min Hadarat al-Quds (15th c.)",
+          "note": "Classical Sufi prosopographical notice documenting his ties to Rukn al-Din Sujasi, Ibn al-ʿArabi, and Qunawi.",
+          "sourceType": "Classical Tabaqat"
+        },
+        {
+          "citation": "Shams al-Din Ahmad Aflaki, Manaqib al-ʿArifin, and Maqalat-i Shams-i Tabrizi",
+          "note": "Preserves contemporary Anatolian debates surrounding Kirmani's samaʿ sessions.",
+          "sourceType": "Contemporary Testimony"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Lloyd Ridgeon",
+          "publication": "Routledge",
+          "title": "Awḥad al-Dīn Kirmānī and the Controversy of the Sufi Gaze",
+          "year": "2017"
+        },
+        {
+          "author": "Bernd Radtke",
+          "publication": "Encyclopaedia Iranica",
+          "title": "Awḥad-al-Dīn Kermānī",
+          "year": "1987"
+        },
+        {
+          "author": "William C. Chittick",
+          "publication": "Mawlana Rumi Review",
+          "title": "Awḥad al-Dīn Kirmānī and the Akbarian Tradition",
+          "year": "2012"
+        }
+      ],
+      "spiritualPractices": [
+        "Majalis-i samaʿ combining Persian quatrain recitation, musical audition, and contemplative witnessing.",
+        "Institutional ribat discipline integrating communal hospitality, travel (safar), and spiritual companionship."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Rukn al-Din al-Sujasi",
+          "relationship": "Principal initiatic master in the Abhari-Suhrawardi lineage",
+          "slug": null
+        },
+        {
+          "evidenceType": "Autobiographical & Contemporary Testimony",
+          "name": "Muhyi al-Din Ibn al-ʿArabi",
+          "relationship": "Close spiritual companion and intellectual interlocutor in Anatolia and Syria",
+          "slug": "ibn-arabi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Najib al-Suhrawardi -> Qutb al-Din al-Abhari -> Rukn al-Din al-Sujasi -> Awhad al-Din al-Kirmani",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Suhrawardi-Abhari Initiatic Line"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Shaykh Awhad al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated via Rukn al-Din al-Sujasi and Qutb al-Din al-Abhari in the line of Abu al-Najib al-Suhrawardi, later serving as caliphal shaykh in Baghdad.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "Awhad al-Din al-Kirmani",
+    "originalScriptName": "أوحد الدين الكرماني / اوحدالدین کرمانی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Diwan-i Rubaʿiyyat-i Awhad al-Din Kirmani",
+      "Manaqib-i Awhad al-Din Kirmani (13th-c. biography)",
+      "Jami, Nafahat al-Uns min Hadarat al-Quds"
+    ],
+    "regionSlug": "kirman-mahan",
+    "residenceCenters": [
+      "Kirman",
+      "Kayseri",
+      "Konya",
+      "Malatya",
+      "Baghdad"
+    ],
+    "shortSummary": "Persian mystical poet and Suhrawardi-affiliated master renowned for his quatrains and doctrine of witnessing beauty.",
+    "slug": "awhad-al-din-kirmani",
+    "teachingCenters": [
+      "Kayseri",
+      "Konya",
+      "Baghdad"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "sama-sacred-music",
+      "poetry-artistic-expression",
+      "suhbah-spiritual-companionship",
+      "khanaqah-ribat-institutions"
+    ],
+    "transmissionNotes": [
+      "Initiated under Rukn al-Din al-Sujasi in the Suhrawardi-Abhari chain of Baghdad and Persia.",
+      "Mentored young Sadr al-Din al-Qunawi at the personal entrustment of Ibn al-ʿArabi."
+    ],
+    "transmissionRoleLabel": "Suhrawardi-Abhari Ribat Master & Mystical Poet",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Muhammad ibn al-Muʾayyad ibn Abi Bakr Hamuya",
+      "Saʿd al-Din Muhammad Hamuwayi",
+      "Saʿd al-Din al-Hamawi"
+    ],
+    "archiveId": "SSC-MPA-0209",
+    "biography": "Initiated by Najm al-Din Kubra in Khwarazm and later active in Syria and Bahrabad, Saʿd al-Din Hamuya synthesized Kubrawi visionary psychology with intricate letter metaphysics and doctrines of sainthood.",
+    "birthPlace": "Bahrabad (near Juwayn), Khurasan",
+    "birthYear": 1190,
+    "birthYearApprox": false,
+    "burialLocation": "Bahrabad, Khurasan, Iran",
+    "chronologyNote": "Born Dhu al-Hijja 586 AH / January 1191 CE (often cited 1190 CE); died 10 Dhu al-Hijja 649 AH / February 1252 CE in Bahrabad.",
+    "civilizationalImpacts": [
+      "Bridged Central Asian Kubrawi contemplative psychology with Damascene Akbari ontology and letter science.",
+      "Established the Banu Hamuya khanaqah at Bahrabad as a premier spiritual center in Ilkhanid Khurasan.",
+      "Shaped Persianate doctrines of the Seal of Sainthood and esoteric numerology through his disciples."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      }
+    ],
+    "deathYear": 1252,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Esoteric science of letters (ʿilm al-huruf)",
+      "Cycles of prophecy and sainthood (wilaya)",
+      "Subtle visionary centers of consciousness",
+      "Symbolic geometry of divine manifestation"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Metaphysical & Esoteric Treatise",
+          "note": "Major Arabic treatise examining divine names, letter symbolism, and spiritual cosmology.",
+          "originalTitle": "المصباح في التصوف",
+          "title": "al-Misbah fi al-Tasawwuf"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Mystical Ontology & Love Treatise",
+          "note": "Complex exposition of divine love, letter hierarchies, and levels of saintly realization.",
+          "originalTitle": "كتاب المحبوب",
+          "title": "Kitab al-Mahbub"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Letter & Diagrammatic Esotericism",
+          "note": "Treatise utilizing sacred letter combinations and visual diagrams to map spiritual realities.",
+          "originalTitle": "سجنجل الأرواح ونقوش الألواح",
+          "title": "Sajanjal al-Arwah wa Nuqush al-Alwah"
+        }
+      ],
+      "civilizationalInfluence": "As scion of the influential Banu Hamuya family—whose members served Ayyubid and later Ilkhanid courts—Saʿd al-Din Hamuya linked Khurasani Kubrawi Sufism with Syrian Akbari metaphysics. Through his son Sadr al-Din Ibrahim (instrumental in Ilkhan Ghazan Khan's conversion to Islam) and his disciple ʿAziz al-Din al-Nasafi, Hamuya's synthesis resonated across Iran and Central Asia.",
+      "contemporaryRelevance": "Contemporary historians of Islamic esotericism and Kubrawi metaphysics study Hamuya's treatises as pivotal witnesses to thirteenth-century cross-pollination between lettrism (ʿilm al-huruf), messianic hagiology, and philosophical Sufism.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Autobiographical Textual Attestation",
+          "name": "ʿAziz al-Din al-Nasafi",
+          "relationship": "Principal philosophical disciple who studied with Hamuya in Bahrabad and systematized his teachings in Persian",
+          "slug": "aziz-al-din-nasafi"
+        },
+        {
+          "evidenceType": "Historical Chronicle & Lineage Record",
+          "name": "Sadr al-Din Ibrahim Hamuya",
+          "relationship": "Son and custodian of the Bahrabad khanaqah legacy in Ilkhanid Iran",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Hamuya's cryptic pronouncements regarding the Seal of Sainthood (khatam al-awliyaʾ) and twelvefold cycles of walaya prompted varying Sunni and proto-Shiʿi readings, which his disciple Nasafi explicitly critiqued and clarified.",
+        "historicalEvidence": "His initiation diploma (ijaza) from Najm al-Din Kubra, his dated residence on Mount Qasiyun near Damascus, his correspondence with Sadr al-Din al-Qunawi, and extensive surviving Arabic and Persian manuscripts firmly anchor his career.",
+        "philosophicalCommentary": "His system treats Arabic letters and geometric points not merely as linguistic signs, but as ontological matrices through which undifferentiated Unity unfolds into cosmic and human consciousness.",
+        "traditionalNarrative": "Kubrawi hagiographies celebrate his prolonged spiritual states—including a famous thirteen-day ecstatic immersion—and honor his Bahrabad shrine as a axis of Khurasani sanctity."
+      },
+      "extendedBiography": "Born in Bahrabad in Khurasan in 1190 into the prominent Banu Hamuya family of scholars and Sufi patrons, Muhammad ibn al-Muʾayyad Saʿd al-Din Hamuya traveled to Khwarazm to train under Najm al-Din Kubra. Fleeing the Mongol invasion, he resided for years in Damascus and Mount Qasiyun, where he engaged deeply with the circle of Ibn al-ʿArabi and maintained philosophical correspondence with Sadr al-Din al-Qunawi.\\n\\nReturning later to Bahrabad, where he died in 1252, Hamuya composed dense Arabic and Persian treatises including al-Misbah fi al-Tasawwuf and Kitab al-Mahbub. His writings elaborated esoteric numerology, the science of letters (ʿilm al-huruf), and the cycle of sainthood (wilaya), profoundly influencing his disciple ʿAziz al-Din al-Nasafi and later Persianate esotericism.",
+      "historicalControversies": "Because Hamuya employed highly allusive lettrist diagrams and spoke of an eschatological Seal of Sainthood linked to the Mahdi, later interpreters debated whether he espoused Twelver Shiʿi commitments or an esoteric Sunni doctrine of Prophetic household veneration common among early Kubrawis.",
+      "majorTeachings": [
+        "Letters and numbers mirror the ontological gradations by which Divine Essence manifests cosmic multiplicity.",
+        "Sainthood (wilaya) represents the esoteric interior of prophecy, culminating in a universal Seal of Saints.",
+        "Disciplined dhikr and retreat awaken visionary perception across the subtle organs of the spiritual heart."
+      ],
+      "manuscriptsTextualHeritage": "Over thirty authentic and attributed Arabic and Persian treatises survive in Istanbul, Tehran, and European collections, many distinguished by intricate concentric circles, letter squares, and cosmological diagrams rarely seen in earlier Sufi manuscripts.",
+      "philosophicalContributions": [
+        "Integrated Kubrawi phenomenology of visionary colors and lights with lettrist cosmology (ʿilm al-huruf).",
+        "Engaged Sadr al-Din al-Qunawi in technical philosophical correspondence over divine unity and saintly epistemology."
+      ],
+      "primarySources": [
+        {
+          "citation": "Saʿd al-Din Hamuya, al-Misbah fi al-Tasawwuf, ed. Najib Mayil Harawi (Tehran, 1983)",
+          "note": "Critical edition of one of Hamuya's foundational mystical-esoteric works.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "ʿAziz al-Din al-Nasafi, Kashf al-Haqaʾiq & Kitab al-Insan al-Kamil",
+          "note": "Contains direct first-hand accounts of Hamuya's works, doctrines, and Bahrabad circle.",
+          "sourceType": "Disciple Testimony"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-Uns min Hadarat al-Quds",
+          "note": "Records his Kubrawi initiation and exchanges with the circle of Ibn al-ʿArabi and Qunawi.",
+          "sourceType": "Classical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Jamal J. Elias",
+          "publication": "Iranian Studies 27/1–4",
+          "title": "The Sufi Lords of Bahrabad: Saʿd al-Din and Sadr al-Din Hamuwayi",
+          "year": "1994"
+        },
+        {
+          "author": "Hermann Landolt",
+          "publication": "Encyclopaedia Iranica / Études orientales",
+          "title": "Recherches sur le soufisme kubrawî et Saʿd al-Dīn Ḥamuwayī",
+          "year": "1996"
+        },
+        {
+          "author": "Lloyd Ridgeon",
+          "publication": "Curzon Press",
+          "title": "ʿAzīz Nasafī",
+          "year": "1998"
+        }
+      ],
+      "spiritualPractices": [
+        "Forty-day cellular retreat (arbaʿiniyya/khalwa) structured by Kubrawi dhikr rules and visionary monitoring.",
+        "Contemplative meditation upon sacred letter configurations and Divine Names."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Written Ijaza & Classical Tabaqat Consensus",
+          "name": "Najm al-Din Kubra",
+          "relationship": "Principal initiatic master in Khwarazm who granted him formal authorization (ijaza)",
+          "slug": "najm-al-din-kubra"
+        },
+        {
+          "evidenceType": "Biographical & Family Lineage Record",
+          "name": "Abu Hafs ʿUmar al-Suhrawardi",
+          "relationship": "Received early blessings and Suhrawardi khanaqah association through Banu Hamuya ties",
+          "slug": "shihab-al-din-umar-suhrawardi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "ʿAmmar al-Bidlisi -> Najm al-Din Kubra -> Saʿd al-Din Hamuya -> ʿAziz al-Din al-Nasafi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Kubrawiyya Khurasani Line"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Shaykh Saʿd al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Direct Khwarazmian khalifa of Najm al-Din Kubra who re-established Kubrawi teaching at Bahrabad.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "kubrawiyya"
+      },
+      {
+        "affiliationNote": "Engaged closely with Ibn al-ʿArabi's Damascus circle and corresponded with Sadr al-Din al-Qunawi.",
+        "isDisputed": false,
+        "role": "Philosophical Interlocutor",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Saʿd al-Din Hamuya",
+    "originalScriptName": "سعد الدين حمويه / سعدالدین حمویه",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "al-Misbah fi al-Tasawwuf (authored esoteric treatise)",
+      "Kitab al-Mahbub (authored ontological treatise)",
+      "Nasafi, Kashf al-Haqaʾiq (disciple testimony)"
+    ],
+    "regionSlug": "nishapur",
+    "residenceCenters": [
+      "Bahrabad",
+      "Urgench (Khwarazm)",
+      "Damascus"
+    ],
+    "shortSummary": "Kubrawi metaphysician of Khurasan noted for esoteric letter science, Messianic sainthood theory, and ties to Qunawi.",
+    "slug": "saad-al-din-hamuya",
+    "teachingCenters": [
+      "Damascus",
+      "Bahrabad"
+    ],
+    "themes": [
+      "wilayah-sainthood",
+      "ontology-metaphysics",
+      "cosmology",
+      "khalwah-spiritual-retreat",
+      "divine-names-attributes"
+    ],
+    "transmissionNotes": [
+      "Received direct written authorization (ijaza) from Najm al-Din Kubra in Khwarazm before 1220.",
+      "Mentored ʿAziz al-Din al-Nasafi at Bahrabad and corresponded with Sadr al-Din al-Qunawi."
+    ],
+    "transmissionRoleLabel": "Kubrawi Khalifa & Lettrist Metaphysician",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "ʿAbd Allah ibn Muhammad ibn Shahawar al-Asadi al-Razi",
+      "Najm al-Din Daya Razi",
+      "Najm-i Razi"
+    ],
+    "archiveId": "SSC-MPA-0210",
+    "biography": "Born in Rayy and trained in Khwarazm under Najm al-Din Kubra and Majd al-Din Baghdadi, Najmuddin Razi authored Mirsad al-ʿIbad in Seljuk Anatolia, shaping Sufi pedagogy from Persia to South and East Asia.",
+    "birthPlace": "Rayy, Persia",
+    "birthYear": 1177,
+    "birthYearApprox": false,
+    "burialLocation": "Shuniziyya Cemetery, Baghdad, Iraq",
+    "chronologyNote": "Born 573 AH / 1177 CE in Rayy; died 654 AH / 1256 CE in Baghdad.",
+    "civilizationalImpacts": [
+      "Authored Mirsad al-ʿIbad, a standard Persian manual of Sufi cosmology and ethics from Anatolia to India.",
+      "Transmitted Kubrawi spiritual psychology into Seljuk royal ethics and Chinese Muslim (Han Kitab) learning.",
+      "Produced Bahr al-Haqaʾiq, a major thirteenth-century Kubrawi esoteric commentary on the Quran."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      }
+    ],
+    "deathYear": 1256,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Arc of origin and return (mabdaʾ wa maʿad)",
+      "Alchemy of vicegerency (khilafa) in humanity",
+      "Visionary photisms of the subtle heart",
+      "Spiritual ethics of social vocations"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Persian Sufi Compendium",
+          "note": "Completed in Sivas in 1223 CE; a monumental five-part synthesis of Sufi cosmology, anthropology, initiation, and social ethics.",
+          "originalTitle": "مرصاد العباد من المبدأ إلى المعاد",
+          "title": "Mirsad al-ʿIbad min al-Mabdaʾ ila al-Maʿad"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Arabic Mystical Treatise",
+          "note": "Late Arabic summa composed in Baghdad expanding upon stations of spiritual ascent and visionary epistemology.",
+          "originalTitle": "منارات السائرين إلى الله ومقامات الطائرين بالله",
+          "title": "Manarat al-Saʾirin ila Allah wa Maqamat al-Taʾirin bi-Allah"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Esoteric Quranic Exegesis (Tafsir)",
+          "note": "Substantial Arabic mystical commentary carrying forward the Kubrawi exegetical project begun by Najm al-Din Kubra.",
+          "originalTitle": "بحر الحقائق والمعاني في تفسير السبع المثاني",
+          "title": "Bahr al-Haqaʾiq wa al-Maʿani"
+        }
+      ],
+      "civilizationalInfluence": "Mirsad al-ʿIbad became one of the most widely read prose classics in the Islamic world: cherished by Rum Seljuk rulers, studied across Indian Chishti, Suhrawardi, and Shattari khanaqahs, translated into Ottoman Turkish, and rendered into Classical Chinese in 1672 by Wu Zunqi as Guizhen yaodao, becoming a foundational text of Sino-Islamic thought.",
+      "contemporaryRelevance": "Scholars of Islamic intellectual history, spiritual psychology, and political ethics turn to Razi's works for their lucid integration of Sunni Ashʿari-Shafiʿi orthodoxy, Kubrawi visionary phenomenology, and vocational ethics for rulers, artisans, and scholars.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Textual Dedication & Historical Chronicle",
+          "name": "ʿAlaʾ al-Din Kayqubad I",
+          "relationship": "Seljuk Sultan of Rum who patronized Razi and received Mirsad al-ʿIbad as a manual of spiritual governance",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Historians have debated Razi's critique of Peripatetic philosophers (such as Avicenna and Fakhr al-Din Razi) and his departure from Khwarazm prior to the Mongol sack of 1221, which left enduring remorse reflected in his prose.",
+        "historicalEvidence": "Autobiographical prefaces in Mirsad al-ʿIbad and Marmuzat-i Asadi provide exact dates and itineraries across Rayy, Khwarazm, Hamadan, Malatya, Kayseri, Sivas, Erzincan, and Baghdad.",
+        "philosophicalCommentary": "While polemicizing against autonomous rationalist falsafa, Razi systematically deploys emanationist arcs of descent and ascent reframed around Quranic creation, covenantal trust (amana), and prophetic guidance.",
+        "traditionalNarrative": "Classical tabaqat honor him with the sobriquet Daya ('wet-nurse') for nurturing novices with spiritual milk through his eloquent Persian pedagogy and situate his grave near Junayd and Sari al-Saqati in Baghdad."
+      },
+      "extendedBiography": "Born in Rayy in 1177, ʿAbd Allah ibn Muhammad Najm al-Din Razi, known as Daya, traveled widely before entering the Khwarazmian circle of Najm al-Din Kubra, where Majd al-Din al-Baghdadi served as his direct preceptor. Displaced by the Mongol onslaught in 1221, he journeyed to Hamadan and then Seljuk Anatolia, meeting Abu Hafs ʿUmar al-Suhrawardi in Malatya before settling in Kayseri and Sivas.\\n\\nIn 1223 he completed his Persian masterpiece Mirsad al-ʿIbad min al-Mabdaʾ ila al-Maʿad, dedicated to Sultan ʿAlaʾ al-Din Kayqubad I, integrating Kubrawi visionary psychology with Sunni cosmology and social ethics. Later residing in Baghdad until his death in 1256, he composed Manarat al-Saʾirin and the esoteric Quranic commentary Bahr al-Haqaʾiq.",
+      "historicalControversies": "Razi engaged in sharp polemics against rationalist philosophers and Muʿtazilites—even criticizing his townsman Fakhr al-Din al-Razi for excessive reliance on speculative dialectics—insisting that unveilings gained through ascetic purification surpass discursive reason.",
+      "majorTeachings": [
+        "Humanity alone bears the divine trust (amana) through the synthesis of bodily clay and the blown divine spirit.",
+        "Purification of the egoic soul (tazkiyat al-nafs) under a living shaykh transmutes base traits into luminous attributes.",
+        "Every social estate—kings, ministers, scholars, merchants, and cultivators—can turn worldly duty into spiritual worship."
+      ],
+      "manuscriptsTextualHeritage": "Mirsad al-ʿIbad survives in two authorial recensions (1221 Kayseri draft and 1223 Sivas royal recension) across hundreds of manuscripts worldwide, alongside Marmuzat-i Asadi dar Mazmurat-i Dawudi, Risalat al-ʿIshq wa al-ʿAql, Manarat al-Saʾirin, and multi-volume manuscripts of Bahr al-Haqaʾiq.",
+      "philosophicalContributions": [
+        "Mapped a comprehensive arc of cosmic origin and spiritual return uniting Quranic anthropology with Kubrawi visionary states.",
+        "Formulated an ethical theology of kingship and social vocations grounded in humanity's vicegerency (khilafa)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Najm al-Din Razi, Mirsad al-ʿIbad, ed. Muhammad Amin Riyahi (Tehran, 1973)",
+          "note": "Authoritative critical Persian edition detailing Razi's life, travels, and doctrinal system.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Najm al-Din Razi, Marmuzat-i Asadi dar Mazmurat-i Dawudi, ed. Muhammad-Riza Shafiʿi Kadkani (Tehran, 1973)",
+          "note": "Mirror-for-princes treatise composed in Erzincan for Dawudshah ibn Bahramshah.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-Uns min Hadarat al-Quds",
+          "note": "Documents his Khwarazmian initiation under Kubra and Majd al-Din Baghdadi and Anatolian encounters.",
+          "sourceType": "Classical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Hamid Algar",
+          "publication": "Caravan Books / University of California Press",
+          "title": "The Path of God's Bondsmen from Origin to Return (Mersād al-ʿebād)",
+          "year": "1982"
+        },
+        {
+          "author": "Hamid Algar",
+          "publication": "Encyclopaedia Iranica",
+          "title": "Najm-al-Dīn Rāzī Dāya",
+          "year": "1994"
+        },
+        {
+          "author": "Paul Nwyia & Hermann Landolt",
+          "publication": "Actes du XXIXe Congrès international des orientalistes",
+          "title": "Studies on Kubrawi Exegesis and Bahr al-Haqaʾiq",
+          "year": "1975"
+        }
+      ],
+      "spiritualPractices": [
+        "Methodical invocation of la ilaha illa Allah coordinated with breath control and concentration on the heart.",
+        "Disclosure of dreams and colored visionary lights (waqaʾiʿ) to the directing shaykh during cellular retreat."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical & Tabaqat Consensus",
+          "name": "Najm al-Din Kubra",
+          "relationship": "Supreme master of the Khwarazmian khanaqah who oversaw his entrance onto the path",
+          "slug": "najm-al-din-kubra"
+        },
+        {
+          "evidenceType": "Autobiographical Attestation in Mirsad al-ʿIbad",
+          "name": "Majd al-Din al-Baghdadi",
+          "relationship": "Immediate spiritual preceptor (shaykh al-tarbiya) in Khwarazm",
+          "slug": "majd-al-din-baghdadi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Najm al-Din Kubra -> Majd al-Din al-Baghdadi -> Najm al-Din Razi (Daya)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Kubrawiyya Pedagogical & Exegetical Line"
+        }
+      ]
+    },
+    "historicalClassification": "religious_scholar",
+    "honorificTitle": "Shaykh Najm al-Din Daya",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Trained directly in Khwarazm under Najm al-Din Kubra and Majd al-Din al-Baghdadi; principal literary transmitter of Kubrawi doctrine in Anatolia and Iraq.",
+        "isDisputed": false,
+        "role": "Principal Transmitter",
+        "slug": "kubrawiyya"
+      }
+    ],
+    "name": "Najmuddin Razi (Daya)",
+    "originalScriptName": "نجم الدين الرازي (دايه) / نجم‌الدین رازی دایه",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Mirsad al-ʿIbad min al-Mabdaʾ ila al-Maʿad",
+      "Manarat al-Saʾirin ila Allah",
+      "Bahr al-Haqaʾiq wa al-Maʿani (Quranic tafsir)",
+      "Marmuzat-i Asadi dar Mazmurat-i Dawudi"
+    ],
+    "regionSlug": "hamadan-rayy",
+    "residenceCenters": [
+      "Rayy",
+      "Urgench (Khwarazm)",
+      "Kayseri",
+      "Sivas",
+      "Baghdad"
+    ],
+    "shortSummary": "Kubrawi scholar and exegete whose Persian manual Mirsad al-ʿIbad became a foundational handbook of Islamic spirituality.",
+    "slug": "najmuddin-razi-daya",
+    "teachingCenters": [
+      "Kayseri",
+      "Sivas",
+      "Erzincan",
+      "Baghdad"
+    ],
+    "themes": [
+      "spiritual-psychology",
+      "tazkiyah-purification",
+      "quranic-esoteric-exegesis",
+      "dreams-visions",
+      "political-mysticism"
+    ],
+    "transmissionNotes": [
+      "Trained directly under Majd al-Din al-Baghdadi and Najm al-Din Kubra in Khwarazm.",
+      "Consulted Abu Hafs ʿUmar al-Suhrawardi in Malatya before teaching across Seljuk Anatolia."
+    ],
+    "transmissionRoleLabel": "Kubrawi Scholar, Exegete & Pedagogical Author",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "ʿAziz al-Din ibn Muhammad al-Nasafi",
+      "Shaykh ʿAziz Nasafi"
+    ],
+    "archiveId": "SSC-MPA-0211",
+    "biography": "Born in Transoxiana and trained under Saʿd al-Din Hamuya, ʿAziz al-Din al-Nasafi lived across Fars and Yazd, authoring clear Persian syntheses of Sufi ontology and spiritual psychology.",
+    "birthPlace": "Nasaf (Qarshi), Transoxiana",
+    "birthYear": null,
+    "birthYearApprox": true,
+    "burialLocation": "Abarquh (between Shiraz and Yazd), Iran",
+    "chronologyNote": "Born in Nasaf in the early 13th century CE; died in Abarquh between ca. 1281 and 1300 CE, commonly dated ca. 1287 CE.",
+    "civilizationalImpacts": [
+      "Popularized the doctrine of the Perfect Human (al-insan al-kamil) in lucid philosophical Persian prose.",
+      "Created a pioneering comparative taxonomy of theologians, philosophers, and monist Sufis (ahl-i wahdat).",
+      "Influenced Central Asian Naqshbandi, Kubrawi, and Anatolian Bektashi-Hurufi mystical literature."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/epistemology",
+        "label": "Epistemology & Method"
+      },
+      {
+        "href": "/foundations/themes",
+        "label": "Core Themes"
+      }
+    ],
+    "deathYear": 1287,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "The Perfect Human (al-insan al-kamil)",
+      "Typology of the People of Unity (ahl-i wahdat)",
+      "Microcosmic mirror of cosmic gradations",
+      "Epistemic harmony of shariʿa, tariqa, haqiqa"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Collection of Persian Metaphysical Treatises",
+          "note": "Cycle of twenty-two accessible Persian epistles analyzing ontology, cosmology, self-knowledge, and the Perfect Human.",
+          "originalTitle": "كتاب الإنسان الكامل",
+          "title": "Kitab al-Insan al-Kamil"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Comparative Philosophical & Sufi Summa",
+          "note": "Detailed exposition contrasting the doctrines of theologians (ahl-i shariʿat), philosophers (ahl-i hikmat), and mystics (ahl-i wahdat), dated partly in Shiraz and Isfahan around 1273–1281.",
+          "originalTitle": "كشف الحقائق",
+          "title": "Kashf al-Haqaʾiq"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Concise Metaphysical Compendium",
+          "note": "Widely circulated Persian epitome (alongside Zubdat al-Haqaʾiq) summarizing divine unity, sainthood, and spiritual wayfaring; translated into Ottoman Turkish and early modern Latin.",
+          "originalTitle": "مقصد اقصى",
+          "title": "Maqsad-i Aqsa"
+        }
+      ],
+      "civilizationalInfluence": "Nasafi's lucid Persian style turned abstruse Arabic metaphysics into an accessible educational curriculum across Iran, Central Asia, and the Ottoman Empire. Maqsad-i Aqsa became one of the very first Sufi philosophical texts translated into Latin in seventeenth-century Europe (by Andreas Müller in 1665), introducing Western scholars to Persianate monism.",
+      "contemporaryRelevance": "Modern philosophers of religion and historians of Islamic thought value Nasafi for his remarkably objective, non-polemical method of presenting competing theological, Avicennan, and Sufi worldviews side by side before guiding readers toward inner verification.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Scholars debate the extent of Nasafi's direct textual dependence on Ibn al-ʿArabi's Fusus al-Hikam versus his independent synthesis of Kubrawi teachings from Saʿd al-Din Hamuya, Avicennan natural philosophy, and oral Akbari currents.",
+        "historicalEvidence": "Internal colophons and autobiographical remarks within Kashf al-Haqaʾiq and Kitab al-Insan al-Kamil document his birth in Nasaf, studies with Hamuya in Bahrabad, flight from Bukhara in 1273, and stays in Kirman, Shiraz, Isfahan, and Abarquh.",
+        "philosophicalCommentary": "Nasafi reframes the Perfect Human not merely as a cosmic axis of esoteric power, but primarily as an exemplar of moral equilibrium, intellectual clarity, and compassionate service to creation.",
+        "traditionalNarrative": "Regional memory in Fars and Yazd venerated him at his Abarquh tomb as a humble wandering sage who addressed all his epistles collectively to 'O dervishes!' (ay darwishan) rather than founding a hereditary dynastic shrine."
+      },
+      "extendedBiography": "Born in Nasaf in Transoxiana in the early thirteenth century, ʿAziz al-Din ibn Muhammad al-Nasafi studied medicine and philosophy before traveling to Bahrabad in Khurasan to enter the discipleship of the Kubrawi master Saʿd al-Din Hamuya. Following the Mongol devastation of Bukhara and Nasaf around 1273, he lived an itinerant life across Kirman, Shiraz, Isfahan, and Abarquh, where he died toward the late thirteenth century.\\n\\nWriting in clear, systematic Persian at the request of his dervish circle, Nasafi authored Kitab al-Insan al-Kamil, Kashf al-Haqaʾiq, and Maqsad-i Aqsa. By comparing theological, Peripatetic, and Sufi worldviews—and distinguishing followers of unity (ahl-i wahdat) among mystics—he made Akbari and Kubrawi metaphysics widely accessible across the Persianate world.",
+      "historicalControversies": "Nasafi discreetly distanced himself from his master Saʿd al-Din Hamuya's speculative pronouncements identifying a single hidden individual as the eschatological Mahdi or Seal of Saints, warning dervishes against sectarian literalism and spiritual pretension.",
+      "majorTeachings": [
+        "The Perfect Human brings potential human intelligence and ethical character to fullness through knowledge, good words, good deeds, and humility.",
+        "True realization integrates outward observance (shariʿat), inward ethical discipline (tariqat), and direct witnessing of reality (haqiqat).",
+        "Among seekers of truth, the People of Unity (ahl-i wahdat) recognize one single Existence manifesting through countless dynamic forms."
+      ],
+      "manuscriptsTextualHeritage": "Although Nasafi named no individual khalifas in his surviving texts, addressing his anonymous circle of wandering dervishes (darwishan), his Persian treatises—including Kitab al-Insan al-Kamil, Kashf al-Haqaʾiq, Zubdat al-Haqaʾiq, Bayan al-Tanzil, and Maqsad-i Aqsa—survive in rich Central Asian, Iranian, and Ottoman manuscript traditions.",
+      "philosophicalContributions": [
+        "Constructed one of medieval Islam's clearest comparative epistemologies categorizing exoteric scholars, Peripatetic philosophers, and monist mystics.",
+        "Systematized Persian philosophical terminology for unity of existence (wahdat) and microcosmic human perfection."
+      ],
+      "primarySources": [
+        {
+          "citation": "ʿAziz al-Din al-Nasafi, Kitab al-Insan al-Kamil, ed. Marijan Molé (Tehran & Paris, 1962)",
+          "note": "Standard critical edition of Nasafi's famous twenty-two-treatise collection.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "ʿAziz al-Din al-Nasafi, Kashf al-Haqaʾiq, ed. Ahmad Mahdawi Damghani (Tehran, 1965)",
+          "note": "Primary textual source containing Nasafi's dated autobiographical itinerary and comparative metaphysics.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "ʿAziz al-Din al-Nasafi, Zubdat al-Haqaʾiq, ed. Haqqwardi Nasiri (Tehran, 1985)",
+          "note": "Concise summation of Nasafi's cosmology and psychology.",
+          "sourceType": "Authored Primary Text"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Lloyd Ridgeon",
+          "publication": "Curzon Press",
+          "title": "ʿAzīz Nasafī",
+          "year": "1998"
+        },
+        {
+          "author": "Lloyd Ridgeon",
+          "publication": "Curzon Press",
+          "title": "Persian Metaphysics and Mysticism: Selected Treatises of ʿAzīz Nasafī",
+          "year": "2002"
+        },
+        {
+          "author": "Hermann Landolt",
+          "publication": "Bulletin of the School of Oriental and African Studies / Encyclopaedia Iranica",
+          "title": "Nasafī, ʿAzīz-al-Dīn and the Kubrawī Tradition",
+          "year": "1996"
+        }
+      ],
+      "spiritualPractices": [
+        "Balanced ascetic moderation (tark-i dunya as detachment from greed rather than extreme bodily mortification) combined with dhikr.",
+        "Contemplative self-inquiry (maʿrifat-i nafs) reading the human microcosm as the book of divine manifestation."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct Autobiographical Testimony in Kashf al-Haqaʾiq",
+          "name": "Saʿd al-Din Hamuya",
+          "relationship": "Principal Sufi master under whom Nasafi trained in Bahrabad, Khurasan",
+          "slug": "saad-al-din-hamuya"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Najm al-Din Kubra -> Saʿd al-Din Hamuya -> ʿAziz al-Din al-Nasafi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Kubrawiyya Philosophical Transmission"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_philosopher",
+    "honorificTitle": "Shaykh ʿAziz al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Direct disciple of Saʿd al-Din Hamuya at Bahrabad who transmitted Kubrawi contemplative teachings in Fars and Yazd.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "kubrawiyya"
+      },
+      {
+        "affiliationNote": "Synthesized doctrines of the Perfect Human and Unity of Being closely aligned with the Akbari school.",
+        "isDisputed": false,
+        "role": "Doctrinal Synthesizer",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "ʿAziz al-Din al-Nasafi",
+    "originalScriptName": "عزيز الدين النسفي / عزیزالدین نسفی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Kitab al-Insan al-Kamil (22 Persian treatises)",
+      "Kashf al-Haqaʾiq (comparative mystical summa)",
+      "Maqsad-i Aqsa & Zubdat al-Haqaʾiq"
+    ],
+    "regionSlug": "shiraz",
+    "residenceCenters": [
+      "Nasaf",
+      "Bukhara",
+      "Bahrabad",
+      "Shiraz",
+      "Isfahan",
+      "Abarquh"
+    ],
+    "shortSummary": "Persian Kubrawi philosopher whose lucid treatises popularized the metaphysics of the Perfect Human across Iran and Central Asia.",
+    "slug": "aziz-al-din-nasafi",
+    "teachingCenters": [
+      "Shiraz",
+      "Isfahan",
+      "Yazd",
+      "Abarquh"
+    ],
+    "themes": [
+      "al-insan-al-kamil",
+      "unity-of-being",
+      "sufi-epistemology",
+      "cosmology",
+      "nafs-selfhood"
+    ],
+    "transmissionNotes": [
+      "Studied directly under Kubrawi master Saʿd al-Din Hamuya in Bahrabad, Khurasan.",
+      "Addressed his Persian treatises to an itinerant dervish circle across Fars, Isfahan, and Yazd."
+    ],
+    "transmissionRoleLabel": "Kubrawi-Akbari Metaphysician & Persian Author",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Ibrahim ibn Buzurgmihr ibn ʿAbd al-Ghaffar al-Hamadani",
+      "Fakhr al-Din Ibrahim ʿIraqi"
+    ],
+    "archiveId": "SSC-MPA-0212",
+    "biography": "Trained in Multan under Bahaʾ al-Din Zakariya and later in Konya with Sadr al-Din al-Qunawi, Fakhr al-Din ʿIraqi fused Suhrawardi love mysticism and Akbari ontology in his celebrated Lamaʿat.",
+    "birthPlace": "Komjan (near Hamadan), Persia",
+    "birthYear": 1213,
+    "birthYearApprox": true,
+    "burialLocation": "Salihiyya (Mount Qasiyun, beside Ibn al-ʿArabi), Damascus, Syria",
+    "chronologyNote": "Born ca. 610 AH / 1213 CE in Komjan near Hamadan; died 8 Dhu al-Qaʿda 688 AH / November 1289 CE in Damascus.",
+    "civilizationalImpacts": [
+      "Authored Lamaʿat, uniting Ahmad Ghazali's Persian love theory with Ibn al-ʿArabi's ontology of Being.",
+      "Connected the Multan Suhrawardi khanaqah of South Asia with the Konya Akbari school of Anatolia.",
+      "Shaped the entire later Persianate Sufi ghazal lexicon from Hafez and Jami to Mughal India."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      }
+    ],
+    "deathYear": 1289,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Triadic unity of Love, Lover, and Beloved",
+      "Divine Flashes (lamaʿat) of self-disclosure",
+      "Loverhood as mirror of Divine Names",
+      "Convergence of Being (wujud) and Love (ʿishq)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Prosimetric Mystical Treatise",
+          "note": "Twenty-eight concise chapters mixing Persian prose and verse, composed in Konya after hearing Qunawi lecture on Fusus al-Hikam and praised directly by Qunawi.",
+          "originalTitle": "لمعات",
+          "title": "Lamaʿat (Divine Flashes)"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Lyrical Poetry Collection (Diwan)",
+          "note": "Celebrated collection of around three hundred Persian ghazals, tarjiʿ-bands, and rubaʿiyyat noted for musicality and ecstatic devotion.",
+          "originalTitle": "دیوان عراقی",
+          "title": "Diwan-i ʿIraqi"
+        },
+        {
+          "attributionStatus": "Disputed",
+          "genre": "Masnavi with Ghazal Interludes",
+          "note": "Also titled Deh-nama; traditionally printed in ʿIraqi's Kulliyyat, though modern philologists (including Julian Baldick) argue it was composed by a slightly later Tabrizi author.",
+          "originalTitle": "عشاق‌نامه (ده‌نامه)",
+          "title": "ʿUshshaq-nama"
+        }
+      ],
+      "civilizationalInfluence": "By translating the technical Arabic ontology of Ibn al-ʿArabi and Sadr al-Din al-Qunawi into incandescent Persian prose and lyric verse, ʿIraqi's Lamaʿat inaugurated a dominant literary-metaphysical synthesis across Iran, Central Asia, Ottoman Anatolia, and South Asia, inspiring commentaries by Shah Niʿmatullah Wali and ʿAbd al-Rahman Jami (Ashiʿʿat al-Lamaʿat).",
+      "contemporaryRelevance": "Contemporary scholarship in comparative mysticism, Persian poetics, and Akbari studies examines ʿIraqi as the decisive pivot whereby philosophical ontology became experiential love poetry sung in samaʿ assemblies from Konya to Multan.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historical Chronicle & Biographical Record",
+          "name": "Muʿin al-Din Sulayman Parwana",
+          "relationship": "Seljuk statesman of Rum who became ʿIraqi's devoted disciple and built a khanaqah for him in Tokat",
+          "slug": null
+        },
+        {
+          "evidenceType": "Biographical & Hagiographical Record",
+          "name": "Kabir al-Din (son of ʿIraqi)",
+          "relationship": "Son born in Multan who rejoined ʿIraqi in Damascus during his final days and accompanied his funeral",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern philological scholarship questions the authenticity of the ʿUshshaq-nama and of the anonymous early biography (Muqaddima) attached to his Diwan, which embellishes his Qalandar travels with stock romantic episodes.",
+        "historicalEvidence": "His twenty-five-year discipleship under Bahaʾ al-Din Zakariya in Multan, attendance at Qunawi's Konya circle, patronage by Muʿin al-Din Parwana in Tokat, Mamluk reception in Cairo, and burial near Ibn al-ʿArabi in Damascus in 1289 are solidly attested.",
+        "philosophicalCommentary": "Where Ahmad Ghazali's Sawanih posited Love (ʿishq) as the ultimate reality beyond lover and beloved, ʿIraqi identified that primordial Love explicitly with the Sheer Being (al-wujud al-mahd) of Akbari metaphysics.",
+        "traditionalNarrative": "Classical hagiographies portray Bahaʾ al-Din Zakariya recognizing ʿIraqi's inward fire even when he composed ecstatic ghazals during his first forty-day khalwa in Multan instead of silent meditation, awarding him his own cloak and daughter in marriage."
+      },
+      "extendedBiography": "Born near Hamadan around 1213, Ibrahim ibn Buzurgmihr Fakhr al-Din ʿIraqi mastered Quranic and literary sciences in youth before joining wandering Qalandars heading to India. In Multan he entered the Suhrawardi khanaqah of Bahaʾ al-Din Zakariya, remaining his disciple and son-in-law for twenty-five years until Zakariya's death around 1262, after which ʿIraqi journeyed through Oman and the Hijaz to Seljuk Anatolia.\\n\\nIn Konya he attended Sadr al-Din al-Qunawi's lectures on Ibn al-ʿArabi's Fusus al-Hikam, composing his prosimetric masterpiece Lamaʿat (Divine Flashes) in the style of Ahmad Ghazali's Sawanih. Patronized in Tokat by Muʿin al-Din Parwana and later honored in Cairo and Damascus, he died in Damascus in 1289 and was buried beside Ibn al-ʿArabi on Mount Qasiyun.",
+      "historicalControversies": "Like Awhad al-Din Kirmani before him, ʿIraqi drew suspicion from conservative jurists and rival courtiers in Anatolia, Egypt, and Syria for associating with wandering Qalandars, celebrating samaʿ, and contemplating divine beauty in human form, though senior masters like Zakariya and Qunawi vouched for his sanctity.",
+      "majorTeachings": [
+        "Love (ʿishq) is identical with the One Divine Essence disclosing Itself simultaneously as Lover and Beloved.",
+        "Multiplicity consists of shifting mirrors reflecting the single Face of the Beloved according to each locus's preparedness.",
+        "Annihilation in passionate longing transforms dualistic perception into direct witnessing of all-pervasive Unity."
+      ],
+      "manuscriptsTextualHeritage": "Early fourteenth-century manuscripts preserve both his Diwan and Lamaʿat, accompanied by an extensive commentary tradition culminating in Jami's Ashiʿʿat al-Lamaʿat (1481) and Yar ʿAli Shirazi's Lamahat, testifying to Lamaʿat's status as a core textbook of Persian philosophical Sufism.",
+      "philosophicalContributions": [
+        "Synthesized the Khurasani school of mystical love (Ahmad Ghazali) with the Andalusi-Anatolian ontology of Ibn al-ʿArabi and Qunawi.",
+        "Demonstrated how poetic paradox and musical rhythm convey non-dual metaphysical truths inaccessible to syllogistic prose."
+      ],
+      "primarySources": [
+        {
+          "citation": "Fakhr al-Din ʿIraqi, Kulliyyat-i ʿIraqi, ed. Saʿid Nafisi (Tehran, 1959); Lamaʿat, ed. Javad Nurbakhsh / Muhammad Khwajawi",
+          "note": "Critical editions of ʿIraqi's Lamaʿat, Diwan, and early anonymous Persian biography.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Ashiʿʿat al-Lamaʿat & Nafahat al-Uns min Hadarat al-Quds",
+          "note": "Authoritative Timurid Akbari commentary on Lamaʿat and biographical notice detailing Qunawi's endorsement.",
+          "sourceType": "Classical Commentary & Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "William C. Chittick & Peter Lamborn Wilson",
+          "publication": "Paulist Press",
+          "title": "Fakhruddin ʿIraqi: Divine Flashes",
+          "year": "1982"
+        },
+        {
+          "author": "William C. Chittick",
+          "publication": "Encyclopaedia Iranica",
+          "title": "ʿErāqī, Faḵr-al-Dīn Ebrāhīm",
+          "year": "1998"
+        },
+        {
+          "author": "Eve Feuillebois-Pierunek",
+          "publication": "Institut Français d'Études Anatoliennes / Peeters",
+          "title": "À la croisée des voies célestes: Fakhr al-Dīn ʿErāqī, poésie mystique et expression poétique en Perse médiévale",
+          "year": "2002"
+        }
+      ],
+      "spiritualPractices": [
+        "Suhrawardi forty-day cellular retreat (chilla/khalwa) integrated with poetic composition and invocation.",
+        "Samaʿ assemblies featuring sung Persian ghazals and meditative audition."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Autobiographical Verse & Classical Tabaqat Consensus",
+          "name": "Bahaʾ al-Din Zakariya Multani",
+          "relationship": "Primary Suhrawardi initiatic master (and father-in-law) in Multan for twenty-five years",
+          "slug": "baha-al-din-zakariya"
+        },
+        {
+          "evidenceType": "Textual Preface of Lamaʿat & Tabaqat Consensus",
+          "name": "Sadr al-Din al-Qunawi",
+          "relationship": "Akbari metaphysical mentor in Konya whose lectures on Fusus al-Hikam inspired Lamaʿat",
+          "slug": "sadr-al-din-qunawi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu Hafs ʿUmar al-Suhrawardi -> Bahaʾ al-Din Zakariya Multani -> Fakhr al-Din ʿIraqi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Suhrawardiyya Multan Initiatic Line"
+        },
+        {
+          "chainSummary": "Muhyi al-Din Ibn al-ʿArabi -> Sadr al-Din al-Qunawi -> Fakhr al-Din ʿIraqi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Akbariyya Metaphysical Circle of Konya"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Shaykh Fakhr al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated khalifa and son-in-law of Bahaʾ al-Din Zakariya in Multan, serving in the Suhrawardi order for a quarter-century.",
+        "isDisputed": false,
+        "role": "Initiated Master",
+        "slug": "suhrawardiyya"
+      },
+      {
+        "affiliationNote": "Studied Ibn al-ʿArabi's Fusus al-Hikam directly under Sadr al-Din al-Qunawi in Konya, authoring Lamaʿat with Qunawi's explicit approval.",
+        "isDisputed": false,
+        "role": "Doctrinal Transmitter",
+        "slug": "akbariyya"
+      }
+    ],
+    "name": "Fakhr al-Din ʿIraqi",
+    "originalScriptName": "فخر الدين العراقي / فخرالدین عراقی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Lamaʿat (Divine Flashes, authored prosimetrum)",
+      "Diwan-i Fakhr al-Din ʿIraqi (ghazals & rubaʿiyyat)",
+      "Jami, Ashiʿʿat al-Lamaʿat & Nafahat al-Uns"
+    ],
+    "regionSlug": "hamadan-rayy",
+    "residenceCenters": [
+      "Hamadan",
+      "Multan",
+      "Konya",
+      "Tokat",
+      "Cairo",
+      "Damascus"
+    ],
+    "shortSummary": "Persian Sufi poet and metaphysician whose Lamaʿat fused Akbari ontology with the ecstatic love mysticism of Persian verse.",
+    "slug": "fakhr-al-din-iraqi",
+    "teachingCenters": [
+      "Multan",
+      "Tokat",
+      "Cairo",
+      "Damascus"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "unity-of-being",
+      "poetry-artistic-expression",
+      "sama-sacred-music",
+      "divine-names-attributes"
+    ],
+    "transmissionNotes": [
+      "Initiated and trained for twenty-five years under Bahaʾ al-Din Zakariya in Multan.",
+      "Studied Fusus al-Hikam under Sadr al-Din al-Qunawi in Konya, composing Lamaʿat under his gaze."
+    ],
+    "transmissionRoleLabel": "Suhrawardi Master & Akbari Mystical Poet",
+    "verificationStatus": "verified_with_disputed_elements"
+  },
+  {
+    "alternateNames": [
+      "Abu Muhammad Muslih al-Din ibn ʿAbd Allah Shirazi",
+      "Shaykh Muslih al-Din Saʿdi",
+      "Shaykh-i Ajal Saʿdi"
+    ],
+    "archiveId": "SSC-MPA-0213",
+    "biography": "Educated at the Baghdad Nizamiyya and guided by Abu Hafs ʿUmar al-Suhrawardi, Saʿdi Shirazi distilled Sufi ethics, practical wisdom, and devotional lyricism into Bustan and Gulistan.",
+    "birthPlace": "Shiraz, Fars, Persia",
+    "birthYear": 1210,
+    "birthYearApprox": true,
+    "burialLocation": "Saʿdiyya (former ribat of Saʿdi), Shiraz, Iran",
+    "chronologyNote": "Born ca. 606 AH / 1210 CE in Shiraz; died between 690 and 694 AH / 1291–1294 CE (standardly cited 1291 CE) in Shiraz.",
+    "civilizationalImpacts": [
+      "Established Gulistan and Bustan as foundational ethical textbooks across Ottoman, Safavid, and Mughal schools.",
+      "Embedded Suhrawardi Sufi ethics of humility, service, and adab into everyday Persianate civic culture.",
+      "Perfected the classical Persian ghazal form, bridging earthly tenderness and mystical longing before Hafez."
+    ],
+    "connectedModules": [
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      }
+    ],
+    "deathYear": 1291,
+    "deathYearApprox": true,
+    "doctrinalConcepts": [
+      "Organic unity of humankind (Bani Adam)",
+      "Sufi ethics of humility and service (khidma)",
+      "Practical spiritual courtesy (adab)",
+      "Contentment (qanaʿat) and trust in Providence"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Didactic-Mystical Masnavi",
+          "note": "Completed in 1257 CE (originally titled Saʿdi-nama) in ten chapters covering justice, beneficence, divine love, humility, contentment, and repentance.",
+          "originalTitle": "بوستان (سعدی‌نامه)",
+          "title": "Bustan (The Orchard)"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Prosimetric Ethical Classic",
+          "note": "Completed in 1258 CE in eight chapters blending rhythmic Persian prose and aphoristic verse on kings, dervish morals, contentment, education, and companionship.",
+          "originalTitle": "گلستان",
+          "title": "Gulistan (The Rose Garden)"
+        },
+        {
+          "attributionStatus": "Authentic",
+          "genre": "Lyrical Poetry Collection",
+          "note": "Masterful corpus of ghazals, qasidas, and moral epistles preserved within Kulliyyat-i Saʿdi.",
+          "originalTitle": "غزلیات و کلیات سعدی",
+          "title": "Ghazaliyyat (Kulliyyat-i Saʿdi)"
+        }
+      ],
+      "civilizationalInfluence": "For over six centuries, Saʿdi's Gulistan and Bustan served as the premier primer of Persian literacy, statecraft, and Sufi-inflected moral refinement from Sarajevo and Istanbul to Samarkand, Delhi, and Bengal. His famous 'Bani Adam' verses on the shared spiritual body of humanity became an enduring emblem of Islamic humanism and entered early modern European literature through seventeenth- and eighteenth-century translations.",
+      "contemporaryRelevance": "Saʿdi remains essential to modern discussions of Islamic virtue ethics, social justice, spiritual realism, and global humanism, demonstrating how classical Sufism addressed rulers, merchants, scholars, and ordinary believers without retreating from civic life.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern literary historians rightly caution against treating every first-person anecdote in Bustan and Gulistan—such as tales of Crusader captivity in Tripoli or exploits at Somnath—as literal autobiography rather than pedagogical narrative persona.",
+        "historicalEvidence": "His studies at the Baghdad Nizamiyya, direct instruction under Shihab al-Din Abu Hafs ʿUmar al-Suhrawardi (before 1234), return to Salghurid Shiraz by 1256, correspondence with Ilkhanid ministers Shams al-Din and ʿAta-Malik Juwayni, and retirement at his Shiraz khanaqah are well documented.",
+        "philosophicalCommentary": "Saʿdi exemplifies practical Sufism (tasawwuf-i ʿamali) in the Suhrawardi mold: distrusting ostentatious asceticism while defining true path-walking (tariqat) bluntly as 'nothing other than service to creation' (juz khidmat-i khalq nist).",
+        "traditionalNarrative": "Persian biographical tadhkiras and travelers such as Ibn Battuta describe Saʿdi's final years at his garden-ribat outside Shiraz, where he hosted wayfarers, washed guests' garments with his own hands, and left a revered marble cistern and tomb."
+      },
+      "extendedBiography": "Born in Shiraz around 1210 into a family of religious scholars, Muslih al-Din Abu Muhammad ʿAbd Allah Saʿdi departed his homeland amid political upheaval to study at the Nizamiyya Madrasa in Baghdad. There he received spiritual instruction from the Suhrawardi master Shihab al-Din Abu Hafs ʿUmar al-Suhrawardi before spending nearly three decades traveling across Iraq, Syria, the Hijaz, and Anatolia.\\n\\nReturning to Shiraz under Salghurid patronage around 1256, he composed the verse Bustan (1257) and prosimetric Gulistan (1258), alongside celebrated mystical-lyrical ghazals. Retiring to his ribat on the outskirts of Shiraz until his death around 1291, Saʿdi established the benchmark of classical Persian prose and infused Sufi humility, justice, and adab into everyday Muslim education.",
+      "historicalControversies": "Throughout Gulistan Book II ('On the Morals of Dervishes'), Saʿdi sharply critiqued hypocritical wearers of the patched Sufi cloak (khirqa) who exploited pious endowments while neglecting inward sincerity, sparking lasting ethical self-examination within khanaqah institutions.",
+      "majorTeachings": [
+        "The spiritual path lies not in prayer beads or patched cloaks, but in sincere devotion to God expressed through service to humanity.",
+        "All human beings share a single spiritual origin ('created of one essence'), obligating empathy for another's suffering.",
+        "Just governance and self-restraint outperform harshness; rulers are shepherds accountable to God for the weak."
+      ],
+      "manuscriptsTextualHeritage": "While Saʿdi established no formal hereditary Sufi silsila, residing in his Shiraz ribat as an independent moral teacher, his Kulliyyat was compiled and organized within decades of his death by ʿAli ibn Ahmad Bisutun (1326–1334), surviving in countless illuminated manuscripts across the Islamic world.",
+      "philosophicalContributions": [
+        "Translated Suhrawardi institutional adab and Ghazalian practical ethics into universally accessible narrative parables.",
+        "Harmonized lyrical celebration of beauty and love with sober moral realism and civic responsibility."
+      ],
+      "primarySources": [
+        {
+          "citation": "Saʿdi Shirazi, Kulliyyat-i Saʿdi (Bustan, Gulistan, Ghazaliyyat), ed. Muhammad-ʿAli Furughi; Bustan & Gulistan eds. Ghulam-Husayn Yusufi (Tehran, 1989)",
+          "note": "Standard critical editions containing explicit autobiographical references to Abu Hafs ʿUmar al-Suhrawardi.",
+          "sourceType": "Authored Primary Text"
+        },
+        {
+          "citation": "Ibn Battuta, Rihla (Tuhfat al-Nuzzar fi Gharaʾib al-Amsar) (14th c.)",
+          "note": "Early fourteenth-century eyewitness account of Saʿdi's surviving Shiraz zawiyah/ribat and pious legacy.",
+          "sourceType": "Historical Travelogue"
+        },
+        {
+          "citation": "ʿAbd al-Rahman Jami, Nafahat al-Uns & Baharistan (15th c.)",
+          "note": "Classical Sufi recognition of Saʿdi's spiritual rank and discipleship under Suhrawardi.",
+          "sourceType": "Classical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Homa Katouzian",
+          "publication": "Oneworld Publications",
+          "title": "Saʿdi: The Poet of Life, Love and Compassion",
+          "year": "2006"
+        },
+        {
+          "author": "Paul Losensky",
+          "publication": "Encyclopaedia Iranica",
+          "title": "Saʿdī",
+          "year": "2012"
+        },
+        {
+          "author": "G. M. Wickens",
+          "publication": "University of Toronto Press",
+          "title": "Morals Pointed and Tales Adorned: The Bustan of Saʿdi",
+          "year": "1974"
+        }
+      ],
+      "spiritualPractices": [
+        "Hospitality and service to travelers and the poor (khidmat-i khalq) maintained at his Shiraz ribat.",
+        "Reflective muhasaba (moral self-examination), gratitude (shukr), and nocturnal supplication (munajat)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Direct Autobiographical Attestation in Bustan Book II",
+          "name": "Abu Hafs ʿUmar al-Suhrawardi",
+          "relationship": "Sufi mentor in Baghdad who counseled Saʿdi in charitable vision and spiritual courtesy (adab)",
+          "slug": "shihab-al-din-umar-suhrawardi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Abu al-Najib al-Suhrawardi -> Abu Hafs ʿUmar al-Suhrawardi -> Saʿdi Shirazi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Suhrawardiyya Ethical & Ribat Fellowship"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Shaykh Muslih al-Din",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Received direct spiritual instruction from Abu Hafs ʿUmar al-Suhrawardi in Baghdad and later maintained a ribat outside Shiraz.",
+        "isDisputed": false,
+        "role": "Trained Disciple & Ethical Transmitter",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "Saʿdi Shirazi",
+    "originalScriptName": "سعدي الشيرازي / سعدی شیرازی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Bustan (Saʿdi-nama, 1257 didactic-mystical verse)",
+      "Gulistan (1258 prosimetric classic of Sufi adab)",
+      "Kulliyyat-i Saʿdi (ed. Bisutun / Yusufi)"
+    ],
+    "regionSlug": "shiraz",
+    "residenceCenters": [
+      "Shiraz",
+      "Baghdad",
+      "Damascus"
+    ],
+    "shortSummary": "Master poet of Shiraz trained in Baghdad under Abu Hafs ʿUmar al-Suhrawardi whose Bustan and Gulistan shaped Islamic ethics.",
+    "slug": "sadi-shirazi",
+    "teachingCenters": [
+      "Shiraz"
+    ],
+    "themes": [
+      "adab-spiritual-etiquette",
+      "ihsan-spiritual-excellence",
+      "poetry-artistic-expression",
+      "social-reform-justice",
+      "education-knowledge-preservation"
+    ],
+    "transmissionNotes": [
+      "Received direct spiritual counsel in Baghdad from Shaykh Abu Hafs ʿUmar al-Suhrawardi.",
+      "Maintained a ribat outside Shiraz while transmitting Sufi adab through Bustan and Gulistan."
+    ],
+    "transmissionRoleLabel": "Suhrawardi-Trained Sage & Master of Persian Adab",
+    "verificationStatus": "verified"
+  }
+]
