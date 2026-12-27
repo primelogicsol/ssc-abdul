@@ -1,0 +1,1008 @@
+[
+  {
+    "alternateNames": [
+      "Baha al-Din Zakariyya Multani",
+      "Shaykh al-Islam Bahauddin Zakariya",
+      "Baha-ud-Din Zakariya al-Qurashi"
+    ],
+    "archiveId": "SSC-MPA-0030",
+    "biography": "Trained in Baghdad under Shihab al-Din Umar al-Suhrawardi, Bahauddin Zakariya established the Suhrawardi khanaqah in Multan, uniting Shariah scholarship, disciplined contemplation, and civic leadership.",
+    "birthPlace": "Kot Kehror (near Multan, Punjab)",
+    "birthYear": 1170,
+    "birthYearApprox": true,
+    "burialLocation": "Shrine of Bahauddin Zakariya, Multan, Punjab, Pakistan",
+    "chronologyNote": "Born c. 1170 CE (some chronicles give 1182 CE); died 7 Safar 661 AH / December 1262 CE (with 666 AH / 1267 CE recorded in variant sources).",
+    "civilizationalImpacts": [
+      "Established Multan as the administrative and educational hub of the Suhrawardiyya across northwestern India.",
+      "Mediated diplomatically with invading Mongol armies to shield Multan's civilian population from sack."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/regions",
+        "label": "Civilizational Regions"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1262,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Sobriety and Shariah observance (sahw)",
+      "Synthesis of wealth and inner detachment",
+      "Structured khanaqah spiritual discipline",
+      "Purification via dhikr and forty-day khalwah"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Traditionally Attributed / Extant Liturgical Compendium",
+          "genre": "Liturgical Devotional Manual",
+          "note": "Compendium of daily litanies, Quranic recitations, and Suhrawardi supererogatory prayers recited across South Asian Suhrawardi centers.",
+          "originalTitle": "الأوراد",
+          "title": "Al-Awrad (Khulasa al-Arifin)"
+        }
+      ],
+      "civilizationalInfluence": "Bahauddin Zakariya institutionalized the Suhrawardiyya across Multan, Uch, and Sindh, creating a durable model of endowed urban Sufism that combined rigorous Quranic and hadith scholarship with maritime and overland commercial networks, famine relief, and stabilizing political mediation during the thirteenth-century Mongol frontier crises.",
+      "contemporaryRelevance": "His legacy endures across southern Punjab and Sindh as an exemplar of balanced spiritual sobriety, philanthropic stewardship of wealth, and civic responsibility anchored in contemplative interiority.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested in Classical Tabaqat and Malfuzat",
+          "name": "Sadr al-Din Arif Multani",
+          "relationship": "Son and Principal Spiritual Successor (Sajjada-nishin) in Multan",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested in Persian Literary and Sufi Chronicles",
+          "name": "Fakhr al-Din Ibrahim Iraqi",
+          "relationship": "Prominent Persian Mystical Poet and Initiated Disciple",
+          "slug": "fakhruddin-iraqi"
+        },
+        {
+          "evidenceType": "Classical Tabaqat Consensus",
+          "name": "Jalal al-Din Surkh-Posh Bukhari",
+          "relationship": "Khalifa Who Established the Uch Branch of the Suhrawardiyya",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Later hagiographies sometimes exaggerate sectarian rivalry between Suhrawardi wealth and Chishti poverty, whereas early malfuzat such as Fawa'id al-Fu'ad document mutual respect and cordial correspondence between Bahauddin Zakariya and Baba Farid Ganj-e-Shakar.",
+        "historicalEvidence": "Attested in thirteenth- and fourteenth-century Indo-Persian chronicles (Minhaj-i Siraj Juzjani's Tabaqat-i Nasiri) and early Chishti malfuzat (Fawa'id al-Fu'ad), confirming his investiture by Shihab al-Din Umar al-Suhrawardi, alliance with Sultan Iltutmish against Qabacha, and diplomatic intervention during the Mongol siege of Multan in 1246–1247.",
+        "philosophicalCommentary": "While trained in the sober junaydi-suhrawardi theological synthesis, his acceptance of Fakhr al-Din Iraqi's Akbarian love lyrics reveals an institutional space able to accommodate ecstatic Persian metaphysics within Shariah boundaries.",
+        "traditionalNarrative": "Regional hagiographical tradition portrays his rapid seventeen-day spiritual maturation in Baghdad, miraculous protection of Multan, and legendary encounters with wandering Qalandars including Lal Shahbaz Qalandar."
+      },
+      "extendedBiography": "Born near Multan into a family of Qurayshi origin settled in southern Punjab, Bahauddin Zakariya memorized the Quran early and traveled to Khorasan, Bukhara, the Haramayn, and Jerusalem to master hadith and fiqh. In Baghdad he became a disciple of Shihab al-Din Umar al-Suhrawardi, receiving the khirqa and appointment as khalifa for northwestern India after intensive training.\n\nReturning to Multan in the early thirteenth century, he founded a richly endowed khanaqah with granaries, guest quarters, and study halls. Unlike the Chishti preference for absolute poverty and aloofness from courts, he maintained cordial ties with Sultan Iltutmish, held the title Shaykh al-Islam, and deployed institutional wealth for famine relief and diplomacy during Mongol sieges.",
+      "historicalControversies": "His support for Sultan Shams al-Din Iltutmish of Delhi against the local ruler Nasir al-Din Qabacha drew political scrutiny, while austere mendicants and Qalandars occasionally challenged his accumulation of endowments—critiques he countered by insisting that worldly possessions harm only hearts attached to them.",
+      "majorTeachings": [
+        "Strict adherence to Prophetic law (Shariah) and ritual regularity is the indispensable foundation of authentic mystical realization.",
+        "Possession of lawful wealth is spiritually permissible when the heart remains detached and resources serve public charity.",
+        "Seclusion (khalwah) and regulated dhikr purify the soul more reliably than unregulated public displays of ecstasy."
+      ],
+      "manuscriptsTextualHeritage": "Although Bahauddin Zakariya left few formal theoretical treatises beyond liturgical collections such as Al-Awrad and brief epistolary fragments, his teachings survive through early Indo-Persian malfuzat notices (especially Fawa'id al-Fu'ad) and sixteenth-century hagiographical compendia like Jamali's Siyar al-Arifin, alongside manuscript copies of his litanies preserved in Punjab and Sindh libraries.",
+      "philosophicalContributions": [
+        "Articulated an ethic of spiritual sobriety (sahw) demonstrating that interior poverty (faqr) depends on non-attachment of the heart rather than material destitution.",
+        "Translated Shihab al-Din Umar al-Suhrawardi's Baghdad khanaqah rule (Awarif al-Ma'arif) into the socio-political landscape of the Indus frontier."
+      ],
+      "primarySources": [
+        {
+          "citation": "Amir Hasan Sijzi, Fawa'id al-Fu'ad (discourses of Nizamuddin Auliya preserving early anecdotes on Bahauddin Zakariya)",
+          "note": "Earliest reliable Indo-Persian Sufi testimony regarding his khanaqah governance and ethos.",
+          "sourceType": "Malfuzat (Recorded Discourses)"
+        },
+        {
+          "citation": "Hamid ibn Fazlallah Jamali (d. 1536), Siyar al-Arifin",
+          "note": "Detailed Suhrawardi biographical account compiled by a later Multani-affiliated scholar-poet.",
+          "sourceType": "Biographical Tabaqat"
+        },
+        {
+          "citation": "Abd al-Haqq Muhaddith Dihlawi (d. 1642), Akhbar al-Akhyar fi Asrar al-Abrar",
+          "note": "Critical Mughal-era biographical compendium evaluating early South Asian Suhrawardi masters.",
+          "sourceType": "Biographical Compendium"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Journal of the Pakistan Historical Society / Some Aspects of Religion and Politics in India during the Thirteenth Century",
+          "title": "The Suhrawardi Silsilah and Its Influence on Medieval Indian Politics",
+          "year": "1961"
+        },
+        {
+          "author": "Saiyid Athar Abbas Rizvi",
+          "publication": "Munshiram Manoharlal",
+          "title": "A History of Sufism in India, Vol. 1",
+          "year": "1978"
+        },
+        {
+          "author": "Qamar-ul Huda",
+          "publication": "RoutledgeCurzon",
+          "title": "Striving for Divine Union: Spiritual Exercises for Suhrawardi Sufis",
+          "year": "2003"
+        }
+      ],
+      "spiritualPractices": [
+        "Structured forty-day spiritual retreats (chilla / khalwah) focused on continuous supererogatory prayer and Quranic recitation.",
+        "Daily recitation of prescribed Suhrawardi litanies (awrad) paired with disciplined khanaqah etiquette (adab)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Shihab al-Din Umar al-Suhrawardi",
+          "relationship": "Primary Initiatic Master in Baghdad Who Conferred the Khirqa and Khilafat",
+          "slug": "shihab-al-din-umar-al-suhrawardi"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Shihab al-Din Umar al-Suhrawardi -> Bahauddin Zakariya Multani -> Sadr al-Din Arif -> Rukn al-Din Abu'l Fath (Rukn-e-Alam)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Suhrawardiyya (Multan Trunk)"
+        },
+        {
+          "chainSummary": "Shihab al-Din Umar al-Suhrawardi -> Bahauddin Zakariya Multani -> Jalal al-Din Surkh-Posh Bukhari -> Jahaniyan Jahangasht",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Suhrawardiyya (Uch Sharif Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Shaykh al-Islam",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Invested in Baghdad as principal deputy of Shihab al-Din Umar al-Suhrawardi for Multan and northwestern India.",
+        "isDisputed": false,
+        "role": "Principal South Asian Transmitter",
+        "slug": "suhrawardiyya"
+      }
+    ],
+    "name": "Bahauddin Zakariya",
+    "originalScriptName": "بهاء الدين زكريا ملتاني",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Al-Awrad (attributed liturgical manual of Suhrawardi devotions)",
+      "Amir Hasan Sijzi, Fawa'id al-Fu'ad (early malfuzat notices)",
+      "Hamid ibn Fazlallah Jamali, Siyar al-Arifin (Suhrawardi biography)"
+    ],
+    "regionSlug": "multan",
+    "residenceCenters": [
+      "Multan",
+      "Bukhara",
+      "Baghdad",
+      "Jerusalem"
+    ],
+    "shortSummary": "Chief architect of the Suhrawardiyya order in South Asia, establishing Multan as a premier center of institutional Sufism.",
+    "slug": "bahauddin-zakariya",
+    "teachingCenters": [
+      "Multan"
+    ],
+    "themes": [
+      "institutional-orders",
+      "khanaqah-ribat-institutions",
+      "khalwah-spiritual-retreat",
+      "adab-spiritual-etiquette",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Invested directly as khalifa in Baghdad by Shihab al-Din Umar al-Suhrawardi.",
+      "Transmitted the Suhrawardi lineage to Sadr al-Din Arif and Fakhr al-Din Iraqi."
+    ],
+    "transmissionRoleLabel": "Principal Architect of the South Asian Suhrawardiyya",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Farid al-Din Mas'ud",
+      "Ganj-i Shakar",
+      "Baba Farid",
+      "Shaykh Fariduddin Masud"
+    ],
+    "archiveId": "SSC-MPA-0031",
+    "biography": "Principal successor of Qutbuddin Bakhtiyar Kaki, Farid al-Din Mas'ud established his jama'at-khana in Ajodhan, training Nizamuddin Auliya and shaping South Asian ascetic and vernacular piety.",
+    "birthPlace": "Khotwal (near Multan, Punjab)",
+    "birthYear": 1179,
+    "birthYearApprox": true,
+    "burialLocation": "Shrine of Baba Farid, Pakpattan (formerly Ajodhan), Punjab, Pakistan",
+    "chronologyNote": "Born c. 1173–1179 CE in Khotwal near Multan; died 5 Muharram 664 AH / October 1265 or 1266 CE in Ajodhan (modern Pakpattan).",
+    "civilizationalImpacts": [
+      "Transformed Ajodhan into an open spiritual sanctuary serving mendicants, scholars, and rural communities.",
+      "Inspired early Punjabi mystical poetry, with devotional slokas preserved in the Sikh Guru Granth Sahib."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/knowledge-systems/stations",
+        "label": "Stations of the Path"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1266,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Voluntary poverty and trust in God (faqr)",
+      "Egalitarian living in the jama'at-khana",
+      "Ascetic mortification of the lower self",
+      "Aloofness from royal patronage and courts"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "By relocating Chishti leadership from the imperial capital of Delhi to rural Ajodhan along the Sutlej river, Baba Farid anchored Islamic mysticism in the agrarian and pastoral society of Punjab while training Nizamuddin Auliya to project the Chishti order across the entire Indian subcontinent. His moral authority also bridged religious communities, leaving an indelible imprint on Punjabi literary consciousness and Sikh scriptural memory.",
+      "contemporaryRelevance": "Venerated by Muslims, Sikhs, and Hindus alike across Punjab and the global South Asian diaspora, Baba Farid remains a foundational voice of vernacular humility, anti-materialism, and shared regional sacred heritage.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested in Fawa'id al-Fu'ad",
+          "name": "Nizamuddin Auliya",
+          "relationship": "Principal Khalifa Who Consolidated the Pan-Indian Chishti-Nizami Order",
+          "slug": "nizamuddin-auliya"
+        },
+        {
+          "evidenceType": "Historically Attested in Early Chishti Sources",
+          "name": "Jamal al-Din Hansawi",
+          "relationship": "Senior Disciple, Poet-Scholar, and Deputy Based in Hansi",
+          "slug": null
+        },
+        {
+          "evidenceType": "Traditional Silsila and Later Biographical Consensus",
+          "name": "Ala al-Din Ali Ahmad Sabir Kaliyari",
+          "relationship": "Nephew and Disciple Remembered as Eponym of the Chishti-Sabiri Branch",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Modern philologists and historians debate whether the 112 Punjabi slokas and four shabads preserved under 'Shaikh Farid' in the Adi Granth were composed directly by Farid al-Din Mas'ud in the thirteenth century, transmitted orally and reshaped by his descendants such as Shaikh Ibrahim Farid Sani (d. 1554), or represent an evolving Pakpattan poetic corpus. Apocryphal malfuzat attributed directly to Baba Farid (such as Rahat al-Qulub and Asrar al-Awliya) were already identified as fabrications by Nizamuddin Auliya and Nasiruddin Chiragh Dehlavi.",
+        "historicalEvidence": "Firmly documented through the eyewitness recollections of his chief disciple Nizamuddin Auliya recorded between 1308 and 1322 in Amir Hasan Sijzi's Fawa'id al-Fu'ad, supplemented by Amir Khurd's Siyar al-Awliya (compiled by the grandson of Baba Farid's disciple Muhammad Kirmani).",
+        "philosophicalCommentary": "Rather than authoring speculative metaphysical treatises, Baba Farid embodied existential asceticism (zuhd) and experiential gnosis, using commentary on Abu Hafs Umar al-Suhrawardi's Awarif al-Ma'arif and Lawa'ih of Qadi Hamid al-Din Nagauri to train his inner circle.",
+        "traditionalNarrative": "Hagiographical tradition recounts miraculous austerities such as the inverted forty-day retreat (chilla-yi ma'kus) and explains his epithet Ganj-e-Shakar ('Treasury of Sweetness') through wondrous accounts of pebbles or earth turning to sugar during his prolonged fasts."
+      },
+      "extendedBiography": "Born in Khotwal near Multan to a learned family, Farid al-Din Mas'ud studied in Multan, where he met Qutbuddin Bakhtiyar Kaki and entered his discipleship. After rigorous ascetic training in Delhi and Hansi, he received Qutbuddin's spiritual insignia in 1235 and withdrew from capital politics to settle in the remote Punjab town of Ajodhan.\n\nAt Ajodhan (modern Pakpattan), Baba Farid led an egalitarian jama'at-khana grounded in shared subsistence, fasting, nocturnal vigil, and rejection of royal land grants. Through his chief successor Nizamuddin Auliya, his teachings radiated across South Asia, while Punjabi mystical verses linked to his legacy profoundly shaped regional vernacular literature and the Adi Granth.",
+      "historicalControversies": "Local state officials and orthodox qadis in Ajodhan occasionally opposed Baba Farid's sama assemblies and influence among rural populations, while Sultanate vizier Ulugh Khan (later Sultan Balban) unsuccessfully attempted to draw him into royal patronage through offers of villages and cash endowments.",
+      "majorTeachings": [
+        "Authentic poverty (faqr) requires complete reliance on God (tawakkul), refusal of state stipends, and immediate distribution of any unsolicited gifts.",
+        "Spiritual forbearance demands absorbing human hostility without retaliation—being like a needle that sews together rather than shears that cut apart.",
+        "Awareness of mortality and rigorous disciplining of the lower self (nafs) awaken genuine humility and longing for the Divine."
+      ],
+      "manuscriptsTextualHeritage": "Baba Farid did not author authentic prose books; spurious Persian malfuzat circulating in his name (Asrar al-Awliya, Rahat al-Qulub) were explicitly rejected by early Chishti masters. His authentic teachings survive verbatim through Nizamuddin Auliya's recollections in Fawa'id al-Fu'ad, biographical traditions in Siyar al-Awliya, and the Gurmukhi manuscript tradition of the Adi Granth (1604) preserving the Punjabi Farid-bani corpus.",
+      "philosophicalContributions": [
+        "Institutionalized the open Chishti jama'at-khana—a single communal hall where master, disciples, and visitors slept on the floor and shared whatever food was gathered each day.",
+        "Integrated classical Arabic-Persian Sufi pedagogy (especially Awarif al-Ma'arif) with indigenous Hindavi and Punjabi contemplative sensibilities."
+      ],
+      "primarySources": [
+        {
+          "citation": "Amir Hasan Sijzi, Fawa'id al-Fu'ad (compiled 1308–1322)",
+          "note": "Contains Nizamuddin Auliya's direct, non-hagiographical eyewitness accounts of Baba Farid's life and pedagogy at Ajodhan.",
+          "sourceType": "Malfuzat (Recorded Discourses)"
+        },
+        {
+          "citation": "Sayyid Muhammad ibn Mubarak Kirmani (Amir Khurd), Siyar al-Awliya (c. 1351–1388)",
+          "note": "Preserves family oral archives of the Kirmani household intimately bound to Baba Farid at Ajodhan.",
+          "sourceType": "Biographical Chronicle"
+        },
+        {
+          "citation": "Adi Granth / Guru Granth Sahib (compiled 1604 by Guru Arjan)",
+          "note": "Preserves 112 slokas and 4 shabads attributed to Shaikh Farid alongside Sikh commentary.",
+          "sourceType": "Vernacular Scriptural Corpus"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Idarah-i Adabiyat-i Delli",
+          "title": "The Life and Times of Shaikh Farid-u'd-din Ganj-i-Shakar",
+          "year": "1955"
+        },
+        {
+          "author": "Richard M. Eaton",
+          "publication": "Journal of Asian Studies / Essays on Islam and Indian History",
+          "title": "The Political and Religious Authority of the Shrine of Baba Farid",
+          "year": "1984"
+        },
+        {
+          "author": "Christopher Shackle",
+          "publication": "School of Oriental and African Studies / Sikh Religion, Culture and Ethnicity",
+          "title": "Early Vernacular Poetry in the Indus Valley: Making Sense of Shaikh Farid",
+          "year": "1993"
+        }
+      ],
+      "spiritualPractices": [
+        "Perpetual daytime fasting broken modestly at dusk with wild fruits (pilu and delha) or coarse bread shared equally across the jama'at-khana.",
+        "Intensive nocturnal vigils, breath-regulated dhikr, and study circles on classical Sufi manuals paired with contemplative audition (sama)."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested in Fawa'id al-Fu'ad and Siyar al-Awliya",
+          "name": "Qutbuddin Bakhtiyar Kaki",
+          "relationship": "Primary Initiatic Master Who Invested Him with Chishti Succession",
+          "slug": "qutbuddin-bakhtiyar-kaki"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mu'in al-Din Chishti -> Qutbuddin Bakhtiyar Kaki -> Baba Farid Ganj-e-Shakar -> Nizamuddin Auliya",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya (Nizamiyya Trunk)"
+        },
+        {
+          "chainSummary": "Qutbuddin Bakhtiyar Kaki -> Baba Farid Ganj-e-Shakar -> Ala al-Din Ali Ahmad Sabir Kaliyari -> Shams al-Din Turk Panipati",
+          "evidenceStatus": "Traditional Silsila",
+          "lineage": "Chishtiyya-Sabiriyya"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Ganj-e-Shakar (Treasury of Sweetness)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Chief successor of Qutbuddin Bakhtiyar Kaki and master of the Ajodhan jama'at-khana from which both Nizami and Sabiri Chishti lines trace descent.",
+        "isDisputed": false,
+        "role": "Principal Lineage Custodian",
+        "slug": "chishtiyya"
+      }
+    ],
+    "name": "Baba Farid Ganj-e-Shakar",
+    "originalScriptName": "فرید الدین مسعود گنج شکر",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Amir Hasan Sijzi, Fawa'id al-Fu'ad (sayings via Nizamuddin Auliya)",
+      "Amir Khurd, Siyar al-Awliya (early Chishti biographical chronicle)",
+      "Hamid Qalandar, Khayr al-Majalis (Chishti malfuzat testimonies)"
+    ],
+    "regionSlug": "punjab",
+    "residenceCenters": [
+      "Khotwal",
+      "Multan",
+      "Delhi",
+      "Hansi",
+      "Ajodhan (Pakpattan)"
+    ],
+    "shortSummary": "Pivotal Chishti master of Ajodhan whose ascetic discipline and vernacular ethos rooted the order across northern India.",
+    "slug": "baba-farid-ganj-e-shakar",
+    "teachingCenters": [
+      "Hansi",
+      "Ajodhan (Pakpattan)"
+    ],
+    "themes": [
+      "asceticism-renunciation",
+      "khanaqah-ribat-institutions",
+      "vernacular-mystical-literature",
+      "tazkiyah-purification",
+      "silsila-lineage-transmission"
+    ],
+    "transmissionNotes": [
+      "Succeeded Qutbuddin Bakhtiyar Kaki as head of the Chishti silsila in northern India.",
+      "Initiated Nizamuddin Auliya as his chief deputy for the pan-Indian Chishti network."
+    ],
+    "transmissionRoleLabel": "Pivotal Consolidator of the Pan-Indian Chishtiyya",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Muhammad ibn Ahmad al-Badayuni",
+      "Mahbub-i Ilahi",
+      "Sultan al-Mashayikh",
+      "Hazrat Nizamuddin"
+    ],
+    "archiveId": "SSC-MPA-0032",
+    "biography": "Chief successor of Baba Farid, Nizamuddin Auliya transformed Delhi into the center of the Chishti-Nizami network, teaching altruistic service as supreme devotion while refusing Sultanate patronage.",
+    "birthPlace": "Badayun, Uttar Pradesh, India",
+    "birthYear": 1238,
+    "birthYearApprox": false,
+    "burialLocation": "Dargah of Nizamuddin Auliya, Nizamuddin West, New Delhi, India",
+    "chronologyNote": "Born Safar 636 AH / October 1238 CE in Badayun; died 18 Rabi al-Thani 725 AH / 3 April 1325 CE in Ghiyaspur, Delhi.",
+    "civilizationalImpacts": [
+      "Established the Ghiyaspur khanqah and langar as an inclusive civic refuge during the Delhi Sultanate era.",
+      "Catalyzed the South Asian malfuzat genre through his recorded assemblies in Amir Hasan's Fawa'id al-Fu'ad.",
+      "Expanded the Chishti-Nizami network to Bengal, Gujarat, Malwa, and the Deccan through trained deputies."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      }
+    ],
+    "deathYear": 1325,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Altruistic service as transitive worship",
+      "Regulated audition of sacred poetry (sama)",
+      "Strict independence from royal patronage",
+      "Transformative divine love (ishq-i ilahi)"
+    ],
+    "dossier": {
+      "authoredWorks": [],
+      "civilizationalInfluence": "Nizamuddin Auliya transformed a regional Punjabi-Delhi ascetic lineage into a subcontinent-wide spiritual network by commissioning learned deputies to Bengal (Akhi Siraj), the Deccan (Burhanuddin Gharib), Gujarat, and Malwa. Simultaneously, his approval of Amir Hasan Sijzi's Fawa'id al-Fu'ad launched the authentic Indo-Persian malfuzat genre, while his Ghiyaspur dargah became an enduring emblem of pluralistic compassion and musical devotion.",
+      "contemporaryRelevance": "His dargah in New Delhi remains one of the Muslim world's most vibrant pilgrimage and qawwali centers, where his teaching that bringing comfort to broken hearts constitutes the highest form of worship continues to inspire intercommunal charity and ethical spirituality.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Nasiruddin Mahmud Chiragh Dehlavi",
+          "relationship": "Principal Spiritual Successor in Delhi",
+          "slug": "nasiruddin-chiragh-dehlavi"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Amir Khusrau Dehlawi",
+          "relationship": "Intimate Poet-Disciple and Companion in Delhi",
+          "slug": "amir-khusrau-dehlawi"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Burhanuddin Gharib",
+          "relationship": "Senior Khalifa Who Transmitted the Chishti-Nizami Order to the Deccan",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Spurious malfuzat works such as Afdal al-Fawa'id and Rahat al-Muhibbin—attributed to Amir Khusrau—circulated shortly after Nizamuddin's death, but critical scholarship following Muhammad Habib and Carl Ernst distinguishes them sharply from the historically verified Fawa'id al-Fu'ad personally reviewed by Nizamuddin himself.",
+        "historicalEvidence": "Exceptionally well documented through contemporaneous sources: fifteen years of his dated assemblies in Amir Hasan Sijzi's Fawa'id al-Fu'ad (1308–1322), Ziya al-Din Barani's first-hand historical observations in Tarikh-i Firuz Shahi, and Amir Khurd's Siyar al-Awliya.",
+        "philosophicalCommentary": "Integrating sound hadith scholarship (especially Mashariq al-Anwar) with ethical mysticism, he prioritized experiential love (mahabba / ishq) and compassionate social ethics over dry dialectical theology or speculative ontological disputes.",
+        "traditionalNarrative": "Popular memory preserves his celebrated retort 'Hunuz Dilli dur ast' ('Delhi is still far away') uttered when Sultan Ghiyasuddin Tughlaq threatened him while returning from Bengal—shortly before a pavilion collapse killed the Sultan outside the capital."
+      },
+      "extendedBiography": "Born in Badayun, Muhammad Nizamuddin mastered fiqh and hadith under Kamaluddin Zahid in Delhi before traveling to Ajodhan in 1257 to enter the discipleship of Baba Farid Ganj-e-Shakar. Appointed chief successor, he settled at Ghiyaspur along the Yamuna outside Delhi, where his khanqah became the foremost spiritual sanctuary of the Sultanate capital.\n\nAcross the reigns of seven sultans, Nizamuddin refused court visits and royal land grants, redistributing voluntary offerings daily through an open langar. Teaching that relieving human distress (ta'at-i muta'addi) surpasses solitary asceticism, he defended regulated sama, dispatched deputies across India, and had fifteen years of his discourses compiled by Amir Hasan Sijzi in Fawa'id al-Fu'ad.",
+      "historicalControversies": "Nizamuddin Auliya faced recurring tension with jealous sultans—notably Qutbuddin Mubarak Shah Khalji and Ghiyasuddin Tughlaq—over his refusal to attend court. Under Ghiyasuddin Tughlaq, hostile court ulama convened a formal judicial inquiry (mahzar) challenging the legality of Chishti sama; Nizamuddin defended audition on the basis of hadith, though the Sultan hesitated to ban his assemblies outright.",
+      "majorTeachings": [
+        "Transitive obedience (ta'at-i muta'addi)—feeding the hungry, consoling the sorrowful, and serving fellow creatures—carries greater spiritual merit than self-enclosed ritual acts (ta'at-i lazimi).",
+        "Spiritual masters and dervishes must guard moral autonomy by declining land grants (iqta), stipends, and entanglements with royal courts.",
+        "Sacred audition (sama) is spiritually lawful and transformative only when performed under strict ethical conditions: pure intention, worthy listeners, chaste poetry, and absence of frivolous instruments."
+      ],
+      "manuscriptsTextualHeritage": "Although Nizamuddin Auliya intentionally refrained from writing books—noting that earlier Chishti masters taught through living presence—he personally read, corrected, and endorsed Amir Hasan Sijzi's manuscript drafts of Fawa'id al-Fu'ad between 1308 and 1322. Numerous fourteenth- and fifteenth-century manuscripts of Fawa'id al-Fu'ad and Siyar al-Awliya survive in Indian, European, and Pakistani collections.",
+      "philosophicalContributions": [
+        "Formulated a rigorous Sufi social ethic distinguishing self-referential piety (ta'at-i lazimi) from socially beneficial devotion (ta'at-i muta'addi) as the measure of proximity to God.",
+        "Demonstrated how canonical hadith learning (such as Saghani's Mashariq al-Anwar) and experiential love mysticism mutually reinforce one another without courtly co-optation."
+      ],
+      "primarySources": [
+        {
+          "citation": "Amir Hasan Ala Sijzi, Fawa'id al-Fu'ad (compiled 707–722 AH / 1308–1322 CE)",
+          "note": "Verbatim record of 188 assemblies reviewed and corrected by Nizamuddin Auliya himself; English trans. Bruce B. Lawrence (Morals for the Heart, 1992).",
+          "sourceType": "Authenticated Malfuzat"
+        },
+        {
+          "citation": "Amir Khurd (Sayyid Muhammad Kirmani), Siyar al-Awliya (c. 1351–1388)",
+          "note": "Authoritative biographical encyclopedia of Nizamuddin Auliya, his teachers, and his principal khalifas.",
+          "sourceType": "Biographical Tabaqat"
+        },
+        {
+          "citation": "Ziya al-Din Barani, Tarikh-i Firuz Shahi (1357)",
+          "note": "Contemporary historian and murid's account of Nizamuddin's moral impact on the populace of Delhi.",
+          "sourceType": "Historical Chronicle"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Khaliq Ahmad Nizami",
+          "publication": "Idarah-i Adabiyat-i Delli",
+          "title": "The Life and Times of Shaikh Nizam-u'd-din Auliya",
+          "year": "1991"
+        },
+        {
+          "author": "Bruce B. Lawrence (trans.) & Khaliq Ahmad Nizami (intro.)",
+          "publication": "Paulist Press",
+          "title": "Nizam ad-Din Awliya: Morals for the Heart (Fawa'id al-Fu'ad)",
+          "year": "1992"
+        },
+        {
+          "author": "Carl W. Ernst & Bruce B. Lawrence",
+          "publication": "Palgrave Macmillan",
+          "title": "Sufi Martyrs of Love: The Chishti Order in South Asia and Beyond",
+          "year": "2002"
+        }
+      ],
+      "spiritualPractices": [
+        "Continuous personal fasting coupled with daily operation of an unrestricted public kitchen (langar) and complete evening redistribution of remaining donations.",
+        "Disciplined contemplative sama assemblies governed by the classical quadruple rule of time (zaman), place (makan), brethren (ikhwan), and inward focus."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested in Fawa'id al-Fu'ad",
+          "name": "Baba Farid Ganj-e-Shakar",
+          "relationship": "Primary Spiritual Master Who Invested Him with Khilafat in Ajodhan",
+          "slug": "baba-farid-ganj-e-shakar"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Maulana Kamaluddin Zahid",
+          "relationship": "Hadith Master in Delhi Under Whom He Studied Mashariq al-Anwar",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Mu'in al-Din Chishti -> Qutbuddin Bakhtiyar Kaki -> Baba Farid Ganj-e-Shakar -> Nizamuddin Auliya -> Nasiruddin Chiragh Dehlavi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya (Delhi Trunk)"
+        },
+        {
+          "chainSummary": "Baba Farid Ganj-e-Shakar -> Nizamuddin Auliya -> Akhi Siraj A'ina-yi Hind -> Ala al-Haqq Pandawi -> Nur Qutb-i Alam",
+          "evidenceStatus": "Classical Tabaqat Consensus",
+          "lineage": "Chishtiyya-Nizamiyya (Bengal Branch)"
+        }
+      ]
+    },
+    "historicalClassification": "lineage_custodian",
+    "honorificTitle": "Mahbub-e-Ilahi (Beloved of God) / Sultan al-Mashayikh",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Principal pan-Indian organizer of the Chishtiyya from his Ghiyaspur khanqah in Delhi.",
+        "isDisputed": false,
+        "role": "Principal Consolidator",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Eponymous master of the Nizamiyya sub-order of the Chishtiyya across South Asia.",
+        "isDisputed": false,
+        "role": "Eponymous Branch Master",
+        "slug": "nizamiyya"
+      }
+    ],
+    "name": "Nizamuddin Auliya",
+    "originalScriptName": "نظام الدین اولیاء",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Amir Hasan Sijzi, Fawa'id al-Fu'ad (discourses, 1308–1322)",
+      "Amir Khurd, Siyar al-Awliya (Chishti-Nizami biographical compendium)",
+      "Ziya al-Din Barani, Tarikh-i Firuz Shahi (contemporary chronicle)"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Badayun",
+      "Ajodhan",
+      "Delhi (Ghiyaspur)"
+    ],
+    "shortSummary": "Preeminent Chishti master of Delhi whose ethic of divine love, service, and political independence shaped South Asian Sufism.",
+    "slug": "nizamuddin-auliya",
+    "teachingCenters": [
+      "Delhi (Ghiyaspur)"
+    ],
+    "themes": [
+      "divine-love-devotion",
+      "sama-sacred-music",
+      "social-reform-justice",
+      "khanaqah-ribat-institutions",
+      "spiritual-authority-shaykhhood"
+    ],
+    "transmissionNotes": [
+      "Invested as principal khalifa by Baba Farid Ganj-e-Shakar in Ajodhan during 1265.",
+      "Dispatched khalifas including Nasiruddin Chiragh Dehlavi across the subcontinent."
+    ],
+    "transmissionRoleLabel": "Eponymous Master of the Chishti-Nizami Silsila",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Abu'l Hasan Yamin al-Din Khusrau",
+      "Tuti-yi Hind",
+      "Amir Khusrow",
+      "Turkallah"
+    ],
+    "archiveId": "SSC-MPA-0033",
+    "biography": "Intimate disciple of Nizamuddin Auliya and prolific Indo-Persian poet, Amir Khusrau bridged Sultanate court culture and Chishti sama, laying foundational aesthetics for qawwali and North Indian music.",
+    "birthPlace": "Patiyali (Etah District, Uttar Pradesh, India)",
+    "birthYear": 1253,
+    "birthYearApprox": false,
+    "burialLocation": "Dargah Complex of Nizamuddin Auliya, New Delhi, India",
+    "chronologyNote": "Born 651 AH / 1253 CE in Patiyali; died Shawwal 725 AH / October 1325 CE in Delhi, six months after the death of Nizamuddin Auliya.",
+    "civilizationalImpacts": [
+      "Shaped the Indo-Persian sabk-i Hindi literary aesthetic across five lyric diwans and the Khamsa masnavis.",
+      "Laid the foundational poetic and melodic repertoire associated with South Asian qawwali performance.",
+      "Celebrated India's languages, sciences, and ecology in Persian historical epics such as Nuh Sipihr."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/spiritual-heritage",
+        "label": "Spiritual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/practices",
+        "label": "Contemplative Practices"
+      },
+      {
+        "href": "/media/sacred-kalam",
+        "label": "Sacred Kalam Library"
+      }
+    ],
+    "deathYear": 1325,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Devotional absorption in the spiritual master",
+      "Sacred audition and musical ecstasy (sama)",
+      "Metaphysics of divine and human longing (ishq)",
+      "Synthesis of Persian and Hindavi lyricism"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Verified / Autograph-Era Manuscript Tradition",
+          "genre": "Persian Lyric Poetry (Five Diwans)",
+          "note": "Comprises Tuhfat al-Sighar, Wasat al-Hayat, Ghurrat al-Kamal, Baqiyya-yi Naqiyya, and Nihayat al-Kamal, spanning his youth to final years.",
+          "originalTitle": "كليات غزليات خسرو (خمسه دواوين)",
+          "title": "Five Persian Diwans (ending with Nihayat al-Kamal)"
+        },
+        {
+          "attributionStatus": "Historically Verified",
+          "genre": "Mystical and Romantic Masnavi Quintet",
+          "note": "Composed 1298–1302 in response to Nizami Ganjavi's Khamsa, headed by the ethico-mystical didactic epic Matla al-Anwar.",
+          "originalTitle": "خمسه امیر خسرو (مطلع الأنوار)",
+          "title": "Khamsa-yi Khusrau (including Matla al-Anwar)"
+        },
+        {
+          "attributionStatus": "Historically Verified",
+          "genre": "Historical and Cultural Masnavi",
+          "note": "Completed in 1318; its third chapter celebrates India's climate, Sanskrit learning, music, chess, and multilingual heritage.",
+          "originalTitle": "نه سپهر",
+          "title": "Nuh Sipihr (The Nine Skies)"
+        }
+      ],
+      "civilizationalInfluence": "Amir Khusrau stands as a supreme cultural synthesizer of medieval Eurasia: his Persian ghazals were admired from Delhi to Herat and Shiraz (influencing Hafiz and Jami), while his integration of Persianate prosody with Indic ragas, rhythms, and vernacular Hindavi idioms forged the enduring sonic and poetic world of South Asian Chishti shrines and Hindustani classical music.",
+      "contemporaryRelevance": "Performed nightly at Sufi shrines across India and Pakistan—where every Chishti qawwali assembly traditionally opens with his Persian hymn 'Man Kunto Maula' or vernacular verses—Khusrau embodies pluralistic beauty, devotion to the spiritual guide, and Indo-Islamic cultural synthesis.",
+      "documentedDisciples": [],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Critical scholars (including Muhammad Wahid Mirza, Sunil Sharma, and Regula Burckhardt Qureshi) note that while Khusrau unquestionably composed Hindavi verse—explicitly mentioning his Hindavi collection in the preface to Ghurrat al-Kamal—many popular Braj/Hindavi riddles, geets, and specific claims that he single-handedly invented the sitar and tabla accrued through centuries of oral performance tradition. Likewise, the malfuzat Afdal al-Fawa'id attributed to him is widely regarded by historians of Chishti literature as pseudepigraphic.",
+        "historicalEvidence": "Richly documented in his own dated Persian prefaces, five diwans, and historical masnavis (Qiran al-Sa'dayn, Nuh Sipihr, Tughlaq Nama), as well as contemporary accounts by his close friend Ziya al-Din Barani (Tarikh-i Firuz Shahi) and fellow Chishti disciple Amir Khurd (Siyar al-Awliya).",
+        "philosophicalCommentary": "Khusrau transmuted Chishti teachings on pain of separation (dard), ego-effacement through love (ishq), and veneration of the spiritual master into polyvalent lyric imagery bridging earthly courtly refinement and divine contemplation.",
+        "traditionalNarrative": "Chishti oral tradition remembers Khusrau dancing before Nizamuddin Auliya in yellow spring garments on Basant Panchami to lift his master's grief, and reciting the Hindavi couplet 'Gori soye sej par, mukh par dare kes' at his master's bier before dying of heartbreak six months later."
+      },
+      "extendedBiography": "Born in Patiyali to a Turkic officer and an Indian mother, Abu'l Hasan Yamin al-Din Khusrau served as court poet and chronicler to a succession of Delhi sultans from the Balbanids through the Khaljis and Tughlaqs. Despite lifelong courtly service, his spiritual allegiance belonged wholly to Nizamuddin Auliya, who called him Turkallah and welcomed him into his inner Chishti circle.\n\nAuthor of five Persian diwans, a celebrated Khamsa, and historical masnavis including Nuh Sipihr, Khusrau suffused the Indo-Persian ghazal with Chishti themes of longing and ecstatic audition. Revered in South Asian memory as a formative architect of qawwali and Hindavi devotional lyricism, he died six months after his master in 1325 and was buried within his Delhi shrine complex.",
+      "historicalControversies": "Navigating dual obligations as salaried panegyrist to authoritarian sultans (such as Alauddin Khalji) while remaining the beloved disciple of the fiercely anti-courtly Nizamuddin Auliya required delicate ethical compartmentalization; Nizamuddin accepted Khusrau without appointing him an institutional khalifa, recognizing his vocation as a contemplative poet within the world.",
+      "majorTeachings": [
+        "True spiritual transformation arises from the burning fire of love (suz-i ishq) and total self-surrender before a realized spiritual guide.",
+        "Poetic beauty and sacred music (sama) awaken dormant spiritual yearning in hearts untouched by dry legalism alone.",
+        "India's indigenous languages, musical modes, and intellectual traditions possess profound wisdom worthy of celebration alongside Arabic and Persian learning."
+      ],
+      "manuscriptsTextualHeritage": "Khusrau left an immense, well-preserved Persian manuscript corpus copied across South Asia, Iran, Central Asia, and Ottoman Turkey from the fourteenth century onward, including luxury illustrated Timurid and Mughal codices of his Khamsa and Diwans. His Hindavi and qawwali repertoire, by contrast, survived primarily through living hereditary qawwal lineages (such as the descendants of the Qawwal Bachche tradition) alongside later early-modern anthologies.",
+      "philosophicalContributions": [
+        "Pioneered the early Indo-Persian poetic style (later associated with sabk-i Hindi), employing intricate wordplay (iham) to unite sensory immediacy with mystical transcendence.",
+        "Articulated an aesthetic theology of cultural synthesis in Nuh Sipihr, grounding Indo-Islamic identity in appreciation for India's sacred geography and acoustic arts."
+      ],
+      "primarySources": [
+        {
+          "citation": "Amir Khusrau, Dibacha-yi Diwan-i Ghurrat al-Kamal (compiled 1294)",
+          "note": "Autobiographical Persian prose preface detailing his poetic theory, Indian multilingualism, and spiritual devotion to Nizamuddin Auliya.",
+          "sourceType": "Autobiographical Literary Preface"
+        },
+        {
+          "citation": "Ziya al-Din Barani, Tarikh-i Firuz Shahi (1357)",
+          "note": "Eyewitness tribute by Khusrau's lifelong friend documenting his piety, nocturnal vigils, musical mastery, and intimacy with Nizamuddin Auliya.",
+          "sourceType": "Contemporary Historical Chronicle"
+        },
+        {
+          "citation": "Amir Khurd, Siyar al-Awliya (c. 1351–1388)",
+          "note": "Records Nizamuddin Auliya's exceptional affection for Khusrau and instructions regarding his burial proximity.",
+          "sourceType": "Chishti Biographical Tabaqat"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Mohammad Wahid Mirza",
+          "publication": "University of the Panjab / Baptist Mission Press",
+          "title": "The Life and Works of Amir Khusrau",
+          "year": "1935"
+        },
+        {
+          "author": "Sunil Sharma",
+          "publication": "Oneworld Publications",
+          "title": "Amir Khusraw: The Poet of Sultans and Sufis",
+          "year": "2005"
+        },
+        {
+          "author": "Regula Burckhardt Qureshi",
+          "publication": "Cambridge University Press",
+          "title": "Sufi Music of India and Pakistan: Sound, Context and Meaning in Qawwali",
+          "year": "1986"
+        }
+      ],
+      "spiritualPractices": [
+        "Composing and auditioning Persian and vernacular devotional lyrics tailored for contemplative arousal during Chishti sama gatherings.",
+        "Balancing daytime courtly employment with supererogatory fasting, nocturnal Quranic recitation, and intimate companionship (suhbah) at Ghiyaspur."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Nizamuddin Auliya",
+          "relationship": "Lifelong Spiritual Master (Pir) and Object of Devotional Panegyric",
+          "slug": "nizamuddin-auliya"
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Baba Farid Ganj-e-Shakar -> Nizamuddin Auliya -> Amir Khusrau Dehlawi (poetic-liturgical transmission into Chishti qawwali lineages)",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Chishtiyya-Nizamiyya (Aesthetic & Liturgical Heritage)"
+        }
+      ]
+    },
+    "historicalClassification": "mystical_poet",
+    "honorificTitle": "Tuti-yi Hind (Parrot of India)",
+    "isFounder": false,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated disciple of Nizamuddin Auliya whose poetry became foundational to Chishti devotional assemblies.",
+        "isDisputed": false,
+        "role": "Initiated Poet-Disciple",
+        "slug": "chishtiyya"
+      },
+      {
+        "affiliationNote": "Member of Nizamuddin Auliya's inner Delhi circle and chief liturgical voice of the Nizamiyya branch.",
+        "isDisputed": false,
+        "role": "Liturgical Poet & Inner Companion",
+        "slug": "nizamiyya"
+      }
+    ],
+    "name": "Amir Khusrau Dehlawi",
+    "originalScriptName": "امیر خسرو دہلوی",
+    "periodSlug": "institutional-tariqa-formation",
+    "primarySourcesBrief": [
+      "Ghurrat al-Kamal & Nihayat al-Kamal (Persian lyric diwans)",
+      "Khamsa-yi Khusrau (including Matla al-Anwar mystical masnavi)",
+      "Nuh Sipihr (historical masnavi on Indian culture and knowledge)",
+      "Amir Khurd, Siyar al-Awliya (Chishti biographical testimonies)"
+    ],
+    "regionSlug": "delhi",
+    "residenceCenters": [
+      "Patiyali",
+      "Multan",
+      "Awadh",
+      "Delhi"
+    ],
+    "shortSummary": "Indo-Persian mystical poet, musician, and devoted Chishti disciple who fused Persian lyricism with Hindavi devotional aesthetics.",
+    "slug": "amir-khusrau-dehlawi",
+    "teachingCenters": [
+      "Delhi"
+    ],
+    "themes": [
+      "poetry-artistic-expression",
+      "sama-sacred-music",
+      "divine-love-devotion",
+      "vernacular-mystical-literature",
+      "suhbah-spiritual-companionship"
+    ],
+    "transmissionNotes": [
+      "Intimate murid of Nizamuddin Auliya in Delhi for over four decades until 1325.",
+      "Shaped the liturgical poetry and musical repertoire of Chishti-Nizami sama assemblies."
+    ],
+    "transmissionRoleLabel": "Premier Poet-Disciple and Musical Architect of the Chishti-Nizami Circle",
+    "verificationStatus": "verified"
+  },
+  {
+    "alternateNames": [
+      "Shaykh Ahmad al-Faruqi al-Sirhindi",
+      "Mujaddid Alf-i Thani",
+      "Imam Rabbani"
+    ],
+    "archiveId": "SSC-MPA-0034",
+    "biography": "Initiated in Delhi by Khwaja Baqi Billah, Shaykh Ahmad Sirhindi formulated wahdat al-shuhud in his Persian Maktubat, aligning esoteric contemplation with Prophetic Sunnah across the Muslim world.",
+    "birthPlace": "Sirhind, Punjab, India",
+    "birthYear": 1564,
+    "birthYearApprox": false,
+    "burialLocation": "Rauza Sharif, Sirhind (Fatehgarh Sahib), Punjab, India",
+    "chronologyNote": "Born 14 Shawwal 971 AH / 26 May 1564 CE in Sirhind; died 28 Safar 1034 AH / 10 December 1624 CE in Sirhind.",
+    "civilizationalImpacts": [
+      "Reshaped Sufi metaphysics across Mughal India, Central Asia, and the Ottoman world via his Persian Maktubat.",
+      "Systematized the Naqshbandi-Mujaddidi meditative curriculum centered on silent dhikr and subtle lata'if.",
+      "Generated transregional reformist branches including the Khalidiyya across Kurdistan, Anatolia, and Syria."
+    ],
+    "connectedModules": [
+      {
+        "href": "/foundations/lineages",
+        "label": "Lineages & Orders"
+      },
+      {
+        "href": "/foundations/intellectual-heritage",
+        "label": "Intellectual Heritage"
+      },
+      {
+        "href": "/knowledge-systems/psychology",
+        "label": "Sufi Psychology"
+      }
+    ],
+    "deathYear": 1624,
+    "deathYearApprox": false,
+    "doctrinalConcepts": [
+      "Unity of contemplative witness (wahdat al-shuhud)",
+      "Primacy of Prophetic law over ecstatic states",
+      "Inclusion of the end in the beginning (indiraj)",
+      "Illumination of the subtle centers (lata'if)"
+    ],
+    "dossier": {
+      "authoredWorks": [
+        {
+          "attributionStatus": "Historically Verified / Critical Manuscript Tradition",
+          "genre": "Epistolary Metaphysics and Spiritual Pedagogy",
+          "note": "536 collected Persian letters compiled in three dated volumes during his lifetime (1616, 1619, 1622) by disciples Yar Muhammad Jadid Badakhshi, Abd al-Hayy Hisari, and Muhammad Hashim Kishmi.",
+          "originalTitle": "مكتوبات إمام رباني",
+          "title": "Maktubat-i Imam-i Rabbani"
+        },
+        {
+          "attributionStatus": "Historically Verified",
+          "genre": "Mystical Aphorisms and Contemplative Treatise",
+          "note": "Concise Persian treatise of 61 sections recording his early Naqshbandi visionary realizations and subtle cosmology around 1600–1610.",
+          "originalTitle": "مبدأ و معاد",
+          "title": "Mabda' wa Ma'ad"
+        },
+        {
+          "attributionStatus": "Historically Verified",
+          "genre": "Theological Apologetics",
+          "note": "Early Arabic treatise defending the epistemological necessity of prophetic revelation against philosophical skepticism at the Mughal court.",
+          "originalTitle": "إثبات النبوة",
+          "title": "Ithbat al-Nubuwwa"
+        }
+      ],
+      "civilizationalInfluence": "Ahmad Sirhindi reoriented early-modern Sufism by synthesizing intricate post-Akbarian contemplative phenomenology with rigorous adherence to Sunni jurisprudence and Prophetic Sunnah. Through his sons and deputies, the Naqshbandiyya-Mujaddidiyya spread from Mughal Punjab to Transoxiana, Afghanistan, Qing Xinjiang, Mecca, Damascus, and Istanbul—later inspiring Shah Waliullah in Delhi and Mawlana Khalid al-Baghdadi across the Ottoman Middle East.",
+      "contemporaryRelevance": "Studied globally in Arabic, Turkish, Urdu, and Persian translations, Sirhindi's Maktubat remains a cornerstone of Naqshbandi contemplative psychology (the ten lata'if system) and modern intellectual debates on the relationship between mystical experience and normative Islamic law.",
+      "documentedDisciples": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Khwaja Muhammad Ma'sum Sirhindi",
+          "relationship": "Third Son and Principal Spiritual Successor (Qayyum) Who Expanded the Mujaddidiyya",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Mir Muhammad Nu'man Badakhshi",
+          "relationship": "Senior Khalifa Appointed Early alongside Sirhindi's Discipleship Circle",
+          "slug": null
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Badi al-Din Saharanpuri & Adam Banuri",
+          "relationship": "Leading Deputies Who Propagated the Mujaddidiyya across Northern India and the Hijaz",
+          "slug": null
+        }
+      ],
+      "evidenceBreakdown": {
+        "disputedInterpretations": "Twentieth-century nationalist historiography in South Asia often portrayed Sirhindi primarily as a political adversary of Akbar's syncretism and architect of Aurangzeb's policies, whereas revisionist historians (Yohanan Friedmann, Muzaffar Alam, Arthur Buehler) demonstrate that the overwhelming majority of his 536 letters concern esoteric Sufi cosmology, spiritual psychology, and rankings of wilaya rather than state politics.",
+        "historicalEvidence": "Confirmed by contemporaneous collections of his dated letters (Maktubat), Emperor Jahangir's own memoirs (Tuzuk-i Jahangiri, recording Sirhindi's 1619 imprisonment at Gwalior and subsequent release and royal gift), and early Naqshbandi biographies such as Hashim Kishmi's Zubdat al-Maqamat (1627).",
+        "philosophicalCommentary": "Rather than crudely rejecting Ibn Arabi, Sirhindi acknowledged the majesty of the Shaykh al-Akbar while arguing that wahdat al-wujud represents an intermediate stage of intoxicating love-absorption where creation vanishes from view, surpassed at the station of sobriety by wahdat al-shuhud, where the mystic witnesses God's absolute transcendence and creation's shadow-like contingency (zilliyyat).",
+        "traditionalNarrative": "Mujaddidi tradition venerates him as the divinely designated Renewer of the Second Islamic Millennium (Mujaddid Alf-i Thani) and first Qayyum—cosmic spiritual pole sustaining world order—whose visionary ascent recorded in Letter I:11 momentarily passed beyond the station of al-Siddiq al-Akbar."
+      },
+      "extendedBiography": "Born in Sirhind to a scholarly family claiming descent from Umar ibn al-Khattab, Ahmad Sirhindi mastered hadith, theology, and Chishti-Qadiri paths under his father Abd al-Ahad before engaging courtly intellectuals in Mughal Agra. In 1599 he met Khwaja Baqi Billah in Delhi, rapidly completing Naqshbandi contemplative training and returning to Sirhind as his leading deputy.\n\nThrough 536 Persian letters (Maktubat) sent to disciples and Mughal officials, Sirhindi critiqued monistic readings of wahdat al-wujud, articulating wahdat al-shuhud (unity of witnessing) to subordinate mystical ecstasy to Prophetic Sunnah. Briefly imprisoned at Gwalior by Emperor Jahangir in 1619 before his honorable release, he founded the Mujaddidiyya branch that transformed global Naqshbandi Sufism.",
+      "historicalControversies": "Sirhindi's bold claim in Letter I:11 (written to Baqi Billah) to have momentarily traversed a station above the Companions during spiritual ascent provoked fierce backlash from Hijazi and Indian ulama, culminating in Emperor Jahangir summoning and imprisoning him at Gwalior Fort in 1619 for 'arrogant claims' (Tuzuk-i Jahangiri), as well as late seventeenth-century Meccan fatwas debating his orthodoxy before Ottoman and Arab scholars widely rehabilitated his Maktubat.",
+      "majorTeachings": [
+        "Unity of witnessing (wahdat al-shuhud) represents a higher, sober station beyond experiential unity of being (wahdat al-wujud), preserving the ontological distinction between Creator and contingent shadow-creation.",
+        "The perfection of prophethood (kamalat-i nubuwwat), oriented toward guiding humanity through Shariah, stands superior to the inward absorptions of sainthood (wilayat).",
+        "In the Naqshbandi path, 'the end is included in the beginning' (indiraj al-nihaya fi'l-bidaya), enabling direct purification of the spirit prior to prolonged bodily mortifications."
+      ],
+      "manuscriptsTextualHeritage": "The three volumes of Maktubat-i Imam-i Rabbani were compiled sequentially during Sirhindi's lifetime (1025/1616, 1028/1619, and 1031/1622) under his direct supervision, producing an unusually secure textual transmission across hundreds of Persian manuscripts, followed in the eighteenth century by Muhammad Murad al-Qazani's influential Arabic translation (Al-Durar al-Maknunat) in Mecca.",
+      "philosophicalContributions": [
+        "Formulated the systematic metaphysical critique of existential monism through the doctrine of zilliyyat (shadowhood) and wahdat al-shuhud (phenomenological unity of witnessing).",
+        "Mapped an influential ten-fold subtle anatomy (al-lata'if al-ashara) dividing five centers of the world of command (alam al-amr: qalb, ruh, sirr, khafi, akhfa) from five elements of the world of creation (alam al-khalq)."
+      ],
+      "primarySources": [
+        {
+          "citation": "Ahmad Sirhindi, Maktubat-i Imam-i Rabbani (3 vols., compiled 1616–1622)",
+          "note": "Primary doctrinal corpus of 536 Persian letters on metaphysics, contemplation, and Shariah renewal.",
+          "sourceType": "Authored Epistolary Corpus"
+        },
+        {
+          "citation": "Muhammad Hashim Kishmi, Zubdat al-Maqamat (completed 1627)",
+          "note": "Earliest comprehensive biography composed within three years of Sirhindi's death by an intimate disciple.",
+          "sourceType": "Contemporary Biographical Hagiography"
+        },
+        {
+          "citation": "Emperor Nur al-Din Jahangir, Tuzuk-i Jahangiri (Jahangirnama)",
+          "note": "Imperial court entries for 1619–1620 documenting Sirhindi's interrogation, imprisonment at Gwalior, and subsequent release.",
+          "sourceType": "Imperial Memoir"
+        }
+      ],
+      "secondarySources": [
+        {
+          "author": "Yohanan Friedmann",
+          "publication": "McGill-Queen's University Press",
+          "title": "Shaykh Ahmad Sirhindi: An Outline of His Thought and a Study of His Image in the Eyes of Posterity",
+          "year": "1971"
+        },
+        {
+          "author": "J. G. J. ter Haar",
+          "publication": "Nederlands Instituut voor het Nabije Oosten",
+          "title": "Follower and Heir of the Prophet: Shaykh Ahmad Sirhindi (1564–1624) as Mystic",
+          "year": "1992"
+        },
+        {
+          "author": "Arthur F. Buehler",
+          "publication": "Curzon / Taylor & Francis",
+          "title": "Revealed Grace: The Juristic Sufism of Ahmad Sirhindi (1564–1624)",
+          "year": "2011"
+        }
+      ],
+      "spiritualPractices": [
+        "Silent recollection of the Divine Name (dhikr-i khafi) and negation-affirmation directed sequentially through the five subtle centers (lata'if) of the world of command.",
+        "Meditative vigilance (muraqabah) and heart-to-heart spiritual bonding (rabita / tawajjuh) paired with scrupulous imitation of Prophetic Sunnah in daily conduct."
+      ],
+      "spiritualTeachers": [
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Khwaja Muhammad Baqi Billah",
+          "relationship": "Primary Naqshbandi Initiatic Master in Delhi",
+          "slug": "khwaja-baqi-billah"
+        },
+        {
+          "evidenceType": "Historically Attested",
+          "name": "Shaykh Abd al-Ahad Faruqi Sirhindi",
+          "relationship": "Father and Teacher Who Conferred Chishti-Sabiri and Qadiri Authorizations",
+          "slug": null
+        }
+      ],
+      "transmissionChains": [
+        {
+          "chainSummary": "Bahauddin Naqshband -> Khwaja Ubaydullah Ahrar -> Khwaja Baqi Billah -> Ahmad Sirhindi -> Muhammad Ma'sum Sirhindi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Mujaddidiyya"
+        },
+        {
+          "chainSummary": "Ahmad Sirhindi -> Muhammad Ma'sum -> Sayf al-Din -> Nur Muhammad Badayuni -> Mirza Mazhar Jan-i Janan -> Ghulam Ali Dehlavi -> Khalid al-Baghdadi",
+          "evidenceStatus": "Historically Attested",
+          "lineage": "Naqshbandiyya-Mujaddidiyya-Khalidiyya"
+        }
+      ]
+    },
+    "historicalClassification": "spiritual_reformer",
+    "honorificTitle": "Mujaddid Alf-i Thani (Renewer of the Second Millennium) / Imam Rabbani",
+    "isFounder": true,
+    "lineages": [
+      {
+        "affiliationNote": "Initiated by Khwaja Baqi Billah in Delhi, becoming the most influential early-modern synthesizer of the Naqshbandi path.",
+        "isDisputed": false,
+        "role": "Initiated Master & Reformer",
+        "slug": "naqshbandiyya"
+      },
+      {
+        "affiliationNote": "Eponymous founder of the Mujaddidiyya sub-order that came to predominate across South Asian, Central Asian, and Ottoman Naqshbandi networks.",
+        "isDisputed": false,
+        "role": "Eponymous Founder",
+        "slug": "mujaddidiyya"
+      }
+    ],
+    "name": "Ahmad Sirhindi",
+    "originalScriptName": "أحمد الفاروقي السرهندي",
+    "periodSlug": "imperial-global-expansion",
+    "primarySourcesBrief": [
+      "Maktubat-i Imam-i Rabbani (536 Persian epistles in 3 volumes)",
+      "Mabda' wa Ma'ad (treatise on metaphysical origin and return)",
+      "Ithbat al-Nubuwwa (Arabic treatise on the necessity of prophecy)"
+    ],
+    "regionSlug": "punjab",
+    "residenceCenters": [
+      "Sirhind",
+      "Agra",
+      "Delhi",
+      "Gwalior"
+    ],
+    "shortSummary": "Mughal-era Naqshbandi reformer who articulated wahdat al-shuhud and founded the transregional Mujaddidiyya spiritual lineage.",
+    "slug": "ahmad-sirhindi",
+    "teachingCenters": [
+      "Sirhind"
+    ],
+    "themes": [
+      "wahdat-al-shuhud",
+      "reform-renewal",
+      "prophecy-revelation",
+      "spiritual-psychology",
+      "contemplation-dhikr"
+    ],
+    "transmissionNotes": [
+      "Initiated into the Naqshbandiyya by Khwaja Baqi Billah in Delhi during 1599–1600.",
+      "Transmitted the Mujaddidi path through his sons Muhammad Ma'sum and Muhammad Sa'id."
+    ],
+    "transmissionRoleLabel": "Founder of the Naqshbandi-Mujaddidi Lineage",
+    "verificationStatus": "verified"
+  }
+]
