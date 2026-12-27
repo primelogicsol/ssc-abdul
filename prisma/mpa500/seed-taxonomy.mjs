@@ -1,18 +1,23 @@
 import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { HISTORICAL_PERIODS } from './taxonomy-periods.mjs';
 import { REGIONS } from './taxonomy-regions.mjs';
 import { LINEAGES } from './taxonomy-lineages.mjs';
 import { THEMES } from './taxonomy-themes.mjs';
 
-const wtRoot = 'C:/Users/Fayaz/.gemini/antigravity-cli/brain/e31571fd-5a18-43ff-82bf-4eb61e1398ad/scratch/ssc-mpa-500';
-const envContent = fs.readFileSync(`${wtRoot}/.env`, 'utf8');
-for (const line of envContent.split(/\r?\n/)) {
-  const m = line.match(/^([A-Za-z_][A-Za-z0-9_]*)=(.*)$/);
-  if (m) process.env[m[1]] = m[2].trim().replace(/^["']|["']$/g, '');
+const wtRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const envPath = path.join(wtRoot, '.env');
+if (!process.env.DATABASE_URL && fs.existsSync(envPath)) {
+  const envContent = fs.readFileSync(envPath, 'utf8');
+  for (const line of envContent.split(/\r?\n/)) {
+    const m = line.match(/^([A-Za-z_][A-Za-z0-9_]*)=(.*)$/);
+    if (m) process.env[m[1]] = m[2].trim().replace(/^["']|["']$/g, '');
+  }
 }
 
-const require = createRequire(`${wtRoot}/package.json`);
+const require = createRequire(import.meta.url);
 const { PrismaClient } = require('@prisma/client');
 const prisma = new PrismaClient();
 
