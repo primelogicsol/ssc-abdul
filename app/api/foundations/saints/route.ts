@@ -7,19 +7,60 @@ export async function GET() {
       prisma.saint.findMany({
         where: { deletedAt: null },
         orderBy: { name: 'asc' },
-        include: {
+        select: {
+          id: true,
+          archiveId: true,
+          name: true,
+          slug: true,
+          originalScriptName: true,
+          alternateNames: true,
+          honorificTitle: true,
+          historicalClassification: true,
+          transmissionRoleLabel: true,
+          birthYear: true,
+          deathYear: true,
+          birthYearApprox: true,
+          deathYearApprox: true,
+          chronologyNote: true,
+          biography: true,
+          shortSummary: true,
+          region: true,
+          regionId: true,
+          historicalPeriodId: true,
+          isFounder: true,
+          doctrinalConcepts: true,
+          transmissionNotes: true,
+          civilizationalImpacts: true,
+          primarySourcesBrief: true,
+          connectedModules: true,
+          verificationStatus: true,
+          dossier: {
+            select: { id: true },
+          },
           saintLineages: {
-            include: {
-              lineage: true,
+            select: {
+              role: true,
+              affiliationNote: true,
+              isDisputed: true,
+              lineage: {
+                select: {
+                  id: true,
+                  name: true,
+                  slug: true,
+                },
+              },
             },
           },
           saintThemes: {
-            include: {
-              theme: true,
+            select: {
+              theme: {
+                select: {
+                  id: true,
+                  name: true,
+                  slug: true,
+                },
+              },
             },
-          },
-          dossier: {
-            select: { id: true },
           },
         },
       }),
@@ -68,10 +109,6 @@ export async function GET() {
       region: s.region,
       region_id: s.regionId,
       historical_period_id: s.historicalPeriodId,
-      birth_place: s.birthPlace,
-      residence_centers: s.residenceCenters,
-      teaching_centers: s.teachingCenters,
-      burial_location: s.burialLocation,
       era: resolvePeriodName(s.historicalPeriodId, s.birthYear, s.deathYear),
       is_founder: s.isFounder,
       doctrinal_concepts: s.doctrinalConcepts,
@@ -96,7 +133,14 @@ export async function GET() {
       })),
     }));
 
-    return NextResponse.json({ saints: mappedSaints });
+    return NextResponse.json(
+      { saints: mappedSaints },
+      {
+        headers: {
+          'Cache-Control': 'public, s-maxage=120, stale-while-revalidate=600',
+        },
+      }
+    );
   } catch (error) {
     console.error('Error fetching saints:', error);
     return NextResponse.json({ error: 'Failed to fetch saints' }, { status: 500 });
